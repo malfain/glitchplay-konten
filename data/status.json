@@ -51,9 +51,9 @@
       "t": "2026-11-29T06:05:51+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking skor viral & hook",
-      "t": "2026-11-29T06:08:38+07:00"
+      "status": "selesai",
+      "aktivitas": "5 topik diurutkan, hook siap",
+      "t": "2026-11-29T06:08:40+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -62,6 +62,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T06:08:40+07:00",
+      "agen": "strategist",
+      "pesan": "5 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-11-29T06:08:38+07:00",
       "agen": "strategist",
@@ -356,13 +361,8 @@
       "t": "2026-11-28T06:08:48+07:00",
       "agen": "qc",
       "pesan": "5 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-11-28T06:08:47+07:00",
-      "agen": "qc",
-      "pesan": "Cek aturan & terbitkan"
     }
   ],
-  "updated_at": "2026-11-29T06:08:38+07:00",
+  "updated_at": "2026-11-29T06:08:40+07:00",
   "kesimpulan_t": "2026-11-29T04:07:33+07:00"
 }
