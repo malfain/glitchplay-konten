@@ -253,7 +253,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/kids-01-6-fakta-seru-lumba-lumba-nama-dari-siula.mp4",
+      "poster": "video/kids/2026-11-29/01-6-fakta-seru-lumba-lumba-nama-dari-siula.jpg",
+      "video_durasi": 96.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Bumi & Cuaca",
@@ -522,7 +526,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/kids-02-5-fakta-seru-petir-lebih-panas-dari-mata.mp4",
+      "poster": "video/kids/2026-11-29/02-5-fakta-seru-petir-lebih-panas-dari-mata.jpg",
+      "video_durasi": 90.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
