@@ -84,8 +84,13 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      **14 hari terakhir** (file konten lama bisa sudah dihapus user setelah
      diposting, jadi riwayat ini satu-satunya patokan). Topik = peristiwa/berita
      yang sama (mis. "diskon Black Friday Xbox", "tim Indonesia di FFWS"), walau
-     judulnya beda. Boleh dibahas lagi **hanya** kalau ada perkembangan baru yang
-     jelas (hasil, tanggal, angka baru) dan judulnya menyebut perkembangan itu
+     judulnya beda. **Tidak ada lagi pengecualian "perkembangan baru"**: berita
+     lanjutan dari cerita yang sama (mis. pengumuman DLC lalu tanggal rilis DLC itu)
+     dalam 7 hari = topik berulang. Satu game/tim/event maksimal **2 berita per 7
+     hari**; selebihnya cari berita lain
+   - **wajib cek otomatis** sebelum commit: `python3 tools/cek_topik.py ig data/<tanggal>.json`.
+     Kalau keluar "TOPIK BERULANG", ganti item yang disebut dengan topik lain (riset
+     ulang), lalu jalankan lagi sampai "OK". Jangan commit sebelum OK
    - **utamakan yang lagi ramai dibahas** (cek WebSearch "trending", "viral",
      "ramai", berita yang dimuat banyak situs sekaligus, game yang lagi hits di
      Indonesia: MLBB, Free Fire, PUBG Mobile, Roblox, Genshin, GTA 6, Valorant)

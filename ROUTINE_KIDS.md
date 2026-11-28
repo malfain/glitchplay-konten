@@ -31,6 +31,11 @@ bumi & cuaca, tumbuhan, penemuan & teknologi sederhana.
   terakhir** (file konten lama bisa sudah dihapus user, jadi riwayat ini
   patokannya). Setelah membuat item, **tambahkan** `{"tanggal", "judul"}` ke
   `kids` di file itu (jangan hapus isi lama).
+- Tema = subjek utamanya (penguin, semut, petir, Bumi...): subjek yang sama tidak
+  boleh muncul lagi dalam 60 hari walau sudut fakta beda (penguin pernah dibuat 3x
+  berturut-turut, jangan terulang). **Wajib cek otomatis** sebelum commit:
+  `python3 tools/cek_topik.py kids data/kids/<tanggal>.json`; kalau "TOPIK BERULANG",
+  ganti temanya lalu jalankan lagi sampai "OK".
 
 ## Cek fakta (Detektif)
 
