@@ -11,40 +11,39 @@
     "kelar": 5
   },
   "kesimpulan_bos": [
-    "5 konten: 2 esports (FFWS, PMGC) + 3 game (Silksong, Arkheron, Witcher 3)",
-    "Urutan posting: 08:00 AK Gold, 12:00 FFWS, 16:00 Arkheron, 19:30 Silksong, 21:00 Witcher 3",
-    "Catatan: hasil ONIC di Delta Force belum terverifikasi, dilewati"
+    "[Sirah] Eps 14-16 terbit (2026-11-29)",
+    "Jam: 04:45, 12:30, 18:30; jumlah rombongan Habasyah berbeda antar sumber (dicatat)"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Buka shift, eps 14-16",
-      "t": "2026-11-29T04:05:27+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Shift selesai",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset eps 14-16",
-      "t": "2026-11-29T04:05:27+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] 3 topik eps 14-16",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "detektif": {
       "status": "selesai",
-      "aktivitas": "5 lolos, 9 dibuang",
-      "t": "2026-11-28T06:07:39+07:00"
+      "aktivitas": "[Sirah] Semua lolos, 2+ sumber",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "narator": {
       "status": "selesai",
-      "aktivitas": "5 naskah & adegan siap",
-      "t": "2026-11-28T06:08:42+07:00"
+      "aktivitas": "[Sirah] 3 naskah selesai",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "copywriter": {
       "status": "selesai",
-      "aktivitas": "5 caption siap",
-      "t": "2026-11-28T06:08:45+07:00"
+      "aktivitas": "[Sirah] Caption & tags siap",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "qc": {
       "status": "selesai",
-      "aktivitas": "5 konten terbit di Hasil",
-      "t": "2026-11-28T06:08:48+07:00"
+      "aktivitas": "[Sirah] 3 konten terbit",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "studio": {
       "status": "selesai",
@@ -53,8 +52,8 @@
     },
     "strategist": {
       "status": "selesai",
-      "aktivitas": "5 topik diurutkan, hook siap",
-      "t": "2026-11-28T06:07:42+07:00"
+      "aktivitas": "[Sirah] Hook & jam posting siap",
+      "t": "2026-11-29T04:07:33+07:00"
     },
     "asisten": {
       "status": "selesai",
@@ -63,6 +62,41 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Shift selesai"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "qc",
+      "pesan": "[Sirah] 3 konten terbit"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "copywriter",
+      "pesan": "[Sirah] Caption & tags siap"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "narator",
+      "pesan": "[Sirah] 3 naskah selesai"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "strategist",
+      "pesan": "[Sirah] Hook & jam posting siap"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "detektif",
+      "pesan": "[Sirah] Semua lolos, 2+ sumber"
+    },
+    {
+      "t": "2026-11-29T04:07:33+07:00",
+      "agen": "radar",
+      "pesan": "[Sirah] 3 topik eps 14-16"
+    },
     {
       "t": "2026-11-29T04:05:27+07:00",
       "agen": "radar",
@@ -327,43 +361,8 @@
       "t": "2026-11-28T05:09:16+07:00",
       "agen": "strategist",
       "pesan": "[Anak] Susun hook dan jam posting"
-    },
-    {
-      "t": "2026-11-28T05:09:16+07:00",
-      "agen": "detektif",
-      "pesan": "[Anak] 2 lolos, 0 dibuang"
-    },
-    {
-      "t": "2026-11-28T05:09:14+07:00",
-      "agen": "detektif",
-      "pesan": "[Anak] Cek fakta semut dan Bumi"
-    },
-    {
-      "t": "2026-11-28T05:09:14+07:00",
-      "agen": "radar",
-      "pesan": "[Anak] 2 kandidat: semut, Bumi"
-    },
-    {
-      "t": "2026-11-28T05:08:36+07:00",
-      "agen": "radar",
-      "pesan": "[Anak] Cari fakta semut dan Bumi"
-    },
-    {
-      "t": "2026-11-28T05:08:36+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
-    },
-    {
-      "t": "2026-11-28T04:23:10+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-11-28T04:19:04+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Eps 13: Dakwah sembunyi-sembunyi d"
     }
   ],
-  "updated_at": "2026-11-29T04:05:27+07:00",
-  "kesimpulan_t": "2026-11-28T06:08:54+07:00"
+  "updated_at": "2026-11-29T04:07:33+07:00",
+  "kesimpulan_t": "2026-11-29T04:07:33+07:00"
 }

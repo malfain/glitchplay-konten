@@ -1,0 +1,775 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "episode": 14,
+      "judul_episode": "Dakwah terang-terangan di Bukit Shafa",
+      "judul": "Eps 14: Dakwah terang-terangan di Bukit Shafa",
+      "hook": {
+        "judul": "Seruan dari Bukit Shafa yang Mengguncang Makkah",
+        "tiga_detik": "Satu seruan dari atas bukit, dan seluruh Makkah menoleh.",
+        "layar": "SERUAN DI ATAS BUKIT SHAFA",
+        "visual": "Bukit Shafa di fajar hari, sosok kecil berjubah putih berdiri di puncak, dilihat dari jauh"
+      },
+      "judul_alternatif": [
+        "Satu Pertanyaan di Bukit Shafa: Percayakah Kalian?",
+        "Kenapa Makkah Menjuluki Beliau Al-Amin?",
+        "Pamannya Sendiri Menentang di Bukit Shafa",
+        "Perintah Allah yang Mengakhiri Dakwah Rahasia"
+      ],
+      "hook_alternatif": [
+        "Gelar Al-Amin diuji di atas sebuah bukit.",
+        "Ada satu pertanyaan yang membuat Makkah terdiam.",
+        "Perintah itu datang, dan dakwah tidak lagi rahasia.",
+        "Orang terdekatnya justru yang pertama menentang."
+      ],
+      "hook_layar": "SERUAN DI ATAS BUKIT SHAFA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Satu seruan dari atas bukit, dan seluruh Makkah menoleh.",
+          "visual": "Bukit Shafa fajar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SHAFA"
+          ],
+          "sfx": "gema suara",
+          "musik": "musik dramatis pelan",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Setelah dakwah rahasia, turun perintah Asy-Syu'ara 214.",
+          "visual": "Makkah berhala, langit pagi",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "PERINTAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menegang halus",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Seruan di Shafa dan jawaban 'tidak pernah berdusta'.",
+          "visual": "Kerumunan jubah gelap menghadap bukit",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AL-AMIN",
+            "TEPERCAYA"
+          ],
+          "sfx": "riuh pelan",
+          "musik": "musik hangat",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Abu Lahab menentang; turun Surah Al-Lahab.",
+          "visual": "Siluet jubah gelap menjauh",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ABU LAHAB"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:30-2:10",
+          "narasi": "Dakwah meluas; hikmah; teaser.",
+          "visual": "Fajar di atas Makkah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SHAFA",
+        "PERINTAH",
+        "AL-AMIN",
+        "TEPERCAYA",
+        "ABU LAHAB",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Pertanyaan 'percayakah kalian?' dan jawaban kaum Quraisy memunculkan rasa penasaran, lalu konflik dengan Abu Lahab membuat penonton bertahan.",
+      "catatan_verifikasi": "Nama suku yang diseru di Shafa berbeda antar riwayat sehingga tidak disebut. Hadits Ibnu Abbas (Bukhari) menjadi rujukan utama seruan, jawaban Quraisy, dan turunnya Surah Al-Lahab. Lama dakwah rahasia 'sekitar tiga tahun' menurut riwayat yang masyhur.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Pelajaran apa yang paling menyentuh dari seruan Rasulullah di Bukit Shafa? Tulis dengan sopan di komentar.",
+      "durasi_detik": 102,
+      "naskah_vo": [
+        "Satu seruan dari atas bukit, dan seluruh Makkah menoleh.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode empat belas.",
+        "Di episode sebelumnya, dakwah dijalankan diam-diam selama sekitar tiga tahun.",
+        "Makkah saat itu dipenuhi berhala, dan kaum Quraisy sangat membanggakan nenek moyang mereka.",
+        "Lalu turun perintah Allah dalam Surah Asy-Syu'ara ayat dua ratus empat belas.",
+        "Isinya: peringatkanlah kerabatmu yang terdekat.",
+        "Maka suatu hari, Rasulullah naik ke Bukit Shafa dan memanggil kaum Quraisy.",
+        "Dari tempat tinggi itu, suara beliau terdengar jelas oleh semua orang.",
+        "Orang-orang pun berkumpul, dan yang tidak bisa datang mengirim utusan.",
+        "Beliau bertanya, jika ada pasukan berkuda di balik bukit ini, percayakah kalian?",
+        "Mereka menjawab, kami tidak pernah mendapati engkau berdusta.",
+        "Itulah gelar Al-Amin, orang yang tepercaya, yang dikenal Makkah sejak muda.",
+        "Maka beliau berkata, aku pemberi peringatan bagi kalian sebelum datang azab yang keras.",
+        "Tapi apa yang terjadi setelah itu sungguh di luar dugaan.",
+        "Pamannya sendiri, Abu Lahab, berkata dengan marah.",
+        "Celakalah engkau sepanjang hari ini! Hanya untuk inikah engkau mengumpulkan kami?",
+        "Kata-kata itu terasa sangat menyakitkan, apalagi datang dari keluarga sendiri.",
+        "Lalu Allah menurunkan Surah Al-Lahab, yang membela Rasul-Nya.",
+        "Namun Rasulullah tidak mundur sedikit pun.",
+        "Setelah hari itu, beliau menyeru manusia di pasar, pertemuan, bahkan dari rumah ke rumah.",
+        "Hikmahnya: sampaikan kebenaran dengan jujur dan lembut, meski tidak semua orang menerimanya.",
+        "Tapi dakwah terbuka ini membuat orang-orang beriman diuji dengan berat.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah."
+      ],
+      "subtitle": [
+        "Satu seruan dari atas bukit, dan seluruh Makkah menoleh.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 14.",
+        "Di episode sebelumnya, dakwah dijalankan diam-diam selama sekitar 3 tahun.",
+        "Makkah saat itu dipenuhi berhala, dan kaum Quraisy sangat membanggakan nenek moyang mereka.",
+        "Lalu turun perintah Allah dalam Surah Asy-Syu'ara ayat 214.",
+        "Isinya: peringatkanlah kerabatmu yang terdekat.",
+        "Maka suatu hari, Rasulullah naik ke Bukit Shafa dan memanggil kaum Quraisy.",
+        "Dari tempat tinggi itu, suara beliau terdengar jelas oleh semua orang.",
+        "Orang-orang pun berkumpul, dan yang tidak bisa datang mengirim utusan.",
+        "Beliau bertanya, jika ada pasukan berkuda di balik bukit ini, percayakah kalian?",
+        "Mereka menjawab, kami tidak pernah mendapati engkau berdusta.",
+        "Itulah gelar Al-Amin, orang yang tepercaya, yang dikenal Makkah sejak muda.",
+        "Maka beliau berkata, aku pemberi peringatan bagi kalian sebelum datang azab yang keras.",
+        "Tapi apa yang terjadi setelah itu sungguh di luar dugaan.",
+        "Pamannya sendiri, Abu Lahab, berkata dengan marah.",
+        "Celakalah engkau sepanjang hari ini! Hanya untuk inikah engkau mengumpulkan kami?",
+        "Kata-kata itu terasa sangat menyakitkan, apalagi datang dari keluarga sendiri.",
+        "Lalu Allah menurunkan Surah Al-Lahab, yang membela Rasul-Nya.",
+        "Namun Rasulullah tidak mundur sedikit pun.",
+        "Setelah hari itu, beliau menyeru manusia di pasar, pertemuan, bahkan dari rumah ke rumah.",
+        "Hikmahnya: sampaikan kebenaran dengan jujur dan lembut, meski tidak semua orang menerimanya.",
+        "Tapi dakwah terbuka ini membuat orang-orang beriman diuji dengan berat.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SERUAN DI ATAS BUKIT SHAFA",
+          "visual": "bukit fajar"
+        },
+        {
+          "t": "0:20",
+          "teks": "Perintah: peringatkan kerabatmu",
+          "visual": "Makkah pagi"
+        },
+        {
+          "t": "0:45",
+          "teks": "Mereka percaya: Al-Amin",
+          "visual": "kerumunan"
+        },
+        {
+          "t": "1:10",
+          "teks": "Abu Lahab menentang",
+          "visual": "siluet"
+        },
+        {
+          "t": "1:40",
+          "teks": "Hikmah: jujur dan lembut",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Mount Safa near the Kaaba at dawn in ancient Makkah, a tiny figure in a white robe standing on the summit seen from far behind, storybook painting",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A crowd of men in dark robes near stone idols in ancient Makkah, seen from far behind, no faces, tense mood"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Wide view of ancient Makkah valley at dawn with the Kaaba and rocky mountains, soft golden light"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A tiny figure in a white robe climbing Mount Safa in the early morning, seen from far behind",
+          "nabi": true
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Many men in dark and brown robes hurrying through narrow stone streets toward a hill, seen from behind"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A large gathering of men in dark robes at the foot of a rocky hill listening, seen from behind, no faces, calm mood"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A single man in a dark brown robe turning away angrily from a crowd at the foot of a hill, seen from far behind"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A glowing golden light above the mountains of Makkah at dawn, calm and majestic"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Sunrise over the valley of Makkah with long shadows and a sense of a new beginning, storybook painting"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Seruan dari Bukit Shafa yang Mengguncang Makkah | Kisah Nabi ﷺ Eps 14 #Shorts",
+        "deskripsi": "Setelah sekitar tiga tahun berdakwah diam-diam, Nabi Muhammad ﷺ menerima perintah untuk memperingatkan kerabat dekat. Beliau naik ke Bukit Shafa dan memanggil kaum Quraisy; mereka mengakui beliau tidak pernah berdusta, namun Abu Lahab menentangnya. Pelajaran: sampaikan kebenaran dengan jujur dan lembut.\n\nEpisode sebelumnya: Dakwah sembunyi-sembunyi. Episode berikutnya: Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah.\n\nSumber: Muslim.or.id; Republika; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "bukit shafa",
+          "abu lahab",
+          "al-amin"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Satu seruan di Bukit Shafa mengubah dakwah Nabi Muhammad ﷺ dari rahasia menjadi terbuka. Kisah Nabi episode 14.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Muslim.or.id: Awal Fase Dakwah Islam Secara Terang-Terangan",
+          "url": "https://muslim.or.id/114973-awal-fase-dakwah-islam-secara-terang-terangan.html"
+        },
+        {
+          "nama": "Republika: Abu Lahab Menentang Dakwah Rasulullah di Bukit Shafa",
+          "url": "https://iqra.republika.co.id/berita/sr5efa483/abu-lahab-menentang-dakwah-rasulullah-di-bukit-shafa-lihat-bagaimana-alquran-mengutuknya"
+        },
+        {
+          "nama": "Detik Hikmah: Seruan Rasulullah di Atas Bukit Shafa",
+          "url": "https://www.detik.com/hikmah/dakwah/d-6762218/seruan-rasulullah-di-atas-bukit-shafa-ajak-kaum-quraisy-bertauhid"
+        }
+      ]
+    },
+    {
+      "episode": 15,
+      "judul_episode": "Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah",
+      "judul": "Eps 15: Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah",
+      "hook": {
+        "judul": "Batu Panas, Satu Kata: Keteguhan Bilal bin Rabah",
+        "tiga_detik": "Batu panas di dadanya, tapi ia hanya berkata: Ahad.",
+        "layar": "BATU PANAS, SATU KATA: AHAD",
+        "visual": "Padang pasir Makkah di siang terik, sosok lelaki berjubah gelap berbaring dari kejauhan, tanpa wajah"
+      },
+      "judul_alternatif": [
+        "Bilal dan Kata 'Ahad' yang Tak Pernah Ia Lepas",
+        "Siapa Penebus Bilal dari Siksaan Umayyah?",
+        "Budak yang Imannya Lebih Kuat dari Batu",
+        "Ujian Pertama Para Sahabat di Makkah"
+      ],
+      "hook_alternatif": [
+        "Apa yang Bilal ucapkan di bawah batu panas itu?",
+        "Satu kata itu membuat penyiksanya geram.",
+        "Seorang sahabat melintas dan mengubah nasibnya.",
+        "Mereka yang lemah justru paling teguh."
+      ],
+      "hook_layar": "BATU PANAS, SATU KATA: AHAD",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Batu panas di dadanya, tapi ia hanya berkata: Ahad.",
+          "visual": "Padang pasir terik",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "AHAD"
+          ],
+          "sfx": "angin panas",
+          "musik": "musik haru pelan",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Gangguan Quraisy kepada orang beriman.",
+          "visual": "Makkah siang, kerumunan jubah gelap",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "GANGGUAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menegang halus",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Bilal budak Umayyah; batu panas; 'Ahad, Ahad'.",
+          "visual": "Padang pasir, siluet",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "BILAL",
+            "AHAD"
+          ],
+          "sfx": "-",
+          "musik": "musik haru",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:30",
+          "narasi": "Abu Bakar menegur dan membebaskan Bilal.",
+          "visual": "Dua siluet jubah gelap di bawah matahari",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ABU BAKAR",
+            "MERDEKA"
+          ],
+          "sfx": "-",
+          "musik": "musik lega",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:30-2:05",
+          "narasi": "Sahabat bersabar; hikmah; teaser.",
+          "visual": "Matahari condong di atas Makkah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "AHAD",
+        "GANGGUAN",
+        "BILAL",
+        "ABU BAKAR",
+        "MERDEKA",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Kata 'Ahad' yang diulang di bawah batu panas membuat penonton ingin tahu nasib Bilal; sosok penolong memberi akhir yang menyentuh.",
+      "catatan_verifikasi": "Harga tebusan Bilal berbeda antar sumber, jadi tidak disebut. Kisah Bilal dikenal dalam riwayat sirah dan atsar sahabat; sebagian tulisan populer menyebut Bilal membunuh Umayyah di Badar, bagian itu tidak dimasukkan karena belum pasti.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Apa pelajaran dari keteguhan Bilal yang paling menyentuh bagimu? Bagikan dengan sopan.",
+      "durasi_detik": 90,
+      "naskah_vo": [
+        "Batu panas di dadanya, tapi ia hanya berkata: Ahad.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode lima belas.",
+        "Di episode sebelumnya, Rasulullah berseru di Bukit Shafa dan ditentang pamannya.",
+        "Sejak itu, kaum Quraisy makin sering mengganggu orang-orang yang beriman.",
+        "Yang paling berat dialami mereka yang lemah dan tidak punya pelindung.",
+        "Salah satunya Bilal bin Rabah radhiyallahu 'anhu, seorang budak milik Umayyah bin Khalaf.",
+        "Umayyah adalah tokoh Quraisy yang menentang dakwah Rasulullah.",
+        "Ketika tahu Bilal beriman, ia menyiksanya di bawah terik matahari Makkah.",
+        "Batu besar yang panas diletakkan di dada Bilal.",
+        "Ia dipaksa meninggalkan Islam dan kembali menyembah berhala.",
+        "Tapi Bilal hanya menjawab: Ahad, Ahad.",
+        "Artinya, Allah itu Satu.",
+        "Siksaan datang berulang-ulang, namun imannya tidak goyah sedikit pun.",
+        "Lalu sahabat Rasulullah, Abu Bakar radhiyallahu 'anhu, melintas di tempat itu.",
+        "Beliau menegur Umayyah agar takut kepada Allah.",
+        "Akhirnya Abu Bakar membeli Bilal, lalu memerdekakannya karena Allah.",
+        "Bilal kini bebas, dan kelak ia dikenal sebagai muazin Rasulullah.",
+        "Banyak sahabat lain juga diganggu, tetapi mereka memilih bersabar.",
+        "Rasulullah terus mengajak mereka untuk tetap tabah dan berharap pada Allah.",
+        "Hikmahnya: iman yang kuat membuat seseorang tetap tegar, meski banyak orang menekannya.",
+        "Tapi gangguan itu makin berat, dan Rasulullah mulai memikirkan sebuah jalan keluar.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hijrah pertama ke negeri Habasyah."
+      ],
+      "subtitle": [
+        "Batu panas di dadanya, tapi ia hanya berkata: Ahad.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 15.",
+        "Di episode sebelumnya, Rasulullah berseru di Bukit Shafa dan ditentang pamannya.",
+        "Sejak itu, kaum Quraisy makin sering mengganggu orang-orang yang beriman.",
+        "Yang paling berat dialami mereka yang lemah dan tidak punya pelindung.",
+        "Salah satunya Bilal bin Rabah radhiyallahu 'anhu, seorang budak milik Umayyah bin Khalaf.",
+        "Umayyah adalah tokoh Quraisy yang menentang dakwah Rasulullah.",
+        "Ketika tahu Bilal beriman, ia menyiksanya di bawah terik matahari Makkah.",
+        "Batu besar yang panas diletakkan di dada Bilal.",
+        "Ia dipaksa meninggalkan Islam dan kembali menyembah berhala.",
+        "Tapi Bilal hanya menjawab: Ahad, Ahad.",
+        "Artinya, Allah itu Satu.",
+        "Siksaan datang berulang-ulang, namun imannya tidak goyah sedikit pun.",
+        "Lalu sahabat Rasulullah, Abu Bakar radhiyallahu 'anhu, melintas di tempat itu.",
+        "Beliau menegur Umayyah agar takut kepada Allah.",
+        "Akhirnya Abu Bakar membeli Bilal, lalu memerdekakannya karena Allah.",
+        "Bilal kini bebas, dan kelak ia dikenal sebagai muazin Rasulullah.",
+        "Banyak sahabat lain juga diganggu, tetapi mereka memilih bersabar.",
+        "Rasulullah terus mengajak mereka untuk tetap tabah dan berharap pada Allah.",
+        "Hikmahnya: iman yang kuat membuat seseorang tetap tegar, meski banyak orang menekannya.",
+        "Tapi gangguan itu makin berat, dan Rasulullah mulai memikirkan sebuah jalan keluar.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hijrah pertama ke negeri Habasyah."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BATU PANAS, SATU KATA: AHAD",
+          "visual": "padang pasir"
+        },
+        {
+          "t": "0:25",
+          "teks": "Quraisy mulai mengganggu",
+          "visual": "kerumunan"
+        },
+        {
+          "t": "0:45",
+          "teks": "Bilal: Ahad, Ahad",
+          "visual": "siluet"
+        },
+        {
+          "t": "1:10",
+          "teks": "Abu Bakar memerdekakannya",
+          "visual": "dua siluet"
+        },
+        {
+          "t": "1:40",
+          "teks": "Hikmah: iman yang tegar",
+          "visual": "matahari senja"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A vast desert near ancient Makkah under a harsh midday sun, a lone man in a dark robe lying on the sand seen from far away, no face visible, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A narrow street in ancient Makkah with men in dark robes watching tensely, seen from behind"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Wide hot desert plain outside Makkah with a large flat rock in the sunlight, a distant silhouette in a dark robe"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A big hot stone on desert sand under a blazing sun, heat shimmering, dramatic light, no people"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "A close view of rocky desert ground at noon with long shadows, an atmosphere of quiet resolve"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "Two men in dark robes standing in a sunlit desert street of ancient Makkah, one pointing gently, seen from far behind"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "A man in a dark robe walking freely across golden sand toward a distant city at sunset, seen from behind"
+        },
+        {
+          "kalimat": 18,
+          "prompt": "A tiny figure in a white robe standing with a few men in dark robes under a date palm, seen from far behind, calm mood",
+          "nabi": true
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Sun setting behind the mountains of Makkah, warm orange sky, a quiet and hopeful mood"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Batu Panas, Satu Kata: Keteguhan Bilal bin Rabah | Kisah Nabi ﷺ Eps 15 #Shorts",
+        "deskripsi": "Setelah dakwah terbuka, kaum Quraisy mengganggu orang-orang beriman, terutama yang lemah. Bilal bin Rabah, budak Umayyah bin Khalaf, tetap mengucapkan 'Ahad, Ahad' di bawah siksaan, hingga Abu Bakar membebaskannya. Pelajaran: iman yang kuat membuat seseorang tetap tegar.\n\nEpisode sebelumnya: Dakwah terang-terangan di Bukit Shafa. Episode berikutnya: Hijrah pertama ke negeri Habasyah.\n\nSumber: Liputan6; Nidaul Quran; Radar Bonang.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "bilal bin rabah",
+          "abu bakar",
+          "ahad ahad"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Di bawah batu panas, Bilal bin Rabah tetap berkata: Ahad. Kisah Nabi ﷺ episode 15.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Liputan6: Kisah Bilal bin Rabah",
+          "url": "https://www.liputan6.com/islami/read/6153539/kisah-bilal-bin-rabah-singkat-sang-muazin-pertama-yang-menginspirasi-muslim"
+        },
+        {
+          "nama": "Nidaul Quran: Keteguhan Bilal dan Kedermawanan Abu Bakar",
+          "url": "https://nidaulquran.id/keteguhan-bilal-dan-kedermawanan-abu-bakar/"
+        },
+        {
+          "nama": "Radar Bonang (Jawa Pos): Kisah Bilal bin Rabah",
+          "url": "https://radarbonang.jawapos.com/sejarah/2335135796/kisah-bilal-bin-rabah-menerima-siksaan-kafir-quraisy-menjadi-muadzin-hingga-turut-serta-perang-bersama-rasulullah-saw?page=2"
+        }
+      ]
+    },
+    {
+      "episode": 16,
+      "judul_episode": "Hijrah pertama ke negeri Habasyah",
+      "judul": "Eps 16: Hijrah pertama ke negeri Habasyah",
+      "hook": {
+        "judul": "Hijrah Pertama ke Habasyah: Apa yang Menanti Mereka?",
+        "tiga_detik": "Sekelompok sahabat meninggalkan Makkah demi menjaga iman mereka.",
+        "layar": "MEREKA MENINGGALKAN MAKKAH DEMI IMAN",
+        "visual": "Rombongan kecil berjubah gelap berjalan di padang pasir menuju laut saat senja, dilihat dari jauh"
+      },
+      "judul_alternatif": [
+        "Rombongan Pertama yang Berhijrah Demi Iman",
+        "Raja Adil di Seberang Laut Merah",
+        "Utsman dan Ruqayyah Meninggalkan Makkah",
+        "Kenapa Rasulullah Memilih Habasyah?"
+      ],
+      "hook_alternatif": [
+        "Mereka berangkat tanpa tahu apa yang menanti.",
+        "Hanya ada satu negeri yang dikenal adil rajanya.",
+        "Putri Rasulullah ikut dalam rombongan itu.",
+        "Meninggalkan rumah demi menjaga iman."
+      ],
+      "hook_layar": "MEREKA MENINGGALKAN MAKKAH DEMI IMAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Sekelompok sahabat meninggalkan Makkah demi menjaga iman mereka.",
+          "visual": "Rombongan di senja",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "HIJRAH"
+          ],
+          "sfx": "langkah",
+          "musik": "musik pelan",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Tekanan Quraisy; Habasyah dan Najasyi.",
+          "visual": "Makkah, peta Laut Merah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HABASYAH",
+            "NAJASYI"
+          ],
+          "sfx": "-",
+          "musik": "musik menegang halus",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:10",
+          "narasi": "Rombongan Rajab tahun ke-5 dipimpin Utsman bersama Ruqayyah.",
+          "visual": "Rombongan kecil",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "UTSMAN",
+            "RUQAYYAH"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:10-1:35",
+          "narasi": "Perlindungan di Habasyah; Rasulullah tetap di Makkah.",
+          "visual": "Pantai dan kota kuno",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AMAN"
+          ],
+          "sfx": "-",
+          "musik": "musik lega",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:35-2:10",
+          "narasi": "Hikmah dan teaser Hamzah & Umar.",
+          "visual": "Langit senja Makkah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "HIJRAH",
+        "HABASYAH",
+        "NAJASYI",
+        "UTSMAN",
+        "RUQAYYAH",
+        "AMAN",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Pertanyaan 'apa yang menanti mereka di negeri asing' menahan penonton; ada tokoh yang dikenal (Utsman, Ruqayyah) dan hikmah yang mudah dihayati.",
+      "catatan_verifikasi": "Jumlah rombongan berbeda antar sumber (sekitar 12 laki-laki dan 4 perempuan; ada yang menyebut 11 atau 10 laki-laki); naskah memakai 'sekitar enam belas orang'. Waktunya Rajab tahun kelima kenabian menurut riwayat yang masyhur.",
+      "skor_viral": 7,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurut kamu, apa tantangan terbesar meninggalkan tempat yang nyaman demi menjaga iman?",
+      "durasi_detik": 91,
+      "naskah_vo": [
+        "Sekelompok sahabat meninggalkan Makkah demi menjaga iman mereka.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode enam belas.",
+        "Di episode sebelumnya, Bilal tetap teguh dalam ujian yang sangat berat.",
+        "Gangguan kaum Quraisy tidak juga reda, dan kaum muslimin semakin tertekan.",
+        "Maka Rasulullah menunjuk sebuah negeri di seberang Laut Merah: Habasyah.",
+        "Wilayah itu kini kita kenal sebagai Ethiopia.",
+        "Raja di sana, bernama Najasyi, dikenal adil dan tidak menzalimi siapa pun.",
+        "Hijrah, artinya pindah demi menjaga agama.",
+        "Pada bulan Rajab tahun kelima kenabian, rombongan pertama berangkat.",
+        "Jumlahnya sekitar enam belas orang, laki-laki dan perempuan.",
+        "Mereka dipimpin Utsman bin Affan radhiyallahu 'anhu.",
+        "Ikut bersamanya istrinya, Ruqayyah radhiyallahu 'anha, putri Rasulullah.",
+        "Mereka meninggalkan rumah dan kampung halaman demi keselamatan iman.",
+        "Mereka sendiri tidak tahu apa yang menanti di negeri asing itu.",
+        "Tapi yang terjadi di sana justru di luar dugaan.",
+        "Di Habasyah, mereka mendapat perlindungan dan bisa beribadah dengan tenang, jauh dari gangguan.",
+        "Sementara itu, Rasulullah tetap tinggal di Makkah bersama sahabat lainnya yang masih bertahan.",
+        "Utsman dikenal sebagai orang pertama yang berhijrah bersama keluarganya sejak Nabi Luth 'alaihis salam.",
+        "Hikmahnya: menjaga iman kadang berarti berani meninggalkan tempat yang nyaman.",
+        "Lalu dua tokoh Quraisy yang kuat masuk Islam, dan Makkah pun terguncang.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Masuk Islamnya Hamzah dan Umar bin Khattab."
+      ],
+      "subtitle": [
+        "Sekelompok sahabat meninggalkan Makkah demi menjaga iman mereka.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 16.",
+        "Di episode sebelumnya, Bilal tetap teguh dalam ujian yang sangat berat.",
+        "Gangguan kaum Quraisy tidak juga reda, dan kaum muslimin semakin tertekan.",
+        "Maka Rasulullah menunjuk sebuah negeri di seberang Laut Merah: Habasyah.",
+        "Wilayah itu kini kita kenal sebagai Ethiopia.",
+        "Raja di sana, bernama Najasyi, dikenal adil dan tidak menzalimi siapa pun.",
+        "Hijrah, artinya pindah demi menjaga agama.",
+        "Pada bulan Rajab tahun ke-5 kenabian, rombongan pertama berangkat.",
+        "Jumlahnya sekitar 16 orang, laki-laki dan perempuan.",
+        "Mereka dipimpin Utsman bin Affan radhiyallahu 'anhu.",
+        "Ikut bersamanya istrinya, Ruqayyah radhiyallahu 'anha, putri Rasulullah.",
+        "Mereka meninggalkan rumah dan kampung halaman demi keselamatan iman.",
+        "Mereka sendiri tidak tahu apa yang menanti di negeri asing itu.",
+        "Tapi yang terjadi di sana justru di luar dugaan.",
+        "Di Habasyah, mereka mendapat perlindungan dan bisa beribadah dengan tenang, jauh dari gangguan.",
+        "Sementara itu, Rasulullah tetap tinggal di Makkah bersama sahabat lainnya yang masih bertahan.",
+        "Utsman dikenal sebagai orang pertama yang berhijrah bersama keluarganya sejak Nabi Luth 'alaihis salam.",
+        "Hikmahnya: menjaga iman kadang berarti berani meninggalkan tempat yang nyaman.",
+        "Lalu dua tokoh Quraisy yang kuat masuk Islam, dan Makkah pun terguncang.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Masuk Islamnya Hamzah dan Umar bin Khattab."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MEREKA MENINGGALKAN MAKKAH DEMI IMAN",
+          "visual": "senja"
+        },
+        {
+          "t": "0:25",
+          "teks": "Tujuan: Habasyah",
+          "visual": "peta"
+        },
+        {
+          "t": "0:50",
+          "teks": "Dipimpin Utsman bin Affan",
+          "visual": "rombongan"
+        },
+        {
+          "t": "1:20",
+          "teks": "Aman beribadah di Habasyah",
+          "visual": "pantai"
+        },
+        {
+          "t": "1:45",
+          "teks": "Hikmah: berani meninggalkan yang nyaman",
+          "visual": "senja"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A small group of people in dark robes walking across the desert at dusk toward the horizon, seen from far behind, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Ancient Makkah in the evening with a heavy, tense atmosphere, stone houses and rocky hills"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A stylized old map of the Red Sea coast between Arabia and Africa, parchment style, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "An ancient African kingdom palace by the sea at golden hour, calm and just atmosphere, no people close up"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A caravan of travelers in dark robes with camels leaving Makkah at dawn, seen from far behind"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "Two travelers in dark robes walking side by side on the sand, seen from behind, tender mood"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "A sailing boat on the calm Red Sea at sunset, warm light on the water"
+        },
+        {
+          "kalimat": 16,
+          "prompt": "A tiny figure in a white robe standing alone at the edge of Makkah looking toward the horizon, seen from far behind",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "prompt": "Dramatic golden clouds above the mountains of Makkah at sunset, a sense of anticipation"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Hijrah Pertama ke Habasyah: Apa yang Menanti Mereka? | Kisah Nabi ﷺ Eps 16 #Shorts",
+        "deskripsi": "Pada bulan Rajab tahun kelima kenabian, sekelompok sahabat berhijrah ke Habasyah (Ethiopia) yang dipimpin Utsman bin Affan bersama istrinya, Ruqayyah putri Nabi Muhammad ﷺ. Di sana raja Najasyi dikenal adil. Pelajaran: menjaga iman kadang berarti berani meninggalkan tempat yang nyaman.\n\nEpisode sebelumnya: Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah. Episode berikutnya: Masuk Islamnya Hamzah dan Umar bin Khattab.\n\nSumber: Republika; Muhammadiyah; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "hijrah habasyah",
+          "utsman bin affan",
+          "najasyi"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Hijrah pertama dalam sejarah Islam: sahabat berangkat ke Habasyah demi menjaga iman. Kisah Nabi ﷺ episode 16.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Republika: Hijrah Pertama ke Habasyah",
+          "url": "https://www.republika.co.id/berita/lvd8nj/hijrah-pertama-ke-habasyah"
+        },
+        {
+          "nama": "Muhammadiyah: Hijrah Pertama ke Kerajaan Habasyah",
+          "url": "https://muhammadiyah.or.id/2025/12/hijrah-pertama-ke-kerajaan-habasyah-serial-sirah-nabawi-30/"
+        },
+        {
+          "nama": "Detik Hikmah: Hijrah ke Habasyah yang Pertama",
+          "url": "https://www.detik.com/hikmah/dakwah/d-6765720/hijrah-ke-habasyah-yang-pertama-rasulullah-dan-kaum-muslimin"
+        },
+        {
+          "nama": "Islami.co: Rajab, Bulan Hijrahnya Para Sahabat ke Habasyah",
+          "url": "https://islami.co/rajab-bulan-hijrahnya-para-sahabat-nabi-ke-habasyah-dan-pertama-kali/"
+        }
+      ]
+    }
+  ]
+}
