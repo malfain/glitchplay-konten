@@ -1,0 +1,528 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "kategori": "Hewan Laut",
+      "judul": "6 fakta seru lumba-lumba: nama dari siulan, tidur setengah otak, radar alami",
+      "ringkasan": "Lumba-lumba punya siulan khas seperti nama, tidur dengan separuh otak, bernapas lewat blowhole sebagai mamalia, memakai ekolokasi, bayinya menyusu berbulan-bulan, dan punya puluhan gigi kerucut untuk menangkap (bukan mengunyah) ikan.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + penasaran",
+      "hook": {
+        "judul": "Lumba-lumba punya nama, tapi bukan dari manusia",
+        "tiga_detik": "Ada hewan laut yang punya nama panggilan sendiri!",
+        "layar": "NAMA LEWAT SIULAN!",
+        "visual": "lumba-lumba melompat dari air biru jernih"
+      },
+      "hook_layar": "NAMA LEWAT SIULAN!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "caption": "6 fakta seru lumba-lumba! 🐬",
+      "hashtags": [
+        "#faktaseru",
+        "#lumbalumba",
+        "#belajarsains"
+      ],
+      "sumber": [
+        {
+          "nama": "Born Free",
+          "url": "https://www.bornfree.org.uk/news/18-amazing-dolphin-facts-you-should-know/"
+        },
+        {
+          "nama": "Wildlife Nomads",
+          "url": "https://www.wildlifenomads.com/blog/20-interesting-facts-about-dolphins/"
+        },
+        {
+          "nama": "PubMed Central (NCBI)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474785/"
+        },
+        {
+          "nama": "Sarasota Dolphin Research Program",
+          "url": "https://sarasotadolphin.org/fun-facts/"
+        },
+        {
+          "nama": "Sea Life Park Hawaii",
+          "url": "https://www.sealifeparkhawaii.com/discover-sea-life-park/animal-profiles/dolphins-whales/"
+        },
+        {
+          "nama": "WildlifeDB",
+          "url": "https://www.wildlifedb.com/animals/bottlenose-dolphin"
+        }
+      ],
+      "durasi_detik": 90,
+      "naskah_vo": [
+        "Ada hewan laut yang punya nama panggilan sendiri!",
+        "Dia juga tidur dengan separuh otak yang tetap terjaga.",
+        "Hewan pintar itu adalah lumba-lumba!",
+        "Yuk, kenalan dengan enam fakta serunya!",
+        "Fakta pertama. Lumba-lumba punya nama dari siulan.",
+        "Setiap lumba-lumba punya siulan khas yang jadi nama panggilannya.",
+        "Teman-temannya menirukan siulan itu untuk memanggilnya, mirip kita dipanggil namanya.",
+        "Tapi fakta kedua lebih aneh lagi!",
+        "Fakta kedua. Lumba-lumba tidur dengan separuh otak.",
+        "Otak yang satu beristirahat, yang satunya tetap berjaga.",
+        "Jadi dia tetap ingat naik ke permukaan untuk bernapas.",
+        "Fakta ketiga. Lumba-lumba bernapas lewat lubang di kepalanya.",
+        "Lubang itu namanya blowhole.",
+        "Lumba-lumba bukan ikan, tapi mamalia, jadi harus menghirup udara.",
+        "Fakta keempat. Lumba-lumba punya radar alami bernama ekolokasi.",
+        "Dia mengeluarkan bunyi klik, lalu mendengarkan gema yang kembali.",
+        "Dari gema itu, dia tahu letak ikan dan batu karang.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta kelima. Bayi lumba-lumba minum susu dari ibunya.",
+        "Seperti kamu waktu bayi, dia menyusu berbulan-bulan.",
+        "Fakta keenam. Lumba-lumba punya puluhan gigi kecil berbentuk kerucut.",
+        "Tapi giginya bukan untuk mengunyah.",
+        "Dia menangkap ikan, lalu menelannya bulat-bulat, tanpa dikunyah!",
+        "Hebat, kan?",
+        "Sekarang kuis! Lumba-lumba itu ikan atau mamalia?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada nama panggilan lain!"
+      ],
+      "subtitle": [
+        "Ada hewan laut yang punya nama panggilan sendiri!",
+        "Dia juga tidur dengan separuh otak yang tetap terjaga.",
+        "Hewan pintar itu adalah lumba-lumba!",
+        "Yuk, kenalan dengan enam fakta serunya!",
+        "Fakta pertama. Lumba-lumba punya nama dari siulan.",
+        "Setiap lumba-lumba punya siulan khas yang jadi nama panggilannya.",
+        "Teman-temannya menirukan siulan itu untuk memanggilnya, mirip kita dipanggil namanya.",
+        "Tapi fakta kedua lebih aneh lagi!",
+        "Fakta kedua. Lumba-lumba tidur dengan separuh otak.",
+        "Otak yang satu beristirahat, yang satunya tetap berjaga.",
+        "Jadi dia tetap ingat naik ke permukaan untuk bernapas.",
+        "Fakta ketiga. Lumba-lumba bernapas lewat lubang di kepalanya.",
+        "Lubang itu namanya blowhole.",
+        "Lumba-lumba bukan ikan, tapi mamalia, jadi harus menghirup udara.",
+        "Fakta keempat. Lumba-lumba punya radar alami bernama ekolokasi.",
+        "Dia mengeluarkan bunyi klik, lalu mendengarkan gema yang kembali.",
+        "Dari gema itu, dia tahu letak ikan dan batu karang.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta kelima. Bayi lumba-lumba minum susu dari ibunya.",
+        "Seperti kamu waktu bayi, dia menyusu berbulan-bulan.",
+        "Fakta keenam. Lumba-lumba punya puluhan gigi kecil berbentuk kerucut.",
+        "Tapi giginya bukan untuk mengunyah.",
+        "Dia menangkap ikan, lalu menelannya bulat-bulat, tanpa dikunyah!",
+        "Hebat, kan?",
+        "Sekarang kuis! Lumba-lumba itu ikan atau mamalia?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada nama panggilan lain!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "NAMA LEWAT SIULAN!",
+          "visual": "lumba-lumba melompat"
+        },
+        {
+          "t": "0:07",
+          "teks": "LUMBA-LUMBA!",
+          "visual": "lumba-lumba tersenyum"
+        },
+        {
+          "t": "0:09",
+          "teks": "6 FAKTA SERU",
+          "visual": "angka 6"
+        },
+        {
+          "t": "0:12",
+          "teks": "#1 NAMA DARI SIULAN",
+          "visual": "dua lumba-lumba"
+        },
+        {
+          "t": "0:19",
+          "teks": "TEMAN MENIRU SIULAN",
+          "visual": "lumba-lumba berkelompok"
+        },
+        {
+          "t": "0:26",
+          "teks": "#2 TIDUR SETENGAH OTAK",
+          "visual": "lumba-lumba tenang"
+        },
+        {
+          "t": "0:32",
+          "teks": "NAIK UNTUK BERNAPAS",
+          "visual": "permukaan air"
+        },
+        {
+          "t": "0:36",
+          "teks": "#3 NAPAS LEWAT KEPALA",
+          "visual": "blowhole"
+        },
+        {
+          "t": "0:41",
+          "teks": "BUKAN IKAN, MAMALIA!",
+          "visual": "lumba-lumba"
+        },
+        {
+          "t": "0:45",
+          "teks": "#4 RADAR ALAMI",
+          "visual": "gelombang bunyi"
+        },
+        {
+          "t": "0:52",
+          "teks": "GEMA TAHU LETAK IKAN",
+          "visual": "gema"
+        },
+        {
+          "t": "1:00",
+          "teks": "#5 MINUM SUSU IBU",
+          "visual": "induk dan bayi"
+        },
+        {
+          "t": "1:07",
+          "teks": "#6 PULUHAN GIGI KECIL",
+          "visual": "gigi kerucut"
+        },
+        {
+          "t": "1:13",
+          "teks": "DITELAN BULAT-BULAT",
+          "visual": "lumba-lumba makan"
+        },
+        {
+          "t": "1:16",
+          "teks": "HEBAT, KAN?",
+          "visual": "lumba-lumba senang"
+        },
+        {
+          "t": "1:17",
+          "teks": "KUIS: IKAN ATAU MAMALIA?",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:20",
+          "teks": "JAWAB DALAM HATI",
+          "visual": "anak berpikir"
+        },
+        {
+          "t": "1:24",
+          "teks": "SUBSCRIBE!",
+          "visual": "tombol subscribe"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A playful bottlenose dolphin leaping out of clear blue ocean water, sunlight sparkling, wide shot"
+        },
+        {
+          "kalimat": 4,
+          "3d": "laut",
+          "prompt": "Two dolphins swimming together underwater in bright blue sea"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A dolphin gliding calmly just below the water surface, soft light, peaceful ocean"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "Close-up of a dolphin head surfacing with water droplets at the blowhole, bright daylight"
+        },
+        {
+          "kalimat": 15,
+          "3d": "laut",
+          "prompt": "A dolphin underwater near coral reef and fish, sunbeams through clear blue water"
+        },
+        {
+          "kalimat": 18,
+          "3d": "laut",
+          "prompt": "A mother dolphin swimming closely with her baby calf in turquoise water"
+        },
+        {
+          "kalimat": 20,
+          "3d": "laut",
+          "prompt": "Close-up of a dolphin smiling at the surface, tropical sea in the background"
+        },
+        {
+          "kalimat": 23,
+          "prompt": "A happy group of dolphins jumping together at sunset over calm ocean"
+        }
+      ],
+      "youtube": {
+        "judul": "Lumba-lumba punya nama, tapi bukan dari manusia 🐬 #Shorts",
+        "deskripsi": "Tahukah kamu? Lumba-lumba punya siulan khas yang jadi nama panggilannya dan tidur dengan separuh otak! Yuk kenalan dengan 6 fakta serunya.\n\n🐬 Fakta di video:\n1. Punya nama dari siulan\n2. Tidur dengan separuh otak\n3. Bernapas lewat blowhole (mamalia)\n4. Radar alami: ekolokasi\n5. Bayi menyusu pada ibunya\n6. Puluhan gigi untuk menangkap, bukan mengunyah\n\nSubscribe GlitchPlayClips untuk fakta seru setiap hari!\n\nSumber: Born Free, Wildlife Nomads, NCBI, Sarasota Dolphin Research Program, Sea Life Park Hawaii, WildlifeDB",
+        "tags": [
+          "fakta seru",
+          "fakta unik anak",
+          "lumba-lumba",
+          "dolphin",
+          "hewan laut",
+          "belajar sains",
+          "sains anak",
+          "tahukah kamu",
+          "edukasi anak",
+          "shorts"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Bumi & Cuaca",
+      "judul": "5 fakta seru petir: lebih panas dari Matahari, guntur, hitung 5 detik",
+      "ringkasan": "Udara di sekitar petir sekitar 27.000°C (5 kali permukaan Matahari) hanya sepersekian detik; guntur berasal dari udara yang mengembang cepat; 5 detik antara kilat dan guntur kira-kira 1 mil; Empire State Building disambar sekitar 25 kali setahun; ada lebih dari 40 kilatan petir tiap detik di dunia.",
+      "status_fakta": "resmi",
+      "hook_formula": "Statistik + kontras",
+      "hook": {
+        "judul": "Kenapa petir bisa lebih panas dari Matahari?",
+        "tiga_detik": "Kilat bisa lima kali lebih panas dari permukaan Matahari!",
+        "layar": "5X LEBIH PANAS DARI MATAHARI",
+        "visual": "kilat terang menyambar dari awan gelap"
+      },
+      "hook_layar": "5X LEBIH PANAS DARI MATAHARI",
+      "skor_viral": 8,
+      "jam_posting": "19:00",
+      "caption": "5 fakta seru petir! ⚡",
+      "hashtags": [
+        "#faktaseru",
+        "#petir",
+        "#belajarsains"
+      ],
+      "sumber": [
+        {
+          "nama": "Britannica",
+          "url": "https://www.britannica.com/science/How-Hot-Can-Lightning-Get"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/environment/article/lightning"
+        },
+        {
+          "nama": "NOAA NSSL",
+          "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+        },
+        {
+          "nama": "The Physics Factbook",
+          "url": "https://hypertextbook.com/facts/1999/DavidFriedman.shtml"
+        },
+        {
+          "nama": "Phys.org",
+          "url": "https://phys.org/news/2018-06-lightning.html"
+        },
+        {
+          "nama": "NYC Emergency Management",
+          "url": "https://nyc.gov/site/em/ready/thunderstorms.page?unit=m"
+        },
+        {
+          "nama": "WeatherBug",
+          "url": "https://www.weatherbug.com/news/Lightning-Facts,-Figures-and-Statistics"
+        }
+      ],
+      "durasi_detik": 89,
+      "naskah_vo": [
+        "Kilat bisa lima kali lebih panas dari permukaan Matahari!",
+        "Tapi kilat itu cuma sekejap, lalu hilang.",
+        "Itulah petir yang menyambar dari awan!",
+        "Yuk, kenalan dengan lima fakta serunya!",
+        "Fakta pertama. Udara dekat petir sekitar dua puluh tujuh ribu derajat Celsius.",
+        "Itu sekitar lima kali lebih panas dari permukaan Matahari!",
+        "Untungnya, panas itu cuma bertahan sepersekian detik.",
+        "Tapi fakta kedua bikin telinga kaget!",
+        "Fakta kedua. Guntur adalah suara dari petir.",
+        "Udara yang tiba-tiba panas langsung mengembang dengan cepat.",
+        "Ledakan udara itulah yang kita dengar sebagai guntur!",
+        "Fakta ketiga bisa kamu coba sendiri.",
+        "Fakta ketiga. Hitung detik antara kilat dan guntur.",
+        "Setiap lima detik, artinya badai berjarak sekitar satu mil.",
+        "Satu mil itu sekitar satu koma enam kilometer.",
+        "Fakta keempat. Petir bisa menyambar tempat yang sama berkali-kali.",
+        "Gedung Empire State di Amerika disambar sekitar dua puluh lima kali setahun!",
+        "Gedung yang tinggi memang sering jadi sasaran petir.",
+        "Fakta kelima. Dunia punya lebih dari empat puluh kilatan petir tiap detik!",
+        "Jadi, di suatu tempat di Bumi, badai selalu sedang terjadi.",
+        "Kalau ada petir, masuklah ke dalam rumah ya!",
+        "Hebat, kan?",
+        "Sekarang kuis! Kilat atau guntur, mana yang sampai lebih dulu?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, sebelum kilat berikutnya menyambar!"
+      ],
+      "subtitle": [
+        "Kilat bisa 5 kali lebih panas dari permukaan Matahari!",
+        "Tapi kilat itu cuma sekejap, lalu hilang.",
+        "Itulah petir yang menyambar dari awan!",
+        "Yuk, kenalan dengan 5 fakta serunya!",
+        "Fakta pertama. Udara dekat petir sekitar 27.000 derajat Celsius.",
+        "Itu sekitar 5 kali lebih panas dari permukaan Matahari!",
+        "Untungnya, panas itu cuma bertahan sepersekian detik.",
+        "Tapi fakta kedua bikin telinga kaget!",
+        "Fakta kedua. Guntur adalah suara dari petir.",
+        "Udara yang tiba-tiba panas langsung mengembang dengan cepat.",
+        "Ledakan udara itulah yang kita dengar sebagai guntur!",
+        "Fakta ketiga bisa kamu coba sendiri.",
+        "Fakta ketiga. Hitung detik antara kilat dan guntur.",
+        "Setiap 5 detik, artinya badai berjarak sekitar 1 mil.",
+        "1 mil itu sekitar 1,6 kilometer.",
+        "Fakta keempat. Petir bisa menyambar tempat yang sama berkali-kali.",
+        "Gedung Empire State di Amerika disambar sekitar 25 kali setahun!",
+        "Gedung yang tinggi memang sering jadi sasaran petir.",
+        "Fakta kelima. Dunia punya lebih dari 40 kilatan petir tiap detik!",
+        "Jadi, di suatu tempat di Bumi, badai selalu sedang terjadi.",
+        "Kalau ada petir, masuklah ke dalam rumah ya!",
+        "Hebat, kan?",
+        "Sekarang kuis! Kilat atau guntur, mana yang sampai lebih dulu?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, sebelum kilat berikutnya menyambar!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "5X LEBIH PANAS DARI MATAHARI",
+          "visual": "kilat di langit"
+        },
+        {
+          "t": "0:07",
+          "teks": "PETIR!",
+          "visual": "petir menyambar"
+        },
+        {
+          "t": "0:09",
+          "teks": "5 FAKTA SERU",
+          "visual": "angka 5"
+        },
+        {
+          "t": "0:12",
+          "teks": "#1 SUHU SEKITAR 27.000°C",
+          "visual": "kilat terang"
+        },
+        {
+          "t": "0:17",
+          "teks": "5X PERMUKAAN MATAHARI",
+          "visual": "Matahari"
+        },
+        {
+          "t": "0:21",
+          "teks": "CUMA SEPERSEKIAN DETIK",
+          "visual": "kilat singkat"
+        },
+        {
+          "t": "0:27",
+          "teks": "#2 GUNTUR = SUARA PETIR",
+          "visual": "awan badai"
+        },
+        {
+          "t": "0:30",
+          "teks": "UDARA MENGEMBANG CEPAT",
+          "visual": "gelombang udara"
+        },
+        {
+          "t": "0:33",
+          "teks": "LEDAKAN UDARA = GUNTUR",
+          "visual": "guntur"
+        },
+        {
+          "t": "0:39",
+          "teks": "#3 HITUNG DETIK",
+          "visual": "jam & kilat"
+        },
+        {
+          "t": "0:42",
+          "teks": "5 DETIK = 1 MIL",
+          "visual": "badai jauh"
+        },
+        {
+          "t": "0:46",
+          "teks": "1 MIL = 1,6 KM",
+          "visual": "peta jarak"
+        },
+        {
+          "t": "0:50",
+          "teks": "#4 BISA SAMBAR BERKALI-KALI",
+          "visual": "gedung tinggi"
+        },
+        {
+          "t": "0:54",
+          "teks": "25 KALI SETAHUN",
+          "visual": "gedung disambar"
+        },
+        {
+          "t": "1:02",
+          "teks": "#5 40 KILATAN/DETIK",
+          "visual": "bola bumi"
+        },
+        {
+          "t": "1:07",
+          "teks": "BADAI SELALU ADA",
+          "visual": "bumi dari luar angkasa"
+        },
+        {
+          "t": "1:12",
+          "teks": "MASUK KE DALAM RUMAH",
+          "visual": "rumah aman"
+        },
+        {
+          "t": "1:15",
+          "teks": "HEBAT, KAN?",
+          "visual": "anak kagum"
+        },
+        {
+          "t": "1:16",
+          "teks": "KUIS: KILAT ATAU GUNTUR?",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:20",
+          "teks": "JAWAB DALAM HATI",
+          "visual": "anak berpikir"
+        },
+        {
+          "t": "1:24",
+          "teks": "SUBSCRIBE!",
+          "visual": "tombol subscribe"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A bright lightning bolt striking from dark storm clouds over a quiet field at dusk, dramatic sky"
+        },
+        {
+          "kalimat": 2,
+          "3d": "alam",
+          "prompt": "Storm clouds gathering over green hills and trees, nature landscape"
+        },
+        {
+          "kalimat": 5,
+          "3d": "tatasurya",
+          "prompt": "The glowing Sun with planets orbiting around it in space"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Dark thundercloud over a quiet countryside with a distant flash of light, wide shot"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "A child looking out a window at a rainy sky with a bright distant lightning flash, cozy room"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "A tall skyscraper with a glowing bolt of lightning above it in a stormy night sky, city skyline"
+        },
+        {
+          "kalimat": 18,
+          "3d": "bumi",
+          "prompt": "Planet Earth seen from space with thin glowing white storm clouds"
+        },
+        {
+          "kalimat": 20,
+          "3d": "alam",
+          "prompt": "A cozy house with warm lit windows on a green hill under a stormy sky"
+        }
+      ],
+      "youtube": {
+        "judul": "Kenapa petir bisa lebih panas dari Matahari? ⚡ #Shorts",
+        "deskripsi": "Tahukah kamu? Udara di sekitar petir bisa 5 kali lebih panas dari permukaan Matahari! Yuk kenalan dengan 5 fakta seru petir dan guntur.\n\n⚡ Fakta di video:\n1. Panasnya sekitar 27.000°C, cuma sepersekian detik\n2. Guntur = udara yang mengembang cepat\n3. 5 detik antara kilat dan guntur = sekitar 1 mil\n4. Empire State Building disambar sekitar 25 kali setahun\n5. Lebih dari 40 kilatan petir tiap detik di dunia\n\nSubscribe GlitchPlayClips untuk fakta seru setiap hari!\n\nSumber: Britannica, National Geographic, NOAA NSSL, The Physics Factbook, Phys.org, NYC Emergency Management, WeatherBug",
+        "tags": [
+          "fakta seru",
+          "fakta unik anak",
+          "petir",
+          "guntur",
+          "cuaca",
+          "belajar sains",
+          "sains anak",
+          "tahukah kamu",
+          "edukasi anak",
+          "shorts"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}
