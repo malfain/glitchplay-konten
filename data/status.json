@@ -36,9 +36,9 @@
       "t": "2026-11-29T06:11:12+07:00"
     },
     "copywriter": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-11-29T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "5 caption selesai",
+      "t": "2026-11-29T06:11:14+07:00"
     },
     "qc": {
       "status": "idle",
@@ -62,6 +62,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T06:11:14+07:00",
+      "agen": "copywriter",
+      "pesan": "5 caption selesai"
+    },
+    {
+      "t": "2026-11-29T06:11:14+07:00",
+      "agen": "copywriter",
+      "pesan": "Tulis caption & hashtag"
+    },
     {
       "t": "2026-11-29T06:11:12+07:00",
       "agen": "narator",
@@ -351,18 +361,8 @@
       "t": "2026-11-28T06:10:36+07:00",
       "agen": "studio",
       "pesan": "Render video 1/5: RRQ Kazu dan Bigetron lolos ke Gra"
-    },
-    {
-      "t": "2026-11-28T06:10:35+07:00",
-      "agen": "studio",
-      "pesan": "Render 5 video untuk 2026-11-28"
-    },
-    {
-      "t": "2026-11-28T06:08:49+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2026-11-29T06:11:12+07:00",
+  "updated_at": "2026-11-29T06:11:14+07:00",
   "kesimpulan_t": "2026-11-29T04:07:33+07:00"
 }
