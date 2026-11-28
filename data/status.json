@@ -56,12 +56,17 @@
       "t": "2026-11-29T05:10:23+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-11-29T04:35:55+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-11-29",
+      "t": "2026-11-29T05:12:38+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T05:12:38+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-11-29"
+    },
     {
       "t": "2026-11-29T05:10:24+07:00",
       "agen": "bos",
@@ -356,13 +361,8 @@
       "t": "2026-11-28T06:06:21+07:00",
       "agen": "radar",
       "pesan": "Cari berita game & esports Indonesia"
-    },
-    {
-      "t": "2026-11-28T06:06:16+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
     }
   ],
-  "updated_at": "2026-11-29T05:10:24+07:00",
+  "updated_at": "2026-11-29T05:12:38+07:00",
   "kesimpulan_t": "2026-11-29T04:07:33+07:00"
 }
