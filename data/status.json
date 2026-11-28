@@ -1,24 +1,25 @@
 {
   "run": {
     "date": "2026-11-29",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2026-11-29T06:05:51+07:00",
-    "finished_at": null
+    "finished_at": "2026-11-29T06:11:16+07:00"
   },
   "tasks": {
-    "antri": 5,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 5
   },
   "kesimpulan_bos": [
-    "[Sirah] Eps 14-16 terbit (2026-11-29)",
-    "Jam: 04:45, 12:30, 18:30; jumlah rombongan Habasyah berbeda antar sumber (dicatat)"
+    "Isi: BioWare ditutup EA, jalur kualifikasi EWC 2027 dijajaki RI, event Pokemon GO x Champions, Lords of the Fallen II mundur, Exoprimal dimatikan.",
+    "Urutan posting: EWC 12:00, Pokemon GO 16:00, BioWare 19:30 (skor tertinggi), lainnya 08:00 dan 21:00.",
+    "Catatan: hasil final FFWS (Fluxo W7M juara, Bigetron ke-6) dan Game Pass Desember dibuang karena topiknya sudah ada di riwayat 14 hari. Exoprimal dan LotF2 diumumkan 24-25 Nov (agak lewat 48 jam), esports segar minim hari ini."
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2026-11-29T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2026-11-29T06:11:16+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -41,9 +42,9 @@
       "t": "2026-11-29T06:11:14+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-11-29T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "5 konten terbit di Hasil",
+      "t": "2026-11-29T06:11:16+07:00"
     },
     "studio": {
       "status": "idle",
@@ -62,6 +63,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T06:11:16+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-11-29T06:11:16+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
+    {
+      "t": "2026-11-29T06:11:16+07:00",
+      "agen": "qc",
+      "pesan": "5 konten terbit di Hasil"
+    },
+    {
+      "t": "2026-11-29T06:11:16+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan & validasi JSON"
+    },
     {
       "t": "2026-11-29T06:11:14+07:00",
       "agen": "copywriter",
@@ -341,28 +362,8 @@
       "t": "2026-11-28T06:24:15+07:00",
       "agen": "studio",
       "pesan": "Render video 4/5: Arkheron Early Access, gratis dima"
-    },
-    {
-      "t": "2026-11-28T06:24:15+07:00",
-      "agen": "studio",
-      "pesan": "Video 3 gagal: remotion render gagal: \u001b[31m\u001b[41m\u001b[37m E"
-    },
-    {
-      "t": "2026-11-28T06:20:13+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/5: Sea of Sorrow, DLC gratis Silksong"
-    },
-    {
-      "t": "2026-11-28T06:15:34+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/5: AK Gold jadi tim Indonesia pertama"
-    },
-    {
-      "t": "2026-11-28T06:10:36+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/5: RRQ Kazu dan Bigetron lolos ke Gra"
     }
   ],
-  "updated_at": "2026-11-29T06:11:14+07:00",
-  "kesimpulan_t": "2026-11-29T04:07:33+07:00"
+  "updated_at": "2026-11-29T06:11:16+07:00",
+  "kesimpulan_t": "2026-11-29T06:11:16+07:00"
 }
