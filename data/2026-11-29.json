@@ -1,0 +1,607 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "EA tutup BioWare dan hentikan pengembangan Mass Effect berikutnya",
+      "ringkasan": "EA mengumumkan penutupan studio BioWare dan menghentikan pengembangan awal Mass Effect berikutnya. Bloomberg melaporkan sekitar 400 orang terdampak PHK.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "EA tutup BioWare, Mass Effect baru ikut dibatalkan",
+        "tiga_detik": "BioWare, studio Mass Effect, resmi ditutup EA!",
+        "layar": "BIOWARE TAMAT",
+        "visual": "Gedung studio gelap dan monitor pengembang mati"
+      },
+      "hook_layar": "BIOWARE TAMAT",
+      "judul_cover": "EA TUTUP *BIOWARE*, MASS EFFECT BARU *IKUT DIBATALKAN!*",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "naskah_vo": [
+        "BioWare, studio Mass Effect, resmi ditutup EA!",
+        "Kabar ini bikin fans RPG langsung lemes.",
+        "EA juga menghentikan pengembangan awal Mass Effect berikutnya.",
+        "Menurut Bloomberg, sekitar empat ratus orang bakal kena PHK.",
+        "BioWare itu studio di balik Mass Effect dan Dragon Age.",
+        "Studionya tutup, proyek barunya ikut berhenti.",
+        "Kapal Normandy kayaknya harus parkir dulu, nih.",
+        "Game BioWare favorit kamu apa? Tulis di komentar!"
+      ],
+      "subtitle": [
+        "BioWare, studio Mass Effect, resmi ditutup EA!",
+        "Kabar ini bikin fans RPG langsung lemes.",
+        "EA juga menghentikan pengembangan awal Mass Effect berikutnya.",
+        "Menurut Bloomberg, sekitar 400 orang bakal kena PHK.",
+        "BioWare itu studio di balik Mass Effect dan Dragon Age.",
+        "Studionya tutup, proyek barunya ikut berhenti.",
+        "Kapal Normandy kayaknya harus parkir dulu, nih.",
+        "Game BioWare favorit kamu apa? Tulis di komentar!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BIOWARE TAMAT",
+          "visual": "studio gelap"
+        },
+        {
+          "t": "0:03",
+          "teks": "EA RESMI TUTUP STUDIO",
+          "visual": "gedung kantor"
+        },
+        {
+          "t": "0:07",
+          "teks": "MASS EFFECT BARU DIHENTIKAN",
+          "visual": "layar mati"
+        },
+        {
+          "t": "0:11",
+          "teks": "±400 ORANG KENA PHK",
+          "visual": "kursi kosong"
+        },
+        {
+          "t": "0:16",
+          "teks": "MASS EFFECT • DRAGON AGE",
+          "visual": "gamer nostalgia"
+        },
+        {
+          "t": "0:22",
+          "teks": "GAME BIOWARE FAVORITMU?",
+          "visual": "ajakan komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mass Effect Legendary Edition",
+          "prompt": "A dark empty game studio office at night with idle monitors glowing faintly, cinematic"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A developer desk with a switched-off monitor and a lonely coffee mug, moody blue light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Rows of empty office chairs in a dim open-plan studio, wide shot"
+        },
+        {
+          "kalimat": 4,
+          "game": "Dragon Age: Origins",
+          "prompt": "A nostalgic gamer silhouette in front of a glowing sci-fi fantasy wallpaper on a big screen"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A futuristic spaceship silhouette drifting among stars, photo-realistic"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A gamer sitting on a couch seen from behind with a controller, warm room light"
+        }
+      ],
+      "caption": "EA tutup BioWare, Mass Effect baru ikut dibatalkan 😢 EA resmi menutup studio BioWare dan menghentikan pengembangan awal Mass Effect berikutnya. Menurut Bloomberg, sekitar 400 orang kena PHK. BioWare dikenal lewat Mass Effect dan Dragon Age, jadi wajar kalau fans RPG lemes. Game BioWare mana yang paling lo kenang? Tulis di komentar!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#bioware",
+        "#masseffect",
+        "#ea"
+      ],
+      "sumber": [
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29188/ea-officially-announces-closure-of-bioware-mass-effect-development-ends"
+        },
+        {
+          "nama": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/rpg/ea-cancels-new-mass-effect-closes-bioware-after-being-bought-by-saudi-arabia/"
+        }
+      ],
+      "durasi_detik": 22
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "RI jajaki jadi tuan rumah jalur kualifikasi EWC 2027",
+      "ringkasan": "Kemenekraf dan IESPA menjajaki peluang Indonesia jadi tuan rumah Road to Esports World Cup 2027. Mereka bertemu EWCF di Riyadh pada 10 November 2026, belum ada keputusan resmi.",
+      "status_fakta": "resmi",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "RI jajaki jadi tuan rumah jalur kualifikasi EWC 2027",
+        "tiga_detik": "Indonesia lagi ngincar panggung Esports World Cup!",
+        "layar": "TUAN RUMAH EWC?",
+        "visual": "Panggung esports megah dengan bendera Merah Putih dari jauh"
+      },
+      "hook_layar": "TUAN RUMAH EWC?",
+      "judul_cover": "INDONESIA BIDIK JADI *TUAN RUMAH ROAD TO EWC 2027*",
+      "skor_viral": 7,
+      "jam_posting": "12:00",
+      "naskah_vo": [
+        "Indonesia lagi ngincar panggung Esports World Cup!",
+        "Kemenekraf dan IESPA menjajaki jadi tuan rumah Road to EWC.",
+        "Ini jalur menuju Esports World Cup tahun depan.",
+        "Mereka sudah ketemu penyelenggara EWC di Riyadh tanggal sepuluh November.",
+        "IESPA juga memaparkan kesiapan awal Indonesia di sana.",
+        "Menteri Ekonomi Kreatif bilang pemerintah mendukung inisiatif ini.",
+        "Tapi ingat, ini masih penjajakan. Belum ada keputusan resmi.",
+        "Kalau jadi, Indonesia bisa heboh kayak lebaran gamer!",
+        "Tag temen esports lo, doain Indonesia jadi tuan rumah EWC!"
+      ],
+      "subtitle": [
+        "Indonesia lagi ngincar panggung Esports World Cup!",
+        "Kemenekraf dan IESPA menjajaki jadi tuan rumah Road to EWC.",
+        "Ini jalur menuju Esports World Cup tahun depan.",
+        "Mereka sudah ketemu penyelenggara EWC di Riyadh tanggal 10 November.",
+        "IESPA juga memaparkan kesiapan awal Indonesia di sana.",
+        "Menteri Ekonomi Kreatif bilang pemerintah mendukung inisiatif ini.",
+        "Tapi ingat, ini masih penjajakan. Belum ada keputusan resmi.",
+        "Kalau jadi, Indonesia bisa heboh kayak lebaran gamer!",
+        "Tag temen esports lo, doain Indonesia jadi tuan rumah EWC!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TUAN RUMAH EWC?",
+          "visual": "panggung esports"
+        },
+        {
+          "t": "0:03",
+          "teks": "KEMENEKRAF + IESPA",
+          "visual": "rapat formal"
+        },
+        {
+          "t": "0:08",
+          "teks": "ROAD TO EWC 2027",
+          "visual": "jalur kualifikasi"
+        },
+        {
+          "t": "0:12",
+          "teks": "PERTEMUAN DI RIYADH, 10 NOV",
+          "visual": "gedung kota"
+        },
+        {
+          "t": "0:19",
+          "teks": "MASIH PENJAJAKAN",
+          "visual": "belum resmi"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG TEMEN ESPORTS LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A grand esports stage with giant LED screens and cheering fans, a red and white flag far in the background"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "Government officials and esports organizers in a meeting room around a table, seen from behind"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A modern Riyadh city skyline at dusk, wide cinematic shot"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A formal podium with microphones in a conference hall, no faces visible"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Jakarta city skyline at night with glowing lights and a stadium in the distance"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends watching an esports match on a phone together in a cafe, silhouettes"
+        }
+      ],
+      "caption": "RI jajaki jadi tuan rumah jalur kualifikasi EWC 2027 🔥 Kemenekraf dan IESPA lagi menjajaki peluang ini, dan sudah bertemu penyelenggara EWC di Riyadh pada 10 November. Pemerintah menyatakan mendukung, tapi statusnya masih penjajakan, belum ada keputusan resmi. Kalau jadi, lo paling pengen nonton game apa di Esports World Cup? Tag temen esports lo!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#esports",
+        "#ewc",
+        "#esportsindonesia",
+        "#iespa"
+      ],
+      "sumber": [
+        {
+          "nama": "IDN Times",
+          "url": "https://www.idntimes.com/sport/arena/indonesia-jajaki-peluang-jadi-tuan-rumah-road-to-esports-world-cup-2027-00-jkxzp-gmxbqf"
+        },
+        {
+          "nama": "Investortrust",
+          "url": "https://investortrust.id/business/123627/esports-jadi-mesin-ekonomi-baru-indonesia-jajaki-gelar-road-to-esports-world-cup-2027"
+        },
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/indonesia-tuan-rumah-road-to-esports-world-cup-2027/"
+        }
+      ],
+      "durasi_detik": 28
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Pokemon GO bagi hadiah ke Pokemon Champions, event 8 sampai 14 Desember",
+      "ringkasan": "Pokémon GO menggelar Pokémon Champions Celebration Event pada 8 sampai 14 Desember 2026. Pokémon yang ditangkap bisa dikirim ke Pokémon HOME lalu ke Pokémon Champions untuk hadiah di kotak surat.",
+      "status_fakta": "resmi",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "Pokémon GO bagi hadiah ke Champions mulai 8 Desember",
+        "tiga_detik": "Pokemon GO bakal kasih hadiah ke Pokemon Champions!",
+        "layar": "HADIAH LINTAS GAME",
+        "visual": "Orang jalan malam hari sambil main game di HP"
+      },
+      "hook_layar": "HADIAH LINTAS GAME",
+      "judul_cover": "*POKEMON GO* BAGI HADIAH KE POKEMON CHAMPIONS, *EVENT 8 DESEMBER*",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "naskah_vo": [
+        "Pokemon GO bakal kasih hadiah ke Pokemon Champions!",
+        "Ada event Pokemon Champions Celebration di Pokemon GO.",
+        "Jalan dari tanggal delapan sampai empat belas Desember.",
+        "Tangkap Pokemon di Pokemon GO, lalu kirim ke Pokemon HOME.",
+        "Dari HOME, kirim lagi ke Pokemon Champions.",
+        "Kamu bakal dapat hadiah di kotak surat Champions.",
+        "Ada juga raid bintang lima dengan latar khusus.",
+        "Siapin power bank, siap jalan kaki berburu!",
+        "Tag temen Pokemon GO lo, rebut hadiahnya bareng!"
+      ],
+      "subtitle": [
+        "Pokémon GO bakal kasih hadiah ke Pokémon Champions!",
+        "Ada event Pokémon Champions Celebration di Pokémon GO.",
+        "Jalan dari tanggal 8 sampai 14 Desember.",
+        "Tangkap Pokémon di Pokémon GO, lalu kirim ke Pokémon HOME.",
+        "Dari HOME, kirim lagi ke Pokémon Champions.",
+        "Kamu bakal dapat hadiah di kotak surat Champions.",
+        "Ada juga raid bintang 5 dengan latar khusus.",
+        "Siapin power bank, siap jalan kaki berburu!",
+        "Tag temen Pokémon GO lo, rebut hadiahnya bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "HADIAH LINTAS GAME",
+          "visual": "gamer jalan malam"
+        },
+        {
+          "t": "0:03",
+          "teks": "8–14 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:08",
+          "teks": "GO → HOME → CHAMPIONS",
+          "visual": "alur kirim"
+        },
+        {
+          "t": "0:14",
+          "teks": "HADIAH DI KOTAK SURAT",
+          "visual": "amplop hadiah"
+        },
+        {
+          "t": "0:19",
+          "teks": "RAID BINTANG 5 KHUSUS",
+          "visual": "suasana raid"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG TEMEN PEMBURU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Pokémon GO",
+          "prompt": "A young person walking in a city park at dusk looking at a phone, seen from behind, warm lights"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A wall calendar with a week circled in red, close-up in warm light"
+        },
+        {
+          "kalimat": 3,
+          "game": "Pokémon GO",
+          "prompt": "Friends gathered at a park bench holding smartphones, silhouettes at sunset"
+        },
+        {
+          "kalimat": 4,
+          "game": "Pokémon Champions",
+          "prompt": "A glowing smartphone screen transferring data between two devices on a desk"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A small gift box with a ribbon glowing on a desk next to a phone"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A group of friends walking together in Jakarta at night with power banks and phones"
+        }
+      ],
+      "caption": "Pokémon GO bagi hadiah ke Champions mulai 8 Desember 🔥 Event Pokémon Champions Celebration jalan dari 8 sampai 14 Desember 2026. Tangkap Pokémon di Pokémon GO, kirim ke Pokémon HOME, lalu ke Pokémon Champions untuk dapat hadiah di kotak surat. Ada juga raid bintang 5 dengan latar khusus. Lo bakal berburu apa duluan? Tag temen Pokémon GO lo!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#pokemongo",
+        "#pokemonchampions"
+      ],
+      "sumber": [
+        {
+          "nama": "Serebii",
+          "url": "https://www.serebii.net/pokemongo/events/pokemonchampionscelebrationevent.shtml"
+        },
+        {
+          "nama": "Leek Duck",
+          "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/"
+        },
+        {
+          "nama": "Gamers Heroes",
+          "url": "https://www.gamersheroes.com/gaming-news/pokemon-go-pokemon-champions-celebration-event-beginning-december-8/"
+        }
+      ],
+      "durasi_detik": 25
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Capcom matikan Exoprimal, server tutup 29 September 2027",
+      "ringkasan": "Capcom akan menutup server Exoprimal pada 29 September 2027 dan menarik game beserta DLC dari toko pada 30 Maret 2027. Game tidak punya mode offline dan Capcom tidak menyebut alasan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Exoprimal resmi dimatikan, server tutup 29 September 2027",
+        "tiga_detik": "Exoprimal resmi pensiun, servernya bakal dimatikan!",
+        "layar": "TANPA MODE OFFLINE!",
+        "visual": "Siluet dinosaurus raksasa di kota futuristik"
+      },
+      "hook_layar": "TANPA MODE OFFLINE!",
+      "judul_cover": "*EXOPRIMAL DIMATIKAN*, SERVER TUTUP SEPTEMBER 2027 TANPA OFFLINE",
+      "skor_viral": 6,
+      "jam_posting": "21:00",
+      "naskah_vo": [
+        "Exoprimal resmi pensiun, servernya bakal dimatikan!",
+        "Capcom umumkan server mati tahun depan.",
+        "Tepatnya tanggal dua puluh sembilan September dua ribu dua puluh tujuh.",
+        "Tanggal tiga puluh Maret, game dan tambahannya ditarik dari toko.",
+        "Exoprimal tidak punya mode offline, jadi server mati berarti selesai.",
+        "Capcom tidak menyebut alasan dan tidak membahas refund.",
+        "Premium pass musim satu sampai empat sudah dicabut dari toko.",
+        "Buat yang punya, puas-puasin main sebelum hari itu!",
+        "Tag temen squad Exoprimal lo, ajak main sebelum dimatikan!"
+      ],
+      "subtitle": [
+        "Exoprimal resmi pensiun, servernya bakal dimatikan!",
+        "Capcom umumkan server mati tahun depan.",
+        "Tepatnya tanggal 29 September 2027.",
+        "Tanggal 30 Maret, game dan DLC-nya ditarik dari toko.",
+        "Exoprimal tidak punya mode offline, jadi server mati berarti selesai.",
+        "Capcom tidak menyebut alasan dan tidak membahas refund.",
+        "Premium pass musim 1 sampai 4 sudah dicabut dari toko.",
+        "Buat yang punya, puas-puasin main sebelum hari itu!",
+        "Tag temen squad Exoprimal lo, ajak main sebelum dimatikan!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TANPA MODE OFFLINE!",
+          "visual": "siluet dinosaurus"
+        },
+        {
+          "t": "0:03",
+          "teks": "EXOPRIMAL DIMATIKAN",
+          "visual": "layar mati"
+        },
+        {
+          "t": "0:08",
+          "teks": "SERVER TUTUP 29 SEP 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:13",
+          "teks": "30 MARET: DITARIK DARI TOKO",
+          "visual": "etalase kosong"
+        },
+        {
+          "t": "0:19",
+          "teks": "TANPA ALASAN & REFUND",
+          "visual": "pernyataan Capcom"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG SQUAD LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Exoprimal",
+          "prompt": "Giant dinosaur silhouettes towering over a futuristic city at dusk, cinematic wide shot"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A game server room with rows of blinking lights slowly turning dark"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A wall calendar with a page flipping in dim light, close-up"
+        },
+        {
+          "kalimat": 3,
+          "game": "Exoprimal",
+          "prompt": "An empty digital store shelf in a dim room, moody lighting"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A gamer staring at a frozen disconnected screen, seen from behind"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Squad of friends playing online games together at night, silhouettes with glowing screens"
+        }
+      ],
+      "caption": "Exoprimal resmi dimatikan, server tutup 29 September 2027 ⏳ Capcom akan menarik game dan DLC dari toko pada 30 Maret 2027. Exoprimal tidak punya mode offline, jadi setelah server mati game tidak bisa dimainkan. Capcom tidak menyebut alasan dan tidak membahas refund. Buat yang punya, mending puas-puasin main dari sekarang. Tag temen squad Exoprimal lo!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#exoprimal",
+        "#capcom"
+      ],
+      "sumber": [
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29124/capcom-to-shut-down-exoprimal-in-september-2027"
+        },
+        {
+          "nama": "gHacks",
+          "url": "https://www.ghacks.net/2026/11/25/capcom-will-shut-down-exoprimal-in-september-2027-and-pull-it-from-sale-in-march/"
+        },
+        {
+          "nama": "FullCleared",
+          "url": "https://fullcleared.com/news/exoprimal-shuts-down-on-september-29-2027/"
+        }
+      ],
+      "durasi_detik": 28
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Lords of the Fallen II mundur lagi ke April 2027",
+      "ringkasan": "CI Games menunda Lords of the Fallen II ke April 2027, penundaan kedua tahun ini. Tanggal rilis pasti diumumkan pada Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Lords of the Fallen II mundur lagi ke April 2027",
+        "tiga_detik": "Lords of the Fallen dua mundur lagi, fans lemes!",
+        "layar": "MUNDUR LAGI KE 2027",
+        "visual": "Ksatria berzirah gelap berdiri di kabut"
+      },
+      "hook_layar": "MUNDUR LAGI KE 2027",
+      "judul_cover": "*LORDS OF THE FALLEN II* MUNDUR LAGI, FANS SOULSLIKE *AUTO LEMES!*",
+      "skor_viral": 6,
+      "jam_posting": "08:00",
+      "naskah_vo": [
+        "Lords of the Fallen dua mundur lagi, fans lemes!",
+        "CI Games pastikan rilisnya digeser ke April dua ribu dua puluh tujuh.",
+        "Ini kedua kalinya game soulslike ini ditunda tahun ini.",
+        "Sebelumnya, targetnya kuartal pertama dua ribu dua puluh tujuh.",
+        "Tanggal rilis pastinya diumumkan di bulan Desember.",
+        "Game ini rilis di PC, PS lima, Xbox Series, dan Switch dua.",
+        "Sabar dulu, latihan dodge roll sambil nunggu!",
+        "Tag temen soulslike lo, pantau Lords of the Fallen dua!"
+      ],
+      "subtitle": [
+        "Lords of the Fallen II mundur lagi, fans lemes!",
+        "CI Games pastikan rilisnya digeser ke April 2027.",
+        "Ini kedua kalinya game soulslike ini ditunda tahun ini.",
+        "Sebelumnya, targetnya kuartal pertama 2027.",
+        "Tanggal rilis pastinya diumumkan di bulan Desember.",
+        "Game ini rilis di PC, PS5, Xbox Series, dan Switch 2.",
+        "Sabar dulu, latihan dodge roll sambil nunggu!",
+        "Tag temen soulslike lo, pantau Lords of the Fallen II!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MUNDUR LAGI KE 2027",
+          "visual": "ksatria di kabut"
+        },
+        {
+          "t": "0:03",
+          "teks": "RILIS: APRIL 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:08",
+          "teks": "PENUNDAAN KEDUA TAHUN INI",
+          "visual": "jam pasir"
+        },
+        {
+          "t": "0:12",
+          "teks": "SEBELUMNYA: KUARTAL 1 2027",
+          "visual": "jadwal lama"
+        },
+        {
+          "t": "0:17",
+          "teks": "TANGGAL PASTI: DESEMBER",
+          "visual": "pengumuman"
+        },
+        {
+          "t": "0:22",
+          "teks": "TAG TEMEN SOULSLIKE",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Lords of the Fallen",
+          "prompt": "A lone armored knight silhouette standing in dark fog among ruins, cinematic"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A wall calendar page turning to April in dim moody light, close-up"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "An hourglass with sand slowly falling in a dark room, dramatic light"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A game studio meeting room with a whiteboard schedule, seen from far away"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A gaming setup with a PC, a console and a handheld on a desk, neon lights"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A gamer on a couch seen from behind holding a controller, tense dark room"
+        }
+      ],
+      "caption": "Lords of the Fallen II mundur lagi ke April 2027 😩 CI Games menunda rilisnya, ini penundaan kedua tahun ini. Sebelumnya targetnya kuartal pertama 2027, dan tanggal rilis pastinya baru diumumkan bulan Desember. Game soulslike ini rencananya hadir di PC, PS5, Xbox Series, dan Switch 2. Lo udah siap nunggu? Tag temen soulslike lo!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#lordsofthefallen",
+        "#soulslike"
+      ],
+      "sumber": [
+        {
+          "nama": "The Escapist",
+          "url": "https://www.escapistmagazine.com/lords-of-the-fallen-ii-slips-to-april-2027-months-before-ci-games-bank-loan-falls-due/"
+        },
+        {
+          "nama": "MMORPG.com",
+          "url": "https://www.mmorpg.com/news/lords-of-the-fallen-ii-delayed-again-but-an-exact-launch-date-will-be-revealed-soon-2000139369"
+        },
+        {
+          "nama": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/11/25/lords-of-the-fallen-ii-delayed-april-2027"
+        }
+      ],
+      "durasi_detik": 26
+    }
+  ]
+}
