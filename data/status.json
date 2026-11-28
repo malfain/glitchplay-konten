@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-11-28",
-    "status": "selesai",
-    "started_at": "2026-11-28T06:06:16+07:00",
-    "finished_at": "2026-11-28T06:08:49+07:00"
+    "date": "2026-11-29",
+    "status": "berjalan",
+    "started_at": "2026-11-29T06:05:51+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Sirah] Eps 14-16 terbit (2026-11-29)",
@@ -16,52 +16,62 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai",
-      "t": "2026-11-29T05:10:24+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 tema: lumba-lumba & petir",
-      "t": "2026-11-29T05:09:22+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Fakta lolos 2 sumber, 2 tema",
-      "t": "2026-11-29T05:09:22+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Naskah 2 item siap",
-      "t": "2026-11-29T05:10:23+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Caption & YouTube siap",
-      "t": "2026-11-29T05:10:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten terbit di Hasil",
-      "t": "2026-11-29T05:10:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "1/1 video jadi, siap di Hasil",
-      "t": "2026-11-28T10:50:18+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 topik, hook siap",
-      "t": "2026-11-29T05:10:23+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-11-29T05:23:49+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-11-29T06:05:51+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-11-29T06:05:51+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-11-29T06:05:51+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-11-29T05:23:49+07:00",
       "agen": "asisten",
@@ -351,18 +361,8 @@
       "t": "2026-11-28T06:07:42+07:00",
       "agen": "strategist",
       "pesan": "5 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-11-28T06:07:41+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral & hook"
-    },
-    {
-      "t": "2026-11-28T06:07:39+07:00",
-      "agen": "detektif",
-      "pesan": "5 lolos, 9 dibuang"
     }
   ],
-  "updated_at": "2026-11-29T05:23:49+07:00",
+  "updated_at": "2026-11-29T06:05:51+07:00",
   "kesimpulan_t": "2026-11-29T04:07:33+07:00"
 }
