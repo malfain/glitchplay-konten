@@ -256,7 +256,11 @@
           "nama": "Detik Hikmah: Seruan Rasulullah di Atas Bukit Shafa",
           "url": "https://www.detik.com/hikmah/dakwah/d-6762218/seruan-rasulullah-di-atas-bukit-shafa-ajak-kaum-quraisy-bertauhid"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-01-eps-14-dakwah-terang-terangan-di-bukit-s.mp4",
+      "poster": "video/sirah/2026-11-29/01-eps-14-dakwah-terang-terangan-di-bukit-s.jpg",
+      "video_durasi": 108.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 15,
@@ -511,7 +515,11 @@
           "nama": "Radar Bonang (Jawa Pos): Kisah Bilal bin Rabah",
           "url": "https://radarbonang.jawapos.com/sejarah/2335135796/kisah-bilal-bin-rabah-menerima-siksaan-kafir-quraisy-menjadi-muadzin-hingga-turut-serta-perang-bersama-rasulullah-saw?page=2"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-02-eps-15-gangguan-kaum-quraisy-dan-keteguh.mp4",
+      "poster": "video/sirah/2026-11-29/02-eps-15-gangguan-kaum-quraisy-dan-keteguh.jpg",
+      "video_durasi": 82.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 16,
@@ -769,7 +777,11 @@
           "nama": "Islami.co: Rajab, Bulan Hijrahnya Para Sahabat ke Habasyah",
           "url": "https://islami.co/rajab-bulan-hijrahnya-para-sahabat-nabi-ke-habasyah-dan-pertama-kali/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-03-eps-16-hijrah-pertama-ke-negeri-habasyah.mp4",
+      "poster": "video/sirah/2026-11-29/03-eps-16-hijrah-pertama-ke-negeri-habasyah.jpg",
+      "video_durasi": 88.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
