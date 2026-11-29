@@ -174,8 +174,9 @@ lalu **share/save**. Untuk tiap item yang lolos Detektif:
    video terasa nyambung saat diputar ulang.
 5. `jam_posting`: jam posting terbaik WIB untuk item itu (mis. "12:00" atau
    "19:30"; prime time IG Indonesia 11–13 dan 19–21; berita esports tepat
-   sebelum/sesudah match). Sebar 5 item ke jam berbeda: 08:00, 12:00, 16:00,
-   19:30, 21:00 (item skor tertinggi di 12:00 dan 19:30).
+   sebelum/sesudah match). Sebar 5 reel ke jam berbeda: 08:00, 12:00, 16:00,
+   19:30, 21:00 (reel skor tertinggi di 12:00 dan 19:30), dan 5 postingan gambar
+   di sela-selanya: 07:00, 10:00, 14:00, 18:00, 20:30.
 
 ## Hook 3 lapis (wajib, semua konten)
 
