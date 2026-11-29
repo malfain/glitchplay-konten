@@ -103,6 +103,9 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      berita, URL masuk `sumber`), naskah & judul ditulis sendiri, dan tetap lolos
      `tools/cek_topik.py`. Maksimal 3 dari 5 topik per hari yang berasal dari
      referensi ini, sisanya dari riset sendiri supaya akun tidak terlihat meniru
+     **Jangan pernah menyebut/menandai @indonesiangamer** di konten mana pun: naskah,
+     teks layar, judul, caption, hashtag, `sumber`, maupun komentar_pin. `sumber`
+     hanya berisi URL situs berita aslinya
 3. **Detektif** — di sesi cloud, WebFetch ke situs berita biasanya diblokir,
    jadi andalkan **WebSearch** (`mode: "extended"` untuk detail): setiap
    angka, tanggal, harga, dan nama harus muncul di hasil WebSearch dari
