@@ -1,0 +1,854 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Red Dead Redemption 2 tembus 105 ribu pemain serentak, rekor sepanjang masa",
+      "ringkasan": "Red Dead Redemption 2 mencetak rekor pemain serentak tertinggi di Steam, 105.033 pemain pada 29 November 2026, di tengah demam GTA VI dan diskon Steam.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "Red Dead Redemption 2 pecah rekor Steam, 105 ribu pemain",
+        "tiga_detik": "Red Dead Redemption dua mendadak pecah rekor lagi!",
+        "layar": "REKOR BARU STEAM!",
+        "visual": "Arthur Morgan menunggang kuda di padang luas"
+      },
+      "hook_layar": "REKOR BARU STEAM!",
+      "judul_cover": "*RED DEAD REDEMPTION 2* TEMBUS 105 RIBU PEMAIN, REKOR *PALING TINGGI SEPANJANG MASA!*",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Red Dead Redemption dua mendadak pecah rekor lagi!",
+        "Di Steam, pemain serentaknya tembus seratus lima ribu orang.",
+        "Data SteamDB mencatat seratus lima ribu tiga puluh tiga pemain.",
+        "Ini rekor tertinggi sepanjang masa untuk game tersebut di Steam.",
+        "Lonjakan ini dikaitkan dengan demam GTA enam di konsol.",
+        "Banyak yang nunggu GTA enam di PC, tapi Rockstar belum umumin.",
+        "Diskon besar di Steam juga ikut mendorong angkanya.",
+        "Kamu udah tamat Red Dead Redemption dua? Tulis di komentar!"
+      ],
+      "subtitle": [
+        "Red Dead Redemption 2 mendadak pecah rekor lagi!",
+        "Di Steam, pemain serentaknya tembus 105 ribu orang.",
+        "Data SteamDB mencatat 105.033 pemain.",
+        "Ini rekor tertinggi sepanjang masa untuk game tersebut di Steam.",
+        "Lonjakan ini dikaitkan dengan demam GTA 6 di konsol.",
+        "Banyak yang nunggu GTA 6 di PC, tapi Rockstar belum umumin.",
+        "Diskon besar di Steam juga ikut mendorong angkanya.",
+        "Kamu udah tamat Red Dead Redemption 2? Tulis di komentar!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "REKOR BARU STEAM!",
+          "visual": "padang luas"
+        },
+        {
+          "t": "0:04",
+          "teks": "105.033 PEMAIN SERENTAK",
+          "visual": "angka rekor"
+        },
+        {
+          "t": "0:10",
+          "teks": "REKOR SEPANJANG MASA",
+          "visual": "grafik naik"
+        },
+        {
+          "t": "0:14",
+          "teks": "DEMAM GTA 6",
+          "visual": "konsol"
+        },
+        {
+          "t": "0:19",
+          "teks": "GTA 6 PC: BELUM ADA",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "0:25",
+          "teks": "UDAH TAMAT BELUM?",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Red Dead Redemption 2",
+          "prompt": "A lone cowboy silhouette on horseback at sunset in a vast western prairie, cinematic"
+        },
+        {
+          "kalimat": 1,
+          "game": "Red Dead Redemption 2",
+          "prompt": "A glowing PC monitor showing a rising line chart in a dark room, close-up"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A golden trophy-like number sign glowing in a dark room, dramatic light"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A gamer from behind holding a console controller facing a big TV, warm light"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A powerful gaming PC with RGB lights on a desk, shallow depth of field"
+        },
+        {
+          "kalimat": 7,
+          "game": "Red Dead Redemption 2",
+          "prompt": "A gamer on a couch seen from behind, relaxing with a controller, evening light"
+        }
+      ],
+      "caption": "Red Dead Redemption 2 pecah rekor Steam, 105 ribu pemain 🤠 Pemain serentaknya tembus 105.033 orang pada 29 November 2026, rekor tertinggi sepanjang masa di Steam menurut SteamDB. Lonjakan ini dikaitkan dengan demam GTA VI di konsol dan diskon besar di Steam, sementara Rockstar belum mengumumkan versi PC GTA VI. Kamu udah tamat Red Dead Redemption 2? Tulis di komentar!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#reddeadredemption2",
+        "#rdr2",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "GameRant",
+          "url": "https://gamerant.com/red-dead-redemption-2-steam-concurrent-player-count-record-rdr2/"
+        },
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+        },
+        {
+          "nama": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176156-red-dead-redemption-2-sets-a-new-steam-player-record-with-105033-players.html"
+        },
+        {
+          "nama": "RDR2.org",
+          "url": "https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Alien: Isolation 2 konfirmasi xenomorph tidak bisa dibunuh",
+      "ringkasan": "Developer Creative Assembly mengonfirmasi xenomorph di Alien: Isolation 2 tidak bisa dibunuh, pemain paling banter bisa mengusirnya sebentar. Game berlatar planet koloni LV-921.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Alien: Isolation 2 resmi: xenomorph tak bisa dibunuh",
+        "tiga_detik": "Alien Isolation dua, monsternya mustahil dibunuh!",
+        "layar": "ALIEN TAK BISA DIBUNUH!",
+        "visual": "Lorong gelap dan bayangan makhluk alien"
+      },
+      "hook_layar": "ALIEN TAK BISA DIBUNUH!",
+      "judul_cover": "*ALIEN: ISOLATION 2* KONFIRMASI XENOMORPH *TAK BISA DIBUNUH*, NO ESCAPE!",
+      "skor_viral": 7,
+      "jam_posting": "12:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Alien Isolation dua, monsternya mustahil dibunuh!",
+        "Developer Creative Assembly sendiri yang konfirmasi hal ini.",
+        "Katanya, tidak ada jalan kabur, dan alien tak bisa dibunuh.",
+        "Paling banter, kamu cuma bisa mengusirnya sebentar.",
+        "Ceritanya kali ini di planet koloni bernama LV sembilan dua satu.",
+        "Alien-nya katanya nggak curang, cuma pakai penglihatan dan pendengaran.",
+        "Hujan deras juga bikin indra si alien terganggu.",
+        "Berani main? Tag temen yang jago sembunyi dari alien!"
+      ],
+      "subtitle": [
+        "Alien: Isolation 2, monsternya mustahil dibunuh!",
+        "Developer Creative Assembly sendiri yang konfirmasi hal ini.",
+        "Katanya, tidak ada jalan kabur, dan alien tak bisa dibunuh.",
+        "Paling banter, kamu cuma bisa mengusirnya sebentar.",
+        "Ceritanya kali ini di planet koloni bernama LV-921.",
+        "Alien-nya katanya nggak curang, cuma pakai penglihatan dan pendengaran.",
+        "Hujan deras juga bikin indra si alien terganggu.",
+        "Berani main? Tag temen yang jago sembunyi dari alien!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ALIEN TAK BISA DIBUNUH!",
+          "visual": "lorong gelap"
+        },
+        {
+          "t": "0:04",
+          "teks": "KONFIRMASI CREATIVE ASSEMBLY",
+          "visual": "studio"
+        },
+        {
+          "t": "0:08",
+          "teks": "NO ESCAPE, NO KILL",
+          "visual": "bayangan"
+        },
+        {
+          "t": "0:12",
+          "teks": "SETTING: PLANET LV-921",
+          "visual": "planet"
+        },
+        {
+          "t": "0:17",
+          "teks": "ALIEN TIDAK CURANG",
+          "visual": "mata dan telinga"
+        },
+        {
+          "t": "0:24",
+          "teks": "TAG TEMEN LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Alien: Isolation",
+          "prompt": "A dark metal corridor with flickering red lights and thick fog, cinematic horror, no creatures"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A shadowy silhouette at the end of a dim sci-fi hallway, horror mood, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A person from behind hiding under a metal desk in a dark room, tense"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A barren colony planet at night with a distant outpost and heavy storm clouds, cinematic"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Heavy rain falling on a rusty metal industrial yard at night, moody light"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Friends gaming together in a dark room watching a horror game on a big screen, seen from behind"
+        }
+      ],
+      "caption": "Alien: Isolation 2 resmi nggak bisa dibunuh 😱 Creative Assembly mengonfirmasi xenomorph di sekuelnya tetap tidak bisa dibunuh. Art director Ana Sopikova bilang, tidak ada jalan kabur dan alien tidak bisa dibunuh, paling banter pemain cuma bisa mengusirnya sebentar. Ceritanya berlatar planet koloni LV-921. Menurut tim developer, AI alien tidak curang: ia mengandalkan penglihatan dan pendengaran, dan hujan deras ikut mengganggu indranya. Siapa temen lo yang paling jago sembunyi? Tag di komentar!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#alienisolation2",
+        "#alienisolation",
+        "#horrorgame"
+      ],
+      "sumber": [
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
+        },
+        {
+          "nama": "Gamespew",
+          "url": "https://www.gamespew.com/2026/11/alien-isolation-2-interview/"
+        },
+        {
+          "nama": "3DMGAME",
+          "url": "https://en.3dmgame.com/news/11893"
+        },
+        {
+          "nama": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176114-alien-isolation-2s-xenomorph-cant-be-killed-even-with-a-flamethrower.html"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Rayman Legends Retold rilis 3 Desember setelah ditunda dari Oktober",
+      "ringkasan": "Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026 untuk PC, PS5, Xbox Series, dan Switch 2. Edisi standar 39,99 dolar, deluxe 49,99 dolar.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Rayman Legends Retold rilis 3 Desember setelah ditunda",
+        "tiga_detik": "Rayman Legends Retold akhirnya rilis tanggal tiga Desember!",
+        "layar": "RAYMAN BALIK LAGI!",
+        "visual": "Rayman berlari di dunia warna-warni"
+      },
+      "hook_layar": "RAYMAN BALIK LAGI!",
+      "judul_cover": "*RAYMAN LEGENDS RETOLD* AKHIRNYA RILIS 3 DESEMBER, SETELAH *DITUNDA DARI OKTOBER*",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Rayman Legends Retold akhirnya rilis tanggal tiga Desember!",
+        "Sebelumnya, game ini dijadwalkan rilis satu Oktober.",
+        "Ini versi baru dari Rayman Legends tahun dua ribu tiga belas.",
+        "Ada cerita baru dan cinematic dengan suara penuh.",
+        "Bisa main sendiri atau co-op sampai empat pemain.",
+        "Rilis di PC, PS lima, Xbox Series, dan Switch dua.",
+        "Harga edisi standar tiga puluh sembilan dolar sembilan puluh sembilan sen.",
+        "Tag temen yang mau co-op bareng di Rayman!"
+      ],
+      "subtitle": [
+        "Rayman Legends Retold akhirnya rilis tanggal 3 Desember!",
+        "Sebelumnya, game ini dijadwalkan rilis 1 Oktober.",
+        "Ini versi baru dari Rayman Legends tahun 2013.",
+        "Ada cerita baru dan cinematic dengan suara penuh.",
+        "Bisa main sendiri atau co-op sampai 4 pemain.",
+        "Rilis di PC, PS5, Xbox Series, dan Switch 2.",
+        "Harga edisi standar 39,99 dolar.",
+        "Tag temen yang mau co-op bareng di Rayman!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "RAYMAN BALIK LAGI!",
+          "visual": "dunia warna-warni"
+        },
+        {
+          "t": "0:04",
+          "teks": "RILIS 3 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:08",
+          "teks": "SEBELUMNYA: 1 OKTOBER",
+          "visual": "jadwal lama"
+        },
+        {
+          "t": "0:12",
+          "teks": "CERITA BARU + CO-OP 4 PEMAIN",
+          "visual": "co-op"
+        },
+        {
+          "t": "0:19",
+          "teks": "PC • PS5 • XBOX • SWITCH 2",
+          "visual": "platform"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG TEMEN CO-OP LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Rayman Legends",
+          "prompt": "A colorful whimsical fantasy world with vibrant green hills and floating lanterns, painterly photo-real, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar page with a date circled in red beside a game controller, soft light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A cozy cinematic movie-like scene of a lantern-lit fantasy village at dusk, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Four friends playing a co-op game on a sofa in front of a TV, laughing, seen from behind"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A PC, a PS5-style console, and a handheld console lined up on a desk, soft light, no logos"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Friends high-fiving after a game on a couch, warm room, seen from behind"
+        }
+      ],
+      "caption": "Rayman balik lagi, tanggal rilisnya akhirnya pasti 🎮 Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026, dan game-nya sudah rilis untuk PC, PS5, Xbox Series, dan Switch 2. Ini versi baru dari Rayman Legends 2013 dengan cerita baru dan cinematic bersuara penuh, bisa dimainkan solo atau co-op sampai 4 pemain. Edisi standar 39,99 dolar, deluxe 49,99 dolar, dan kedua edisi berbayar menyertakan Rayman Origins: Enhanced Edition. Kamu bakal main bareng siapa? Tag temen co-op lo di komentar!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#rayman",
+        "#raymanlegends",
+        "#ubisoft"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/4084710/Rayman_Legends_Retold/"
+        },
+        {
+          "nama": "Ubisoft",
+          "url": "https://www.ubisoft.com/en-us/games/rayman-legends-retold"
+        },
+        {
+          "nama": "AllThings.how",
+          "url": "https://allthings.how/rayman-legends-retold-release-date/"
+        },
+        {
+          "nama": "Pixel Herald",
+          "url": "https://pixelherald.com/games/rayman-legends-retold/"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "8 game pamit dari Game Pass hari ini, termasuk Aliens: Dark Descent",
+      "ringkasan": "Delapan game keluar dari Xbox Game Pass pada 30 November 2026, termasuk Aliens: Dark Descent dan Banishers: Ghosts of New Eden, sesuai pengumuman Xbox Wire 17 November.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "8 game pamit dari Game Pass hari ini, ada Aliens",
+        "tiga_detik": "Delapan game kabur dari Game Pass hari ini!",
+        "layar": "8 GAME PAMIT HARI INI",
+        "visual": "Daftar game dengan tulisan Leaving Soon"
+      },
+      "hook_layar": "8 GAME PAMIT HARI INI",
+      "judul_cover": "*8 GAME* PAMIT DARI GAME PASS HARI INI, ADA *ALIENS: DARK DESCENT*",
+      "skor_viral": 6,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Delapan game kabur dari Game Pass hari ini!",
+        "Microsoft sudah umumin lewat Xbox Wire tanggal tujuh belas November.",
+        "Ada Aliens Dark Descent dan Banishers Ghosts of New Eden.",
+        "Generation Zero dan Kill It With Fire dua juga ikut pamit.",
+        "Sisanya Star Trucker, Moving Out dua, dan Totally Reliable Delivery Service.",
+        "Satu lagi, DreamWorks Gabby's Dollhouse Ready to Party.",
+        "Biasanya pelanggan bisa beli game yang pamit dengan diskon.",
+        "Tag temen yang lagi main delapan game itu!"
+      ],
+      "subtitle": [
+        "Delapan game kabur dari Game Pass hari ini!",
+        "Microsoft sudah umumin lewat Xbox Wire tanggal 17 November.",
+        "Ada Aliens: Dark Descent dan Banishers: Ghosts of New Eden.",
+        "Generation Zero dan Kill It With Fire! 2 juga ikut pamit.",
+        "Sisanya Star Trucker, Moving Out 2, dan Totally Reliable Delivery Service.",
+        "Satu lagi, DreamWorks Gabby's Dollhouse: Ready to Party.",
+        "Biasanya pelanggan bisa beli game yang pamit dengan diskon.",
+        "Tag temen yang lagi main delapan game itu!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "8 GAME PAMIT HARI INI",
+          "visual": "daftar game"
+        },
+        {
+          "t": "0:04",
+          "teks": "KELUAR 30 NOVEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:08",
+          "teks": "ALIENS: DARK DESCENT",
+          "visual": "game"
+        },
+        {
+          "t": "0:12",
+          "teks": "GENERATION ZERO • KILL IT WITH FIRE 2",
+          "visual": "game"
+        },
+        {
+          "t": "0:17",
+          "teks": "STAR TRUCKER • MOVING OUT 2",
+          "visual": "game"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG TEMEN LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A green glowing console on a TV stand with a countdown clock beside it, dramatic light"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar with the last day of November circled in red on a desk, close-up"
+        },
+        {
+          "kalimat": 2,
+          "game": "Aliens: Dark Descent",
+          "prompt": "A dark sci-fi corridor with flickering lights and fog, cinematic"
+        },
+        {
+          "kalimat": 3,
+          "game": "Generation Zero",
+          "prompt": "A foggy Scandinavian forest road at dusk, abandoned, moody"
+        },
+        {
+          "kalimat": 4,
+          "game": "Star Trucker",
+          "prompt": "A truck cabin interior with a view of a starry space road, neon dashboard"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Friends gaming together on a couch in a dim room, seen from behind"
+        }
+      ],
+      "caption": "8 game pamit dari Game Pass hari ini, ada Aliens 😮 Per 30 November 2026, delapan game keluar dari Xbox Game Pass: Aliens: Dark Descent, Banishers: Ghosts of New Eden, Generation Zero, Kill It With Fire! 2, Star Trucker, Moving Out 2, Totally Reliable Delivery Service, dan DreamWorks Gabby's Dollhouse: Ready to Party. Biasanya pelanggan bisa beli game yang pamit dengan diskon. Game mana yang sempat lo mainin? Tag temen lo di komentar!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#gamepass",
+        "#xbox",
+        "#aliensdarkdescent"
+      ],
+      "sumber": [
+        {
+          "nama": "Windows Report",
+          "url": "https://windowsreport.com/xbox-game-pass-is-losing-8-games-on-november-30-including-2-major-titles/"
+        },
+        {
+          "nama": "The Click",
+          "url": "https://www.theclick.gg/xbox-game-pass-leaving-november-30-2026/"
+        },
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/xbox-game-pass-games-leaving-november-30-2026/"
+        },
+        {
+          "nama": "Xbox Wire (rujukan)",
+          "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Skate buang sistem season dan skate.Pass mulai 1 Desember",
+      "ringkasan": "Full Circle dan EA mengakhiri sistem season, skate.Pass, dan mata uang Tix di Skate setelah Season 5 berakhir 1 Desember 2026, diganti update kecil yang lebih sering.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Skate buang season dan battle pass mulai 1 Desember",
+        "tiga_detik": "Skate resmi buang sistem season dan battle pass!",
+        "layar": "BATTLE PASS DIBUANG!",
+        "visual": "Skater di jalanan kota dan papan skate"
+      },
+      "hook_layar": "BATTLE PASS DIBUANG!",
+      "judul_cover": "*SKATE* BUANG SISTEM SEASON DAN *SKATE.PASS*, UPDATE JADI LEBIH SERING!",
+      "skor_viral": 6,
+      "jam_posting": "08:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Skate resmi buang sistem season dan battle pass!",
+        "Developer Full Circle dan EA yang umumin.",
+        "Season lima jadi yang terakhir, berakhir satu Desember.",
+        "Skate dot Pass dan mata uang Tix juga ikut pensiun.",
+        "Gantinya, update kecil yang rilis lebih sering.",
+        "Kosmetik tetap bisa didapat lewat Bounties.",
+        "Patch berikutnya bawa mode kompetitif dan Proximity Chat.",
+        "Tag temen yang main Skate!"
+      ],
+      "subtitle": [
+        "Skate resmi buang sistem season dan battle pass!",
+        "Developer Full Circle dan EA yang umumin.",
+        "Season 5 jadi yang terakhir, berakhir 1 Desember.",
+        "skate.Pass dan mata uang Tix juga ikut pensiun.",
+        "Gantinya, update kecil yang rilis lebih sering.",
+        "Kosmetik tetap bisa didapat lewat Bounties.",
+        "Patch berikutnya bawa mode kompetitif dan Proximity Chat.",
+        "Tag temen yang main Skate!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BATTLE PASS DIBUANG!",
+          "visual": "skater"
+        },
+        {
+          "t": "0:04",
+          "teks": "SEASON 5 JADI YANG TERAKHIR",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:10",
+          "teks": "SKATE.PASS & TIX PENSIUN",
+          "visual": "menu game"
+        },
+        {
+          "t": "0:15",
+          "teks": "UPDATE KECIL, LEBIH SERING",
+          "visual": "patch"
+        },
+        {
+          "t": "0:20",
+          "teks": "MODE KOMPETITIF + PROXIMITY CHAT",
+          "visual": "papan skate"
+        },
+        {
+          "t": "0:26",
+          "teks": "TAG TEMEN SKATE LO",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "skate.",
+          "prompt": "A skateboarder silhouette mid-jump above a concrete plaza at golden hour, cinematic"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A wall calendar with the first day of December circled, close-up, warm light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A skateboard deck leaning on a wall with colorful graffiti, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A laptop showing a software update progress bar on a desk, close-up, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Two skateboarders facing each other in a skatepark at dusk, silhouettes"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Friends hanging out with skateboards on a city street at night, seen from behind"
+        }
+      ],
+      "caption": "Skate buang sistem season dan battle pass 🛹 Full Circle dan EA mengakhiri sistem season, skate.Pass, dan mata uang Tix di Skate setelah Season 5 berakhir 1 Desember 2026. Sebagai gantinya, game ini bakal menerima update kecil yang rilis lebih sering. Kosmetik tetap bisa didapat lewat Bounties, dan area premium dibuka lewat Rip Chips. Patch berikutnya membawa mode S.K.A.T.E. kompetitif dan Proximity Chat sepenuhnya. Skate masih berstatus Early Access. Kamu setuju sama perubahan ini? Tag temen yang main Skate!",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#skate",
+        "#ea",
+        "#fullcircle"
+      ],
+      "sumber": [
+        {
+          "nama": "KitGuru",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/ea-is-de-liveservicing-skate-with-major-progression-changes/"
+        },
+        {
+          "nama": "Happy Gamer",
+          "url": "https://happygamer.com/skate-season-5-last-season-skate-pass-tix-188275"
+        },
+        {
+          "nama": "3DMGAME",
+          "url": "https://en.3dmgame.com/news/11872"
+        },
+        {
+          "nama": "Pro-Gamer",
+          "url": "https://pro-gamer.gg/skate-ea-full-circle-drops-seasons-skate-pass-update-033-1/"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Strange Antiquities bisa diklaim gratis mulai 3 Desember",
+      "ringkasan": "Epic Games Store membagikan Strange Antiquities, game puzzle misteri dari Bad Viking, gratis 3-10 Desember 2026.",
+      "status_fakta": "resmi",
+      "judul_cover": "*STRANGE ANTIQUITIES* GRATIS DI EPIC, GAME PUZZLE MISTERI *SERU BANGET!*",
+      "hook_layar": "GRATIS 3 DESEMBER!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Strange Antiquities",
+          "n": 0,
+          "prompt": "A cluttered occult antique shop counter lit by candles, mysterious relics, moody photo, no text"
+        },
+        "lingkaran": {
+          "trailer": "Strange Antiquities",
+          "n": 0,
+          "prompt": "A mysterious antique relic on a wooden table under candlelight, close-up, no text"
+        }
+      },
+      "caption": "Game gratis Epic berikutnya sudah ketahuan! 🎁 Strange Antiquities dari Bad Viking bisa diklaim gratis di Epic Games Store mulai 3 Desember 2026 pukul 16.00 UTC (23.00 WIB) sampai 10 Desember pukul 16.00 UTC. Game puzzle misteri ini lanjutan dari Strange Horticulture, tapi tokonya diganti toko barang antik penuh benda okultisme. Tugasmu mengenali tiap benda sebelum diserahkan ke pelanggan. Ceritanya dan akhirnya berubah tergantung warga mana yang kamu bantu. Harga normalnya 17,99 dolar. Sebelum itu, Bread & Fred masih bisa diklaim sampai 3 Desember. Kamu bakal klaim, nggak? Tulis di komentar!",
+      "hashtags": [
+        "#infogame",
+        "#epicgames",
+        "#gamegratis",
+        "#strangeantiquities"
+      ],
+      "sumber": [
+        {
+          "nama": "TheRadar",
+          "url": "https://theradar.ng/tech/strange-antiquities-is-epics-next-free-pc-game-from-5pm-on-3-december"
+        },
+        {
+          "nama": "GamingHQ",
+          "url": "https://gaminghq.eu/2026/11/29/epic-games-store-free-games-december-2026/"
+        },
+        {
+          "nama": "Gaming Route",
+          "url": "https://gamingroute.com/free-games-december-2026/"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Granblue Fantasy: Relink dan Somerville keluar dari PS Plus Game Catalog 15 Desember",
+      "ringkasan": "Sony mengumumkan beberapa game keluar dari PS Plus Game Catalog pada 15 Desember 2026, termasuk Granblue Fantasy: Relink, Somerville, dan Fade to Silence.",
+      "status_fakta": "resmi",
+      "judul_cover": "*GRANBLUE FANTASY: RELINK* DAN *SOMERVILLE* PAMIT DARI PS PLUS 15 DESEMBER",
+      "hook_layar": "SELESAIKAN SEBELUM 15 DES!",
+      "skor_viral": 5,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Granblue Fantasy: Relink",
+          "n": 0,
+          "prompt": "A fantasy airship sailing above clouds at sunrise, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Somerville",
+          "n": 0,
+          "prompt": "A quiet farmhouse under a strange glowing sky, moody sci-fi, no text"
+        }
+      },
+      "caption": "Cek daftar PS Plus lo sekarang! 🎮 Sony mengumumkan sejumlah game bakal keluar dari PlayStation Plus Game Catalog pada 15 Desember 2026. Yang paling banyak disebut: Granblue Fantasy: Relink, Somerville, dan Fade to Silence. Dark Rose Valkyrie, Root Letter, dan Jake Hunter: Prism of Eyes juga masuk daftar di sebagian wilayah. Jumlah dan judulnya bisa beda tiap region, jadi cek bagian Last Chance to Play di PS Store kamu. Setelah keluar, akses lewat langganan hilang walau game sudah terpasang. Di tanggal yang berdekatan, Sony juga menutup aplikasi PlayStation Plus untuk PC pada 10 Desember. Game apa yang mau kamu tamatkan dulu? Tulis di komentar!",
+      "hashtags": [
+        "#infogame",
+        "#psplus",
+        "#playstation",
+        "#granbluefantasyrelink"
+      ],
+      "sumber": [
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/playstation-plus-december-15-games-leaving-confirmed/"
+        },
+        {
+          "nama": "Mezha",
+          "url": "https://mezha.net/eng/news/mezha-82e27babecb57f88795cde66_six_games_are/"
+        },
+        {
+          "nama": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/playstation-plus-game-catalog-departures-december-15-news-n/"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Warhammer 40,000: Dawn of War IV rilis 3 Desember, Commander Edition main duluan 30 November",
+      "ringkasan": "Dawn of War IV rilis 3 Desember 2026 di Steam; pembeli Commander Edition bisa main lebih awal lewat Advance Access mulai 30 November.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DAWN OF WAR IV* RILIS 3 DESEMBER, PEMBELI *COMMANDER EDITION* BISA MAIN DULUAN",
+      "hook_layar": "MAIN DULUAN 30 NOVEMBER!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Warhammer 40,000: Dawn of War IV",
+          "n": 0,
+          "prompt": "A giant armored sci-fi army marching across a burning battlefield, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Warhammer 40,000: Dawn of War IV",
+          "n": 0,
+          "prompt": "A heavily armored sci-fi soldier silhouette in smoke, cinematic, no text"
+        }
+      },
+      "caption": "Game strategi 40K yang ditunggu akhirnya dekat! ⚔️ Warhammer 40,000: Dawn of War IV rilis 3 Desember 2026 di PC lewat Steam. Pembeli Commander Edition dapat Advance Access mulai 30 November pukul 8 pagi waktu Pasifik (23.00 WIB), dan preload sudah dibuka sejak 27 November. • Edisi Standard 59,99 dolar, Commander 89,99 dolar, keduanya diskon 10 persen sampai 3 Desember • Commander berisi game utama, Blood Ravens Story Prologue, ekspansi Aftermath, dan soundtrack digital • Dua ekspansi itu baru dijadwalkan spring dan summer 2027. Kamu bakal ambil edisi yang mana? Tulis di komentar!",
+      "hashtags": [
+        "#infogame",
+        "#dawnofwar4",
+        "#warhammer40k",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "GameRant",
+          "url": "https://gamerant.com/dawn-of-war-4-release-time-early-access/"
+        },
+        {
+          "nama": "Gaming Route",
+          "url": "https://gamingroute.com/dawn-of-war-4-release-date/"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/sub/1624417/"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Wuthering Waves 3.8 fase 2 mulai 3 Desember: Yangyang, Suisui, dan Hiyuki rerun",
+      "ringkasan": "Fase 2 Wuthering Waves 3.8 berjalan 3-21 Desember 2026 dengan rerun Yangyang: Xuanling, Suisui, dan Hiyuki, tanpa Resonator baru.",
+      "status_fakta": "resmi",
+      "judul_cover": "*YANGYANG: XUANLING, SUISUI, & HIYUKI* RERUN DI WUWA *3.8 FASE 2!*",
+      "hook_layar": "3 RESONATOR RERUN!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A futuristic fantasy cliffside city under a glowing blue sky with floating islands, cinematic, no text, no real people"
+        },
+        "lingkaran": {
+          "prompt": "A glowing icy blue crystal blade with sparkles on dark background, no text"
+        }
+      },
+      "caption": "Tiga Resonator balik lagi di Wuthering Waves! ❄️ Fase 2 versi 3.8 mulai 3 Desember 2026 pukul 10.00 waktu server dan berakhir sekitar 21 Desember. Banner-nya berisi rerun Yangyang: Xuanling (Havoc, Sword), Suisui (Glacio, Rectifier), dan Hiyuki (Glacio, Sword), tanpa Resonator baru di fase ini. • Senjata signature: Azure Oath untuk Yangyang: Xuanling, Firstlight's Herald untuk Suisui, Frostburn untuk Hiyuki • Rate-up bintang 4: Danjin, Baizhi, dan Yuanwu • Limited pity dari fase 1 terbawa ke banner berikutnya. Fase 1 sendiri masih berjalan sampai 3 Desember dengan Lily sebagai Resonator baru. Kamu bakal tarik siapa? Tulis di komentar!",
+      "hashtags": [
+        "#infogame",
+        "#wutheringwaves",
+        "#wuwa",
+        "#gachagame"
+      ],
+      "sumber": [
+        {
+          "nama": "Game8",
+          "url": "https://game8.co/games/Wuthering-Waves/archives/629904"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/wuwa-3-8-banners-schedule-wuthering-waves"
+        },
+        {
+          "nama": "GuruGamer",
+          "url": "https://gurugamer.com/pc-console/wuthering-waves-3-8-phase-2-banner-pull-value-guide-27626"
+        },
+        {
+          "nama": "WuWaBuild",
+          "url": "https://www.wuwabuild.com/news/wuthering-waves-3-8-update"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Final Fantasy XV genap 10 tahun, Square Enix rilis video perayaan",
+      "ringkasan": "Final Fantasy XV, yang rilis 29 November 2016 di PS4 dan Xbox One, genap 10 tahun; Square Enix merilis video perayaan berisi adegan paling berkesan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FINAL FANTASY XV* GENAP 10 TAHUN, SQUARE ENIX RILIS *VIDEO PERAYAAN*",
+      "hook_layar": "NOCTIS GENAP 10 TAHUN!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "FINAL FANTASY XV WINDOWS EDITION",
+          "n": 0,
+          "prompt": "Four friends silhouettes by a luxury car on a sunset road trip, cinematic fantasy photo, no text"
+        },
+        "lingkaran": {
+          "trailer": "FINAL FANTASY XV WINDOWS EDITION",
+          "n": 0,
+          "prompt": "A glowing crystal in a dark fantasy hall, cinematic, no text"
+        }
+      },
+      "caption": "Road trip Noctis dan tiga sahabatnya genap 10 tahun! 🚗 Final Fantasy XV pertama rilis pada 29 November 2016 untuk PS4 dan Xbox One. Untuk merayakannya, Square Enix merilis video perayaan 10 tahun yang menyorot adegan-adegan paling berkesan dari perjalanan Noctis dan para sahabatnya. Square Enix juga menampilkan artwork baru empat karakter utama karya Miki Yamashita di kalender wallpaper November 2026. Di rapat pemegang saham, Square Enix pernah menyebut kemungkinan remake FFXV di Switch 2 sedang dipertimbangkan, tapi itu belum pengumuman resmi. Kenangan FFXV favorit lo apa? Tulis di komentar!",
+      "hashtags": [
+        "#infogame",
+        "#finalfantasy",
+        "#ffxv",
+        "#squareenix"
+      ],
+      "sumber": [
+        {
+          "nama": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21829-final-fantasy-xv-10th-anniversary-ff15-video-square-enix-celebration"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/final-fantasy-xv-10th-anniversary-video-memorable-scenes/"
+        },
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/11/28/final-fantasy-xv-10-year-anniversary-video/"
+        }
+      ]
+    }
+  ]
+}
