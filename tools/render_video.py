@@ -1429,7 +1429,7 @@ def news_cover(item, imgs):
         title = " ".join(w[:a] + ["*" + " ".join(w[a:b]) + "*"] + w[b:])
     title = re.sub(r"[^\w\s*!?%,.:+'&-]", "", title, flags=re.UNICODE).strip()
     inset = next((f"_render/{x.name}" for x in imgs[1:] if not isinstance(x, str) and x.suffix == ".jpg"), None)
-    tag = "ESPORTS UPDATE" if item.get("segmen") == "esports" else "TODAY HIGHLIGHT"
+    tag = "ESPORTS NEWS" if item.get("segmen") == "esports" else "GAME NEWS"
     return {k: v for k, v in {"title": title, "inset": inset, "tag": tag, "hook": hook_text(item)}.items() if v}
 
 

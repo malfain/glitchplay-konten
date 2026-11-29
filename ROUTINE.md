@@ -100,7 +100,7 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      (jangan paksa). Tetap **bukan gosip pribadi**: tanpa drama/hujatan, urusan
      pacar/keluarga, rumor tanpa sumber, atau hal yang menyerang orangnya.
      **Foto streamer asli**: di 1–2 adegan (salah satunya adegan ke-2, karena dipakai
-     di lingkaran cover), isi `"yt_foto": "<link video YouTube>"` dan
+     di foto kecil cover), isi `"yt_foto": "<link video YouTube>"` dan
      `"streamer": "<nama channel>"`, mis.
      `{"kalimat": 2, "yt_foto": "https://www.youtube.com/watch?v=XXXXXXXXXXX", "streamer": "Windah Basudara", "prompt": "..."}`.
      Linknya harus video/siaran **dari channel resmi streamer itu sendiri** yang
@@ -270,14 +270,15 @@ dengan channel YouTube), urut:
 
 ## Judul cover (Copywriter)
 
-Setiap item wajib punya `judul_cover`: judul besar yang tampil di cover reel (2
-detik pertama & thumbnail grid IG), gaya akun berita game Indonesia:
+Setiap item wajib punya `judul_cover`: judul besar yang tampil di cover reel (3
+detik pertama & thumbnail grid IG) dan di postingan gambar, dengan **gaya Glitchplay
+sendiri** (jangan meniru judul/kalimat akun lain):
 - **6–12 kata**, huruf besar semua, bahasa gamer Indonesia yang santai & seru
   (boleh "LO", "GUE", "WAJIB", "GOKIL", "AUTO", "BOCIL", "GABOLEH"), tapi isinya
   **tetap benar** (tidak boleh melebih-lebihkan fakta / clickbait bohong).
 - Tandai **2–4 kata kunci** yang berurutan dengan bintang supaya di-highlight
-  kotak merah, mis. `"GAME HOROR INI LO DAN *TIM GABOLEH BACOT!*"`,
-  `"*PORTINGAN GTA VI* DI PC SUDAH TEMBUS BERKAT LEAK"`. Maksimal 2 bagian bertanda.
+  warna cyan bergaya glitch, mis. `"UPDATE DECIMATION *SPACE MARINE 2* RILIS, VANGUARD AUTO MAKIN BUAS!"`,
+  `"*DLC GRATIS SILKSONG* AKHIRNYA PUNYA TANGGAL RILIS"`. Maksimal 2 bagian bertanda.
 - Tanpa emoji.
 
 ## Aturan caption (Copywriter)
@@ -296,7 +297,8 @@ detik pertama & thumbnail grid IG), gaya akun berita game Indonesia:
 Selain 5 reel, buat **5 postingan gambar feed** (1080x1350) bergaya akun berita game.
 **Sumber utama berita game untuk postingan gambar: IGN Southeast Asia (sea.ign.com)**
 (lihat Radar); berita esports/streamer tetap dari sumber esports biasa.
-gambar asli besar + lingkaran foto + judul besar dengan kotak merah. Studio yang
+gambar asli besar + foto kecil bingkai cyan + judul besar gaya Glitchplay (sorotan
+cyan glitch, label miring). Studio yang
 menggambar desainnya; tim cukup mengisi data. **Topiknya beda dari 5 reel** (berita
 pilihan terbaik dari kandidat IGN SEA + esports/streamer yang lolos Detektif).
 Tidak pakai suara narator (hemat kuota).
@@ -304,7 +306,7 @@ Tidak pakai suara narator (hemat kuota).
 - `"format": "foto"`, plus `segmen`, `kategori`, `judul`, `ringkasan`, `status_fakta`,
   `judul_cover` (aturan Judul cover), `skor_viral`, `jam_posting`, `caption`,
   `hashtags`, `sumber`. **Tanpa** `naskah_vo`, `subtitle`, `teks_layar`, `adegan`.
-- `gambar`: `{"utama": {...}, "lingkaran": {...}}`. **Gambar asli dari sumber resmi
+- `gambar`: `{"utama": {...}, "lingkaran": {...}}` (`lingkaran` = foto kecil di samping judul). **Gambar asli dari sumber resmi
   diutamakan**, gambar AI hanya cadangan:
   - `{"game": "<judul resmi di Steam>", "n": 0}` → screenshot resmi Steam (`n` = urutan
     screenshot, pakai angka beda untuk utama & lingkaran)

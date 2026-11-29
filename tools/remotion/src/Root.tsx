@@ -72,7 +72,7 @@ export const RemotionRoot: React.FC = () => {
       width={1080}
       height={1350}
       schema={newsPostSchema}
-      defaultProps={{ title: "CONTOH *JUDUL BERITA* GAME HARI INI", main: "profile.jpg", inset: "profile.jpg", tag: "TODAY HIGHLIGHT" }}
+      defaultProps={{ title: "CONTOH *JUDUL BERITA* GAME HARI INI", main: "profile.jpg", inset: "profile.jpg", tag: "GAME NEWS" }}
     />
     </>
   );

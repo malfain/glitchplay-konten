@@ -5,10 +5,14 @@ import { F, applyTheme } from "./theme";
 import { SirahBackdrop } from "./SirahBackdrop";
 import { LogoBadge, LogoOutro } from "./BrandLogo";
 import { Mascot } from "./Mascot";
-import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
+import { loadFont as loadChakra } from "@remotion/google-fonts/ChakraPetch";
 
-const { fontFamily: ANTON } = loadAnton("normal", { weights: ["400"], subsets: ["latin"] });
-const NEWS_RED = "#e53935";
+// Glitchplay's own news look (same as the feed posts in NewsPost.tsx): Chakra Petch, cyan keywords with a pink/cyan
+// RGB-split shadow, slanted cyan label, tilted rounded-square photo on a pink plate, dark teal base
+const { fontFamily: CHAKRA } = loadChakra("normal", { weights: ["600", "700"], subsets: ["latin"] });
+const G_CYAN = "#2ad4f0";
+const G_PINK = "#ff3a6e";
+const G_TEAL = "#0e1b21";
 import type { Beat } from "./schema";
 import { Kids3D, KIDS3D_KINDS, type Kids3DKind } from "./Kids3D";
 
@@ -160,14 +164,15 @@ const Captions: React.FC<{ words: PhotoReelProps["words"]; accent: string; offse
   const chunk = words.filter((w) => w.chunk === cur.chunk);
   const chunkStart = chunk[0].start;
   const pop = interpolate(t - chunkStart, [0, 0.18], [0.85, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
-  if (news) { // news style: condensed uppercase, the spoken word sits in a red box
+  if (news) { // Glitchplay news style: squared tech type, the spoken word on a cyan block with a pink offset
     return (
       <div style={{ position: "absolute", left: 60, right: 220, top: 330, textAlign: "center", scale: String(pop) }}>
         {chunk.map((w, i) => {
           const active = t >= w.start && t < w.end + 0.05;
           return (
-            <span key={i} style={{ display: "inline-block", margin: "4px 8px", padding: active ? "0 14px" : "0 2px", fontFamily: ANTON, fontSize: 104,
-              lineHeight: 1.08, textTransform: "uppercase", color: "#fff", background: active ? NEWS_RED : "transparent",
+            <span key={i} style={{ display: "inline-block", margin: "6px 8px", padding: active ? "0 16px" : "0 2px", fontFamily: CHAKRA, fontWeight: 700,
+              fontSize: 92, lineHeight: 1.12, textTransform: "uppercase", color: active ? G_TEAL : "#fff", background: active ? G_CYAN : "transparent",
+              boxShadow: active ? `7px 7px 0 ${G_PINK}` : "none",
               textShadow: active ? "none" : "0 4px 0 rgba(0,0,0,.7), 0 0 24px rgba(0,0,0,.6)" }}>
               {w.text}
             </span>
@@ -352,18 +357,17 @@ const HeadLight: React.FC<{ x: number; y: number; r: number }> = ({ x, y, r }) =
 
 const COVER_END = 3.0;
 
-/** "*kata*" → highlighted (white on red), like the reference news covers */
+/** "*kata*" → cyan with an RGB-split glitch shadow */
 const renderTitle = (title: string) =>
   title.split(/(\*[^*]+\*)/g).filter(Boolean).map((part, i) =>
     part.startsWith("*") ? (
-      // Anton's line box is much taller than its capitals: paint the red only behind the letters so stacked lines never touch
-      <span key={i} style={{ background: `linear-gradient(transparent 21%, ${NEWS_RED} 21%, ${NEWS_RED} 85%, transparent 85%)`, padding: "0 12px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{part.slice(1, -1)}</span>
+      <span key={i} style={{ color: G_CYAN, textShadow: `-5px 0 0 ${G_PINK}, 4px 3px 0 rgba(42,212,240,.35)` }}>{part.slice(1, -1)}</span>
     ) : (
       <span key={i}>{part}</span>
     ));
 
-// Opening news cover (also what the Instagram grid shows): dark bottom, small red tag, big condensed headline with red
-// highlighted words, a round inset picture with a red ring.
+// Opening news cover (also what the Instagram grid shows), Glitchplay style: teal wash, slanted cyan label, big squared
+// headline set left beside a cyan-to-pink bar, tilted rounded-square photo on a pink plate, pink hook sticker on top.
 const NewsCover: React.FC<{ title: string; inset?: string; tag?: string; hook?: string }> = ({ title, inset, tag, hook }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -371,37 +375,49 @@ const NewsCover: React.FC<{ title: string; inset?: string; tag?: string; hook?: 
   const rise = interpolate(t, [0, 0.35], [40, 0], { ...clamp, easing: Easing.out(Easing.cubic) });
   const fade = interpolate(t, [COVER_END - 0.25, COVER_END], [1, 0], clamp);
   const pop = interpolate(t, [0.1, 0.45], [0.6, 1], { ...clamp, easing: Easing.out(Easing.back(1.6)) });
+  const len = title.replace(/\*/g, "").length;
+  const size = len > 70 ? 80 : len > 50 ? 88 : 98;
   return (
     <AbsoluteFill style={{ opacity: fade }}>
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.92) 78%, #000 100%)" }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 30%, rgba(14,27,33,.7) 52%, rgba(14,27,33,.96) 74%, ${G_TEAL} 100%)` }} />
+      <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 2px, transparent 2px 6px)" }} />
       {hook ? (
-        // hook 3 lapis, layer 3 (on-screen text): a yellow punch sticker at the top that stops the scroll
-        <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", scale: String(pop), rotate: "-3deg" }}>
-          <span style={{ display: "inline-block", background: "#ffd400", color: "#111", fontFamily: ANTON, fontSize: 96, lineHeight: 1.1,
-            textTransform: "uppercase", padding: "10px 30px", borderRadius: 10, boxShadow: "0 10px 30px rgba(0,0,0,.45)" }}>{hook}</span>
+        // hook 3 lapis, layer 3 (on-screen text): a slanted pink punch sticker at the top that stops the scroll
+        <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", scale: String(pop) }}>
+          <span style={{ display: "inline-block", background: G_PINK, color: "#fff", fontFamily: CHAKRA, fontWeight: 700, fontSize: 84, lineHeight: 1.1,
+            textTransform: "uppercase", padding: "10px 34px", transform: "skewX(-10deg)", boxShadow: `9px 9px 0 ${G_CYAN}` }}>
+            <span style={{ display: "inline-block", transform: "skewX(10deg)" }}>{hook}</span>
+          </span>
         </div>
       ) : null}
       {inset ? (
-        <div style={{ position: "absolute", right: 70, top: hook ? 540 : 420, width: 330, height: 330, borderRadius: "50%", overflow: "hidden",
-          border: `10px solid ${NEWS_RED}`, boxShadow: "0 10px 40px rgba(0,0,0,.5)", scale: String(pop) }}>
-          <Img src={staticFile(inset)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <div style={{ position: "absolute", right: 80, top: hook ? 620 : 440, width: 320, height: 320, rotate: "4deg", scale: String(pop) }}>
+          <div style={{ position: "absolute", inset: 0, translate: "16px 16px", background: G_PINK, borderRadius: 32 }} />
+          <div style={{ position: "absolute", inset: 0, borderRadius: 32, overflow: "hidden", border: `6px solid ${G_CYAN}`, boxShadow: "0 18px 40px rgba(0,0,0,.45)" }}>
+            <Img src={staticFile(inset)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </div>
         </div>
       ) : null}
-      <div style={{ position: "absolute", left: 50, right: 50, bottom: 240, textAlign: "center", translate: `0 ${rise}px` }}>
-        <div style={{ display: "inline-block", background: NEWS_RED, color: "#fff", font: `800 26px ${F.sans}`, letterSpacing: 2,
-          padding: "6px 16px", borderRadius: 4, marginBottom: 18 }}>{(tag || "TODAY HIGHLIGHT").toUpperCase()}</div>
-        <div style={{ fontFamily: ANTON, fontSize: 108, lineHeight: 1.24, color: "#fff", textTransform: "uppercase",
-          textShadow: "0 4px 0 rgba(0,0,0,.6)" }}>{renderTitle(title)}</div>
+      <div style={{ position: "absolute", left: 60, right: 70, bottom: 250, translate: `0 ${rise}px` }}>
+        <div style={{ display: "inline-block", background: G_CYAN, color: G_TEAL, font: `700 28px ${CHAKRA}`, letterSpacing: 3,
+          padding: "8px 28px 8px 24px", transform: "skewX(-14deg)", marginBottom: 24, boxShadow: `6px 6px 0 ${G_PINK}` }}>
+          <span style={{ display: "inline-block", transform: "skewX(14deg)" }}>⚡ {(tag || "GAME NEWS").toUpperCase()}</span>
+        </div>
+        <div style={{ display: "flex", gap: 24 }}>
+          <div style={{ width: 12, borderRadius: 6, background: `linear-gradient(180deg, ${G_CYAN}, ${G_PINK})`, flex: "none" }} />
+          <div style={{ fontFamily: CHAKRA, fontWeight: 700, fontSize: size, lineHeight: 1.08, color: "#fff", textTransform: "uppercase",
+            letterSpacing: -0.5, textShadow: "0 3px 0 rgba(0,0,0,.45)" }}>{renderTitle(title)}</div>
+        </div>
       </div>
     </AbsoluteFill>
   );
 };
 
-// Thin brand strip at the very bottom, like the reference ("community" left, "Swipe for More!" right)
+// Thin brand strip at the very bottom: handle left, cyan call to action right
 const NewsFooter: React.FC<{ brand?: string }> = ({ brand }) => (
-  <div style={{ position: "absolute", left: 50, right: 50, bottom: 150, display: "flex", justifyContent: "space-between", alignItems: "center",
-    font: `700 24px ${F.sans}`, color: "rgba(255,255,255,.85)", letterSpacing: 1 }}>
-    <span>{(brand || "GLITCHPLAYCLIPS · GAMER INDONESIA").toUpperCase()}</span>
-    <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}><i style={{ width: 18, height: 18, borderRadius: "50%", background: NEWS_RED, display: "inline-block" }} />Follow for More!</span>
+  <div style={{ position: "absolute", left: 60, right: 60, bottom: 150, display: "flex", justifyContent: "space-between", alignItems: "center",
+    font: `700 26px ${CHAKRA}`, letterSpacing: 1.5 }}>
+    <span style={{ color: "#fff" }}>{brand || "@glitchplayclips"}</span>
+    <span style={{ color: G_CYAN }}>FOLLOW ▸</span>
   </div>
 );
