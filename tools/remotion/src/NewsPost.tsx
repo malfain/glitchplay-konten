@@ -1,14 +1,18 @@
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { z } from "zod";
-import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
+import { loadFont as loadChakra } from "@remotion/google-fonts/ChakraPetch";
 import { F } from "./theme";
 import { LogoBadge } from "./BrandLogo";
 
-const { fontFamily: ANTON } = loadAnton("normal", { weights: ["400"], subsets: ["latin"] });
-const NEWS_RED = "#e53935";
+const { fontFamily: CHAKRA } = loadChakra("normal", { weights: ["600", "700"], subsets: ["latin"] });
 
-// Instagram feed news post (1080x1350 still): full-bleed real picture from the source (Steam, trailer, the streamer's own
-// YouTube video), round inset with a red ring, red tag, big condensed headline with *highlighted* words, brand footer.
+// Glitchplay's own look (deliberately unlike other Indonesian game-news accounts): squared tech type set left, keywords
+// in cyan with a pink/cyan RGB-split shadow (the GPC logo's glitch), a slanted label, a tilted rounded-square photo with
+// an offset pink plate, a cyan-to-pink accent bar, on the logo's dark teal.
+const CYAN = "#2ad4f0";
+const PINK = "#ff3a6e";
+const TEAL = "#0e1b21";
+
 export const newsPostSchema = z.object({
   title: z.string(),
   main: z.string(),
@@ -19,47 +23,56 @@ export const newsPostSchema = z.object({
 });
 export type NewsPostProps = z.infer<typeof newsPostSchema>;
 
-// "*kata*" → white on red; the red sits only behind the letters so stacked lines never touch (Anton's line box is tall)
+// "*kata*" → cyan with an RGB-split glitch shadow
 const renderTitle = (title: string) =>
   title.split(/(\*[^*]+\*)/g).filter(Boolean).map((part, i) =>
     part.startsWith("*") ? (
-      <span key={i} style={{ background: `linear-gradient(transparent 21%, ${NEWS_RED} 21%, ${NEWS_RED} 85%, transparent 85%)`,
-        padding: "0 12px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{part.slice(1, -1)}</span>
+      <span key={i} style={{ color: CYAN, textShadow: `-5px 0 0 ${PINK}, 4px 3px 0 rgba(42,212,240,.35)` }}>{part.slice(1, -1)}</span>
     ) : (
       <span key={i}>{part}</span>
     ));
 
 export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, credit, brand }) => {
-  const long = title.replace(/\*/g, "").length > 60;
+  const len = title.replace(/\*/g, "").length;
+  const size = len > 70 ? 70 : len > 50 ? 78 : 88;
   return (
-    <AbsoluteFill style={{ background: "#000" }}>
+    <AbsoluteFill style={{ background: TEAL }}>
       <Img src={staticFile(main)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.6) 52%, rgba(0,0,0,.93) 72%, #000 100%)" }} />
-      <div style={{ position: "absolute", top: 34, right: 34, opacity: 0.95 }}>
-        <LogoBadge variant="clips" size={96} />
+      {/* teal wash from the bottom-left so the type sits on the brand colour, not on black */}
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 28%, rgba(14,27,33,.72) 50%, rgba(14,27,33,.96) 68%, ${TEAL} 100%)` }} />
+      {/* thin scanlines over the photo: a quiet glitch texture */}
+      <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 2px, transparent 2px 6px)" }} />
+      <div style={{ position: "absolute", top: 40, right: 40 }}>
+        <LogoBadge variant="clips" size={92} />
       </div>
       {inset ? (
-        <div style={{ position: "absolute", right: 60, top: 250, width: 300, height: 300, borderRadius: "50%", overflow: "hidden",
-          border: `10px solid ${NEWS_RED}`, boxShadow: "0 10px 40px rgba(0,0,0,.5)" }}>
-          <Img src={staticFile(inset)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <div style={{ position: "absolute", right: 70, top: 300, width: 300, height: 300, rotate: "4deg" }}>
+          <div style={{ position: "absolute", inset: 0, translate: "16px 16px", background: PINK, borderRadius: 30 }} />
+          <div style={{ position: "absolute", inset: 0, borderRadius: 30, overflow: "hidden", border: `6px solid ${CYAN}`,
+            boxShadow: "0 18px 40px rgba(0,0,0,.45)" }}>
+            <Img src={staticFile(inset)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </div>
         </div>
       ) : null}
-      <div style={{ position: "absolute", left: 44, right: 44, bottom: 120, textAlign: "center" }}>
-        <div style={{ display: "inline-block", background: NEWS_RED, color: "#fff", font: `800 24px ${F.sans}`, letterSpacing: 2,
-          padding: "6px 16px", borderRadius: 4, marginBottom: 16 }}>{(tag || "TODAY HIGHLIGHT").toUpperCase()}</div>
-        <div style={{ fontFamily: ANTON, fontSize: long ? 88 : 100, lineHeight: 1.24, color: "#fff", textTransform: "uppercase",
-          textShadow: "0 4px 0 rgba(0,0,0,.6)" }}>{renderTitle(title)}</div>
+      <div style={{ position: "absolute", left: 56, right: 70, bottom: 150 }}>
+        <div style={{ display: "inline-block", background: CYAN, color: TEAL, font: `700 26px ${CHAKRA}`, letterSpacing: 3,
+          padding: "8px 26px 8px 22px", transform: "skewX(-14deg)", marginBottom: 22, boxShadow: `6px 6px 0 ${PINK}` }}>
+          <span style={{ display: "inline-block", transform: "skewX(14deg)" }}>⚡ {(tag || "GAME NEWS").toUpperCase()}</span>
+        </div>
+        <div style={{ display: "flex", gap: 22 }}>
+          <div style={{ width: 10, borderRadius: 5, background: `linear-gradient(180deg, ${CYAN}, ${PINK})`, flex: "none" }} />
+          <div style={{ fontFamily: CHAKRA, fontWeight: 700, fontSize: size, lineHeight: 1.08, color: "#fff", textTransform: "uppercase",
+            letterSpacing: -0.5, textShadow: "0 3px 0 rgba(0,0,0,.45)" }}>{renderTitle(title)}</div>
+        </div>
       </div>
-      <div style={{ position: "absolute", left: 44, right: 44, bottom: 44, display: "flex", justifyContent: "space-between", alignItems: "center",
-        font: `700 22px ${F.sans}`, color: "rgba(255,255,255,.85)", letterSpacing: 1 }}>
-        <span>{(brand || "GLITCHPLAYCLIPS · GAMER INDONESIA").toUpperCase()}</span>
-        <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
-          <i style={{ width: 16, height: 16, borderRadius: "50%", background: NEWS_RED, display: "inline-block" }} />Follow for More!
-        </span>
+      <div style={{ position: "absolute", left: 56, right: 56, bottom: 56, display: "flex", justifyContent: "space-between", alignItems: "center",
+        font: `700 24px ${CHAKRA}`, letterSpacing: 1.5 }}>
+        <span style={{ color: "#fff" }}>{brand || "@glitchplayclips"}</span>
+        <span style={{ color: CYAN }}>BACA CAPTION ▸</span>
       </div>
       {credit ? (
-        <div style={{ position: "absolute", left: 44, top: 44, font: `600 20px ${F.sans}`, color: "rgba(255,255,255,.75)",
-          background: "rgba(0,0,0,.45)", padding: "4px 10px", borderRadius: 6 }}>{credit}</div>
+        <div style={{ position: "absolute", left: 40, top: 46, font: `600 19px ${F.sans}`, color: "rgba(255,255,255,.8)",
+          background: "rgba(14,27,33,.6)", padding: "5px 12px", borderRadius: 8 }}>{credit}</div>
       ) : null}
     </AbsoluteFill>
   );

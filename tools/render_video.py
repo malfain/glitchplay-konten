@@ -1796,7 +1796,7 @@ def render_item_post(item, idx, date, outdir, tmp):
             print(f"[post] lingkaran: {e}", file=sys.stderr)
     cover = news_cover(item, []) or {}
     props = {"title": cover.get("title") or item.get("judul", ""), "main": f"_render/{main_jpg.name}",
-             "tag": cover.get("tag"), "credit": ("Foto: " + ", ".join(credits)) if credits else None, "inset": inset}
+             "tag": "ESPORTS NEWS" if item.get("segmen") == "esports" else "GAME NEWS", "credit": ("Foto: " + ", ".join(credits)) if credits else None, "inset": inset}
     props = {k: v for k, v in props.items() if v}
     tmp.mkdir(parents=True, exist_ok=True)
     pf = tmp / "props.json"
