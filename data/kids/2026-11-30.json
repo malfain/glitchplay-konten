@@ -1,0 +1,503 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "kategori": "Luar Angkasa",
+      "judul": "6 fakta seru Jupiter: badai raksasa, hari 10 jam, muat 1.000 Bumi",
+      "ringkasan": "Jupiter punya badai Bintik Merah lebih lebar dari Bumi, hari hanya sekitar 10 jam, muat lebih dari 1.000 Bumi, tanpa permukaan padat karena planet gas, lebih berat dari semua planet lain digabung, dan lebih dari 90 bulan.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + penasaran",
+      "hook": {
+        "judul": "Planet yang muat lebih dari 1.000 Bumi, ini rahasianya",
+        "tiga_detik": "Ada badai raksasa yang lebih besar dari Bumi!",
+        "layar": "BADAI RAKSASA!",
+        "visual": "planet Jupiter dengan badai merah besar di luar angkasa"
+      },
+      "hook_layar": "BADAI RAKSASA!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "caption": "6 fakta seru Jupiter, planet raksasa dengan badai lebih besar dari Bumi! 🪐",
+      "hashtags": [
+        "#faktaseru",
+        "#jupiter",
+        "#belajarsains"
+      ],
+      "sumber": [
+        {
+          "nama": "NASA Science: Jupiter",
+          "url": "https://science.nasa.gov/jupiter/"
+        },
+        {
+          "nama": "NASA Space Place: All About Jupiter",
+          "url": "https://spaceplace.nasa.gov/all-about-jupiter/en/"
+        },
+        {
+          "nama": "Britannica Kids: Jupiter",
+          "url": "https://kids.britannica.com/students/article/Jupiter/345009"
+        },
+        {
+          "nama": "Star Walk: Jupiter facts",
+          "url": "https://starwalk.space/en/news/jupiter-explained-the-mind-blowing-facts"
+        },
+        {
+          "nama": "Space-Facts: Jupiter",
+          "url": "https://space-facts.com/jupiter/"
+        }
+      ],
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Ada badai raksasa yang lebih besar dari Bumi!",
+        "Hari di planet itu juga cuma sepuluh jam!",
+        "Planet itu adalah Jupiter, raja para planet!",
+        "Yuk, kita terbang ke luar angkasa untuk mengenal enam fakta serunya!",
+        "Fakta pertama. Jupiter punya badai Bintik Merah Raksasa.",
+        "Badai itu lebih lebar dari planet Bumi kita!",
+        "Di dalamnya, angin berputar sangat kencang seperti pusaran raksasa.",
+        "Tapi fakta kedua lebih aneh lagi!",
+        "Fakta kedua. Satu hari di Jupiter cuma sekitar sepuluh jam.",
+        "Itu hari terpendek di seluruh Tata Surya!",
+        "Jupiter berputar cepat sekali, padahal tubuhnya sangat besar.",
+        "Fakta ketiga. Jupiter muat lebih dari seribu Bumi di dalamnya.",
+        "Kalau Jupiter sebuah wadah, Bumi cuma kelereng kecil.",
+        "Jadi Jupiter memang planet terbesar di Tata Surya!",
+        "Fakta keempat. Jupiter tidak punya tanah untuk berdiri.",
+        "Jupiter adalah planet gas raksasa, isinya sebagian besar gas.",
+        "Jadi, kalau kita ke sana, tidak ada tempat untuk mendarat.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta kelima. Jupiter lebih berat dari semua planet lain digabung.",
+        "Beratnya lebih dari dua kali berat semua planet lainnya!",
+        "Fakta keenam. Jupiter punya lebih dari sembilan puluh bulan.",
+        "Para ilmuwan terus menemukan bulan baru di sana.",
+        "Hebat, kan?",
+        "Sekarang kuis! Planet apa yang punya badai lebih besar dari Bumi?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada badai raksasa lain!"
+      ],
+      "subtitle": [
+        "Ada badai raksasa yang lebih besar dari Bumi!",
+        "Hari di planet itu juga cuma 10 jam!",
+        "Planet itu adalah Jupiter, raja para planet!",
+        "Yuk, kita terbang ke luar angkasa untuk mengenal 6 fakta serunya!",
+        "Fakta pertama. Jupiter punya badai Bintik Merah Raksasa.",
+        "Badai itu lebih lebar dari planet Bumi kita!",
+        "Di dalamnya, angin berputar sangat kencang seperti pusaran raksasa.",
+        "Tapi fakta kedua lebih aneh lagi!",
+        "Fakta kedua. Satu hari di Jupiter cuma sekitar 10 jam.",
+        "Itu hari terpendek di seluruh Tata Surya!",
+        "Jupiter berputar cepat sekali, padahal tubuhnya sangat besar.",
+        "Fakta ketiga. Jupiter muat lebih dari 1.000 Bumi di dalamnya.",
+        "Kalau Jupiter sebuah wadah, Bumi cuma kelereng kecil.",
+        "Jadi Jupiter memang planet terbesar di Tata Surya!",
+        "Fakta keempat. Jupiter tidak punya tanah untuk berdiri.",
+        "Jupiter adalah planet gas raksasa, isinya sebagian besar gas.",
+        "Jadi, kalau kita ke sana, tidak ada tempat untuk mendarat.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta kelima. Jupiter lebih berat dari semua planet lain digabung.",
+        "Beratnya lebih dari dua kali berat semua planet lainnya!",
+        "Fakta keenam. Jupiter punya lebih dari 90 bulan.",
+        "Para ilmuwan terus menemukan bulan baru di sana.",
+        "Hebat, kan?",
+        "Sekarang kuis! Planet apa yang punya badai lebih besar dari Bumi?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada badai raksasa lain!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BADAI RAKSASA!",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:03",
+          "teks": "HARI CUMA 10 JAM",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:07",
+          "teks": "PLANET JUPITER!",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:10",
+          "teks": "6 FAKTA SERU",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:15",
+          "teks": "#1 BADAI BINTIK MERAH",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:18",
+          "teks": "LEBIH LEBAR DARI BUMI",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:28",
+          "teks": "#2 HARI CUMA 10 JAM",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:32",
+          "teks": "HARI TERPENDEK!",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:39",
+          "teks": "#3 MUAT 1.000 BUMI",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:43",
+          "teks": "BUMI CUMA KELERENG",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:50",
+          "teks": "#4 TANPA TANAH",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "0:53",
+          "teks": "PLANET GAS RAKSASA",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:05",
+          "teks": "#5 SUPER BERAT",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:09",
+          "teks": "2 KALI SEMUA PLANET",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:13",
+          "teks": "#6 90+ BULAN",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:21",
+          "teks": "HEBAT, KAN?",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:21",
+          "teks": "KUIS! PLANET APA?",
+          "visual": "planet Jupiter"
+        },
+        {
+          "t": "1:30",
+          "teks": "SUBSCRIBE!",
+          "visual": "planet Jupiter"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "luarangkasa",
+          "prompt": "Jupiter with its giant red storm floating in dark space, realistic space photo"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Close-up photo of Jupiter swirling orange and white cloud bands with the Great Red Spot, taken from a spacecraft"
+        },
+        {
+          "kalimat": 8,
+          "3d": "tatasurya",
+          "prompt": "Jupiter among the planets of the solar system, space view"
+        },
+        {
+          "kalimat": 11,
+          "3d": "bumi",
+          "prompt": "Small blue Earth globe next to a huge planet, space view"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "Swirling thick gas clouds in orange, brown and white bands, abstract close-up of a gas planet atmosphere"
+        },
+        {
+          "kalimat": 18,
+          "3d": "tatasurya",
+          "prompt": "The solar system with giant Jupiter and smaller planets orbiting the Sun"
+        },
+        {
+          "kalimat": 20,
+          "3d": "luarangkasa",
+          "prompt": "Jupiter with several small moons orbiting in space"
+        },
+        {
+          "kalimat": 23,
+          "prompt": "A group of cheerful children looking at a model of the solar system in a bright classroom"
+        }
+      ],
+      "youtube": {
+        "judul": "Planet yang muat lebih dari 1.000 Bumi! 🪐 #Shorts",
+        "deskripsi": "Jupiter adalah planet terbesar di Tata Surya. Yuk kenalan dengan 6 fakta serunya!\n\n1. Badai Bintik Merah lebih lebar dari Bumi\n2. Satu hari cuma sekitar 10 jam\n3. Muat lebih dari 1.000 Bumi\n4. Planet gas, tidak ada tanah untuk berdiri\n5. Lebih berat dari semua planet lain digabung\n6. Punya lebih dari 90 bulan\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA Science, NASA Space Place, Britannica Kids.",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "jupiter",
+          "planet",
+          "luar angkasa",
+          "tata surya",
+          "belajar sains",
+          "fakta anak",
+          "video anak"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Tumbuhan",
+      "judul": "5 fakta seru pohon: tertua 4.800 tahun, tertinggi 116 meter, jaringan akar",
+      "ringkasan": "Pohon bristlecone Methuselah berumur sekitar 4.800 tahun, umur pohon dapat dihitung dari cincin tahunnya, pohon redwood Hyperion setinggi sekitar 116 meter, daun menghasilkan oksigen lewat fotosintesis, dan akar pohon terhubung jamur dalam jaringan yang disebut Wood Wide Web.",
+      "status_fakta": "resmi",
+      "hook_formula": "Angka spesifik + penasaran",
+      "hook": {
+        "judul": "Pohon tertua berumur 4.800 tahun, tahu dari mana?",
+        "tiga_detik": "Ada pohon yang hidup hampir lima ribu tahun!",
+        "layar": "UMURNYA RIBUAN TAHUN!",
+        "visual": "pohon pinus tua berbatang berliku di lereng gunung berbatu"
+      },
+      "hook_layar": "UMURNYA RIBUAN TAHUN!",
+      "skor_viral": 7,
+      "jam_posting": "18:45",
+      "caption": "5 fakta seru pohon, dari yang tertua sampai jaringan rahasia di bawah tanah! 🌳",
+      "hashtags": [
+        "#faktaseru",
+        "#pohon",
+        "#belajarsains"
+      ],
+      "sumber": [
+        {
+          "nama": "Great Basin National Park (NPS): Bristlecone Pines",
+          "url": "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm"
+        },
+        {
+          "nama": "Live Science: The oldest tree in the world",
+          "url": "https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups"
+        },
+        {
+          "nama": "Smithsonian Magazine: Oldest living tree",
+          "url": "https://www.smithsonianmag.com/blogs/smithsonian-books/2023/10/12/oldest-living-tree/"
+        },
+        {
+          "nama": "Britannica: Bristlecone pine",
+          "url": "https://www.britannica.com/plant/bristlecone-pine"
+        },
+        {
+          "nama": "Fun Kids: Top 10 facts about trees",
+          "url": "https://www.funkidslive.com/learn/top-10-facts/top-10-facts-about-trees/"
+        },
+        {
+          "nama": "Teach Starter: 50 fun facts about trees",
+          "url": "https://www.teachstarter.com/us/blog/fun-facts-about-trees-kids/"
+        }
+      ],
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Ada pohon yang hidup hampir lima ribu tahun!",
+        "Dia masih berdiri kokoh sampai sekarang.",
+        "Pohon memang makhluk hidup yang luar biasa!",
+        "Yuk, kenalan dengan lima fakta serunya!",
+        "Fakta pertama. Pohon tertua berumur ribuan tahun.",
+        "Namanya Methuselah, sejenis pohon pinus bristlecone di Amerika Serikat.",
+        "Umurnya sekitar empat ribu delapan ratus tahun.",
+        "Tapi fakta kedua bikin kita bisa menebak umur pohon!",
+        "Fakta kedua. Umur pohon bisa dihitung dari cincinnya.",
+        "Pada batang pohon ada lingkaran seperti sasaran panah.",
+        "Biasanya satu lingkaran berarti satu tahun.",
+        "Lingkaran yang lebar tandanya tahun yang bagus untuk tumbuh.",
+        "Fakta ketiga. Pohon tertinggi di dunia bernama Hyperion.",
+        "Tingginya sekitar seratus enam belas meter!",
+        "Itu pohon redwood yang tumbuh di California, Amerika Serikat.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta keempat. Daun membuat makanan dari sinar matahari.",
+        "Proses itu menyerap karbon dioksida dan menghasilkan oksigen.",
+        "Oksigen itulah yang kita hirup setiap hari!",
+        "Fakta kelima. Akar pohon punya jaringan rahasia di dalam tanah.",
+        "Akar itu terhubung dengan jamur kecil yang hidup di tanah.",
+        "Ilmuwan menyebutnya wood wide web, mirip internet pohon.",
+        "Lewat jaringan itu, pohon bisa berbagi zat makanan.",
+        "Hebat, kan?",
+        "Sekarang kuis! Pohon menghasilkan gas apa yang kita hirup?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada pohon tua lain!"
+      ],
+      "subtitle": [
+        "Ada pohon yang hidup hampir 5.000 tahun!",
+        "Dia masih berdiri kokoh sampai sekarang.",
+        "Pohon memang makhluk hidup yang luar biasa!",
+        "Yuk, kenalan dengan 5 fakta serunya!",
+        "Fakta pertama. Pohon tertua berumur ribuan tahun.",
+        "Namanya Methuselah, sejenis pohon pinus bristlecone di Amerika Serikat.",
+        "Umurnya sekitar 4.800 tahun.",
+        "Tapi fakta kedua bikin kita bisa menebak umur pohon!",
+        "Fakta kedua. Umur pohon bisa dihitung dari cincinnya.",
+        "Pada batang pohon ada lingkaran seperti sasaran panah.",
+        "Biasanya satu lingkaran berarti satu tahun.",
+        "Lingkaran yang lebar tandanya tahun yang bagus untuk tumbuh.",
+        "Fakta ketiga. Pohon tertinggi di dunia bernama Hyperion.",
+        "Tingginya sekitar 116 meter!",
+        "Itu pohon redwood yang tumbuh di California, Amerika Serikat.",
+        "Hebat banget, kan? Tapi masih ada dua fakta lagi!",
+        "Fakta keempat. Daun membuat makanan dari sinar matahari.",
+        "Proses itu menyerap karbon dioksida dan menghasilkan oksigen.",
+        "Oksigen itulah yang kita hirup setiap hari!",
+        "Fakta kelima. Akar pohon punya jaringan rahasia di dalam tanah.",
+        "Akar itu terhubung dengan jamur kecil yang hidup di tanah.",
+        "Ilmuwan menyebutnya wood wide web, mirip internet pohon.",
+        "Lewat jaringan itu, pohon bisa berbagi zat makanan.",
+        "Hebat, kan?",
+        "Sekarang kuis! Pohon menghasilkan gas apa yang kita hirup?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya, siapa tahu ada pohon tua lain!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "UMURNYA RIBUAN TAHUN!",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:03",
+          "teks": "MASIH BERDIRI KOKOH",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:09",
+          "teks": "5 FAKTA SERU",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:12",
+          "teks": "#1 POHON TERTUA",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:15",
+          "teks": "METHUSELAH",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:18",
+          "teks": "SEKITAR 4.800 TAHUN",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:25",
+          "teks": "#2 HITUNG CINCIN",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:32",
+          "teks": "1 LINGKARAN = 1 TAHUN",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:39",
+          "teks": "#3 POHON TERTINGGI",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:42",
+          "teks": "SEKITAR 116 METER!",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:52",
+          "teks": "#4 DAUN BUAT OKSIGEN",
+          "visual": "pohon"
+        },
+        {
+          "t": "0:59",
+          "teks": "KITA HIRUP OKSIGEN",
+          "visual": "pohon"
+        },
+        {
+          "t": "1:02",
+          "teks": "#5 JARINGAN RAHASIA",
+          "visual": "pohon"
+        },
+        {
+          "t": "1:11",
+          "teks": "WOOD WIDE WEB",
+          "visual": "pohon"
+        },
+        {
+          "t": "1:18",
+          "teks": "HEBAT, KAN?",
+          "visual": "pohon"
+        },
+        {
+          "t": "1:18",
+          "teks": "KUIS! GAS APA?",
+          "visual": "pohon"
+        },
+        {
+          "t": "1:27",
+          "teks": "SUBSCRIBE!",
+          "visual": "pohon"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "alam",
+          "prompt": "An ancient twisted bristlecone pine on a rocky mountain slope at golden hour"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Close-up of the gnarled weathered trunk of an ancient bristlecone pine, soft light"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Macro photo of the growth rings of a tree trunk cross-section, warm light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "alam",
+          "prompt": "Looking up at a giant coast redwood tree in a misty California forest"
+        },
+        {
+          "kalimat": 16,
+          "3d": "alam",
+          "prompt": "Sunlight shining through green leaves of a tree canopy"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "Tree roots spreading in dark soil with tiny white fungus threads, macro photo"
+        },
+        {
+          "kalimat": 21,
+          "3d": "alam",
+          "prompt": "A peaceful green forest with many trees on a sunny day"
+        },
+        {
+          "kalimat": 24,
+          "prompt": "Cheerful children hugging a big tree in a sunny park"
+        }
+      ],
+      "youtube": {
+        "judul": "Pohon tertua berumur 4.800 tahun! 🌳 #Shorts",
+        "deskripsi": "Pohon bisa hidup sangat lama dan tumbuh sangat tinggi. Yuk kenalan dengan 5 fakta serunya!\n\n1. Pohon tertua berumur sekitar 4.800 tahun\n2. Umur pohon dihitung dari cincinnya\n3. Pohon tertinggi, Hyperion, sekitar 116 meter\n4. Daun menghasilkan oksigen\n5. Akar terhubung jaringan jamur di dalam tanah\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NPS, Live Science, Smithsonian, Britannica.",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "pohon",
+          "tumbuhan",
+          "alam",
+          "belajar sains",
+          "fakta anak",
+          "video anak",
+          "hutan"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}
