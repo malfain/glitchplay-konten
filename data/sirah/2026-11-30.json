@@ -261,7 +261,11 @@
           "nama": "Kompas: Kisah Masuk Islamnya Hamzah dan Umar",
           "url": "https://cahaya.kompas.com/doa-dan-niat/25I05064334390/kisah-masuk-islamnya-hamzah-bin-abdul-muthalib-dan-umar-bin-khattab"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-01-eps-17-masuk-islamnya-hamzah-dan-umar-bi.mp4",
+      "poster": "video/sirah/2026-11-30/01-eps-17-masuk-islamnya-hamzah-dan-umar-bi.jpg",
+      "video_durasi": 87.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 18,
@@ -522,7 +526,11 @@
           "nama": "Detik Hikmah: Kisah Pemboikotan Kaum Quraisy terhadap Bani Hasyim",
           "url": "https://www.detik.com/hikmah/kisah/d-7067888/kisah-pemboikotan-kaum-quraisy-terhadap-bani-hasyim"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-02-eps-18-pemboikotan-di-lembah-syi-b-abi-t.mp4",
+      "poster": "video/sirah/2026-11-30/02-eps-18-pemboikotan-di-lembah-syi-b-abi-t.jpg",
+      "video_durasi": 94.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 19,
@@ -790,7 +798,11 @@
           "nama": "YDSF: Belajar dari Amul Huzni",
           "url": "https://ydsf.org/berita/belajar-dari-amu-al-huzni-tahun-kesedihan-rasulullah-saw-ydsf-ZCAtWd0"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-03-eps-19-tahun-kesedihan-wafatnya-khadijah.mp4",
+      "poster": "video/sirah/2026-11-30/03-eps-19-tahun-kesedihan-wafatnya-khadijah.jpg",
+      "video_durasi": 98.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
