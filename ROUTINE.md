@@ -74,8 +74,10 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
    istilah game tetap bahasa Inggris, voiceover TTS.
 2. **Radar** — cari berita **24–48 jam terakhir**. Prioritas:
    - **segmen game**: rilis game besar, update/patch/season, harga & diskon di
-     Indonesia, game lokal, kabar industri game. **Sumber utama: IGN Southeast Asia
-     (https://sea.ign.com/)**: cek berita terbarunya setiap shift (WebFetch halaman
+     Indonesia, game lokal, kabar industri game. **Khusus 5 postingan gambar**
+     (`"format": "foto"`), sumber utama berita game-nya **IGN Southeast Asia
+     (https://sea.ign.com/)**; **5 reel video tidak memakai IGN** (pakai sumber lain
+     seperti biasa, dan topik reel jangan sama dengan topik dari IGN). Cek berita IGN terbaru setiap shift (WebFetch halaman
      depan / `https://sea.ign.com/news`; kalau diblokir, WebSearch
      `site:sea.ign.com` + nama game / "news" untuk 24–48 jam terakhir). Topik dari IGN
      tetap diverifikasi di 1 situs lain (IGN + 1 = 2 sumber), ditulis dengan kalimat
@@ -289,10 +291,12 @@ detik pertama & thumbnail grid IG), gaya akun berita game Indonesia:
 
 ## Postingan gambar (5 per hari)
 
-Selain 5 reel, buat **5 postingan gambar feed** (1080x1350) bergaya akun berita game:
+Selain 5 reel, buat **5 postingan gambar feed** (1080x1350) bergaya akun berita game.
+**Sumber utama berita game untuk postingan gambar: IGN Southeast Asia (sea.ign.com)**
+(lihat Radar); berita esports/streamer tetap dari sumber esports biasa.
 gambar asli besar + lingkaran foto + judul besar dengan kotak merah. Studio yang
 menggambar desainnya; tim cukup mengisi data. **Topiknya beda dari 5 reel** (berita
-peringkat 6–10 dari kandidat yang lolos Detektif, campuran game & esports/streamer).
+pilihan terbaik dari kandidat IGN SEA + esports/streamer yang lolos Detektif).
 Tidak pakai suara narator (hemat kuota).
 
 - `"format": "foto"`, plus `segmen`, `kategori`, `judul`, `ringkasan`, `status_fakta`,
