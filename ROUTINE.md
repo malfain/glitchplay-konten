@@ -78,7 +78,8 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      (`"format": "foto"`), sumber utama berita game-nya **IGN Southeast Asia
      (https://sea.ign.com/)**; **5 reel video tidak memakai IGN** (pakai sumber lain
      seperti biasa, dan topik reel jangan sama dengan topik dari IGN). Cek berita IGN terbaru setiap shift (WebFetch halaman
-     depan / `https://sea.ign.com/news`; kalau diblokir, WebSearch
+     depan `https://sea.ign.com/`, daftar berita terbaru ada di sana; `/news` tidak
+     ada; kalau diblokir, WebSearch
      `site:sea.ign.com` + nama game / "news" untuk 24–48 jam terakhir). Topik dari IGN
      tetap diverifikasi di 1 situs lain (IGN + 1 = 2 sumber), ditulis dengan kalimat
      sendiri (jangan salin artikel/judul IGN), dan **jangan ambil gambar dari IGN**
