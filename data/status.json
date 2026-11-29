@@ -56,12 +56,27 @@
       "t": "2026-11-30T05:10:35+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-11-30",
-      "t": "2026-11-30T05:12:45+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-11-30T05:24:55+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-11-30T05:24:55+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-11-30T05:18:01+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru pohon: tertua 4.800 t"
+    },
+    {
+      "t": "2026-11-30T05:12:46+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru Jupiter: badai raksas"
+    },
     {
       "t": "2026-11-30T05:12:45+07:00",
       "agen": "asisten",
@@ -346,23 +361,8 @@
       "t": "2026-11-29T05:09:22+07:00",
       "agen": "strategist",
       "pesan": "[Anak] Hook & jam posting"
-    },
-    {
-      "t": "2026-11-29T05:09:22+07:00",
-      "agen": "detektif",
-      "pesan": "[Anak] Fakta lolos 2 sumber, 2 tema"
-    },
-    {
-      "t": "2026-11-29T05:09:22+07:00",
-      "agen": "radar",
-      "pesan": "[Anak] 2 tema: lumba-lumba & petir"
-    },
-    {
-      "t": "2026-11-29T05:09:22+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
     }
   ],
-  "updated_at": "2026-11-30T05:12:45+07:00",
+  "updated_at": "2026-11-30T05:24:55+07:00",
   "kesimpulan_t": "2026-11-30T05:10:42+07:00"
 }

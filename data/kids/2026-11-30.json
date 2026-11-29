@@ -248,7 +248,11 @@
           "video anak"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/kids-01-6-fakta-seru-jupiter-badai-raksasa-hari.mp4",
+      "poster": "video/kids/2026-11-30/01-6-fakta-seru-jupiter-badai-raksasa-hari.jpg",
+      "video_durasi": 87.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tumbuhan",
@@ -497,7 +501,11 @@
           "hutan"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/kids-02-5-fakta-seru-pohon-tertua-4-800-tahun-te.mp4",
+      "poster": "video/kids/2026-11-30/02-5-fakta-seru-pohon-tertua-4-800-tahun-te.jpg",
+      "video_durasi": 92.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
