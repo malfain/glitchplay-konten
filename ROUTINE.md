@@ -74,7 +74,14 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
    istilah game tetap bahasa Inggris, voiceover TTS.
 2. **Radar** — cari berita **24–48 jam terakhir**. Prioritas:
    - **segmen game**: rilis game besar, update/patch/season, harga & diskon di
-     Indonesia, game lokal, kabar industri game
+     Indonesia, game lokal, kabar industri game. **Sumber utama: IGN Southeast Asia
+     (https://sea.ign.com/)**: cek berita terbarunya setiap shift (WebFetch halaman
+     depan / `https://sea.ign.com/news`; kalau diblokir, WebSearch
+     `site:sea.ign.com` + nama game / "news" untuk 24–48 jam terakhir). Topik dari IGN
+     tetap diverifikasi di 1 situs lain (IGN + 1 = 2 sumber), ditulis dengan kalimat
+     sendiri (jangan salin artikel/judul IGN), dan **jangan ambil gambar dari IGN**
+     (gambar tetap dari Steam/trailer/YouTube resmi atau AI). IGN boleh dicantumkan di
+     `sumber`
    - **segmen esports**: MPL ID, MDL, FFWS/FFIM, PMGC/PMPL, VCT, M-series,
      SEA Games/esports nasional, tim & pemain Indonesia, roster/transfer,
      streamer & kreator game Indonesia (prestasi, event, kolaborasi; bukan gosip
