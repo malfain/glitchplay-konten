@@ -1,4 +1,5 @@
-import { CalculateMetadataFunction, Composition } from "remotion";
+import { CalculateMetadataFunction, Composition, Still } from "remotion";
+import { NewsPost, newsPostSchema } from "./NewsPost";
 import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
@@ -64,6 +65,14 @@ export const RemotionRoot: React.FC = () => {
           { text: "jantung!", start: 2.9, end: 3.6, chunk: 2 },
         ],
       }}
+    />
+    <Still
+      id="NewsPost"
+      component={NewsPost}
+      width={1080}
+      height={1350}
+      schema={newsPostSchema}
+      defaultProps={{ title: "CONTOH *JUDUL BERITA* GAME HARI INI", main: "profile.jpg", inset: "profile.jpg", tag: "TODAY HIGHLIGHT" }}
     />
     </>
   );

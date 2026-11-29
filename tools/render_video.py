@@ -1340,11 +1340,12 @@ def game_screens(title):
     return [], None
 
 
-def game_image(title, n, out_jpg):
-    """n-th official screenshot of `title`, cropped to a 1080x1920 cover. Raises if the game has no screenshots."""
+def game_image(title, n, out_jpg, size=(1080, 1920)):
+    """n-th official screenshot of `title`, cropped to a cover of `size`. Raises if the game has no screenshots."""
     import hashlib
     IMG_CACHE.mkdir(parents=True, exist_ok=True)
-    cached = IMG_CACHE / ("g" + hashlib.sha1(f"{title}|{n}".encode()).hexdigest()[:15] + ".jpg")
+    w, h = size
+    cached = IMG_CACHE / ("g" + hashlib.sha1(f"{title}|{n}|{w}x{h}".encode()).hexdigest()[:15] + ".jpg")
     if not cached.exists():
         shots, src = game_screens(title)
         if not shots:
@@ -1352,7 +1353,7 @@ def game_image(title, n, out_jpg):
         raw = cached.with_suffix(".raw")
         _download(shots[n % len(shots)], raw)
         run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw),
-             "-vf", "scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920", "-q:v", "3", str(cached)])
+             "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}", "-q:v", "3", str(cached)])
         raw.unlink()
     shutil.copy(cached, out_jpg)
 
@@ -1719,6 +1720,99 @@ def _gh(*args, check=True):
     return r
 
 
+def trailer_frame(title, n, out_jpg, size=(1080, 1350)):
+    """A still from an official Steam trailer of `title` (n picks the trailer / moment), cropped to `size`."""
+    import hashlib
+    IMG_CACHE.mkdir(parents=True, exist_ok=True)
+    w, h = size
+    cached = IMG_CACHE / ("tf" + hashlib.sha1(f"{title}|{n}|{w}x{h}".encode()).hexdigest()[:14] + ".jpg")
+    if not cached.exists():
+        movies = [m for m in (steam_app(title) or {}).get("movies", []) if m.get("hls_h264")]
+        if not movies:
+            raise RuntimeError(f"trailer '{title}' tidak ditemukan")
+        mv = movies[n % len(movies)]
+        run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-ss", str(25 + 9 * (n // len(movies))), "-i", mv["hls_h264"],
+             "-frames:v", "1", "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}",
+             "-q:v", "3", str(cached)])
+    shutil.copy(cached, out_jpg)
+
+
+def source_image(spec, out_jpg, size, used):
+    """One picture of a feed post from its real source. spec: {"game": ..} official screenshot, {"trailer": ..} trailer
+    still, {"yt_foto": .., "streamer": ..} the streamer's own video, each with an optional "prompt" (AI) fallback.
+    Returns the credit text ("" for AI)."""
+    w, h = size
+    tries = []
+    if spec.get("yt_foto"):
+        tries.append(lambda: "YouTube " + yt_photo(spec["yt_foto"], spec.get("streamer") or "", out_jpg))
+    if spec.get("trailer"):
+        tries.append(lambda: (trailer_frame(spec["trailer"], int(spec.get("n", 0)), out_jpg, size), "Trailer resmi")[1])
+    if spec.get("game"):
+        tries.append(lambda: (game_image(spec["game"], int(spec.get("n", 0)), out_jpg, size), "Steam")[1])
+    for t in tries:
+        try:
+            credit = t()
+            if spec.get("yt_foto"):  # thumbnails are 16:9: crop to the post shape
+                tmp = out_jpg.with_suffix(".src.jpg")
+                out_jpg.rename(tmp)
+                run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(tmp), "-vf",
+                     f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}", "-q:v", "3", str(out_jpg)])
+                tmp.unlink()
+            return credit
+        except Exception as e:
+            print(f"[post] {spec}: {e}", file=sys.stderr)
+    if spec.get("prompt"):
+        try:
+            cf_image(spec["prompt"], out_jpg)
+            return ""
+        except RuntimeError as e:
+            if "kuota gambar" in str(e) and pool_image(spec["prompt"], out_jpg, used, ()):
+                return ""
+            print(f"[post] AI: {e}", file=sys.stderr)
+    raise RuntimeError(f"tidak ada gambar untuk {spec}")
+
+
+def render_item_post(item, idx, date, outdir, tmp):
+    """Instagram feed news post: a 1080x1350 picture (real source pictures, AI only as fallback). No voice, no video."""
+    g = item.get("gambar") or {}
+    if not g.get("utama"):
+        raise RuntimeError("item foto belum punya 'gambar.utama'")
+    pub = REMOTION / "public" / "_render"
+    pub.mkdir(parents=True, exist_ok=True)
+    key = f"post-{date}-{idx + 1:02d}"
+    used, credits = set(), []
+    main_jpg = pub / f"{key}-main.jpg"
+    c = source_image(g["utama"], main_jpg, (1080, 1350), used)
+    credits += [c] if c else []
+    inset = None
+    if g.get("lingkaran"):
+        ins = pub / f"{key}-inset.jpg"
+        try:
+            c = source_image(g["lingkaran"], ins, (600, 600), used)
+            inset = f"_render/{ins.name}"
+            if c and c not in credits:
+                credits.append(c)
+        except RuntimeError as e:
+            print(f"[post] lingkaran: {e}", file=sys.stderr)
+    cover = news_cover(item, []) or {}
+    props = {"title": cover.get("title") or item.get("judul", ""), "main": f"_render/{main_jpg.name}",
+             "tag": cover.get("tag"), "credit": ("Foto: " + ", ".join(credits)) if credits else None, "inset": inset}
+    props = {k: v for k, v in props.items() if v}
+    tmp.mkdir(parents=True, exist_ok=True)
+    pf = tmp / "props.json"
+    pf.write_text(json.dumps(props, ensure_ascii=False))
+    outdir.mkdir(parents=True, exist_ok=True)
+    out = outdir / f"{idx + 1:02d}-{slug(item.get('judul', 'post'))}.jpg"
+    r = subprocess.run([shutil.which("npx") or "npx", "remotion", "still", "NewsPost", str(out), f"--props={pf}",
+                        "--image-format=jpeg", "--jpeg-quality=92", "--license-key=free-license", "--log=error"],
+                       cwd=REMOTION, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    if r.returncode != 0:
+        raise RuntimeError("remotion still gagal: " + (r.stderr or r.stdout)[-800:])
+    for x in (main_jpg, pub / f"{key}-inset.jpg"):
+        x.unlink(missing_ok=True)
+    return out
+
+
 def release_upload(mp4, date):
     tag = f"video-{date}"
     if _gh("release", "view", tag, check=False).returncode != 0:
@@ -1761,6 +1855,9 @@ def release_prune(days):
 
 
 def video_ready(it):
+    if it.get("format") == "foto":
+        f = it.get("foto")
+        return bool(f) and (ROOT / f).exists()
     v = it.get("video")
     return bool(v) and (v.startswith("https://") or (ROOT / v).exists())
 
@@ -1837,11 +1934,24 @@ def main():
             subprocess.run([str(ROOT / "tools/publish.sh"), f"status: studio render {a.date}"], check=False)
     for n, i in enumerate(todo, 1):
         it = items[i]
-        if n > 1 and a.style == "remotion" and TTS == "gemini":
+        if n > 1 and a.style == "remotion" and TTS == "gemini" and it.get("format") != "foto":
             import time
             time.sleep(20)  # stay under the free tier's per-minute limit
         if not a.no_status:
             status("agent", CH["agent"], "kerja", f"Render video {n}/{len(todo)}: {it.get('judul', '')[:34]}")
+        if it.get("format") == "foto":  # feed picture post: no voice, no video
+            try:
+                jpg = render_item_post(it, i, a.date, outdir, tmp_root / f"{a.date}-{i}")
+            except Exception as e:
+                print(f"[{i + 1}] gagal: {e}", file=sys.stderr)
+                if not a.no_status:
+                    status("agent", CH["agent"], "error", f"Gambar {i + 1} gagal: {str(e)[:40]}")
+                continue
+            it["foto"] = it["poster"] = str(jpg.relative_to(ROOT))
+            f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            done += 1
+            print(f"[{i + 1}] {jpg.name}  gambar  {jpg.stat().st_size // 1024} KB")
+            continue
         try:
             fn = {"remotion": render_item_remotion, "photo": render_item_photo, "anim": render_item_anim, "glitch": render_item}[a.style]
             if a.style == "photo" and not it.get("adegan"):

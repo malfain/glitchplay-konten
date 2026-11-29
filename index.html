@@ -783,8 +783,19 @@ function renderItem(it, n, ctx) {
   const el = document.createElement("article");
   el.className = "item";
   const rumor = it.status_fakta === "rumor";
-  el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform ${it.youtube ? "yt" : "ig"}">${it.youtube ? (it.youtube.channel || "YouTube") : "Instagram"}</span>${it.episode ? `<span class="t2">Episode ${esc(it.episode)}</span>` : ""}<span class="t2">#${n}</span>${it.segmen ? `<span class="t2">${it.segmen === "esports" ? "🏆 Esports" : "🎮 Game"}</span>` : ""}<span class="t2 k">${esc(it.kategori)}</span><span class="t2 ${rumor ? "rumor" : "resmi"}">${rumor ? "Rumor / belum resmi" : "Resmi"}</span>${it.durasi_detik ? `<span class="t2">±${esc(it.durasi_detik)} dtk</span>` : ""}${ctx ? `<button class="del" type="button">🗑️ Hapus</button>` : ""}</div><h4>${esc(it.judul)}</h4><p>${esc(it.ringkasan)}</p></div>`;
-  if (it.video) {
+  el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform ${it.youtube ? "yt" : "ig"}">${it.youtube ? (it.youtube.channel || "YouTube") : "Instagram"}</span>${it.episode ? `<span class="t2">Episode ${esc(it.episode)}</span>` : ""}<span class="t2">#${n}</span>${it.segmen ? `<span class="t2">${it.segmen === "esports" ? "🏆 Esports" : "🎮 Game"}</span>` : ""}${!it.youtube ? `<span class="t2">${it.format === "foto" ? "🖼️ Postingan gambar" : "🎬 Reel"}</span>` : ""}<span class="t2 k">${esc(it.kategori)}</span><span class="t2 ${rumor ? "rumor" : "resmi"}">${rumor ? "Rumor / belum resmi" : "Resmi"}</span>${it.durasi_detik ? `<span class="t2">±${esc(it.durasi_detik)} dtk</span>` : ""}${ctx ? `<button class="del" type="button">🗑️ Hapus</button>` : ""}</div><h4>${esc(it.judul)}</h4><p>${esc(it.ringkasan)}</p></div>`;
+  if (it.format === "foto") {
+    const v = document.createElement("div");
+    if (it.foto) {
+      const name = it.foto.split("/").pop();
+      v.innerHTML = `<img class="vid" src="${esc(it.foto)}" alt="${esc(it.judul)}" loading="lazy" style="aspect-ratio:4/5;object-fit:contain;background:#000">
+      <div class="vid-bar"><a class="dl" href="${esc(it.foto)}" download="${esc(name)}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download gambar</a><span class="small muted" style="align-self:center">JPG 4:5 · postingan feed</span></div>`;
+    } else {
+      v.className = "novid";
+      v.textContent = "🖼️ Gambar sedang/akan dibuat oleh Studio. Caption sudah bisa dipakai.";
+    }
+    el.appendChild(v);
+  } else if (it.video) {
     const v = document.createElement("div");
     const name = it.video.split("/").pop();
     v.innerHTML = `<video class="vid" src="${esc(it.video)}" ${it.poster ? `poster="${esc(it.poster)}"` : ""} controls playsinline preload="none"></video>
@@ -801,7 +812,7 @@ function renderItem(it, n, ctx) {
     t.className = "mfk";
     t.innerHTML = (it.jam_posting ? `⏰ Posting terbaik jam <b>${esc(it.jam_posting)} WIB</b>` : "") +
       (it.skor_viral ? ` · 🚀 skor FYP <b>${esc(it.skor_viral)}/10</b>` : "") +
-      (!it.youtube ? "<br>🎵 Waktu upload di IG, tambahkan <b>musik yang lagi trending</b> dengan volume kecil (±10%) supaya suara narator tetap jelas." : "");
+      (!it.youtube ? (it.format === "foto" ? "<br>🎵 Waktu posting gambar di IG, boleh tambahkan <b>musik yang lagi trending</b> (fitur musik di postingan feed)." : "<br>🎵 Waktu upload di IG, tambahkan <b>musik yang lagi trending</b> dengan volume kecil (±10%) supaya suara narator tetap jelas.") : "");
     el.appendChild(t);
   }
   if (it.hook && (it.hook.judul || it.hook.tiga_detik || it.hook.layar)) {
@@ -825,9 +836,9 @@ function renderItem(it, n, ctx) {
     el.appendChild(n);
   }
   const vo = (it.naskah_vo || []).join("\n");
-  el.appendChild(section("🎙️ Naskah VO (TTS)", it.hook_formula ? "hook: " + it.hook_formula : "", `<pre>${esc(vo)}</pre>`, vo, !it.video));
+  if (vo) el.appendChild(section("🎙️ Naskah VO (TTS)", it.hook_formula ? "hook: " + it.hook_formula : "", `<pre>${esc(vo)}</pre>`, vo, !it.video));
   const rows = (it.teks_layar || []).map((r) => `<tr><td class="t">${esc(r.t)}</td><td class="s">${esc(r.teks)}</td><td class="v">${esc(r.visual)}</td></tr>`).join("");
-  el.appendChild(section("🖼️ Teks layar", (it.teks_layar || []).length + " kartu", `<table>${rows}</table>`, (it.teks_layar || []).map((r) => `${r.t}  ${r.teks}`).join("\n")));
+  if (rows) el.appendChild(section("🖼️ Teks layar", (it.teks_layar || []).length + " kartu", `<table>${rows}</table>`, (it.teks_layar || []).map((r) => `${r.t}  ${r.teks}`).join("\n")));
   if (it.youtube) {
     const y = it.youtube;
     el.appendChild(section("▶️ Judul YouTube", (y.judul || "").length + "/100", `<pre>${esc(y.judul)}</pre>`, y.judul, true));
@@ -851,7 +862,7 @@ function renderItem(it, n, ctx) {
     }
   } else {
     const cap = [it.caption, (it.hashtags || []).join(" ")].filter(Boolean).join("\n\n");
-    el.appendChild(section("✍️ Caption Instagram + hashtag", "", `<pre>${esc(cap)}</pre>`, cap, !it.video));
+    el.appendChild(section("✍️ Caption Instagram + hashtag", "", `<pre>${esc(cap)}</pre>`, cap, !it.video || it.format === "foto"));
   }
   if ((it.sumber || []).length) {
     const s = document.createElement("div");
@@ -907,7 +918,7 @@ function renderLog() {
 const REPO = "malfain/glitchplay-konten";
 const getTok = () => { try { return localStorage.getItem("gp-gh-token") || ""; } catch { return ""; } };
 const setTok = (t) => { try { t ? localStorage.setItem("gp-gh-token", t) : localStorage.removeItem("gp-gh-token"); } catch {} };
-const itemKey = (ch, date, it) => `${ch}|${date}|${it.video || it.judul}`;
+const itemKey = (ch, date, it) => `${ch}|${date}|${it.video || it.foto || it.judul}`;
 function deletedSet() { try { return new Set(JSON.parse(sessionStorage.getItem("gp-deleted") || "[]")); } catch { return new Set(); } }
 function markDeleted(k) { const s = deletedSet(); s.add(k); try { sessionStorage.setItem("gp-deleted", JSON.stringify([...s])); } catch {} }
 function toast(msg, ms = 3500) {

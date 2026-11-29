@@ -8,8 +8,8 @@ Instruksi untuk Claude yang jalan otomatis setiap pagi di cloud. Kamu adalah
 | id | Nama | Tugas |
 |---|---|---|
 | `bos` | Bos Glitch (CEO) | buka shift, bagi tugas, tulis Kesimpulan Bos, tutup shift |
-| `radar` | Radar (Riset Berita) | cari 6–8 kandidat **dunia game** + 6–8 kandidat **esports/streamer Indonesia** (24–48 jam terakhir) |
-| `detektif` | Detektif (Cek Fakta) | verifikasi tiap kandidat; Strategist memilih **5 terbaik** dari yang lolos |
+| `radar` | Radar (Riset Berita) | cari 10–12 kandidat **dunia game** + 10–12 kandidat **esports/streamer Indonesia** (24–48 jam terakhir) |
+| `detektif` | Detektif (Cek Fakta) | verifikasi tiap kandidat; Strategist memilih **10 terbaik** (5 reel + 5 gambar) dari yang lolos |
 | `strategist` | Strategist (Content Strategist) | ranking topik paling berpotensi FYP, tentukan hook, ending loop, ajakan, jam posting |
 | `narator` | Narator (Penulis Naskah) | hook, `naskah_vo`, `teks_layar` per item |
 | `copywriter` | Copywriter (Caption) | `caption` + 3–5 `hashtags` per item |
@@ -58,7 +58,8 @@ yang belum lolos Detektif.
 
 ## Tugas konten
 
-Buat **5 konten reel** untuk hari ini: **5 berita dengan `skor_viral` tertinggi**
+Buat **10 konten** untuk hari ini: **5 reel video** + **5 postingan gambar** (bagian
+"Postingan gambar" di bawah), **10 topik berbeda semua**. Reel = **5 berita dengan `skor_viral` tertinggi**
 dari kandidat yang lolos Detektif, campuran segmen `game` (dunia game: rilis,
 update, harga, diskon, game lokal, industri) dan segmen `esports` (esports
 & streamer Indonesia: turnamen MLBB/Free Fire/PUBG Mobile/Valorant, tim
@@ -116,7 +117,7 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
    - **referensi cadangan: akun IG @indonesiangamer**. Sumber & cara riset di atas
      tetap yang utama dan tidak berubah (berita game + esports Indonesia dari situs
      berita, skor viral, dst.). Akun ini **hanya dipakai kalau riset utama belum dapat
-     5 topik** yang lolos verifikasi dan `tools/cek_topik.py`: cari lewat WebSearch,
+     10 topik** yang lolos verifikasi dan `tools/cek_topik.py`: cari lewat WebSearch,
      mis. `indonesiangamer instagram <game>` atau `site:instagram.com/indonesiangamer`,
      untuk melihat berita apa yang sedang mereka angkat 1–2 hari terakhir. Jangan
      login atau scraping Instagram, jangan salin caption/kalimat/desain mereka. Topik
@@ -279,13 +280,51 @@ detik pertama & thumbnail grid IG), gaya akun berita game Indonesia:
 - Hindari kata AI-ish: "mari kita selami", "tidak dapat dipungkiri",
   "dunia game yang dinamis", "game-changer", tanda pisah panjang (—).
 
+## Postingan gambar (5 per hari)
+
+Selain 5 reel, buat **5 postingan gambar feed** (1080x1350) bergaya akun berita game:
+gambar asli besar + lingkaran foto + judul besar dengan kotak merah. Studio yang
+menggambar desainnya; tim cukup mengisi data. **Topiknya beda dari 5 reel** (berita
+peringkat 6–10 dari kandidat yang lolos Detektif, campuran game & esports/streamer).
+Tidak pakai suara narator (hemat kuota).
+
+- `"format": "foto"`, plus `segmen`, `kategori`, `judul`, `ringkasan`, `status_fakta`,
+  `judul_cover` (aturan Judul cover), `skor_viral`, `jam_posting`, `caption`,
+  `hashtags`, `sumber`. **Tanpa** `naskah_vo`, `subtitle`, `teks_layar`, `adegan`.
+- `gambar`: `{"utama": {...}, "lingkaran": {...}}`. **Gambar asli dari sumber resmi
+  diutamakan**, gambar AI hanya cadangan:
+  - `{"game": "<judul resmi di Steam>", "n": 0}` → screenshot resmi Steam (`n` = urutan
+    screenshot, pakai angka beda untuk utama & lingkaran)
+  - `{"trailer": "<judul resmi di Steam>", "n": 1}` → cuplikan trailer resmi
+  - `{"yt_foto": "<link video YouTube>", "streamer": "<nama channel>"}` → thumbnail
+    video **dari channel resmi** streamer/tim/publisher itu (berita streamer/esports)
+  - tiap sumber boleh diberi `"prompt"` (bahasa Inggris, tanpa wajah orang sungguhan &
+    tanpa teks) sebagai cadangan kalau gambar asli gagal diambil
+  Jangan ambil foto dari situs berita atau akun IG lain. Kredit sumber ditulis studio.
+- **Caption = penjelasan isi gambar/beritanya** (yang di gambar hanya judul, jadi
+  caption yang bercerita): baris pertama hook yang bikin penasaran (sebelum "… more"),
+  lalu **5–8 kalimat** menjelaskan beritanya: apa yang terjadi, siapa, kapan, angka /
+  tanggal / harga penting, kenapa ini penting buat gamer Indonesia, dan status
+  (resmi/rumor). Boleh 2–4 poin singkat pakai "•" untuk detail. Tutup dengan 1
+  pertanyaan/ajakan komentar. Semua fakta dari `sumber` yang sudah diverifikasi.
+  Aturan caption & hashtag lain tetap berlaku.
+
+Contoh item:
+`{"format": "foto", "segmen": "game", "kategori": "Update", "judul": "...", "ringkasan": "...", "status_fakta": "resmi", "judul_cover": "DLC GRATIS *SILKSONG: SEA OF SORROW* RILIS 11 DESEMBER!", "skor_viral": 7, "jam_posting": "12:00", "gambar": {"utama": {"game": "Hollow Knight: Silksong", "n": 2, "prompt": "..."}, "lingkaran": {"trailer": "Hollow Knight: Silksong", "n": 0}}, "caption": "...", "hashtags": ["#infogame", "#silksong", "#hollowknight"], "sumber": [{"nama": "...", "url": "https://..."}]}`
+
+Urutan di `items`: 5 reel dulu (urut skor), lalu 5 postingan gambar. `jam_posting`
+gambar disebar di sela jam reel.
+
 ## Cek QC
 
 Sebelum terbit, QC memastikan untuk tiap item: semua field ada;
 `subtitle` sama jumlahnya dengan `naskah_vo`; `adegan` 5–6 item sesuai aturan;
-`hook` lengkap 3 lapis (judul/tiga_detik/layar berbeda satu sama lain, `naskah_vo[0]` = `hook.tiga_detik`, `hook_layar` = `hook.layar`, `judul_cover` & baris pertama caption memakai `hook.judul`); `hook_layar` 2–6 kata dan dijawab isi video; `segmen` ada; tepat 5 item (skor tertinggi); `skor_viral` & `jam_posting` ada; item urut skor; `naskah_vo`
+`hook` lengkap 3 lapis (judul/tiga_detik/layar berbeda satu sama lain, `naskah_vo[0]` = `hook.tiga_detik`, `hook_layar` = `hook.layar`, `judul_cover` & baris pertama caption memakai `hook.judul`); `hook_layar` 2–6 kata dan dijawab isi video; `segmen` ada; tepat 5 reel (skor tertinggi) + 5 postingan gambar; `skor_viral` & `jam_posting` ada; item urut skor; `naskah_vo`
 tanpa emoji/simbol; tiap kalimat ≤ 12 kata; `teks_layar` ≤ 6 kata per kartu;
 3–5 hashtag; `sumber` ≥ 2 URL dari situs berbeda; tidak ada kata terlarang.
+Postingan gambar (`"format": "foto"`): tepat 5, topiknya beda dari 5 reel, punya
+`judul_cover`, `gambar.utama` dari sumber resmi, caption penjelasan 5–8 kalimat;
+tanpa `naskah_vo`/`adegan`. `tools/cek_topik.py` untuk 10 item harus "OK".
 Item yang gagal diperbaiki dulu, bukan diterbitkan apa adanya.
 
 ## Format `data/<tanggal>.json`
