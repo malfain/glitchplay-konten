@@ -20,6 +20,7 @@ export const newsPostSchema = z.object({
   tag: z.string().optional(),
   credit: z.string().optional(),
   brand: z.string().optional(),
+  hook: z.string().optional(),
 });
 export type NewsPostProps = z.infer<typeof newsPostSchema>;
 
@@ -32,9 +33,11 @@ const renderTitle = (title: string) =>
       <span key={i}>{part}</span>
     ));
 
-export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, credit, brand }) => {
+// Same layout as the reel cover (NewsCover in PhotoReel.tsx), which the user picked: pink hook sticker on top of the
+// headline block, slanted label, headline beside the accent bar, photo top-right, picture kept clear above the text.
+export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, credit, brand, hook }) => {
   const len = title.replace(/\*/g, "").length;
-  const size = len > 70 ? 56 : len > 50 ? 62 : 70;
+  const size = len > 70 ? 62 : len > 50 ? 68 : 76;
   return (
     <AbsoluteFill style={{ background: TEAL }}>
       <Img src={staticFile(main)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
@@ -46,7 +49,7 @@ export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, cre
         <LogoBadge variant="clips" size={92} />
       </div>
       {inset ? (
-        <div style={{ position: "absolute", right: 64, top: 170, width: 250, height: 250, rotate: "4deg" }}>
+        <div style={{ position: "absolute", right: 70, top: 200, width: 280, height: 280, rotate: "4deg" }}>
           <div style={{ position: "absolute", inset: 0, translate: "16px 16px", background: PINK, borderRadius: 30 }} />
           <div style={{ position: "absolute", inset: 0, borderRadius: 30, overflow: "hidden", border: `6px solid ${CYAN}`,
             boxShadow: "0 18px 40px rgba(0,0,0,.45)" }}>
@@ -55,6 +58,14 @@ export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, cre
         </div>
       ) : null}
       <div style={{ position: "absolute", left: 56, right: 70, bottom: 120 }}>
+        {hook ? (
+          <div style={{ marginBottom: 24 }}>
+            <span style={{ display: "inline-block", background: PINK, color: "#fff", fontFamily: CHAKRA, fontWeight: 700, fontSize: 56, lineHeight: 1.1,
+              textTransform: "uppercase", padding: "7px 26px", transform: "skewX(-10deg)", boxShadow: `7px 7px 0 ${CYAN}` }}>
+              <span style={{ display: "inline-block", transform: "skewX(10deg)" }}>{hook}</span>
+            </span>
+          </div>
+        ) : null}
         <div style={{ display: "inline-block", background: CYAN, color: TEAL, font: `700 22px ${CHAKRA}`, letterSpacing: 3,
           padding: "6px 22px 6px 18px", transform: "skewX(-14deg)", marginBottom: 18, boxShadow: `6px 6px 0 ${PINK}` }}>
           <span style={{ display: "inline-block", transform: "skewX(14deg)" }}>⚡ {(tag || "GAME NEWS").toUpperCase()}</span>
@@ -68,7 +79,7 @@ export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, cre
       <div style={{ position: "absolute", left: 56, right: 56, bottom: 48, display: "flex", justifyContent: "space-between", alignItems: "center",
         font: `700 21px ${CHAKRA}`, letterSpacing: 1.5 }}>
         <span style={{ color: "#fff" }}>{brand || "@glitchplayclips"}</span>
-        <span style={{ color: CYAN }}>BACA CAPTION ▸</span>
+        <span style={{ color: CYAN }}>FOLLOW ▸</span>
       </div>
       {credit ? (
         <div style={{ position: "absolute", left: 40, top: 46, font: `600 19px ${F.sans}`, color: "rgba(255,255,255,.8)",

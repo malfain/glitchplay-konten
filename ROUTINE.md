@@ -304,7 +304,8 @@ pilihan terbaik dari kandidat IGN SEA + esports/streamer yang lolos Detektif).
 Tidak pakai suara narator (hemat kuota).
 
 - `"format": "foto"`, plus `segmen`, `kategori`, `judul`, `ringkasan`, `status_fakta`,
-  `judul_cover` (aturan Judul cover), `skor_viral`, `jam_posting`, `caption`,
+  `judul_cover` (aturan Judul cover), `hook_layar` (2–6 kata HURUF BESAR, stiker pink
+  di atas judul, beda dari judul_cover, mis. "VANGUARD MAKIN BUAS!"), `skor_viral`, `jam_posting`, `caption`,
   `hashtags`, `sumber`. **Tanpa** `naskah_vo`, `subtitle`, `teks_layar`, `adegan`.
 - `gambar`: `{"utama": {...}, "lingkaran": {...}}` (`lingkaran` = foto kecil di samping judul). **Gambar asli dari sumber resmi
   diutamakan**, gambar AI hanya cadangan:
@@ -325,7 +326,7 @@ Tidak pakai suara narator (hemat kuota).
   Aturan caption & hashtag lain tetap berlaku.
 
 Contoh item:
-`{"format": "foto", "segmen": "game", "kategori": "Update", "judul": "...", "ringkasan": "...", "status_fakta": "resmi", "judul_cover": "DLC GRATIS *SILKSONG: SEA OF SORROW* RILIS 11 DESEMBER!", "skor_viral": 7, "jam_posting": "12:00", "gambar": {"utama": {"game": "Hollow Knight: Silksong", "n": 2, "prompt": "..."}, "lingkaran": {"trailer": "Hollow Knight: Silksong", "n": 0}}, "caption": "...", "hashtags": ["#infogame", "#silksong", "#hollowknight"], "sumber": [{"nama": "...", "url": "https://..."}]}`
+`{"format": "foto", "segmen": "game", "kategori": "Update", "judul": "...", "ringkasan": "...", "status_fakta": "resmi", "judul_cover": "DLC GRATIS *SILKSONG: SEA OF SORROW* RILIS 11 DESEMBER!", "hook_layar": "GRATIS 11 DESEMBER!", "skor_viral": 7, "jam_posting": "12:00", "gambar": {"utama": {"game": "Hollow Knight: Silksong", "n": 2, "prompt": "..."}, "lingkaran": {"trailer": "Hollow Knight: Silksong", "n": 0}}, "caption": "...", "hashtags": ["#infogame", "#silksong", "#hollowknight"], "sumber": [{"nama": "...", "url": "https://..."}]}`
 
 Urutan di `items`: 5 reel dulu (urut skor), lalu 5 postingan gambar. `jam_posting`
 gambar disebar di sela jam reel.
@@ -338,7 +339,7 @@ Sebelum terbit, QC memastikan untuk tiap item: semua field ada;
 tanpa emoji/simbol; tiap kalimat ≤ 12 kata; `teks_layar` ≤ 6 kata per kartu;
 3–5 hashtag; `sumber` ≥ 2 URL dari situs berbeda; tidak ada kata terlarang.
 Postingan gambar (`"format": "foto"`): tepat 5, topiknya beda dari 5 reel, punya
-`judul_cover`, `gambar.utama` dari sumber resmi, caption penjelasan 5–8 kalimat;
+`judul_cover`, `hook_layar`, `gambar.utama` dari sumber resmi, caption penjelasan 5–8 kalimat;
 tanpa `naskah_vo`/`adegan`. `tools/cek_topik.py` untuk 10 item harus "OK".
 Item yang gagal diperbaiki dulu, bukan diterbitkan apa adanya.
 
