@@ -34,19 +34,19 @@ const renderTitle = (title: string) =>
 
 export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, credit, brand }) => {
   const len = title.replace(/\*/g, "").length;
-  const size = len > 70 ? 70 : len > 50 ? 78 : 88;
+  const size = len > 70 ? 56 : len > 50 ? 62 : 70;
   return (
     <AbsoluteFill style={{ background: TEAL }}>
       <Img src={staticFile(main)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       {/* teal wash from the bottom-left so the type sits on the brand colour, not on black */}
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 28%, rgba(14,27,33,.72) 50%, rgba(14,27,33,.96) 68%, ${TEAL} 100%)` }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 48%, rgba(14,27,33,.78) 64%, rgba(14,27,33,.96) 80%, ${TEAL} 100%)` }} />
       {/* thin scanlines over the photo: a quiet glitch texture */}
       <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 2px, transparent 2px 6px)" }} />
       <div style={{ position: "absolute", top: 40, right: 40 }}>
         <LogoBadge variant="clips" size={92} />
       </div>
       {inset ? (
-        <div style={{ position: "absolute", right: 70, top: 300, width: 300, height: 300, rotate: "4deg" }}>
+        <div style={{ position: "absolute", right: 64, top: 170, width: 250, height: 250, rotate: "4deg" }}>
           <div style={{ position: "absolute", inset: 0, translate: "16px 16px", background: PINK, borderRadius: 30 }} />
           <div style={{ position: "absolute", inset: 0, borderRadius: 30, overflow: "hidden", border: `6px solid ${CYAN}`,
             boxShadow: "0 18px 40px rgba(0,0,0,.45)" }}>
@@ -54,9 +54,9 @@ export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, cre
           </div>
         </div>
       ) : null}
-      <div style={{ position: "absolute", left: 56, right: 70, bottom: 150 }}>
-        <div style={{ display: "inline-block", background: CYAN, color: TEAL, font: `700 26px ${CHAKRA}`, letterSpacing: 3,
-          padding: "8px 26px 8px 22px", transform: "skewX(-14deg)", marginBottom: 22, boxShadow: `6px 6px 0 ${PINK}` }}>
+      <div style={{ position: "absolute", left: 56, right: 70, bottom: 120 }}>
+        <div style={{ display: "inline-block", background: CYAN, color: TEAL, font: `700 22px ${CHAKRA}`, letterSpacing: 3,
+          padding: "6px 22px 6px 18px", transform: "skewX(-14deg)", marginBottom: 18, boxShadow: `6px 6px 0 ${PINK}` }}>
           <span style={{ display: "inline-block", transform: "skewX(14deg)" }}>⚡ {(tag || "GAME NEWS").toUpperCase()}</span>
         </div>
         <div style={{ display: "flex", gap: 22 }}>
@@ -65,8 +65,8 @@ export const NewsPost: React.FC<NewsPostProps> = ({ title, main, inset, tag, cre
             letterSpacing: -0.5, textShadow: "0 3px 0 rgba(0,0,0,.45)" }}>{renderTitle(title)}</div>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 56, right: 56, bottom: 56, display: "flex", justifyContent: "space-between", alignItems: "center",
-        font: `700 24px ${CHAKRA}`, letterSpacing: 1.5 }}>
+      <div style={{ position: "absolute", left: 56, right: 56, bottom: 48, display: "flex", justifyContent: "space-between", alignItems: "center",
+        font: `700 21px ${CHAKRA}`, letterSpacing: 1.5 }}>
         <span style={{ color: "#fff" }}>{brand || "@glitchplayclips"}</span>
         <span style={{ color: CYAN }}>BACA CAPTION ▸</span>
       </div>

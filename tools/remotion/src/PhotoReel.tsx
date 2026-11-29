@@ -166,12 +166,13 @@ const Captions: React.FC<{ words: PhotoReelProps["words"]; accent: string; offse
   const pop = interpolate(t - chunkStart, [0, 0.18], [0.85, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
   if (news) { // Glitchplay news style: squared tech type, the spoken word on a cyan block with a pink offset
     return (
-      <div style={{ position: "absolute", left: 60, right: 220, top: 330, textAlign: "center", scale: String(pop) }}>
+      // lower third (above the footer), not over the middle of the picture where the subject usually is
+      <div style={{ position: "absolute", left: 60, right: 60, bottom: 230, textAlign: "center", scale: String(pop) }}>
         {chunk.map((w, i) => {
           const active = t >= w.start && t < w.end + 0.05;
           return (
             <span key={i} style={{ display: "inline-block", margin: "6px 8px", padding: active ? "0 16px" : "0 2px", fontFamily: CHAKRA, fontWeight: 700,
-              fontSize: 92, lineHeight: 1.12, textTransform: "uppercase", color: active ? G_TEAL : "#fff", background: active ? G_CYAN : "transparent",
+              fontSize: 80, lineHeight: 1.12, textTransform: "uppercase", color: active ? G_TEAL : "#fff", background: active ? G_CYAN : "transparent",
               boxShadow: active ? `7px 7px 0 ${G_PINK}` : "none",
               textShadow: active ? "none" : "0 4px 0 rgba(0,0,0,.7), 0 0 24px rgba(0,0,0,.6)" }}>
               {w.text}
@@ -376,22 +377,13 @@ const NewsCover: React.FC<{ title: string; inset?: string; tag?: string; hook?: 
   const fade = interpolate(t, [COVER_END - 0.25, COVER_END], [1, 0], clamp);
   const pop = interpolate(t, [0.1, 0.45], [0.6, 1], { ...clamp, easing: Easing.out(Easing.back(1.6)) });
   const len = title.replace(/\*/g, "").length;
-  const size = len > 70 ? 80 : len > 50 ? 88 : 98;
+  const size = len > 70 ? 66 : len > 50 ? 72 : 80;
   return (
     <AbsoluteFill style={{ opacity: fade }}>
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 30%, rgba(14,27,33,.7) 52%, rgba(14,27,33,.96) 74%, ${G_TEAL} 100%)` }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(14,27,33,0) 50%, rgba(14,27,33,.75) 66%, rgba(14,27,33,.95) 82%, ${G_TEAL} 100%)` }} />
       <AbsoluteFill style={{ backgroundImage: "repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 2px, transparent 2px 6px)" }} />
-      {hook ? (
-        // hook 3 lapis, layer 3 (on-screen text): a slanted pink punch sticker at the top that stops the scroll
-        <div style={{ position: "absolute", left: 60, right: 60, top: 330, textAlign: "center", scale: String(pop) }}>
-          <span style={{ display: "inline-block", background: G_PINK, color: "#fff", fontFamily: CHAKRA, fontWeight: 700, fontSize: 84, lineHeight: 1.1,
-            textTransform: "uppercase", padding: "10px 34px", transform: "skewX(-10deg)", boxShadow: `9px 9px 0 ${G_CYAN}` }}>
-            <span style={{ display: "inline-block", transform: "skewX(10deg)" }}>{hook}</span>
-          </span>
-        </div>
-      ) : null}
       {inset ? (
-        <div style={{ position: "absolute", right: 80, top: hook ? 620 : 440, width: 320, height: 320, rotate: "4deg", scale: String(pop) }}>
+        <div style={{ position: "absolute", right: 80, top: 330, width: 300, height: 300, rotate: "4deg", scale: String(pop) }}>
           <div style={{ position: "absolute", inset: 0, translate: "16px 16px", background: G_PINK, borderRadius: 32 }} />
           <div style={{ position: "absolute", inset: 0, borderRadius: 32, overflow: "hidden", border: `6px solid ${G_CYAN}`, boxShadow: "0 18px 40px rgba(0,0,0,.45)" }}>
             <Img src={staticFile(inset)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
@@ -399,6 +391,16 @@ const NewsCover: React.FC<{ title: string; inset?: string; tag?: string; hook?: 
         </div>
       ) : null}
       <div style={{ position: "absolute", left: 60, right: 70, bottom: 250, translate: `0 ${rise}px` }}>
+        {hook ? (
+          // hook 3 lapis, layer 3 (on-screen text): a slanted pink punch sticker stacked on the headline block, so the top
+          // of the picture (where faces/heads usually are) stays clear
+          <div style={{ marginBottom: 26, scale: String(pop), transformOrigin: "left center" }}>
+            <span style={{ display: "inline-block", background: G_PINK, color: "#fff", fontFamily: CHAKRA, fontWeight: 700, fontSize: 66, lineHeight: 1.1,
+              textTransform: "uppercase", padding: "8px 30px", transform: "skewX(-10deg)", boxShadow: `8px 8px 0 ${G_CYAN}` }}>
+              <span style={{ display: "inline-block", transform: "skewX(10deg)" }}>{hook}</span>
+            </span>
+          </div>
+        ) : null}
         <div style={{ display: "inline-block", background: G_CYAN, color: G_TEAL, font: `700 28px ${CHAKRA}`, letterSpacing: 3,
           padding: "8px 28px 8px 24px", transform: "skewX(-14deg)", marginBottom: 24, boxShadow: `6px 6px 0 ${G_PINK}` }}>
           <span style={{ display: "inline-block", transform: "skewX(14deg)" }}>⚡ {(tag || "GAME NEWS").toUpperCase()}</span>
