@@ -79,6 +79,16 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      streamer & kreator game Indonesia (prestasi, event, kolaborasi; bukan gosip
      pribadi). Sumber: situs esports (esports.id, oneesports.id, dunia games,
      revival TV, liquipedia untuk jadwal/hasil) + media berita nasional
+   - **streamer viral**: setiap hari cari juga momen streamer/kreator game yang lagi
+     viral (Indonesia diutamakan, streamer luar yang ramai di Indonesia boleh): rekor
+     penonton/subathon, momen lucu atau epik yang ramai dibahas, kolaborasi, pencapaian,
+     event, game yang mereka mainkan jadi tren. WebSearch mis. "streamer viral hari
+     ini", "Windah Basudara", "MiawAug", "Jess No Limit", "Reza Arap", "Kai Cenat",
+     "IShowSpeed", "subathon", "trending YouTube gaming". Masuk segmen `esports`.
+     Usahakan **1 konten streamer per hari** kalau ada yang layak & terverifikasi
+     (jangan paksa). Tetap **bukan gosip pribadi**: tanpa drama/hujatan, urusan
+     pacar/keluarga, rumor tanpa sumber, atau hal yang menyerang orangnya. Gambar
+     tidak boleh meniru wajah streamer asli (aturan gambar di bawah)
    - rilis game besar, update/patch/season baru, harga di Indonesia
    - **jangan ulang topik** yang ada di `data/riwayat_topik.json` → `ig` dalam
      **14 hari terakhir** (file konten lama bisa sudah dihapus user setelah
