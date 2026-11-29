@@ -94,15 +94,15 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
    - **utamakan yang lagi ramai dibahas** (cek WebSearch "trending", "viral",
      "ramai", berita yang dimuat banyak situs sekaligus, game yang lagi hits di
      Indonesia: MLBB, Free Fire, PUBG Mobile, Roblox, Genshin, GTA 6, Valorant)
-   - **referensi topik: akun IG @indonesiangamer** (akun berita game Indonesia yang
-     ramai). Cari lewat WebSearch, mis. `indonesiangamer instagram <topik/game>` atau
-     `site:instagram.com/indonesiangamer`, untuk melihat berita apa yang sedang mereka
-     angkat 1–2 hari terakhir. Ini **hanya radar**: jangan login atau scraping
-     Instagram, jangan salin caption/kalimat/desain mereka. Setiap topik dari sana
-     tetap dicari sumber aslinya dan diverifikasi (aturan Detektif: minimal 2 situs
-     berita, URL masuk `sumber`), naskah & judul ditulis sendiri, dan tetap lolos
-     `tools/cek_topik.py`. Maksimal 3 dari 5 topik per hari yang berasal dari
-     referensi ini, sisanya dari riset sendiri supaya akun tidak terlihat meniru
+   - **referensi cadangan: akun IG @indonesiangamer**. Sumber & cara riset di atas
+     tetap yang utama dan tidak berubah (berita game + esports Indonesia dari situs
+     berita, skor viral, dst.). Akun ini **hanya dipakai kalau riset utama belum dapat
+     5 topik** yang lolos verifikasi dan `tools/cek_topik.py`: cari lewat WebSearch,
+     mis. `indonesiangamer instagram <game>` atau `site:instagram.com/indonesiangamer`,
+     untuk melihat berita apa yang sedang mereka angkat 1–2 hari terakhir. Jangan
+     login atau scraping Instagram, jangan salin caption/kalimat/desain mereka. Topik
+     dari sana tetap dicari sumber aslinya dan diverifikasi (aturan Detektif: minimal
+     2 situs berita, URL masuk `sumber`), naskah & judul ditulis sendiri.
      **Jangan pernah menyebut/menandai @indonesiangamer** di konten mana pun: naskah,
      teks layar, judul, caption, hashtag, `sumber`, maupun komentar_pin. `sumber`
      hanya berisi URL situs berita aslinya
