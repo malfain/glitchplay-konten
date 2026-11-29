@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <title>Glitchplay</title>
-<meta name="description" content="Kantor multi-agent @glitchplayclips: agen AI yang meriset, menulis, dan mengecek konten reel berita game setiap hari.">
+<meta name="description" content="Kantor multi-agent @glitchplayclips: agen AI yang meriset, menulis, dan mengecek konten reel & postingan gambar berita game setiap hari.">
 <link rel="icon" type="image/png" href="assets/icons/icon-192.png?v=2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=2">
@@ -549,7 +549,7 @@
   <section class="page" id="p-jadwal">
     <div class="eyebrow">Jadwal Otomatis <span class="chip">⏰ Harian</span></div>
     <h2 class="title">Shift Pagi Tim Konten</h2>
-    <p class="sub">Tim mulai kerja otomatis setiap hari jam 06:00 WIB di cloud. Mac kamu boleh mati.</p>
+    <p class="sub">Tim mulai kerja otomatis setiap hari jam 06:00 WIB di cloud: 5 reel + 5 postingan gambar. Mac kamu boleh mati.</p>
     <div class="card">
       <div class="small muted">Shift berikutnya mulai dalam</div>
       <div class="count mono" id="countdown">--:--:--</div>
@@ -603,14 +603,14 @@
 <script>
 const AGENTS = {
   bos:        { nama: "Bos Glitch", peran: "CEO", emoji: "👑", tugas: "Membagi tugas ke tim, memantau jalannya shift, menulis Kesimpulan Bos." },
-  radar:      { nama: "Radar", peran: "Riset Berita", emoji: "📡", tugas: "Mencari 8–10 kandidat berita game & esports 24–48 jam terakhir." },
-  detektif:   { nama: "Detektif", peran: "Cek Fakta", emoji: "🔍", tugas: "Memastikan tiap fakta ada di minimal 2 situs berbeda; membuang yang lemah." },
-  strategist: { nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih topik yang lagi trending, menulis hook 2 detik pertama, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
-  narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar per detik." },
-  copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis caption yang bikin penasaran + tepat 3 hashtag." },
+  radar:      { nama: "Radar", peran: "Riset Berita", emoji: "📡", tugas: "Mencari kandidat berita 24–48 jam terakhir: game & esports/streamer viral untuk 5 reel (sumber biasa, bukan IGN), berita game dari IGN SEA untuk 5 postingan gambar." },
+  detektif:   { nama: "Detektif", peran: "Cek Fakta", emoji: "🔍", tugas: "Memastikan tiap fakta ada di minimal 2 situs berbeda, membuang yang lemah, dan mengecek topik tidak berulang (cek_topik)." },
+  strategist: { nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih 10 topik berbeda (5 reel + 5 gambar) yang lagi trending, menentukan hook 3 lapis, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
+  narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
+  copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video YouTube anak di Mac, bersamaan dengan Studio supaya semua video lebih cepat jadi." },
-  studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender video Instagram 9:16 di Mac: foto/klip game, suara AI, hook besar di awal, teks per kata." },
+  studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (foto/klip game, suara AI, hook di awal, teks per kata) dan 5 postingan gambar 4:5 di server GitHub." },
 };
 const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "qc", "studio", "asisten"];
 
@@ -753,7 +753,7 @@ async function renderJadwal() {
   $("#pipeline").innerHTML = steps.map(([id, d], i) => `<li><span class="step">${AGENTS[id].emoji}</span><div class="n">${i + 1}. ${esc(AGENTS[id].nama)} <span class="muted small">· ${esc(AGENTS[id].peran)}</span></div><div class="d">${esc(i === 0 || i === steps.length - 1 ? d : AGENTS[id].tugas)}</div></li>`).join("");
   const days = state.days.slice(0, 14);
   const counts = await Promise.all(days.map(async (d) => ((await getDay(d)) || { items: [] }).items.length));
-  const max = Math.max(5, ...counts);
+  const max = Math.max(10, ...counts);
   $("#history").innerHTML = days.length ? days.map((d, i) => `<div class="hist" data-goto="${d}"><span class="t">${fmtShort(d)}</span><span class="bar"><i style="width:${(counts[i] / max) * 100}%"></i></span><span class="small muted" style="width:56px;text-align:right">${counts[i]} konten</span></div>`).join("") : '<div class="muted small">Belum ada riwayat.</div>';
 }
 
@@ -879,7 +879,7 @@ async function renderHasil(date) {
     ? "Channel GlitchPlayClips: Shorts fakta seru anak (6–10 th), plus judul, deskripsi, dan tags YouTube untuk di-copy."
     : ch === "sirah"
       ? "Channel Glitchplay: Shorts kisah Nabi Muhammad ﷺ berseri, plus judul, deskripsi, dan tags YouTube untuk di-copy."
-      : "Instagram @glitchplayclips: reel berita game & esports, plus naskah, teks layar, dan caption untuk di-copy.";
+      : "Instagram @glitchplayclips: 5 reel + 5 postingan gambar berita game & esports, plus naskah dan caption untuk di-copy.";
   const days = ch === "kids" ? state.kidsDays : ch === "sirah" ? state.sirahDays : state.days;
   const sel = $("#day");
   const list = $("#list");
