@@ -87,8 +87,17 @@ berdasarkan skor; jangan pernah memaksakan berita lemah. Tiap item wajib punya f
      "IShowSpeed", "subathon", "trending YouTube gaming". Masuk segmen `esports`.
      Usahakan **1 konten streamer per hari** kalau ada yang layak & terverifikasi
      (jangan paksa). Tetap **bukan gosip pribadi**: tanpa drama/hujatan, urusan
-     pacar/keluarga, rumor tanpa sumber, atau hal yang menyerang orangnya. Gambar
-     tidak boleh meniru wajah streamer asli (aturan gambar di bawah)
+     pacar/keluarga, rumor tanpa sumber, atau hal yang menyerang orangnya.
+     **Foto streamer asli**: di 1–2 adegan (salah satunya adegan ke-2, karena dipakai
+     di lingkaran cover), isi `"yt_foto": "<link video YouTube>"` dan
+     `"streamer": "<nama channel>"`, mis.
+     `{"kalimat": 2, "yt_foto": "https://www.youtube.com/watch?v=XXXXXXXXXXX", "streamer": "Windah Basudara", "prompt": "..."}`.
+     Linknya harus video/siaran **dari channel resmi streamer itu sendiri** yang
+     berkaitan dengan beritanya (cari lewat WebSearch), bukan re-upload akun lain.
+     Studio mengambil thumbnail video itu dan menulis kredit "Foto: YouTube <channel>";
+     kalau channel-nya bukan milik streamer itu, otomatis dipakai gambar AI dari
+     `prompt`. Adegan lain tetap gambar AI **tanpa wajah orang sungguhan**: jangan
+     pernah membuat wajah streamer dengan AI
    - rilis game besar, update/patch/season baru, harga di Indonesia
    - **jangan ulang topik** yang ada di `data/riwayat_topik.json` → `ig` dalam
      **14 hari terakhir** (file konten lama bisa sudah dihapus user setelah

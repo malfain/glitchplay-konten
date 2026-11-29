@@ -1051,6 +1051,29 @@ def _get_json(url, headers=None):
         return json.load(r) if "json" in (r.headers.get("Content-Type") or "json") else r.read()
 
 
+def yt_photo(url, streamer, out_jpg):
+    """Streamer news: the thumbnail of the streamer's own YouTube video (never an AI face). Returns the channel name for
+    the credit. Refuses re-uploads: the channel name must contain the streamer's name."""
+    from urllib.parse import quote
+    m = re.search(r"(?:v=|youtu\.be/|shorts/|live/)([\w-]{11})", url) or re.fullmatch(r"([\w-]{11})", url.strip())
+    if not m:
+        raise RuntimeError(f"link YouTube tidak dikenali: {url}")
+    vid = m[1]
+    info = _get_json(f"https://www.youtube.com/oembed?url={quote('https://www.youtube.com/watch?v=' + vid)}&format=json")
+    author = (info.get("author_name") or "").strip()
+    want = [w for w in re.findall(r"[a-z0-9]{3,}", (streamer or "").lower())]
+    if not want or not any(w in re.sub(r"[^a-z0-9]", "", author.lower()) for w in want):
+        raise RuntimeError(f"channel '{author}' bukan channel resmi '{streamer}'")
+    for size in ("maxresdefault", "sddefault", "hqdefault"):
+        try:
+            _download(f"https://i.ytimg.com/vi/{vid}/{size}.jpg", out_jpg)
+            if out_jpg.stat().st_size > 5000:  # YouTube answers a missing size with a tiny grey placeholder
+                return author
+        except Exception:
+            continue
+    raise RuntimeError("thumbnail tidak tersedia")
+
+
 def _download(url, path):
     import ssl
     import urllib.request
@@ -1464,6 +1487,7 @@ def render_item_photo(item, idx, date, outdir, tmp):
 
     # photos first: if the free image quota is gone we fail before spending a voice (TTS) request
     imgs, games_used, game_count, credits = [], [], {}, []
+    photo_credits = []
     pool_used = set()
     topic = topic_words([sc.get("prompt", "") for sc in scenes_in])
     for n, sc in enumerate(scenes_in):
@@ -1476,6 +1500,15 @@ def render_item_photo(item, idx, date, outdir, tmp):
         if three and CH["theme"] in ("kids", "sirah") and three in (KIDS3D if CH["theme"] == "kids" else SIRAH_SCENES):
             imgs.append("vector:" + three)  # Three.js / animated scene chosen by the writer: no picture needed
             continue
+        if sc.get("yt_foto") and CH["theme"] == "glitch":
+            try:  # streamer news: the real photo from the streamer's own video, credited
+                who = yt_photo(sc["yt_foto"], sc.get("streamer") or "", img)
+                if f"YouTube {who}" not in photo_credits:
+                    photo_credits.append(f"YouTube {who}")
+                imgs.append(img)
+                continue
+            except Exception as e:
+                print(f"[foto streamer] adegan {n + 1}: {e}", file=sys.stderr)
         if game and footage_dir(game):
             vid = pub / f"{key}-{n + 1:02d}.mp4"
             try:  # the user's own / permitted gameplay clips beat everything else
@@ -1634,6 +1667,8 @@ def render_item_photo(item, idx, date, outdir, tmp):
         label = "Gambar AI & animasi 3D"
     if credits:
         label = "Klip: " + ", ".join(credits) + " · " + label
+    if photo_credits:
+        label = "Foto: " + ", ".join(photo_credits) + " · " + label
     props = {"theme": CH["theme"], "handle": CH["handle"], "audio": f"_render/{audio.name}", "avatar": "profile.jpg", "total": round(total, 3),
              "label": label, "hook": hook_text(item), "episode": item.get("episode"), "cover": news_cover(item, imgs),
              "emphasis": [w.lower() for w in (item.get("kata_penting") or []) if isinstance(w, str)][:40] or None,
