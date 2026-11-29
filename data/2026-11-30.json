@@ -125,7 +125,11 @@
           "nama": "RDR2.org",
           "url": "https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-01-red-dead-redemption-2-tembus-105-ribu-pe.mp4",
+      "poster": "video/2026-11-30/01-red-dead-redemption-2-tembus-105-ribu-pe.jpg",
+      "video_durasi": 26.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -249,7 +253,11 @@
           "nama": "VGTimes",
           "url": "https://vgtimes.com/gaming-news/176114-alien-isolation-2s-xenomorph-cant-be-killed-even-with-a-flamethrower.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-02-alien-isolation-2-konfirmasi-xenomorph-t.mp4",
+      "poster": "video/2026-11-30/02-alien-isolation-2-konfirmasi-xenomorph-t.jpg",
+      "video_durasi": 29.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -373,7 +381,11 @@
           "nama": "Pixel Herald",
           "url": "https://pixelherald.com/games/rayman-legends-retold/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-03-rayman-legends-retold-rilis-3-desember-s.mp4",
+      "poster": "video/2026-11-30/03-rayman-legends-retold-rilis-3-desember-s.jpg",
+      "video_durasi": 26.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -499,7 +511,11 @@
           "nama": "Xbox Wire (rujukan)",
           "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-04-8-game-pamit-dari-game-pass-hari-ini-ter.mp4",
+      "poster": "video/2026-11-30/04-8-game-pamit-dari-game-pass-hari-ini-ter.jpg",
+      "video_durasi": 30.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -623,7 +639,11 @@
           "nama": "Pro-Gamer",
           "url": "https://pro-gamer.gg/skate-ea-full-circle-drops-seasons-skate-pass-update-033-1/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-05-skate-buang-sistem-season-dan-skate-pass.mp4",
+      "poster": "video/2026-11-30/05-skate-buang-sistem-season-dan-skate-pass.jpg",
+      "video_durasi": 21.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
@@ -668,7 +688,9 @@
           "nama": "Gaming Route",
           "url": "https://gamingroute.com/free-games-december-2026/"
         }
-      ]
+      ],
+      "foto": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
+      "poster": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg"
     },
     {
       "format": "foto",
@@ -713,7 +735,9 @@
           "nama": "AllKeyShop",
           "url": "https://www.allkeyshop.com/blog/playstation-plus-game-catalog-departures-december-15-news-n/"
         }
-      ]
+      ],
+      "foto": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
+      "poster": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg"
     },
     {
       "format": "foto",
@@ -758,7 +782,9 @@
           "nama": "Steam",
           "url": "https://store.steampowered.com/sub/1624417/"
         }
-      ]
+      ],
+      "foto": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
+      "poster": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg"
     },
     {
       "format": "foto",
@@ -803,7 +829,9 @@
           "nama": "WuWaBuild",
           "url": "https://www.wuwabuild.com/news/wuthering-waves-3-8-update"
         }
-      ]
+      ],
+      "foto": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
+      "poster": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg"
     },
     {
       "format": "foto",
@@ -848,7 +876,9 @@
           "nama": "Final Weapon",
           "url": "https://finalweapon.net/2026/11/28/final-fantasy-xv-10-year-anniversary-video/"
         }
-      ]
+      ],
+      "foto": "video/2026-11-30/10-final-fantasy-xv-genap-10-tahun-square-e.jpg",
+      "poster": "video/2026-11-30/10-final-fantasy-xv-genap-10-tahun-square-e.jpg"
     }
   ]
 }

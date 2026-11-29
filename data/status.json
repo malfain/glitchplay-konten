@@ -47,9 +47,9 @@
       "t": "2026-11-30T06:13:32+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-11-30",
-      "t": "2026-11-30T06:14:50+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-11-30T06:27:45+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -63,6 +63,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-30T06:27:45+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-11-30T06:27:35+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Final Fantasy XV genap 10 tahun, S"
+    },
+    {
+      "t": "2026-11-30T06:27:24+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Wuthering Waves 3.8 fase 2 mulai 3"
+    },
+    {
+      "t": "2026-11-30T06:27:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Warhammer 40,000: Dawn of War IV r"
+    },
+    {
+      "t": "2026-11-30T06:26:58+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Granblue Fantasy: Relink dan Somer"
+    },
+    {
+      "t": "2026-11-30T06:26:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Strange Antiquities bisa diklaim g"
+    },
+    {
+      "t": "2026-11-30T06:24:43+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Skate buang sistem season dan skat"
+    },
+    {
+      "t": "2026-11-30T06:22:09+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: 8 game pamit dari Game Pass hari i"
+    },
+    {
+      "t": "2026-11-30T06:19:15+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Rayman Legends Retold rilis 3 Dese"
+    },
+    {
+      "t": "2026-11-30T06:17:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Alien: Isolation 2 konfirmasi xeno"
+    },
+    {
+      "t": "2026-11-30T06:14:51+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Red Dead Redemption 2 tembus 105 r"
+    },
     {
       "t": "2026-11-30T06:14:50+07:00",
       "agen": "studio",
@@ -307,63 +362,8 @@
       "t": "2026-11-29T06:15:15+07:00",
       "agen": "studio",
       "pesan": "Render video 2/5: RI jajaki jadi tuan rumah jalur ku"
-    },
-    {
-      "t": "2026-11-29T06:13:28+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/5: EA tutup BioWare dan hentikan peng"
-    },
-    {
-      "t": "2026-11-29T06:13:27+07:00",
-      "agen": "studio",
-      "pesan": "Render 5 video untuk 2026-11-29"
-    },
-    {
-      "t": "2026-11-29T06:11:16+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
-    },
-    {
-      "t": "2026-11-29T06:11:16+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai"
-    },
-    {
-      "t": "2026-11-29T06:11:16+07:00",
-      "agen": "qc",
-      "pesan": "5 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-11-29T06:11:16+07:00",
-      "agen": "qc",
-      "pesan": "Cek aturan & validasi JSON"
-    },
-    {
-      "t": "2026-11-29T06:11:14+07:00",
-      "agen": "copywriter",
-      "pesan": "5 caption selesai"
-    },
-    {
-      "t": "2026-11-29T06:11:14+07:00",
-      "agen": "copywriter",
-      "pesan": "Tulis caption & hashtag"
-    },
-    {
-      "t": "2026-11-29T06:11:12+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah selesai"
-    },
-    {
-      "t": "2026-11-29T06:08:41+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah 5 item"
-    },
-    {
-      "t": "2026-11-29T06:08:40+07:00",
-      "agen": "strategist",
-      "pesan": "5 topik diurutkan, hook siap"
     }
   ],
-  "updated_at": "2026-11-30T06:14:50+07:00",
+  "updated_at": "2026-11-30T06:27:45+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
