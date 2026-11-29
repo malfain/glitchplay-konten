@@ -1,0 +1,796 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "episode": 17,
+      "judul_episode": "Masuk Islamnya Hamzah dan Umar bin Khattab",
+      "judul": "Eps 17: Masuk Islamnya Hamzah dan Umar bin Khattab",
+      "hook": {
+        "judul": "Dua Tokoh Quraisy Masuk Islam, Makkah Pun Terguncang",
+        "tiga_detik": "Hamzah radhiyallahu 'anhu pulang berburu dengan amarah membara.",
+        "layar": "DUA TOKOH QURAISY MASUK ISLAM",
+        "visual": "Hamzah berjubah gelap bergegas melintasi lorong Makkah membawa busur di punggung, dilihat dari belakang"
+      },
+      "judul_alternatif": [
+        "Pedang Terhunus Umar, Berakhir dengan Syahadat",
+        "Doa Rasulullah yang Dijawab Allah",
+        "Dari Penentang Jadi Pelindung: Kisah Umar",
+        "Hamzah, Singa Allah yang Membela Rasulullah"
+      ],
+      "hook_alternatif": [
+        "Seorang pemuda Quraisy keluar membawa pedang terhunus.",
+        "Doa itu hanya menyebut dua nama.",
+        "Ayat-ayat yang meluluhkan hati paling keras di Makkah.",
+        "Satu pukulan busur mengubah hidup Hamzah."
+      ],
+      "hook_layar": "DUA TOKOH QURAISY MASUK ISLAM",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hamzah radhiyallahu 'anhu pulang berburu dengan amarah membara.",
+          "visual": "Hamzah bergegas membawa busur",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "HAMZAH"
+          ],
+          "sfx": "langkah cepat",
+          "musik": "musik menegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Abu Jahal menyakiti Rasulullah di Shafa; budak perempuan mengabari Hamzah.",
+          "visual": "Bukit Shafa, Makkah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SHAFA"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang halus",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:00",
+          "narasi": "Hamzah membela dan memeluk Islam.",
+          "visual": "Hamzah di tengah kerumunan, siluet",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HAMZAH",
+            "ISLAM"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:00-1:45",
+          "narasi": "Doa Nabi; Umar membawa pedang; Fathimah; Surat Thaha; rumah Al-Arqam.",
+          "visual": "Jalan Makkah, rumah sederhana, lembaran ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "UMAR",
+            "THAHA"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat naik",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:45-2:10",
+          "narasi": "Hikmah dan teaser pemboikotan.",
+          "visual": "Langit senja Makkah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "HAMZAH",
+        "SHAFA",
+        "UMAR",
+        "THAHA",
+        "ISLAM",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Dua tokoh kuat Quraisy berubah haluan dalam hitungan hari; ada ketegangan (pedang, kemarahan) lalu kelembutan ayat Al-Qur'an yang menyentuh.",
+      "catatan_verifikasi": "Hamzah masuk Islam di akhir tahun keenam kenabian (Dzulhijjah, menurut Al-Mubarakfuri). Detail pemukulan dan ucapan Hamzah berbeda antar riwayat (busur, urutan); naskah memakai versi umum tanpa menyebut luka. Riwayat Umar memukul Fathimah berbeda-beda sehingga tidak dimuat. Kisah Umar bersumber Sirah Ibnu Hisyam dan Thabaqat Ibnu Sa'ad; hadits Ibnu Mas'ud (Bukhari 3684) hanya memuat dampak kekuatan kaum muslimin.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurut kamu, pelajaran apa yang paling menyentuh dari hidayah Umar dan Hamzah?",
+      "durasi_detik": 94,
+      "naskah_vo": [
+        "Hamzah radhiyallahu 'anhu pulang berburu dengan amarah membara.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode tujuh belas.",
+        "Di episode sebelumnya, para sahabat berhijrah ke Habasyah demi menjaga iman.",
+        "Di Makkah, Abu Jahal terus mengganggu Rasulullah dan para sahabat.",
+        "Suatu hari di Bukit Shafa, ia menghina dan menyakiti beliau.",
+        "Seorang budak perempuan melihatnya, lalu menceritakannya kepada Hamzah.",
+        "Hamzah adalah paman Rasulullah, dikenal gagah dan sangat kuat.",
+        "Ia langsung mencari Abu Jahal, lalu memukulnya dengan busur.",
+        "Dalam riwayat sirah, Hamzah menyatakan dirinya berada di atas agama Muhammad.",
+        "Itulah awal Hamzah memeluk Islam, pada akhir tahun keenam kenabian.",
+        "Tapi tak lama kemudian, terjadi sesuatu yang lebih mengejutkan.",
+        "Rasulullah pernah berdoa, agar Islam dikuatkan oleh Umar bin Khattab atau Abu Jahal.",
+        "Umar bin Khattab radhiyallahu 'anhu saat itu masih menentang, dan keluar membawa pedang.",
+        "Di jalan, Nu'aim memberi tahu bahwa adik Umar, Fathimah radhiyallahu 'anha, telah masuk Islam.",
+        "Umar bergegas ke rumah adiknya, lalu membaca lembaran ayat Surat Thaha.",
+        "Hatinya luluh oleh keindahan ayat-ayat itu.",
+        "Ia pun mendatangi Rasulullah di rumah Al-Arqam, lalu bersyahadat.",
+        "Sejak itu, kaum muslimin menjadi lebih kuat dan lebih berani di Makkah.",
+        "Hikmahnya: hidayah adalah milik Allah, dan bisa datang dari arah tak terduga.",
+        "Tapi kaum Quraisy belum menyerah, dan mereka menulis sebuah perjanjian yang zalim.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Pemboikotan di lembah Syi'b Abi Thalib."
+      ],
+      "subtitle": [
+        "Hamzah radhiyallahu 'anhu pulang berburu dengan amarah membara.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 17.",
+        "Di episode sebelumnya, para sahabat berhijrah ke Habasyah demi menjaga iman.",
+        "Di Makkah, Abu Jahal terus mengganggu Rasulullah dan para sahabat.",
+        "Suatu hari di Bukit Shafa, ia menghina dan menyakiti beliau.",
+        "Seorang budak perempuan melihatnya, lalu menceritakannya kepada Hamzah.",
+        "Hamzah adalah paman Rasulullah, dikenal gagah dan sangat kuat.",
+        "Ia langsung mencari Abu Jahal, lalu memukulnya dengan busur.",
+        "Dalam riwayat sirah, Hamzah menyatakan dirinya berada di atas agama Muhammad.",
+        "Itulah awal Hamzah memeluk Islam, pada akhir tahun keenam kenabian.",
+        "Tapi tak lama kemudian, terjadi sesuatu yang lebih mengejutkan.",
+        "Rasulullah pernah berdoa, agar Islam dikuatkan oleh Umar bin Khattab atau Abu Jahal.",
+        "Umar bin Khattab radhiyallahu 'anhu saat itu masih menentang, dan keluar membawa pedang.",
+        "Di jalan, Nu'aim memberi tahu bahwa adik Umar, Fathimah radhiyallahu 'anha, telah masuk Islam.",
+        "Umar bergegas ke rumah adiknya, lalu membaca lembaran ayat Surat Thaha.",
+        "Hatinya luluh oleh keindahan ayat-ayat itu.",
+        "Ia pun mendatangi Rasulullah di rumah Al-Arqam, lalu bersyahadat.",
+        "Sejak itu, kaum muslimin menjadi lebih kuat dan lebih berani di Makkah.",
+        "Hikmahnya: hidayah adalah milik Allah, dan bisa datang dari arah tak terduga.",
+        "Tapi kaum Quraisy belum menyerah, dan mereka menulis sebuah perjanjian yang zalim.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Pemboikotan di lembah Syi'b Abi Thalib."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DUA TOKOH QURAISY MASUK ISLAM",
+          "visual": "Hamzah"
+        },
+        {
+          "t": "0:25",
+          "teks": "Hamzah membela Rasulullah",
+          "visual": "Shafa"
+        },
+        {
+          "t": "0:55",
+          "teks": "Doa: Umar atau Abu Jahal",
+          "visual": "doa"
+        },
+        {
+          "t": "1:20",
+          "teks": "Surat Thaha meluluhkan Umar",
+          "visual": "lembaran"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: hidayah milik Allah",
+          "visual": "senja"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A strong man in a dark robe with a hunting bow on his back hurrying through narrow stone streets of ancient Makkah, seen from behind, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Rocky hill of Safa near the Kaaba in ancient Makkah at midday, tense atmosphere, distant crowd of people in dark robes"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A woman in a dark robe at a doorway of a stone house watching the street, seen from behind, storybook painting"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A group of men in dark robes gathered in a courtyard, one man in a dark robe raising a wooden bow, seen from far behind, no blood"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe raising both hands in prayer at the edge of Makkah at night under stars, seen from far behind"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "A man in a dark brown robe holding a sword walking along a dusty road in ancient Makkah at dusk, seen from behind"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "Hands holding an old parchment sheet by lamplight inside a simple stone house, warm glow, no text visible"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "prompt": "A simple stone house with a small gathering at night, a tiny figure in a white robe seated far inside, a man in a dark robe at the doorway seen from behind"
+        },
+        {
+          "kalimat": 18,
+          "prompt": "Golden sunrise light over the Kaaba valley with mountains of Makkah, peaceful and hopeful atmosphere"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dua Tokoh Quraisy Masuk Islam, Makkah Terguncang | Kisah Nabi ﷺ Eps 17 #Shorts",
+        "deskripsi": "Pada akhir tahun keenam kenabian, Hamzah bin Abdul Muththalib masuk Islam setelah membela Nabi Muhammad ﷺ, disusul Umar bin Khattab yang hatinya luluh oleh ayat Al-Qur'an. Pelajaran: hidayah adalah milik Allah dan bisa datang dari arah yang tak terduga.\n\nEpisode sebelumnya: Hijrah pertama ke negeri Habasyah. Episode berikutnya: Pemboikotan di lembah Syi'b Abi Thalib.\n\nSumber: NU Online; MUI; Kompas; Islami.co.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "hamzah bin abdul muthalib",
+          "umar bin khattab",
+          "masuk islam"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Hamzah dan Umar bin Khattab memeluk Islam: dua tokoh Quraisy yang menguatkan kaum muslimin. Kisah Nabi ﷺ episode 17.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "NU Online: Kisah Hamzah dan Umar Masuk Islam pada Bulan Dzulhijjah",
+          "url": "https://nu.or.id/sirah-nabawiyah/kisah-hamzah-dan-umar-masuk-islam-pada-bulan-dzulhijjah-e3Oun"
+        },
+        {
+          "nama": "MUI: Kisah Islamnya Umar bin Khattab",
+          "url": "https://mui.or.id/baca/bimbingan/kisah-islamnya-umar-bin-khattab-pelukan-indah-ayat-ayat-alquran"
+        },
+        {
+          "nama": "NU Online: Awal Mula Sayyidina Umar bin Khattab Masuk Islam",
+          "url": "https://nu.or.id/sirah-nabawiyah/awal-mula-sayyidina-umar-bin-khattab-masuk-islam-nLiZl"
+        },
+        {
+          "nama": "Islami.co: Hamzah bin Abdul Muthalib masuk Islam",
+          "url": "https://islami.co/hamzah-bin-abdul-muthalib-paman-nabi-yang-masuk-islam-karena-tak-tega-nabi-dihina/"
+        },
+        {
+          "nama": "Kompas: Kisah Masuk Islamnya Hamzah dan Umar",
+          "url": "https://cahaya.kompas.com/doa-dan-niat/25I05064334390/kisah-masuk-islamnya-hamzah-bin-abdul-muthalib-dan-umar-bin-khattab"
+        }
+      ]
+    },
+    {
+      "episode": 18,
+      "judul_episode": "Pemboikotan di lembah Syi'b Abi Thalib",
+      "judul": "Eps 18: Pemboikotan di lembah Syi'b Abi Thalib",
+      "hook": {
+        "judul": "Dikepung 3 Tahun, Lalu Rayap Mengubah Segalanya",
+        "tiga_detik": "Mereka dikepung selama tiga tahun, hanya karena beriman.",
+        "layar": "3 TAHUN DIKEPUNG, LALU RAYAP DATANG",
+        "visual": "Lembah sempit di antara bukit berbatu Makkah saat senja, tenda-tenda sederhana, siluet orang berjubah gelap dari jauh"
+      },
+      "judul_alternatif": [
+        "Perjanjian Zalim di Ka'bah yang Dimakan Rayap",
+        "3 Tahun Terkepung di Lembah Syi'b Abi Thalib",
+        "Kabar dari Langit tentang Lembaran Quraisy",
+        "Pemboikotan Quraisy Berakhir, Ini Sebabnya"
+      ],
+      "hook_alternatif": [
+        "Lembaran itu digantung di Ka'bah, dan tak ada yang berani menyentuhnya.",
+        "Tiga tahun mereka terkepung di lembah sempit.",
+        "Yang tersisa hanyalah satu lafal: nama Allah.",
+        "Pemboikotan berakhir dengan cara yang tak terduga."
+      ],
+      "hook_layar": "3 TAHUN DIKEPUNG, LALU RAYAP DATANG",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Mereka dikepung selama tiga tahun, hanya karena beriman.",
+          "visual": "Lembah sempit senja",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "DIKEPUNG"
+          ],
+          "sfx": "angin",
+          "musik": "musik menegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Quraisy menulis perjanjian pemboikotan dan menggantungnya di Ka'bah.",
+          "visual": "Ka'bah dan lembaran",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BOIKOT"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang halus",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:00",
+          "narasi": "Bertahan tiga tahun di Syi'b Abi Thalib.",
+          "visual": "Lembah, keluarga berjubah gelap",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SYI'B",
+            "SABAR"
+          ],
+          "sfx": "-",
+          "musik": "musik sendu",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Rayap memakan lembaran; hanya nama Allah yang tersisa; Muth'im merobeknya.",
+          "visual": "Lembaran rusak, Ka'bah",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "RAYAP",
+            "ALLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik lega naik",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah dan teaser Tahun Kesedihan.",
+          "visual": "Langit mendung Makkah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "DIKEPUNG",
+        "BOIKOT",
+        "SYI'B",
+        "SABAR",
+        "RAYAP",
+        "ALLAH",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Rasa penasaran 'bagaimana pemboikotan itu berakhir' dijawab dengan peristiwa unik (rayap dan nama Allah) yang membuat penonton bertahan hingga akhir.",
+      "catatan_verifikasi": "Lamanya boikot: sekitar tiga tahun (Muharram tahun ke-7 hingga tahun ke-10 kenabian); Ibnu Hisyam menyebut dua atau tiga tahun. Rincian tokoh pembatal (Hisyam bin Amr, Zuhair, Al-Muth'im, dll.) dan redaksi tulisan yang tersisa ('Bismika Allahumma'/lafal Allah) berbeda antar sumber; naskah memakai ringkasan umum. Kabar rayap diriwayatkan dalam Sirah Ibnu Hisyam.",
+      "skor_viral": 7,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurut kamu, apa yang membuat keluarga Rasulullah mampu bertahan selama tiga tahun?",
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Mereka dikepung selama tiga tahun, hanya karena beriman.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode delapan belas.",
+        "Di episode sebelumnya, Hamzah dan Umar masuk Islam, dan kaum muslimin semakin kuat.",
+        "Kaum Quraisy pun geram, dan memutuskan sebuah rencana yang kejam.",
+        "Mereka menulis perjanjian pemboikotan terhadap Bani Hasyim dan Bani Muthalib.",
+        "Isinya melarang berhubungan dan berdagang dengan keluarga Rasulullah.",
+        "Lembaran perjanjian itu lalu digantung di dalam Ka'bah.",
+        "Keluarga Rasulullah bertahan di sebuah lembah sempit, bernama Syi'b Abi Thalib.",
+        "Di antara mereka ada yang belum beriman, tapi tetap membela karena ikatan keluarga.",
+        "Mereka tidak bisa leluasa mendapat kebutuhan, dan hidup menjadi sangat sempit.",
+        "Pemboikotan itu berlangsung sekitar tiga tahun.",
+        "Namun Abu Thalib tetap berdiri melindungi keponakannya.",
+        "Tapi tak ada yang menyangka, bagaimana semua itu akan berakhir.",
+        "Dikabarkan kepada Rasulullah, bahwa rayap telah memakan lembaran perjanjian itu.",
+        "Abu Thalib pun menyampaikan kabar tersebut kepada para pemuka Quraisy.",
+        "Mereka membuka lembaran itu, dan isinya memang telah rusak dimakan rayap.",
+        "Yang tersisa hanyalah lafal nama Allah.",
+        "Beberapa tokoh Quraisy sendiri, seperti Hisyam bin Amr dan Zuhair, sudah menolak kezaliman ini.",
+        "Al-Muth'im bin Adi pun merobek lembaran itu, dan pemboikotan berakhir.",
+        "Hikmahnya: kesabaran selalu punya ujung, dan pertolongan Allah datang pada waktunya.",
+        "Tapi tak lama setelah itu, ujian yang jauh lebih menyayat hati menanti.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tahun Kesedihan, wafatnya Khadijah dan Abu Thalib."
+      ],
+      "subtitle": [
+        "Mereka dikepung selama tiga tahun, hanya karena beriman.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 18.",
+        "Di episode sebelumnya, Hamzah dan Umar masuk Islam, dan kaum muslimin semakin kuat.",
+        "Kaum Quraisy pun geram, dan memutuskan sebuah rencana yang kejam.",
+        "Mereka menulis perjanjian pemboikotan terhadap Bani Hasyim dan Bani Muthalib.",
+        "Isinya melarang berhubungan dan berdagang dengan keluarga Rasulullah.",
+        "Lembaran perjanjian itu lalu digantung di dalam Ka'bah.",
+        "Keluarga Rasulullah bertahan di sebuah lembah sempit, bernama Syi'b Abi Thalib.",
+        "Di antara mereka ada yang belum beriman, tapi tetap membela karena ikatan keluarga.",
+        "Mereka tidak bisa leluasa mendapat kebutuhan, dan hidup menjadi sangat sempit.",
+        "Pemboikotan itu berlangsung sekitar tiga tahun.",
+        "Namun Abu Thalib tetap berdiri melindungi keponakannya.",
+        "Tapi tak ada yang menyangka, bagaimana semua itu akan berakhir.",
+        "Dikabarkan kepada Rasulullah, bahwa rayap telah memakan lembaran perjanjian itu.",
+        "Abu Thalib pun menyampaikan kabar tersebut kepada para pemuka Quraisy.",
+        "Mereka membuka lembaran itu, dan isinya memang telah rusak dimakan rayap.",
+        "Yang tersisa hanyalah lafal nama Allah.",
+        "Beberapa tokoh Quraisy sendiri, seperti Hisyam bin Amr dan Zuhair, sudah menolak kezaliman ini.",
+        "Al-Muth'im bin Adi pun merobek lembaran itu, dan pemboikotan berakhir.",
+        "Hikmahnya: kesabaran selalu punya ujung, dan pertolongan Allah datang pada waktunya.",
+        "Tapi tak lama setelah itu, ujian yang jauh lebih menyayat hati menanti.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tahun Kesedihan, wafatnya Khadijah dan Abu Thalib."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "3 TAHUN DIKEPUNG, LALU RAYAP DATANG",
+          "visual": "lembah"
+        },
+        {
+          "t": "0:25",
+          "teks": "Perjanjian digantung di Ka'bah",
+          "visual": "Ka'bah"
+        },
+        {
+          "t": "0:55",
+          "teks": "Bertahan di Syi'b Abi Thalib",
+          "visual": "lembah"
+        },
+        {
+          "t": "1:25",
+          "teks": "Tersisa hanya nama Allah",
+          "visual": "lembaran"
+        },
+        {
+          "t": "1:55",
+          "teks": "Hikmah: sabar ada ujungnya",
+          "visual": "senja"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A narrow rocky valley near ancient Makkah at dusk, simple tents and a few people in dark robes seen from far away, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Ancient Makkah at night, leaders in dark robes gathered around a torch-lit table, ominous atmosphere, no text"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kabah",
+          "prompt": "The Kaaba in ancient Makkah at dusk with a rolled parchment hanging on its wall, golden light"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A narrow rocky valley with simple shelters and a small fire, a family in dark robes huddled together, seen from behind"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Empty market stalls in ancient Makkah in the quiet late afternoon, no people, melancholy atmosphere"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe sitting beside an elderly man in a dark brown robe at the mouth of a rocky valley at sunset, both seen from far behind"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A close view of an old parchment scroll with eaten holes and small termites, warm light, no readable text"
+        },
+        {
+          "kalimat": 18,
+          "prompt": "A man in a dark robe holding an old torn parchment in front of the Kaaba as other men in dark robes watch, seen from behind"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "Warm golden sunrise over the mountains of Makkah, a sense of relief and hope"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dikepung 3 Tahun, Lalu Rayap Mengubah Segalanya | Kisah Nabi ﷺ Eps 18 #Shorts",
+        "deskripsi": "Kaum Quraisy memboikot Bani Hasyim dan Bani Muthalib sekitar tiga tahun di lembah Syi'b Abi Thalib. Pemboikotan berakhir setelah lembaran perjanjian mereka ditemukan rusak dimakan rayap, hanya tersisa nama Allah. Pelajaran: kesabaran selalu punya ujung.\n\nEpisode sebelumnya: Masuk Islamnya Hamzah dan Umar bin Khattab. Episode berikutnya: Tahun Kesedihan, wafatnya Khadijah dan Abu Thalib.\n\nSumber: NU Online; Sindonews; Risalah.id; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "pemboikotan quraisy",
+          "syiib abi thalib",
+          "bani hasyim"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tiga tahun dikepung dan diboikot, lalu perjanjian zalim itu berakhir. Kisah Nabi ﷺ episode 18.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "NU Online: Kisah Kepedihan Bani Hasyim dan Bani Muthalib saat Diboikot",
+          "url": "https://nu.or.id/sirah-nabawiyah/kisah-kepedihan-bani-hasyim-dan-bani-muthalib-saat-diboikot-kafir-quraisy-Meb8T"
+        },
+        {
+          "nama": "Sindonews: Kesabaran Nabi Muhammad dan Kaum Muslimin Ketika Diboikot 3 Tahun",
+          "url": "https://kalam.sindonews.com/read/329702/69/dahsyatnya-kesabaran-nabi-muhammad-dan-kaum-muslimin-ketika-diboikot-3-tahun-1612857765"
+        },
+        {
+          "nama": "Risalah.id: Pemboikotan",
+          "url": "https://risalah.id/pemboikotan/"
+        },
+        {
+          "nama": "Detik Hikmah: Kisah Pemboikotan Kaum Quraisy terhadap Bani Hasyim",
+          "url": "https://www.detik.com/hikmah/kisah/d-7067888/kisah-pemboikotan-kaum-quraisy-terhadap-bani-hasyim"
+        }
+      ]
+    },
+    {
+      "episode": 19,
+      "judul_episode": "Tahun Kesedihan: wafatnya Khadijah dan Abu Thalib",
+      "judul": "Eps 19: Tahun Kesedihan: wafatnya Khadijah dan Abu Thalib",
+      "hook": {
+        "judul": "Tahun Kesedihan: Dua Orang Tercinta Pergi Bersamaan",
+        "tiga_detik": "Dalam satu tahun, Rasulullah kehilangan dua sosok tercinta.",
+        "layar": "TAHUN PALING SEDIH RASULULLAH",
+        "visual": "Seorang lelaki tua berjubah gelap terbaring di rumah sederhana, sosok berjubah putih kecil duduk di sisinya, dilihat dari belakang"
+      },
+      "judul_alternatif": [
+        "Amul Huzni: Tahun Paling Sedih Rasulullah",
+        "Saat Abu Thalib dan Khadijah Wafat",
+        "Kata Terakhir Rasulullah kepada Pamannya",
+        "Kehilangan Pelindung dan Penenang Hati"
+      ],
+      "hook_alternatif": [
+        "Pelindung beliau terbaring sakit, dan waktu hampir habis.",
+        "Ia tidak mengucapkannya, dan beliau menangis.",
+        "Dalam satu tahun, dua pintu perlindungan tertutup.",
+        "Tahun yang dikenang sebagai tahun kesedihan."
+      ],
+      "hook_layar": "TAHUN PALING SEDIH RASULULLAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Dalam satu tahun, Rasulullah kehilangan dua sosok tercinta.",
+          "visual": "Rumah sederhana, lampu minyak",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KEHILANGAN"
+          ],
+          "sfx": "angin lirih",
+          "musik": "musik sendu",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Pemboikotan berakhir, Abu Thalib sakit.",
+          "visual": "Rumah sederhana Makkah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "ABU THALIB"
+          ],
+          "sfx": "-",
+          "musik": "musik sendu",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Ajakan syahadat; Abu Thalib wafat; hidayah milik Allah.",
+          "visual": "Dua siluet di ruangan redup",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SYAHADAT",
+            "HIDAYAH"
+          ],
+          "sfx": "-",
+          "musik": "musik haru",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Wafatnya Khadijah; Amul Huzni.",
+          "visual": "Rumah sunyi, malam bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KHADIJAH",
+            "AMUL HUZNI"
+          ],
+          "sfx": "-",
+          "musik": "musik haru",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah dan teaser Thaif.",
+          "visual": "Bukit di kejauhan",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KEHILANGAN",
+        "ABU THALIB",
+        "SYAHADAT",
+        "HIDAYAH",
+        "KHADIJAH",
+        "AMUL HUZNI",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Emosi yang kuat dan jujur: kehilangan dua orang terdekat, dengan hikmah kesabaran yang bisa dirasakan semua penonton.",
+      "catatan_verifikasi": "Abu Thalib wafat tidak memeluk Islam (Bukhari & Muslim; QS Al-Qashash:56, At-Taubah:113 terkait kisah ini). Khadijah wafat Ramadhan tahun ke-10 kenabian, usia 65 tahun menurut pendapat masyhur (riwayat Al-Waqidi; ada pendapat lain). Urutan & jarak wafat berbeda antar sumber (tiga hari, lima pekan, dua-tiga bulan); naskah tidak menyebut jaraknya. Waktu wafat Abu Thalib ada yang menyebut Rajab, ada yang Ramadhan; naskah hanya menyebut tahun kesepuluh. Riwayat Jibril/salam Khadijah tidak dimuat.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurut kamu, apa pelajaran terbesar dari sabarnya Rasulullah di Tahun Kesedihan?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Dalam satu tahun, Rasulullah kehilangan dua sosok tercinta.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode sembilan belas.",
+        "Di episode sebelumnya, pemboikotan Quraisy berakhir setelah sekitar tiga tahun.",
+        "Namun kesedihan datang menyusul, di tahun kesepuluh kenabian.",
+        "Abu Thalib, paman yang selama ini melindungi beliau, jatuh sakit.",
+        "Menjelang wafatnya, Rasulullah datang menemuinya.",
+        "Di sisi Abu Thalib, ada Abu Jahal dan Abdullah bin Abi Umayyah.",
+        "Rasulullah mengajaknya mengucapkan laa ilaaha illallaah, kalimat syahadat.",
+        "Tapi Abu Thalib tetap memilih mengikuti agama Abdul Muththalib.",
+        "Ia wafat tanpa mengucapkannya, dan Rasulullah sangat bersedih.",
+        "Allah lalu menegaskan, bahwa hidayah sepenuhnya milik-Nya.",
+        "Setelah itu, gangguan Quraisy terhadap Rasulullah semakin menjadi.",
+        "Lalu datang ujian kedua, yang lebih menyayat hati.",
+        "Khadijah radhiyallahu 'anha, istri tercinta beliau, wafat pada bulan Ramadhan.",
+        "Menurut pendapat yang masyhur, usianya enam puluh lima tahun.",
+        "Khadijah adalah orang pertama yang beriman, pendamping setia sejak wahyu pertama.",
+        "Para ulama berbeda pendapat tentang jarak waktu wafatnya keduanya.",
+        "Yang pasti, tahun itu dikenang sebagai Amul Huzni, artinya tahun kesedihan.",
+        "Beliau kehilangan pelindung di luar rumah, dan penenang di dalam rumah.",
+        "Namun Rasulullah tetap bersabar, dan terus melanjutkan dakwah.",
+        "Hikmahnya: di tengah kehilangan, Allah tidak pernah meninggalkan hamba-Nya yang sabar.",
+        "Lalu ke mana Rasulullah mencari harapan baru? Beliau pergi ke sebuah kota di atas bukit.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Dakwah ke kota Thaif."
+      ],
+      "subtitle": [
+        "Dalam satu tahun, Rasulullah kehilangan dua sosok tercinta.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 19.",
+        "Di episode sebelumnya, pemboikotan Quraisy berakhir setelah sekitar tiga tahun.",
+        "Namun kesedihan datang menyusul, di tahun kesepuluh kenabian.",
+        "Abu Thalib, paman yang selama ini melindungi beliau, jatuh sakit.",
+        "Menjelang wafatnya, Rasulullah datang menemuinya.",
+        "Di sisi Abu Thalib, ada Abu Jahal dan Abdullah bin Abi Umayyah.",
+        "Rasulullah mengajaknya mengucapkan laa ilaaha illallaah, kalimat syahadat.",
+        "Tapi Abu Thalib tetap memilih mengikuti agama Abdul Muththalib.",
+        "Ia wafat tanpa mengucapkannya, dan Rasulullah sangat bersedih.",
+        "Allah lalu menegaskan, bahwa hidayah sepenuhnya milik-Nya.",
+        "Setelah itu, gangguan Quraisy terhadap Rasulullah semakin menjadi.",
+        "Lalu datang ujian kedua, yang lebih menyayat hati.",
+        "Khadijah radhiyallahu 'anha, istri tercinta beliau, wafat pada bulan Ramadhan.",
+        "Menurut pendapat yang masyhur, usianya enam puluh lima tahun.",
+        "Khadijah adalah orang pertama yang beriman, pendamping setia sejak wahyu pertama.",
+        "Para ulama berbeda pendapat tentang jarak waktu wafatnya keduanya.",
+        "Yang pasti, tahun itu dikenang sebagai Amul Huzni, artinya tahun kesedihan.",
+        "Beliau kehilangan pelindung di luar rumah, dan penenang di dalam rumah.",
+        "Namun Rasulullah tetap bersabar, dan terus melanjutkan dakwah.",
+        "Hikmahnya: di tengah kehilangan, Allah tidak pernah meninggalkan hamba-Nya yang sabar.",
+        "Lalu ke mana Rasulullah mencari harapan baru? Beliau pergi ke sebuah kota di atas bukit.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Dakwah ke kota Thaif."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TAHUN PALING SEDIH RASULULLAH",
+          "visual": "lampu"
+        },
+        {
+          "t": "0:25",
+          "teks": "Abu Thalib jatuh sakit",
+          "visual": "rumah"
+        },
+        {
+          "t": "0:55",
+          "teks": "Hidayah milik Allah",
+          "visual": "malam"
+        },
+        {
+          "t": "1:20",
+          "teks": "Wafatnya Khadijah",
+          "visual": "bintang"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: Allah bersama yang sabar",
+          "visual": "bukit"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A simple stone house interior lit by a small oil lamp at night, empty cushion in the corner, quiet sorrowful mood, no people"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A narrow rocky valley near Makkah at dawn, quiet and calm after hardship, a few people in dark robes seen from far away"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "An elderly man in a dark brown robe lying on a simple bed in a dim stone room, seen from behind and far away, lamp light"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe sitting beside an elderly man in a dark brown robe in a dim room, both seen from far behind, lamp light"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A date palm and an empty courtyard of a Makkan house under a pale evening sky, sorrowful atmosphere"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A quiet Makkan house at night under a starry sky, a lit window, no people visible, tender sorrowful mood"
+        },
+        {
+          "kalimat": 18,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe standing alone on a rooftop looking at the starry sky over Makkah, seen from far behind"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Calm moonlit sky above the mountains of Makkah, a sense of patience and trust"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "A distant green hill town on a mountain ridge at sunrise, far horizon, hopeful mood, no people close up"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Tahun Kesedihan: Dua Orang Tercinta Pergi | Kisah Nabi ﷺ Eps 19 #Shorts",
+        "deskripsi": "Di tahun kesepuluh kenabian, Nabi Muhammad ﷺ kehilangan pamannya Abu Thalib dan istri tercintanya Khadijah radhiyallahu 'anha. Tahun itu dikenal sebagai Amul Huzni, tahun kesedihan. Pelajaran: di tengah kehilangan, Allah tidak meninggalkan hamba-Nya yang sabar.\n\nEpisode sebelumnya: Pemboikotan di lembah Syi'b Abi Thalib. Episode berikutnya: Dakwah ke kota Thaif.\n\nSumber: MUI; Rumaysho; Muslim.or.id; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "amul huzni",
+          "tahun kesedihan",
+          "khadijah",
+          "abu thalib"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Amul Huzni: tahun kesedihan saat Abu Thalib dan Khadijah wafat. Kisah Nabi ﷺ episode 19.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "MUI: Ketika Rasulullah Kehilangan Dua Sosok yang Sangat Dicintai",
+          "url": "https://mui.or.id/baca/berita/ketika-rasulullah-saw-kehilangan-dua-sosok-yang-sangat-dicintai-dan-berjasa-besar-untuk-islam"
+        },
+        {
+          "nama": "Rumaysho: Wafatnya Khadijah",
+          "url": "https://rumaysho.com/19498-faedah-sirah-nabi-wafatnya-khadijah-dan-mulainya-rasulullah-berpoligami.html"
+        },
+        {
+          "nama": "Muslim.or.id: Faidah dari Kisah Meninggalnya Abu Thalib",
+          "url": "https://muslim.or.id/57185-beberapa-faidah-dari-kisah-meninggalnya-abu-thalib.html"
+        },
+        {
+          "nama": "Detik Hikmah: Arti Amul Huzni",
+          "url": "https://www.detik.com/hikmah/khazanah/d-6607641/arti-amul-huzni-tahun-kesedihan-bagi-rasulullah-saw"
+        },
+        {
+          "nama": "YDSF: Belajar dari Amul Huzni",
+          "url": "https://ydsf.org/berita/belajar-dari-amu-al-huzni-tahun-kesedihan-rasulullah-saw-ydsf-ZCAtWd0"
+        }
+      ]
+    }
+  ]
+}
