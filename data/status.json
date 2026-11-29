@@ -47,9 +47,9 @@
       "t": "2026-11-30T06:13:32+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-11-30T06:06:09+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-11-30",
+      "t": "2026-11-30T06:14:50+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -63,6 +63,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-11-30T06:14:50+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-11-30"
+    },
     {
       "t": "2026-11-30T06:13:32+07:00",
       "agen": "bos",
@@ -357,13 +362,8 @@
       "t": "2026-11-29T06:08:40+07:00",
       "agen": "strategist",
       "pesan": "5 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-11-29T06:08:38+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral & hook"
     }
   ],
-  "updated_at": "2026-11-30T06:13:32+07:00",
+  "updated_at": "2026-11-30T06:14:50+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
