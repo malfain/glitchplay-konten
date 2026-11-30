@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-11-30",
-    "status": "selesai",
-    "started_at": "2026-11-30T06:06:09+07:00",
-    "finished_at": "2026-11-30T06:13:32+07:00"
+    "date": "2026-12-01",
+    "status": "berjalan",
+    "started_at": "2026-12-01T06:06:13+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Isi: 5 reel (RDR2 rekor pemain, Alien: Isolation 2, Rayman Legends Retold, Game Pass keluar, Skate) + 5 gambar (Strange Antiquities gratis, PS Plus, Dawn of War IV, Wuthering Waves 3.8, FFXV 10 tahun)",
@@ -17,57 +17,67 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "[Anak]",
-      "t": "2026-12-01T05:09:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 tema lolos, fakta ok",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Naskah 2 video siap",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Judul & deskripsi YouTube siap",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten anak terbit",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-11-30T06:27:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Hook & jam posting siap",
-      "t": "2026-12-01T05:10:43+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-01T05:23:14+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T06:06:13+07:00"
     },
     "affiliate": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-01T04:06:09+07:00"
+      "t": "2026-12-01T06:06:13+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T06:06:13+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-01T06:06:13+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-01T05:23:14+07:00",
       "agen": "asisten",
@@ -357,18 +367,8 @@
       "t": "2026-11-30T05:12:46+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 6 fakta seru Jupiter: badai raksas"
-    },
-    {
-      "t": "2026-11-30T05:12:45+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-11-30"
-    },
-    {
-      "t": "2026-11-30T05:10:42+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
     }
   ],
-  "updated_at": "2026-12-01T05:23:14+07:00",
+  "updated_at": "2026-12-01T06:06:13+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
