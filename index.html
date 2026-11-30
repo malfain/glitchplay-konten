@@ -871,8 +871,8 @@ function renderItem(it, n, ctx) {
     const mine = (p) => p.link || kat(p)?.link; // the user's own affiliate link from the catalog
     const url = (p) => mine(p) || (p.url && /^https:\/\/(shopee\.co\.id|s\.shopee\.co\.id)\//.test(p.url) ? p.url : `https://shopee.co.id/search?keyword=${encodeURIComponent(p.cari || p.nama)}`);
     const rowsP = shop.map((p) => {
-      const foto = kat(p)?.foto;
-      return `<tr><td class="s">${foto ? `<img src="${esc(foto)}" alt="" style="width:44px;height:44px;border-radius:8px;object-fit:cover;float:left;margin:0 10px 4px 0">` : ""}<b>${esc(p.nama)}</b>${mine(p) ? ' <span class="small" style="color:var(--green)">· link affiliate-mu ✓</span>' : ""}${p.harga ? ` <span class="muted small">· ${esc(p.harga)}</span>` : ""}<br><span class="muted small">${esc(p.alasan || "")}</span></td><td class="t" style="white-space:nowrap"><a class="dl" href="${esc(url(p))}" target="_blank" rel="noopener">${mine(p) ? "Buka link-mu" : "Buka di Shopee"}</a></td></tr>`;
+      const k = kat(p);
+      return `<tr><td class="s">${k?.foto ? `<img src="${esc(katFoto(k))}" alt="" style="width:44px;height:44px;border-radius:8px;object-fit:cover;float:left;margin:0 10px 4px 0">` : ""}<b>${esc(p.nama)}</b>${mine(p) ? ' <span class="small" style="color:var(--green)">· link affiliate-mu ✓</span>' : ""}${p.harga ? ` <span class="muted small">· ${esc(p.harga)}</span>` : ""}<br><span class="muted small">${esc(p.alasan || "")}</span></td><td class="t" style="white-space:nowrap"><a class="dl" href="${esc(url(p))}" target="_blank" rel="noopener">${mine(p) ? "Buka link-mu" : "Buka di Shopee"}</a></td></tr>`;
     }).join("");
     const txt = shop.map((p) => `${p.nama}\n${url(p)}`).join("\n\n");
     const allMine = shop.every(mine);
@@ -1098,8 +1098,15 @@ function confirmDeleteAll(items, ctx) {
 /* ---------- katalog Shopee Affiliate ---------- */
 const KAT = "data/affiliate.json";
 let katalog = null; // { produk: [...] } as last read
+// read the catalog from GitHub itself: GitHub Pages serves a copy that can be ~10 min old, which made a freshly
+// uploaded photo "disappear" after a refresh
 async function loadKatalog() {
-  try { katalog = await (await fetch(`${KAT}?t=${Date.now()}`, { cache: "no-store" })).json(); } catch { katalog = katalog || { produk: [] }; }
+  try {
+    if (getTok()) katalog = JSON.parse(b64ToText((await gh(`contents/${KAT}?ref=main`)).content));
+    else katalog = await (await fetch(`https://raw.githubusercontent.com/${REPO}/main/${KAT}?t=${Date.now()}`, { cache: "no-store" })).json();
+  } catch {
+    try { katalog = await (await fetch(`${KAT}?t=${Date.now()}`, { cache: "no-store" })).json(); } catch { katalog = katalog || { produk: [] }; }
+  }
   return katalog;
 }
 // read-modify-write with a retry when the render robot wrote in between (409)
