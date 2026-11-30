@@ -57,9 +57,9 @@
       "t": "2026-12-01T05:10:43+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-01T04:37:39+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-01",
+      "t": "2026-12-01T05:13:13+07:00"
     },
     "affiliate": {
       "status": "idle",
@@ -68,6 +68,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T05:13:13+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-01"
+    },
     {
       "t": "2026-12-01T05:10:43+07:00",
       "agen": "bos",
@@ -362,13 +367,8 @@
       "t": "2026-11-30T05:10:42+07:00",
       "agen": "copywriter",
       "pesan": "[Anak] Metadata YouTube siap"
-    },
-    {
-      "t": "2026-11-30T05:10:42+07:00",
-      "agen": "copywriter",
-      "pesan": "[Anak] Judul & deskripsi YouTube"
     }
   ],
-  "updated_at": "2026-12-01T05:10:43+07:00",
+  "updated_at": "2026-12-01T05:13:13+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
