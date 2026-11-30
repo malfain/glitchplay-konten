@@ -1113,14 +1113,38 @@ async function editKatalog(fn, msg) {
     catch (e) { if (e.status !== 409 || attempt === 2) throw e; }
   }
 }
+const katFoto = (f) => `https://raw.githubusercontent.com/${REPO}/main/${f}`; // live right after the robot's commit
 function katRow(p) {
-  const foto = p.foto ? `<img src="${esc(p.foto)}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
+  const foto = p.foto ? `<img src="${esc(katFoto(p.foto))}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
     : `<div style="width:56px;height:56px;border-radius:10px;background:#1c2730;display:grid;place-items:center;flex:none">🛒</div>`;
-  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Menunggu dibaca Studio (± 5 menit)…");
+  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Membaca nama & foto produk (± 1 menit)…");
   return `<div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)">${foto}
     <div style="min-width:0;flex:1"><div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nama)}</div>
     <div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.link)}</div></div>
     <button class="btn bad" data-katdel="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px">Hapus</button></div>`;
+}
+// poll the catalog (GitHub API, always fresh) until the new products have a photo, then redraw the open list
+let katWatch = null;
+function watchKatalog(ids) {
+  clearInterval(katWatch);
+  const until = Date.now() + 4 * 60 * 1000;
+  katWatch = setInterval(async () => {
+    const list = $("#katList");
+    if (!list || Date.now() > until) { clearInterval(katWatch); return; }
+    try {
+      const f = await gh(`contents/${KAT}?ref=main`);
+      const cat = JSON.parse(b64ToText(f.content));
+      katalog = cat;
+      list.innerHTML = (cat.produk || []).slice().reverse().map(katRow).join("") || '<p class="small muted">Belum ada produk.</p>';
+      $("#katCount").textContent = `${(cat.produk || []).length} produk di katalog`;
+      const pending = (cat.produk || []).filter((p) => ids.includes(p.id) && !p.foto && (p.coba || 0) < 1);
+      if (!pending.length) {
+        clearInterval(katWatch);
+        const noPhoto = (cat.produk || []).filter((p) => ids.includes(p.id) && !p.foto).length;
+        toast(noPhoto ? `Foto ${noPhoto} produk belum bisa diambil dari Shopee; tim akan mencarikan foto resmi brand-nya.` : "Foto produk sudah muncul ✓", 5000);
+      }
+    } catch { /* try again on the next tick */ }
+  }, 8000);
 }
 async function openKatalog() {
   if (!getTok()) { openTokenSheet("Untuk mengelola Katalog Affiliate, pasang token GitHub dulu."); return; }
@@ -1129,7 +1153,7 @@ async function openKatalog() {
     <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama & foto produknya, lalu tim memasangkan produk ke berita yang cocok.</p>
     <textarea class="field" id="katIn" rows="4" placeholder="https://s.shopee.co.id/…" style="margin-top:12px;width:100%;resize:vertical"></textarea>
     <div class="btnrow"><button class="btn ok" id="katAdd" type="button">Tambah ke katalog</button></div>
-    <div class="small muted" style="margin-top:14px">${(cat.produk || []).length} produk di katalog</div>
+    <div class="small muted" style="margin-top:14px" id="katCount">${(cat.produk || []).length} produk di katalog</div>
     <div id="katList">${(cat.produk || []).slice().reverse().map(katRow).join("") || '<p class="small muted">Belum ada produk.</p>'}</div>`);
   $("#katAdd").onclick = async () => {
     const lines = $("#katIn").value.split("\n").map((l) => l.trim()).filter(Boolean);
@@ -1149,8 +1173,9 @@ async function openKatalog() {
         const have = new Set(c.produk.map((p) => p.link));
         c.produk.push(...add.filter((p) => !have.has(p.link)));
       }, `katalog affiliate: tambah ${add.length} produk`);
-      toast(`${add.length} produk ditambahkan ✓ Nama & foto dibaca Studio ± 5 menit.${bad.length ? ` (${bad.length} baris dilewati: bukan link Shopee)` : ""}`, 6000);
-      openKatalog();
+      toast(`${add.length} produk ditambahkan ✓ Foto muncul otomatis ± 1 menit.${bad.length ? ` (${bad.length} baris dilewati: bukan link Shopee)` : ""}`, 6000);
+      await openKatalog();
+      watchKatalog(add.map((p) => p.id));
     } catch (e) { toast("Gagal menyimpan: " + (e.detail || e.message)); $("#katAdd").disabled = false; $("#katAdd").textContent = "Tambah ke katalog"; }
   };
   $("#katList").onclick = async (ev) => {

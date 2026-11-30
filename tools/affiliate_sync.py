@@ -63,13 +63,21 @@ def meta(page, prop):
 
 
 def fetch_photo(src_url, out_jpg):
+    """Download a picture and store it as an 800 px JPG (Pillow; ffmpeg as fallback)."""
     raw = out_jpg.with_suffix(".raw")
     with _open(src_url) as r, open(raw, "wb") as f:
         f.write(r.read())
     try:
-        subprocess.run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw),
-                        "-vf", "scale=800:800:force_original_aspect_ratio=decrease", "-q:v", "3", str(out_jpg)],
-                       check=True, capture_output=True)
+        try:
+            from PIL import Image
+            with Image.open(raw) as im:
+                im = im.convert("RGB")
+                im.thumbnail((800, 800))
+                im.save(out_jpg, "JPEG", quality=85)
+        except ImportError:
+            subprocess.run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw),
+                            "-vf", "scale=800:800:force_original_aspect_ratio=decrease", "-q:v", "3", str(out_jpg)],
+                           check=True, capture_output=True)
     finally:
         raw.unlink(missing_ok=True)
     return out_jpg.stat().st_size > 3000
