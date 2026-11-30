@@ -1176,15 +1176,22 @@ function openTokenSheet(note = "") {
     <input class="field" id="tokIn" type="password" autocomplete="off" placeholder="${has ? "Token tersimpan ✓ (tempel untuk mengganti)" : "github_pat_…"}" style="margin-top:12px">
     <div class="btnrow">${has ? `<button class="btn bad" id="tokDel">Hapus token</button>` : ""}<button class="btn ok" id="tokSave">Simpan & cek</button></div>`);
   $("#tokSave").onclick = async () => {
-    const v = $("#tokIn").value.trim();
+    // copying on a phone often drags in spaces, line breaks or invisible characters; a header with those makes the
+    // browser refuse the request outright, which used to show up as "blocked"
+    const raw = $("#tokIn").value;
+    const v = raw.replace(/[\s\u200B-\u200D\u2060\uFEFF]/g, "").replace(/[^\x21-\x7E]/g, "");
     if (!v && has) { closeSheet(); return; }
     if (!v) return;
+    if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) {
+      toast("Token tidak lengkap atau salah salin. Harus diawali github_pat_ dan tersalin utuh (pakai tombol copy di GitHub).", 8000);
+      return;
+    }
     const old = getTok(); setTok(v);
     try {
       await gh(""); // token valid + can see the repo
       // Real write probe: create a tiny dangling git blob. Needs Contents: write, but makes no commit and changes no file.
       await gh("git/blobs", { method: "POST", body: JSON.stringify({ content: "glitchplay-token-check", encoding: "utf-8" }) });
-      refreshTokBtn(); closeSheet(); toast("Token tersimpan ✓ Tombol 🗑️ Hapus siap dipakai.");
+      refreshTokBtn(); closeSheet(); toast("Token tersimpan ✓ Tombol 🗑️ Hapus dan 🛒 Katalog siap dipakai.");
     } catch (e) {
       setTok(old); refreshTokBtn();
       const why = e.status === 401 ? "Token tidak valid atau sudah kedaluwarsa."
