@@ -1882,6 +1882,31 @@ def prune(days):
     return removed
 
 
+def heal_index(date, items):
+    """Safety net for the writers: a day file that is missing from index.json never shows in the app, and the sirah
+    series counter must follow the newest episode (both were forgotten once, 2026-11-30)."""
+    if not re.match(r"\d{4}-\d{2}-\d{2}$", date):
+        return
+    ix = ROOT / CH["data"] / "index.json"
+    try:
+        idx = json.loads(ix.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        idx = {"days": []}
+    if date not in idx.get("days", []):
+        idx["days"] = sorted(set(idx.get("days", [])) | {date})
+        ix.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"index: {date} ditambahkan ke {ix.relative_to(ROOT)}")
+    if CH["theme"] == "sirah":
+        sf = ROOT / CH["data"] / "seri.json"
+        eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit()]
+        if eps and sf.exists():
+            seri = json.loads(sf.read_text(encoding="utf-8"))
+            if int(seri.get("episode_terakhir", 0)) < max(eps):
+                seri["episode_terakhir"] = max(eps)
+                sf.write_text(json.dumps(seri, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                print(f"seri: episode_terakhir → {max(eps)}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.now(WIB).strftime("%Y-%m-%d"))
@@ -1912,6 +1937,7 @@ def main():
         return 0
     data = json.loads(f.read_text(encoding="utf-8"))
     items = data.get("items", [])
+    heal_index(a.date, items)
     todo = [i for i, it in enumerate(items)
             if (a.only is None or i == a.only - 1)
             and (a.force or not video_ready(it))]
