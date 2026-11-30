@@ -99,6 +99,7 @@ def sync_one(p):
         try:
             with _open(p["url_produk"]) as r:
                 page = r.read(1_500_000).decode("utf-8", "ignore")
+                print(f"[affiliate] {p['id']}: halaman produk {r.status}, {len(page)} byte, og:image={'ya' if meta(page, 'og:image') else 'tidak'}", file=sys.stderr)
         except Exception as e:
             print(f"[affiliate] {p['id']}: halaman produk tidak bisa dibuka ({e})", file=sys.stderr)
     title = meta(page, "og:title")
