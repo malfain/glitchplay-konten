@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 14,
     "jalan": 0,
     "kelar": 0
   },
@@ -22,14 +22,14 @@
       "t": "2026-12-01T06:06:13+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-01T06:06:19+07:00"
+      "status": "selesai",
+      "aktivitas": "14 kandidat ditemukan",
+      "t": "2026-12-01T06:08:06+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-01T06:06:13+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi tiap kandidat ke 2 sumber",
+      "t": "2026-12-01T06:08:06+07:00"
     },
     "narator": {
       "status": "idle",
@@ -68,6 +68,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T06:08:06+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi tiap kandidat ke 2 sumber"
+    },
+    {
+      "t": "2026-12-01T06:08:06+07:00",
+      "agen": "radar",
+      "pesan": "14 kandidat ditemukan"
+    },
     {
       "t": "2026-12-01T06:06:19+07:00",
       "agen": "radar",
@@ -357,18 +367,8 @@
       "t": "2026-11-30T06:06:09+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-11-30T05:24:55+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-11-30T05:18:01+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru pohon: tertua 4.800 t"
     }
   ],
-  "updated_at": "2026-12-01T06:06:19+07:00",
+  "updated_at": "2026-12-01T06:08:06+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
