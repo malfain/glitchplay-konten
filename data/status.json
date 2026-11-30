@@ -6,9 +6,9 @@
     "finished_at": "2026-11-30T06:13:32+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Isi: 5 reel (RDR2 rekor pemain, Alien: Isolation 2, Rayman Legends Retold, Game Pass keluar, Skate) + 5 gambar (Strange Antiquities gratis, PS Plus, Dawn of War IV, Wuthering Waves 3.8, FFXV 10 tahun)",
@@ -23,13 +23,13 @@
     },
     "radar": {
       "status": "selesai",
-      "aktivitas": "[Sirah] Eps 20-22 beres",
-      "t": "2026-12-01T04:08:35+07:00"
+      "aktivitas": "[Anak]",
+      "t": "2026-12-01T05:09:12+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Eps 20-22 beres",
-      "t": "2026-12-01T04:08:35+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak]",
+      "t": "2026-12-01T05:09:12+07:00"
     },
     "narator": {
       "status": "selesai",
@@ -68,6 +68,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T05:09:12+07:00",
+      "agen": "detektif",
+      "pesan": "[Anak]"
+    },
+    {
+      "t": "2026-12-01T05:09:12+07:00",
+      "agen": "radar",
+      "pesan": "[Anak]"
+    },
     {
       "t": "2026-12-01T05:08:43+07:00",
       "agen": "bos",
@@ -357,18 +367,8 @@
       "t": "2026-11-30T05:09:55+07:00",
       "agen": "detektif",
       "pesan": "[Anak] Cek fakta Jupiter & pohon"
-    },
-    {
-      "t": "2026-11-30T05:09:55+07:00",
-      "agen": "radar",
-      "pesan": "[Anak] 2 tema: Jupiter & pohon"
-    },
-    {
-      "t": "2026-11-30T05:08:42+07:00",
-      "agen": "radar",
-      "pesan": "[Anak] Cari fakta Jupiter & pohon"
     }
   ],
-  "updated_at": "2026-12-01T05:08:43+07:00",
+  "updated_at": "2026-12-01T05:09:12+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
