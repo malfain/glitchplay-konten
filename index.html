@@ -1134,9 +1134,13 @@ function katRow(p) {
     <div style="min-width:0;flex:1"><div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nama)}</div>
     <div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.link)}</div></div>
     <button class="btn" data-katnama="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px" title="Ganti nama produk">✏️</button>
+    <button class="btn" data-katlink="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px" title="Ganti link affiliate">🔗</button>
     <label class="btn" style="flex:none;padding:6px 10px;cursor:pointer" title="Upload foto produk">📷<input type="file" accept="image/*" data-katfoto="${esc(p.id)}" hidden></label>
     <button class="btn bad" data-katdel="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px">Hapus</button></div>`;
 }
+// any Shopee address: shopee.co.id, s.shopee.co.id, shope.ee, shp.ee / id.shp.ee (affiliate short links), shopee.com
+const isShopee = (u) => { try { return /(^|\.)(shopee\.co\.id|shopee\.com|shope\.ee|shp\.ee)$/.test(new URL(u).hostname); } catch { return false; } };
+
 // poll the catalog (GitHub API, always fresh) until the new products have a photo, then redraw the open list
 let katWatch = null;
 function watchKatalog(ids) {
@@ -1164,7 +1168,7 @@ async function openKatalog() {
   if (!getTok()) { openTokenSheet("Untuk mengelola Katalog Affiliate, pasang token GitHub dulu."); return; }
   const cat = await loadKatalog();
   openSheet(`<div class="sheet-title">🛒 Katalog Affiliate</div>
-    <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama produknya, lalu tim memasangkan produk ke berita yang cocok. Tekan <b>📷</b> untuk upload foto produk (langsung muncul); kalau tidak, tim mencarikan foto resmi brand-nya.</p>
+    <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama produknya, lalu tim memasangkan produk ke berita yang cocok. Tekan <b>📷</b> untuk upload foto produk (langsung muncul; kalau tidak, tim mencarikan foto resmi brand-nya), <b>✏️</b> ganti nama, <b>🔗</b> ganti link affiliate.</p>
     <textarea class="field" id="katIn" rows="4" placeholder="https://s.shopee.co.id/…" style="margin-top:12px;width:100%;resize:vertical"></textarea>
     <div class="btnrow"><button class="btn ok" id="katAdd" type="button">Tambah ke katalog</button></div>
     <div class="small muted" style="margin-top:14px" id="katCount">${(cat.produk || []).length} produk di katalog</div>
@@ -1174,9 +1178,7 @@ async function openKatalog() {
     const add = [], bad = [];
     for (const l of lines) {
       const m = l.match(/https?:\/\/\S+/);
-      // any Shopee address: shopee.co.id, s.shopee.co.id, shope.ee, shp.ee / id.shp.ee (affiliate short links), shopee.com
-      let host = ""; try { host = new URL(m?.[0] || "").hostname; } catch {}
-      if (!m || !/(^|\.)(shopee\.co\.id|shopee\.com|shope\.ee|shp\.ee)$/.test(host)) { bad.push(l); continue; }
+      if (!m || !isShopee(m[0])) { bad.push(l); continue; }
       const nama = l.replace(m[0], "").replace(/[-|:•]+\s*$/, "").trim();
       add.push({ id: Math.random().toString(36).slice(2, 10), link: m[0], ...(nama ? { nama } : {}), ditambah: new Date().toISOString().slice(0, 10) });
     }
@@ -1221,6 +1223,24 @@ async function openKatalog() {
     } catch (e) { toast("Upload foto gagal: " + (e.detail || e.message), 7000); }
   };
   $("#katList").onclick = async (ev) => {
+    const rel = ev.target.closest("[data-katlink]")?.dataset.katlink;
+    if (rel) {
+      const cur = (katalog?.produk || []).find((p) => p.id === rel);
+      const raw = prompt("Link affiliate baru (dari Shopee Affiliate → Salin link):", cur?.link || "");
+      const link = (raw || "").match(/https?:\/\/\S+/)?.[0];
+      if (!raw || !link || link === cur?.link) return;
+      if (!isShopee(link)) { toast("Itu bukan link Shopee. Salin link dari tombol Bagikan → Salin link di Shopee Affiliate.", 7000); return; }
+      if ((katalog?.produk || []).some((p) => p.link === link && p.id !== rel)) { toast("Link itu sudah ada di produk lain di katalog."); return; }
+      try {
+        await editKatalog((c) => {
+          const p = c.produk.find((x) => x.id === rel);
+          if (p) { p.link = link; delete p.url_produk; p.coba = 0; } // the robot re-reads the product behind the new link
+        }, "katalog affiliate: ganti link affiliate");
+        $("#katList").innerHTML = katalog.produk.slice().reverse().map(katRow).join("");
+        toast("Link affiliate diganti ✓ Kalau produknya beda, ganti juga nama (✏️) dan foto (📷).", 7000);
+      } catch (e) { toast("Gagal menyimpan link: " + (e.detail || e.message)); }
+      return;
+    }
     const ren = ev.target.closest("[data-katnama]")?.dataset.katnama;
     if (ren) {
       const cur = (katalog?.produk || []).find((p) => p.id === ren);
