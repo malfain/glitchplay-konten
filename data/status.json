@@ -57,9 +57,9 @@
       "t": "2026-12-01T04:08:35+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-11-30T06:06:09+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-01",
+      "t": "2026-12-01T04:10:54+07:00"
     },
     "affiliate": {
       "status": "idle",
@@ -68,6 +68,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T04:10:54+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-01"
+    },
     {
       "t": "2026-12-01T04:08:35+07:00",
       "agen": "bos",
@@ -362,13 +367,8 @@
       "t": "2026-11-30T04:10:29+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/3: Eps 17: Masuk Islamnya Hamzah dan "
-    },
-    {
-      "t": "2026-11-30T04:10:28+07:00",
-      "agen": "asisten",
-      "pesan": "Render 3 video untuk 2026-11-30"
     }
   ],
-  "updated_at": "2026-12-01T04:08:35+07:00",
+  "updated_at": "2026-12-01T04:10:54+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
