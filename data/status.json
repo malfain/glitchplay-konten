@@ -47,9 +47,9 @@
       "t": "2026-12-01T06:12:09+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-01",
-      "t": "2026-12-01T06:14:26+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-01T06:30:36+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -68,6 +68,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T06:30:36+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-01T06:30:22+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Thief: The Dark Project Remastered"
+    },
+    {
+      "t": "2026-12-01T06:29:55+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Xenoblade Chronicles 3 edisi 4K ri"
+    },
+    {
+      "t": "2026-12-01T06:29:29+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Monster Hunter Wilds hadir di kons"
+    },
+    {
+      "t": "2026-12-01T06:29:21+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Pekerja Star Wars Eclipse dilapork"
+    },
+    {
+      "t": "2026-12-01T06:28:59+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Dragon Quest Monsters: The Withere"
+    },
+    {
+      "t": "2026-12-01T06:26:55+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Hela: of Mice & Magic rilis 1 Dese"
+    },
+    {
+      "t": "2026-12-01T06:24:46+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: PUBG dan PUBG Mobile gandeng IVE l"
+    },
+    {
+      "t": "2026-12-01T06:22:30+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: RuneScape kena bobol, Jagex minta "
+    },
+    {
+      "t": "2026-12-01T06:19:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Valve batalkan Next Fest Februari "
+    },
+    {
+      "t": "2026-12-01T06:14:28+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Free Fire x Ben 10 resmi hadir, bi"
+    },
     {
       "t": "2026-12-01T06:14:26+07:00",
       "agen": "studio",
@@ -312,63 +367,8 @@
       "t": "2026-11-30T06:27:35+07:00",
       "agen": "studio",
       "pesan": "Render video 10/10: Final Fantasy XV genap 10 tahun, S"
-    },
-    {
-      "t": "2026-11-30T06:27:24+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Wuthering Waves 3.8 fase 2 mulai 3"
-    },
-    {
-      "t": "2026-11-30T06:27:02+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Warhammer 40,000: Dawn of War IV r"
-    },
-    {
-      "t": "2026-11-30T06:26:58+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: Granblue Fantasy: Relink dan Somer"
-    },
-    {
-      "t": "2026-11-30T06:26:47+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Strange Antiquities bisa diklaim g"
-    },
-    {
-      "t": "2026-11-30T06:24:43+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Skate buang sistem season dan skat"
-    },
-    {
-      "t": "2026-11-30T06:22:09+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: 8 game pamit dari Game Pass hari i"
-    },
-    {
-      "t": "2026-11-30T06:19:15+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Rayman Legends Retold rilis 3 Dese"
-    },
-    {
-      "t": "2026-11-30T06:17:00+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: Alien: Isolation 2 konfirmasi xeno"
-    },
-    {
-      "t": "2026-11-30T06:14:51+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: Red Dead Redemption 2 tembus 105 r"
-    },
-    {
-      "t": "2026-11-30T06:14:50+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-11-30"
-    },
-    {
-      "t": "2026-11-30T06:13:32+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2026-12-01T06:14:26+07:00",
+  "updated_at": "2026-12-01T06:30:36+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
