@@ -1133,21 +1133,23 @@ async function openKatalog() {
     <div id="katList">${(cat.produk || []).slice().reverse().map(katRow).join("") || '<p class="small muted">Belum ada produk.</p>'}</div>`);
   $("#katAdd").onclick = async () => {
     const lines = $("#katIn").value.split("\n").map((l) => l.trim()).filter(Boolean);
-    const add = [];
+    const add = [], bad = [];
     for (const l of lines) {
       const m = l.match(/https?:\/\/\S+/);
-      if (!m || !/(^|\.)shopee\.co\.id$|^shope\.ee$/.test(new URL(m[0]).hostname)) continue;
+      // any Shopee address: shopee.co.id, s.shopee.co.id, shope.ee, shp.ee / id.shp.ee (affiliate short links), shopee.com
+      let host = ""; try { host = new URL(m?.[0] || "").hostname; } catch {}
+      if (!m || !/(^|\.)(shopee\.co\.id|shopee\.com|shope\.ee|shp\.ee)$/.test(host)) { bad.push(l); continue; }
       const nama = l.replace(m[0], "").replace(/[-|:•]+\s*$/, "").trim();
       add.push({ id: Math.random().toString(36).slice(2, 10), link: m[0], ...(nama ? { nama } : {}), ditambah: new Date().toISOString().slice(0, 10) });
     }
-    if (!add.length) { toast("Tidak ada link Shopee yang valid"); return; }
+    if (!add.length) { toast(`Link tidak dikenali sebagai link Shopee: ${(bad[0] || "").slice(0, 60)}. Salin link dari tombol Bagikan → Salin link di Shopee/Shopee Affiliate.`, 9000); return; }
     $("#katAdd").disabled = true; $("#katAdd").textContent = "Menyimpan…";
     try {
       await editKatalog((c) => {
         const have = new Set(c.produk.map((p) => p.link));
         c.produk.push(...add.filter((p) => !have.has(p.link)));
       }, `katalog affiliate: tambah ${add.length} produk`);
-      toast(`${add.length} produk ditambahkan ✓`);
+      toast(`${add.length} produk ditambahkan ✓ Nama & foto dibaca Studio ± 5 menit.${bad.length ? ` (${bad.length} baris dilewati: bukan link Shopee)` : ""}`, 6000);
       openKatalog();
     } catch (e) { toast("Gagal menyimpan: " + (e.detail || e.message)); $("#katAdd").disabled = false; $("#katAdd").textContent = "Tambah ke katalog"; }
   };
