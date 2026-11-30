@@ -13,6 +13,7 @@ Instruksi untuk Claude yang jalan otomatis setiap pagi di cloud. Kamu adalah
 | `strategist` | Strategist (Content Strategist) | ranking topik paling berpotensi FYP, tentukan hook, ending loop, ajakan, jam posting |
 | `narator` | Narator (Penulis Naskah) | hook, `naskah_vo`, `teks_layar` per item |
 | `copywriter` | Copywriter (Caption) | `caption` + 3–5 `hashtags` per item |
+| `affiliate` | Shopee Affiliate (Kurator Produk) | 1–3 produk Shopee yang nyambung untuk item yang cocok (`shopee`) + baris ajakan di caption |
 | `qc` | QC (Editor) | cek semua aturan, validasi JSON, terbitkan ke menu Hasil |
 | `studio` | Studio (Render Video IG) | **dijalankan di Mac, bukan di cloud.** Jangan ubah status `studio`. |
 | `asisten` | Asisten Studio (Render Video YouTube) | **dijalankan di Mac.** Jangan ubah status `asisten`. |
@@ -45,6 +46,7 @@ Urutan minimal per shift (publish setelah tiap langkah bertanda ⏫):
    `strategist selesai "<k> topik diurutkan, hook siap"` ⏫
 5. `narator kerja` → tulis naskah semua item → `narator selesai` ⏫
 6. `copywriter kerja` → caption semua item → `copywriter selesai` ⏫
+6b. `affiliate kerja` → produk Shopee (bagian "Shopee Affiliate") → `affiliate selesai "<n> konten diberi produk"` ⏫
 7. `qc kerja` → cek aturan, tulis `data/<tanggal>.json` + `data/index.json` →
    `qc selesai "<k> konten terbit di Hasil"`; `tasks 0 0 <total item hari ini>` ⏫
 8. `bos` → tulis 2–4 poin Kesimpulan Bos (`python3 tools/status.py bos "poin 1" "poin 2"`):
@@ -331,6 +333,32 @@ Contoh item:
 Urutan di `items`: 5 reel dulu (urut skor), lalu 5 postingan gambar. `jam_posting`
 gambar disebar di sela jam reel.
 
+## Shopee Affiliate (Kurator Produk)
+
+Untuk konten IG yang **benar-benar nyambung** dengan produk yang bisa dibeli, tambahkan
+field `shopee` berisi **1–3 produk**. Biasanya 3–5 dari 10 item per hari; item yang
+tidak cocok (berita esports hasil match, rumor, kabar studio) **tidak diberi produk**.
+Jangan memaksakan.
+
+- Produk yang boleh: game fisik / kaset, konsol & aksesorinya (stik, headset, charger),
+  gaming gear (mouse, keyboard, monitor), HP gaming, voucher/gift card resmi (Steam
+  Wallet, Google Play, PlayStation Store), merchandise resmi. Utamakan **Shopee Mall /
+  toko resmi**.
+- Dilarang: joki, jual-beli akun, top up tidak resmi, cheat/mod berbayar, barang KW,
+  produk yang tidak ada hubungannya dengan berita, dan apa pun untuk channel anak /
+  kisah Nabi (affiliate **hanya untuk IG**).
+- Format: `"shopee": [{"nama": "Nama produk", "alasan": "1 kalimat kenapa cocok dengan beritanya",
+  "cari": "kata kunci pencarian Shopee", "url": "https://shopee.co.id/...", "harga": "± Rp ..."}]`.
+  `url` **hanya** kalau halaman produknya muncul di hasil WebSearch (jangan mengarang
+  link); kalau tidak ada, kosongkan dan isi `cari` saja (aplikasi membuka hasil
+  pencarian Shopee). `harga` hanya kalau terlihat di hasil pencarian; kalau tidak,
+  hilangkan. Jangan mengarang harga, stok, atau promo.
+- Link affiliate dibuat **user sendiri** di aplikasi Shopee Affiliate; tim tidak
+  pernah login ke akun Shopee.
+- Caption item yang diberi produk ditutup dengan 1 baris jujur:
+  `🛒 Produk yang dibahas ada di link bio (link affiliate).` Jangan menyebut harga
+  atau "termurah" di caption.
+
 ## Cek QC
 
 Sebelum terbit, QC memastikan untuk tiap item: semua field ada;
@@ -340,6 +368,7 @@ tanpa emoji/simbol; tiap kalimat ≤ 12 kata; `teks_layar` ≤ 6 kata per kartu;
 3–5 hashtag; `sumber` ≥ 2 URL dari situs berbeda; tidak ada kata terlarang.
 Postingan gambar (`"format": "foto"`): tepat 5, topiknya beda dari 5 reel, punya
 `judul_cover`, `hook_layar`, `gambar.utama` dari sumber resmi, caption penjelasan 5–8 kalimat;
+`shopee` (kalau ada) 1–3 produk sesuai bagian Shopee Affiliate + baris "link affiliate" di caption;
 tanpa `naskah_vo`/`adegan`. `tools/cek_topik.py` untuk 10 item harus "OK".
 Item yang gagal diperbaiki dulu, bukan diterbitkan apa adanya.
 
@@ -368,7 +397,8 @@ Item yang gagal diperbaiki dulu, bukan diterbitkan apa adanya.
       "adegan": [{"kalimat": 0, "game": "Judul Resmi di Steam (opsional)", "trailer": true, "prompt": "English photo prompt, generic gaming scene"}],
       "caption": "caption lengkap",
       "hashtags": ["#gamingindonesia", "#b", "#c"],
-      "sumber": [{"nama": "Nama situs", "url": "https://..."}]
+      "sumber": [{"nama": "Nama situs", "url": "https://..."}],
+      "shopee": [{"nama": "Nama produk (opsional, lihat Shopee Affiliate)", "alasan": "...", "cari": "kata kunci", "url": "", "harga": ""}]
     }
   ]
 }

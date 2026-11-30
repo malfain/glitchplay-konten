@@ -608,11 +608,12 @@ const AGENTS = {
   strategist: { nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih 10 topik berbeda (5 reel + 5 gambar) yang lagi trending, menentukan hook 3 lapis, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
   narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
   copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
+  affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Mencarikan 1–3 produk Shopee yang nyambung dengan konten IG (game fisik, konsol, gear, HP gaming) + kalimat ajakan; link affiliate kamu buat sendiri di aplikasi Shopee Affiliate." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video YouTube anak di Mac, bersamaan dengan Studio supaya semua video lebih cepat jadi." },
   studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (foto/klip game, suara AI, hook di awal, teks per kata) dan 5 postingan gambar 4:5 di server GitHub." },
 };
-const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "qc", "studio", "asisten"];
+const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten"];
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -722,7 +723,7 @@ let hq = null, hqLoading = null;
 async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
-  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f" };
+  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -863,6 +864,13 @@ function renderItem(it, n, ctx) {
   } else {
     const cap = [it.caption, (it.hashtags || []).join(" ")].filter(Boolean).join("\n\n");
     el.appendChild(section("✍️ Caption Instagram + hashtag", "", `<pre>${esc(cap)}</pre>`, cap, !it.video || it.format === "foto"));
+  }
+  if ((it.shopee || []).length) {
+    const shop = it.shopee.filter((p) => p && p.nama);
+    const url = (p) => p.url && /^https:\/\/(shopee\.co\.id|s\.shopee\.co\.id)\//.test(p.url) ? p.url : `https://shopee.co.id/search?keyword=${encodeURIComponent(p.cari || p.nama)}`;
+    const rowsP = shop.map((p) => `<tr><td class="s"><b>${esc(p.nama)}</b>${p.harga ? ` <span class="muted small">· ${esc(p.harga)}</span>` : ""}<br><span class="muted small">${esc(p.alasan || "")}</span></td><td class="t" style="white-space:nowrap"><a class="dl" href="${esc(url(p))}" target="_blank" rel="noopener">Buka di Shopee</a></td></tr>`).join("");
+    const txt = shop.map((p) => `${p.nama}${p.harga ? " (" + p.harga + ")" : ""}\n${url(p)}`).join("\n\n");
+    el.appendChild(section("🛒 Shopee Affiliate", shop.length + " produk", `<table>${rowsP}</table><p class="muted small" style="margin:10px 0 0">Buka produknya, ubah jadi <b>link affiliate</b> di aplikasi Shopee Affiliate, lalu pasang di link bio IG.</p>`, txt));
   }
   if ((it.sumber || []).length) {
     const s = document.createElement("div");

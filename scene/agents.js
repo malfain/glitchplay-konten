@@ -79,6 +79,7 @@ const CAST = {
   copywriter: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#2b1d15', top: 'shirt', topC: 'accent', bottom: 'trousers', bottomC: '#e3dccd', shoes: '#c9b9a3', scale: 0.93 },
   qc: { sex: 'm', skin: 'deep', hair: 'short', top: 'shirt', rolled: true, topC: 'accent', bottom: 'trousers', bottomC: '#30323a', shoes: '#1c1c1e', scale: 1.0 },
   studio: { sex: 'm', skin: 'tan', hair: 'curly', headphones: true, top: 'tee', topC: 'accent', bottom: 'cargo', bottomC: '#4b5141', shoes: '#f0efea', scale: 0.98 },
+  affiliate: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#3a2418', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2b2d36', shoes: '#1d1d1f', scale: 0.95 },
   asisten: { sex: 'f', skin: 'brown', hair: 'hijab', hijabC: '#cdb99d', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },
 };
 const FALLBACK_TOPS = ['shirt', 'polo', 'tee', 'hoodie'];

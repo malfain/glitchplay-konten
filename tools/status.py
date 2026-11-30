@@ -8,7 +8,7 @@
   python3 tools/status.py bos "poin 1" "poin 2" ...   # Kesimpulan Bos
   python3 tools/status.py log <id> "pesan"
 
-Agent ids: bos, radar, detektif, strategist, narator, copywriter, qc, studio (render video IG di Mac), asisten (render video YouTube di Mac)
+Agent ids: bos, radar, detektif, strategist, narator, copywriter, affiliate (Shopee Affiliate), qc, studio (render video IG di Mac), asisten (render video YouTube di Mac)
 """
 import fcntl
 import json
@@ -18,7 +18,7 @@ from pathlib import Path
 
 WIB = timezone(timedelta(hours=7))
 PATH = Path(__file__).resolve().parent.parent / "data" / "status.json"
-AGENTS = ["bos", "radar", "detektif", "strategist", "narator", "copywriter", "qc", "studio", "asisten"]
+AGENTS = ["bos", "radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten"]
 STATES = {"idle", "kerja", "selesai", "error"}
 MAX_LOG = 60
 
