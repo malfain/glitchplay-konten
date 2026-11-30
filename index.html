@@ -954,7 +954,7 @@ async function gh(path, opts = {}) {
   } catch (err) {
     // the request never reached GitHub: blocked by an extension/VPN/firewall, or offline
     throw Object.assign(new Error("network"), { status: 0,
-      detail: "Koneksi ke GitHub diblokir atau terputus. Matikan ad-blocker/ekstensi/VPN, coba mode Incognito, atau pakai aplikasi Glitchplay di HP." });
+      detail: `Tidak bisa terhubung ke api.github.com (${err?.name || "error"}: ${err?.message || "?"}). Biasanya karena jaringan: ganti WiFi/data seluler, matikan VPN/DNS pribadi/ad-blocker, lalu coba lagi.` });
   }
   if (!r.ok) {
     const e = new Error(`GitHub ${r.status}`); e.status = r.status;
