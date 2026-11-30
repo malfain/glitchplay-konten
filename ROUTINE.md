@@ -335,6 +335,13 @@ gambar disebar di sela jam reel.
 
 ## Shopee Affiliate (Kurator Produk)
 
+**Semua konten IG membawa 1 produk dari katalog** (permintaan user): Studio otomatis
+menambah **slide ke-2 (produk)** ke setiap postingan gambar (jadi carousel) dan **kartu produk
+2,8 detik di akhir setiap reel**, lalu menambah baris affiliate di caption. Tugas agent:
+untuk **setiap** item, pilih produk katalog yang paling nyambung (isi `shopee` dengan
+`katalog`), dan sebar produknya supaya tidak sama di semua item hari itu. Kalau item tidak
+diberi produk katalog, Studio memilih bergiliran.
+
 **Katalog user dulu.** Baca `data/affiliate.json` (`produk[]`: `id`, `link` = link
 affiliate milik user, `nama`, `foto`). Kalau ada produk katalog yang nyambung dengan
 berita, pakai itu: `{"katalog": "<id>", "nama": "<nama>", "alasan": "...", "link": "<link dari katalog>"}`
@@ -346,10 +353,8 @@ bukan gambar AI); jangan menambah/menghapus produk atau mengubah `link`. Baru ka
 tidak ada yang cocok di katalog, cari produk lain seperti di bawah (user membuat link
 affiliate-nya sendiri).
 
-Untuk konten IG yang **benar-benar nyambung** dengan produk yang bisa dibeli, tambahkan
-field `shopee` berisi **1–3 produk**. Biasanya 3–5 dari 10 item per hari; item yang
-tidak cocok (berita esports hasil match, rumor, kabar studio) **tidak diberi produk**.
-Jangan memaksakan.
+Produk **di luar katalog** (cari sendiri, user membuat link affiliate-nya) hanya sebagai
+tambahan untuk item yang benar-benar nyambung: field `shopee` 1–3 produk.
 
 - Produk yang boleh: game fisik / kaset, konsol & aksesorinya (stik, headset, charger),
   gaming gear (mouse, keyboard, monitor), HP gaming, voucher/gift card resmi (Steam

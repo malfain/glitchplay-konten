@@ -4,6 +4,7 @@ import { z } from "zod";
 import { F, applyTheme } from "./theme";
 import { SirahBackdrop } from "./SirahBackdrop";
 import { LogoBadge, LogoOutro } from "./BrandLogo";
+import { ProductCard } from "./ProductCard";
 import { Mascot } from "./Mascot";
 import { loadFont as loadChakra } from "@remotion/google-fonts/ChakraPetch";
 
@@ -39,6 +40,8 @@ export const photoReelSchema = z.object({
   maskot: z.object({ frames: z.array(z.string()), fps: z.number() }).optional(),
   // animated channel logo from OpenToonz (PNG sequence): loops in the corner badge, plays big as a 2 s outro
   logo: z.object({ frames: z.array(z.string()), fps: z.number() }).optional(),
+  // Shopee Affiliate end card (last PRODUCT_END seconds; `total` already includes them)
+  product: z.object({ foto: z.string(), nama: z.string() }).optional(),
 });
 export type PhotoReelProps = z.infer<typeof photoReelSchema>;
 
@@ -50,7 +53,7 @@ const ACCENT = { kids: "#ffd23f", glitch: "#c6f02c", sirah: "#e9b949" } as const
 
 const HOOK_END = 3.0; // the big hook card covers the first 3 s (the scroll-stopping moment)
 
-export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avatar, total, scenes, words, label, hook, episode, maskot, logo, cover, emphasis }) => {
+export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avatar, total, scenes, words, label, hook, episode, maskot, logo, cover, emphasis, product }) => {
   const th = theme ?? "kids";
   applyTheme(th);
   const accent = ACCENT[th];
@@ -103,7 +106,8 @@ export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avat
           <Mascot beats={beatsFromWords(words, total).map((b) => ({ ...b, start: b.start - (cover ? COVER_END : 0), end: b.end - (cover ? COVER_END : 0) }))} />
         </Sequence>
       ) : null}
-      <Sequence name="outro logo" from={Math.max(0, Math.round((total - OUTRO) * fps))}>
+      <Sequence name="outro logo" from={Math.max(0, Math.round((total - (product ? PRODUCT_END : 0) - OUTRO) * fps))}
+        durationInFrames={product ? Math.round(OUTRO * fps) : undefined}>
         {logo && logo.frames.length ? <Outro frames={logo.frames} fps={logo.fps} /> : <LogoOutro variant={th === "sirah" ? "sirah" : "clips"} />}
       </Sequence>
       <Progress total={total} accent={accent} />
@@ -114,6 +118,11 @@ export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avat
         </div>
       </Sequence>
       {audio ? <Audio src={staticFile(audio)} /> : null}
+      {product ? (
+        <Sequence name="produk affiliate (paling atas)" from={Math.max(0, Math.round((total - PRODUCT_END) * fps))}>
+          <ProductCard {...product} animate />
+        </Sequence>
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -308,6 +317,7 @@ const Maskot: React.FC<{ frames: string[]; fps: number }> = ({ frames, fps: anim
 };
 
 const OUTRO = 2; // seconds of big logo at the end
+export const PRODUCT_END = 2.8; // seconds of the Shopee Affiliate card after the logo
 
 const LogoLoop: React.FC<{ frames: string[]; fps: number; size: number; once?: boolean }> = ({ frames, fps: animFps, size, once }) => {
   const frame = useCurrentFrame();

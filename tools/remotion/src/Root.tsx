@@ -1,5 +1,6 @@
 import { CalculateMetadataFunction, Composition, Still } from "remotion";
 import { NewsPost, newsPostSchema } from "./NewsPost";
+import { ProductSlide, productSchema } from "./ProductCard";
 import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
@@ -73,6 +74,14 @@ export const RemotionRoot: React.FC = () => {
       height={1350}
       schema={newsPostSchema}
       defaultProps={{ title: "CONTOH *JUDUL BERITA* GAME HARI INI", main: "profile.jpg", inset: "profile.jpg", tag: "GAME NEWS" }}
+    />
+    <Still
+      id="ProductSlide"
+      component={ProductSlide}
+      width={1080}
+      height={1350}
+      schema={productSchema}
+      defaultProps={{ foto: "profile.jpg", nama: "Contoh produk gaming" }}
     />
     </>
   );

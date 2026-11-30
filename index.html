@@ -608,10 +608,10 @@ const AGENTS = {
   strategist: { nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih 10 topik berbeda (5 reel + 5 gambar) yang lagi trending, menentukan hook 3 lapis, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
   narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
   copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
-  affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memasangkan produk dari 🛒 Katalog Affiliate-mu (link affiliate-mu sendiri) ke konten IG yang nyambung; kalau tidak ada yang cocok, mencarikan produk Shopee lain + kalimat ajakan di caption." },
+  affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memilih produk dari 🛒 Katalog Affiliate-mu yang paling cocok untuk tiap konten IG; Studio memasangnya di semua konten (slide ke-2 carousel & kartu di akhir reel) dengan link affiliate-mu." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video YouTube anak di Mac, bersamaan dengan Studio supaya semua video lebih cepat jadi." },
-  studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (foto/klip game, suara AI, hook di awal, teks per kata) dan 5 postingan gambar 4:5 di server GitHub." },
+  studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
 };
 const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten"];
 
@@ -788,9 +788,12 @@ function renderItem(it, n, ctx) {
   if (it.format === "foto") {
     const v = document.createElement("div");
     if (it.foto) {
-      const name = it.foto.split("/").pop();
-      v.innerHTML = `<img class="vid" src="${esc(it.foto)}" alt="${esc(it.judul)}" loading="lazy" style="aspect-ratio:4/5;object-fit:contain;background:#000">
-      <div class="vid-bar"><a class="dl" href="${esc(it.foto)}" download="${esc(name)}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download gambar</a><span class="small muted" style="align-self:center">JPG 4:5 · postingan feed</span></div>`;
+      // carousel: slide 1 = the news, slide 2 = the Shopee Affiliate product (when the catalog has one)
+      const slides = (it.foto_slides || [it.foto]);
+      const dlIco = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+      v.innerHTML = `<div style="display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory">${slides.map((f, i) =>
+        `<img class="vid" src="${esc(f)}" alt="${esc(it.judul)} · slide ${i + 1}" loading="lazy" style="aspect-ratio:4/5;object-fit:contain;background:#000;flex:0 0 ${slides.length > 1 ? "88%" : "100%"};scroll-snap-align:start">`).join("")}</div>
+      <div class="vid-bar" style="flex-wrap:wrap">${slides.map((f, i) => `<a class="dl" href="${esc(f)}" download="${esc(f.split("/").pop())}">${dlIco}${slides.length > 1 ? (i ? "Slide 2 (produk)" : "Slide 1 (berita)") : "Download gambar"}</a>`).join("")}<span class="small muted" style="align-self:center">${slides.length > 1 ? "Carousel 2 slide · geser untuk lihat · upload berurutan" : "JPG 4:5 · postingan feed"}</span></div>`;
     } else {
       v.className = "novid";
       v.textContent = "🖼️ Gambar sedang/akan dibuat oleh Studio. Caption sudah bisa dipakai.";
@@ -894,7 +897,7 @@ async function renderHasil(date) {
     ? "Channel GlitchPlayClips: Shorts fakta seru anak (6–10 th), plus judul, deskripsi, dan tags YouTube untuk di-copy."
     : ch === "sirah"
       ? "Channel Glitchplay: Shorts kisah Nabi Muhammad ﷺ berseri, plus judul, deskripsi, dan tags YouTube untuk di-copy."
-      : "Instagram @glitchplayclips: 5 reel + 5 postingan gambar berita game & esports, plus naskah dan caption untuk di-copy.";
+      : "Instagram @glitchplayclips: 5 reel + 5 postingan carousel berita game & esports (semua dengan produk Shopee Affiliate dari Katalog), plus naskah dan caption untuk di-copy.";
   const days = ch === "kids" ? state.kidsDays : ch === "sirah" ? state.sirahDays : state.days;
   const sel = $("#day");
   const list = $("#list");
@@ -1013,6 +1016,7 @@ async function deleteItem(it, { ch, date }) {
   if (it.video && it.video.includes("/releases/download/")) await deleteReleaseVideo(it.video);
   else if (it.video) await deleteFile(it.video, `${msg} (video)`);
   if (it.poster) await deleteFile(it.poster, `${msg} (poster)`);
+  for (const f of (it.foto_slides || []).filter((x) => x !== it.poster)) await deleteFile(f, `${msg} (slide)`);
 }
 
 function confirmDelete(it, ctx, el) {

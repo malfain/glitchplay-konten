@@ -1676,6 +1676,11 @@ def render_item_photo(item, idx, date, outdir, tmp):
              "scenes": scenes, "words": words}
     props["maskot"] = maskot_frames()
     props["logo"] = logo_frames()
+    prod = pick_product(item, idx, date)
+    if prod:  # Shopee Affiliate end card after the narration (PRODUCT_END in PhotoReel.tsx)
+        props["product"] = product_props(prod, key)
+        props["total"] = round(total + 2.8, 3)
+        attach_product(item, prod)
     props = {k: v for k, v in props.items() if v is not None}  # optional fields (hook, episode) must be absent, not null
     pfile = tmp / "props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
@@ -1696,7 +1701,7 @@ def render_item_photo(item, idx, date, outdir, tmp):
     finally:
         audio.unlink(missing_ok=True)
         for f in list(pub.glob(f"{key}-*.jpg")) + list(pub.glob(f"{key}-*.mp4")):
-            f.unlink()
+            f.unlink(missing_ok=True)
     poster = outdir / f"{name}.jpg"
     run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-ss", "1.5", "-i", str(mp4), "-frames:v", "1", "-vf", "scale=540:-1", str(poster)])
     return mp4, poster, round(total, 1)
@@ -1772,6 +1777,63 @@ def source_image(spec, out_jpg, size, used):
     raise RuntimeError(f"tidak ada gambar untuk {spec}")
 
 
+AFF_LINE = "🛒 Produk yang dibahas ada di link bio (link affiliate)."
+
+
+def pick_product(item, idx, date):
+    """Instagram only: the Shopee Affiliate product for this item. The writer's catalog choice when it has a photo,
+    else the catalog in rotation (day + position), so every post carries one. None when the catalog has no product
+    with a name and a photo yet."""
+    if CH["theme"] != "glitch":
+        return None
+    try:
+        cat = json.loads((ROOT / "data" / "affiliate.json").read_text(encoding="utf-8")).get("produk", [])
+    except (OSError, ValueError):
+        return None
+    ready = [p for p in cat if p.get("nama") and p.get("foto") and (ROOT / p["foto"]).exists()]
+    if not ready:
+        return None
+    for s_ in item.get("shopee") or []:
+        hit = next((p for p in ready if p["id"] == s_.get("katalog")), None)
+        if hit:
+            return hit
+    try:
+        day = datetime.strptime(date, "%Y-%m-%d").toordinal()
+    except ValueError:
+        day = 0
+    return ready[(day + idx) % len(ready)]
+
+
+def attach_product(item, prod):
+    """Show the product in the app (with the user's own link) and close the caption with the honest affiliate line."""
+    shop = item.setdefault("shopee", [])
+    if not any(s_.get("katalog") == prod["id"] for s_ in shop):
+        shop.insert(0, {"katalog": prod["id"], "nama": prod["nama"], "alasan": "Rekomendasi Glitchplay di slide/akhir video", "link": prod["link"]})
+    cap = (item.get("caption") or "").rstrip()
+    if AFF_LINE not in cap:
+        item["caption"] = (cap + "\n\n" + AFF_LINE).strip()
+
+
+def product_props(prod, key):
+    """Copy the product photo next to the Remotion render and return the card props."""
+    pub = REMOTION / "public" / "_render"
+    pub.mkdir(parents=True, exist_ok=True)
+    dst = pub / f"{key}-produk.jpg"
+    shutil.copy(ROOT / prod["foto"], dst)
+    return {"foto": f"_render/{dst.name}", "nama": prod["nama"]}
+
+
+def render_still(comp, props, out, tmp):
+    tmp.mkdir(parents=True, exist_ok=True)
+    pf = tmp / f"{comp}.json"
+    pf.write_text(json.dumps(props, ensure_ascii=False))
+    r = subprocess.run([shutil.which("npx") or "npx", "remotion", "still", comp, str(out), f"--props={pf}",
+                        "--image-format=jpeg", "--jpeg-quality=92", "--license-key=free-license", "--log=error"],
+                       cwd=REMOTION, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    if r.returncode != 0:
+        raise RuntimeError("remotion still gagal: " + (r.stderr or r.stdout)[-800:])
+
+
 def render_item_post(item, idx, date, outdir, tmp):
     """Instagram feed news post: a 1080x1350 picture (real source pictures, AI only as fallback). No voice, no video."""
     g = item.get("gambar") or {}
@@ -1799,19 +1861,19 @@ def render_item_post(item, idx, date, outdir, tmp):
              "hook": hook_text(item),
              "tag": "ESPORTS NEWS" if item.get("segmen") == "esports" else "GAME NEWS", "credit": ("Foto: " + ", ".join(credits)) if credits else None, "inset": inset}
     props = {k: v for k, v in props.items() if v}
-    tmp.mkdir(parents=True, exist_ok=True)
-    pf = tmp / "props.json"
-    pf.write_text(json.dumps(props, ensure_ascii=False))
     outdir.mkdir(parents=True, exist_ok=True)
     out = outdir / f"{idx + 1:02d}-{slug(item.get('judul', 'post'))}.jpg"
-    r = subprocess.run([shutil.which("npx") or "npx", "remotion", "still", "NewsPost", str(out), f"--props={pf}",
-                        "--image-format=jpeg", "--jpeg-quality=92", "--license-key=free-license", "--log=error"],
-                       cwd=REMOTION, capture_output=True, text=True, stdin=subprocess.DEVNULL)
-    if r.returncode != 0:
-        raise RuntimeError("remotion still gagal: " + (r.stderr or r.stdout)[-800:])
-    for x in (main_jpg, pub / f"{key}-inset.jpg"):
+    render_still("NewsPost", props, out, tmp)
+    slides = [out]
+    prod = pick_product(item, idx, date)
+    if prod:  # 2nd carousel slide: the Shopee Affiliate product
+        slide = out.with_name(out.stem + "-produk.jpg")
+        render_still("ProductSlide", product_props(prod, key), slide, tmp)
+        slides.append(slide)
+        attach_product(item, prod)
+    for x in (main_jpg, pub / f"{key}-inset.jpg", pub / f"{key}-produk.jpg"):
         x.unlink(missing_ok=True)
-    return out
+    return slides
 
 
 def release_upload(mp4, date):
@@ -1968,13 +2030,16 @@ def main():
             status("agent", CH["agent"], "kerja", f"Render video {n}/{len(todo)}: {it.get('judul', '')[:34]}")
         if it.get("format") == "foto":  # feed picture post: no voice, no video
             try:
-                jpg = render_item_post(it, i, a.date, outdir, tmp_root / f"{a.date}-{i}")
+                slides = render_item_post(it, i, a.date, outdir, tmp_root / f"{a.date}-{i}")
+                jpg = slides[0]
             except Exception as e:
                 print(f"[{i + 1}] gagal: {e}", file=sys.stderr)
                 if not a.no_status:
                     status("agent", CH["agent"], "error", f"Gambar {i + 1} gagal: {str(e)[:40]}")
                 continue
             it["foto"] = it["poster"] = str(jpg.relative_to(ROOT))
+            if len(slides) > 1:
+                it["foto_slides"] = [str(x.relative_to(ROOT)) for x in slides]
             f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             done += 1
             print(f"[{i + 1}] {jpg.name}  gambar  {jpg.stat().st_size // 1024} KB")
