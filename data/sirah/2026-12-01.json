@@ -262,7 +262,11 @@
           "nama": "Detik Hikmah: Doa Rasulullah di Taif",
           "url": "https://www.detik.com/hikmah/khazanah/d-8645464/bacaan-doa-rasulullah-di-taif-yang-menyentuh-hati-dan-kisah-perjalanannya"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-01-eps-20-dakwah-ke-kota-thaif.mp4",
+      "poster": "video/sirah/2026-12-01/01-eps-20-dakwah-ke-kota-thaif.jpg",
+      "video_durasi": 102.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 21,
@@ -529,7 +533,11 @@
           "nama": "Wikipedia Indonesia: Isra Mikraj",
           "url": "https://id.wikipedia.org/wiki/Isra_Mikraj"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-02-eps-21-peristiwa-isra-mi-raj.mp4",
+      "poster": "video/sirah/2026-12-01/02-eps-21-peristiwa-isra-mi-raj.jpg",
+      "video_durasi": 100.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 22,
@@ -790,7 +798,11 @@
           "nama": "Amal Mata Hati: Bai'at Aqabah, Tonggak Sejarah Islam di Madinah",
           "url": "https://amalmatahati.id/baiat-aqabah-tonggak-sejarah-islam-di-madinah/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-03-eps-22-baiat-aqabah-bersama-penduduk-yat.mp4",
+      "poster": "video/sirah/2026-12-01/03-eps-22-baiat-aqabah-bersama-penduduk-yat.jpg",
+      "video_durasi": 95.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
