@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Eps 20-22 terbit",
-      "t": "2026-12-01T04:08:35+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-01T05:08:43+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -68,6 +68,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T05:08:43+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-01T04:37:39+07:00",
       "agen": "asisten",
@@ -362,13 +367,8 @@
       "t": "2026-11-30T05:08:42+07:00",
       "agen": "radar",
       "pesan": "[Anak] Cari fakta Jupiter & pohon"
-    },
-    {
-      "t": "2026-11-30T05:08:42+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
     }
   ],
-  "updated_at": "2026-12-01T04:37:39+07:00",
+  "updated_at": "2026-12-01T05:08:43+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
