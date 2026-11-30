@@ -1118,10 +1118,11 @@ const katFoto = (p) => p._local || `https://raw.githubusercontent.com/${REPO}/ma
 function katRow(p) {
   const foto = p.foto || p._local ? `<img src="${esc(katFoto(p))}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
     : `<div style="width:56px;height:56px;border-radius:10px;background:#1c2730;display:grid;place-items:center;flex:none">🛒</div>`;
-  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Membaca nama produk (± 1 menit)…");
+  const nama = p.nama || (p.coba ? "⚠️ Nama belum ada, tekan ✏️ untuk mengisi" : "Membaca nama produk (± 1 menit)…");
   return `<div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)">${foto}
     <div style="min-width:0;flex:1"><div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nama)}</div>
     <div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.link)}</div></div>
+    <button class="btn" data-katnama="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px" title="Ganti nama produk">✏️</button>
     <label class="btn" style="flex:none;padding:6px 10px;cursor:pointer" title="Upload foto produk">📷<input type="file" accept="image/*" data-katfoto="${esc(p.id)}" hidden></label>
     <button class="btn bad" data-katdel="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px">Hapus</button></div>`;
 }
@@ -1209,6 +1210,18 @@ async function openKatalog() {
     } catch (e) { toast("Upload foto gagal: " + (e.detail || e.message), 7000); }
   };
   $("#katList").onclick = async (ev) => {
+    const ren = ev.target.closest("[data-katnama]")?.dataset.katnama;
+    if (ren) {
+      const cur = (katalog?.produk || []).find((p) => p.id === ren);
+      const nama = (prompt("Nama produk (mis. Headset Gaming OLYPS Bluetooth):", cur?.nama || "") || "").trim();
+      if (!nama || nama === cur?.nama) return;
+      try {
+        await editKatalog((c) => { const p = c.produk.find((x) => x.id === ren); if (p) p.nama = nama.slice(0, 120); }, "katalog affiliate: ganti nama produk");
+        $("#katList").innerHTML = katalog.produk.slice().reverse().map(katRow).join("");
+        toast("Nama produk tersimpan ✓");
+      } catch (e) { toast("Gagal menyimpan nama: " + (e.detail || e.message)); }
+      return;
+    }
     const id = ev.target.closest("[data-katdel]")?.dataset.katdel;
     if (!id) return;
     ev.target.disabled = true; ev.target.textContent = "…";
