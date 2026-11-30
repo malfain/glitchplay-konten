@@ -335,6 +335,17 @@ gambar disebar di sela jam reel.
 
 ## Shopee Affiliate (Kurator Produk)
 
+**Katalog user dulu.** Baca `data/affiliate.json` (`produk[]`: `id`, `link` = link
+affiliate milik user, `nama`, `foto`). Kalau ada produk katalog yang nyambung dengan
+berita, pakai itu: `{"katalog": "<id>", "nama": "<nama>", "alasan": "...", "link": "<link dari katalog>"}`
+(link affiliate user ditampilkan apa adanya, jangan diubah). Produk katalog boleh
+dipakai lagi di hari lain kalau beritanya cocok. Untuk produk katalog yang belum punya
+`foto`, boleh isi **hanya** field `foto_url` di `data/affiliate.json` dengan URL gambar
+**resmi dari situs brand/pembuatnya** (hasil WebSearch, bukan dari toko Shopee/marketplace,
+bukan gambar AI); jangan menambah/menghapus produk atau mengubah `link`. Baru kalau
+tidak ada yang cocok di katalog, cari produk lain seperti di bawah (user membuat link
+affiliate-nya sendiri).
+
 Untuk konten IG yang **benar-benar nyambung** dengan produk yang bisa dibeli, tambahkan
 field `shopee` berisi **1–3 produk**. Biasanya 3–5 dari 10 item per hari; item yang
 tidak cocok (berita esports hasil match, rumor, kabar studio) **tidak diberi produk**.

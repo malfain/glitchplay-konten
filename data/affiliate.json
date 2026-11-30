@@ -1,0 +1,4 @@
+{
+  "catatan": "Katalog Shopee Affiliate milik user. Produk ditambah/dihapus user dari aplikasi (menu Katalog). tools/affiliate_sync.py mengisi nama & foto dari link. Tim hanya boleh mengisi foto_url (foto resmi brand) untuk produk yang belum punya foto; jangan menambah/menghapus produk atau mengubah link.",
+  "produk": []
+}

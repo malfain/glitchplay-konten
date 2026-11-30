@@ -575,7 +575,7 @@
       <button data-ch="kids" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>GlitchPlayClips · fakta anak</small></button>
       <button data-ch="sirah" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>Glitchplay · kisah Nabi ﷺ</small></button>
     </div>
-    <div class="hasil-head"><select id="day" aria-label="Pilih tanggal"></select><button class="tokbtn delall" id="delAll" type="button" hidden>🗑️ Hapus semua</button><button class="tokbtn" id="tokBtn" type="button">⚙️ Token</button></div>
+    <div class="hasil-head"><select id="day" aria-label="Pilih tanggal"></select><button class="tokbtn delall" id="delAll" type="button" hidden>🗑️ Hapus semua</button><button class="tokbtn" id="katBtn" type="button">🛒 Katalog</button><button class="tokbtn" id="tokBtn" type="button">⚙️ Token</button></div>
     <div id="list"><div class="empty">Memuat…</div></div>
   </section>
 
@@ -867,10 +867,16 @@ function renderItem(it, n, ctx) {
   }
   if ((it.shopee || []).length) {
     const shop = it.shopee.filter((p) => p && p.nama);
-    const url = (p) => p.url && /^https:\/\/(shopee\.co\.id|s\.shopee\.co\.id)\//.test(p.url) ? p.url : `https://shopee.co.id/search?keyword=${encodeURIComponent(p.cari || p.nama)}`;
-    const rowsP = shop.map((p) => `<tr><td class="s"><b>${esc(p.nama)}</b>${p.harga ? ` <span class="muted small">· ${esc(p.harga)}</span>` : ""}<br><span class="muted small">${esc(p.alasan || "")}</span></td><td class="t" style="white-space:nowrap"><a class="dl" href="${esc(url(p))}" target="_blank" rel="noopener">Buka di Shopee</a></td></tr>`).join("");
-    const txt = shop.map((p) => `${p.nama}${p.harga ? " (" + p.harga + ")" : ""}\n${url(p)}`).join("\n\n");
-    el.appendChild(section("🛒 Shopee Affiliate", shop.length + " produk", `<table>${rowsP}</table><p class="muted small" style="margin:10px 0 0">Buka produknya, ubah jadi <b>link affiliate</b> di aplikasi Shopee Affiliate, lalu pasang di link bio IG.</p>`, txt));
+    const kat = (p) => p.katalog && (katalog?.produk || []).find((k) => k.id === p.katalog);
+    const mine = (p) => p.link || kat(p)?.link; // the user's own affiliate link from the catalog
+    const url = (p) => mine(p) || (p.url && /^https:\/\/(shopee\.co\.id|s\.shopee\.co\.id)\//.test(p.url) ? p.url : `https://shopee.co.id/search?keyword=${encodeURIComponent(p.cari || p.nama)}`);
+    const rowsP = shop.map((p) => {
+      const foto = kat(p)?.foto;
+      return `<tr><td class="s">${foto ? `<img src="${esc(foto)}" alt="" style="width:44px;height:44px;border-radius:8px;object-fit:cover;float:left;margin:0 10px 4px 0">` : ""}<b>${esc(p.nama)}</b>${mine(p) ? ' <span class="small" style="color:var(--green)">· link affiliate-mu ✓</span>' : ""}${p.harga ? ` <span class="muted small">· ${esc(p.harga)}</span>` : ""}<br><span class="muted small">${esc(p.alasan || "")}</span></td><td class="t" style="white-space:nowrap"><a class="dl" href="${esc(url(p))}" target="_blank" rel="noopener">${mine(p) ? "Buka link-mu" : "Buka di Shopee"}</a></td></tr>`;
+    }).join("");
+    const txt = shop.map((p) => `${p.nama}\n${url(p)}`).join("\n\n");
+    const allMine = shop.every(mine);
+    el.appendChild(section("🛒 Shopee Affiliate", shop.length + " produk", `<table>${rowsP}</table><p class="muted small" style="margin:10px 0 0">${allMine ? "Semua link sudah link affiliate-mu dari Katalog: tinggal pasang di link bio IG." : "Produk tanpa tanda ✓ belum ada di Katalog: buka produknya, ubah jadi <b>link affiliate</b> di aplikasi Shopee Affiliate, lalu pasang di link bio IG (atau tambahkan ke 🛒 Katalog)."}</p>`, txt));
   }
   if ((it.sumber || []).length) {
     const s = document.createElement("div");
@@ -882,6 +888,7 @@ function renderItem(it, n, ctx) {
 }
 async function renderHasil(date) {
   const ch = state.ch;
+  if (ch === "glitch" && !katalog) await loadKatalog(); // product photos + the user's own affiliate links
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });
   $("#hasilSub").textContent = ch === "kids"
     ? "Channel GlitchPlayClips: Shorts fakta seru anak (6–10 th), plus judul, deskripsi, dan tags YouTube untuk di-copy."
@@ -1087,11 +1094,79 @@ function confirmDeleteAll(items, ctx) {
   };
 }
 
+/* ---------- katalog Shopee Affiliate ---------- */
+const KAT = "data/affiliate.json";
+let katalog = null; // { produk: [...] } as last read
+async function loadKatalog() {
+  try { katalog = await (await fetch(`${KAT}?t=${Date.now()}`, { cache: "no-store" })).json(); } catch { katalog = katalog || { produk: [] }; }
+  return katalog;
+}
+// read-modify-write with a retry when the render robot wrote in between (409)
+async function editKatalog(fn, msg) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const f = await gh(`contents/${KAT}?ref=main`);
+    const cat = JSON.parse(b64ToText(f.content));
+    cat.produk = cat.produk || [];
+    fn(cat);
+    try { await putJSON(KAT, cat, f.sha, msg); katalog = cat; return cat; }
+    catch (e) { if (e.status !== 409 || attempt === 2) throw e; }
+  }
+}
+function katRow(p) {
+  const foto = p.foto ? `<img src="${esc(p.foto)}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
+    : `<div style="width:56px;height:56px;border-radius:10px;background:#1c2730;display:grid;place-items:center;flex:none">🛒</div>`;
+  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Menunggu dibaca Studio (± 5 menit)…");
+  return `<div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)">${foto}
+    <div style="min-width:0;flex:1"><div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nama)}</div>
+    <div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.link)}</div></div>
+    <button class="btn bad" data-katdel="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px">Hapus</button></div>`;
+}
+async function openKatalog() {
+  if (!getTok()) { openTokenSheet("Untuk mengelola Katalog Affiliate, pasang token GitHub dulu."); return; }
+  const cat = await loadKatalog();
+  openSheet(`<div class="sheet-title">🛒 Katalog Affiliate</div>
+    <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama & foto produknya, lalu tim memasangkan produk ke berita yang cocok.</p>
+    <textarea class="field" id="katIn" rows="4" placeholder="https://s.shopee.co.id/…" style="margin-top:12px;width:100%;resize:vertical"></textarea>
+    <div class="btnrow"><button class="btn ok" id="katAdd" type="button">Tambah ke katalog</button></div>
+    <div class="small muted" style="margin-top:14px">${(cat.produk || []).length} produk di katalog</div>
+    <div id="katList">${(cat.produk || []).slice().reverse().map(katRow).join("") || '<p class="small muted">Belum ada produk.</p>'}</div>`);
+  $("#katAdd").onclick = async () => {
+    const lines = $("#katIn").value.split("\n").map((l) => l.trim()).filter(Boolean);
+    const add = [];
+    for (const l of lines) {
+      const m = l.match(/https?:\/\/\S+/);
+      if (!m || !/(^|\.)shopee\.co\.id$|^shope\.ee$/.test(new URL(m[0]).hostname)) continue;
+      const nama = l.replace(m[0], "").replace(/[-|:•]+\s*$/, "").trim();
+      add.push({ id: Math.random().toString(36).slice(2, 10), link: m[0], ...(nama ? { nama } : {}), ditambah: new Date().toISOString().slice(0, 10) });
+    }
+    if (!add.length) { toast("Tidak ada link Shopee yang valid"); return; }
+    $("#katAdd").disabled = true; $("#katAdd").textContent = "Menyimpan…";
+    try {
+      await editKatalog((c) => {
+        const have = new Set(c.produk.map((p) => p.link));
+        c.produk.push(...add.filter((p) => !have.has(p.link)));
+      }, `katalog affiliate: tambah ${add.length} produk`);
+      toast(`${add.length} produk ditambahkan ✓`);
+      openKatalog();
+    } catch (e) { toast("Gagal menyimpan: " + (e.detail || e.message)); $("#katAdd").disabled = false; $("#katAdd").textContent = "Tambah ke katalog"; }
+  };
+  $("#katList").onclick = async (ev) => {
+    const id = ev.target.closest("[data-katdel]")?.dataset.katdel;
+    if (!id) return;
+    ev.target.disabled = true; ev.target.textContent = "…";
+    try {
+      await editKatalog((c) => { c.produk = c.produk.filter((p) => p.id !== id); }, "katalog affiliate: hapus 1 produk");
+      toast("Produk dihapus dari katalog");
+      openKatalog();
+    } catch (e) { toast("Gagal menghapus: " + (e.detail || e.message)); }
+  };
+}
+
 function openTokenSheet(note = "") {
   const has = !!getTok();
   openSheet(`<div class="sheet-title">🔑 Token GitHub</div>
     ${note ? `<p class="small" style="margin:8px 0 0;color:var(--amber)">${esc(note)}</p>` : ""}
-    <p class="small muted" style="margin:8px 0 0">Dipakai hanya untuk menghapus konten. Disimpan di perangkat ini saja.</p>
+    <p class="small muted" style="margin:8px 0 0">Dipakai untuk menghapus konten dan mengelola Katalog Affiliate. Disimpan di perangkat ini saja.</p>
     <ol class="steps">
       <li>Buka <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--cyan)">github.com/settings/personal-access-tokens/new</a></li>
       <li>Repository access: <b>Only select repositories</b> → <b>glitchplay-konten</b></li>
@@ -1211,6 +1286,7 @@ $("#bell").onclick = () => {
 $("#refresh").onclick = async () => { $("#refresh").style.opacity = .5; await load(); $("#refresh").style.opacity = 1; };
 $("#day").onchange = () => show("hasil", $("#day").value);
 $("#tokBtn").onclick = () => openTokenSheet();
+$("#katBtn").onclick = () => openKatalog().catch((e) => toast("Katalog gagal dibuka: " + (e.detail || e.message)));
 $("#hqFull").onclick = (e) => { e.stopPropagation(); setHQFull(!$("#hq3d").classList.contains("full")); };
 // "Tim & status" pop-up: stats, the Bos line and the agent list (rows keep opening agent details via [data-agent])
 $("#hqTeam").onclick = (e) => {

@@ -5,7 +5,7 @@ name: Render video
 on:
   push:
     branches: [main]
-    paths: ["data/**/2*.json"]
+    paths: ["data/**/2*.json", "data/affiliate.json"]
   schedule:
     - cron: "25 * * * *"
   workflow_dispatch:
