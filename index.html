@@ -1113,14 +1113,16 @@ async function editKatalog(fn, msg) {
     catch (e) { if (e.status !== 409 || attempt === 2) throw e; }
   }
 }
-const katFoto = (f) => `https://raw.githubusercontent.com/${REPO}/main/${f}`; // live right after the robot's commit
+// live right after a commit (Pages needs a minute to rebuild); ?v busts the raw CDN cache after a new upload
+const katFoto = (p) => p._local || `https://raw.githubusercontent.com/${REPO}/main/${p.foto}${p.foto_v ? "?v=" + p.foto_v : ""}`;
 function katRow(p) {
-  const foto = p.foto ? `<img src="${esc(katFoto(p.foto))}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
+  const foto = p.foto || p._local ? `<img src="${esc(katFoto(p))}" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:#0e1b21">`
     : `<div style="width:56px;height:56px;border-radius:10px;background:#1c2730;display:grid;place-items:center;flex:none">🛒</div>`;
-  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Membaca nama & foto produk (± 1 menit)…");
+  const nama = p.nama || (p.coba ? "Nama belum terbaca, ketik nama di depan link lalu tambah lagi" : "Membaca nama produk (± 1 menit)…");
   return `<div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)">${foto}
     <div style="min-width:0;flex:1"><div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nama)}</div>
     <div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.link)}</div></div>
+    <label class="btn" style="flex:none;padding:6px 10px;cursor:pointer" title="Upload foto produk">📷<input type="file" accept="image/*" data-katfoto="${esc(p.id)}" hidden></label>
     <button class="btn bad" data-katdel="${esc(p.id)}" type="button" style="flex:none;padding:6px 10px">Hapus</button></div>`;
 }
 // poll the catalog (GitHub API, always fresh) until the new products have a photo, then redraw the open list
@@ -1141,7 +1143,7 @@ function watchKatalog(ids) {
       if (!pending.length) {
         clearInterval(katWatch);
         const noPhoto = (cat.produk || []).filter((p) => ids.includes(p.id) && !p.foto).length;
-        toast(noPhoto ? `Foto ${noPhoto} produk belum bisa diambil dari Shopee; tim akan mencarikan foto resmi brand-nya.` : "Foto produk sudah muncul ✓", 5000);
+        toast(noPhoto ? `Shopee tidak mengizinkan foto diambil otomatis. Tekan 📷 untuk upload foto sendiri, atau tim carikan foto resmi brand besok pagi.` : "Foto produk sudah muncul ✓", 8000);
       }
     } catch { /* try again on the next tick */ }
   }, 8000);
@@ -1150,7 +1152,7 @@ async function openKatalog() {
   if (!getTok()) { openTokenSheet("Untuk mengelola Katalog Affiliate, pasang token GitHub dulu."); return; }
   const cat = await loadKatalog();
   openSheet(`<div class="sheet-title">🛒 Katalog Affiliate</div>
-    <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama & foto produknya, lalu tim memasangkan produk ke berita yang cocok.</p>
+    <p class="small muted" style="margin:8px 0 0">Tempel <b>link affiliate</b> Shopee-mu (1 link per baris). Boleh tulis nama produk di depan link, mis. <i>Stik PS5 DualSense https://s.shopee.co.id/…</i>. Studio membaca nama produknya, lalu tim memasangkan produk ke berita yang cocok. Tekan <b>📷</b> untuk upload foto produk (langsung muncul); kalau tidak, tim mencarikan foto resmi brand-nya.</p>
     <textarea class="field" id="katIn" rows="4" placeholder="https://s.shopee.co.id/…" style="margin-top:12px;width:100%;resize:vertical"></textarea>
     <div class="btnrow"><button class="btn ok" id="katAdd" type="button">Tambah ke katalog</button></div>
     <div class="small muted" style="margin-top:14px" id="katCount">${(cat.produk || []).length} produk di katalog</div>
@@ -1177,6 +1179,34 @@ async function openKatalog() {
       await openKatalog();
       watchKatalog(add.map((p) => p.id));
     } catch (e) { toast("Gagal menyimpan: " + (e.detail || e.message)); $("#katAdd").disabled = false; $("#katAdd").textContent = "Tambah ke katalog"; }
+  };
+  // 📷: the user's own picture (e.g. saved from Shopee), shrunk to 800 px in the browser and stored next to the catalog
+  $("#katList").onchange = async (ev) => {
+    const input = ev.target.closest("[data-katfoto]");
+    const file = input?.files?.[0];
+    if (!file) return;
+    const id = input.dataset.katfoto;
+    try {
+      const bmp = await createImageBitmap(file);
+      const k = Math.min(1, 800 / Math.max(bmp.width, bmp.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+      c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+      const dataUrl = c.toDataURL("image/jpeg", 0.85);
+      const local = (katalog?.produk || []).find((p) => p.id === id);
+      if (local) { local._local = dataUrl; $("#katList").innerHTML = katalog.produk.slice().reverse().map(katRow).join(""); }
+      toast("Mengunggah foto…");
+      const path = `data/affiliate/${id}.jpg`;
+      let sha;
+      try { sha = (await gh(`contents/${path}?ref=main`)).sha; } catch (e) { if (e.status !== 404) throw e; }
+      await gh(`contents/${path}`, { method: "PUT", body: JSON.stringify({ message: "katalog affiliate: upload foto produk", branch: "main", content: dataUrl.split(",")[1], ...(sha ? { sha } : {}) }) });
+      await editKatalog((cat) => {
+        const p = cat.produk.find((x) => x.id === id);
+        if (p) { p.foto = path; p.foto_sumber = "upload"; p.foto_v = Date.now(); }
+      }, "katalog affiliate: foto produk diupload");
+      if (local) { const fresh = katalog.produk.find((p) => p.id === id); if (fresh) fresh._local = dataUrl; }
+      toast("Foto produk tersimpan ✓");
+    } catch (e) { toast("Upload foto gagal: " + (e.detail || e.message), 7000); }
   };
   $("#katList").onclick = async (ev) => {
     const id = ev.target.closest("[data-katdel]")?.dataset.katdel;
