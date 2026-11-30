@@ -3,10 +3,10 @@
 
 The user pastes their own affiliate links in the app (data/affiliate.json → produk[].link). For each product this
 script, at most 3 tries per product:
-  1. follows the short link (s.shopee.co.id/…) once to the product page URL and reads the product name from it
-     (Shopee product URLs look like /Nama-Produk-Panjang-i.<shop>.<item>);
-  2. saves a product photo as data/affiliate/<id>.jpg: the page's own share picture (og:image) when Shopee lets us
-     read it, else `foto_url` (an official brand picture the Shopee Affiliate agent found).
+  1. opens the short link (s.shopee.co.id/…) once and reads the product's shop/item id from it;
+  2. opens that product page once: name from its title, photo from its share picture (og:image, only a real
+     product picture from Shopee's image CDN), else `foto_url` (an official brand picture the agent found);
+     the photo is saved as data/affiliate/<id>.jpg.
 It never logs in and reads one page per product, nothing else.
 """
 import html
@@ -27,8 +27,14 @@ FFMPEG = shutil.which("ffmpeg") or str(Path.home() / ".glitchplay/bin/ffmpeg")
 
 
 def _open(url, timeout=25):
+    import ssl
+    try:
+        import certifi
+        ctx = ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        ctx = ssl.create_default_context()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "id-ID,id;q=0.9"})
-    return urllib.request.urlopen(req, timeout=timeout)
+    return urllib.request.urlopen(req, timeout=timeout, context=ctx)
 
 
 def name_from_url(url):
@@ -39,6 +45,21 @@ def name_from_url(url):
         return None
     name = re.sub(r"[-_]+", " ", m[1]).strip()
     return re.sub(r"\s{2,}", " ", name)[:120] or None
+
+
+def product_ids(text):
+    r"""(shop, item) from a product URL or from a short-link page: the short link answers 200 with a page whose script
+    holds the target as httpUrl:"https:\/\/shopee.co.id\/opaanlp\/<shop>\/<item>?…" (no HTTP redirect)."""
+    t = text.replace("\\/", "/")
+    m = re.search(r'httpUrl:"https://shopee\.co\.id/[a-z]+/(\d{3,})/(\d{3,})', t) \
+        or re.search(r"shopee\.co\.id/(?:product|opaanlp|universal-link/product)/(\d{3,})/(\d{3,})", t) \
+        or re.search(r"-i\.(\d{3,})\.(\d{3,})", t)
+    return (m[1], m[2]) if m else None
+
+
+def meta(page, prop):
+    m = re.search(rf'<meta[^>]+property=["\']{prop}["\'][^>]+content=["\']([^"\']+)', page or "")
+    return html.unescape(m[1]) if m else None
 
 
 def fetch_photo(src_url, out_jpg):
@@ -55,45 +76,45 @@ def fetch_photo(src_url, out_jpg):
 
 
 def sync_one(p):
-    changed = False
-    final = p.get("url_produk")
-    if not final:
+    """Short link → product page (shopee.co.id/product/<shop>/<item>) → name (og:title) + product photo (og:image).
+    Only real product pictures (Shopee's image CDN) are kept: the short-link page's own og:image is the Shopee logo."""
+    page = ""
+    ids = product_ids(p.get("url_produk") or "") or product_ids(p["link"])
+    if not ids:
         try:
             with _open(p["link"]) as r:
-                final = r.geturl()
-                page = r.read(600_000).decode("utf-8", "ignore")
+                ids = product_ids(r.geturl()) or product_ids(r.read(800_000).decode("utf-8", "ignore"))
         except Exception as e:
             print(f"[affiliate] {p['id']}: link tidak bisa dibuka ({e})", file=sys.stderr)
-            final, page = None, ""
-        if final and "shopee" in urllib.parse.urlparse(final).netloc:
-            p["url_produk"] = final.split("?")[0]
-            changed = True
-    else:
-        page = ""
-    if not p.get("nama") and p.get("url_produk"):
-        n = name_from_url(p["url_produk"])
+    if ids:
+        p["url_produk"] = f"https://shopee.co.id/product/{ids[0]}/{ids[1]}"
+        try:
+            with _open(p["url_produk"]) as r:
+                page = r.read(1_500_000).decode("utf-8", "ignore")
+        except Exception as e:
+            print(f"[affiliate] {p['id']}: halaman produk tidak bisa dibuka ({e})", file=sys.stderr)
+    title = meta(page, "og:title")
+    if not p.get("nama"):
+        n = re.sub(r"^\s*Jual\s+", "", re.sub(r"\s*\|\s*Shopee.*$", "", title or "")).strip() or name_from_url(p.get("url_produk") or "")
         if n:
-            p["nama"] = n
-            changed = True
-    out = PICS / f"{p['id']}.jpg"
+            p["nama"] = n[:120]
     if not p.get("foto"):
         srcs = []
-        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page or "")
-        if m:
-            srcs.append((html.unescape(m[1]), "Shopee"))
+        img = meta(page, "og:image")
+        if img and "susercontent.com" in img:  # a product picture, not the generic Shopee banner
+            srcs.append((img, "Shopee"))
         if p.get("foto_url"):
             srcs.append((p["foto_url"], "resmi brand"))
         PICS.mkdir(parents=True, exist_ok=True)
+        out = PICS / f"{p['id']}.jpg"
         for url, label in srcs:
             try:
                 if fetch_photo(url, out):
                     p["foto"] = str(out.relative_to(ROOT))
                     p["foto_sumber"] = label
-                    changed = True
                     break
             except Exception as e:
                 print(f"[affiliate] {p['id']}: foto {label} gagal ({e})", file=sys.stderr)
-    return changed
 
 
 def main():
