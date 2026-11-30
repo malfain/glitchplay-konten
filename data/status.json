@@ -17,34 +17,34 @@
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Buka shift, eps 20-22",
-      "t": "2026-12-01T04:06:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Eps 20-22 terbit",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset Thaif, Isra' Mi'raj, Aqabah",
-      "t": "2026-12-01T04:06:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "detektif": {
       "status": "selesai",
-      "aktivitas": "10 lolos, 20 dibuang",
-      "t": "2026-11-30T06:09:05+07:00"
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "narator": {
       "status": "selesai",
-      "aktivitas": "Naskah 5 reel siap",
-      "t": "2026-11-30T06:13:16+07:00"
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "copywriter": {
       "status": "selesai",
-      "aktivitas": "Caption 10 konten siap",
-      "t": "2026-11-30T06:13:16+07:00"
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "qc": {
       "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-11-30T06:13:32+07:00"
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "studio": {
       "status": "selesai",
@@ -53,8 +53,8 @@
     },
     "strategist": {
       "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-11-30T06:13:16+07:00"
+      "aktivitas": "[Sirah] Eps 20-22 beres",
+      "t": "2026-12-01T04:08:35+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -68,6 +68,41 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Eps 20-22 terbit"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "qc",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "copywriter",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "narator",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "strategist",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "detektif",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
+    {
+      "t": "2026-12-01T04:08:35+07:00",
+      "agen": "radar",
+      "pesan": "[Sirah] Eps 20-22 beres"
+    },
     {
       "t": "2026-12-01T04:06:09+07:00",
       "agen": "radar",
@@ -332,43 +367,8 @@
       "t": "2026-11-30T04:10:28+07:00",
       "agen": "asisten",
       "pesan": "Render 3 video untuk 2026-11-30"
-    },
-    {
-      "t": "2026-11-30T04:08:32+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Eps 17-19 selesai"
-    },
-    {
-      "t": "2026-11-30T04:08:32+07:00",
-      "agen": "qc",
-      "pesan": "[Sirah] 3 episode terbit"
-    },
-    {
-      "t": "2026-11-30T04:06:18+07:00",
-      "agen": "radar",
-      "pesan": "[Sirah] Riset eps 17-19 siap"
-    },
-    {
-      "t": "2026-11-30T04:06:18+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift, eps 17-19"
-    },
-    {
-      "t": "2026-11-29T06:23:07+07:00",
-      "agen": "studio",
-      "pesan": "5/5 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-11-29T06:21:33+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/5: Lords of the Fallen II mundur lagi"
-    },
-    {
-      "t": "2026-11-29T06:19:39+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/5: Capcom matikan Exoprimal, server t"
     }
   ],
-  "updated_at": "2026-12-01T04:06:09+07:00",
+  "updated_at": "2026-12-01T04:08:35+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }

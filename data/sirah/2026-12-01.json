@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "episode": 20,
+      "judul_episode": "Dakwah ke kota Thaif",
+      "judul": "Eps 20: Dakwah ke kota Thaif",
+      "hook": {
+        "judul": "Dilempari Batu, Beliau Justru Mendoakan Mereka",
+        "tiga_detik": "Batu beterbangan ke arah Rasulullah shallallahu 'alaihi wa sallam.",
+        "layar": "DILEMPARI BATU, BELIAU MENDOAKAN",
+        "visual": "Sosok berjubah putih kecil berjalan di jalan berbatu perbukitan Thaif, dilihat dari jauh dan belakang, batu beterbangan di sekitarnya"
+      },
+      "judul_alternatif": [
+        "Malaikat Gunung Menawarkan Azab, Rasulullah Menolak",
+        "Hari Terberat Rasulullah di Kota Thaif",
+        "Doa Lembut dari Hati yang Terluka di Thaif",
+        "Mengapa Rasulullah Tidak Membalas Penduduk Thaif?"
+      ],
+      "hook_alternatif": [
+        "Dua gunung siap ditimpakan, tapi beliau berkata tidak.",
+        "Hari paling berat dalam hidup Rasulullah terjadi di sebuah kebun.",
+        "Beliau berlindung di kebun dengan kaki yang terluka.",
+        "Seorang malaikat bertanya: bolehkah kami membalas mereka?"
+      ],
+      "hook_layar": "DILEMPARI BATU, BELIAU MENDOAKAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Batu beterbangan ke arah Rasulullah shallallahu 'alaihi wa sallam.",
+          "visual": "Batu beterbangan, sosok berjubah putih jauh",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BATU"
+          ],
+          "sfx": "batu jatuh pelan",
+          "musik": "musik menegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Kehilangan Khadijah dan Abu Thalib, lalu berangkat ke Thaif",
+          "visual": "Makkah senja, jalan ke Thaif",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "THAIF"
+          ],
+          "sfx": "-",
+          "musik": "musik sendu",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Pemuka Thaif menolak, anak-anak melempari batu",
+          "visual": "Gerbang kota, kerumunan berjubah gelap",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DITOLAK"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang halus",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Berlindung di kebun dan berdoa",
+          "visual": "Kebun anggur senja, sosok berdoa",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DOA"
+          ],
+          "sfx": "angin lembut",
+          "musik": "musik hangat sendu",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:25-2:10",
+          "narasi": "Malaikat gunung, penolakan, hikmah, teaser Isra' Mi'raj",
+          "visual": "Dua gunung, cahaya, langit berbintang",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "MALAIKAT",
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BATU",
+        "THAIF",
+        "DOA",
+        "MALAIKAT",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Kontras kuat: luka fisik dan batin berhadapan dengan doa dan kasih sayang; ada open loop malaikat gunung yang menahan penonton sampai akhir.",
+      "catatan_verifikasi": "Keikutsertaan Zaid bin Haritsah disebut sebagian riwayat (ada riwayat yang menyebut beliau pergi sendirian), naskah memakai 'menurut sebagian riwayat'. Tawaran malaikat penjaga gunung bersumber hadits Aisyah radhiyallahu 'anha (Bukhari-Muslim). Redaksi doa dan detail kebun (Utbah-Syaibah) bersumber riwayat sirah (Ibnu Ishaq/Ibnu Hisyam) yang sanadnya diperdebatkan sebagian ulama, ditulis 'dalam riwayat sirah'; kisah Addas tidak dimuat karena hanya satu jalur.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurut kamu, pelajaran apa yang paling menyentuh dari sikap Rasulullah di Thaif?",
+      "durasi_detik": 99,
+      "naskah_vo": [
+        "Batu beterbangan ke arah Rasulullah shallallahu 'alaihi wa sallam.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh.",
+        "Di episode sebelumnya, beliau kehilangan Khadijah dan Abu Thalib di tahun kesedihan.",
+        "Tanpa pelindung, dakwah di Makkah menjadi semakin berat.",
+        "Beliau berharap penduduk Thaif mau menerima kebenaran.",
+        "Maka pada tahun kesepuluh kenabian, beliau berangkat ke Thaif, kota perbukitan dekat Makkah.",
+        "Menurut sebagian riwayat, beliau ditemani Zaid bin Haritsah radhiyallahu 'anhu.",
+        "Beliau mengajak para pemuka Thaif untuk menyembah Allah saja.",
+        "Tapi mereka menolak dengan kasar.",
+        "Bahkan orang-orang bodoh dan anak-anak di sana melempari beliau dengan batu.",
+        "Beliau terluka, tetapi tidak membalas sedikit pun.",
+        "Beliau pun berlindung di sebuah kebun milik dua bersaudara, Utbah dan Syaibah bin Rabi'ah.",
+        "Dalam riwayat sirah, beliau berdoa: Ya Allah, kepada-Mu aku mengadukan lemahnya kekuatanku dan sedikitnya daya upayaku.",
+        "Beliau menyebut Allah Tuhan orang-orang yang lemah, dan hanya berharap ridha-Nya.",
+        "Tapi yang terjadi setelah itu benar-benar di luar dugaan.",
+        "Malaikat penjaga gunung datang, dan menawarkan untuk menimpakan dua gunung kepada penduduk Thaif.",
+        "Rasulullah menolak, dan berharap Allah melahirkan dari keturunan mereka orang-orang yang menyembah-Nya saja.",
+        "Itulah akhlak beliau, yang disebut Allah sebagai rahmat bagi seluruh alam.",
+        "Subhanallah, setelah disakiti pun, beliau tetap mendoakan kebaikan.",
+        "Hikmahnya: membalas keburukan dengan kasih sayang menunjukkan kekuatan hati yang sesungguhnya.",
+        "Tapi setelah hari yang berat itu, Allah menyiapkan sebuah perjalanan luar biasa untuk beliau.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Peristiwa Isra' Mi'raj."
+      ],
+      "subtitle": [
+        "Batu beterbangan ke arah Rasulullah ﷺ.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 20.",
+        "Di episode sebelumnya, beliau kehilangan Khadijah dan Abu Thalib di tahun kesedihan.",
+        "Tanpa pelindung, dakwah di Makkah menjadi semakin berat.",
+        "Beliau berharap penduduk Thaif mau menerima kebenaran.",
+        "Maka pada tahun ke-10 kenabian, beliau berangkat ke Thaif, kota perbukitan dekat Makkah.",
+        "Menurut sebagian riwayat, beliau ditemani Zaid bin Haritsah radhiyallahu 'anhu.",
+        "Beliau mengajak para pemuka Thaif untuk menyembah Allah saja.",
+        "Tapi mereka menolak dengan kasar.",
+        "Bahkan orang-orang bodoh dan anak-anak di sana melempari beliau dengan batu.",
+        "Beliau terluka, tetapi tidak membalas sedikit pun.",
+        "Beliau pun berlindung di sebuah kebun milik dua bersaudara, Utbah dan Syaibah bin Rabi'ah.",
+        "Dalam riwayat sirah, beliau berdoa: Ya Allah, kepada-Mu aku mengadukan lemahnya kekuatanku dan sedikitnya daya upayaku.",
+        "Beliau menyebut Allah Tuhan orang-orang yang lemah, dan hanya berharap ridha-Nya.",
+        "Tapi yang terjadi setelah itu benar-benar di luar dugaan.",
+        "Malaikat penjaga gunung datang, dan menawarkan untuk menimpakan dua gunung kepada penduduk Thaif.",
+        "Rasulullah menolak, dan berharap Allah melahirkan dari keturunan mereka orang-orang yang menyembah-Nya saja.",
+        "Itulah akhlak beliau, yang disebut Allah sebagai rahmat bagi seluruh alam.",
+        "Subhanallah, setelah disakiti pun, beliau tetap mendoakan kebaikan.",
+        "Hikmahnya: membalas keburukan dengan kasih sayang menunjukkan kekuatan hati yang sesungguhnya.",
+        "Tapi setelah hari yang berat itu, Allah menyiapkan sebuah perjalanan luar biasa untuk beliau.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Peristiwa Isra' Mi'raj."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DILEMPARI BATU, BELIAU MENDOAKAN",
+          "visual": "batu"
+        },
+        {
+          "t": "0:25",
+          "teks": "Thaif, tahun ke-10 kenabian",
+          "visual": "jalan"
+        },
+        {
+          "t": "0:50",
+          "teks": "Doa di kebun Utbah & Syaibah",
+          "visual": "kebun"
+        },
+        {
+          "t": "1:15",
+          "teks": "Malaikat gunung menawarkan",
+          "visual": "gunung"
+        },
+        {
+          "t": "1:45",
+          "teks": "Hikmah: kasih sayang itu kuat",
+          "visual": "langit"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe walking on a rocky hill path near ancient Taif, stones flying in the air around, seen from far behind, storybook painting, no blood"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Ancient Makkah at dusk, Kaaba valley and quiet stone houses, melancholic mood, storybook painting"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Map-like view of a desert road from Makkah climbing toward hill city of Taif, mountains and a lone caravan path"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "prompt": "Two travelers walking side by side on a mountain road, one in a white robe and one in a dark robe, seen from far behind"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A crowd of men in dark robes standing at the gate of a hill town, arms crossed, seen from behind, tense mood"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A quiet walled garden with grapevines and palm trees at late afternoon, golden light, peaceful"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe sitting under a grapevine in a garden raising both hands in prayer, seen from far behind, soft light"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "Two enormous rocky mountains under a stormy sky, a bright glowing light of an angel above them, no face visible"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Starry night sky over the desert near Makkah with a bright glowing path of light rising upward, hopeful mood"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dilempari Batu, Beliau Justru Mendoakan Mereka | Kisah Nabi ﷺ Eps 20 #Shorts",
+        "deskripsi": "Di tahun kesepuluh kenabian, Nabi Muhammad ﷺ berdakwah ke Thaif namun ditolak dan dilempari batu. Saat malaikat penjaga gunung menawarkan membalas, beliau justru berharap penduduk Thaif kelak beriman. Pelajaran: kasih sayang adalah kekuatan hati yang sesungguhnya.\n\nEpisode sebelumnya: Tahun Kesedihan. Episode berikutnya: Peristiwa Isra' Mi'raj.\n\nSumber: NU Online; Wikipedia Indonesia; Risalah.id; Liputan6; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "thaif",
+          "dakwah ke thaif",
+          "zaid bin haritsah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dilempari batu di Thaif, Rasulullah ﷺ justru mendoakan mereka. Kisah Nabi ﷺ episode 20.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "NU Online: Hari Terberat bagi Rasulullah saat Ditolak Keras Penduduk Thaif",
+          "url": "https://islam.nu.or.id/sirah-nabawiyah/hari-terberat-bagi-rasulullah-saat-ditolak-keras-penduduk-thaif-Y8NdO"
+        },
+        {
+          "nama": "Wikipedia Indonesia: Perjalanan Muhammad ke Ta'if",
+          "url": "https://id.wikipedia.org/wiki/Perjalanan_Muhammad_ke_Ta'if"
+        },
+        {
+          "nama": "Risalah.id: Dakwah ke Thaif",
+          "url": "https://risalah.id/dakwah-ke-thaif/"
+        },
+        {
+          "nama": "Liputan6: Doa Rasulullah kepada Penduduk Thaif",
+          "url": "https://www.liputan6.com/islami/read/6173470/apa-doa-rasulullah-kepada-penduduk-thaif-ini-teks-arab-latin-dan-artinya"
+        },
+        {
+          "nama": "Detik Hikmah: Doa Rasulullah di Taif",
+          "url": "https://www.detik.com/hikmah/khazanah/d-8645464/bacaan-doa-rasulullah-di-taif-yang-menyentuh-hati-dan-kisah-perjalanannya"
+        }
+      ]
+    },
+    {
+      "episode": 21,
+      "judul_episode": "Peristiwa Isra' Mi'raj",
+      "judul": "Eps 21: Peristiwa Isra' Mi'raj",
+      "hook": {
+        "judul": "Satu Malam ke Langit Ketujuh, Lahirnya Shalat Lima Waktu",
+        "tiga_detik": "Satu malam, Rasulullah shallallahu 'alaihi wa sallam menembus langit.",
+        "layar": "PERJALANAN SATU MALAM KE LANGIT",
+        "visual": "Sosok berjubah putih kecil berdiri di bawah langit berbintang, jalur cahaya terang naik ke atas, dilihat dari jauh dan belakang"
+      },
+      "judul_alternatif": [
+        "Isra' Mi'raj: Dari 50 Shalat Menjadi 5 Waktu",
+        "Hadiah Langsung dari Langit Bernama Shalat",
+        "Bertemu Para Nabi di Satu Malam",
+        "Rahasia Angka 50 yang Berubah Jadi 5"
+      ],
+      "hook_alternatif": [
+        "Lima puluh shalat sehari, lalu berubah jadi lima.",
+        "Seekor tunggangan putih menunggu di malam itu.",
+        "Satu malam, dua masjid, tujuh langit.",
+        "Hanya Rasulullah yang sampai ke tempat itu."
+      ],
+      "hook_layar": "PERJALANAN SATU MALAM KE LANGIT",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Satu malam, Rasulullah shallallahu 'alaihi wa sallam menembus langit.",
+          "visual": "Sosok berjubah putih jauh, cahaya naik",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SATU MALAM"
+          ],
+          "sfx": "gema lembut",
+          "musik": "musik megah tenang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Isra' ke Masjidil Aqsa bersama Jibril, Buraq, shalat bersama para nabi",
+          "visual": "Ka'bah 3D, padang malam, Masjidil Aqsa",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "ISRA'",
+            "BURAQ"
+          ],
+          "sfx": "-",
+          "musik": "musik penuh takjub",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:00",
+          "narasi": "Mi'raj ke langit, bertemu para nabi, Sidratul Muntaha",
+          "visual": "Tangga cahaya, Sidratul Muntaha",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "MI'RAJ",
+            "SIDRATUL MUNTAHA"
+          ],
+          "sfx": "-",
+          "musik": "musik megah",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Perintah shalat 50 menjadi 5, saran Nabi Musa",
+          "visual": "Cahaya di langit ketujuh",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "50",
+            "5 WAKTU"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:15",
+          "narasi": "Hikmah shalat dan teaser Baiat Aqabah",
+          "visual": "Masjid sederhana, oase fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SHALAT"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SATU MALAM",
+        "ISRA'",
+        "BURAQ",
+        "MI'RAJ",
+        "SIDRATUL MUNTAHA",
+        "SHALAT"
+      ],
+      "alasan_menarik": "Peristiwa megah yang dekat dengan hati penonton (asal-usul shalat), dengan angka kontras 50 menjadi 5 sebagai pemantik rasa ingin tahu.",
+      "catatan_verifikasi": "Waktu kejadian diperselisihkan ulama (pendapat yang masyhur: malam 27 Rajab tahun ke-10 kenabian; ada pendapat lain termasuk tahun ke-13); naskah memakai 'menurut pendapat yang masyhur'. Penyebutan pertemuan dengan para nabi hanya Nabi Musa agar tidak menyebut urutan langit yang berbeda antar riwayat. Wajah/rupa tidak dideskripsikan; Jibril tidak digambarkan. Detail shalat bersama para nabi di Aqsa disebut hadits Muslim.",
+      "skor_viral": 9,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurut kamu, apa hikmah terbesar dari perintah shalat yang diterima langsung di langit?",
+      "durasi_detik": 99,
+      "naskah_vo": [
+        "Satu malam, Rasulullah shallallahu 'alaihi wa sallam menembus langit.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh satu.",
+        "Di episode sebelumnya, beliau ditolak di Thaif, namun tetap bersabar.",
+        "Lalu Allah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa.",
+        "Itulah Isra', seperti disebut dalam Al-Qur'an Surat Al-Isra ayat satu.",
+        "Perjalanan ini terjadi dengan izin dan kuasa Allah, bukan kemampuan manusia.",
+        "Malaikat Jibril membawa seekor tunggangan putih bernama Buraq.",
+        "Di Masjidil Aqsa, Rasulullah shalat bersama para nabi sebelumnya.",
+        "Setelah itu, beliau dinaikkan ke langit, yang disebut Mi'raj.",
+        "Di setiap langit, beliau bertemu para nabi, termasuk Nabi Musa 'alaihissalam.",
+        "Beliau terus naik hingga Sidratul Muntaha, tempat yang tak terjangkau makhluk lain.",
+        "Di sana beliau menyaksikan tanda-tanda kebesaran Allah, sebagaimana disebut dalam Surat An-Najm.",
+        "Di sanalah Allah memerintahkan shalat, lima puluh kali sehari semalam.",
+        "Tapi tunggu, perintah itu belum berhenti di angka tersebut.",
+        "Dalam perjalanan turun, Nabi Musa menyarankan agar beliau memohon keringanan untuk umatnya.",
+        "Beliau kembali memohon, lagi dan lagi.",
+        "Hingga akhirnya menjadi lima waktu, dengan pahala tetap seperti lima puluh.",
+        "Allah memberi keringanan itu karena kasih sayang-Nya kepada umat ini.",
+        "Menurut pendapat yang masyhur, peristiwa ini terjadi pada malam dua puluh tujuh Rajab.",
+        "Hikmahnya: shalat adalah hadiah langsung dari Allah, tempat kita tenang dan berbicara kepada-Nya.",
+        "Lalu, bagaimana kota yang akan menyambut beliau itu mulai terbuka?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Baiat Aqabah bersama penduduk Yatsrib."
+      ],
+      "subtitle": [
+        "Satu malam, Rasulullah ﷺ menembus langit.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 21.",
+        "Di episode sebelumnya, beliau ditolak di Thaif, namun tetap bersabar.",
+        "Lalu Allah memperjalankan hamba-Nya pada malam hari, dari Masjidil Haram ke Masjidil Aqsa.",
+        "Itulah Isra', seperti disebut dalam Al-Qur'an Surat Al-Isra ayat satu.",
+        "Perjalanan ini terjadi dengan izin dan kuasa Allah, bukan kemampuan manusia.",
+        "Malaikat Jibril membawa seekor tunggangan putih bernama Buraq.",
+        "Di Masjidil Aqsa, Rasulullah shalat bersama para nabi sebelumnya.",
+        "Setelah itu, beliau dinaikkan ke langit, yang disebut Mi'raj.",
+        "Di setiap langit, beliau bertemu para nabi, termasuk Nabi Musa 'alaihissalam.",
+        "Beliau terus naik hingga Sidratul Muntaha, tempat yang tak terjangkau makhluk lain.",
+        "Di sana beliau menyaksikan tanda-tanda kebesaran Allah, sebagaimana disebut dalam Surat An-Najm.",
+        "Di sanalah Allah memerintahkan shalat, 50 kali sehari semalam.",
+        "Tapi tunggu, perintah itu belum berhenti di angka tersebut.",
+        "Dalam perjalanan turun, Nabi Musa menyarankan agar beliau memohon keringanan untuk umatnya.",
+        "Beliau kembali memohon, lagi dan lagi.",
+        "Hingga akhirnya menjadi 5 waktu, dengan pahala tetap seperti 50.",
+        "Allah memberi keringanan itu karena kasih sayang-Nya kepada umat ini.",
+        "Menurut pendapat yang masyhur, peristiwa ini terjadi pada malam 27 Rajab.",
+        "Hikmahnya: shalat adalah hadiah langsung dari Allah, tempat kita tenang dan berbicara kepada-Nya.",
+        "Lalu, bagaimana kota yang akan menyambut beliau itu mulai terbuka?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Baiat Aqabah bersama penduduk Yatsrib."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PERJALANAN SATU MALAM KE LANGIT",
+          "visual": "cahaya"
+        },
+        {
+          "t": "0:25",
+          "teks": "Isra': Masjidil Haram ke Aqsa",
+          "visual": "Ka'bah"
+        },
+        {
+          "t": "0:55",
+          "teks": "Mi'raj: Sidratul Muntaha",
+          "visual": "langit"
+        },
+        {
+          "t": "1:20",
+          "teks": "50 shalat menjadi 5 waktu",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: shalat hadiah dari Allah",
+          "visual": "masjid"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe standing in front of the Kaaba at night under a sky full of stars, a bright beam of light above, seen from far behind"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Wide night view of the Kaaba on one side and the golden Al-Aqsa mosque far on the horizon, desert between them, glowing path of light across the sky",
+          "3d": "kabah"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A glowing white winged horse-like steed standing in a moonlit desert beside a column of bright light, no faces, storybook painting"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "prompt": "Inside the courtyard of Al-Aqsa at night, a tiny figure in a white robe leading a row of silhouetted men in dark robes praying, seen from far behind"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Ascending stairway of golden light through a deep blue starry sky with layers of clouds, ethereal and peaceful"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "A great lote tree glowing with golden light at the edge of the seventh sky, surrounded by radiant light, majestic, no figures"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A tiny figure in a dark brown robe standing on a cloud of light speaking with a tiny figure in white, both seen from far behind, calm mood",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "prompt": "A person in a plain robe praying in a simple mosque made of palm trunks at dawn, seen from behind, peaceful golden light"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A distant oasis city with palm trees at sunrise, date farms and mud houses, hopeful atmosphere"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Satu Malam ke Langit Ketujuh, Lahirnya Shalat Lima Waktu | Kisah Nabi ﷺ Eps 21 #Shorts",
+        "deskripsi": "Allah memperjalankan Nabi Muhammad ﷺ dari Masjidil Haram ke Masjidil Aqsa lalu naik ke langit, dan di sanalah shalat diperintahkan: dari 50 menjadi 5 waktu. Pelajaran: shalat adalah hadiah langsung dari Allah.\n\nEpisode sebelumnya: Dakwah ke kota Thaif. Episode berikutnya: Baiat Aqabah bersama penduduk Yatsrib.\n\nSumber: NU Jatim; NU Jateng; Detik Hikmah; PCNU Sumenep; Wikipedia Indonesia.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "isra miraj",
+          "shalat lima waktu",
+          "sidratul muntaha"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Satu malam, dua masjid, tujuh langit: perjalanan Isra' Mi'raj dan lahirnya shalat lima waktu. Kisah Nabi ﷺ episode 21.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "NU Jatim: Isra' Mi'raj dan Pelajaran Penting dalam Hidup",
+          "url": "https://jatim.nu.or.id/keislaman/isra-mi-raj-dan-pelajaran-penting-dalam-hidup-eK3qr"
+        },
+        {
+          "nama": "NU Jateng: Perbedaan Pendapat Ulama tentang Waktu Terjadinya Isra' Mi'raj",
+          "url": "https://jateng.nu.or.id/keislaman/perbedaan-pendapat-ulama-tentang-waktu-terjadinya-isra-mi-raj-FXkTA"
+        },
+        {
+          "nama": "Detik Hikmah: Peristiwa Isra Mi'raj, Perintah Sholat",
+          "url": "https://www.detik.com/hikmah/kisah/d-6315274/peristiwa-isra-miraj-kejadian-saat-perintah-sholat-diabadikan"
+        },
+        {
+          "nama": "PCNU Sumenep: Kisah Isra' Mi'raj",
+          "url": "https://pcnusumenep.or.id/kisah-isra-miraj-perjalanan-rasulullah-saw-ke-langit-ketujuh/"
+        },
+        {
+          "nama": "Wikipedia Indonesia: Isra Mikraj",
+          "url": "https://id.wikipedia.org/wiki/Isra_Mikraj"
+        }
+      ]
+    },
+    {
+      "episode": 22,
+      "judul_episode": "Baiat Aqabah bersama penduduk Yatsrib",
+      "judul": "Eps 22: Baiat Aqabah bersama penduduk Yatsrib",
+      "hook": {
+        "judul": "Janji Rahasia di Tengah Malam yang Mengubah Sejarah",
+        "tiga_detik": "Tengah malam, tujuh puluh lima orang menyelinap menuju bukit.",
+        "layar": "JANJI RAHASIA DI TENGAH MALAM",
+        "visual": "Siluet rombongan berjubah gelap menaiki lereng berbatu di bawah bulan, dilihat dari jauh dan belakang"
+      },
+      "judul_alternatif": [
+        "Rahasia Baiat Aqabah: Awal Terbukanya Madinah",
+        "75 Orang Berjanji Membela Rasulullah",
+        "Utusan Pertama ke Madinah: Mush'ab bin Umair",
+        "Malam Aqabah, Titik Balik Dakwah Nabi"
+      ],
+      "hook_alternatif": [
+        "Tujuh puluh lima orang, satu janji, tengah malam.",
+        "Mereka datang dari kota yang belum bernama Madinah.",
+        "Janji itu hanya diucapkan kepada Rasulullah.",
+        "Satu musim haji mengubah arah dakwah."
+      ],
+      "hook_layar": "JANJI RAHASIA DI TENGAH MALAM",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Tengah malam, tujuh puluh lima orang menyelinap menuju bukit.",
+          "visual": "Siluet rombongan menaiki bukit berbatu malam",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "TENGAH MALAM"
+          ],
+          "sfx": "langkah pelan",
+          "musik": "musik menegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Dakwah di musim haji, bertemu orang Yatsrib",
+          "visual": "Tenda jamaah haji, Mina",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "YATSRIB"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:10",
+          "narasi": "Baiat Aqabah pertama dan Mush'ab bin Umair",
+          "visual": "Dua belas siluet berbaiat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AQABAH",
+            "MUSH'AB"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:10-1:50",
+          "narasi": "Baiat Aqabah kedua, 73 laki-laki dan 2 perempuan, dua belas pemimpin",
+          "visual": "Lembah Aqabah malam",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "73",
+            "12 PEMIMPIN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:50-2:20",
+          "narasi": "Hikmah dan teaser hijrah",
+          "visual": "Oase Yatsrib fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "TENGAH MALAM",
+        "YATSRIB",
+        "AQABAH",
+        "MUSH'AB",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Nuansa rahasia di tengah malam dan angka spesifik (73 laki-laki, 2 perempuan, 12 pemimpin) memancing rasa ingin tahu, sekaligus menjadi jembatan ke episode hijrah.",
+      "catatan_verifikasi": "Asal suku peserta Baiat Aqabah pertama berbeda antar sumber (Khazraj atau campuran Aus dan Khazraj), naskah hanya menyebut 'orang Yatsrib'. Penanggalan bervariasi (tahun ke-12 dan ke-13 kenabian / 621-622 M); naskah tidak menyebut tahun. Jumlah baiat kedua: 73 laki-laki dan 2 perempuan (Nusaibah binti Ka'ab dan Asma' binti 'Amr) = 75 orang. Isi baiat pertama sesuai hadits Ubadah bin Shamit (Bukhari).",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurut kamu, apa pelajaran dari kesetiaan penduduk Yatsrib kepada Rasulullah?",
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Tengah malam, tujuh puluh lima orang menyelinap menuju bukit.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh dua.",
+        "Di episode sebelumnya, beliau menerima perintah shalat dalam peristiwa Isra' Mi'raj.",
+        "Setiap musim haji, Rasulullah menawarkan Islam kepada rombongan yang datang ke Makkah.",
+        "Suatu ketika, beliau bertemu orang-orang dari Yatsrib, kota yang kelak bernama Madinah.",
+        "Hati mereka terbuka, dan mereka menerima ajakan itu.",
+        "Mereka pulang dengan membawa kabar Islam kepada kaumnya.",
+        "Setahun kemudian, dua belas orang dari Yatsrib kembali, lalu berbaiat di tempat bernama Aqabah.",
+        "Mereka berjanji tidak menyekutukan Allah, tidak mencuri, tidak berzina, dan tidak berdusta.",
+        "Inilah Baiat Aqabah yang pertama.",
+        "Rasulullah lalu mengutus Mush'ab bin Umair radhiyallahu 'anhu untuk mengajarkan Al-Qur'an di sana.",
+        "Tapi baiat yang kedua jauh lebih mendebarkan.",
+        "Pada musim haji berikutnya, tujuh puluh tiga laki-laki dan dua perempuan datang secara diam-diam.",
+        "Mereka bertemu Rasulullah pada malam hari, di tempat yang sama.",
+        "Itu dilakukan jauh dari pandangan kaum Quraisy.",
+        "Mereka berjanji membela beliau, sebagaimana mereka membela keluarga sendiri.",
+        "Setelah itu, beliau meminta dipilih dua belas pemimpin dari kalangan mereka.",
+        "Sejak malam itu, Yatsrib menjadi harapan baru bagi kaum muslimin yang tertindas.",
+        "Hikmahnya: pertolongan Allah bisa datang dari tempat yang tak pernah kita duga.",
+        "Tapi kaum Quraisy mulai mencium rencana besar ini, dan sebuah perjalanan menanti.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hijrah ke Madinah dan persembunyian di Gua Tsur."
+      ],
+      "subtitle": [
+        "Tengah malam, 75 orang menyelinap menuju bukit.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 22.",
+        "Di episode sebelumnya, beliau menerima perintah shalat dalam peristiwa Isra' Mi'raj.",
+        "Setiap musim haji, Rasulullah menawarkan Islam kepada rombongan yang datang ke Makkah.",
+        "Suatu ketika, beliau bertemu orang-orang dari Yatsrib, kota yang kelak bernama Madinah.",
+        "Hati mereka terbuka, dan mereka menerima ajakan itu.",
+        "Mereka pulang dengan membawa kabar Islam kepada kaumnya.",
+        "Setahun kemudian, 12 orang dari Yatsrib kembali, lalu berbaiat di tempat bernama Aqabah.",
+        "Mereka berjanji tidak menyekutukan Allah, tidak mencuri, tidak berzina, dan tidak berdusta.",
+        "Inilah Baiat Aqabah yang pertama.",
+        "Rasulullah lalu mengutus Mush'ab bin Umair radhiyallahu 'anhu untuk mengajarkan Al-Qur'an di sana.",
+        "Tapi baiat yang kedua jauh lebih mendebarkan.",
+        "Pada musim haji berikutnya, 73 laki-laki dan 2 perempuan datang secara diam-diam.",
+        "Mereka bertemu Rasulullah pada malam hari, di tempat yang sama.",
+        "Itu dilakukan jauh dari pandangan kaum Quraisy.",
+        "Mereka berjanji membela beliau, sebagaimana mereka membela keluarga sendiri.",
+        "Setelah itu, beliau meminta dipilih 12 pemimpin dari kalangan mereka.",
+        "Sejak malam itu, Yatsrib menjadi harapan baru bagi kaum muslimin yang tertindas.",
+        "Hikmahnya: pertolongan Allah bisa datang dari tempat yang tak pernah kita duga.",
+        "Tapi kaum Quraisy mulai mencium rencana besar ini, dan sebuah perjalanan menanti.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hijrah ke Madinah dan persembunyian di Gua Tsur."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "JANJI RAHASIA DI TENGAH MALAM",
+          "visual": "bukit"
+        },
+        {
+          "t": "0:25",
+          "teks": "Musim haji, bertemu orang Yatsrib",
+          "visual": "Mina"
+        },
+        {
+          "t": "0:55",
+          "teks": "Baiat Aqabah pertama: 12 orang",
+          "visual": "baiat"
+        },
+        {
+          "t": "1:25",
+          "teks": "Baiat kedua: 73 laki-laki, 2 perempuan",
+          "visual": "malam"
+        },
+        {
+          "t": "1:55",
+          "teks": "Hikmah: pertolongan tak terduga",
+          "visual": "oase"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Silhouettes of a group of men in dark robes climbing a rocky ravine at night under a bright moon, seen from far behind, quiet and secretive mood"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Pilgrims' tents and camels around the Kaaba valley and Mina during the pilgrimage season, ancient Arabia, daytime, storybook painting"
+        },
+        {
+          "kalimat": 4,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe speaking calmly with a small group of men in dark robes near a rocky hillside in Mina, seen from far behind"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A camel caravan traveling through desert dunes toward a distant oasis town with palm trees, sunset"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Twelve silhouettes of men in dark robes standing in a rocky ravine at night, their hands raised in a pledge, seen from behind, moonlight"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "A man in a dark robe sitting with a small group in a simple house reading from a scroll by lamplight, seen from behind, warm glow, no text visible"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "A larger group of silhouettes in dark robes sneaking up a rocky path at midnight under stars, seen from far behind"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "prompt": "A tiny figure in a white robe standing among rows of men in dark robes in a moonlit ravine, seen from far behind, solemn mood"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "Peaceful oasis city of Yatsrib at dawn, palm groves and mud-brick houses, golden light, hopeful atmosphere"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Janji Rahasia di Tengah Malam yang Mengubah Sejarah | Kisah Nabi ﷺ Eps 22 #Shorts",
+        "deskripsi": "Pada musim haji, Nabi Muhammad ﷺ bertemu penduduk Yatsrib yang menerima Islam. Mereka berbaiat di Aqabah, dan setahun kemudian 73 laki-laki dan 2 perempuan berjanji membela beliau. Pelajaran: pertolongan Allah bisa datang dari arah yang tak terduga.\n\nEpisode sebelumnya: Peristiwa Isra' Mi'raj. Episode berikutnya: Hijrah ke Madinah dan persembunyian di Gua Tsur.\n\nSumber: Wikipedia Indonesia; Kumparan; BPKH; MinhajulAtsar; Amal Mata Hati.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "baiat aqabah",
+          "mush'ab bin umair",
+          "yatsrib"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Janji rahasia di tengah malam: Baiat Aqabah dan awal terbukanya Madinah. Kisah Nabi ﷺ episode 22.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Wikipedia Indonesia: Bai'at 'Aqabah Kedua",
+          "url": "https://id.wikipedia.org/wiki/Bai'at_'Aqabah_Kedua"
+        },
+        {
+          "nama": "Kumparan: Isi Perjanjian Aqabah Pertama dan Kedua",
+          "url": "https://kumparan.com/berita-hari-ini/isi-perjanjian-aqabah-pertama-dan-kedua-1tiYyvzSJSQ"
+        },
+        {
+          "nama": "BPKH: Apa Itu Perjanjian Aqabah",
+          "url": "https://bpkh.go.id/publikasi/siaran-pers/apa-itu-perjanjian-aqabah"
+        },
+        {
+          "nama": "MinhajulAtsar: Peristiwa Baiat Aqabah",
+          "url": "https://www.minhajulatsar.com/peristiwa-baiat-aqabah/"
+        },
+        {
+          "nama": "Amal Mata Hati: Bai'at Aqabah, Tonggak Sejarah Islam di Madinah",
+          "url": "https://amalmatahati.id/baiat-aqabah-tonggak-sejarah-islam-di-madinah/"
+        }
+      ]
+    }
+  ]
+}
