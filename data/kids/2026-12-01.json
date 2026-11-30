@@ -252,7 +252,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-01-6-fakta-seru-venus-terpanas-hari-lebih-p.mp4",
+      "poster": "video/kids/2026-12-01/01-6-fakta-seru-venus-terpanas-hari-lebih-p.jpg",
+      "video_durasi": 92.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -494,7 +498,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-02-5-fakta-seru-otak-86-miliar-sel-saraf-he.mp4",
+      "poster": "video/kids/2026-12-01/02-5-fakta-seru-otak-86-miliar-sel-saraf-he.jpg",
+      "video_durasi": 88.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }

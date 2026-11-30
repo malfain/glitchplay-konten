@@ -57,9 +57,9 @@
       "t": "2026-12-01T05:10:43+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-01",
-      "t": "2026-12-01T05:13:13+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-01T05:23:14+07:00"
     },
     "affiliate": {
       "status": "idle",
@@ -68,6 +68,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T05:23:14+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-01T05:18:26+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru otak: 86 miliar sel s"
+    },
+    {
+      "t": "2026-12-01T05:13:15+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru Venus: terpanas, hari"
+    },
     {
       "t": "2026-12-01T05:13:13+07:00",
       "agen": "asisten",
@@ -352,23 +367,8 @@
       "t": "2026-11-30T05:10:42+07:00",
       "agen": "bos",
       "pesan": "[Anak] Shift anak selesai"
-    },
-    {
-      "t": "2026-11-30T05:10:42+07:00",
-      "agen": "qc",
-      "pesan": "[Anak] 2 konten anak terbit"
-    },
-    {
-      "t": "2026-11-30T05:10:42+07:00",
-      "agen": "qc",
-      "pesan": "[Anak] Cek aturan & terbitkan"
-    },
-    {
-      "t": "2026-11-30T05:10:42+07:00",
-      "agen": "copywriter",
-      "pesan": "[Anak] Metadata YouTube siap"
     }
   ],
-  "updated_at": "2026-12-01T05:13:13+07:00",
+  "updated_at": "2026-12-01T05:23:14+07:00",
   "kesimpulan_t": "2026-11-30T06:13:32+07:00"
 }
