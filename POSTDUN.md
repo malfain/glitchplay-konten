@@ -115,7 +115,8 @@ Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
 2. Ambil item yang **sudah jadi** dan **belum punya field `postdun`** (atau `postdun` tanpa `status`, lihat atas):
    - reel: `video` berisi URL `https://…` (GitHub Releases);
    - gambar: `foto` ada (pakai `foto_slides` kalau ada, kalau tidak `[foto]`);
-   - kisah Nabi: `video` berisi URL.
+   - kisah Nabi: `video` berisi URL;
+   - fakta anak (`data/kids/<tanggal>.json`): `video` berisi URL.
    Item yang belum jadi dilewati (jadwal berikutnya akan mengambilnya).
 3. Media: `upload-media` dengan `url` publik:
    - video: URL `video` apa adanya; isi `width: 1080`, `height: 1920`, `duration_ms` ≈ (`video_durasi` + 3) × 1000;
@@ -134,5 +135,5 @@ Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
 6. Kalau sebuah upload/draft gagal, lewati item itu (jangan isi `postdun`), lanjut item lain, dan sebutkan di ringkasan.
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json` dan `data/sirah/<tanggal>.json`
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, dan `data/kids/<tanggal>.json`
 (dan status agen `editor` lewat `tools/status.py`).
