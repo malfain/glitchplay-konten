@@ -57,9 +57,9 @@
       "t": "2026-12-01T06:12:08+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 5 video untuk ulang-eps9-13",
-      "t": "2026-12-01T16:00:35+07:00"
+      "status": "selesai",
+      "aktivitas": "5/5 video jadi, siap di Hasil",
+      "t": "2026-12-01T16:58:26+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -73,6 +73,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T16:58:26+07:00",
+      "agen": "asisten",
+      "pesan": "5/5 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-01T16:49:28+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 5/5: Eps 13: Dakwah sembunyi-sembunyi d"
+    },
+    {
+      "t": "2026-12-01T16:39:36+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 4/5: Eps 12: Wahyu pertama: Iqra'"
+    },
+    {
+      "t": "2026-12-01T16:29:30+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 3/5: Eps 11: Menyendiri dan beribadah d"
+    },
+    {
+      "t": "2026-12-01T16:20:05+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/5: Eps 10: Peletakan Hajar Aswad saat"
+    },
+    {
+      "t": "2026-12-01T16:00:37+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/5: Eps 9: Berdagang untuk Khadijah da"
+    },
     {
       "t": "2026-12-01T16:00:35+07:00",
       "agen": "asisten",
@@ -342,38 +372,8 @@
       "t": "2026-12-01T04:08:35+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Eps 20-22 terbit"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "qc",
-      "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "copywriter",
-      "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "narator",
-      "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "strategist",
-      "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "detektif",
-      "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "radar",
-      "pesan": "[Sirah] Eps 20-22 beres"
     }
   ],
-  "updated_at": "2026-12-01T16:00:35+07:00",
+  "updated_at": "2026-12-01T16:58:26+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
