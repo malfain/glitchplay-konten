@@ -103,7 +103,7 @@
         {
           "kalimat": 6,
           "nabi": true,
-          "prompt": "A tiny distant man in a white robe walking beside loaded camels leaving Makkah at sunrise, seen from far behind, other travelers in dark brown robes"
+          "prompt": "a soft radiant golden glow of light (no person drawn) walking beside loaded camels leaving Makkah at sunrise, seen from far behind, other travelers in dark brown robes"
         },
         {
           "kalimat": 9,
@@ -173,11 +173,7 @@
           "nama": "Detik Sulsel: Kisah Pernikahan Nabi Muhammad dan Khadijah, Mahar 20 Unta (mengutip Sirah Ibnu Hisyam)",
           "url": "https://www.detik.com/sulsel/berita/d-6779217/kisah-pernikahan-nabi-muhammad-dan-khadijah-dengan-mahar-20-unta-betina"
         }
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-01-eps-9-berdagang-untuk-khadijah-dan-perni.mp4",
-      "poster": "video/sirah/ulang-eps9-13/01-eps-9-berdagang-untuk-khadijah-dan-perni.jpg",
-      "video_durasi": 101.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      ]
     },
     {
       "episode": 10,
@@ -298,12 +294,12 @@
         {
           "kalimat": 15,
           "nabi": true,
-          "prompt": "A tiny distant man in a white robe entering the sacred mosque gate at dawn, seen from far behind, elders in dark brown robes waiting in the distance"
+          "prompt": "a soft radiant golden glow of light (no person drawn) entering the sacred mosque gate at dawn, seen from far behind, elders in dark brown robes waiting in the distance"
         },
         {
           "kalimat": 17,
           "nabi": true,
-          "prompt": "A tiny figure in a white robe spreading a large cloth on the ground with a black stone in the middle, seen from far behind, tribal leaders in dark robes around"
+          "prompt": "a soft radiant golden glow of light (no person drawn) spreading a large cloth on the ground with a black stone in the middle, seen from far behind, tribal leaders in dark robes around"
         },
         {
           "kalimat": 18,
@@ -355,11 +351,7 @@
           "nama": "Kompas: Kisah Nabi Mendapat Gelar Al-Amin",
           "url": "https://www.kompas.com/stori/read/2023/05/23/150000779/kisah-nabi-muhammad-mendapat-gelar-al-amin"
         }
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-02-eps-10-peletakan-hajar-aswad-saat-ka-bah.mp4",
-      "poster": "video/sirah/ulang-eps9-13/02-eps-10-peletakan-hajar-aswad-saat-ka-bah.jpg",
-      "video_durasi": 96.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      ]
     },
     {
       "episode": 11,
@@ -559,7 +551,7 @@
       "adegan": [
         {
           "kalimat": 0,
-          "prompt": "A tiny lone figure in a white robe climbing a rocky mountain path at dusk, seen from far behind, storybook painting, warm orange sky",
+          "prompt": "a soft radiant golden glow of light (no person drawn) climbing a rocky mountain path at dusk, seen from far behind, storybook painting, warm orange sky",
           "nabi": true
         },
         {
@@ -568,7 +560,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "A tiny man in a white robe walking alone toward a mountain at sunset, seen from far behind, rocky hills",
+          "prompt": "a soft radiant golden glow of light (no person drawn) walking alone toward a mountain at sunset, seen from far behind, rocky hills",
           "nabi": true
         },
         {
@@ -641,11 +633,7 @@
           "nama": "Detik Hikmah: Gua Hira",
           "url": "https://www.detik.com/hikmah/khazanah/d-6642839/gua-hira-tempat-rasulullah-menerima-wahyu-pertama-kali"
         }
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-03-eps-11-menyendiri-dan-beribadah-di-gua-h.mp4",
-      "poster": "video/sirah/ulang-eps9-13/03-eps-11-menyendiri-dan-beribadah-di-gua-h.jpg",
-      "video_durasi": 97.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      ]
     },
     {
       "episode": 12,
@@ -861,7 +849,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "A tiny figure in a white robe standing in the glowing light inside a cave, seen from far behind, no face",
+          "prompt": "a soft radiant golden glow of light (no person drawn) standing in the glowing light inside a cave, seen from far behind, no face",
           "nabi": true
         },
         {
@@ -870,7 +858,7 @@
         },
         {
           "kalimat": 12,
-          "prompt": "A tiny figure in a white robe hurrying down a rocky mountain path at night, seen from far behind, moonlight",
+          "prompt": "a soft radiant golden glow of light (no person drawn) hurrying down a rocky mountain path at night, seen from far behind, moonlight",
           "nabi": true
         },
         {
@@ -934,11 +922,7 @@
           "nama": "Al-Qur'an Surah Al-'Alaq 1-5",
           "url": "https://quran.com/96/1-5"
         }
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-04-eps-12-wahyu-pertama-iqra.mp4",
-      "poster": "video/sirah/ulang-eps9-13/04-eps-12-wahyu-pertama-iqra.jpg",
-      "video_durasi": 99.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      ]
     },
     {
       "episode": 13,
@@ -1153,7 +1137,7 @@
         },
         {
           "kalimat": 5,
-          "prompt": "A tiny figure in a white robe walking quietly down a dim alley at dusk, seen from far behind, a man in a dark brown robe beside him",
+          "prompt": "a soft radiant golden glow of light (no person drawn) walking quietly down a dim alley at dusk, seen from far behind, a man in a dark brown robe beside him",
           "nabi": true
         },
         {
@@ -1163,7 +1147,7 @@
         },
         {
           "kalimat": 9,
-          "prompt": "A tiny figure in a white robe sitting with two men in dark robes inside a simple lamp-lit room, seen from behind, no faces",
+          "prompt": "a soft radiant golden glow of light (no person drawn) sitting with two men in dark robes inside a simple lamp-lit room, seen from behind, no faces",
           "nabi": true
         },
         {
@@ -1226,11 +1210,7 @@
           "nama": "Almanhaj: Peran Para Pendahulu Islam",
           "url": "https://almanhaj.or.id/1008-peran-para-pendahulu-islam.html"
         }
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.mp4",
-      "poster": "video/sirah/ulang-eps9-13/05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.jpg",
-      "video_durasi": 100.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      ]
     }
   ]
 }
