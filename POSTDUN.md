@@ -27,7 +27,15 @@ memakai media video yang sama (cukup 1× `upload-media`). Status TikTok dicatat 
 2–3 kalimat pertama `youtube.deskripsi` + hashtag item (maks 2200). Jam tayang TikTok = jam yang sama dengan
 YouTube episode itu.
 
-Fakta anak (YouTube GlitchPlayClips) **tidak** diupload (channel-nya belum tersambung di Postdun).
+| Fakta anak | `data/kids/<tanggal>.json` | YouTube GlitchPlayClips @glitchplayclips `4b030b36-4c11-4514-8ec5-31d10179ea77` (grup "Kisah Nabi" di Postdun) | `youtube_short`, `options: {title: youtube.judul, privacy: "public", made_for_kids: true}` |
+
+**Fakta anak** (sejak 1 Des 2026): `content` = `youtube.deskripsi` (maks 5000), judul = `youtube.judul` (maks 100,
+boleh berisi #Shorts), **wajib `made_for_kids: true`** (konten anak 6–10 tahun). Status di field `postdun`.
+Cek tambahan Editor untuk anak: gambar ramah anak (tanpa hal menakutkan, kekerasan, atau darah), **setiap gambar
+cocok dengan topiknya** (mis. video semut = gambar semut, bukan ayam/burung), fakta di narasi = `sumber`.
+Tidak ada produk affiliate di konten anak. Cek dobel: judul/topik yang sama tidak boleh sudah ada di channel
+(`yt-dlp --flat-playlist --print title "https://www.youtube.com/@glitchplayclips/shorts"`) maupun di Postdun.
+Jam tayang: `jam_posting` item (kalau lewat, jam kosong berikutnya; minimal 45 menit antar video anak).
 
 ## Editor Publikasi (cek sebelum dijadwalkan)
 
