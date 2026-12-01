@@ -984,7 +984,11 @@ def detect_heads(jpg, scene=None):
     return None
 
 
-NABI_HINT = re.compile(r"\b(boy|child|baby|infant|toddler|young man|man in white|white robe|white clothes)\b", re.I)
+# sirah: any scene that shows people goes through the Prophet check (Gemini finds him, or nobody); the writers' `nabi`
+# flags missed scenes and his head stayed visible (eps 9-13, 17-19)
+NABI_HINT = re.compile(r"\b(boy|child|baby|infant|toddler|young man|man in white|white robe|white clothes|man|men|figure|figures|"
+                       r"person|people|merchant|traveler|traveller|rider|riders|crowd|companions?|prophet|muhammad|youth|elder|"
+                       r"someone|silhouette|robed?|worshippers?|he|his|him)\b", re.I)
 
 
 def cf_image(prompt, out_jpg):
