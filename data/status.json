@@ -6,18 +6,18 @@
     "finished_at": "2026-12-01T06:12:09+07:00"
   },
   "tasks": {
-    "antri": 2,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 2
   },
   "kesimpulan_bos": [
-    "[Sirah] Eps 23-25 terbit (04:45, 12:30, 18:30)"
+    "[Anak] 2 konten: gajah (16:00) & kupu-kupu (19:30)"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
-      "t": "2026-12-02T05:08:35+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-02T05:10:25+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -75,14 +75,14 @@
       "t": "2026-12-02T05:09:03+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Tulis naskah gajah & kupu-kupu",
-      "t": "2026-12-02T05:09:03+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Naskah gajah & kupu-kupu siap",
+      "t": "2026-12-02T05:10:25+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] QC Eps 23-25 lolos",
-      "t": "2026-12-02T04:08:27+07:00"
+      "aktivitas": "[Anak] 2 konten lolos cek, terbit",
+      "t": "2026-12-02T05:10:25+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -106,6 +106,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T05:10:25+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-02T05:10:25+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten lolos cek, terbit"
+    },
+    {
+      "t": "2026-12-02T05:10:25+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Naskah gajah & kupu-kupu siap"
+    },
     {
       "t": "2026-12-02T05:09:03+07:00",
       "agen": "yt_naskah",
@@ -390,23 +405,8 @@
       "t": "2026-12-01T06:12:08+07:00",
       "agen": "narator",
       "pesan": "5 naskah reel siap"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral, jam posting"
     }
   ],
-  "updated_at": "2026-12-02T05:09:03+07:00",
-  "kesimpulan_t": "2026-12-02T04:08:27+07:00"
+  "updated_at": "2026-12-02T05:10:25+07:00",
+  "kesimpulan_t": "2026-12-02T05:10:25+07:00"
 }
