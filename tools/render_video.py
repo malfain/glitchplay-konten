@@ -43,6 +43,11 @@ CHANNELS = {
         "stickers": {"hook": "update!", "number": "gokil!", "cta": "follow!"},
         "agent": "studio",
         "safe_prompt": "A cozy gaming setup with a glowing monitor and RGB keyboard on a desk at night, no people",
+        # user (1 Des 2026): Instagram must never show an AI-made face
+        "img_style": ("photorealistic cinematic photograph, natural light, vivid but realistic colors, sharp focus, high detail, "
+                      "family friendly, vertical composition, no text, no letters, no watermark, no logo, "
+                      "no human faces visible: any person only seen from behind, as a dark silhouette, out of focus or "
+                      "hands only"),
         "render": "photo",  # AI photos + word captions when the item has 'adegan'; otherwise the animated GlitchReel
     },
     "kids": {

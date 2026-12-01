@@ -268,7 +268,10 @@ dengan channel YouTube), urut:
   kota Jakarta malam, ruang streamer, dll.).
 - **Dilarang**: logo/nama game/merek, karakter atau cuplikan game asli, wajah atau
   nama orang terkenal (pemain pro, streamer, artis), teks/tulisan di gambar,
-  kekerasan berdarah. Orang boleh, tapi anonim (dari belakang/siluet/jauh).
+  kekerasan berdarah. **Tidak boleh ada wajah buatan AI sama sekali** (aturan user): utamakan
+  gambar tanpa orang (gear, layar, arena kosong, suasana); kalau perlu orang, tulis di prompt
+  "seen from behind" / "dark silhouette" / "hands only", jangan pernah "portrait", "face", "smiling",
+  "close-up of a person". Foto asli dari sumber resmi (Steam, trailer, YouTube resmi) tetap boleh.
 
 ## Judul cover (Copywriter)
 
