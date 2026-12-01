@@ -38,8 +38,10 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
 1. **Visual**: unduh videonya, ambil 6 frame merata (pasang ffmpeg lewat `pip install imageio-ffmpeg`, pakai
    `imageio_ffmpeg.get_ffmpeg_exe()`), plus semua slide gambar; **lihat** setiap gambar (Read). Gagal kalau:
    layar hitam/rusak, teks keluar layar atau saling menimpa, teks menutupi wajah/kepala tokoh, gambar tidak
-   nyambung dengan beritanya, **ada wajah buatan AI** (IG: wajah apa pun yang dibuat AI, termasuk orang
-   anonim; foto asli dari Steam/trailer/YouTube resmi boleh), atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi: kepala tokoh Nabi ﷺ (berjubah putih) **wajib** tertutup cahaya penuh; satu frame
+   nyambung dengan beritanya, **ada wajah orang buatan AI** (IG: wajah manusia realistis apa pun yang dibuat AI,
+   termasuk orang anonim). **Boleh**: maskot kartun channel (anak bertopi pink), dan gambar/klip resmi game
+   (label kecil di kiri bawah "Gambar: <nama game>", "Foto: Steam/YouTube …", "Klip: …"), walau ada wajah
+   karakter/orang di dalamnya. Ragu apakah gambar itu resmi atau AI → lihat label itu, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi: kepala tokoh Nabi ﷺ (berjubah putih) **wajib** tertutup cahaya penuh; satu frame
    saja terlihat wajah/kepalanya = gagal.
 2. **Teks**: caption tidak kosong & ≤ 2200 (YouTube deskripsi ≤ 5000, judul ≤ 100), tanpa salah ketik
    mencolok, 3–5 hashtag, IG berakhir dengan baris `🛒 … (link affiliate).`, tidak menyebut/menandai akun lain
