@@ -54,8 +54,10 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
    nyambung dengan beritanya, **wajah orang buatan AI yang jelek** (IG: wajah AI **boleh** kalau bagus, kata user; gagal hanya
    kalau wajahnya rusak/aneh/cacat, menyerupai orang terkenal asli seperti pemain pro/streamer/artis, atau
    tidak nyambung dengan berita). Maskot kartun channel dan gambar/klip resmi game (label "Gambar: <nama game>",
-   "Foto: …", "Klip: …") selalu boleh, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi: kepala tokoh Nabi ﷺ (berjubah putih) **wajib** tertutup cahaya penuh; satu frame
-   saja terlihat wajah/kepalanya = gagal.
+   "Foto: …", "Klip: …") selalu boleh, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi (aturan **ketat**): Nabi ﷺ **tidak boleh tampil
+   sebagai sosok** (hanya cahaya); gagal kalau ada sosok yang jelas dimaksud sebagai beliau, atau **orang
+   berjubah putih mana pun yang kepalanya terlihat** (satu frame saja = gagal). Saat perbaikan otomatis, tulis
+   ulang prompt: beliau = cahaya lembut, semua orang berjubah gelap/berwarna.
 2. **Teks**: caption tidak kosong & ≤ 2200 (YouTube deskripsi ≤ 5000, judul ≤ 100), tanpa salah ketik
    mencolok, 3–5 hashtag, IG berakhir dengan baris `🛒 Produk yang dibahas ada di link bio.` (tanpa tulisan "(link affiliate)"), tidak menyebut/menandai akun lain
    (mis. @indonesiangamer), tanpa kata terlarang (judi/slot, SARA, politik, hujatan), tanpa klaim yang tidak

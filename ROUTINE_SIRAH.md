@@ -177,7 +177,7 @@ otomatis di Mac). Isi `adegan` **7–9 adegan**, urut:
 ```json
 "adegan": [
   {"kalimat": 0, "prompt": "Wide view of ancient Makkah at dawn, the Kaaba in a valley surrounded by rocky mountains, caravans of camels"},
-  {"kalimat": 5, "nabi": true, "prompt": "A man in simple white robes walking alone toward a mountain cave at sunset, seen from behind"}
+  {"kalimat": 5, "nabi": true, "prompt": "A rocky mountain path toward a cave at sunset, a soft radiant golden glow of light moving up the path, no person drawn"}
 ]
 ```
 
@@ -187,15 +187,14 @@ otomatis di Mac). Isi `adegan` **7–9 adegan**, urut:
   `"3d": "kabah"` → Ka'bah 3D dengan kamera berputar (tanpa foto AI). Pakai
   maksimal 1 per episode; tetap isi `prompt` sebagai cadangan.
 - **Nabi Muhammad ﷺ** (di **usia berapa pun**: bayi, anak kecil, remaja,
-  dewasa): **setiap** adegan yang menampilkan beliau wajib `"nabi": true`, dan
-  prompt menggambarkan sosok berjubah putih **kecil, jauh, dari belakang**.
-  **Hanya beliau yang berjubah putih**; tokoh lain di adegan yang sama tulis
-  berjubah gelap/berwarna (mis. "an elderly man in a dark brown robe"), supaya
-  sistem bisa mengenali beliau. Sistem otomatis mengenali sosok beliau lalu
-  menutup **seluruh kepala beliau saja** dengan cahaya penuh; jangan pernah
-  menulis ciri wajah/kepala beliau di prompt. Kalau
-  ragu apakah sebuah adegan menampilkan beliau, beri `"nabi": true`. Lebih baik
-  lagi: gambarkan suasananya saja tanpa sosok beliau.
+  dewasa): **beliau tidak pernah digambar sebagai sosok/orang** (keputusan user, 1 Des 2026).
+  Kehadiran beliau hanya berupa **cahaya lembut keemasan** (mis. "a soft radiant golden glow of
+  light beside the camels", "a gentle light inside the cave"), tanpa badan, siluet, atau wajah.
+  Setiap adegan yang menyangkut beliau wajib `"nabi": true`. **Tidak ada satu orang pun yang berjubah
+  putih** di adegan mana pun: tokoh lain selalu ditulis berjubah gelap/berwarna (mis. "an elderly
+  man in a dark brown robe", "people in indigo and green robes"). Jangan pernah menulis "man in
+  white", "boy in white", "the Prophet walking", atau ciri wajah/kepala beliau di prompt. Kalau ragu,
+  gambarkan suasananya saja.
 - Nabi-nabi lain, malaikat (Jibril digambarkan hanya sebagai cahaya terang di
   langit), istri Nabi, keluarga, dan sahabat utama: **tidak digambarkan
   wajahnya** (dari belakang, siluet jauh, atau cukup suasana/benda).

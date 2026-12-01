@@ -68,7 +68,7 @@ CHANNELS = {
         "render": "photo",
         "img_style": ("beautiful 2D animated film still, hand-painted storybook illustration, warm golden desert light, "
                       "soft painterly textures, historical 7th century Arabia, peaceful and respectful mood, "
-                      "no text, no letters, no logos"),
+                      "no text, no letters, no logos, nobody wears white clothing (all people in dark or colored robes)"),
         "label": "Ilustrasi dibuat dengan AI",
         "safe_prompt": "Wide view of a quiet desert valley with palm trees under a golden sky",
     },
@@ -1576,10 +1576,10 @@ def render_item_photo(item, idx, date, outdir, tmp):
         elif os.environ.get("GP_OLD_NABI_PROMPT"):
             pass
         elif sc.get("nabi") or (CH["theme"] == "sirah" and NABI_HINT.search(prompt)):
-            # the Prophet ﷺ: the only figure in white robes (so vision can find him), seen from behind / far away
-            prompt += (". The Prophet figure wears plain white robes and is seen from behind or from far away, his face and "
-                       "head hidden by bright radiant white-golden light, no facial features visible. Every other person in "
-                       "the scene wears dark brown, grey or colored robes, never white")
+            # the Prophet ﷺ is never drawn as a person (user, 1 Des 2026): only a soft light; nobody wears white
+            prompt += (". The Prophet is NOT shown as a person: his presence is only a soft radiant white-golden glow of "
+                       "light with no body, no silhouette and no face. Nobody in the picture wears white; every person "
+                       "wears dark brown, grey, indigo, green or colored robes")
         try:
             cf_image(prompt, img)
         except RuntimeError as e:
