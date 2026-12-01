@@ -601,23 +601,30 @@
         },
         {
           "kalimat": 1,
-          "prompt": "A wall calendar page turning to April in dim moody light, close-up"
+          "prompt": "A wall calendar page turning to April in dim moody light, close-up",
+          "game": "Lords of the Fallen"
         },
         {
           "kalimat": 2,
-          "prompt": "An hourglass with sand slowly falling in a dark room, dramatic light"
+          "prompt": "An hourglass with sand slowly falling in a dark room, dramatic light",
+          "game": "Lords of the Fallen",
+          "trailer": true
         },
         {
           "kalimat": 4,
-          "prompt": "A game studio meeting room with a whiteboard schedule, seen from far away"
+          "prompt": "A game studio meeting room with a whiteboard schedule, seen from far away",
+          "game": "Lords of the Fallen"
         },
         {
           "kalimat": 5,
-          "prompt": "A gaming setup with a PC, a console and a handheld on a desk, neon lights"
+          "prompt": "A gaming setup with a PC, a console and a handheld on a desk, neon lights",
+          "game": "Lords of the Fallen",
+          "trailer": true
         },
         {
           "kalimat": 7,
-          "prompt": "A gamer on a couch seen from behind holding a controller, tense dark room"
+          "prompt": "A gamer on a couch seen from behind holding a controller, tense dark room",
+          "game": "Lords of the Fallen"
         }
       ],
       "caption": "Lords of the Fallen II mundur lagi ke April 2027 😩 CI Games menunda rilisnya, ini penundaan kedua tahun ini. Sebelumnya targetnya kuartal pertama 2027, dan tanggal rilis pastinya baru diumumkan bulan Desember. Game soulslike ini rencananya hadir di PC, PS5, Xbox Series, dan Switch 2. Lo udah siap nunggu? Tag temen soulslike lo!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -642,15 +649,13 @@
         }
       ],
       "durasi_detik": 26,
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/glitch-05-lords-of-the-fallen-ii-mundur-lagi-ke-ap.mp4",
-      "poster": "video/2026-11-29/05-lords-of-the-fallen-ii-mundur-lagi-ke-ap.jpg",
-      "video_durasi": 28.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir",
       "postdun": {
         "post": "dd5decb7-5a7e-4f74-a920-b45af2af209c",
         "t": "2026-12-01T18:41:00+07:00",
-        "status": "terjadwal",
-        "jam": "2026-12-02T08:00:00+07:00"
+        "status": "render ulang",
+        "jam": "2026-12-02T08:00:00+07:00",
+        "alasan": "gambar anak/ruang server tidak nyambung, diganti gambar resmi game",
+        "ulang": 1
       }
     }
   ]
