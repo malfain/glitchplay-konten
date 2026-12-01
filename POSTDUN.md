@@ -17,6 +17,13 @@ post yang tidak tercatat di data kita. Ragu = tidak lolos (draft).
 | Reel IG | `data/<tanggal>.json`, item tanpa `"format"` | Instagram @glitchplayclips `fb75f659-4429-4e9d-92bb-56ee5a14aa76` | `instagram_reel`, `options.share_to_feed: true` |
 | Postingan gambar IG | `data/<tanggal>.json`, `"format": "foto"` | sama | `instagram_feed` (carousel: semua `foto_slides` berurutan) |
 | Kisah Nabi | `data/sirah/<tanggal>.json` | YouTube Glitchplay `dc715cfa-7610-4fe8-b664-7e9dfba7f29e` | `youtube_short`, `options: {title, privacy: "public", made_for_kids: false}` |
+| Kisah Nabi (video yang sama) | `data/sirah/<tanggal>.json` | TikTok @glitchplayclips1 `2751e5ab-98cd-432f-8e55-8d2a312a16d2` | `tiktok_video`, `options: {privacy: "PUBLIC_TO_EVERYONE", allow_comments: true, allow_duet: false, allow_stitch: false, commercial_content: false}` |
+
+Kisah Nabi dibuat **dua post terpisah** (YouTube dan TikTok, `create-post` masing-masing karena opsinya beda),
+memakai media video yang sama (cukup 1× `upload-media`). Status TikTok dicatat di field **`postdun_tiktok`**
+(format sama dengan `postdun`); YouTube tetap di `postdun`. TikTok `content` = `youtube.judul` + baris kosong +
+2–3 kalimat pertama `youtube.deskripsi` + hashtag item (maks 2200). Jam tayang TikTok = jam yang sama dengan
+YouTube episode itu.
 
 Fakta anak (YouTube GlitchPlayClips) **tidak** diupload (channel-nya belum tersambung di Postdun).
 
@@ -40,9 +47,10 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
    `sumber` minimal 2 URL.
 4. **Durasi**: reel IG 15–90 detik, kisah Nabi ≤ 3 menit.
 5. **Tidak dobel** (wajib sebelum upload apa pun):
-   - **Kisah Nabi**: nomor episode (`episode`) **tidak boleh** sudah ada di channel YouTube. Cek
-     `list-posts` channel YouTube (`search: "Eps <N>"`, tanpa filter status = draft, terjadwal, terbit, gagal)
-     **dan** field `postdun` di semua `data/sirah/*.json`. Kalau episode itu sudah pernah masuk Postdun
+   - **Kisah Nabi**: nomor episode (`episode`) **tidak boleh** sudah ada di channel tujuan. Cek per channel
+     (YouTube dan TikTok masing-masing) `list-posts` channel itu (`search: "Eps <N>"`, tanpa filter status =
+     draft, terjadwal, terbit, gagal) **dan** field `postdun` (YouTube) / `postdun_tiktok` (TikTok) di semua
+     `data/sirah/*.json`. Kalau episode itu sudah pernah masuk Postdun
      (status apa pun), **jangan upload**: catat `"postdun": {"status": "dobel", "alasan": "Eps <N> sudah ada (<uuid>)"}`.
      Dua item dengan nomor episode sama di data = hanya yang pertama yang diproses.
    - **Urutan**: episode N dijadwalkan **setelah** episode N−1 (jam tayang lebih lambat). Kalau Eps N−1 belum
@@ -57,7 +65,9 @@ status scheduled). Kalau hari itu sudah tidak ada jam kosong (lewat 22:00), jadw
 Catat di item: `"postdun": {"post": "<uuid>", "t": "<ISO>", "status": "terjadwal", "jam": "<ISO scheduled_at>"}`
 atau `{"post": …, "status": "perlu dicek", "alasan": "<maks 80 karakter>"}`.
 
-Item dengan `postdun.status` `terjadwal`, `perlu dicek`, atau `dobel` tidak pernah diproses lagi.
+Item dengan `postdun.status` `terjadwal`, `perlu dicek`, atau `dobel` tidak pernah diproses lagi (kisah Nabi:
+dicek terpisah untuk `postdun` YouTube dan `postdun_tiktok` TikTok; item yang YouTube-nya sudah terjadwal tapi
+`postdun_tiktok`-nya belum ada tetap diproses untuk TikTok).
 Item yang sudah punya `postdun` **tanpa** field `status` (draft lama dari uji coba) ikut dicek; kalau lolos,
 `schedule-post` post itu (jangan buat post baru) lalu isi `status`/`jam`; kalau tidak, isi `status: "perlu dicek"`.
 
@@ -85,5 +95,5 @@ Item yang sudah punya `postdun` **tanpa** field `status` (draft lama dari uji co
    `postdun` tidak pernah diupload lagi.
 6. Kalau sebuah upload/draft gagal, lewati item itu (jangan isi `postdun`), lanjut item lain, dan sebutkan di ringkasan.
 
-Jangan ubah file lain selain field `postdun` di `data/<tanggal>.json` dan `data/sirah/<tanggal>.json`
+Jangan ubah file lain selain field `postdun` / `postdun_tiktok` di `data/<tanggal>.json` dan `data/sirah/<tanggal>.json`
 (dan status agen `editor` lewat `tools/status.py`).
