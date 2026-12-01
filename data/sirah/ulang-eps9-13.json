@@ -103,7 +103,7 @@
         {
           "kalimat": 6,
           "nabi": true,
-          "prompt": "a soft radiant golden glow of light (no person drawn) walking beside loaded camels leaving Makkah at sunrise, seen from far behind, other travelers in dark brown robes"
+          "prompt": "Loaded camels leaving Makkah at sunrise with a warm golden glowing orb of light floating among them, travelers in dark brown robes seen from far behind"
         },
         {
           "kalimat": 9,
@@ -174,10 +174,7 @@
           "url": "https://www.detik.com/sulsel/berita/d-6779217/kisah-pernikahan-nabi-muhammad-dan-khadijah-dengan-mahar-20-unta-betina"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-01-eps-9-berdagang-untuk-khadijah-dan-perni.mp4",
-      "poster": "video/sirah/ulang-eps9-13/01-eps-9-berdagang-untuk-khadijah-dan-perni.jpg",
-      "video_durasi": 100.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "tunda_render": "2026-12-02T07:30:00+07:00"
     },
     {
       "episode": 10,
@@ -298,12 +295,12 @@
         {
           "kalimat": 15,
           "nabi": true,
-          "prompt": "a soft radiant golden glow of light (no person drawn) entering the sacred mosque gate at dawn, seen from far behind, elders in dark brown robes waiting in the distance"
+          "prompt": "The gate of the sacred mosque of Makkah at dawn with a warm golden glowing orb of light at the doorway, elders in dark brown robes waiting in the distance seen from behind"
         },
         {
           "kalimat": 17,
           "nabi": true,
-          "prompt": "a soft radiant golden glow of light (no person drawn) spreading a large cloth on the ground with a black stone in the middle, seen from far behind, tribal leaders in dark robes around"
+          "prompt": "A large cloth spread on the ground with the black stone in the middle, a warm golden glowing orb of light above it, tribal leaders in dark maroon and brown robes around, seen from far behind"
         },
         {
           "kalimat": 18,
@@ -356,10 +353,7 @@
           "url": "https://www.kompas.com/stori/read/2023/05/23/150000779/kisah-nabi-muhammad-mendapat-gelar-al-amin"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-02-eps-10-peletakan-hajar-aswad-saat-ka-bah.mp4",
-      "poster": "video/sirah/ulang-eps9-13/02-eps-10-peletakan-hajar-aswad-saat-ka-bah.jpg",
-      "video_durasi": 102.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "tunda_render": "2026-12-02T07:30:00+07:00"
     },
     {
       "episode": 11,
@@ -559,7 +553,7 @@
       "adegan": [
         {
           "kalimat": 0,
-          "prompt": "a soft radiant golden glow of light (no person drawn) climbing a rocky mountain path at dusk, seen from far behind, storybook painting, warm orange sky",
+          "prompt": "A rocky mountain path at dusk with a warm golden glowing orb of light on the path, warm orange sky, storybook painting",
           "nabi": true
         },
         {
@@ -568,7 +562,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "a soft radiant golden glow of light (no person drawn) walking alone toward a mountain at sunset, seen from far behind, rocky hills",
+          "prompt": "Rocky hills and a mountain at sunset with a warm golden glowing orb of light on the trail toward it",
           "nabi": true
         },
         {
@@ -642,10 +636,7 @@
           "url": "https://www.detik.com/hikmah/khazanah/d-6642839/gua-hira-tempat-rasulullah-menerima-wahyu-pertama-kali"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-03-eps-11-menyendiri-dan-beribadah-di-gua-h.mp4",
-      "poster": "video/sirah/ulang-eps9-13/03-eps-11-menyendiri-dan-beribadah-di-gua-h.jpg",
-      "video_durasi": 95.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "tunda_render": "2026-12-02T07:30:00+07:00"
     },
     {
       "episode": 12,
@@ -861,7 +852,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "a soft radiant golden glow of light (no person drawn) standing in the glowing light inside a cave, seen from far behind, no face",
+          "prompt": "Inside a dark mountain cave at night filled with a warm golden glowing light, mysterious sacred mood",
           "nabi": true
         },
         {
@@ -870,7 +861,7 @@
         },
         {
           "kalimat": 12,
-          "prompt": "a soft radiant golden glow of light (no person drawn) hurrying down a rocky mountain path at night, seen from far behind, moonlight",
+          "prompt": "A rocky mountain path at night under moonlight with a warm golden glowing orb of light moving down the slope",
           "nabi": true
         },
         {
@@ -935,10 +926,7 @@
           "url": "https://quran.com/96/1-5"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-04-eps-12-wahyu-pertama-iqra.mp4",
-      "poster": "video/sirah/ulang-eps9-13/04-eps-12-wahyu-pertama-iqra.jpg",
-      "video_durasi": 100.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "tunda_render": "2026-12-02T07:30:00+07:00"
     },
     {
       "episode": 13,
@@ -1153,7 +1141,7 @@
         },
         {
           "kalimat": 5,
-          "prompt": "a soft radiant golden glow of light (no person drawn) walking quietly down a dim alley at dusk, seen from far behind, a man in a dark brown robe beside him",
+          "prompt": "A dim ancient alley at dusk with a warm golden glowing orb of light beside a man in a dark brown robe seen from far behind",
           "nabi": true
         },
         {
@@ -1163,7 +1151,7 @@
         },
         {
           "kalimat": 9,
-          "prompt": "a soft radiant golden glow of light (no person drawn) sitting with two men in dark robes inside a simple lamp-lit room, seen from behind, no faces",
+          "prompt": "A simple lamp-lit room with two men in dark indigo robes seen from behind and a warm golden glowing orb of light beside them",
           "nabi": true
         },
         {
@@ -1227,10 +1215,7 @@
           "url": "https://almanhaj.or.id/1008-peran-para-pendahulu-islam.html"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.mp4",
-      "poster": "video/sirah/ulang-eps9-13/05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.jpg",
-      "video_durasi": 96.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "tunda_render": "2026-12-02T07:30:00+07:00"
     }
   ]
 }

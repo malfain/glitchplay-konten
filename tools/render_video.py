@@ -68,7 +68,7 @@ CHANNELS = {
         "render": "photo",
         "img_style": ("beautiful 2D animated film still, hand-painted storybook illustration, warm golden desert light, "
                       "soft painterly textures, historical 7th century Arabia, peaceful and respectful mood, "
-                      "no text, no letters, no logos, nobody wears white clothing (all people in dark or colored robes)"),
+                      "no text, no letters, no logos, all people wear dark brown, indigo, green or maroon robes"),
         "label": "Ilustrasi dibuat dengan AI",
         "safe_prompt": "Wide view of a quiet desert valley with palm trees under a golden sky",
     },
@@ -1577,13 +1577,14 @@ def render_item_photo(item, idx, date, outdir, tmp):
             pass
         elif sc.get("nabi") or (CH["theme"] == "sirah" and NABI_HINT.search(prompt)):
             # the Prophet ﷺ is never drawn as a person (user, 1 Des 2026): only a soft light; nobody wears white
-            prompt += (". The Prophet is NOT shown as a person: his presence is only a soft radiant white-golden glow of "
-                       "light with no body, no silhouette and no face. Nobody in the picture wears white; every person "
-                       "wears dark brown, grey, indigo, green or colored robes")
+            # (image models act on words, not on negations: never write "white" or "no person" here)
+            prompt += (". His presence is shown only as a warm golden glowing orb of light. Any people present wear dark "
+                       "brown, indigo, green or maroon robes and are seen from far behind")
         try:
             cf_image(prompt, img)
         except RuntimeError as e:
-            if "kuota gambar" in str(e) and pool_image(prompt, img, pool_used, topic):
+            # sirah never reuses stock pictures: older ones show the Prophet as a figure (rule changed 1 Des 2026)
+            if "kuota gambar" in str(e) and CH["theme"] != "sirah" and pool_image(prompt, img, pool_used, topic):
                 # free picture quota gone: the closest picture this channel made before keeps the video picture-based
                 imgs.append(img)
                 continue
@@ -2009,9 +2010,12 @@ def main():
     data = json.loads(f.read_text(encoding="utf-8"))
     items = data.get("items", [])
     heal_index(a.date, items)
+    now_iso = datetime.now(WIB).isoformat()
     todo = [i for i, it in enumerate(items)
             if (a.only is None or i == a.only - 1)
-            and (a.force or not video_ready(it))]
+            and (a.force or not video_ready(it))
+            # "tunda_render": wait for the free picture quota to reset before re-rendering (e.g. re-renders for TikTok)
+            and not (it.get("tunda_render") and str(it["tunda_render"]) > now_iso)]
     if not todo:
         print("semua video sudah ada")
         if not a.no_status:  # clear a stale "error" left by an earlier failed attempt that has since been fixed

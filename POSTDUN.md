@@ -57,7 +57,9 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
    "Foto: …", "Klip: …") selalu boleh, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi (aturan **ketat**): Nabi ﷺ **tidak boleh tampil
    sebagai sosok** (hanya cahaya); gagal kalau ada sosok yang jelas dimaksud sebagai beliau, atau **orang
    berjubah putih mana pun yang kepalanya terlihat** (satu frame saja = gagal). Saat perbaikan otomatis, tulis
-   ulang prompt: beliau = cahaya lembut, semua orang berjubah gelap/berwarna.
+   ulang prompt: beliau = "a warm golden glowing orb of light", orang lain "in dark brown, indigo, green or maroon
+   robes"; jangan pakai kata "white" dan jangan menulis larangan (AI gambar menggambar apa yang disebut). Kalau
+   video belum ada karena kuota gambar habis, item bisa diberi `tunda_render` (ISO, WIB) supaya Studio menunggu reset.
 2. **Teks**: caption tidak kosong & ≤ 2200 (YouTube deskripsi ≤ 5000, judul ≤ 100), tanpa salah ketik
    mencolok, 3–5 hashtag, IG berakhir dengan baris `🛒 Produk yang dibahas ada di link bio.` (tanpa tulisan "(link affiliate)"), tidak menyebut/menandai akun lain
    (mis. @indonesiangamer), tanpa kata terlarang (judi/slot, SARA, politik, hujatan), tanpa klaim yang tidak

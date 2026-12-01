@@ -177,7 +177,7 @@ otomatis di Mac). Isi `adegan` **7–9 adegan**, urut:
 ```json
 "adegan": [
   {"kalimat": 0, "prompt": "Wide view of ancient Makkah at dawn, the Kaaba in a valley surrounded by rocky mountains, caravans of camels"},
-  {"kalimat": 5, "nabi": true, "prompt": "A rocky mountain path toward a cave at sunset, a soft radiant golden glow of light moving up the path, no person drawn"}
+  {"kalimat": 5, "nabi": true, "prompt": "A rocky mountain path toward a cave at sunset with a warm golden glowing orb of light on the path"}
 ]
 ```
 
@@ -193,8 +193,10 @@ otomatis di Mac). Isi `adegan` **7–9 adegan**, urut:
   Setiap adegan yang menyangkut beliau wajib `"nabi": true`. **Tidak ada satu orang pun yang berjubah
   putih** di adegan mana pun: tokoh lain selalu ditulis berjubah gelap/berwarna (mis. "an elderly
   man in a dark brown robe", "people in indigo and green robes"). Jangan pernah menulis "man in
-  white", "boy in white", "the Prophet walking", atau ciri wajah/kepala beliau di prompt. Kalau ragu,
-  gambarkan suasananya saja.
+  white", "boy in white", "the Prophet walking", atau ciri wajah/kepala beliau di prompt. **Jangan pakai
+  kata "white" sama sekali** dan jangan menulis larangan ("no person", "nobody in white"): AI gambar malah
+  menggambar apa yang disebut. Tulis yang diinginkan saja (mis. "a warm golden glowing orb of light",
+  "people in dark brown and indigo robes"). Kalau ragu, gambarkan suasananya saja.
 - Nabi-nabi lain, malaikat (Jibril digambarkan hanya sebagai cahaya terang di
   langit), istri Nabi, keluarga, dan sahabat utama: **tidak digambarkan
   wajahnya** (dari belakang, siluet jauh, atau cukup suasana/benda).
