@@ -271,6 +271,12 @@
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
         "alasan": "Kepala Nabi terlihat di frame 1; Eps 16 belum masuk"
+      },
+      "postdun_tiktok": {
+        "post": "ad0064c3-ad11-4d21-91ef-8a215731b104",
+        "t": "2026-12-01T07:45:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat; Eps 16 belum masuk"
       }
     },
     {
@@ -542,6 +548,12 @@
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
         "alasan": "Kepala Nabi terlihat di frame 1; menunggu Eps 17"
+      },
+      "postdun_tiktok": {
+        "post": "d43c1398-4134-491c-9a22-416d9970c933",
+        "t": "2026-12-01T07:45:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat; menunggu Eps 17"
       }
     },
     {
@@ -820,6 +832,12 @@
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
         "alasan": "Kepala Nabi terlihat di frame 3; menunggu Eps 18"
+      },
+      "postdun_tiktok": {
+        "post": "bf29c298-ee34-4cce-8616-24d3a6f9a3f1",
+        "t": "2026-12-01T07:45:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat; menunggu Eps 18"
       }
     }
   ]

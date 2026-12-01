@@ -68,11 +68,16 @@
     },
     "editor": {
       "status": "selesai",
-      "aktivitas": "6 lolos & terjadwal, 20 perlu dicek",
-      "t": "2026-12-01T07:43:34+07:00"
+      "aktivitas": "6 lolos & terjadwal, 26 perlu dicek (20 draft + 6 TikTok)",
+      "t": "2026-12-01T07:44:12+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T07:44:12+07:00",
+      "agen": "editor",
+      "pesan": "6 lolos & terjadwal, 26 perlu dicek (20 draft + 6 TikTok)"
+    },
     {
       "t": "2026-12-01T07:43:34+07:00",
       "agen": "editor",
@@ -367,13 +372,8 @@
       "t": "2026-12-01T04:06:09+07:00",
       "agen": "radar",
       "pesan": "[Sirah] Riset Thaif, Isra' Mi'raj, Aqabah"
-    },
-    {
-      "t": "2026-12-01T04:06:09+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift, eps 20-22"
     }
   ],
-  "updated_at": "2026-12-01T07:43:34+07:00",
+  "updated_at": "2026-12-01T07:44:12+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
