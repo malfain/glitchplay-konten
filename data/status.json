@@ -55,9 +55,9 @@
       "t": "2026-12-01T06:12:08+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-02",
-      "t": "2026-12-02T05:36:23+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-02T05:53:32+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -106,6 +106,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T05:53:32+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-02T05:45:12+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 6 fakta seru kupu-kupu: mencicipi "
+    },
+    {
+      "t": "2026-12-02T05:36:24+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru gajah: belalai 40.000"
+    },
     {
       "t": "2026-12-02T05:36:23+07:00",
       "agen": "asisten",
@@ -390,23 +405,8 @@
       "t": "2026-12-01T06:12:09+07:00",
       "agen": "affiliate",
       "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-01T06:12:09+07:00",
-      "agen": "affiliate",
-      "pesan": "Pilih produk katalog"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption siap"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption & hashtag"
     }
   ],
-  "updated_at": "2026-12-02T05:36:23+07:00",
+  "updated_at": "2026-12-02T05:53:32+07:00",
   "kesimpulan_t": "2026-12-02T05:10:25+07:00"
 }

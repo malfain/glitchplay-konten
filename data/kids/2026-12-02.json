@@ -235,7 +235,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/kids-01-6-fakta-seru-gajah-belalai-40-000-otot-g.mp4",
+      "poster": "video/kids/2026-12-02/01-6-fakta-seru-gajah-belalai-40-000-otot-g.jpg",
+      "video_durasi": 94.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -485,7 +489,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/kids-02-6-fakta-seru-kupu-kupu-mencicipi-lewat-k.mp4",
+      "poster": "video/kids/2026-12-02/02-6-fakta-seru-kupu-kupu-mencicipi-lewat-k.jpg",
+      "video_durasi": 101.6,
+      "video_suara": "gemini-3.8-flash-tts/Leda"
     }
   ]
 }
