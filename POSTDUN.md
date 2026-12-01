@@ -123,5 +123,6 @@ Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
    `postdun` tidak pernah diupload lagi.
 6. Kalau sebuah upload/draft gagal, lewati item itu (jangan isi `postdun`), lanjut item lain, dan sebutkan di ringkasan.
 
-Jangan ubah file lain selain field `postdun` / `postdun_tiktok` di `data/<tanggal>.json` dan `data/sirah/<tanggal>.json`
+Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json` dan `data/sirah/<tanggal>.json`
 (dan status agen `editor` lewat `tools/status.py`).
