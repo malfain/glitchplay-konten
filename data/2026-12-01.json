@@ -397,7 +397,11 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/glitch-03-runescape-kena-bobol-jagex-minta-pemain.mp4",
       "poster": "video/2026-12-01/03-runescape-kena-bobol-jagex-minta-pemain.jpg",
       "video_durasi": 30.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1e808864-315a-468e-a11d-4d46208c6d99",
+        "t": "2026-12-01T07:06:36+07:00"
+      }
     },
     {
       "segmen": "esports",
