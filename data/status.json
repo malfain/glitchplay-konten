@@ -6,9 +6,9 @@
     "finished_at": "2026-12-01T06:12:09+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Sirah] Eps 23-25 terbit (04:45, 12:30, 18:30)"
@@ -71,13 +71,13 @@
     },
     "yt_riset": {
       "status": "selesai",
-      "aktivitas": "[Sirah] Riset & cek fakta Eps 23-25 selesai",
-      "t": "2026-12-02T04:08:27+07:00"
+      "aktivitas": "[Anak] 2 tema: gajah & kupu-kupu, fakta lolos",
+      "t": "2026-12-02T05:09:03+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 23-25 selesai",
-      "t": "2026-12-02T04:08:27+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Tulis naskah gajah & kupu-kupu",
+      "t": "2026-12-02T05:09:03+07:00"
     },
     "yt_qc": {
       "status": "selesai",
@@ -106,6 +106,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T05:09:03+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Tulis naskah gajah & kupu-kupu"
+    },
+    {
+      "t": "2026-12-02T05:09:03+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 tema: gajah & kupu-kupu, fakta lolos"
+    },
     {
       "t": "2026-12-02T05:08:35+07:00",
       "agen": "bos",
@@ -395,18 +405,8 @@
       "t": "2026-12-01T06:12:08+07:00",
       "agen": "strategist",
       "pesan": "Ranking skor viral, jam posting"
-    },
-    {
-      "t": "2026-12-01T06:12:08+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 4 dibuang"
-    },
-    {
-      "t": "2026-12-01T06:10:39+07:00",
-      "agen": "detektif",
-      "pesan": "Ganti 5 topik yang bentrok riwayat"
     }
   ],
-  "updated_at": "2026-12-02T05:08:35+07:00",
+  "updated_at": "2026-12-02T05:09:03+07:00",
   "kesimpulan_t": "2026-12-02T04:08:27+07:00"
 }
