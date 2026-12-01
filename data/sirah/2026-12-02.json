@@ -265,7 +265,11 @@
           "nama": "Tafsir Al-Qur'an: Mukjizat Nabi Ketika Hijrah ke Madinah",
           "url": "https://tafsiralquran.id/mukjizat-mukjizat-nabi-muhammad-saw-ketika-hijrah-ke-madinah/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-01-eps-23-hijrah-ke-madinah-dan-persembunyi.mp4",
+      "poster": "video/sirah/2026-12-02/01-eps-23-hijrah-ke-madinah-dan-persembunyi.jpg",
+      "video_durasi": 95.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 24,
@@ -532,7 +536,11 @@
           "nama": "Detik Hikmah: Rumah Pertama Rasulullah di Madinah yang Dipilih Unta",
           "url": "https://www.detik.com/hikmah/kisah/d-6793677/kisah-rumah-pertama-rasulullah-di-madinah-yang-dipilih-oleh-unta"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-02-eps-24-tiba-di-madinah-dan-membangun-mas.mp4",
+      "poster": "video/sirah/2026-12-02/02-eps-24-tiba-di-madinah-dan-membangun-mas.jpg",
+      "video_durasi": 88.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 25,
@@ -799,7 +807,11 @@
           "nama": "Bayan Research Institute: Abdurrahman bin Auf",
           "url": "https://bayanresearchcentre.com/abdurrahman-bin-auf/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-03-eps-25-persaudaraan-kaum-muhajirin-dan-a.mp4",
+      "poster": "video/sirah/2026-12-02/03-eps-25-persaudaraan-kaum-muhajirin-dan-a.jpg",
+      "video_durasi": 93.4,
+      "video_suara": "gemini-3.8-flash-tts/Charon"
     }
   ]
 }
