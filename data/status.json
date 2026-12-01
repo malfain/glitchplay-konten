@@ -57,9 +57,9 @@
       "t": "2026-12-01T06:12:08+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "5/5 video jadi, siap di Hasil",
-      "t": "2026-12-01T16:58:26+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 5 video untuk ulang-eps9-13",
+      "t": "2026-12-01T17:24:50+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -70,9 +70,49 @@
       "status": "selesai",
       "aktivitas": "6 lolos & terjadwal, 26 perlu dicek (20 draft + 6 TikTok)",
       "t": "2026-12-01T07:44:12+07:00"
+    },
+    "yt_riset": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "yt_naskah": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "yt_qc": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "yt_editor": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "tt_kurator": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "tt_copy": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
+    },
+    "tt_editor": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-01T17:24:50+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T17:24:50+07:00",
+      "agen": "asisten",
+      "pesan": "Render 5 video untuk ulang-eps9-13"
+    },
     {
       "t": "2026-12-01T16:58:26+07:00",
       "agen": "asisten",
@@ -367,13 +407,8 @@
       "t": "2026-12-01T04:10:54+07:00",
       "agen": "asisten",
       "pesan": "Render 3 video untuk 2026-12-01"
-    },
-    {
-      "t": "2026-12-01T04:08:35+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Eps 20-22 terbit"
     }
   ],
-  "updated_at": "2026-12-01T16:58:26+07:00",
+  "updated_at": "2026-12-01T17:24:50+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
