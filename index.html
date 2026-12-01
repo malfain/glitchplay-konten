@@ -609,11 +609,12 @@ const AGENTS = {
   narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
   copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
   affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memilih produk dari 🛒 Katalog Affiliate-mu yang paling cocok untuk tiap konten IG; Studio memasangnya di semua konten (slide ke-2 carousel & kartu di akhir reel) dengan link affiliate-mu." },
+  editor:     { nama: "Editor Publikasi", peran: "Cek & Jadwal Posting", emoji: "📮", tugas: "Memeriksa setiap konten jadi (frame video, slide, caption, fakta, episode/berita tidak dobel) lalu menjadwalkannya di Postdun. Yang lolos terposting otomatis; yang tidak lolos jadi draft \"perlu dicek\"." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video YouTube anak di Mac, bersamaan dengan Studio supaya semua video lebih cepat jadi." },
   studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
 };
-const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten"];
+const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten", "editor"];
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -723,7 +724,7 @@ let hq = null, hqLoading = null;
 async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
-  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f" };
+  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -784,7 +785,10 @@ function renderItem(it, n, ctx) {
   const el = document.createElement("article");
   el.className = "item";
   const rumor = it.status_fakta === "rumor";
-  el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform ${it.youtube ? "yt" : "ig"}">${it.youtube ? (it.youtube.channel || "YouTube") : "Instagram"}</span>${it.episode ? `<span class="t2">Episode ${esc(it.episode)}</span>` : ""}<span class="t2">#${n}</span>${it.segmen ? `<span class="t2">${it.segmen === "esports" ? "🏆 Esports" : "🎮 Game"}</span>` : ""}${!it.youtube ? `<span class="t2">${it.format === "foto" ? "🖼️ Postingan gambar" : "🎬 Reel"}</span>` : ""}${it.postdun ? '<span class="t2" style="color:var(--green)">📤 Draft Postdun ✓</span>' : ""}<span class="t2 k">${esc(it.kategori)}</span><span class="t2 ${rumor ? "rumor" : "resmi"}">${rumor ? "Rumor / belum resmi" : "Resmi"}</span>${it.durasi_detik ? `<span class="t2">±${esc(it.durasi_detik)} dtk</span>` : ""}${ctx ? `<button class="del" type="button">🗑️ Hapus</button>` : ""}</div><h4>${esc(it.judul)}</h4><p>${esc(it.ringkasan)}</p></div>`;
+  el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform ${it.youtube ? "yt" : "ig"}">${it.youtube ? (it.youtube.channel || "YouTube") : "Instagram"}</span>${it.episode ? `<span class="t2">Episode ${esc(it.episode)}</span>` : ""}<span class="t2">#${n}</span>${it.segmen ? `<span class="t2">${it.segmen === "esports" ? "🏆 Esports" : "🎮 Game"}</span>` : ""}${!it.youtube ? `<span class="t2">${it.format === "foto" ? "🖼️ Postingan gambar" : "🎬 Reel"}</span>` : ""}${it.postdun ? (it.postdun.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 Terjadwal ${esc((it.postdun.jam || "").slice(11, 16))} ✓</span>`
+      : it.postdun.status === "perlu dicek" ? `<span class="t2 rumor" title="${esc(it.postdun.alasan || "")}">⚠️ Perlu dicek: ${esc((it.postdun.alasan || "").slice(0, 40))}</span>`
+      : it.postdun.status === "dobel" ? '<span class="t2 rumor">♻️ Dobel, tidak diposting</span>'
+      : '<span class="t2">📤 Draft Postdun</span>') : ""}<span class="t2 k">${esc(it.kategori)}</span><span class="t2 ${rumor ? "rumor" : "resmi"}">${rumor ? "Rumor / belum resmi" : "Resmi"}</span>${it.durasi_detik ? `<span class="t2">±${esc(it.durasi_detik)} dtk</span>` : ""}${ctx ? `<button class="del" type="button">🗑️ Hapus</button>` : ""}</div><h4>${esc(it.judul)}</h4><p>${esc(it.ringkasan)}</p></div>`;
   if (it.format === "foto") {
     const v = document.createElement("div");
     if (it.foto) {

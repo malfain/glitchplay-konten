@@ -35,6 +35,9 @@ for (const c of CLUSTERS) c.ids.forEach((id, i) => { DESKS[id] = [c.x + DESK_DX[
 // Shopee Affiliate sits at the east spare cluster of row B
 const AFF = { x: 9.3, id: 'affiliate' };
 DESKS[AFF.id] = [AFF.x + DESK_DX[0], ROW_B + 0.4];
+// Editor Publikasi (Postdun) at the west spare cluster of row B
+const EDT = { x: -9.3, id: 'editor' };
+DESKS[EDT.id] = [EDT.x + DESK_DX[0], ROW_B + 0.4];
 
 // wall lines of the rooms
 const WX = -9; // east wall of the west rooms
@@ -388,7 +391,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   }
   // spare desks (row B) + huddle corner between them
   const flexSeats = [];
-  cluster(-9.3, ROW_B, [null, null], false);
+  const edt = cluster(EDT.x, ROW_B, [colors[EDT.id] || '#7cf2c2', null], true);
+  desks[EDT.id] = deskObj(edt[0], ...DESKS[EDT.id]);
   const aff = cluster(AFF.x, ROW_B, [colors[AFF.id] || '#ee4d2d', null], true);
   desks[AFF.id] = deskObj(aff[0], ...DESKS[AFF.id]);
   put(F.makeBoardStand('#38d6ff'), -2.4, -6.7, 0, [2.0, 0.5]);
