@@ -134,7 +134,7 @@
         "post": "62d4bcee-9087-4f44-8b54-97a77b7bdc97",
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate (caption)"
+        "alasan": "berita basi, draft dihapus dari Postdun (permintaan user 2 Des)"
       }
     },
     {
@@ -239,7 +239,7 @@
           "game": "Alien: Isolation 2"
         }
       ],
-      "caption": "Alien: Isolation 2 resmi nggak bisa dibunuh 😱 Creative Assembly mengonfirmasi xenomorph di sekuelnya tetap tidak bisa dibunuh. Art director Ana Sopikova bilang, tidak ada jalan kabur dan alien tidak bisa dibunuh, paling banter pemain cuma bisa mengusirnya sebentar. Ceritanya berlatar planet koloni LV-921. Menurut tim developer, AI alien tidak curang: ia mengandalkan penglihatan dan pendengaran, dan hujan deras ikut mengganggu indranya. Siapa temen lo yang paling jago sembunyi? Tag di komentar!",
+      "caption": "Alien: Isolation 2 resmi nggak bisa dibunuh 😱 Creative Assembly mengonfirmasi xenomorph di sekuelnya tetap tidak bisa dibunuh. Art director Ana Sopikova bilang, tidak ada jalan kabur dan alien tidak bisa dibunuh, paling banter pemain cuma bisa mengusirnya sebentar. Ceritanya berlatar planet koloni LV-921. Menurut tim developer, AI alien tidak curang: ia mengandalkan penglihatan dan pendengaran, dan hujan deras ikut mengganggu indranya. Siapa temen lo yang paling jago sembunyi? Tag di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#gamingindonesia",
         "#infogame",
@@ -267,11 +267,24 @@
       ],
       "postdun": {
         "post": "e2117bbf-8c9f-438e-b4d7-ef09ba826460",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T15:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-02-alien-isolation-2-konfirmasi-xenomorph-t.mp4",
+      "poster": "video/2026-11-30/02-alien-isolation-2-konfirmasi-xenomorph-t.jpg",
+      "video_durasi": 29.2,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -377,7 +390,7 @@
           "game": "Rayman Legends Retold"
         }
       ],
-      "caption": "Rayman balik lagi, tanggal rilisnya akhirnya pasti 🎮 Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026, dan game-nya meluncur besok di PC, PS5, Xbox Series, dan Switch 2. Ini versi baru dari Rayman Legends 2013 dengan cerita baru dan cinematic bersuara penuh, bisa dimainkan solo atau co-op sampai 4 pemain. Edisi standar 39,99 dolar, deluxe 49,99 dolar, dan kedua edisi berbayar menyertakan Rayman Origins: Enhanced Edition. Kamu bakal main bareng siapa? Tag temen co-op lo di komentar!",
+      "caption": "Rayman balik lagi, tanggal rilisnya akhirnya pasti 🎮 Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026, dan game-nya meluncur besok di PC, PS5, Xbox Series, dan Switch 2. Ini versi baru dari Rayman Legends 2013 dengan cerita baru dan cinematic bersuara penuh, bisa dimainkan solo atau co-op sampai 4 pemain. Edisi standar 39,99 dolar, deluxe 49,99 dolar, dan kedua edisi berbayar menyertakan Rayman Origins: Enhanced Edition. Kamu bakal main bareng siapa? Tag temen co-op lo di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#gamingindonesia",
         "#infogame",
@@ -405,11 +418,24 @@
       ],
       "postdun": {
         "post": "e3e42225-2903-44d4-bfe4-f586aa61cba3",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T22:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-03-rayman-legends-retold-rilis-3-desember-s.mp4",
+      "poster": "video/2026-11-30/03-rayman-legends-retold-rilis-3-desember-s.jpg",
+      "video_durasi": 24.8,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -544,7 +570,7 @@
         "post": "36cfb97d-e619-41dc-9141-38b87cdc4333",
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate (caption); wajah AI di frame akhir"
+        "alasan": "berita basi, draft dihapus dari Postdun (permintaan user 2 Des)"
       }
     },
     {
@@ -678,7 +704,7 @@
         "post": "bbc05780-d6b1-4138-8830-c349d7ab5abc",
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate (caption)"
+        "alasan": "berita basi, draft dihapus dari Postdun (permintaan user 2 Des)"
       }
     },
     {
@@ -704,7 +730,7 @@
           "prompt": "A mysterious antique relic on a wooden table under candlelight, close-up, no text"
         }
       },
-      "caption": "Game gratis Epic berikutnya sudah ketahuan! 🎁 Strange Antiquities dari Bad Viking bisa diklaim gratis di Epic Games Store mulai 3 Desember 2026 pukul 16.00 UTC (23.00 WIB) sampai 10 Desember pukul 16.00 UTC. Game puzzle misteri ini lanjutan dari Strange Horticulture, tapi tokonya diganti toko barang antik penuh benda okultisme. Tugasmu mengenali tiap benda sebelum diserahkan ke pelanggan. Ceritanya dan akhirnya berubah tergantung warga mana yang kamu bantu. Harga normalnya 17,99 dolar. Sebelum itu, Bread & Fred masih bisa diklaim sampai 3 Desember. Kamu bakal klaim, nggak? Tulis di komentar!",
+      "caption": "Game gratis Epic berikutnya sudah ketahuan! 🎁 Strange Antiquities dari Bad Viking bisa diklaim gratis di Epic Games Store mulai 3 Desember 2026 pukul 16.00 UTC (23.00 WIB) sampai 10 Desember pukul 16.00 UTC. Game puzzle misteri ini lanjutan dari Strange Horticulture, tapi tokonya diganti toko barang antik penuh benda okultisme. Tugasmu mengenali tiap benda sebelum diserahkan ke pelanggan. Ceritanya dan akhirnya berubah tergantung warga mana yang kamu bantu. Harga normalnya 17,99 dolar. Sebelum itu, Bread & Fred masih bisa diklaim sampai 3 Desember. Kamu bakal klaim, nggak? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#infogame",
         "#epicgames",
@@ -727,11 +753,26 @@
       ],
       "postdun": {
         "post": "c49858cb-5fd3-488d-bb18-143135b588b3",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T09:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "foto": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
+      "poster": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
+      "foto_slides": [
+        "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
+        "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis-produk.jpg"
+      ]
     },
     {
       "format": "foto",
@@ -756,7 +797,7 @@
           "prompt": "A quiet farmhouse under a strange glowing sky, moody sci-fi, no text"
         }
       },
-      "caption": "Cek daftar PS Plus lo sekarang! 🎮 Sony mengumumkan sejumlah game bakal keluar dari PlayStation Plus Game Catalog pada 15 Desember 2026. Yang paling banyak disebut: Granblue Fantasy: Relink, Somerville, dan Fade to Silence. Dark Rose Valkyrie, Root Letter, dan Jake Hunter: Prism of Eyes juga masuk daftar di sebagian wilayah. Jumlah dan judulnya bisa beda tiap region, jadi cek bagian Last Chance to Play di PS Store kamu. Setelah keluar, akses lewat langganan hilang walau game sudah terpasang. Di tanggal yang berdekatan, Sony juga menutup aplikasi PlayStation Plus untuk PC pada 10 Desember. Game apa yang mau kamu tamatkan dulu? Tulis di komentar!",
+      "caption": "Cek daftar PS Plus lo sekarang! 🎮 Sony mengumumkan sejumlah game bakal keluar dari PlayStation Plus Game Catalog pada 15 Desember 2026. Yang paling banyak disebut: Granblue Fantasy: Relink, Somerville, dan Fade to Silence. Dark Rose Valkyrie, Root Letter, dan Jake Hunter: Prism of Eyes juga masuk daftar di sebagian wilayah. Jumlah dan judulnya bisa beda tiap region, jadi cek bagian Last Chance to Play di PS Store kamu. Setelah keluar, akses lewat langganan hilang walau game sudah terpasang. Di tanggal yang berdekatan, Sony juga menutup aplikasi PlayStation Plus untuk PC pada 10 Desember. Game apa yang mau kamu tamatkan dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#infogame",
         "#psplus",
@@ -779,11 +820,26 @@
       ],
       "postdun": {
         "post": "0a87b3f5-e951-45bf-bd3c-7a1e5f79c458",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T17:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "foto": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
+      "poster": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
+      "foto_slides": [
+        "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
+        "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k-produk.jpg"
+      ]
     },
     {
       "format": "foto",
@@ -808,7 +864,7 @@
           "prompt": "A heavily armored sci-fi soldier silhouette in smoke, cinematic, no text"
         }
       },
-      "caption": "Game strategi 40K yang ditunggu akhirnya dekat! ⚔️ Warhammer 40,000: Dawn of War IV rilis 3 Desember 2026 di PC lewat Steam. Pembeli Commander Edition dapat Advance Access mulai 30 November pukul 8 pagi waktu Pasifik (23.00 WIB), dan preload sudah dibuka sejak 27 November. • Edisi Standard 59,99 dolar, Commander 89,99 dolar, keduanya diskon 10 persen sampai 3 Desember • Commander berisi game utama, Blood Ravens Story Prologue, ekspansi Aftermath, dan soundtrack digital • Dua ekspansi itu baru dijadwalkan spring dan summer 2027. Kamu bakal ambil edisi yang mana? Tulis di komentar!",
+      "caption": "Game strategi 40K yang ditunggu akhirnya dekat! ⚔️ Warhammer 40,000: Dawn of War IV rilis 3 Desember 2026 di PC lewat Steam. Pembeli Commander Edition dapat Advance Access mulai 30 November pukul 8 pagi waktu Pasifik (23.00 WIB), dan preload sudah dibuka sejak 27 November. • Edisi Standard 59,99 dolar, Commander 89,99 dolar, keduanya diskon 10 persen sampai 3 Desember • Commander berisi game utama, Blood Ravens Story Prologue, ekspansi Aftermath, dan soundtrack digital • Dua ekspansi itu baru dijadwalkan spring dan summer 2027. Kamu bakal ambil edisi yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#infogame",
         "#dawnofwar4",
@@ -831,11 +887,26 @@
       ],
       "postdun": {
         "post": "1098da1c-ba6b-4680-848b-df28b1e12f2e",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T13:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "foto": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
+      "poster": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
+      "foto_slides": [
+        "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
+        "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3-produk.jpg"
+      ]
     },
     {
       "format": "foto",
@@ -860,7 +931,7 @@
           "n": 3
         }
       },
-      "caption": "Tiga Resonator balik lagi di Wuthering Waves! ❄️ Fase 2 versi 3.8 mulai 3 Desember 2026 pukul 10.00 waktu server dan berakhir sekitar 21 Desember. Banner-nya berisi rerun Yangyang: Xuanling (Havoc, Sword), Suisui (Glacio, Rectifier), dan Hiyuki (Glacio, Sword), tanpa Resonator baru di fase ini. • Senjata signature: Azure Oath untuk Yangyang: Xuanling, Firstlight's Herald untuk Suisui, Frostburn untuk Hiyuki • Rate-up bintang 4: Danjin, Baizhi, dan Yuanwu • Limited pity dari fase 1 terbawa ke banner berikutnya. Fase 1 sendiri masih berjalan sampai 3 Desember dengan Lily sebagai Resonator baru. Kamu bakal tarik siapa? Tulis di komentar!",
+      "caption": "Tiga Resonator balik lagi di Wuthering Waves! ❄️ Fase 2 versi 3.8 mulai 3 Desember 2026 pukul 10.00 waktu server dan berakhir sekitar 21 Desember. Banner-nya berisi rerun Yangyang: Xuanling (Havoc, Sword), Suisui (Glacio, Rectifier), dan Hiyuki (Glacio, Sword), tanpa Resonator baru di fase ini. • Senjata signature: Azure Oath untuk Yangyang: Xuanling, Firstlight's Herald untuk Suisui, Frostburn untuk Hiyuki • Rate-up bintang 4: Danjin, Baizhi, dan Yuanwu • Limited pity dari fase 1 terbawa ke banner berikutnya. Fase 1 sendiri masih berjalan sampai 3 Desember dengan Lily sebagai Resonator baru. Kamu bakal tarik siapa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#infogame",
         "#wutheringwaves",
@@ -887,11 +958,26 @@
       ],
       "postdun": {
         "post": "09f7277b-581c-4a98-9de8-25fa48142e31",
-        "t": "2026-12-01T07:44:00+07:00",
-        "status": "render ulang",
-        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
-        "ulang": 1
-      }
+        "t": "2026-12-02T04:18:00+07:00",
+        "status": "terjadwal",
+        "alasan": "diperbaiki 2 Des: produk affiliate + gambar resmi game",
+        "ulang": 1,
+        "jam": "2026-12-02T11:00:00+07:00"
+      },
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "foto": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
+      "poster": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
+      "foto_slides": [
+        "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
+        "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem-produk.jpg"
+      ]
     },
     {
       "format": "foto",
@@ -943,7 +1029,7 @@
         "post": "b407e894-d7a3-40d6-8c92-c34258f35513",
         "t": "2026-12-01T07:44:00+07:00",
         "status": "perlu dicek",
-        "alasan": "Tanpa 🛒/kartu produk; gambar tak nyambung"
+        "alasan": "berita basi, draft dihapus dari Postdun (permintaan user 2 Des)"
       }
     }
   ]
