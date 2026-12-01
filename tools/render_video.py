@@ -1583,6 +1583,25 @@ def render_item_photo(item, idx, date, outdir, tmp):
         try:
             cf_image(prompt, img)
         except RuntimeError as e:
+            if "kuota gambar" in str(e) and CH["theme"] == "glitch":
+                # game news: no stock pictures (user, 2 Des 2026: a couch of kids in a game-delay reel); the next
+                # official screenshot of the game in the news, else one of this reel's own pictures again
+                news_game = next((s["game"].strip() for s in scenes_in if (s.get("game") or "").strip()), None)
+                if news_game:
+                    try:
+                        game_image(news_game, game_count.get(news_game, 0), img)
+                        game_count[news_game] = game_count.get(news_game, 0) + 1
+                        if news_game not in games_used:
+                            games_used.append(news_game)
+                        imgs.append(img)
+                        continue
+                    except Exception as e2:
+                        print(f"[gambar] {news_game}: {e2}", file=sys.stderr)
+                own = [x for x in imgs if not isinstance(x, str) and x.suffix == ".jpg"]
+                if own:
+                    shutil.copy(own[n % len(own)], img)
+                    imgs.append(img)
+                    continue
             # sirah never reuses stock pictures: older ones show the Prophet as a figure (rule changed 1 Des 2026)
             if "kuota gambar" in str(e) and CH["theme"] != "sirah" and pool_image(prompt, img, pool_used, topic):
                 # free picture quota gone: the closest picture this channel made before keeps the video picture-based

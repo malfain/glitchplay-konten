@@ -122,7 +122,8 @@ Konten yang gagal cek **diperbaiki sendiri**, bukan menunggu user:
   cek ulang, lalu `schedule-post`. Status → `terjadwal`.
 - **Masalah gambar/video** (wajah AI, gambar tidak nyambung, teks menimpa, kepala Nabi ﷺ terlihat, layar rusak):
   tulis ulang `prompt` adegan yang bermasalah (IG: wajah AI boleh asal bagus, ganti kalau wajah rusak/mirip orang
-  terkenal/tidak nyambung dengan berita; kisah Nabi: Nabi ﷺ hanya "a warm golden glowing orb of light", semua tokoh
+  terkenal/tidak nyambung dengan berita; untuk berita game tertentu isi `"game"` (judul resmi Steam) di adegan yang
+  gambarnya tidak nyambung supaya dipakai screenshot/trailer resmi; kisah Nabi: Nabi ﷺ hanya "a warm golden glowing orb of light", semua tokoh
   berjubah coklat tua/indigo/hijau/marun, jangan pernah menulis kata "white" atau kalimat larangan di prompt), lalu **hapus field
   hasil render** supaya Studio merender ulang: reel `video`, `poster`, `video_durasi`, `video_suara`; gambar
   `foto`, `foto_slides`, `poster`. Status → `render ulang` (alasan tetap ditulis). Jadwal berikutnya memeriksa

@@ -263,6 +263,10 @@ dengan channel YouTube), urut:
   punya klip gameplay di Mac atau ada video gameplay berlisensi Creative Commons,
   klip itu dipakai otomatis dengan kredit; kalau tidak ada, otomatis memakai `prompt`.
   Hindari `"trailer": true` untuk game horor/berdarah (pakai screenshot saja).
+- **Utamakan gambar resmi game** (user, 2 Des 2026): untuk berita game tertentu, isi `"game"` di **sebagian besar
+  adegan** (minimal adegan pertama), bukan hanya satu. Kalau kuota gambar AI habis, Studio otomatis memakai
+  screenshot resmi game itu (atau gambar reel itu sendiri), **tidak pernah** gambar stok lama (mis. anak-anak di
+  sofa, ruang server) yang tidak nyambung dengan berita.
 - `prompt` tetap **wajib diisi** di setiap adegan sebagai cadangan: bahasa **Inggris**, 1 kalimat, foto nyata yang **menggambarkan suasana
   berita** (gamer, PC/HP/konsol generik, arena esports, piala, kerumunan fans,
   kota Jakarta malam, ruang streamer, dll.).
