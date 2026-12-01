@@ -651,12 +651,24 @@
       "durasi_detik": 26,
       "postdun": {
         "post": "dd5decb7-5a7e-4f74-a920-b45af2af209c",
-        "t": "2026-12-01T18:41:00+07:00",
-        "status": "render ulang",
+        "t": "2026-12-01T19:18:00+07:00",
+        "status": "terjadwal",
         "jam": "2026-12-02T08:00:00+07:00",
-        "alasan": "gambar anak/ruang server tidak nyambung, diganti gambar resmi game",
+        "alasan": "video diganti: semua adegan pakai gambar/klip resmi Lords of the Fallen",
         "ulang": 1
-      }
+      },
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Rekomendasi Glitchplay di slide/akhir video",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/glitch-05-lords-of-the-fallen-ii-mundur-lagi-ke-ap.mp4",
+      "poster": "video/2026-11-29/05-lords-of-the-fallen-ii-mundur-lagi-ke-ap.jpg",
+      "video_durasi": 26.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     }
   ]
 }
