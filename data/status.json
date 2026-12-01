@@ -57,9 +57,9 @@
       "t": "2026-12-01T06:12:08+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-01T06:06:13+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 5 video untuk ulang-eps9-13",
+      "t": "2026-12-01T16:00:35+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -73,6 +73,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-01T16:00:35+07:00",
+      "agen": "asisten",
+      "pesan": "Render 5 video untuk ulang-eps9-13"
+    },
     {
       "t": "2026-12-01T07:44:12+07:00",
       "agen": "editor",
@@ -367,13 +372,8 @@
       "t": "2026-12-01T04:08:35+07:00",
       "agen": "radar",
       "pesan": "[Sirah] Eps 20-22 beres"
-    },
-    {
-      "t": "2026-12-01T04:06:09+07:00",
-      "agen": "radar",
-      "pesan": "[Sirah] Riset Thaif, Isra' Mi'raj, Aqabah"
     }
   ],
-  "updated_at": "2026-12-01T07:44:12+07:00",
+  "updated_at": "2026-12-01T16:00:35+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
