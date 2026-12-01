@@ -133,7 +133,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/glitch-01-free-fire-x-ben-10-resmi-hadir-bisa-jadi.mp4",
       "poster": "video/2026-12-01/01-free-fire-x-ben-10-resmi-hadir-bisa-jadi.jpg",
       "video_durasi": 26.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d6ffe15f-cd64-4cf6-9907-6d76140d2415",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Wajah orang AI realistis di frame 1"
+      }
     },
     {
       "segmen": "game",
@@ -265,7 +271,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/glitch-02-valve-batalkan-next-fest-februari-2027-e.mp4",
       "poster": "video/2026-12-01/02-valve-batalkan-next-fest-februari-2027-e.jpg",
       "video_durasi": 31.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "519f449c-b240-4519-8f18-1091a96ee312",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -400,7 +412,9 @@
       "video_suara": "gemini-3.8-flash-tts/Fenrir",
       "postdun": {
         "post": "1e808864-315a-468e-a11d-4d46208c6d99",
-        "t": "2026-12-01T07:06:36+07:00"
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T09:00:00+07:00"
       }
     },
     {
@@ -535,7 +549,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/glitch-04-pubg-dan-pubg-mobile-gandeng-ive-lewat-l.mp4",
       "poster": "video/2026-12-01/04-pubg-dan-pubg-mobile-gandeng-ive-lewat-l.jpg",
       "video_durasi": 25.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "6be9dffc-a075-4e87-ab7a-2daa2c56ba8c",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Orang AI di panggung tak nyambung berita"
+      }
     },
     {
       "segmen": "game",
@@ -676,7 +696,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/glitch-05-hela-of-mice-magic-rilis-1-desember-deng.mp4",
       "poster": "video/2026-12-01/05-hela-of-mice-magic-rilis-1-desember-deng.jpg",
       "video_durasi": 27.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "64cf4a30-8d92-424a-a840-e9261819efbb",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Wajah orang AI realistis di frame akhir"
+      }
     },
     {
       "format": "foto",
@@ -731,7 +757,13 @@
       "foto_slides": [
         "video/2026-12-01/06-dragon-quest-monsters-the-withered-world.jpg",
         "video/2026-12-01/06-dragon-quest-monsters-the-withered-world-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7161fe81-7015-4e02-bbc1-a3b183bc98da",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -786,7 +818,13 @@
       "foto_slides": [
         "video/2026-12-01/07-pekerja-star-wars-eclipse-dilaporkan-ken.jpg",
         "video/2026-12-01/07-pekerja-star-wars-eclipse-dilaporkan-ken-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "3669bd42-6b02-4d82-b82c-2c8c5f90158b",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Rumor: caption belum tulis \"rumor/belum resmi\""
+      }
     },
     {
       "format": "foto",
@@ -845,7 +883,13 @@
       "foto_slides": [
         "video/2026-12-01/08-monster-hunter-wilds-hadir-di-konsol-ter.jpg",
         "video/2026-12-01/08-monster-hunter-wilds-hadir-di-konsol-ter-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "b069ba5f-a468-4033-876c-b214b41bfd5f",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -900,7 +944,13 @@
       "foto_slides": [
         "video/2026-12-01/09-xenoblade-chronicles-3-edisi-4k-rilis-3.jpg",
         "video/2026-12-01/09-xenoblade-chronicles-3-edisi-4k-rilis-3-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "41d82248-a6b9-4c95-8df1-13155549ed90",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -959,7 +1009,13 @@
       "foto_slides": [
         "video/2026-12-01/10-thief-the-dark-project-remastered-rilis.jpg",
         "video/2026-12-01/10-thief-the-dark-project-remastered-rilis-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "b1181aab-7e55-48d2-b158-7a097917d956",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-01T20:30:00+07:00"
+      }
     }
   ]
 }

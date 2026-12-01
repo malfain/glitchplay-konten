@@ -266,7 +266,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-01-eps-20-dakwah-ke-kota-thaif.mp4",
       "poster": "video/sirah/2026-12-01/01-eps-20-dakwah-ke-kota-thaif.jpg",
       "video_durasi": 102.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "12dcc205-2923-4924-9c5e-d27302337a1d",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Menunggu Eps 19 (belum terjadwal)"
+      }
     },
     {
       "episode": 21,
@@ -537,7 +543,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-02-eps-21-peristiwa-isra-mi-raj.mp4",
       "poster": "video/sirah/2026-12-01/02-eps-21-peristiwa-isra-mi-raj.jpg",
       "video_durasi": 100.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "d3e86a32-2545-4c98-8788-01c17c2446ee",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Menunggu Eps 20 (belum terjadwal)"
+      }
     },
     {
       "episode": 22,
@@ -802,7 +814,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/sirah-03-eps-22-baiat-aqabah-bersama-penduduk-yat.mp4",
       "poster": "video/sirah/2026-12-01/03-eps-22-baiat-aqabah-bersama-penduduk-yat.jpg",
       "video_durasi": 95.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "97f60aea-39c9-4552-8421-c3cc5787b40d",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Menunggu Eps 21 (belum terjadwal)"
+      }
     }
   ]
 }

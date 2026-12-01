@@ -265,7 +265,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-01-eps-17-masuk-islamnya-hamzah-dan-umar-bi.mp4",
       "poster": "video/sirah/2026-11-30/01-eps-17-masuk-islamnya-hamzah-dan-umar-bi.jpg",
       "video_durasi": 87.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "bb3017ab-cb42-43fe-9f6d-6de9117b403b",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat di frame 1; Eps 16 belum masuk"
+      }
     },
     {
       "episode": 18,
@@ -530,7 +536,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-02-eps-18-pemboikotan-di-lembah-syi-b-abi-t.mp4",
       "poster": "video/sirah/2026-11-30/02-eps-18-pemboikotan-di-lembah-syi-b-abi-t.jpg",
       "video_durasi": 94.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ab431244-e7b4-400e-9a8b-daad55f16afe",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat di frame 1; menunggu Eps 17"
+      }
     },
     {
       "episode": 19,
@@ -802,7 +814,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/sirah-03-eps-19-tahun-kesedihan-wafatnya-khadijah.mp4",
       "poster": "video/sirah/2026-11-30/03-eps-19-tahun-kesedihan-wafatnya-khadijah.jpg",
       "video_durasi": 98.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "95457613-4596-4af2-be09-919fa518afe0",
+        "t": "2026-12-01T07:44:00+07:00",
+        "status": "perlu dicek",
+        "alasan": "Kepala Nabi terlihat di frame 3; menunggu Eps 18"
+      }
     }
   ]
 }
