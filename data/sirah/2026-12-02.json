@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "episode": 23,
+      "judul_episode": "Hijrah ke Madinah dan persembunyian di Gua Tsur",
+      "judul": "Eps 23: Hijrah ke Madinah dan persembunyian di Gua Tsur",
+      "hook": {
+        "judul": "Janji Allah di Gua Tsur: Para Pencari Berdiri di Luar",
+        "tiga_detik": "Para pencari berdiri tepat di luar gua.",
+        "layar": "PARA PENCARI TEPAT DI LUAR GUA",
+        "visual": "Mulut gua gelap di lereng gunung berbatu, bayangan langkah para pencari tampak dari dalam, cahaya keemasan lembut di dalam gua"
+      },
+      "judul_alternatif": [
+        "Dua Orang di Dalam Gua, Pencari di Luar | Hijrah",
+        "Allah Bersama Kita: Kisah Gua Tsur",
+        "Kudanya Terperosok ke Pasir: Kisah Suraqah",
+        "Malam-Malam Persembunyian di Gua Tsur"
+      ],
+      "hook_alternatif": [
+        "Para pencari berhenti tepat di dekat gua.",
+        "Tiga malam beliau bersembunyi di dalam gua.",
+        "Kuda itu terperosok ke pasir, dan Suraqah gemetar.",
+        "Hijrah dimulai dengan satu perjalanan rahasia."
+      ],
+      "hook_layar": "PARA PENCARI TEPAT DI LUAR GUA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: pencari di luar gua",
+          "visual": "Mulut gua dari dalam, cahaya keemasan lembut",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PENCARI"
+          ],
+          "sfx": "langkah pelan",
+          "musik": "musik menegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks hijrah, kaum muslimin ke Madinah, berangkat ke Gua Tsur",
+          "visual": "Jalan setapak berbatu malam hari menuju gunung",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HIJRAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Tiga malam di gua, Abdullah dan Asma'",
+          "visual": "Gua dengan cahaya keemasan, dua siluet berjubah gelap dari jauh",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "3 MALAM"
+          ],
+          "sfx": "angin lirih",
+          "musik": "musik hangat",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Para pencari tiba, At-Taubah 40",
+          "visual": "Kaki para pencari terlihat dari celah gua",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AT-TAUBAH 40",
+            "BERSAMA KITA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:25-2:10",
+          "narasi": "Suraqah dan hikmah, teaser Madinah",
+          "visual": "Kuda terperosok pasir lalu oase Madinah fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SURAQAH",
+            "HIKMAH"
+          ],
+          "sfx": "derap kuda",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PENCARI",
+        "HIJRAH",
+        "3 MALAM",
+        "AT-TAUBAH 40",
+        "BERSAMA KITA",
+        "SURAQAH",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Momen tegang pencari di luar gua dan janji Allah di At-Taubah 40 memancing rasa ingin tahu sekaligus menenangkan; kisah Suraqah memberi klimaks yang jelas.",
+      "catatan_verifikasi": "Kisah laba-laba dan merpati di mulut gua tidak dipakai karena riwayatnya dinilai tidak sahih oleh sebagian ulama hadis (Al-Albani, Ibnu Utsaimin); naskah hanya memakai tiga malam di gua, peran Abdullah dan Asma', penunjuk jalan Abdullah bin Uraiqith, At-Taubah 40, dan kisah Suraqah. Detail rute dan hari keberangkatan berbeda antar sumber sehingga tidak disebut. Letak gua di selatan Makkah disebut umum.",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Pelajaran apa dari kisah Gua Tsur yang paling menenangkan hatimu?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Para pencari berdiri tepat di luar gua.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh tiga.",
+        "Di episode sebelumnya, penduduk Yatsrib berjanji membela beliau di Baiat Aqabah.",
+        "Kaum Quraisy pun gelisah, karena kaum muslimin mulai hijrah ke Madinah.",
+        "Hijrah, artinya pindah demi mempertahankan agama.",
+        "Rasulullah menunggu izin Allah, dan Abu Bakar radhiyallahu 'anhu setia menemani beliau.",
+        "Ketika izin itu datang, mereka berangkat diam-diam menuju Gua Tsur, di selatan Makkah.",
+        "Di dalam gua itu, mereka bersembunyi selama tiga malam.",
+        "Abdullah, putra Abu Bakar, membawa kabar dari Makkah setiap malam.",
+        "Asma' radhiyallahu 'anha, putri Abu Bakar, mengantarkan bekal makanan.",
+        "Tapi pada satu waktu, para pencari tiba tepat di dekat gua.",
+        "Allah mengabadikan saat itu dalam surah At-Taubah ayat empat puluh.",
+        "Rasulullah menenangkan sahabatnya: jangan bersedih, sesungguhnya Allah bersama kita.",
+        "Allah menurunkan ketenangan, dan para pencari pun pergi.",
+        "Seorang penunjuk jalan bernama Abdullah bin Uraiqith lalu menemani mereka.",
+        "Mereka menempuh rute memutar, supaya tidak mudah terkejar.",
+        "Tapi Suraqah bin Malik mengejar mereka dengan kudanya.",
+        "Kaki kuda itu terperosok ke dalam pasir, dan Suraqah pun meminta keselamatan.",
+        "Ia sadar, perjalanan ini dijaga oleh pertolongan Allah.",
+        "Hikmahnya: bila Allah bersama kita, tak ada yang perlu ditakuti.",
+        "Tapi di ujung perjalanan itu, sebuah kota sedang menanti beliau.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiba di Madinah dan membangun Masjid Nabawi."
+      ],
+      "subtitle": [
+        "Para pencari berdiri tepat di luar gua.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 23.",
+        "Di episode sebelumnya, penduduk Yatsrib berjanji membela beliau di Baiat Aqabah.",
+        "Kaum Quraisy pun gelisah, karena kaum muslimin mulai hijrah ke Madinah.",
+        "Hijrah, artinya pindah demi mempertahankan agama.",
+        "Rasulullah menunggu izin Allah, dan Abu Bakar radhiyallahu 'anhu setia menemani beliau.",
+        "Ketika izin itu datang, mereka berangkat diam-diam menuju Gua Tsur, di selatan Makkah.",
+        "Di dalam gua itu, mereka bersembunyi selama 3 malam.",
+        "Abdullah, putra Abu Bakar, membawa kabar dari Makkah setiap malam.",
+        "Asma' radhiyallahu 'anha, putri Abu Bakar, mengantarkan bekal makanan.",
+        "Tapi pada satu waktu, para pencari tiba tepat di dekat gua.",
+        "Allah mengabadikan saat itu dalam surah At-Taubah ayat 40.",
+        "Rasulullah menenangkan sahabatnya: jangan bersedih, sesungguhnya Allah bersama kita.",
+        "Allah menurunkan ketenangan, dan para pencari pun pergi.",
+        "Seorang penunjuk jalan bernama Abdullah bin Uraiqith lalu menemani mereka.",
+        "Mereka menempuh rute memutar, supaya tidak mudah terkejar.",
+        "Tapi Suraqah bin Malik mengejar mereka dengan kudanya.",
+        "Kaki kuda itu terperosok ke dalam pasir, dan Suraqah pun meminta keselamatan.",
+        "Ia sadar, perjalanan ini dijaga oleh pertolongan Allah.",
+        "Hikmahnya: bila Allah bersama kita, tak ada yang perlu ditakuti.",
+        "Tapi di ujung perjalanan itu, sebuah kota sedang menanti beliau.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiba di Madinah dan membangun Masjid Nabawi."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PENCARI TEPAT DI LUAR GUA",
+          "visual": "gua"
+        },
+        {
+          "t": "0:20",
+          "teks": "Tiga malam di Gua Tsur",
+          "visual": "gua"
+        },
+        {
+          "t": "0:50",
+          "teks": "At-Taubah 40: Allah bersama kita",
+          "visual": "ayat"
+        },
+        {
+          "t": "1:20",
+          "teks": "Suraqah mengejar, kudanya terperosok",
+          "visual": "pasir"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: Allah bersama kita",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Inside a dark cave looking toward the rocky opening, the feet and shadows of searchers visible outside in moonlight, a soft golden glow deep inside the cave"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Ancient Makkah at night, small groups in dark brown and indigo robes quietly leaving the city by lantern light, tense mood, storybook painting"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "prompt": "A warm golden glowing orb of light moving quietly beside a man in a dark green robe along a rocky mountain path at night, seen from far behind"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Jabal Thawr rising over a rocky desert valley under a starry sky, a narrow cave entrance on the slope, painterly"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A young man in a dark brown robe walking alone across a moonlit desert toward a mountain, carrying news, seen from behind"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A young woman in an indigo robe carrying a cloth bundle of food up a rocky slope at dusk, seen from behind"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "A gentle golden glow inside the cave, calm and quiet, two dark silhouettes sitting still while shadows of searchers pass outside"
+        },
+        {
+          "kalimat": 16,
+          "prompt": "A rider in a dark red robe on a galloping horse across desert, the horse front legs sinking into soft sand, dust rising, dramatic sunset"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Peaceful oasis city of Madinah at dawn, palm groves and mud-brick houses, golden light, hopeful atmosphere"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Janji Allah di Gua Tsur: Para Pencari Berdiri di Luar | Kisah Nabi ﷺ Eps 23 #Shorts",
+        "deskripsi": "Nabi Muhammad ﷺ dan Abu Bakar radhiyallahu 'anhu bersembunyi tiga malam di Gua Tsur saat hijrah ke Madinah. Allah menenangkan mereka sebagaimana disebut dalam At-Taubah ayat 40. Pelajaran: bila Allah bersama kita, tak ada yang perlu ditakuti.\n\nEpisode sebelumnya: Baiat Aqabah bersama penduduk Yatsrib. Episode berikutnya: Tiba di Madinah dan membangun Masjid Nabawi.\n\nSumber: Kisah Muslim; Markaz Inayah; Tafsir Al-Qur'an; Rahmah Travel; Tafsir Al-Qur'an.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "gua tsur",
+          "hijrah",
+          "suraqah bin malik",
+          "abu bakar"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Allah bersama kita: kisah persembunyian di Gua Tsur saat hijrah. Kisah Nabi ﷺ episode 23.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Kisah Muslim: Sahihkah Kisah Laba-Laba, Merpati, dan Malaikat di Gua Tsur",
+          "url": "https://kisahmuslim.com/7398-sahihkah-kisah-laba-laba-merpati-dan-malaikat-yang-melindungi-rasulullah-di-gua-tsur-dalam-perjalanan-hijrah.html"
+        },
+        {
+          "nama": "Markaz Inayah: Peristiwa Gua Tsur dan Dialog Suraqah bin Malik",
+          "url": "https://markazinayah.com/kisah-hijrah-nabi-%EF%B7%BA-peristiwa-gua-tsur-dan-dialog-suraqah-bin-malik-dengan-rasulullah-%EF%B7%BA/"
+        },
+        {
+          "nama": "Tafsir Al-Qur'an: Tafsir At-Taubah 40, Kisah Hijrah Abu Bakar",
+          "url": "https://tafsiralquran.id/tafsir-surah-at-taubah-ayat-40-kisah-hijrah-abu-bakar/"
+        },
+        {
+          "nama": "Rahmah Travel: Gua Tsur, Lama Sembunyi, dan Hikmah Hijrah",
+          "url": "https://rahmahtravel.id/blog/gua-tsur-hikmah-hijrah"
+        },
+        {
+          "nama": "Tafsir Al-Qur'an: Mukjizat Nabi Ketika Hijrah ke Madinah",
+          "url": "https://tafsiralquran.id/mukjizat-mukjizat-nabi-muhammad-saw-ketika-hijrah-ke-madinah/"
+        }
+      ]
+    },
+    {
+      "episode": 24,
+      "judul_episode": "Tiba di Madinah dan membangun Masjid Nabawi",
+      "judul": "Eps 24: Tiba di Madinah dan membangun Masjid Nabawi",
+      "hook": {
+        "judul": "Unta yang Dilepas Bebas dan Memilih Tempat Masjid Nabawi",
+        "tiga_detik": "Beliau melepas tali unta, dan unta berjalan sendiri.",
+        "layar": "UNTA YANG MENENTUKAN MASJID",
+        "visual": "Unta berjalan perlahan di lorong kota oase, cahaya keemasan lembut di sampingnya, penduduk berjubah warna-warni menyambut dari kejauhan"
+      },
+      "judul_alternatif": [
+        "Kota yang Menyambut: Tiba di Madinah",
+        "Siapa yang Memilih Lokasi Masjid Nabawi?",
+        "Masjid Pertama Rasulullah di Quba",
+        "Tanah Dua Anak Yatim untuk Masjid Nabawi"
+      ],
+      "hook_alternatif": [
+        "Seluruh kota keluar menyambut seorang tamu.",
+        "Beliau melepaskan tali unta, dan tak ada yang menuntunnya.",
+        "Masjid pertama dibangun sebelum rumah beliau.",
+        "Tanah itu milik dua anak yatim."
+      ],
+      "hook_layar": "UNTA YANG MENENTUKAN MASJID",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: unta dilepas bebas",
+          "visual": "Unta berjalan di lorong oase, cahaya keemasan",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "UNTA"
+          ],
+          "sfx": "langkah unta",
+          "musik": "musik tenang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Quba, masjid pertama, empat hari",
+          "visual": "Pohon kurma dan masjid sederhana dari batu",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "QUBA",
+            "4 HARI"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Penduduk menyambut, unta dilepas",
+          "visual": "Kerumunan di jalan Madinah",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AL-QASHWA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:45",
+          "narasi": "Rumah Abu Ayyub dan tanah dua anak yatim",
+          "visual": "Rumah bata lumpur, lahan lapang berpohon kurma",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "ABU AYYUB",
+            "SAHL DAN SUHAIL"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:45-2:15",
+          "narasi": "Hikmah dan teaser persaudaraan",
+          "visual": "Masjid sederhana saat senja",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "UNTA",
+        "QUBA",
+        "4 HARI",
+        "AL-QASHWA",
+        "ABU AYYUB",
+        "SAHL DAN SUHAIL",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Unta yang dilepas tanpa dituntun memancing pertanyaan 'di mana ia berhenti?', lalu terjawab di rumah Abu Ayyub dan tanah dua anak yatim.",
+      "catatan_verifikasi": "Lama singgah di Quba disebut empat hari menurut sumber yang dipakai (sebagian riwayat berbeda). Siapa yang membayar tanah dua anak yatim dibahas berbeda antar sumber (As'ad bin Zurarah / Abu Ayyub), sehingga naskah tidak menyebutnya. Rincian ukuran masjid tidak disebut. Beliau ikut bekerja membangun masjid ada dalam riwayat hadits Anas dan sirah.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurut kamu, kenapa masjid menjadi hal pertama yang dibangun di Madinah?",
+      "durasi_detik": 90,
+      "naskah_vo": [
+        "Beliau melepas tali unta, dan unta berjalan sendiri.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh empat.",
+        "Di episode sebelumnya, beliau bersembunyi di Gua Tsur saat hijrah.",
+        "Setelah perjalanan panjang, Rasulullah tiba di Quba, di pinggiran Madinah.",
+        "Di sana beliau singgah selama empat hari.",
+        "Beliau membangun masjid pertama dalam Islam, yaitu Masjid Quba.",
+        "Lalu beliau menaiki untanya yang bernama Al-Qashwa menuju kota Madinah.",
+        "Penduduk Madinah menyambut dengan gembira, dan setiap kabilah ingin beliau singgah.",
+        "Tapi Rasulullah memilih tidak menentukan sendiri tempatnya.",
+        "Beliau membiarkan unta itu berjalan, karena ia diarahkan oleh Allah.",
+        "Tapi di manakah unta itu akan berhenti?",
+        "Unta itu berhenti di dekat rumah Abu Ayyub al-Anshari radhiyallahu 'anhu.",
+        "Abu Ayyub pun mempersilakan beliau tinggal di rumahnya.",
+        "Lalu beliau membangun masjid di tanah dua anak yatim, Sahl dan Suhail.",
+        "Masjid itu sederhana, namun menjadi pusat ibadah dan musyawarah kaum muslimin.",
+        "Di sanalah kaum muslimin belajar, berdoa, dan berkumpul setiap hari.",
+        "Dari sana pula, kehidupan baru di Madinah mulai ditata.",
+        "Rasulullah ikut bekerja bersama para sahabat membangunnya.",
+        "Hikmahnya: kebaikan dimulai dari tempat ibadah yang dibangun bersama.",
+        "Sebuah kota yang baru, dan sebuah umat yang mulai bersatu.",
+        "Tapi kaum Muhajirin datang tanpa harta, dan sebuah ikatan baru akan dibentuk.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Persaudaraan kaum Muhajirin dan Anshar."
+      ],
+      "subtitle": [
+        "Beliau melepas tali unta, dan unta berjalan sendiri.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 24.",
+        "Di episode sebelumnya, beliau bersembunyi di Gua Tsur saat hijrah.",
+        "Setelah perjalanan panjang, Rasulullah tiba di Quba, di pinggiran Madinah.",
+        "Di sana beliau singgah selama 4 hari.",
+        "Beliau membangun masjid pertama dalam Islam, yaitu Masjid Quba.",
+        "Lalu beliau menaiki untanya yang bernama Al-Qashwa menuju kota Madinah.",
+        "Penduduk Madinah menyambut dengan gembira, dan setiap kabilah ingin beliau singgah.",
+        "Tapi Rasulullah memilih tidak menentukan sendiri tempatnya.",
+        "Beliau membiarkan unta itu berjalan, karena ia diarahkan oleh Allah.",
+        "Tapi di manakah unta itu akan berhenti?",
+        "Unta itu berhenti di dekat rumah Abu Ayyub al-Anshari radhiyallahu 'anhu.",
+        "Abu Ayyub pun mempersilakan beliau tinggal di rumahnya.",
+        "Lalu beliau membangun masjid di tanah dua anak yatim, Sahl dan Suhail.",
+        "Masjid itu sederhana, namun menjadi pusat ibadah dan musyawarah kaum muslimin.",
+        "Di sanalah kaum muslimin belajar, berdoa, dan berkumpul setiap hari.",
+        "Dari sana pula, kehidupan baru di Madinah mulai ditata.",
+        "Rasulullah ikut bekerja bersama para sahabat membangunnya.",
+        "Hikmahnya: kebaikan dimulai dari tempat ibadah yang dibangun bersama.",
+        "Sebuah kota yang baru, dan sebuah umat yang mulai bersatu.",
+        "Tapi kaum Muhajirin datang tanpa harta, dan sebuah ikatan baru akan dibentuk.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Persaudaraan kaum Muhajirin dan Anshar."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "UNTA YANG MENENTUKAN MASJID",
+          "visual": "unta"
+        },
+        {
+          "t": "0:20",
+          "teks": "Quba: masjid pertama",
+          "visual": "Quba"
+        },
+        {
+          "t": "0:50",
+          "teks": "Unta berhenti di rumah Abu Ayyub",
+          "visual": "rumah"
+        },
+        {
+          "t": "1:20",
+          "teks": "Tanah dua anak yatim",
+          "visual": "masjid"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: dibangun bersama",
+          "visual": "masjid"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "prompt": "A camel walking slowly with a loose rope through a palm oasis lane, a soft golden glow of light beside it, villagers in indigo and green robes watching from afar"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Quba village on the outskirts of ancient Madinah, palm groves, mud-brick houses, morning light, storybook painting"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "prompt": "Simple mosque of stacked stone and palm trunks under construction in a palm grove, a gentle golden glow of light among the workers in dark brown robes"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "prompt": "A camel carrying a soft radiant golden glow of light on its saddle entering the date-palm city of Madinah, crowds in colorful robes along the road, seen from far"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Crowds of people in indigo, green and brown robes lining a street of ancient Madinah, joyful welcome, rooftops and palms"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A kneeling camel beside a modest mud-brick house with a courtyard and a palm tree, golden afternoon light"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "An open plot of land with date palms and a few trees, two small boys in colorful robes standing at the edge, seen from behind"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "Men in dark brown and green robes carrying stone and palm trunks to build a simple mosque, teamwork, warm light"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "Simple mosque of palm trunks and mud bricks at sunset beside palm trees, peaceful and warm"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Unta yang Dilepas Bebas dan Memilih Tempat Masjid Nabawi | Kisah Nabi ﷺ Eps 24 #Shorts",
+        "deskripsi": "Setelah hijrah, Nabi Muhammad ﷺ singgah di Quba dan membangun Masjid Quba, lalu membiarkan untanya menentukan tempat tinggal dan masjid di Madinah. Pelajaran: kebaikan tumbuh dari tempat ibadah yang dibangun bersama.\n\nEpisode sebelumnya: Hijrah ke Madinah dan persembunyian di Gua Tsur. Episode berikutnya: Persaudaraan kaum Muhajirin dan Anshar.\n\nSumber: Rumaysho; Wikipedia Indonesia; Republika; Maktabah Al-Bakri; Detik Hikmah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "masjid nabawi",
+          "masjid quba",
+          "madinah",
+          "abu ayyub"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Unta yang dilepas bebas, dan lahirnya Masjid Nabawi. Kisah Nabi ﷺ episode 24.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rumaysho: Faedah Sirah Nabi, Mulai dari Membangun Masjid Quba",
+          "url": "https://rumaysho.com/23107-faedah-sirah-nabi-mulai-dari-membangun-masjid-quba.html"
+        },
+        {
+          "nama": "Wikipedia Indonesia: Masjid Nabawi",
+          "url": "https://id.wikipedia.org/wiki/Masjid_Nabawi"
+        },
+        {
+          "nama": "Republika: Unta yang Menentukan Lokasi Dibangunnya Masjid Nabawi",
+          "url": "https://islamdigest.republika.co.id/berita/s7lxae430/unta-yang-menentukan-lokasi-dibangunnya-masjid-nabawi"
+        },
+        {
+          "nama": "Maktabah Al-Bakri: Kisah Unta Nabi SAW bernama al-Qaswa'",
+          "url": "https://maktabahalbakri.com/18-kisah-unta-nabi-saw-bernama-al-qaswa/"
+        },
+        {
+          "nama": "Detik Hikmah: Rumah Pertama Rasulullah di Madinah yang Dipilih Unta",
+          "url": "https://www.detik.com/hikmah/kisah/d-6793677/kisah-rumah-pertama-rasulullah-di-madinah-yang-dipilih-oleh-unta"
+        }
+      ]
+    },
+    {
+      "episode": 25,
+      "judul_episode": "Persaudaraan kaum Muhajirin dan Anshar",
+      "judul": "Eps 25: Persaudaraan kaum Muhajirin dan Anshar",
+      "hook": {
+        "judul": "Separuh Harta untuk Orang yang Baru Dikenal",
+        "tiga_detik": "Ia menawarkan separuh hartanya kepada orang asing.",
+        "layar": "SEPARUH HARTA UNTUK SAUDARA",
+        "visual": "Dua pria berjubah gelap berbicara akrab di halaman kebun kurma, dilihat dari belakang, cahaya keemasan lembut di atas mereka"
+      },
+      "judul_alternatif": [
+        "Tawaran Separuh Harta dan Jawaban yang Mengejutkan",
+        "Persaudaraan Terindah: Muhajirin dan Anshar",
+        "Tunjukkan Saja Pasarnya | Kisah Abdurrahman bin Auf",
+        "Mereka Meninggalkan Harta, Madinah Membuka Pintu"
+      ],
+      "hook_alternatif": [
+        "Ia menawarkan separuh hartanya, dan dijawab dengan doa.",
+        "Satu pertanyaan Abdurrahman: di mana pasar?",
+        "Mereka datang tanpa harta, Madinah membuka rumah.",
+        "Dua orang asing menjadi saudara."
+      ],
+      "hook_layar": "SEPARUH HARTA UNTUK SAUDARA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: separuh harta",
+          "visual": "Dua pria berjubah gelap di kebun kurma",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SEPARUH HARTA"
+          ],
+          "sfx": "-",
+          "musik": "musik hangat",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Muhajirin dan Anshar dijelaskan",
+          "visual": "Rombongan tiba di kota oase, penduduk menyambut",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "MUHAJIRIN",
+            "ANSHAR"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Persaudaraan Abdurrahman dan Sa'ad, tawaran",
+          "visual": "Halaman rumah bata lumpur, dua siluet berbicara",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SA'AD"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:45",
+          "narasi": "Jawaban Abdurrahman dan pasar",
+          "visual": "Pasar Madinah ramai",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DI MANA PASAR?"
+          ],
+          "sfx": "keramaian pasar",
+          "musik": "musik hangat",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:45-2:15",
+          "narasi": "Hikmah dan teaser Badar",
+          "visual": "Padang pasir fajar, kafilah jauh",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SEPARUH HARTA",
+        "MUHAJIRIN",
+        "ANSHAR",
+        "SA'AD",
+        "DI MANA PASAR?",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Tawaran separuh harta lalu jawaban tak terduga 'di mana pasar?' memancing rasa ingin tahu dan memberi pelajaran kemandirian.",
+      "catatan_verifikasi": "Riwayat utama dari hadits Anas bin Malik dalam Shahih al-Bukhari (penomoran berbeda antar edisi). Daftar pasangan persaudaraan lain dan riwayat tambahan berbeda kualitasnya, sehingga hanya pasangan Abdurrahman dan Sa'ad yang dipakai. Pendapat bahwa persaudaraan dilakukan di rumah Anas bin Malik tidak disebut.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Pelajaran apa dari jawaban Abdurrahman bin Auf yang paling menyentuhmu?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Ia menawarkan separuh hartanya kepada orang asing.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh lima.",
+        "Di episode sebelumnya, beliau membangun Masjid Nabawi di Madinah.",
+        "Kaum Muhajirin datang dari Makkah dengan meninggalkan rumah dan harta mereka.",
+        "Muhajirin, artinya orang yang berhijrah.",
+        "Penduduk Madinah yang menolong mereka disebut Anshar, artinya para penolong.",
+        "Rasulullah lalu mempersaudarakan kaum Muhajirin dengan kaum Anshar.",
+        "Salah satunya Abdurrahman bin Auf radhiyallahu 'anhu.",
+        "Beliau dipersaudarakan dengan Sa'ad bin Rabi' radhiyallahu 'anhu.",
+        "Sa'ad adalah orang Anshar yang berharta.",
+        "Ia berkata, aku akan membagi dua hartaku untukmu.",
+        "Bahkan ia menawarkan salah satu dari dua istrinya, untuk dinikahi setelah masa iddah.",
+        "Lalu apa jawaban Abdurrahman?",
+        "Ia menolak dengan sopan, dan mendoakan keberkahan bagi keluarga dan harta Sa'ad.",
+        "Ia hanya bertanya, di mana pasar?",
+        "Abdurrahman pun berdagang di pasar, dan pulang membawa keuntungan.",
+        "Tak lama kemudian, ia menikahi seorang wanita Anshar, dengan mahar emas seberat biji kurma.",
+        "Rasulullah mengetahui kabar pernikahan itu dan menanyakan maharnya.",
+        "Abdurrahman tidak meminta belas kasihan, ia memilih berusaha dengan tangannya sendiri.",
+        "Sa'ad tulus memberi, dan Abdurrahman tulus menjaga kehormatan diri.",
+        "Inilah persaudaraan karena iman: saling memberi, namun tetap bekerja dengan tangan sendiri.",
+        "Hikmahnya: kebaikan terbesar adalah saling menolong tanpa merendahkan.",
+        "Tapi Quraisy belum berhenti, dan sebuah pertempuran besar akan segera terjadi.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Badar."
+      ],
+      "subtitle": [
+        "Ia menawarkan separuh hartanya kepada orang asing.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 25.",
+        "Di episode sebelumnya, beliau membangun Masjid Nabawi di Madinah.",
+        "Kaum Muhajirin datang dari Makkah dengan meninggalkan rumah dan harta mereka.",
+        "Muhajirin, artinya orang yang berhijrah.",
+        "Penduduk Madinah yang menolong mereka disebut Anshar, artinya para penolong.",
+        "Rasulullah lalu mempersaudarakan kaum Muhajirin dengan kaum Anshar.",
+        "Salah satunya Abdurrahman bin Auf radhiyallahu 'anhu.",
+        "Beliau dipersaudarakan dengan Sa'ad bin Rabi' radhiyallahu 'anhu.",
+        "Sa'ad adalah orang Anshar yang berharta.",
+        "Ia berkata, aku akan membagi dua hartaku untukmu.",
+        "Bahkan ia menawarkan salah satu dari dua istrinya, untuk dinikahi setelah masa iddah.",
+        "Lalu apa jawaban Abdurrahman?",
+        "Ia menolak dengan sopan, dan mendoakan keberkahan bagi keluarga dan harta Sa'ad.",
+        "Ia hanya bertanya, di mana pasar?",
+        "Abdurrahman pun berdagang di pasar, dan pulang membawa keuntungan.",
+        "Tak lama kemudian, ia menikahi seorang wanita Anshar, dengan mahar emas seberat biji kurma.",
+        "Rasulullah mengetahui kabar pernikahan itu dan menanyakan maharnya.",
+        "Abdurrahman tidak meminta belas kasihan, ia memilih berusaha dengan tangannya sendiri.",
+        "Sa'ad tulus memberi, dan Abdurrahman tulus menjaga kehormatan diri.",
+        "Inilah persaudaraan karena iman: saling memberi, namun tetap bekerja dengan tangan sendiri.",
+        "Hikmahnya: kebaikan terbesar adalah saling menolong tanpa merendahkan.",
+        "Tapi Quraisy belum berhenti, dan sebuah pertempuran besar akan segera terjadi.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Badar."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SEPARUH HARTA UNTUK SAUDARA",
+          "visual": "kebun"
+        },
+        {
+          "t": "0:20",
+          "teks": "Muhajirin dan Anshar",
+          "visual": "Madinah"
+        },
+        {
+          "t": "0:50",
+          "teks": "Abdurrahman dan Sa'ad bin Rabi'",
+          "visual": "kebun"
+        },
+        {
+          "t": "1:20",
+          "teks": "Jawaban: di mana pasar?",
+          "visual": "pasar"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: saling menolong",
+          "visual": "masjid"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Two men in dark brown and indigo robes talking warmly in a palm garden courtyard, seen from behind, golden afternoon light, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A group of travelers in dark robes arriving with few belongings on camels at the edge of a palm oasis city, tired but hopeful, seen from far"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Residents of Madinah in green and indigo robes welcoming newcomers with dates and water at mud-brick house doors, warm light"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light in the courtyard of a simple mosque of palm trunks, gathered men in dark robes clasping hands in brotherhood, seen from behind"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "A man in a dark green robe pointing across his date orchard and storehouse of goods, sharing half of it, seen from behind, warm light"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A man in a brown robe with a hand on his chest in gratitude, a humble smile, seen from far, palm trees behind"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A busy ancient Madinah market, stalls with dates, cloth and pots, traders in colorful robes, morning light"
+        },
+        {
+          "kalimat": 16,
+          "prompt": "A small tray holding a date seed and a tiny golden nugget, soft light, still life painting, no text"
+        },
+        {
+          "kalimat": 22,
+          "prompt": "Wide desert dawn with a distant caravan on the horizon and rocky hills, tension in the air, golden sky"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Separuh Harta untuk Orang yang Baru Dikenal | Kisah Nabi ﷺ Eps 25 #Shorts",
+        "deskripsi": "Nabi Muhammad ﷺ mempersaudarakan kaum Muhajirin dan Anshar di Madinah. Kisah Abdurrahman bin Auf dan Sa'ad bin Rabi' menunjukkan indahnya saling menolong tanpa merendahkan. Sumber utama: Shahih al-Bukhari.\n\nEpisode sebelumnya: Tiba di Madinah dan membangun Masjid Nabawi. Episode berikutnya: Perang Badar.\n\nSumber: Rumaysho; Sunnah.com / Amrayn; Hadits Tazkia; UFUK; Bayan Research Institute.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "muhajirin anshar",
+          "abdurrahman bin auf",
+          "sa'ad bin rabi",
+          "persaudaraan"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Separuh harta untuk saudara seiman: kisah Abdurrahman bin Auf dan Sa'ad bin Rabi'. Kisah Nabi ﷺ episode 25.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rumaysho: Faedah Sirah Nabi, Bersaudaranya Muhajirin dan Anshar",
+          "url": "https://rumaysho.com/23471-faedah-sirah-nabi-bersaudaranya-muhajirin-dan-anshar.html"
+        },
+        {
+          "nama": "Sunnah.com / Amrayn: Brotherhood between the Ansar and the Muhajirun (Bukhari)",
+          "url": "https://amrayn.com/bukhari/63/ch-3"
+        },
+        {
+          "nama": "Hadits Tazkia: Bab persaudaraan Muhajirin dan Anshar",
+          "url": "https://hadits.tazkia.ac.id/hadits/bab/1:1998"
+        },
+        {
+          "nama": "UFUK: Persaudaraan Muhajirin-Anshar",
+          "url": "https://ufukmedia.co/sirah-nabawi-persaudaraan-muhajirin-anshar/"
+        },
+        {
+          "nama": "Bayan Research Institute: Abdurrahman bin Auf",
+          "url": "https://bayanresearchcentre.com/abdurrahman-bin-auf/"
+        }
+      ]
+    }
+  ]
+}
