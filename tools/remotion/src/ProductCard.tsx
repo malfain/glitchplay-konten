@@ -5,7 +5,7 @@ import { F } from "./theme";
 import { LogoBadge } from "./BrandLogo";
 
 // Shopee Affiliate card in the Glitchplay look: the product from the user's catalog on a white plate (cyan frame, pink
-// offset), its name, and a "link in bio" call to action with an honest affiliate note. Used as the 2nd slide of the
+// offset), its name, and a "link in bio" call to action (user: no "Link affiliate" text on the picture). Used as the 2nd slide of the
 // feed carousel (still, 1080x1350) and as a short end card of each reel (1080x1920, animated in).
 const { fontFamily: CHAKRA } = loadChakra("normal", { weights: ["600", "700"], subsets: ["latin"] });
 const CYAN = "#2ad4f0";
@@ -55,7 +55,6 @@ export const ProductCard: React.FC<ProductProps & { animate?: boolean }> = ({ fo
       <div style={{ position: "absolute", left: 56, right: 56, bottom: tall ? 150 : 44, display: "flex", justifyContent: "space-between", alignItems: "center",
         font: `600 ${tall ? 24 : 21}px ${F.sans}`, color: "rgba(255,255,255,.7)" }}>
         <span style={{ font: `700 ${tall ? 26 : 22}px ${CHAKRA}`, color: "#fff" }}>@glitchplayclips</span>
-        <span>Link affiliate · Shopee</span>
       </div>
     </AbsoluteFill>
   );
