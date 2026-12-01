@@ -609,12 +609,25 @@ const AGENTS = {
   narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
   copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
   affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memilih produk dari 🛒 Katalog Affiliate-mu yang paling cocok untuk tiap konten IG; Studio memasangnya di semua konten (slide ke-2 carousel & kartu di akhir reel) dengan link affiliate-mu." },
-  editor:     { nama: "Editor Publikasi", peran: "Cek & Jadwal Posting", emoji: "📮", tugas: "Memeriksa setiap konten jadi (frame video, slide, caption, fakta, episode/berita tidak dobel) lalu menjadwalkannya di Postdun. Yang lolos terposting otomatis; yang tidak lolos jadi draft \"perlu dicek\"." },
+  editor:     { nama: "Editor IG", peran: "Cek & Jadwal Instagram", emoji: "📮", tugas: "Memeriksa setiap konten IG yang jadi (frame video, slide, caption, fakta, tidak dobel) lalu menjadwalkannya di Postdun; yang gagal diperbaiki otomatis." },
+  yt_riset:   { nama: "Riset YT", peran: "Riset & Cek Fakta YouTube", emoji: "🔭", tugas: "Memilih tema fakta anak dan episode kisah Nabi berikutnya, lalu memverifikasi setiap fakta dari sumber yang sahih." },
+  yt_naskah:  { nama: "Penulis Naskah YT", peran: "Naskah YouTube", emoji: "📝", tugas: "Menulis hook 3 lapis, naskah narator, storyboard, judul & deskripsi YouTube untuk fakta anak dan kisah Nabi ﷺ." },
+  yt_qc:      { nama: "QC YT", peran: "Editor YouTube", emoji: "🧐", tugas: "Mengecek aturan YouTube (Made for Kids, adab kisah Nabi ﷺ, panjang naskah), memvalidasi data, lalu menerbitkan ke menu Hasil." },
+  yt_editor:  { nama: "Editor YT", peran: "Cek & Jadwal YouTube", emoji: "📺", tugas: "Memeriksa video YouTube yang jadi (kepala Nabi ﷺ tertutup cahaya, gambar cocok topik, tidak dobel di channel) lalu menjadwalkannya di Postdun." },
+  tt_kurator: { nama: "Kurator TikTok", peran: "Urutan Episode", emoji: "🎯", tugas: "Memilih video kisah Nabi berikutnya untuk TikTok @glitch_play0, menjaga urutan episode (mulai Eps 1) dan 6 tayangan per hari sampai menyusul YouTube." },
+  tt_copy:    { nama: "Copywriter TikTok", peran: "Caption TikTok", emoji: "🎵", tugas: "Menulis caption TikTok: judul episode, ringkasan singkat, dan hashtag #kisahnabi #fyp." },
+  tt_editor:  { nama: "Editor TikTok", peran: "Cek & Jadwal TikTok", emoji: "📲", tugas: "Memeriksa video TikTok (kepala Nabi ﷺ tertutup cahaya, tidak dobel) lalu menjadwalkannya di Postdun." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
-  asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video YouTube anak di Mac, bersamaan dengan Studio supaya semua video lebih cepat jadi." },
+  asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
 };
-const ORDER = ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten", "editor"];
+// 3 divisi (permintaan user, 1 Des 2026); Bos Glitch memimpin semuanya
+const DIVISI = [
+  { id: "ig", nama: "📸 Divisi Instagram", sub: "@glitchplayclips", ids: ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "editor"] },
+  { id: "yt", nama: "▶️ Divisi YouTube", sub: "Kisah Nabi ﷺ + fakta anak", ids: ["yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor"] },
+  { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
+];
+const ORDER = DIVISI.flatMap((d) => d.ids);
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -688,10 +701,9 @@ async function renderBeranda() {
   $("#bosList").innerHTML = bos.length ? bos.map((x) => `<li>${esc(x)}</li>`).join("") : '<li class="muted">Belum ada kesimpulan.</li>';
   $("#bosTime").textContent = s.kesimpulan_t ? "Ditulis " + fmtTime(s.kesimpulan_t) + " WIB · " + ago(s.kesimpulan_t) : "";
   const ids = ["bos", ...ORDER];
-  $("#team").innerHTML = ids.map((id) => {
-    const a = AGENTS[id], st = agentState(id).status;
-    return `<div class="mate" data-agent="${id}"><div class="ava">${a.emoji}<i class="dot ${dotClass(st)}"></i></div>${esc(a.nama)}</div>`;
-  }).join("");
+  const mate = (id) => { const a = AGENTS[id], st = agentState(id).status;
+    return `<div class="mate" data-agent="${id}"><div class="ava">${a.emoji}<i class="dot ${dotClass(st)}"></i></div>${esc(a.nama)}</div>`; };
+  $("#team").innerHTML = mate("bos") + DIVISI.map((d) => `<div class="div-head" style="grid-column:1/-1;margin:10px 0 2px;font:600 13px/18px var(--font);color:var(--muted)">${esc(d.nama)}</div>` + d.ids.map(mate).join("")).join("");
   $("#teamSiaga").textContent = ids.length + " agen";
   const d = state.days[0];
   if (!d) { $("#latest").innerHTML = '<div class="muted small">Belum ada hasil.</div>'; return; }
@@ -712,11 +724,15 @@ function renderKantor() {
   const bos = agentState("bos");
   $("#ceoBar").innerHTML = `<b>👑 Bos Glitch (CEO):</b><span>${esc(bos.aktivitas)}</span>`;
   $("#ceoBar").dataset.agent = "bos";
-  $("#rooms").innerHTML = ORDER.map((id) => {
+  const row = (id) => {
     const a = AGENTS[id], st = agentState(id);
     return `<div class="arow" data-agent="${id}"><div class="ava">${a.emoji}<i class="dot ${dotClass(st.status)}"></i></div>
       <div style="min-width:0;flex:1"><div class="nm">${esc(a.nama)} <small>· ${esc(a.peran)}</small></div><div class="ac">${esc(st.aktivitas)}</div></div>
       <span class="st ${dotClass(st.status)}">${stLabel(st.status)}</span></div>`;
+  };
+  $("#rooms").innerHTML = DIVISI.map((d) => {
+    const kerja = d.ids.filter((id) => agentState(id).status === "kerja").length;
+    return `<div style="margin:14px 0 4px;display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:15px">${esc(d.nama)}</b><span class="small muted">${esc(d.sub)} · ${kerja ? kerja + " kerja" : d.ids.length + " agen"}</span></div>` + d.ids.map(row).join("");
   }).join("");
 }
 
@@ -724,7 +740,8 @@ let hq = null, hqLoading = null;
 async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
-  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2" };
+  const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
+    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -751,8 +768,10 @@ function tick() {
   $("#nextAt").textContent = n.toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Jakarta" }) + ", 06:00 WIB";
 }
 async function renderJadwal() {
-  const steps = [["bos", "Buka shift, bagi tugas"], ...ORDER.map((id) => [id, AGENTS[id].tugas]), ["bos", "Tulis Kesimpulan Bos, tutup shift"]];
-  $("#pipeline").innerHTML = steps.map(([id, d], i) => `<li><span class="step">${AGENTS[id].emoji}</span><div class="n">${i + 1}. ${esc(AGENTS[id].nama)} <span class="muted small">· ${esc(AGENTS[id].peran)}</span></div><div class="d">${esc(i === 0 || i === steps.length - 1 ? d : AGENTS[id].tugas)}</div></li>`).join("");
+  const li = (id, d, n) => `<li><span class="step">${AGENTS[id].emoji}</span><div class="n">${n}. ${esc(AGENTS[id].nama)} <span class="muted small">· ${esc(AGENTS[id].peran)}</span></div><div class="d">${esc(d)}</div></li>`;
+  $("#pipeline").innerHTML = li("bos", "Membuka shift tiap divisi, membagi tugas, menulis Kesimpulan Bos.", 1) + DIVISI.map((dv) =>
+    `<li style="list-style:none;margin:14px 0 4px;font-weight:700">${esc(dv.nama)} <span class="muted small" style="font-weight:400">· ${esc(dv.sub)}</span></li>` +
+    dv.ids.map((id, i) => li(id, AGENTS[id].tugas, i + 1)).join("")).join("");
   const days = state.days.slice(0, 14);
   const counts = await Promise.all(days.map(async (d) => ((await getDay(d)) || { items: [] }).items.length));
   const max = Math.max(10, ...counts);

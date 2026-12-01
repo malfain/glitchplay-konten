@@ -23,21 +23,20 @@ const SUN_POS = new THREE.Vector3(-14, 24, 12);
 const ROW_A = -10.2;
 const ROW_B = -6.4;
 const DESK_DX = [-0.8, 0.8];
+const DESK_DX3 = [-1.6, 0, 1.6]; // three-desk cluster
+// 3 divisions (user, 1 Des 2026): row A = Instagram, row B west = YouTube, row B east = TikTok
 const CLUSTERS = [
-  { x: -9.3, ids: ['radar', 'detektif'] },
-  { x: -3.1, ids: ['strategist', 'narator'] },
-  { x: 3.1, ids: ['copywriter', 'qc'] },
-  { x: 9.3, ids: ['studio', 'asisten'] },
+  { x: -9.3, z: ROW_A, ids: ['radar', 'detektif'] },
+  { x: -3.1, z: ROW_A, ids: ['strategist', 'narator'] },
+  { x: 3.1, z: ROW_A, ids: ['copywriter', 'affiliate'] },
+  { x: 9.3, z: ROW_A, ids: ['qc', 'studio', 'editor'], dx: DESK_DX3 },
+  { x: -9.3, z: ROW_B, ids: ['yt_riset', 'yt_naskah', 'yt_qc'], dx: DESK_DX3 },
+  { x: -3.1, z: ROW_B, ids: ['asisten', 'yt_editor'] },
+  { x: 6.2, z: ROW_B, ids: ['tt_kurator', 'tt_copy', 'tt_editor'], dx: DESK_DX3 },
 ];
 // [x, z] of each desk centre (monitor at -z, chair/seat at +z); the Bos works in the Ruang Owner
 const DESKS = { bos: [-12.4, 3.5] };
-for (const c of CLUSTERS) c.ids.forEach((id, i) => { DESKS[id] = [c.x + DESK_DX[i], ROW_A + 0.4]; });
-// Shopee Affiliate sits at the east spare cluster of row B
-const AFF = { x: 9.3, id: 'affiliate' };
-DESKS[AFF.id] = [AFF.x + DESK_DX[0], ROW_B + 0.4];
-// Editor Publikasi (Postdun) at the west spare cluster of row B
-const EDT = { x: -9.3, id: 'editor' };
-DESKS[EDT.id] = [EDT.x + DESK_DX[0], ROW_B + 0.4];
+for (const c of CLUSTERS) c.ids.forEach((id, i) => { DESKS[id] = [c.x + (c.dx || DESK_DX)[i], c.z + 0.4]; });
 
 // wall lines of the rooms
 const WX = -9; // east wall of the west rooms
@@ -46,6 +45,9 @@ const SZ = 6; // south band (terrace / pantry / flex) starts here
 const CORE = { x0: -4.6, x1: 4.6, z0: -2.6, z1: 3.6 };
 
 const ZONES = [
+  { id: 'div_ig', name: '📸 Divisi Instagram', rect: [-12, 12, -11.6, -8.6], anchor: [0, 2.6, -11.7], count: true },
+  { id: 'div_yt', name: '▶️ Divisi YouTube', rect: [-12, -1.2, -8.0, -5.0], anchor: [-6.4, 2.4, -7.9], count: true },
+  { id: 'div_tt', name: '🎵 Divisi TikTok', rect: [3.4, 9.2, -8.0, -5.0], anchor: [6.2, 2.4, -7.9], count: true },
   { id: 'owner', name: 'Ruang Owner · Bos', rect: [X0, WX, 2.6, SZ], anchor: [-12.4, 2.7, 2.8] },
   { id: 'rapat14', name: 'Rapat besar', rect: [X0, WX, -4, -0.6], anchor: [-12.5, 2.5, -3.7] },
   { id: 'rapat8', name: 'Rapat 8 orang', rect: [X0, WX, -0.6, 2.6], anchor: [-12.5, 2.5, -0.4] },
@@ -62,7 +64,7 @@ const LOUNGE = { minX: -3.5, maxX: 3.5, minZ: 7.6, maxZ: 8.4 }; // first-load id
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 2; // floor-plan version: snapshots from an older plan are ignored
+const SNAP_VER = 3; // floor-plan version: snapshots from an older plan are ignored
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -367,9 +369,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   zone(X0, X1, Z0, -4, '#e3ecf5', '#c3d8ec');
   const tint = (c) => '#' + new THREE.Color(c).lerp(new THREE.Color('#ffffff'), 0.8).getHexString();
   /** two-wide back-to-back cluster; returns the south-row desks */
-  function cluster(cx, cz, accents, live) {
+  function cluster(cx, cz, accents, live, dxs = DESK_DX) {
     const out = [];
-    DESK_DX.forEach((dx, i) => {
+    dxs.forEach((dx, i) => {
       if (accents[i]) zone(cx + dx - 0.8, cx + dx + 0.8, cz - 1.55, cz + 1.55, tint(accents[i]), null, 0.012);
       const n = F.makeDesk({ accent: accents[i] || '#8a94a6', deco: i + 3, live: false });
       put(n.group, cx + dx, cz - 0.4, Math.PI);
@@ -380,25 +382,20 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       block(cx + dx - 0.28, cz - 0.4 - s.seat.z - 0.28, cx + dx + 0.28, cz - 0.4 - s.seat.z + 0.28);
       block(cx + dx - 0.28, cz + 0.4 + s.seat.z - 0.28, cx + dx + 0.28, cz + 0.4 + s.seat.z + 0.28);
     });
-    block(cx - 1.55, cz - 0.78, cx + 1.55, cz + 0.78);
+    const half = Math.max(...dxs.map(Math.abs)) + 0.75;
+    block(cx - half, cz - 0.78, cx + half, cz + 0.78);
     return out;
   }
   const desks = {};
   const deskObj = (d, x, z) => ({ screen: d.screen, glow: d.glow, seatWorld: new THREE.Vector3(x, 0, z + d.seat.z), heading: Math.PI, owner: null, w: d.size[0], d: d.size[1] });
   for (const c of CLUSTERS) {
-    const made = cluster(c.x, ROW_A, c.ids.map((id) => colors[id]), true);
+    const made = cluster(c.x, c.z, c.ids.map((id) => colors[id]), true, c.dx || DESK_DX);
     c.ids.forEach((id, i) => { desks[id] = deskObj(made[i], ...DESKS[id]); });
   }
   // spare desks (row B) + huddle corner between them
   const flexSeats = [];
-  const edt = cluster(EDT.x, ROW_B, [colors[EDT.id] || '#7cf2c2', null], true);
-  desks[EDT.id] = deskObj(edt[0], ...DESKS[EDT.id]);
-  const aff = cluster(AFF.x, ROW_B, [colors[AFF.id] || '#ee4d2d', null], true);
-  desks[AFF.id] = deskObj(aff[0], ...DESKS[AFF.id]);
-  put(F.makeBoardStand('#38d6ff'), -2.4, -6.7, 0, [2.0, 0.5]);
   put(F.makeHighTable(), 1.6, -6.1, 0, [0.84, 0.84]);
   put(F.makePlant('monstera', 1.0, 4), -5.4, -6.6, 0, [0.8, 0.8]);
-  put(F.makePlant('monstera', 1.0, 6), 5.4, -6.6, 0, [0.8, 0.8]);
   put(F.makePlant('snake', 1, 3), -15.2, -12.8, 0, [0.4, 0.4]);
   put(F.makePlant('fiddle', 1.05, 5), 15.3, -12.8, 0, [0.5, 0.5]);
   put(F.makePlant('snake', 1, 7), -7.0, -13.05, 0, [0.4, 0.4]);

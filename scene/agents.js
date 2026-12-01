@@ -79,6 +79,15 @@ const CAST = {
   copywriter: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#2b1d15', top: 'shirt', topC: 'accent', bottom: 'trousers', bottomC: '#e3dccd', shoes: '#c9b9a3', scale: 0.93 },
   qc: { sex: 'm', skin: 'deep', hair: 'short', top: 'shirt', rolled: true, topC: 'accent', bottom: 'trousers', bottomC: '#30323a', shoes: '#1c1c1e', scale: 1.0 },
   studio: { sex: 'm', skin: 'tan', hair: 'curly', headphones: true, top: 'tee', topC: 'accent', bottom: 'cargo', bottomC: '#4b5141', shoes: '#f0efea', scale: 0.98 },
+  // Divisi YouTube
+  yt_riset: { sex: 'f', skin: 'fair', hair: 'hijab', hijabC: '#5a2d36', glasses: true, top: 'tunic', topC: 'accent', bottom: 'trousers', bottomC: '#2c2e35', shoes: '#1d1d1f', scale: 0.94 },
+  yt_naskah: { sex: 'm', skin: 'tan', hair: 'curly', top: 'hoodie', topC: 'accent', bottom: 'jeans', bottomC: '#2f3d52', shoes: '#ecebe7', scale: 0.99 },
+  yt_qc: { sex: 'f', skin: 'brown', hair: 'bun', hairC: '#24170f', top: 'shirt', topC: 'accent', bottom: 'skirt', bottomC: '#2b2d36', shoes: '#1a1a1a', scale: 0.93 },
+  yt_editor: { sex: 'm', skin: 'light', hair: 'short', glasses: true, top: 'polo', topC: 'accent', bottom: 'chinos', bottomC: '#8f7d5f', shoes: '#3b2a20', scale: 1.0 },
+  // Divisi TikTok
+  tt_kurator: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#1b1512', top: 'tee', topC: 'accent', bottom: 'jeans', bottomC: '#34465f', shoes: '#f0efea', scale: 0.94 },
+  tt_copy: { sex: 'm', skin: 'deep', hair: 'side', headphones: true, top: 'hoodie', topC: 'accent', bottom: 'cargo', bottomC: '#4b5141', shoes: '#f0efea', scale: 0.98 },
+  tt_editor: { sex: 'f', skin: 'fair', hair: 'hijab', hijabC: '#2a3a4a', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },
   editor: { sex: 'm', skin: 'fair', hair: 'side', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3a3f4a', shoes: '#2b1b12', scale: 1.0 },
   affiliate: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#3a2418', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2b2d36', shoes: '#1d1d1f', scale: 0.95 },
   asisten: { sex: 'f', skin: 'brown', hair: 'hijab', hijabC: '#cdb99d', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },

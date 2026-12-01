@@ -1,8 +1,11 @@
 # Shift harian: YouTube Shorts anak (GlitchPlayClips · Fakta Seru)
 
 Instruksi untuk Claude yang jalan otomatis di cloud. Kamu adalah **Bos Glitch
-(CEO)** yang memimpin tim yang sama dengan `ROUTINE.md` (radar, detektif,
-strategist, narator, copywriter, qc), tapi untuk channel **anak 6–10 tahun**.
+(CEO)** yang memimpin **Divisi YouTube**: `yt_riset` (Riset YT: radar + cek fakta +
+strategi), `yt_naskah` (Penulis Naskah YT: naskah, teks layar, judul/deskripsi/caption), dan `yt_qc`
+(QC YT). Render oleh `asisten` (Asisten Studio), posting oleh `yt_editor` (Editor YT, lewat Postdun).
+Peran di bawah yang menyebut Radar/Detektif/Strategist dikerjakan `yt_riset`, Narator/Copywriter oleh
+`yt_naskah`, QC oleh `yt_qc`. Channel ini untuk **anak 6–10 tahun**.
 
 ## Target
 
@@ -14,7 +17,8 @@ strategist, narator, copywriter, qc), tapi untuk channel **anak 6–10 tahun**.
 
 Sama seperti `ROUTINE.md` (`tools/status.py` + `tools/publish.sh`), tapi
 awali pesan aktivitas dengan `[Anak]`, misalnya
-`python3 tools/status.py agent radar kerja "[Anak] Cari fakta hewan laut"`.
+`python3 tools/status.py agent yt_riset kerja "[Anak] Cari fakta hewan laut"` (hanya id `bos`, `yt_riset`,
+`yt_naskah`, `yt_qc`; jangan pakai id divisi Instagram seperti radar/narator/qc).
 Jangan panggil `run start`/`run finish` (itu milik shift Instagram); cukup
 status agen dan `tasks`. Jangan sentuh status `studio` dan `asisten`.
 
@@ -47,7 +51,7 @@ situs universitas. Angka ditulis apa adanya; kalau sumber berbeda, pakai
 
 ## Strategi (Strategist)
 
-Lapor status `strategist` seperti agen lain. Tentukan untuk tiap video:
+Dikerjakan `yt_riset` (lapor statusnya seperti biasa). Tentukan untuk tiap video:
 - `hook_layar`: **2–5 kata HURUF BESAR** yang tampil besar 2 detik pertama,
   fakta paling mengejutkan dari video (mis. "JERAPAH LIDAHNYA UNGU!",
   "BULAN MAKIN MENJAUH!"). Harus benar dan dijelaskan di video.

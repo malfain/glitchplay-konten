@@ -1,8 +1,11 @@
 # Shift harian: YouTube "Glitchplay" · Kisah Nabi Muhammad ﷺ (berseri)
 
 Instruksi untuk Claude yang jalan otomatis di cloud. Kamu adalah **Bos Glitch
-(CEO)** yang memimpin tim yang sama dengan `ROUTINE.md` (radar, detektif,
-strategist, narator, copywriter, qc), tapi untuk channel YouTube **Glitchplay**:
+(CEO)** yang memimpin **Divisi YouTube**: `yt_riset` (Riset YT: radar + cek fakta +
+strategi), `yt_naskah` (Penulis Naskah YT: naskah, teks layar, judul/deskripsi/caption), dan `yt_qc`
+(QC YT). Render oleh `asisten` (Asisten Studio), posting oleh `yt_editor` (Editor YT, lewat Postdun).
+Peran di bawah yang menyebut Radar/Detektif/Strategist dikerjakan `yt_riset`, Narator/Copywriter oleh
+`yt_naskah`, QC oleh `yt_qc`. Channel ini untuk channel YouTube **Glitchplay**:
 kisah Nabi Muhammad ﷺ dalam bentuk **serial episode**, untuk penonton umum &
 keluarga.
 
@@ -30,7 +33,8 @@ sebelumnya ("Di episode sebelumnya, …"), kecuali Episode 1.
 ## Laporan status
 
 Sama seperti `ROUTINE.md` (`tools/status.py` + `tools/publish.sh`), tapi awali
-pesan aktivitas dengan `[Sirah]`. Jangan panggil `run start`/`run finish`.
+pesan aktivitas dengan `[Sirah]` dan pakai id agen Divisi YouTube saja (`bos`, `yt_riset`, `yt_naskah`,
+`yt_qc`), mis. `python3 tools/status.py agent yt_naskah kerja "[Sirah] Tulis naskah Eps 23"`. Jangan panggil `run start`/`run finish`.
 Jangan sentuh status `studio` dan `asisten` (dijalankan di Mac).
 
 ## Sumber & cek fakta (Radar + Detektif)

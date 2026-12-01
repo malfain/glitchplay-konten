@@ -24,8 +24,7 @@ TikTok @glitch_play0 ada di grup (social set) "Kisah Nabi", YouTube di grup "Mam
 **Jangan pernah** upload ke TikTok lain (mis. @glitchplayclips1). Kisah Nabi dibuat **dua post terpisah** (YouTube dan TikTok, `create-post` masing-masing karena opsinya beda),
 memakai media video yang sama (cukup 1× `upload-media`). Status TikTok dicatat di field **`postdun_tiktok`**
 (format sama dengan `postdun`); YouTube tetap di `postdun`. TikTok `content` = `youtube.judul` + baris kosong +
-2–3 kalimat pertama `youtube.deskripsi` + hashtag item (maks 2200). Jam tayang TikTok = jam yang sama dengan
-YouTube episode itu.
+2–3 kalimat pertama `youtube.deskripsi` + hashtag item (maks 2200). Jam tayang TikTok mengikuti **Antrean TikTok** (bukan jam YouTube).
 
 | Fakta anak | `data/kids/<tanggal>.json` | YouTube GlitchPlayClips @glitchplayclips `4b030b36-4c11-4514-8ec5-31d10179ea77` (grup "Kisah Nabi" di Postdun) | `youtube_short`, `options: {title: youtube.judul, privacy: "public", made_for_kids: true}` |
 
@@ -39,8 +38,14 @@ Jam tayang: `jam_posting` item (kalau lewat, jam kosong berikutnya; minimal 45 m
 
 ## Editor Publikasi (cek sebelum dijadwalkan)
 
-Status agen: `python3 tools/status.py agent editor kerja "Cek <n> konten sebelum posting"` lalu
-`agent editor selesai "<a> lolos & terjadwal, <b> perlu dicek"`, terbitkan dengan `tools/publish.sh`.
+Pekerjaan dibagi **per divisi** (permintaan user, 1 Des 2026); laporkan status dengan id agen divisinya:
+- **Divisi Instagram** → `editor` (Editor IG): semua konten `data/<tanggal>.json`.
+- **Divisi YouTube** → `yt_editor` (Editor YT): post YouTube kisah Nabi (`data/sirah/`) dan fakta anak (`data/kids/`).
+- **Divisi TikTok** → `tt_kurator` (Kurator TikTok: memilih episode berikutnya & jam tayang, lihat "Antrean
+  TikTok"), `tt_copy` (Copywriter TikTok: caption TikTok), `tt_editor` (Editor TikTok: cek & jadwalkan).
+Contoh: `python3 tools/status.py agent yt_editor kerja "Cek 3 video YouTube"` lalu
+`agent yt_editor selesai "<a> terjadwal, <b> diperbaiki"`; terbitkan dengan `tools/publish.sh`. Aturan cek di
+bawah berlaku sama untuk ketiga editor.
 
 Untuk tiap item, **lolos hanya kalau semua benar**:
 1. **Visual**: unduh videonya, ambil 6 frame merata (pasang ffmpeg lewat `pip install imageio-ffmpeg`, pakai
@@ -82,6 +87,22 @@ dicek terpisah untuk `postdun` YouTube dan `postdun_tiktok` TikTok; item yang Yo
 `postdun_tiktok`-nya belum ada tetap diproses untuk TikTok).
 Item yang sudah punya `postdun` **tanpa** field `status` (draft lama dari uji coba) ikut dicek; kalau lolos,
 `schedule-post` post itu (jangan buat post baru) lalu isi `status`/`jam`; kalau tidak, isi `status: "perlu dicek"`.
+
+## Antrean TikTok (Divisi TikTok)
+
+TikTok @glitch_play0 punya **antrean sendiri**, tidak ikut jam YouTube: mulai **Eps 1**, berurutan, maksimal
+**6 episode per hari** di slot 07:00, 09:30, 12:00, 15:00, 18:30, 21:00 WIB sampai menyusul YouTube; setelah
+menyusul, episode baru dijadwalkan di slot kosong berikutnya.
+- `tt_kurator`: cari nomor episode terakhir di TikTok (`list-posts` channel TikTok, semua status, dari tag
+  `eps N` / teks "Eps N"). Episode berikutnya = N+1. Videonya diambil dari item episode itu di
+  `data/sirah/*.json` atau `data/sirah/ulang-*.json` (video render ulang khusus TikTok; **utamakan** versi
+  `ulang-*` kalau ada). Jadwalkan di slot kosong berikutnya setelah post TikTok terakhir (maks 6/hari), ulangi
+  sampai slot 2 hari ke depan terisi. Eps 1–8 sudah terjadwal manual (1–2 Des).
+- `tt_copy`: caption = judul YouTube episode + baris kosong + 2–3 kalimat pertama `youtube.deskripsi` + hashtag
+  (`#kisahnabi #sejarahislam #sirahnabawiyah #fyp`), maks 2200.
+- `tt_editor`: cek video dengan aturan cahaya **ketat** (lihat atas). Gagal = jangan dijadwalkan; render ulang
+  untuk TikTok lewat `data/sirah/ulang-<nama>.json` (Studio merendernya) dan antrean berhenti di episode itu
+  sampai lolos (urutan tidak boleh lompat). Catat status TikTok di `postdun_tiktok` item episode itu.
 
 ## Perbaikan otomatis (user: "saya perbaiki otomatis", 1 Des 2026)
 
@@ -135,5 +156,5 @@ Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
 6. Kalau sebuah upload/draft gagal, lewati item itu (jangan isi `postdun`), lanjut item lain, dan sebutkan di ringkasan.
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, dan `data/kids/<tanggal>.json`
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, dan `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru)
 (dan status agen `editor` lewat `tools/status.py`).

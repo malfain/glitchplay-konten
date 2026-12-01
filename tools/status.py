@@ -8,7 +8,7 @@
   python3 tools/status.py bos "poin 1" "poin 2" ...   # Kesimpulan Bos
   python3 tools/status.py log <id> "pesan"
 
-Agent ids: bos, radar, detektif, strategist, narator, copywriter, affiliate (Shopee Affiliate), qc, studio (render video IG di Mac), asisten (render video YouTube di Mac), editor (Editor Publikasi: cek & jadwalkan di Postdun)
+Agent ids: bos; Divisi Instagram: radar, detektif, strategist, narator, copywriter, affiliate, qc, studio, editor; Divisi YouTube: yt_riset, yt_naskah, yt_qc, asisten, yt_editor; Divisi TikTok: tt_kurator, tt_copy, tt_editor
 """
 import fcntl
 import json
@@ -18,7 +18,9 @@ from pathlib import Path
 
 WIB = timezone(timedelta(hours=7))
 PATH = Path(__file__).resolve().parent.parent / "data" / "status.json"
-AGENTS = ["bos", "radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "asisten", "editor"]
+# 3 divisi: Instagram (radar … editor), YouTube (yt_* + asisten), TikTok (tt_*); bos memimpin semuanya
+AGENTS = ["bos", "radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "editor",
+          "yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor", "tt_kurator", "tt_copy", "tt_editor"]
 STATES = {"idle", "kerja", "selesai", "error"}
 MAX_LOG = 60
 
