@@ -1786,7 +1786,7 @@ def source_image(spec, out_jpg, size, used):
     raise RuntimeError(f"tidak ada gambar untuk {spec}")
 
 
-AFF_LINE = "🛒 Produk yang dibahas ada di link bio (link affiliate)."
+AFF_LINE = "🛒 Produk yang dibahas ada di link bio."  # user: no "(link affiliate)" in the caption
 
 
 def pick_product(item, idx, date):
@@ -1818,7 +1818,7 @@ def attach_product(item, prod):
     shop = item.setdefault("shopee", [])
     if not any(s_.get("katalog") == prod["id"] for s_ in shop):
         shop.insert(0, {"katalog": prod["id"], "nama": prod["nama"], "alasan": "Rekomendasi Glitchplay di slide/akhir video", "link": prod["link"]})
-    cap = (item.get("caption") or "").rstrip()
+    cap = (item.get("caption") or "").replace("🛒 Produk yang dibahas ada di link bio (link affiliate).", AFF_LINE).rstrip()
     if AFF_LINE not in cap:
         item["caption"] = (cap + "\n\n" + AFF_LINE).strip()
 

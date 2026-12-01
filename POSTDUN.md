@@ -44,7 +44,7 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
    "Foto: …", "Klip: …") selalu boleh, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi: kepala tokoh Nabi ﷺ (berjubah putih) **wajib** tertutup cahaya penuh; satu frame
    saja terlihat wajah/kepalanya = gagal.
 2. **Teks**: caption tidak kosong & ≤ 2200 (YouTube deskripsi ≤ 5000, judul ≤ 100), tanpa salah ketik
-   mencolok, 3–5 hashtag, IG berakhir dengan baris `🛒 … (link affiliate).`, tidak menyebut/menandai akun lain
+   mencolok, 3–5 hashtag, IG berakhir dengan baris `🛒 Produk yang dibahas ada di link bio.` (tanpa tulisan "(link affiliate)"), tidak menyebut/menandai akun lain
    (mis. @indonesiangamer), tanpa kata terlarang (judi/slot, SARA, politik, hujatan), tanpa klaim yang tidak
    ada di `sumber`. Status `rumor` harus tertulis "rumor/belum resmi" di caption.
 3. **Fakta**: angka, tanggal, nama di caption sama dengan `ringkasan`/naskah item (tidak saling bertentangan),

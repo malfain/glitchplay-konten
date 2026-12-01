@@ -373,7 +373,7 @@ tambahan untuk item yang benar-benar nyambung: field `shopee` 1–3 produk.
 - Link affiliate dibuat **user sendiri** di aplikasi Shopee Affiliate; tim tidak
   pernah login ke akun Shopee.
 - Caption item yang diberi produk ditutup dengan 1 baris jujur:
-  `🛒 Produk yang dibahas ada di link bio (link affiliate).` Jangan menyebut harga
+  `🛒 Produk yang dibahas ada di link bio.` (tanpa tulisan "(link affiliate)", permintaan user) Jangan menyebut harga
   atau "termurah" di caption.
 
 ## Cek QC
