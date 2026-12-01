@@ -12,6 +12,8 @@ if [ ! -d tools/remotion/node_modules ]; then (cd tools/remotion && npm install 
 .venv/bin/python -c "import edge_tts, certifi, faster_whisper, yt_dlp" 2>/dev/null || .venv/bin/pip install -q -U edge-tts certifi pillow faster-whisper yt-dlp
 # Shopee Affiliate catalog: read names/photos behind the links the user pasted in the app
 .venv/bin/python tools/affiliate_sync.py || echo "affiliate sync gagal (lanjut render)"
+# Titles already on both YouTube channels, for the Editor's duplicate check (its sandbox can't reach YouTube)
+.venv/bin/python tools/yt_tayang.py || echo "yt_tayang gagal (lanjut render)"
 today=$(TZ=Asia/Jakarta date +%F)
 yday=$(TZ=Asia/Jakarta date -d yesterday +%F 2>/dev/null || TZ=Asia/Jakarta date -v-1d +%F)  # GNU (Actions) or BSD (Mac)
 # Studio (Instagram) and Asisten Studio (YouTube kids) render at the same time

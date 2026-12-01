@@ -33,7 +33,7 @@ boleh berisi #Shorts), **wajib `made_for_kids: true`** (konten anak 6–10 tahun
 Cek tambahan Editor untuk anak: gambar ramah anak (tanpa hal menakutkan, kekerasan, atau darah), **setiap gambar
 cocok dengan topiknya** (mis. video semut = gambar semut, bukan ayam/burung), fakta di narasi = `sumber`.
 Tidak ada produk affiliate di konten anak. Cek dobel: judul/topik yang sama tidak boleh sudah ada di channel
-(`yt-dlp --flat-playlist --print title "https://www.youtube.com/@glitchplayclips/shorts"`) maupun di Postdun.
+(daftar `kids` di `data/youtube_tayang.json`, lihat "Cek dobel YouTube") maupun di Postdun.
 Jam tayang: `jam_posting` item (kalau lewat, jam kosong berikutnya; minimal 45 menit antar video anak).
 
 ## Editor Publikasi (cek sebelum dijadwalkan)
@@ -94,6 +94,12 @@ Item yang sudah punya `postdun` **tanpa** field `status` (draft lama dari uji co
 
 ## Antrean TikTok (Divisi TikTok)
 
+> **DIHENTIKAN SEMENTARA (user, 1 Des 2026).** TikTok hanya mengizinkan Postdun memposting ke akun privat ("Only
+> me"), dan Eps 2 gagal "chunk size is invalid". Eps 3–8 sudah dijadikan draft. **Divisi TikTok tidak membuat,
+> menjadwalkan, atau mengubah post TikTok apa pun** sampai baris ini dihapus oleh user/Bos. Cukup tulis di ringkasan:
+> "TikTok dijeda". Aturan di bawah berlaku lagi setelah dibuka (mulai ulang dari Eps 1, yang gagal di-`update-post`
+> lalu dijadwalkan ulang, bukan post baru).
+
 TikTok @glitch_play0 punya **antrean sendiri**, tidak ikut jam YouTube: mulai **Eps 1**, berurutan, maksimal
 **6 episode per hari** di slot 07:00, 09:30, 12:00, 15:00, 18:30, 21:00 WIB sampai menyusul YouTube; setelah
 menyusul, episode baru dijadwalkan di slot kosong berikutnya.
@@ -101,7 +107,7 @@ menyusul, episode baru dijadwalkan di slot kosong berikutnya.
   `eps N` / teks "Eps N"). Episode berikutnya = N+1. Videonya diambil dari item episode itu di
   `data/sirah/*.json` atau `data/sirah/ulang-*.json` (video render ulang khusus TikTok; **utamakan** versi
   `ulang-*` kalau ada). Jadwalkan di slot kosong berikutnya setelah post TikTok terakhir (maks 6/hari), ulangi
-  sampai slot 2 hari ke depan terisi. Eps 1–8 sudah terjadwal manual (1–2 Des).
+  sampai slot 2 hari ke depan terisi. Eps 1–2 gagal, Eps 3–8 draft (lihat catatan jeda di atas).
 - `tt_copy`: caption = judul YouTube episode + baris kosong + 2–3 kalimat pertama `youtube.deskripsi` + hashtag
   (`#kisahnabi #sejarahislam #sirahnabawiyah #fyp`), maks 2200.
 - `tt_editor`: cek video dengan aturan cahaya **ketat** (lihat atas). Gagal = jangan dijadwalkan; render ulang
@@ -115,8 +121,9 @@ Konten yang gagal cek **diperbaiki sendiri**, bukan menunggu user:
   kepanjangan, salah ketik): perbaiki `caption`/`hashtags` di data item, `update-post` draft-nya dengan teks baru,
   cek ulang, lalu `schedule-post`. Status → `terjadwal`.
 - **Masalah gambar/video** (wajah AI, gambar tidak nyambung, teks menimpa, kepala Nabi ﷺ terlihat, layar rusak):
-  tulis ulang `prompt` adegan yang bermasalah (IG: tanpa wajah, "seen from behind"/siluet/tanpa orang, nyambung
-  dengan berita; kisah Nabi: tokoh lain berjubah gelap, Nabi ﷺ berjubah putih dari belakang), lalu **hapus field
+  tulis ulang `prompt` adegan yang bermasalah (IG: wajah AI boleh asal bagus, ganti kalau wajah rusak/mirip orang
+  terkenal/tidak nyambung dengan berita; kisah Nabi: Nabi ﷺ hanya "a warm golden glowing orb of light", semua tokoh
+  berjubah coklat tua/indigo/hijau/marun, jangan pernah menulis kata "white" atau kalimat larangan di prompt), lalu **hapus field
   hasil render** supaya Studio merender ulang: reel `video`, `poster`, `video_durasi`, `video_suara`; gambar
   `foto`, `foto_slides`, `poster`. Status → `render ulang` (alasan tetap ditulis). Jadwal berikutnya memeriksa
   hasil render baru, `update-post` draft lama dengan media baru, lalu `schedule-post` kalau lolos.
@@ -128,11 +135,16 @@ Status yang **diproses ulang** tiap jadwal: tanpa `status`, `render ulang` (kala
 lagi), dan `menunggu` (episode yang menunggu Eps N−1: begitu Eps N−1 terjadwal/terbit di channel itu, cek & jadwalkan).
 Status akhir: `terjadwal`, `dobel`, `perlu dicek` (setelah 2× gagal).
 
-**Cek dobel YouTube langsung ke channel**: sebelum membuat post YouTube kisah Nabi, ambil daftar judul channel
-(`pip install yt-dlp`, `yt-dlp --flat-playlist --print title "https://www.youtube.com/@glitchplay-clips/shorts"`).
-Kalau sudah ada judul berisi `Eps <N>`, episode itu **sudah tayang** (diupload user sendiri): `postdun.status =
-"dobel"`, jangan buat/jadwalkan post YouTube (draft YouTube lama untuk episode itu dibiarkan, sebutkan di ringkasan).
-Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
+**Cek dobel YouTube** (user: "cek lewat Postdun", 1 Des 2026): sandbox routine tidak bisa membuka YouTube, jadi
+**jangan pakai yt-dlp/WebFetch ke YouTube** dan jangan menahan upload karena itu. Daftar judul yang sudah tayang ada
+di **`data/youtube_tayang.json`** (`sirah` = channel kisah Nabi, `kids` = GlitchPlayClips; diperbarui job render
+di GitHub/Mac, lihat `diperbarui`). Sebelum membuat post YouTube, cek tiga sumber:
+1. `data/youtube_tayang.json`: kisah Nabi = ada judul berisi `Eps <N>`; anak = judul/topik sama atau sangat mirip;
+2. `list-posts` channel YouTube itu (semua status, `search` "Eps <N>" / 3–4 kata khas judul);
+3. field `postdun` di semua file data channel itu.
+Kalau ketemu di salah satu: episode/topik itu **sudah ada** → `postdun.status = "dobel"`, jangan buat/jadwalkan
+(draft lama dibiarkan, sebutkan di ringkasan). Kalau tidak ketemu di ketiganya → lanjut cek konten lalu jadwalkan.
+Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit di Postdun = boleh.
 
 ## Langkah
 
