@@ -6,7 +6,8 @@ agent **Editor Publikasi** yang memeriksanya, bukan user. Konten yang **lolos ce
 `⚠️ perlu dicek` + alasan singkat, untuk dicek user.
 
 Yang boleh: `upload-media`, `create-post` dengan `action` `"schedule"` (lolos) atau `"draft"` (tidak lolos),
-dan `schedule-post` untuk draft lama milik item ini yang ternyata lolos. **Jangan pernah** `"publish"`
+`update-post` (ganti teks/media) dan `schedule-post` **hanya untuk draft milik item kita** (uuid tercatat di
+`postdun`/`postdun_tiktok`). **Jangan pernah** `"publish"`
 (posting saat itu juga), `"queue"`, `publish-post`, `delete-post`, atau mengubah post milik orang lain /
 post yang tidak tercatat di data kita. Ragu = tidak lolos (draft).
 
@@ -55,7 +56,7 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
      (status apa pun), **jangan upload**: catat `"postdun": {"status": "dobel", "alasan": "Eps <N> sudah ada (<uuid>)"}`.
      Dua item dengan nomor episode sama di data = hanya yang pertama yang diproses.
    - **Urutan**: episode N dijadwalkan **setelah** episode N−1 (jam tayang lebih lambat). Kalau Eps N−1 belum
-     terjadwal/terbit, Eps N jadi draft `perlu dicek` dengan alasan "menunggu Eps N−1".
+     terjadwal/terbit, Eps N jadi draft dengan status **`menunggu`** dan alasan "menunggu Eps N−1" (dicek ulang tiap jadwal).
    - **IG**: judul/berita yang sama tidak boleh dijadwalkan dua kali: cek `list-posts` channel Instagram
      (`search` 3–4 kata khas dari caption, 7 hari terakhir); kalau sudah ada, `status: "dobel"`.
 
@@ -66,11 +67,37 @@ status scheduled). Kalau hari itu sudah tidak ada jam kosong (lewat 22:00), jadw
 Catat di item: `"postdun": {"post": "<uuid>", "t": "<ISO>", "status": "terjadwal", "jam": "<ISO scheduled_at>"}`
 atau `{"post": …, "status": "perlu dicek", "alasan": "<maks 80 karakter>"}`.
 
-Item dengan `postdun.status` `terjadwal`, `perlu dicek`, atau `dobel` tidak pernah diproses lagi (kisah Nabi:
+Item dengan `postdun.status` `terjadwal`, `dobel`, atau `perlu dicek` (final) tidak pernah diproses lagi (kisah Nabi:
 dicek terpisah untuk `postdun` YouTube dan `postdun_tiktok` TikTok; item yang YouTube-nya sudah terjadwal tapi
 `postdun_tiktok`-nya belum ada tetap diproses untuk TikTok).
 Item yang sudah punya `postdun` **tanpa** field `status` (draft lama dari uji coba) ikut dicek; kalau lolos,
 `schedule-post` post itu (jangan buat post baru) lalu isi `status`/`jam`; kalau tidak, isi `status: "perlu dicek"`.
+
+## Perbaikan otomatis (user: "saya perbaiki otomatis", 1 Des 2026)
+
+Konten yang gagal cek **diperbaiki sendiri**, bukan menunggu user:
+- **Masalah teks** (caption rumor tanpa "masih rumor/belum resmi", baris affiliate hilang, hashtag kurang/lebih,
+  kepanjangan, salah ketik): perbaiki `caption`/`hashtags` di data item, `update-post` draft-nya dengan teks baru,
+  cek ulang, lalu `schedule-post`. Status → `terjadwal`.
+- **Masalah gambar/video** (wajah AI, gambar tidak nyambung, teks menimpa, kepala Nabi ﷺ terlihat, layar rusak):
+  tulis ulang `prompt` adegan yang bermasalah (IG: tanpa wajah, "seen from behind"/siluet/tanpa orang, nyambung
+  dengan berita; kisah Nabi: tokoh lain berjubah gelap, Nabi ﷺ berjubah putih dari belakang), lalu **hapus field
+  hasil render** supaya Studio merender ulang: reel `video`, `poster`, `video_durasi`, `video_suara`; gambar
+  `foto`, `foto_slides`, `poster`. Status → `render ulang` (alasan tetap ditulis). Jadwal berikutnya memeriksa
+  hasil render baru, `update-post` draft lama dengan media baru, lalu `schedule-post` kalau lolos.
+- Maksimal **2× render ulang** per item (`postdun.ulang` dihitung). Kalau masih gagal: status `perlu dicek`
+  dan berhenti (user yang memutuskan). Kisah Nabi yang **sudah tayang di YouTube** tidak dirender ulang untuk
+  YouTube (hanya dicatat), render ulang hanya untuk TikTok kalau perlu.
+
+Status yang **diproses ulang** tiap jadwal: tanpa `status`, `render ulang` (kalau videonya/gambarnya sudah jadi
+lagi), dan `menunggu` (episode yang menunggu Eps N−1: begitu Eps N−1 terjadwal/terbit di channel itu, cek & jadwalkan).
+Status akhir: `terjadwal`, `dobel`, `perlu dicek` (setelah 2× gagal).
+
+**Cek dobel YouTube langsung ke channel**: sebelum membuat post YouTube kisah Nabi, ambil daftar judul channel
+(`pip install yt-dlp`, `yt-dlp --flat-playlist --print title "https://www.youtube.com/@glitchplay-clips/shorts"`).
+Kalau sudah ada judul berisi `Eps <N>`, episode itu **sudah tayang** (diupload user sendiri): `postdun.status =
+"dobel"`, jangan buat/jadwalkan post YouTube (draft YouTube lama untuk episode itu dibiarkan, sebutkan di ringkasan).
+Urutan YouTube dihitung dari channel itu juga (Eps N−1 sudah tayang = boleh).
 
 ## Langkah
 
