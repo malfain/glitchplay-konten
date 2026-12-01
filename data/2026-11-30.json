@@ -210,28 +210,33 @@
       "adegan": [
         {
           "kalimat": 0,
-          "game": "Alien: Isolation",
+          "game": "Alien: Isolation 2",
           "prompt": "A dark metal corridor with flickering red lights and thick fog, cinematic horror, no creatures"
         },
         {
           "kalimat": 2,
-          "prompt": "A shadowy silhouette at the end of a dim sci-fi hallway, horror mood, no text"
+          "prompt": "A shadowy silhouette at the end of a dim sci-fi hallway, horror mood, no text",
+          "game": "Alien: Isolation 2"
         },
         {
           "kalimat": 3,
-          "prompt": "A person from behind hiding under a metal desk in a dark room, tense"
+          "prompt": "A person from behind hiding under a metal desk in a dark room, tense",
+          "game": "Alien: Isolation 2"
         },
         {
           "kalimat": 4,
-          "prompt": "A barren colony planet at night with a distant outpost and heavy storm clouds, cinematic"
+          "prompt": "A barren colony planet at night with a distant outpost and heavy storm clouds, cinematic",
+          "game": "Alien: Isolation 2"
         },
         {
           "kalimat": 6,
-          "prompt": "Heavy rain falling on a rusty metal industrial yard at night, moody light"
+          "prompt": "Heavy rain falling on a rusty metal industrial yard at night, moody light",
+          "game": "Alien: Isolation 2"
         },
         {
           "kalimat": 7,
-          "prompt": "Friends gaming together in a dark room watching a horror game on a big screen, seen from behind"
+          "prompt": "Friends gaming together in a dark room watching a horror game on a big screen, seen from behind",
+          "game": "Alien: Isolation 2"
         }
       ],
       "caption": "Alien: Isolation 2 resmi nggak bisa dibunuh 😱 Creative Assembly mengonfirmasi xenomorph di sekuelnya tetap tidak bisa dibunuh. Art director Ana Sopikova bilang, tidak ada jalan kabur dan alien tidak bisa dibunuh, paling banter pemain cuma bisa mengusirnya sebentar. Ceritanya berlatar planet koloni LV-921. Menurut tim developer, AI alien tidak curang: ia mengandalkan penglihatan dan pendengaran, dan hujan deras ikut mengganggu indranya. Siapa temen lo yang paling jago sembunyi? Tag di komentar!",
@@ -260,15 +265,12 @@
           "url": "https://vgtimes.com/gaming-news/176114-alien-isolation-2s-xenomorph-cant-be-killed-even-with-a-flamethrower.html"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-02-alien-isolation-2-konfirmasi-xenomorph-t.mp4",
-      "poster": "video/2026-11-30/02-alien-isolation-2-konfirmasi-xenomorph-t.jpg",
-      "video_durasi": 29.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir",
       "postdun": {
         "post": "e2117bbf-8c9f-438e-b4d7-ef09ba826460",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate (caption)"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {
@@ -344,31 +346,38 @@
       "adegan": [
         {
           "kalimat": 0,
-          "game": "Rayman Legends",
+          "game": "Rayman Legends Retold",
           "prompt": "A colorful whimsical fantasy world with vibrant green hills and floating lanterns, painterly photo-real, no text"
         },
         {
           "kalimat": 1,
-          "prompt": "A calendar page with a date circled in red beside a game controller, soft light"
+          "prompt": "A calendar page with a date circled in red beside a game controller, soft light",
+          "game": "Rayman Legends Retold"
         },
         {
           "kalimat": 3,
-          "prompt": "A cozy cinematic movie-like scene of a lantern-lit fantasy village at dusk, no text"
+          "prompt": "A cozy cinematic movie-like scene of a lantern-lit fantasy village at dusk, no text",
+          "game": "Rayman Legends Retold",
+          "trailer": true
         },
         {
           "kalimat": 4,
-          "prompt": "Four friends playing a co-op game on a sofa in front of a TV, laughing, seen from behind"
+          "prompt": "Four friends playing a co-op game on a sofa in front of a TV, laughing, seen from behind",
+          "game": "Rayman Legends Retold"
         },
         {
           "kalimat": 5,
-          "prompt": "A PC, a PS5-style console, and a handheld console lined up on a desk, soft light, no logos"
+          "prompt": "A PC, a PS5-style console, and a handheld console lined up on a desk, soft light, no logos",
+          "game": "Rayman Legends Retold",
+          "trailer": true
         },
         {
           "kalimat": 7,
-          "prompt": "Friends high-fiving after a game on a couch, warm room, seen from behind"
+          "prompt": "Friends high-fiving after a game on a couch, warm room, seen from behind",
+          "game": "Rayman Legends Retold"
         }
       ],
-      "caption": "Rayman balik lagi, tanggal rilisnya akhirnya pasti 🎮 Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026, dan game-nya sudah rilis untuk PC, PS5, Xbox Series, dan Switch 2. Ini versi baru dari Rayman Legends 2013 dengan cerita baru dan cinematic bersuara penuh, bisa dimainkan solo atau co-op sampai 4 pemain. Edisi standar 39,99 dolar, deluxe 49,99 dolar, dan kedua edisi berbayar menyertakan Rayman Origins: Enhanced Edition. Kamu bakal main bareng siapa? Tag temen co-op lo di komentar!",
+      "caption": "Rayman balik lagi, tanggal rilisnya akhirnya pasti 🎮 Ubisoft memundurkan Rayman Legends Retold dari 1 Oktober ke 3 Desember 2026, dan game-nya meluncur besok di PC, PS5, Xbox Series, dan Switch 2. Ini versi baru dari Rayman Legends 2013 dengan cerita baru dan cinematic bersuara penuh, bisa dimainkan solo atau co-op sampai 4 pemain. Edisi standar 39,99 dolar, deluxe 49,99 dolar, dan kedua edisi berbayar menyertakan Rayman Origins: Enhanced Edition. Kamu bakal main bareng siapa? Tag temen co-op lo di komentar!",
       "hashtags": [
         "#gamingindonesia",
         "#infogame",
@@ -394,15 +403,12 @@
           "url": "https://pixelherald.com/games/rayman-legends-retold/"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-30/glitch-03-rayman-legends-retold-rilis-3-desember-s.mp4",
-      "poster": "video/2026-11-30/03-rayman-legends-retold-rilis-3-desember-s.jpg",
-      "video_durasi": 26.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir",
       "postdun": {
         "post": "e3e42225-2903-44d4-bfe4-f586aa61cba3",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate (caption); wajah AI di frame akhir"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {
@@ -719,13 +725,12 @@
           "url": "https://gamingroute.com/free-games-december-2026/"
         }
       ],
-      "foto": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
-      "poster": "video/2026-11-30/06-strange-antiquities-bisa-diklaim-gratis.jpg",
       "postdun": {
         "post": "c49858cb-5fd3-488d-bb18-143135b588b3",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate; kartu produk tak ada"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {
@@ -772,13 +777,12 @@
           "url": "https://www.allkeyshop.com/blog/playstation-plus-game-catalog-departures-december-15-news-n/"
         }
       ],
-      "foto": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
-      "poster": "video/2026-11-30/07-granblue-fantasy-relink-dan-somerville-k.jpg",
       "postdun": {
         "post": "0a87b3f5-e951-45bf-bd3c-7a1e5f79c458",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate; kartu produk tak ada"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {
@@ -825,13 +829,12 @@
           "url": "https://store.steampowered.com/sub/1624417/"
         }
       ],
-      "foto": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
-      "poster": "video/2026-11-30/08-warhammer-40-000-dawn-of-war-iv-rilis-3.jpg",
       "postdun": {
         "post": "1098da1c-ba6b-4680-848b-df28b1e12f2e",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa baris 🛒 affiliate; kartu produk tak ada"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {
@@ -847,10 +850,14 @@
       "jam_posting": "18:00",
       "gambar": {
         "utama": {
-          "prompt": "A futuristic fantasy cliffside city under a glowing blue sky with floating islands, cinematic, no text, no real people"
+          "prompt": "A futuristic fantasy cliffside city under a glowing blue sky with floating islands, cinematic, no text, no real people",
+          "game": "Wuthering Waves",
+          "n": 0
         },
         "lingkaran": {
-          "prompt": "A glowing icy blue crystal blade with sparkles on dark background, no text"
+          "prompt": "A glowing icy blue crystal blade with sparkles on dark background, no text",
+          "game": "Wuthering Waves",
+          "n": 3
         }
       },
       "caption": "Tiga Resonator balik lagi di Wuthering Waves! ❄️ Fase 2 versi 3.8 mulai 3 Desember 2026 pukul 10.00 waktu server dan berakhir sekitar 21 Desember. Banner-nya berisi rerun Yangyang: Xuanling (Havoc, Sword), Suisui (Glacio, Rectifier), dan Hiyuki (Glacio, Sword), tanpa Resonator baru di fase ini. • Senjata signature: Azure Oath untuk Yangyang: Xuanling, Firstlight's Herald untuk Suisui, Frostburn untuk Hiyuki • Rate-up bintang 4: Danjin, Baizhi, dan Yuanwu • Limited pity dari fase 1 terbawa ke banner berikutnya. Fase 1 sendiri masih berjalan sampai 3 Desember dengan Lily sebagai Resonator baru. Kamu bakal tarik siapa? Tulis di komentar!",
@@ -878,13 +885,12 @@
           "url": "https://www.wuwabuild.com/news/wuthering-waves-3-8-update"
         }
       ],
-      "foto": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
-      "poster": "video/2026-11-30/09-wuthering-waves-3-8-fase-2-mulai-3-desem.jpg",
       "postdun": {
         "post": "09f7277b-581c-4a98-9de8-25fa48142e31",
         "t": "2026-12-01T07:44:00+07:00",
-        "status": "perlu dicek",
-        "alasan": "Tanpa 🛒/kartu produk; judul vs gambar beda"
+        "status": "render ulang",
+        "alasan": "render ulang 2 Des: tambah produk affiliate, gambar resmi game",
+        "ulang": 1
       }
     },
     {

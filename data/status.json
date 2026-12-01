@@ -47,9 +47,9 @@
       "t": "2026-12-01T06:12:09+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "1/1 video jadi, siap di Hasil",
-      "t": "2026-12-01T19:17:37+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 6 video untuk 2026-11-30",
+      "t": "2026-12-02T03:30:03+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -108,6 +108,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T03:30:03+07:00",
+      "agen": "studio",
+      "pesan": "Render 6 video untuk 2026-11-30"
+    },
     {
       "t": "2026-12-01T19:17:37+07:00",
       "agen": "studio",
@@ -402,13 +407,8 @@
       "t": "2026-12-01T05:10:43+07:00",
       "agen": "copywriter",
       "pesan": "[Anak] Judul & deskripsi YouTube siap"
-    },
-    {
-      "t": "2026-12-01T05:10:43+07:00",
-      "agen": "narator",
-      "pesan": "[Anak] Naskah 2 video siap"
     }
   ],
-  "updated_at": "2026-12-01T19:17:37+07:00",
+  "updated_at": "2026-12-02T03:30:03+07:00",
   "kesimpulan_t": "2026-12-01T06:12:09+07:00"
 }
