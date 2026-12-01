@@ -47,9 +47,9 @@
       "t": "2026-12-02T06:11:59+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-02T06:06:23+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-02",
+      "t": "2026-12-02T06:13:52+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -108,6 +108,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T06:13:52+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-02"
+    },
     {
       "t": "2026-12-02T06:11:59+07:00",
       "agen": "bos",
@@ -402,13 +407,8 @@
       "t": "2026-12-01T06:29:55+07:00",
       "agen": "studio",
       "pesan": "Render video 9/10: Xenoblade Chronicles 3 edisi 4K ri"
-    },
-    {
-      "t": "2026-12-01T06:29:29+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Monster Hunter Wilds hadir di kons"
     }
   ],
-  "updated_at": "2026-12-02T06:11:59+07:00",
+  "updated_at": "2026-12-02T06:13:52+07:00",
   "kesimpulan_t": "2026-12-02T06:11:59+07:00"
 }
