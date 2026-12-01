@@ -26,8 +26,9 @@ yday=$(TZ=Asia/Jakarta date -d yesterday +%F 2>/dev/null || TZ=Asia/Jakarta date
     [ -f "data/kids/$d.json" ] || continue
     GP_PUBLISH=1 .venv/bin/python tools/render_video.py --channel kids --date "$d" --prune 14
   done
-  # YouTube Glitchplay (kisah Nabi) after the kids videos, same Asisten Studio
-  for d in "$yday" "$today"; do
+  # YouTube Glitchplay (kisah Nabi) after the kids videos, same Asisten Studio; data/sirah/ulang-*.json = re-renders
+  # of older episodes (e.g. for TikTok), rendered once and kept in a Release of their own
+  for d in "$yday" "$today" $(ls data/sirah/ulang-*.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.json$//'); do
     [ -f "data/sirah/$d.json" ] || continue
     GP_PUBLISH=1 .venv/bin/python tools/render_video.py --channel sirah --date "$d" --prune 30
   done

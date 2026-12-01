@@ -1652,6 +1652,11 @@ def render_item_photo(item, idx, date, outdir, tmp):
         if nabi_like and not isinstance(img, str) and img.suffix == ".jpg":
             # only the Prophet ﷺ gets the light: Gemini is told who is in the scene and returns his head only
             cover = detect_heads(img, scene=sc.get("prompt", ""))
+            if not cover:
+                # strict rule (user, 1 Des 2026): no white-robed head may ever show. When Gemini did not recognise the
+                # Prophet (e.g. a boy in a scene about his adult years), every white-robed figure's head is covered.
+                heads = detect_heads(img) or []
+                cover = [h for h in heads if h.get("white")] or None
         if isinstance(img, str):  # vector backdrop: one continuous moving scene
             scenes.append({"src": "", "start": round(s0, 3), "end": round(s1, 3), "vector": img.split(":", 1)[1]})
             continue
