@@ -260,8 +260,14 @@ dengan channel YouTube), urut:
   `"trailer": true` di 1–2 adegan untuk **cuplikan trailer resmi** (tanpa suara).
   Game mobile/konsol tetap tulis `"game"` dengan nama baku (`"Mobile Legends: Bang
   Bang"`, `"Free Fire"`, `"PUBG Mobile"`, `"Grand Theft Auto VI"`): kalau user
-  punya klip gameplay di Mac atau ada video gameplay berlisensi Creative Commons,
-  klip itu dipakai otomatis dengan kredit; kalau tidak ada, otomatis memakai `prompt`.
+  punya klip gameplay sendiri di Mac, klip itu dipakai; kalau tidak ada screenshot
+  resmi, otomatis memakai `prompt`.
+- **Bukan akun agregator** (user, 2 Des 2026, syarat monetisasi Instagram): konten harus
+  terasa **karya Glitchplay sendiri**, bukan unggah ulang. Pakai hanya materi resmi publisher
+  (screenshot/trailer resmi, gambar promo dari situs/kanal resmi game), foto streamer dari
+  kanal YouTube streamer itu sendiri, dan grafis/narasi buatan kita. **Jangan pernah** memakai
+  potongan video kreator lain (gameplay YouTuber, klip TikTok/IG orang lain, video
+  "Creative Commons" orang lain); Studio sudah tidak mengambilnya untuk reel IG.
   Hindari `"trailer": true` untuk game horor/berdarah (pakai screenshot saja).
 - **Utamakan gambar resmi game** (user, 2 Des 2026): untuk berita game tertentu, isi `"game"` di **sebagian besar
   adegan** (minimal adegan pertama), bukan hanya satu. Kalau kuota gambar AI habis, Studio otomatis memakai

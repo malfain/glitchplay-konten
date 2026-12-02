@@ -1529,7 +1529,9 @@ def render_item_photo(item, idx, date, outdir, tmp):
                 continue
             except Exception as e:
                 print(f"[klip] {game}: {e}", file=sys.stderr)
-        if game and (sc.get("trailer") or not steam_app_cached(game)):
+        # Instagram: never other creators' gameplay videos (user, 2 Des 2026): a feed built on re-uploaded clips can be
+        # flagged as an "aggregator" account and lose monetisation; official trailers/screenshots + our own graphics only
+        if game and CH["theme"] != "glitch" and (sc.get("trailer") or not steam_app_cached(game)):
             vid = pub / f"{key}-{n + 1:02d}.mp4"
             try:  # automatic gameplay: a gamer listed in channels.txt, else a Creative Commons video found by search
                 c = channel_clip(game, game_count.get(game, 0), vid)

@@ -53,8 +53,10 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
    layar hitam/rusak, teks keluar layar atau saling menimpa, teks menutupi wajah/kepala tokoh, gambar tidak
    nyambung dengan beritanya, **wajah orang buatan AI yang jelek** (IG: wajah AI **boleh** kalau bagus, kata user; gagal hanya
    kalau wajahnya rusak/aneh/cacat, menyerupai orang terkenal asli seperti pemain pro/streamer/artis, atau
-   tidak nyambung dengan berita). Maskot kartun channel dan gambar/klip resmi game (label "Gambar: <nama game>",
-   "Foto: …", "Klip: …") selalu boleh, atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi (aturan **ketat**): Nabi ﷺ **tidak boleh tampil
+   tidak nyambung dengan berita). Maskot kartun channel dan gambar/trailer resmi game (label "Gambar: <nama game>",
+   "Foto: …") selalu boleh; **IG gagal** kalau reel memakai video kreator lain (label "Klip: <nama
+   YouTuber/kreator>" yang bukan kanal resmi game/publisher; user, 2 Des 2026: hindari dianggap akun agregator,
+   perbaikan = isi `"game"` + hapus field render supaya dirender ulang dengan materi resmi), atau slide/kartu produk affiliate tidak ada (IG). Kisah Nabi (aturan **ketat**): Nabi ﷺ **tidak boleh tampil
    sebagai sosok** (hanya cahaya); gagal kalau ada sosok yang jelas dimaksud sebagai beliau, atau **orang
    berjubah putih mana pun yang kepalanya terlihat** (satu frame saja = gagal). Saat perbaikan otomatis, tulis
    ulang prompt: beliau = "a warm golden glowing orb of light", orang lain "in dark brown, indigo, green or maroon
