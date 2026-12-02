@@ -87,6 +87,8 @@ const CAST = {
   // Divisi TikTok
   tt_kurator: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#1b1512', top: 'tee', topC: 'accent', bottom: 'jeans', bottomC: '#34465f', shoes: '#f0efea', scale: 0.94 },
   tt_copy: { sex: 'm', skin: 'deep', hair: 'side', headphones: true, top: 'hoodie', topC: 'accent', bottom: 'cargo', bottomC: '#4b5141', shoes: '#f0efea', scale: 0.98 },
+  analis: { sex: 'm', skin: 'light', hair: 'short', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 0.98 },
+  an_strategi: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#1b1512', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.94 },
   tt_editor: { sex: 'f', skin: 'fair', hair: 'hijab', hijabC: '#2a3a4a', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },
   editor: { sex: 'm', skin: 'fair', hair: 'side', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3a3f4a', shoes: '#2b1b12', scale: 1.0 },
   affiliate: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#3a2418', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2b2d36', shoes: '#1d1d1f', scale: 0.95 },

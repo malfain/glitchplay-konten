@@ -468,6 +468,11 @@
   .rapat-pagi h3 { margin: 0 0 8px; font-size: 17px; }
   .rapat-pagi ol { margin: 0 0 12px; padding-left: 0; list-style: none; display: grid; gap: 8px; }
   .rapat-pagi li b { display: block; font-size: 13px; color: var(--muted); font-weight: 600; }
+  .analisa h3 { margin: 0 0 10px; font-size: 17px; }
+  .an-ch { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; margin-bottom: 12px; }
+  .an-ch b { font-size: 15px; } .an-ch .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+  .an-top { grid-column: 1 / -1; font-size: 13px; color: var(--muted); line-height: 18px; }
+  .an-list { margin: 6px 0 0; padding-left: 18px; font-size: 14px; } .an-list li { margin-bottom: 4px; }
   .rp-alert { background: #3a2a12; box-shadow: inset 3px 0 0 #ff9f0a; }
   .rapat-form { position: sticky; bottom: calc(58px + env(safe-area-inset-bottom)); background: var(--bg); padding: 10px 0 6px; display: grid; gap: 8px; }
   .rapat-form select, .rapat-form textarea { width: 100%; box-sizing: border-box; background: var(--card); color: var(--text); border: 1px solid var(--line);
@@ -620,6 +625,7 @@
     <h2 class="title">Rapat dengan Tim</h2>
     <p class="sub">Tanya kerjaan agen: kendala, jadwal, hasil konten. Dijawab dari data asli tim, biasanya 1–3 menit.</p>
     <div class="card rapat-pagi" id="rapatPagi" hidden></div>
+    <div class="card analisa" id="analisaCard" hidden></div>
     <div id="rapatList"></div>
     <form class="rapat-form" id="rapatForm">
       <select id="rapatKe" aria-label="Tanya ke"></select>
@@ -659,6 +665,8 @@ const AGENTS = {
   tt_kurator: { nama: "Kurator TikTok", peran: "Urutan Episode", emoji: "🎯", tugas: "Memilih video kisah Nabi berikutnya untuk TikTok @glitch_play0, menjaga urutan episode (mulai Eps 1) dan 6 tayangan per hari sampai menyusul YouTube. Sedang dijeda: TikTok belum mengizinkan posting publik lewat Postdun." },
   tt_copy:    { nama: "Copywriter TikTok", peran: "Caption TikTok", emoji: "🎵", tugas: "Menulis caption TikTok: judul episode, ringkasan singkat, dan hashtag #kisahnabi #fyp." },
   tt_editor:  { nama: "Editor TikTok", peran: "Cek & Jadwal TikTok", emoji: "📲", tugas: "Memeriksa video TikTok (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, tidak dobel) lalu menjadwalkannya di Postdun." },
+  analis:     { nama: "Analis Data", peran: "Analisa Sosmed", emoji: "📊", tugas: "Mengumpulkan angka performa YouTube tiap hari: subscriber & views setiap Short di channel Kisah Nabi dan fakta anak (data publik)." },
+  an_strategi:{ nama: "Strategist Performa", peran: "Rekomendasi Konten", emoji: "📈", tugas: "Membaca hasil Analis Data: video & topik YouTube mana yang paling banyak ditonton, lalu memberi rekomendasi ke Divisi YouTube dan melaporkannya di rapat pagi." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
@@ -668,6 +676,7 @@ const DIVISI = [
   { id: "ig", nama: "📸 Divisi Instagram", sub: "@glitchplayclips", ids: ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "editor"] },
   { id: "yt", nama: "▶️ Divisi YouTube", sub: "Kisah Nabi ﷺ + fakta anak", ids: ["yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor"] },
   { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
+  { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
 
@@ -783,7 +792,7 @@ async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
-    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff" };
+    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -1429,7 +1438,7 @@ function show(page, arg) {
   history.replaceState(null, "", "#" + page + (arg ? "/" + arg : ""));
   window.scrollTo(0, 0);
   if (page === "hasil") renderHasil(arg);
-  if (page === "rapat") { renderRapat(); loadPagi().then(drawPagi); }
+  if (page === "rapat") { renderRapat(); loadPagi().then(drawPagi); drawAnalisa(); }
   if (page === "kantor") maybeAutoPagi();
   document.body.classList.toggle("on-kantor", page === "kantor");
   if (page === "kantor") { fitKantor(); ensureHQ(); hq?.start(); } else hq?.stop();
@@ -1480,7 +1489,7 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
 }));
 /* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
    that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
-const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"],
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_an", "📈 Divisi Analisa"],
   ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
 const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
 const rapat = { items: [], poll: null };
@@ -1565,7 +1574,7 @@ $("#rapatForm").onsubmit = async (e) => {
 };
 
 /* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
-const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator" }[id] || id);
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis" }[id] || id);
 const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
 let pagi = null;
 async function loadPagi() {
@@ -1597,6 +1606,32 @@ async function playPagi() {
 }
 $("#hqMeetStop").onclick = (e) => { e.stopPropagation(); hq?.stopMeeting(); $("#hqMeet").hidden = true; };
 // first visit to Kantor after today's meeting: play it once
+/* ---------- Divisi Analisa: public YouTube numbers (data/analisa/youtube.json, refreshed by the render job) + the
+   morning analysis (data/analisa/<date>.json: findings & recommendations) */
+const fmtN = (n) => (n ?? null) === null ? "–" : Number(n).toLocaleString("id-ID");
+async function drawAnalisa() {
+  const box = $("#analisaCard");
+  let yt = null, an = null;
+  try { yt = await getJSON("data/analisa/youtube.json"); } catch {}
+  for (const d of [todayWIB(), new Date(Date.now() + 7 * 3600e3 - 864e5).toISOString().slice(0, 10)]) {
+    try { an = await getJSON(`data/analisa/${d}.json`); break; } catch {}
+  }
+  if (!yt && !an) { box.hidden = true; return; }
+  const NAMA = { sirah: "▶️ Glitchplay · Kisah Nabi ﷺ", kids: "▶️ GlitchPlayClips · fakta anak" };
+  const chs = Object.entries(yt?.channels || {}).map(([k, c]) => {
+    const vids = (c.videos || []).filter((v) => v.views != null);
+    const total = vids.reduce((a, v) => a + v.views, 0);
+    const top = [...vids].sort((a, b) => b.views - a.views)[0];
+    const naik = an?.youtube?.[k]?.naik_1hari;
+    return `<div class="an-ch"><b>${esc(NAMA[k] || k)}</b><span class="n">${fmtN(c.subscriber)} subscriber${naik ? ` (${naik > 0 ? "+" : ""}${fmtN(naik)})` : ""}</span>
+      <span class="an-top">${fmtN(total)} views dari ${vids.length} Shorts${top ? ` · terlaris: ${esc(top.judul.replace(/\s*#\S+/g, "").slice(0, 70))} (${fmtN(top.views)})` : ""}</span></div>`;
+  }).join("");
+  const list = (arr, f) => arr?.length ? `<ul class="an-list">${arr.map((x) => `<li>${esc(f(x))}</li>`).join("")}</ul>` : "";
+  box.hidden = false;
+  box.innerHTML = `<h3>📈 Analisa YouTube</h3>${chs}
+    ${an ? `<b>Temuan (${esc(fmtShort(an.tanggal))})</b>${list(an.temuan, (x) => x)}<b>Rekomendasi</b>${list(an.rekomendasi, (r) => r.isi || r)}` : `<p class="muted">Analisa lengkap pertama keluar besok pagi setelah rapat.</p>`}
+    <p class="muted" style="font-size:12px;margin:8px 0 0">Data publik YouTube, diperbarui ${esc(yt?.diperbarui ? fmtTime(yt.diperbarui) : "–")} WIB.</p>`;
+}
 async function maybeAutoPagi() {
   await loadPagi();
   drawPagi();

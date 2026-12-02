@@ -230,3 +230,8 @@ ada ciri wajah di prompt, `sumber` ≥ 2 URL. Validasi JSON, commit
 `konten sirah: <tanggal> (eps <n>)`, push ke `main`. Jangan ubah `index.html`,
 `scene/`, `tools/`, `assets/`, `video/`, `ROUTINE*.md`, `voice.md`, dan field
 `video`/`poster`/`video_durasi`/`video_suara`.
+
+## Masukan Divisi Analisa (2 Des 2026)
+
+Sebelum memilih topik, baca `data/analisa/` file tanggal terbaru (kalau ada): `temuan` dan `rekomendasi` dengan
+`"untuk": "kisah_nabi"`. Ikuti rekomendasinya selama tidak melanggar aturan di file ini (aturan di file ini selalu menang).

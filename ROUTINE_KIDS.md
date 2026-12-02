@@ -178,3 +178,8 @@ Jangan ubah `index.html`, `scene/`, `tools/`, `assets/`, `video/`, file
 `ROUTINE*.md`, `voice.md`, dan field `video`/`poster`/`video_durasi`/`video_suara`.
 
 Contoh lengkap: `data/kids/2026-11-20.json`.
+
+## Masukan Divisi Analisa (2 Des 2026)
+
+Sebelum memilih topik, baca `data/analisa/` file tanggal terbaru (kalau ada): `temuan` dan `rekomendasi` dengan
+`"untuk": "fakta_anak"`. Ikuti rekomendasinya selama tidak melanggar aturan di file ini (aturan di file ini selalu menang).

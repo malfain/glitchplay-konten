@@ -24,7 +24,7 @@ const ROW_A = -10.2;
 const ROW_B = -6.4;
 const DESK_DX = [-0.8, 0.8];
 const DESK_DX3 = [-1.6, 0, 1.6]; // three-desk cluster
-// 3 divisions (user, 1 Des 2026): row A = Instagram, row B west = YouTube, row B east = TikTok
+// divisions (user, 1–2 Des 2026): row A = Instagram, row B west = YouTube, row B east = TikTok, far east = Analisa
 const CLUSTERS = [
   { x: -9.3, z: ROW_A, ids: ['radar', 'detektif'] },
   { x: -3.1, z: ROW_A, ids: ['strategist', 'narator'] },
@@ -33,6 +33,7 @@ const CLUSTERS = [
   { x: -9.3, z: ROW_B, ids: ['yt_riset', 'yt_naskah', 'yt_qc'], dx: DESK_DX3 },
   { x: -3.1, z: ROW_B, ids: ['asisten', 'yt_editor'] },
   { x: 6.2, z: ROW_B, ids: ['tt_kurator', 'tt_copy', 'tt_editor'], dx: DESK_DX3 },
+  { x: 13.0, z: ROW_B, ids: ['analis', 'an_strategi'] },
 ];
 // [x, z] of each desk centre (monitor at -z, chair/seat at +z); the Bos works in the Ruang Owner
 const DESKS = { bos: [-12.4, 3.5] };
@@ -48,6 +49,7 @@ const ZONES = [
   { id: 'div_ig', name: '📸 Divisi Instagram', rect: [-12, 12, -11.6, -8.6], anchor: [0, 2.6, -11.7], count: true },
   { id: 'div_yt', name: '▶️ Divisi YouTube', rect: [-12, -1.2, -8.0, -5.0], anchor: [-6.4, 2.4, -7.9], count: true },
   { id: 'div_tt', name: '🎵 Divisi TikTok', rect: [3.4, 9.2, -8.0, -5.0], anchor: [6.2, 2.4, -7.9], count: true },
+  { id: 'div_an', name: '📈 Divisi Analisa', rect: [10.4, 15.6, -8.0, -5.0], anchor: [13.0, 2.4, -7.9], count: true },
   { id: 'owner', name: 'Ruang Owner · Bos', rect: [X0, WX, 2.6, SZ], anchor: [-12.4, 2.7, 2.8] },
   { id: 'rapat14', name: 'Rapat besar', rect: [X0, WX, -4, -0.6], anchor: [-12.5, 2.5, -3.7] },
   { id: 'rapat8', name: 'Rapat 8 orang', rect: [X0, WX, -0.6, 2.6], anchor: [-12.5, 2.5, -0.4] },
@@ -64,7 +66,7 @@ const LOUNGE = { minX: -3.5, maxX: 3.5, minZ: 7.6, maxZ: 8.4 }; // first-load id
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 4; // floor-plan version: snapshots from an older plan are ignored
+const SNAP_VER = 5; // floor-plan version: snapshots from an older plan are ignored
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -408,8 +410,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   wall(X0, 2.6, WX, 2.6);
   wall(X0, SZ, WX, SZ);
   wallWithDoors(WX, -4, SZ, [[-2.1, -0.95], [1.3, 2.45], [4.55, 5.75]], false);
-  // long table: 9 chairs a side + the head by the TV = 19 seats, so the whole team sits in the morning meeting
-  put(F.makeMeetingTable(5.4, 1.05, 9, { ends: 'head' }), -12.45, -2.3);
+  // long table: 10 chairs a side + the head by the TV = 21 seats, so the whole team sits in the morning meeting
+  put(F.makeMeetingTable(5.4, 1.05, 10, { ends: 'head' }), -12.45, -2.3);
   block(-12.45 - 2.75, -2.3 - 0.6, -12.45 + 2.75, -2.3 + 0.6); // table top only: the chairs are seats, the aisles stay walkable
   put(F.makeTV(), X0 + 0.02, -2.3, Math.PI / 2);
   put(F.makeMeetingTable(2.3, 1.0, 3), -12.6, 1.0);
@@ -982,10 +984,10 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   }
 
   // ---------------------------------------------------------------- rapat pagi (morning meeting in the Rapat besar room)
-  // Everyone walks into the big meeting room and sits: 19 chairs around the long table (Bos at the head by the TV).
+  // Everyone walks into the big meeting room and sits: 21 chairs around the long table (Bos at the head by the TV).
   // Then each speaker of the minutes talks in turn (speech bubble + talking pose), and afterwards
   // everybody goes back to what data/status.json says they are doing.
-  const MEET = { x: -12.45, z: -2.3, len: 5.4, depth: 1.05, perSide: 9 };
+  const MEET = { x: -12.45, z: -2.3, len: 5.4, depth: 1.05, perSide: 10 };
   const MEET_SEATS = [];
   {
     const zc = MEET.depth / 2 + 0.36;
@@ -1003,8 +1005,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   const MEET_STAND = [];
   for (const z of [-3.3, -1.5]) MEET_STAND.push([-9.3, z]); // overflow only (more agents than the 19 chairs)
   const MEET_ORDER = ['bos', 'editor', 'yt_editor', 'tt_kurator', 'strategist', 'yt_riset', 'tt_editor', 'qc', 'yt_qc', 'studio',
-    'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy'];
-  const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator' };
+    'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy', 'analis', 'an_strategi'];
+  const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator', div_an: 'analis' };
   let meeting = null;
   /** lines: [{dari, teks}] → plays the meeting; cb.onLine(i, line, speakerId) / cb.onEnd() */
   function playMeeting(lines, cb = {}) {
