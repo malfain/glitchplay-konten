@@ -47,9 +47,9 @@
       "t": "2026-12-03T06:12:02+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-03",
+      "t": "2026-12-03T06:13:00+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -118,6 +118,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:13:00+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-03"
+    },
     {
       "t": "2026-12-03T06:12:02+07:00",
       "agen": "bos",
@@ -412,13 +417,8 @@
       "t": "2026-12-02T06:26:33+07:00",
       "agen": "studio",
       "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-02T06:26:26+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Metro tutup GameCentral setelah 16"
     }
   ],
-  "updated_at": "2026-12-03T06:12:02+07:00",
+  "updated_at": "2026-12-03T06:13:00+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
