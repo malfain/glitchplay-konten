@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 22,
     "jalan": 0,
     "kelar": 0
   },
@@ -20,9 +20,9 @@
       "t": "2026-12-03T06:06:33+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-03T06:06:40+07:00"
+      "status": "selesai",
+      "aktivitas": "22 kandidat ditemukan",
+      "t": "2026-12-03T06:08:46+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -116,6 +116,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:08:46+07:00",
+      "agen": "radar",
+      "pesan": "22 kandidat ditemukan"
+    },
     {
       "t": "2026-12-03T06:06:40+07:00",
       "agen": "radar",
@@ -410,13 +415,8 @@
       "t": "2026-12-02T06:11:59+07:00",
       "agen": "affiliate",
       "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-02T06:11:59+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption selesai"
     }
   ],
-  "updated_at": "2026-12-03T06:06:40+07:00",
+  "updated_at": "2026-12-03T06:08:46+07:00",
   "kesimpulan_t": "2026-12-03T05:08:58+07:00"
 }
