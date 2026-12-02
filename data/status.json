@@ -11,14 +11,13 @@
     "kelar": 10
   },
   "kesimpulan_bos": [
-    "Eps 26 Badar, 27 Uhud, 28 Khandaq terbit",
-    "Jam posting 04:45, 12:30, 18:30"
+    "x"
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Shift selesai (Eps 26-28)",
-      "t": "2026-12-03T04:08:14+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Mulai shift fakta anak 2026-12-03",
+      "t": "2026-12-03T05:08:58+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,9 +70,9 @@
       "t": "2026-12-02T13:38:19+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset & cek fakta Eps 26-28 beres",
-      "t": "2026-12-03T04:07:44+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari topik ubur-ubur & tulang",
+      "t": "2026-12-03T05:08:58+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -117,6 +116,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T05:08:58+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari topik ubur-ubur & tulang"
+    },
+    {
+      "t": "2026-12-03T05:08:58+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Mulai shift fakta anak 2026-12-03"
+    },
     {
       "t": "2026-12-03T04:39:30+07:00",
       "agen": "asisten",
@@ -406,18 +415,8 @@
       "t": "2026-12-02T05:36:24+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 6 fakta seru gajah: belalai 40.000"
-    },
-    {
-      "t": "2026-12-02T05:36:23+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-02"
-    },
-    {
-      "t": "2026-12-02T05:10:25+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
     }
   ],
-  "updated_at": "2026-12-03T04:39:30+07:00",
-  "kesimpulan_t": "2026-12-03T04:08:14+07:00"
+  "updated_at": "2026-12-03T05:08:58+07:00",
+  "kesimpulan_t": "2026-12-03T05:08:58+07:00"
 }
