@@ -56,9 +56,9 @@
       "t": "2026-12-02T06:11:59+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "5/5 video jadi, siap di Hasil",
-      "t": "2026-12-02T08:46:33+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-03",
+      "t": "2026-12-03T04:22:35+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -117,6 +117,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T04:22:35+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-03"
+    },
     {
       "t": "2026-12-03T04:08:14+07:00",
       "agen": "bos",
@@ -411,13 +416,8 @@
       "t": "2026-12-02T05:09:03+07:00",
       "agen": "yt_riset",
       "pesan": "[Anak] 2 tema: gajah & kupu-kupu, fakta lolos"
-    },
-    {
-      "t": "2026-12-02T05:08:35+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
     }
   ],
-  "updated_at": "2026-12-03T04:08:14+07:00",
+  "updated_at": "2026-12-03T04:22:35+07:00",
   "kesimpulan_t": "2026-12-03T04:08:14+07:00"
 }
