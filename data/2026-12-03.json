@@ -1,0 +1,946 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Asphalt Legends tak bisa diunduh lagi di Indonesia sejak 1 Desember",
+      "ringkasan": "Gameloft menarik Asphalt Legends dari toko aplikasi Indonesia mulai 1 Desember 2026 dengan alasan persyaratan regulasi baru; pemain yang sudah memasang dilaporkan masih bisa main.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Asphalt Legends hilang di Indonesia gara-gara aturan baru",
+        "tiga_detik": "Asphalt Legends hilang dari Indonesia!",
+        "layar": "GAME BALAP INI MENGHILANG!",
+        "visual": "Mobil balap Asphalt Legends lalu layar tidak tersedia"
+      },
+      "hook_layar": "GAME BALAP INI MENGHILANG!",
+      "judul_cover": "*ASPHALT LEGENDS* HILANG DARI INDONESIA, GARA-GARA *ATURAN BARU*",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 34,
+      "naskah_vo": [
+        "Asphalt Legends hilang dari Indonesia!",
+        "Mulai satu Desember, game ini tidak bisa diunduh lagi.",
+        "Gameloft bilang, ada persyaratan regulasi baru.",
+        "Aturan yang mana? Gameloft belum jelaskan.",
+        "Komdigi juga belum kasih klarifikasi resmi.",
+        "Game Gameloft lain dilaporkan ikut hilang dari Play Store.",
+        "Kabar baiknya, yang sudah terpasang masih bisa main.",
+        "Belum ada kepastian kapan game ini balik lagi.",
+        "Buat pecinta balap, jangan hapus dulu game-nya, ya!",
+        "Tag temen yang main Asphalt, jangan sampai ikut hilang!"
+      ],
+      "subtitle": [
+        "Asphalt Legends hilang dari Indonesia!",
+        "Mulai 1 Desember, game ini tidak bisa diunduh lagi.",
+        "Gameloft bilang, ada persyaratan regulasi baru.",
+        "Aturan yang mana? Gameloft belum jelaskan.",
+        "Komdigi juga belum kasih klarifikasi resmi.",
+        "Game Gameloft lain dilaporkan ikut hilang dari Play Store.",
+        "Kabar baiknya, yang sudah terpasang masih bisa main.",
+        "Belum ada kepastian kapan game ini balik lagi.",
+        "Buat pecinta balap, jangan hapus dulu game-nya, ya!",
+        "Tag temen yang main Asphalt, jangan sampai ikut hilang!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ASPHALT LEGENDS HILANG!",
+          "visual": "logo"
+        },
+        {
+          "t": "0:04",
+          "teks": "SEJAK 1 DESEMBER",
+          "visual": "tanggal"
+        },
+        {
+          "t": "0:09",
+          "teks": "ALASAN: ATURAN BARU",
+          "visual": "regulasi"
+        },
+        {
+          "t": "0:14",
+          "teks": "KOMDIGI BELUM JAWAB",
+          "visual": "klarifikasi"
+        },
+        {
+          "t": "0:20",
+          "teks": "GAMELOFT LAIN IKUT?",
+          "visual": "play store"
+        },
+        {
+          "t": "0:26",
+          "teks": "YANG TERPASANG AMAN",
+          "visual": "aman"
+        },
+        {
+          "t": "0:31",
+          "teks": "TAG TEMEN BALAPMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Asphalt Legends",
+          "prompt": "A sleek sports car drifting at night on a neon city street, cinematic motion blur"
+        },
+        {
+          "kalimat": 2,
+          "game": "Asphalt Legends",
+          "prompt": "A smartphone showing an empty download page in a dark room, blue light"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A government office building in Jakarta at dusk, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Asphalt Legends",
+          "prompt": "A hand scrolling a phone app store with an empty grid of games"
+        },
+        {
+          "kalimat": 6,
+          "game": "Asphalt Legends",
+          "prompt": "A gamer smiling while playing a racing game on a phone, warm light"
+        },
+        {
+          "kalimat": 8,
+          "game": "Asphalt Legends",
+          "prompt": "Two friends sharing a phone showing a racing game, cozy room"
+        }
+      ],
+      "caption": "Asphalt Legends hilang di Indonesia gara-gara aturan baru, ini yang perlu kamu tahu! 🏎️ Sejak 1 Desember 2026, game balap Gameloft ini tidak bisa diunduh lagi dari toko aplikasi di Indonesia. Lewat pengumuman di dalam game, Gameloft menyebut alasannya persyaratan regulasi baru, tapi aturan yang dimaksud belum dijelaskan. Komdigi juga belum memberi klarifikasi resmi. Game Gameloft lain dilaporkan ikut hilang dari Play Store Indonesia. Pemain yang sudah memasang game ini masih bisa main. Kamu main Asphalt Legends juga? Tag temen balapmu di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#asphaltlegends",
+        "#gameloft",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/asphalt-legends-hilang-indonesia-gameloft-pp-tunas/"
+        },
+        {
+          "nama": "Gadgetren",
+          "url": "https://gadgetren.com/2026/12/02/terkendala-regulasi-gameloft-tarik-game-dari-play-store-indonesia-342747/"
+        },
+        {
+          "nama": "Gamebrott",
+          "url": "https://gamebrott.com/asphalt-legends-tak-lagi-tersedia-di-indonesia/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat main game balap mobile dengan suara mesin yang lebih nendang.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Bigetron berebut tiket Grand Finals PMGC 2026 di Group Red",
+      "ringkasan": "Bigetron by Vitality main di Group Red PMGC 2026 pada 2-3 Desember; tiga besar langsung ke Grand Finals Istanbul, AK Gold sudah lolos lebih dulu.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Bigetron berebut tiket Grand Finals PMGC 2026 di Istanbul",
+        "tiga_detik": "Bigetron tarung demi tiket Istanbul malam ini!",
+        "layar": "HARI TERAKHIR GROUP RED!",
+        "visual": "Logo PMGC dan trofi di arena"
+      },
+      "hook_layar": "HARI TERAKHIR GROUP RED!",
+      "judul_cover": "*BIGETRON* BEREBUT TIKET *GRAND FINALS PMGC* DI ISTANBUL, MALAM INI!",
+      "skor_viral": 8,
+      "jam_posting": "08:00",
+      "durasi_detik": 35,
+      "naskah_vo": [
+        "Bigetron tarung demi tiket Istanbul malam ini!",
+        "Siapin cemilan, ini bakal deg-degan!",
+        "Group Red digelar dua sampai tiga Desember, mulai sekitar jam tujuh malam.",
+        "AK Gold sudah lebih dulu lolos ke Grand Finals.",
+        "Mereka juara The Gauntlet dengan seratus delapan poin.",
+        "Bigetron harus finis tiga besar di grup.",
+        "Tiga besar langsung dapat tiket Grand Finals.",
+        "Peringkat empat sampai sebelas lanjut ke Last Chance.",
+        "Grand Finals digelar sebelas sampai tiga belas Desember.",
+        "Kirim ke squad PUBG kamu, dukung Bigetron ke Istanbul!"
+      ],
+      "subtitle": [
+        "Bigetron tarung demi tiket Istanbul malam ini!",
+        "Siapin cemilan, ini bakal deg-degan!",
+        "Group Red digelar 2 sampai 3 Desember, mulai sekitar jam 7 malam.",
+        "AK Gold sudah lebih dulu lolos ke Grand Finals.",
+        "Mereka juara The Gauntlet dengan 108 poin.",
+        "Bigetron harus finis 3 besar di grup.",
+        "3 besar langsung dapat tiket Grand Finals.",
+        "Peringkat 4 sampai 11 lanjut ke Last Chance.",
+        "Grand Finals digelar 11 sampai 13 Desember.",
+        "Kirim ke squad PUBG kamu, dukung Bigetron ke Istanbul!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BIGETRON VS ISTANBUL",
+          "visual": "tim"
+        },
+        {
+          "t": "0:05",
+          "teks": "GROUP RED: 2-3 DES",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:11",
+          "teks": "AK GOLD SUDAH LOLOS",
+          "visual": "ak gold"
+        },
+        {
+          "t": "0:16",
+          "teks": "108 POIN THE GAUNTLET",
+          "visual": "poin"
+        },
+        {
+          "t": "0:21",
+          "teks": "TOP 3 = GRAND FINALS",
+          "visual": "format"
+        },
+        {
+          "t": "0:27",
+          "teks": "RANK 4-11: LAST CHANCE",
+          "visual": "format"
+        },
+        {
+          "t": "0:31",
+          "teks": "FINALS 11-13 DESEMBER",
+          "visual": "istanbul"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "PUBG Mobile",
+          "prompt": "An esports arena with blue and red stage lights and a huge scoreboard, fans cheering"
+        },
+        {
+          "kalimat": 2,
+          "game": "PUBG Mobile",
+          "prompt": "Five young gamers in matching team jerseys focused on phones at a tournament desk"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A golden trophy on a stage with confetti falling, cinematic"
+        },
+        {
+          "kalimat": 6,
+          "game": "PUBG Mobile",
+          "prompt": "A night skyline of Istanbul with a glowing esports arena, cinematic"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A cheering crowd waving flags in a big esports hall, pink and cyan lights"
+        }
+      ],
+      "caption": "Bigetron berebut tiket Grand Finals PMGC 2026 di Istanbul, jangan sampai ketinggalan! 🔥 Bigetron by Vitality main di Group Red PMGC 2026 pada 2 sampai 3 Desember, mulai sekitar jam 19.00 WIB. AK Gold sudah lebih dulu lolos setelah juara The Gauntlet dengan 108 poin. Tiga besar Group Red langsung lolos ke Grand Finals, sedangkan peringkat 4 sampai 11 lanjut ke Last Chance. Grand Finals digelar 11 sampai 13 Desember di Istanbul. Kamu jagoin Bigetron? Tag temen PUBG Mobile kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#pmgc2026",
+        "#bigetron",
+        "#pubgmobile"
+      ],
+      "sumber": [
+        {
+          "nama": "esports.id",
+          "url": "https://www.esports.id/read/pmgc-2026-bigetron-mulai-bertanding-hari-ini-simak-jadwal-group-red-dan-cara-nontonnya-20098"
+        },
+        {
+          "nama": "Medcom",
+          "url": "https://www.medcom.id/teknologi/esports/aNr1MM2K-bigetron-main-di-group-red-pmgc-2026-siap-susul-ak-gold-ke-grand-finals"
+        },
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/pmgc-2026-ak-gold-grand-final-bigetron-group-red/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat komunikasi squad saat push rank PUBG Mobile.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Game Lokal",
+      "judul": "Demo game lokal ANDALAS hadir di Steam 6 Desember",
+      "ringkasan": "Busy Beaver Studio dari Tangerang Selatan membuka demo ANDALAS: Realms of Eternal Lights di Steam pada 6 Desember 2026 pukul 10.00 WIB; tanggal rilis penuh belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Demo game lokal ANDALAS hadir di Steam 6 Desember",
+        "tiga_detik": "Game lokal ANDALAS akhirnya bisa dicoba!",
+        "layar": "BUATAN TANGSEL, MAIN GRATIS!",
+        "visual": "Pemandangan fantasi ANDALAS"
+      },
+      "hook_layar": "BUATAN TANGSEL, MAIN GRATIS!",
+      "judul_cover": "*GAME LOKAL ANDALAS* AKHIRNYA ADA *DEMO* DI STEAM, MAIN 6 DESEMBER!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Game lokal ANDALAS akhirnya bisa dicoba!",
+        "Demonya terbuka di Steam, Minggu enam Desember.",
+        "Jamnya pukul sepuluh pagi WIB.",
+        "Ini action RPG buatan Busy Beaver Studio.",
+        "Studionya dari Tangerang Selatan, bangga banget!",
+        "Judul lengkapnya ANDALAS, Realms of Eternal Lights.",
+        "Di demo, kamu pakai dua wujud pertama karakter utama.",
+        "Demo ini belum mewakili kondisi final game.",
+        "Tanggal rilis penuhnya masih belum diumumkan.",
+        "Dukung game lokal, tag temen gamer kamu, ANDALAS nunggu dicoba!"
+      ],
+      "subtitle": [
+        "Game lokal ANDALAS akhirnya bisa dicoba!",
+        "Demonya terbuka di Steam, Minggu 6 Desember.",
+        "Jamnya pukul 10.00 WIB.",
+        "Ini action RPG buatan Busy Beaver Studio.",
+        "Studionya dari Tangerang Selatan, bangga banget!",
+        "Judul lengkapnya ANDALAS: Realms of Eternal Lights.",
+        "Di demo, kamu pakai 2 wujud pertama karakter utama.",
+        "Demo ini belum mewakili kondisi final game.",
+        "Tanggal rilis penuhnya masih belum diumumkan.",
+        "Dukung game lokal, tag temen gamer kamu, ANDALAS nunggu dicoba!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ANDALAS ADA DEMO!",
+          "visual": "game"
+        },
+        {
+          "t": "0:05",
+          "teks": "STEAM, MINGGU 6 DES",
+          "visual": "tanggal"
+        },
+        {
+          "t": "0:10",
+          "teks": "JAM 10.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:14",
+          "teks": "ACTION RPG LOKAL",
+          "visual": "genre"
+        },
+        {
+          "t": "0:19",
+          "teks": "DARI TANGERANG SELATAN",
+          "visual": "studio"
+        },
+        {
+          "t": "0:24",
+          "teks": "2 WUJUD PERTAMA",
+          "visual": "demo"
+        },
+        {
+          "t": "0:29",
+          "teks": "RILIS PENUH: BELUM ADA",
+          "visual": "rilis"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "ANDALAS : Realms of Eternal Lights",
+          "prompt": "A glowing fantasy forest with ancient ruins and floating lights, cinematic"
+        },
+        {
+          "kalimat": 1,
+          "game": "ANDALAS : Realms of Eternal Lights",
+          "trailer": true,
+          "prompt": "A gamer at a PC in a dark room playing a fantasy action RPG"
+        },
+        {
+          "kalimat": 3,
+          "game": "ANDALAS : Realms of Eternal Lights",
+          "prompt": "A hero silhouette with a glowing weapon facing a huge temple, cinematic"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A small indie game studio office with developers at monitors, warm light"
+        },
+        {
+          "kalimat": 6,
+          "game": "ANDALAS : Realms of Eternal Lights",
+          "prompt": "A mystical creature transforming in a burst of golden light"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends cheering around a PC monitor in a cozy gaming room"
+        }
+      ],
+      "caption": "Demo game lokal ANDALAS hadir di Steam 6 Desember, siap-siap download! 🔥 ANDALAS: Realms of Eternal Lights adalah action RPG buatan Busy Beaver Studio dari Tangerang Selatan. Demonya dibuka Minggu, 6 Desember 2026, pukul 10.00 WIB. Di demo, pemain bisa mencoba dua wujud pertama karakter utama, dan developernya bilang demo belum mewakili kondisi final. Tanggal rilis versi penuhnya masih belum diumumkan. Kamu bakal coba demo ANDALAS? Tag temen gamer kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#andalas",
+        "#gamelokal",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/demo-andalas-realms-of-eternal-lights-steam-6-desember/"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/3367720/ANDALAS_Realms_of_Eternal_Lights/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main demo dan game PC lokal dengan nyaman.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Marvel's Iron Man dari EA Motive tayang trailer perdana 3 Desember",
+      "ringkasan": "EA Motive dan Marvel Games menayangkan reveal trailer Marvel's Iron Man pada 3 Desember 2026 pukul 23.00 WIB; game aksi petualangan solo untuk PS5, Xbox Series X|S, dan PC, tanpa tanggal rilis.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Marvel's Iron Man dari EA Motive tayang trailer malam ini",
+        "tiga_detik": "Iron Man versi EA akhirnya muncul!",
+        "layar": "TONY STARK SIAP TERBANG!",
+        "visual": "Siluet armor merah emas"
+      },
+      "hook_layar": "TONY STARK SIAP TERBANG!",
+      "judul_cover": "GAME *MARVEL'S IRON MAN* DARI EA MOTIVE *TRAILER PERDANA* TAYANG MALAM INI",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Iron Man versi EA akhirnya muncul!",
+        "Namanya Marvel's Iron Man, buatan EA Motive.",
+        "Trailer perdananya tayang malam ini, jam sebelas WIB.",
+        "Ini game aksi petualangan solo, sudut pandang orang ketiga.",
+        "Platformnya PS lima, Xbox Series, dan PC.",
+        "Tanggal rilisnya belum ada.",
+        "Teaser singkat sudah nunjukin Tony Stark pakai armor.",
+        "Ini hasil kolaborasi EA Motive dan Marvel Games.",
+        "Pasang alarm, jangan sampai ketinggalan trailernya!",
+        "Tag temen penggemar Marvel, Iron Man siap terbang!"
+      ],
+      "subtitle": [
+        "Iron Man versi EA akhirnya muncul!",
+        "Namanya Marvel's Iron Man, buatan EA Motive.",
+        "Trailer perdananya tayang malam ini, jam 11 WIB.",
+        "Ini game aksi petualangan solo, sudut pandang orang ketiga.",
+        "Platformnya PS5, Xbox Series, dan PC.",
+        "Tanggal rilisnya belum ada.",
+        "Teaser singkat sudah nunjukin Tony Stark pakai armor.",
+        "Ini hasil kolaborasi EA Motive dan Marvel Games.",
+        "Pasang alarm, jangan sampai ketinggalan trailernya!",
+        "Tag temen penggemar Marvel, Iron Man siap terbang!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "IRON MAN VERSI EA!",
+          "visual": "game"
+        },
+        {
+          "t": "0:04",
+          "teks": "EA MOTIVE x MARVEL",
+          "visual": "studio"
+        },
+        {
+          "t": "0:08",
+          "teks": "TRAILER: JAM 23.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:13",
+          "teks": "AKSI SOLO, ORANG KETIGA",
+          "visual": "genre"
+        },
+        {
+          "t": "0:18",
+          "teks": "PS5, XBOX SERIES, PC",
+          "visual": "platform"
+        },
+        {
+          "t": "0:22",
+          "teks": "TANGGAL RILIS: BELUM ADA",
+          "visual": "rilis"
+        },
+        {
+          "t": "0:26",
+          "teks": "PASANG ALARM!",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A red and gold armored hero silhouette standing on a skyscraper at night, cinematic"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A giant cinema-style screen counting down in a dark room with glowing lights"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A futuristic high-tech workshop with holographic blueprints, blue light"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A PS5-style console, a gaming PC and a controller on a desk, neon lights"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A mechanical glove with glowing blue energy in close-up, cinematic"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A phone alarm lighting up a gamer's face in a dark room"
+        }
+      ],
+      "caption": "Marvel's Iron Man dari EA Motive tayang trailer malam ini, siap-siap! 🔥 EA dan Marvel Games menjadwalkan reveal trailer pada 3 Desember 2026 pukul 23.00 WIB. Marvel's Iron Man adalah game aksi petualangan solo sudut pandang orang ketiga untuk PS5, Xbox Series X|S, dan PC. Teaser singkat dan key art pertamanya sudah dirilis dan menunjukkan Tony Stark memakai armor. Tanggal rilis belum diumumkan. Kamu paling penasaran apa dari game Iron Man ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#ironman",
+        "#marvel",
+        "#eamotive"
+      ],
+      "sumber": [
+        {
+          "nama": "The Outer Haven",
+          "url": "https://www.theouterhaven.net/marvels-iron-man-trailer-tomorrow-platforms-confirmed/"
+        },
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/gaming-news/marvels-iron-man-game-from-ea-motive-suits-up-for-tomorrows-reveal-trailer"
+        },
+        {
+          "nama": "Shacknews",
+          "url": "https://www.shacknews.com/article/151529/marvels-iron-man-trailer-teaser-ea-motive"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nikmatin trailer dan game aksi dengan suara yang jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "RRQ dilaporkan punya roster baru Valorant untuk VCT Pacific 2027",
+      "ringkasan": "RRQ dilaporkan memakai Autumn dan xavi8k di roster VCT Pacific 2027 bersama Jemkin, Monyet, dan xffero; Kushy dan crazyguy keluar. Belum sepenuhnya resmi.",
+      "status_fakta": "rumor",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "RRQ disebut punya roster baru VCT Pacific 2027, ini namanya",
+        "tiga_detik": "RRQ siapkan wajah baru di Valorant!",
+        "layar": "DUA NAMA BARU MASUK!",
+        "visual": "Logo RRQ dan siluet lima pemain"
+      },
+      "hook_layar": "DUA NAMA BARU MASUK!",
+      "judul_cover": "*RRQ* DILAPORKAN PUNYA *ROSTER BARU* VALORANT, DUA NAMA BARU MASUK",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 34,
+      "naskah_vo": [
+        "RRQ siapkan wajah baru di Valorant!",
+        "Tim ini bakal main di VCT Pacific dua ribu dua puluh tujuh.",
+        "Tapi kabarnya masih belum sepenuhnya resmi.",
+        "Dua pemain baru dilaporkan gabung, Autumn dan xavi8k.",
+        "Autumn dari Australia, juara VCT Pacific Stage Dua.",
+        "xavi8k pemain Filipina yang jadi IGL.",
+        "Jemkin, Monyet, dan xffero tetap bertahan.",
+        "Kushy dan crazyguy dilaporkan keluar.",
+        "RRQ juga tetap jadi partner VCT Pacific.",
+        "Menurut kamu, wajah baru RRQ ini cukup garang? Komen!"
+      ],
+      "subtitle": [
+        "RRQ siapkan wajah baru di Valorant!",
+        "Tim ini bakal main di VCT Pacific 2027.",
+        "Tapi kabarnya masih belum sepenuhnya resmi.",
+        "Dua pemain baru dilaporkan gabung, Autumn dan xavi8k.",
+        "Autumn dari Australia, juara VCT Pacific Stage 2.",
+        "xavi8k pemain Filipina yang jadi IGL.",
+        "Jemkin, Monyet, dan xffero tetap bertahan.",
+        "Kushy dan crazyguy dilaporkan keluar.",
+        "RRQ juga tetap jadi partner VCT Pacific.",
+        "Menurut kamu, wajah baru RRQ ini cukup garang? Komen!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "RRQ ROSTER BARU?",
+          "visual": "valorant"
+        },
+        {
+          "t": "0:05",
+          "teks": "VCT PACIFIC 2027",
+          "visual": "turnamen"
+        },
+        {
+          "t": "0:10",
+          "teks": "BELUM 100% RESMI",
+          "visual": "status"
+        },
+        {
+          "t": "0:14",
+          "teks": "MASUK: AUTUMN",
+          "visual": "pemain"
+        },
+        {
+          "t": "0:19",
+          "teks": "MASUK: XAVI8K (IGL)",
+          "visual": "pemain"
+        },
+        {
+          "t": "0:24",
+          "teks": "BERTAHAN: 3 PEMAIN",
+          "visual": "inti"
+        },
+        {
+          "t": "0:29",
+          "teks": "KUSHY & CRAZYGUY KELUAR",
+          "visual": "keluar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Valorant",
+          "prompt": "A dark gaming room with five gaming PCs glowing red and gold, cinematic"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A mysterious sealed envelope glowing on a desk with a question mark light, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Valorant",
+          "prompt": "Two generic young esports players in team jerseys shaking hands on a stage"
+        },
+        {
+          "kalimat": 6,
+          "game": "Valorant",
+          "prompt": "Three esports players standing together in a locker room, dramatic lighting"
+        },
+        {
+          "kalimat": 8,
+          "game": "Valorant",
+          "prompt": "A huge esports arena with a red and gold stage and cheering fans"
+        }
+      ],
+      "caption": "RRQ disebut punya roster baru Valorant untuk VCT Pacific 2027, tapi masih belum sepenuhnya resmi! 👀 Laporan menyebut Autumn, pemain Australia juara VCT Pacific Stage 2, dan xavi8k, IGL asal Filipina, bergabung ke RRQ. Jemkin, Monyet, dan xffero dilaporkan tetap bertahan, sedangkan Kushy dan crazyguy keluar. RRQ juga tetap menjadi salah satu partner VCT Pacific untuk siklus 2027 sampai 2028. Roster ini masih berstatus laporan, jadi tunggu pengumuman resmi tim. Menurut kamu, lineup ini cukup garang? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#rrq",
+        "#valorant",
+        "#vctpacific"
+      ],
+      "sumber": [
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/rex-regum-qeon-completed-roster-for-vct-pacific-2027/en"
+        },
+        {
+          "nama": "LigaGame",
+          "url": "https://www.ligagame.tv/valorant/rrq-resmi-siapkan-roster-vct-pacific-2027-autumn-dan-xavi8k-jadi-senjata-baru-2"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat latihan aim ala pemain Valorant.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "State of Decay 3 dapat tanggal early access 2 Maret 2027",
+      "ringkasan": "State of Decay 3 masuk early access PC lewat Steam dan Xbox PC Game Preview pada 2 Maret 2027 dengan Secret Mode sebagai publisher baru.",
+      "status_fakta": "resmi",
+      "judul_cover": "*STATE OF DECAY 3* AKHIRNYA PUNYA TANGGAL, EARLY ACCESS *2 MARET 2027*",
+      "hook_layar": "ENAM TAHUN NUNGGU!",
+      "skor_viral": 8,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "State of Decay 3",
+          "n": 0,
+          "prompt": "A ruined small town overrun by zombies at dusk, survivors on a rooftop, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "State of Decay 3",
+          "n": 2,
+          "prompt": "A lone survivor with a flashlight in an abandoned house, no text"
+        }
+      },
+      "caption": "Enam tahun setelah diumumkan, State of Decay 3 akhirnya punya tanggal main! 🧟 Game zombie survival ini masuk early access pada 2 Maret 2027. Platformnya PC lewat Steam Early Access dan Xbox PC Game Preview. Penerbit barunya Secret Mode, yang juga memegang hak terbit dua game sebelumnya. Setelah early access, versi lengkap disiapkan untuk PS5, Xbox Series X|S, dan PC lewat Steam serta Epic Games Store. Tanggal rilis konsol belum diumumkan. Roadmap early access dijanjikan keluar awal 2027, dan developer menjanjikan pembaruan rutin. Kamu bakal ikut survive di early access? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#stateofdecay3",
+        "#zombie",
+        "#pcgaming"
+      ],
+      "sumber": [
+        {
+          "nama": "State of Decay (resmi)",
+          "url": "https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/"
+        },
+        {
+          "nama": "GamesBeat",
+          "url": "https://gamesbeat.com/state-of-decay-3-will-debut-on-early-access-on-march-2-in-deal-with-secret-mode/"
+        },
+        {
+          "nama": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/survival-horror/state-of-decay-3-lives-launching-in-early-access-on-steam-and-xbox-in-march-as-devs-promise-regular-significant-updates/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming buat bidik zombie di game survival PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Panzer Dragoon Zwei: Remake rilis 21 Januari 2027",
+      "ringkasan": "Panzer Dragoon Zwei: Remake mendapat tanggal rilis 21 Januari 2027 untuk PC dan konsol, lengkap dengan kontrol klasik dan modern.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PANZER DRAGOON ZWEI: REMAKE* RILIS *21 JANUARI 2027*, KONTROL KLASIK ATAU MODERN",
+      "hook_layar": "NAIK NAGA LAGI!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Panzer Dragoon Zwei: Remake",
+          "n": 0,
+          "prompt": "A rider on a giant blue dragon flying over a vast canyon, fantasy painting style, no text"
+        },
+        "lingkaran": {
+          "game": "Panzer Dragoon Zwei: Remake",
+          "n": 2,
+          "prompt": "Close-up of a glowing blue dragon eye, no text"
+        }
+      },
+      "caption": "Rail shooter naga legendaris Sega balik lagi! 🐉 Panzer Dragoon Zwei: Remake resmi punya tanggal rilis, yaitu 21 Januari 2027. Game ini rilis untuk PS5, Xbox Series, Nintendo Switch 2, dan PC lewat Steam, Epic Games Store, dan GOG. Harganya dilaporkan 24,99 dolar. Pemain bisa memilih kontrol klasik atau modern, dan soundtrack-nya diaransemen ulang oleh Saori Kobayashi. Remake dari game tahun 1996 ini juga sudah punya demo di Steam. Kamu pernah main versi aslinya? Cerita di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#panzerdragoon",
+        "#remake",
+        "#sega"
+      ],
+      "sumber": [
+        {
+          "nama": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/12/troubled-panzer-dragoon-ii-zwei-remake-takes-flight-january-21-on-pc-and-consoles"
+        },
+        {
+          "nama": "VGChartz",
+          "url": "https://www.vgchartz.com/article/469795/panzer-dragoon-zwei-remake-launches-january-21-2027-for-switch-2-ps5-xbox-series-and-pc/"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/panzer-dragoon-zwei-remake-january-21-2027/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nikmatin soundtrack remaster game rail shooter ini.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Trilogi BioShock dilaporkan masuk Game Pass 10 Desember",
+      "ringkasan": "Tiga game BioShock remastered dilaporkan masuk Xbox Game Pass pada 10 Desember 2026; tanggal belum diumumkan resmi oleh Microsoft.",
+      "status_fakta": "rumor",
+      "judul_cover": "*TRILOGI BIOSHOCK* DILAPORKAN MASUK *GAME PASS* 10 DESEMBER, BELUM RESMI",
+      "hook_layar": "MASIH RUMOR, YA!",
+      "skor_viral": 7,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "BioShock Infinite",
+          "n": 0,
+          "prompt": "A floating sky city with ornate buildings above the clouds, retro-futuristic painting, no text"
+        },
+        "lingkaran": {
+          "game": "BioShock Remastered",
+          "n": 1,
+          "prompt": "An art deco underwater city seen through a glass window, no text"
+        }
+      },
+      "caption": "Trilogi BioShock dilaporkan masuk Game Pass 10 Desember, tapi ini masih rumor! 👀 Laporan menyebut BioShock Remastered, BioShock 2 Remastered, dan BioShock Infinite: The Complete Edition bakal hadir di Xbox Game Pass. Ketiganya muncul di halaman Game Pass di Xbox Store setelah Microsoft mengumumkan daftar game bulan Desember. Tanggal 10 Desember berasal dari akun penggemar yang dikenal sebagai Klobrille, dan belum diumumkan resmi oleh Microsoft. Disebut tersedia di konsol, PC, dan cloud untuk tier tertentu. Tanggal itu sama dengan hari The Game Awards 2026. Tunggu pengumuman resmi Xbox, ya. Kamu bakal main ulang yang mana? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#bioshock",
+        "#gamepass",
+        "#xbox"
+      ],
+      "sumber": [
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/bioshock-xbox-game-pass-december-2026"
+        },
+        {
+          "nama": "Game Rant",
+          "url": "https://gamerant.com/bioshock-trilogy-game-pass-december-10-2026/"
+        },
+        {
+          "nama": "GameLoop",
+          "url": "https://gameloop.gg/articles/bioshock-game-pass-december-2026-every-entry-joining-xbox-coming-games-collection/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nikmatin atmosfer dan suara BioShock.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Professor Layton and the New World of Steam rilis 10 Desember",
+      "ringkasan": "Professor Layton and the New World of Steam rilis 10 Desember 2026 di PS5, Switch 2, Switch, dan PC; Level-5 menyatakan pengembangan sudah selesai.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PROFESSOR LAYTON AND THE NEW WORLD OF STEAM* RILIS *10 DESEMBER*, TEKA-TEKI TERBANYAK",
+      "hook_layar": "DEVELOPMENT SUDAH SELESAI!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Professor Layton and the New World of Steam",
+          "n": 0,
+          "prompt": "A gentleman in a top hat and a boy exploring a steampunk western town, storybook illustration, no text"
+        },
+        "lingkaran": {
+          "game": "Professor Layton and the New World of Steam",
+          "n": 2,
+          "prompt": "A mysterious ghost cowboy silhouette in a desert at night, no text"
+        }
+      },
+      "caption": "Profesor topi tinggi itu balik, dan rilisnya tinggal beberapa hari lagi! 🎩 Professor Layton and the New World of Steam rilis 10 Desember 2026 di PS5, Nintendo Switch 2, Switch, dan PC lewat Steam. Level-5 menyatakan pengembangannya sudah selesai dan launch trailer sudah tayang. Ceritanya terjadi setahun setelah Unwound Future, saat Layton dan Luke ke Steam Bison di Amerika dan terjebak misteri hantu koboi bernama Gunman Joe. Game ini disebut punya puzzle terbanyak dalam sejarah seri. Level-5 juga menyiapkan puzzle tambahan sepanjang setahun setelah rilis. Ini juga pertama kalinya seri Layton hadir di PS5 dan PC. Kamu tim Layton atau Luke? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#professorlayton",
+        "#level5",
+        "#nintendoswitch"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-launch-trailer"
+        },
+        {
+          "nama": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy"
+        },
+        {
+          "nama": "games.gg",
+          "url": "https://games.gg/news/professor-layton-and-the-new-world-of-steam-development-complete/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main puzzle di PC dengan nyaman.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "PC Gaming Show dan Devolver Direct tayang 3 Desember",
+      "ringkasan": "PC Gaming Show: Most Wanted 2026 tayang 3 Desember (12 siang PT) dengan hitungan 20 game PC paling ditunggu, disusul Devolver Direct: Volvy's Game Factory.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PC GAMING SHOW 2026* DAN *DEVOLVER DIRECT* TAYANG 3 DESEMBER, ADA 70 LEBIH GAME",
+      "hook_layar": "JADWAL NONTON DI WIB!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Thief: The Dark Project Remastered",
+          "n": 0,
+          "prompt": "A giant stage screen showing a countdown of PC games in a dark studio, pink and cyan lights, no text"
+        },
+        "lingkaran": {
+          "trailer": "Thief: The Dark Project Remastered",
+          "n": 0,
+          "prompt": "A gaming PC with glowing RGB lights, no text"
+        }
+      },
+      "caption": "Malam ini dua showcase game PC tayang beruntun, siap begadang! 🎮 PC Gaming Show: Most Wanted 2026 tayang 3 Desember pukul 12.00 siang waktu Pasifik, atau sekitar 03.00 WIB dini hari tanggal 4 Desember. Acaranya berisi hitungan 20 game PC paling ditunggu serta trailer dan kabar terbaru lebih dari 70 game. Yang sudah dikonfirmasi tampil antara lain trailer baru Thief: The Dark Project Remastered dan Street Witch, serta behind the scenes Stage Fright. Setelahnya ada Devolver Direct: Volvy's Game Factory pukul 14.00 PT, sekitar 05.00 WIB. Keduanya disiarkan lewat YouTube dan Twitch. Kamu bakal nonton atau nunggu rangkumannya? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#pcgamingshow",
+        "#devolverdirect",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/how-to-watch-the-pc-gaming-show-most-wanted-2026/"
+        },
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/pc-gaming-show-2026-most-wanted-set-for-december-3"
+        },
+        {
+          "nama": "Gematsu (Devolver)",
+          "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat setup PC gaming kamu.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    }
+  ]
+}
