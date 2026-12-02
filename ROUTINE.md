@@ -262,7 +262,7 @@ dengan channel YouTube), urut:
   Bang"`, `"Free Fire"`, `"PUBG Mobile"`, `"Grand Theft Auto VI"`): kalau user
   punya klip gameplay sendiri di Mac, klip itu dipakai; kalau tidak ada screenshot
   resmi, otomatis memakai `prompt`.
-- **Bukan akun agregator** (user, 2 Des 2026, syarat monetisasi Instagram): konten harus
+- **Bukan akun agregator** (user, 2 Des 2026, berlaku untuk konten mulai 3 Des 2026; syarat monetisasi Instagram): konten harus
   terasa **karya Glitchplay sendiri**, bukan unggah ulang. Pakai hanya materi resmi publisher
   (screenshot/trailer resmi, gambar promo dari situs/kanal resmi game), foto streamer dari
   kanal YouTube streamer itu sendiri, dan grafis/narasi buatan kita. **Jangan pernah** memakai
