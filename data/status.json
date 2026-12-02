@@ -1,23 +1,25 @@
 {
   "run": {
     "date": "2026-12-03",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2026-12-03T06:06:33+07:00",
-    "finished_at": null
+    "finished_at": "2026-12-03T06:12:02+07:00"
   },
   "tasks": {
-    "antri": 10,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 10
   },
   "kesimpulan_bos": [
-    "x"
+    "Isi: 5 reel (Asphalt Legends hilang dari Indonesia, ANDALAS, Iron Man, Mega Squad Survivors, RRQ) + 5 gambar",
+    "Urutan posting: Asphalt 12:00 dan ANDALAS 19:30 (skor tertinggi)",
+    "Catatan: IGN SEA tidak bisa diakses, 5 gambar bersumber media lain; RRQ & BioShock berstatus rumor"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2026-12-03T06:12:02+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -40,9 +42,9 @@
       "t": "2026-12-03T06:11:06+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten terbit di Hasil",
+      "t": "2026-12-03T06:12:02+07:00"
     },
     "studio": {
       "status": "idle",
@@ -116,6 +118,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:12:02+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-12-03T06:12:02+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
+    {
+      "t": "2026-12-03T06:12:02+07:00",
+      "agen": "qc",
+      "pesan": "10 konten terbit di Hasil"
+    },
+    {
+      "t": "2026-12-03T06:12:02+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan & validasi JSON"
+    },
     {
       "t": "2026-12-03T06:11:06+07:00",
       "agen": "affiliate",
@@ -395,28 +417,8 @@
       "t": "2026-12-02T06:26:26+07:00",
       "agen": "studio",
       "pesan": "Render video 10/10: Metro tutup GameCentral setelah 16"
-    },
-    {
-      "t": "2026-12-02T06:26:21+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Valve perpanjang Act 1 event Carni"
-    },
-    {
-      "t": "2026-12-02T06:26:16+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Todd Howard: The Elder Scrolls VI "
-    },
-    {
-      "t": "2026-12-02T06:26:10+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: Xbox dilaporkan hampir menjual Ark"
-    },
-    {
-      "t": "2026-12-02T06:26:02+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Studio Spec Ops: The Line, Yager, "
     }
   ],
-  "updated_at": "2026-12-03T06:11:06+07:00",
-  "kesimpulan_t": "2026-12-03T05:08:58+07:00"
+  "updated_at": "2026-12-03T06:12:02+07:00",
+  "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }

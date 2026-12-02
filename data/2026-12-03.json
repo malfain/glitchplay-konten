@@ -142,140 +142,6 @@
       ]
     },
     {
-      "segmen": "esports",
-      "kategori": "Esports",
-      "judul": "Bigetron berebut tiket Grand Finals PMGC 2026 di Group Red",
-      "ringkasan": "Bigetron by Vitality main di Group Red PMGC 2026 pada 2-3 Desember; tiga besar langsung ke Grand Finals Istanbul, AK Gold sudah lolos lebih dulu.",
-      "status_fakta": "resmi",
-      "hook_formula": "The Deadline",
-      "hook": {
-        "judul": "Bigetron berebut tiket Grand Finals PMGC 2026 di Istanbul",
-        "tiga_detik": "Bigetron tarung demi tiket Istanbul malam ini!",
-        "layar": "HARI TERAKHIR GROUP RED!",
-        "visual": "Logo PMGC dan trofi di arena"
-      },
-      "hook_layar": "HARI TERAKHIR GROUP RED!",
-      "judul_cover": "*BIGETRON* BEREBUT TIKET *GRAND FINALS PMGC* DI ISTANBUL, MALAM INI!",
-      "skor_viral": 8,
-      "jam_posting": "08:00",
-      "durasi_detik": 35,
-      "naskah_vo": [
-        "Bigetron tarung demi tiket Istanbul malam ini!",
-        "Siapin cemilan, ini bakal deg-degan!",
-        "Group Red digelar dua sampai tiga Desember, mulai sekitar jam tujuh malam.",
-        "AK Gold sudah lebih dulu lolos ke Grand Finals.",
-        "Mereka juara The Gauntlet dengan seratus delapan poin.",
-        "Bigetron harus finis tiga besar di grup.",
-        "Tiga besar langsung dapat tiket Grand Finals.",
-        "Peringkat empat sampai sebelas lanjut ke Last Chance.",
-        "Grand Finals digelar sebelas sampai tiga belas Desember.",
-        "Kirim ke squad PUBG kamu, dukung Bigetron ke Istanbul!"
-      ],
-      "subtitle": [
-        "Bigetron tarung demi tiket Istanbul malam ini!",
-        "Siapin cemilan, ini bakal deg-degan!",
-        "Group Red digelar 2 sampai 3 Desember, mulai sekitar jam 7 malam.",
-        "AK Gold sudah lebih dulu lolos ke Grand Finals.",
-        "Mereka juara The Gauntlet dengan 108 poin.",
-        "Bigetron harus finis 3 besar di grup.",
-        "3 besar langsung dapat tiket Grand Finals.",
-        "Peringkat 4 sampai 11 lanjut ke Last Chance.",
-        "Grand Finals digelar 11 sampai 13 Desember.",
-        "Kirim ke squad PUBG kamu, dukung Bigetron ke Istanbul!"
-      ],
-      "teks_layar": [
-        {
-          "t": "0:00",
-          "teks": "BIGETRON VS ISTANBUL",
-          "visual": "tim"
-        },
-        {
-          "t": "0:05",
-          "teks": "GROUP RED: 2-3 DES",
-          "visual": "jadwal"
-        },
-        {
-          "t": "0:11",
-          "teks": "AK GOLD SUDAH LOLOS",
-          "visual": "ak gold"
-        },
-        {
-          "t": "0:16",
-          "teks": "108 POIN THE GAUNTLET",
-          "visual": "poin"
-        },
-        {
-          "t": "0:21",
-          "teks": "TOP 3 = GRAND FINALS",
-          "visual": "format"
-        },
-        {
-          "t": "0:27",
-          "teks": "RANK 4-11: LAST CHANCE",
-          "visual": "format"
-        },
-        {
-          "t": "0:31",
-          "teks": "FINALS 11-13 DESEMBER",
-          "visual": "istanbul"
-        }
-      ],
-      "adegan": [
-        {
-          "kalimat": 0,
-          "game": "PUBG Mobile",
-          "prompt": "An esports arena with blue and red stage lights and a huge scoreboard, fans cheering"
-        },
-        {
-          "kalimat": 2,
-          "game": "PUBG Mobile",
-          "prompt": "Five young gamers in matching team jerseys focused on phones at a tournament desk"
-        },
-        {
-          "kalimat": 4,
-          "prompt": "A golden trophy on a stage with confetti falling, cinematic"
-        },
-        {
-          "kalimat": 6,
-          "game": "PUBG Mobile",
-          "prompt": "A night skyline of Istanbul with a glowing esports arena, cinematic"
-        },
-        {
-          "kalimat": 8,
-          "prompt": "A cheering crowd waving flags in a big esports hall, pink and cyan lights"
-        }
-      ],
-      "caption": "Bigetron berebut tiket Grand Finals PMGC 2026 di Istanbul, jangan sampai ketinggalan! 🔥 Bigetron by Vitality main di Group Red PMGC 2026 pada 2 sampai 3 Desember, mulai sekitar jam 19.00 WIB. AK Gold sudah lebih dulu lolos setelah juara The Gauntlet dengan 108 poin. Tiga besar Group Red langsung lolos ke Grand Finals, sedangkan peringkat 4 sampai 11 lanjut ke Last Chance. Grand Finals digelar 11 sampai 13 Desember di Istanbul. Kamu jagoin Bigetron? Tag temen PUBG Mobile kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
-      "hashtags": [
-        "#esportsindonesia",
-        "#pmgc2026",
-        "#bigetron",
-        "#pubgmobile"
-      ],
-      "sumber": [
-        {
-          "nama": "esports.id",
-          "url": "https://www.esports.id/read/pmgc-2026-bigetron-mulai-bertanding-hari-ini-simak-jadwal-group-red-dan-cara-nontonnya-20098"
-        },
-        {
-          "nama": "Medcom",
-          "url": "https://www.medcom.id/teknologi/esports/aNr1MM2K-bigetron-main-di-group-red-pmgc-2026-siap-susul-ak-gold-ke-grand-finals"
-        },
-        {
-          "nama": "Gimbot",
-          "url": "https://www.gimbot.com/pmgc-2026-ak-gold-grand-final-bigetron-group-red/"
-        }
-      ],
-      "shopee": [
-        {
-          "katalog": "6ey5i9a1",
-          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
-          "alasan": "Headset buat komunikasi squad saat push rank PUBG Mobile.",
-          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
-        }
-      ]
-    },
-    {
       "segmen": "game",
       "kategori": "Game Lokal",
       "judul": "Demo game lokal ANDALAS hadir di Steam 6 Desember",
@@ -547,6 +413,144 @@
       ]
     },
     {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Mega Squad Survivors rilis Februari 2027, sudah ada bahasa Indonesia",
+      "ringkasan": "Mega Squad Survivors, bullet heaven bertema Tiga Kerajaan dari studio Korea Plotrick, rilis di Steam Februari 2027 dengan antarmuka bahasa Indonesia, dan demo gratis tersedia di Steam.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Mega Squad Survivors rilis Februari 2027, ada bahasa Indonesia",
+        "tiga_detik": "Game survivors ini ngerti bahasa Indonesia!",
+        "layar": "DEMO GRATIS, BAHASA INDONESIA!",
+        "visual": "Pasukan kecil melawan gelombang musuh"
+      },
+      "hook_layar": "DEMO GRATIS, BAHASA INDONESIA!",
+      "judul_cover": "*MEGA SQUAD SURVIVORS* RILIS FEBRUARI 2027, SUDAH ADA *BAHASA INDONESIA*",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Game survivors ini ngerti bahasa Indonesia!",
+        "Namanya Mega Squad Survivors.",
+        "Ini bullet heaven bertema Tiga Kerajaan.",
+        "Dibuat studio Korea kecil bernama Plotrick.",
+        "Rilis di Steam bulan Februari dua ribu dua puluh tujuh.",
+        "Antarmuka game-nya sudah ada bahasa Indonesia.",
+        "Suara dan subtitle belum ada bahasa Indonesia.",
+        "Demo gratisnya sudah bisa dicoba di Steam.",
+        "Tag temen yang suka game survivors, ini pasukan baru!"
+      ],
+      "subtitle": [
+        "Game survivors ini ngerti bahasa Indonesia!",
+        "Namanya Mega Squad Survivors.",
+        "Ini bullet heaven bertema Tiga Kerajaan.",
+        "Dibuat studio Korea kecil bernama Plotrick.",
+        "Rilis di Steam bulan Februari 2027.",
+        "Antarmuka game-nya sudah ada bahasa Indonesia.",
+        "Suara dan subtitle belum ada bahasa Indonesia.",
+        "Demo gratisnya sudah bisa dicoba di Steam.",
+        "Tag temen yang suka game survivors, ini pasukan baru!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ADA BAHASA INDONESIA!",
+          "visual": "bahasa"
+        },
+        {
+          "t": "0:04",
+          "teks": "MEGA SQUAD SURVIVORS",
+          "visual": "game"
+        },
+        {
+          "t": "0:08",
+          "teks": "BULLET HEAVEN 3 KERAJAAN",
+          "visual": "genre"
+        },
+        {
+          "t": "0:13",
+          "teks": "STUDIO KOREA: PLOTRICK",
+          "visual": "studio"
+        },
+        {
+          "t": "0:18",
+          "teks": "RILIS STEAM: FEB 2027",
+          "visual": "rilis"
+        },
+        {
+          "t": "0:23",
+          "teks": "UI INDONESIA, SUARA BELUM",
+          "visual": "bahasa"
+        },
+        {
+          "t": "0:28",
+          "teks": "DEMO GRATIS DI STEAM",
+          "visual": "demo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mega Squad Survivors",
+          "prompt": "A small army of warriors surrounded by waves of enemies on an ancient battlefield, stylized illustration"
+        },
+        {
+          "kalimat": 2,
+          "game": "Mega Squad Survivors",
+          "trailer": true,
+          "prompt": "Ancient Chinese-style warriors fighting on a misty battlefield, cinematic"
+        },
+        {
+          "kalimat": 3,
+          "game": "Mega Squad Survivors",
+          "prompt": "A squad of soldiers in traditional armor charging through a misty field"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A smartphone and PC screen showing a language settings menu, soft light, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Mega Squad Survivors",
+          "prompt": "A gamer at a PC trying a free game demo, dark room with RGB lights"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends cheering together around a gaming PC, warm light"
+        }
+      ],
+      "caption": "Game survivors ini ngerti bahasa Indonesia, namanya Mega Squad Survivors! 🔥 Bullet heaven bertema Tiga Kerajaan dari studio Korea Plotrick ini rilis di Steam pada Februari 2027. Antarmuka game sudah mendukung bahasa Indonesia, tapi belum ada suara dan subtitle bahasa Indonesia. Demo gratisnya sudah bisa dicoba di Steam. Kamu bakal coba demonya? Tag temen yang suka game survivors!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#megasquadsurvivors",
+        "#steam",
+        "#indiegame"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/4603450/Mega_Squad_Survivors/"
+        },
+        {
+          "nama": "HappyGamer",
+          "url": "https://happygamer.com/mega-squad-survivors-release-date-demo-chapter-1-191339/"
+        },
+        {
+          "nama": "itch.io",
+          "url": "https://plotrick.itch.io/mega-squad-survivors"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main game survivors di PC dengan nyaman.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
       "segmen": "esports",
       "kategori": "Esports",
       "judul": "RRQ dilaporkan punya roster baru Valorant untuk VCT Pacific 2027",
@@ -686,7 +690,7 @@
       "status_fakta": "resmi",
       "judul_cover": "*STATE OF DECAY 3* AKHIRNYA PUNYA TANGGAL, EARLY ACCESS *2 MARET 2027*",
       "hook_layar": "ENAM TAHUN NUNGGU!",
-      "skor_viral": 8,
+      "skor_viral": 7,
       "jam_posting": "07:00",
       "gambar": {
         "utama": {
@@ -787,7 +791,7 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Promo/Diskon",
-      "judul": "Trilogi BioShock dilaporkan masuk Game Pass 10 Desember",
+      "judul": "Trilogi BioShock dilaporkan segera hadir lewat langganan 10 Desember",
       "ringkasan": "Tiga game BioShock remastered dilaporkan masuk Xbox Game Pass pada 10 Desember 2026; tanggal belum diumumkan resmi oleh Microsoft.",
       "status_fakta": "rumor",
       "judul_cover": "*TRILOGI BIOSHOCK* DILAPORKAN MASUK *GAME PASS* 10 DESEMBER, BELUM RESMI",
@@ -840,7 +844,7 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Rilis Game",
-      "judul": "Professor Layton and the New World of Steam rilis 10 Desember",
+      "judul": "Professor Layton seri baru rilis 10 Desember di PS5, Switch 2, dan PC",
       "ringkasan": "Professor Layton and the New World of Steam rilis 10 Desember 2026 di PS5, Switch 2, Switch, dan PC; Level-5 menyatakan pengembangan sudah selesai.",
       "status_fakta": "resmi",
       "judul_cover": "*PROFESSOR LAYTON AND THE NEW WORLD OF STEAM* RILIS *10 DESEMBER*, TEKA-TEKI TERBANYAK",
