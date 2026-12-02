@@ -30,9 +30,9 @@
       "t": "2026-12-03T06:08:49+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah 5 reel",
+      "t": "2026-12-03T06:11:00+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -116,6 +116,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:11:00+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah 5 reel"
+    },
     {
       "t": "2026-12-03T06:08:51+07:00",
       "agen": "strategist",
@@ -410,13 +415,8 @@
       "t": "2026-12-02T06:13:53+07:00",
       "agen": "studio",
       "pesan": "Render video 1/10: DMZ Modern Warfare 4 dapat mode Pv"
-    },
-    {
-      "t": "2026-12-02T06:13:52+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-02"
     }
   ],
-  "updated_at": "2026-12-03T06:08:51+07:00",
+  "updated_at": "2026-12-03T06:11:00+07:00",
   "kesimpulan_t": "2026-12-03T05:08:58+07:00"
 }
