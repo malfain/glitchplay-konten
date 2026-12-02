@@ -20,9 +20,9 @@
       "t": "2026-12-03T06:06:33+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-03T06:06:40+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -116,6 +116,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:06:40+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-03T06:06:33+07:00",
       "agen": "bos",
@@ -410,13 +415,8 @@
       "t": "2026-12-02T06:11:59+07:00",
       "agen": "copywriter",
       "pesan": "10 caption selesai"
-    },
-    {
-      "t": "2026-12-02T06:11:59+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah reel selesai"
     }
   ],
-  "updated_at": "2026-12-03T06:06:33+07:00",
+  "updated_at": "2026-12-03T06:06:40+07:00",
   "kesimpulan_t": "2026-12-03T05:08:58+07:00"
 }
