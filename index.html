@@ -438,7 +438,7 @@
   /* bottom nav: classic iOS tab bar, edge-attached, opaque, hairline on top */
   nav.tabs { --tint: #0a84ff; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: #121212;
              box-shadow: 0 calc(-1 * var(--hair)) 0 var(--line); padding: 0 max(8px, env(safe-area-inset-left)) env(safe-area-inset-bottom) max(8px, env(safe-area-inset-right));
-             display: grid; grid-template-columns: repeat(5, minmax(0, 96px)); justify-content: center; }
+             display: grid; grid-template-columns: repeat(6, minmax(0, 96px)); justify-content: center; }
   nav.tabs .tab-pill { display: none; }
   nav.tabs button { background: none; border: 0; height: 49px; padding: 5px 0 0; cursor: pointer; display: flex; flex-direction: column;
                     align-items: center; justify-content: flex-start; gap: 3px; position: relative; color: var(--gray);
@@ -449,6 +449,20 @@
   nav.tabs button.active svg { fill: currentColor; fill-opacity: 0.3; }
   nav.tabs .badge { top: 2px; right: calc(50% - 24px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #ff3b30; color: #fff;
                     font: 600 12px/18px var(--font); }
+  /* rapat: chat with the team */
+  #rapatList { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .rp-q, .rp-a { max-width: 86%; padding: 10px 14px; border-radius: 18px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .rp-q { align-self: flex-end; background: #0a84ff; color: #fff; border-bottom-right-radius: 6px; }
+  .rp-a { align-self: flex-start; background: var(--card-2); border-bottom-left-radius: 6px; }
+  .rp-meta { font-size: 12px; line-height: 16px; color: var(--muted); margin-bottom: 3px; }
+  .rp-q .rp-meta { color: rgba(255,255,255,.75); }
+  .rp-wait { color: var(--muted); font-style: italic; }
+  .rapat-form { position: sticky; bottom: calc(58px + env(safe-area-inset-bottom)); background: var(--bg); padding: 10px 0 6px; display: grid; gap: 8px; }
+  .rapat-form select, .rapat-form textarea { width: 100%; box-sizing: border-box; background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 12px; padding: 10px 12px; font: 400 16px/1.35 var(--font); }
+  .rapat-row { display: flex; gap: 8px; align-items: flex-end; }
+  .rapat-row textarea { flex: 1; resize: none; }
+  .rapat-row .btn { flex: none; height: 44px; padding: 0 18px; }
   @media (prefers-contrast: more) { nav.tabs { box-shadow: 0 -1px 0 #8e8e93; } :root { --line: #545458; } }
 
   /* hover only where a real pointer can hover (no sticky states after a tap) */
@@ -586,6 +600,19 @@
     <p class="sub">Catatan apa yang dikerjakan tiap agen, terbaru di atas.</p>
     <div class="card list"><ul class="feed" id="feed"></ul></div>
   </section>
+
+  <!-- RAPAT -->
+  <section class="page" id="p-rapat">
+    <div class="eyebrow">Ruang Rapat <span class="chip" id="rapatChip">tanya tim</span></div>
+    <h2 class="title">Rapat dengan Tim</h2>
+    <p class="sub">Tanya kerjaan agen: kendala, jadwal, hasil konten. Dijawab dari data asli tim, biasanya 1–3 menit.</p>
+    <div id="rapatList"></div>
+    <form class="rapat-form" id="rapatForm">
+      <select id="rapatKe" aria-label="Tanya ke"></select>
+      <div class="rapat-row"><textarea id="rapatTanya" rows="2" maxlength="600" placeholder="Mis. ada kendala hari ini?"></textarea>
+      <button class="btn" id="rapatKirim" type="submit">Kirim</button></div>
+    </form>
+  </section>
 </div>
 
 <div class="scrim" id="scrim"></div>
@@ -598,6 +625,7 @@
   <button data-p="jadwal"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/></svg>Jadwal</button>
   <button data-p="hasil"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>Hasil<span class="badge" id="tabBadge" hidden></span></button>
   <button data-p="log"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Log</button>
+  <button data-p="rapat"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M14.5 20a4.5 4.5 0 0 1 6.5-4"/></svg>Rapat<span class="badge" id="rapatBadge" hidden></span></button>
 </nav>
 
 <script>
@@ -1387,6 +1415,7 @@ function show(page, arg) {
   history.replaceState(null, "", "#" + page + (arg ? "/" + arg : ""));
   window.scrollTo(0, 0);
   if (page === "hasil") renderHasil(arg);
+  if (page === "rapat") renderRapat();
   document.body.classList.toggle("on-kantor", page === "kantor");
   if (page === "kantor") { fitKantor(); ensureHQ(); hq?.start(); } else hq?.stop();
 }
@@ -1434,16 +1463,79 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
   try { localStorage.setItem("gp-ch", state.ch); } catch {}
   show("hasil");
 }));
+/* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
+   that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"],
+  ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
+const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
+const rapat = { items: [], poll: null };
+const rapatStamp = () => { const d = new Date(Date.now() + 7 * 3600e3).toISOString(); return d.slice(0, 19).replace(/[-:]/g, "").replace("T", "-") + "-" + Math.random().toString(36).slice(2, 6); };
+async function ghText(path) { const f = await gh(`contents/${path}?ref=main`); return b64ToText(f.content); }
+async function ghList(dir) { try { return (await gh(`contents/${dir}?ref=main`)).filter((f) => f.name.endsWith(".json")).map((f) => f.name.slice(0, -5)); } catch (e) { if (e.status === 404) return []; throw e; } }
+function drawRapat() {
+  const box = $("#rapatList");
+  if (!rapat.items.length) { box.innerHTML = `<div class="empty">Belum ada rapat. Tulis pertanyaan di bawah, misalnya "ada kendala hari ini?"</div>`; return; }
+  box.innerHTML = rapat.items.map((r) => {
+    const who = r.jawab ? (AGENTS[r.jawab.dari] ? `${AGENTS[r.jawab.dari].emoji} ${AGENTS[r.jawab.dari].nama}` : keName(r.jawab.dari)) : keName(r.ke);
+    return `<div class="rp-q"><div class="rp-meta">Kamu → ${esc(keName(r.ke))} · ${esc(fmtTime(r.t))}</div>${esc(r.tanya)}</div>` +
+      (r.jawab ? `<div class="rp-a"><div class="rp-meta">${esc(who)} · ${esc(fmtTime(r.jawab.t))}</div>${esc(r.jawab.jawab)}</div>`
+               : `<div class="rp-a rp-wait"><div class="rp-meta">${esc(who)}</div>⏳ lagi ngecek data… (±1–3 menit)</div>`);
+  }).join("");
+}
+async function loadRapat() {
+  const [tanya, jawab] = await Promise.all([ghList("data/rapat/tanya"), ghList("data/rapat/jawab")]);
+  const ids = tanya.sort().slice(-15), done = new Set(jawab);
+  rapat.items = await Promise.all(ids.map(async (id) => {
+    const q = JSON.parse(await ghText(`data/rapat/tanya/${id}.json`));
+    if (done.has(id)) { try { q.jawab = JSON.parse(await ghText(`data/rapat/jawab/${id}.json`)); } catch {} }
+    return q;
+  }));
+}
+function pollRapat() {
+  clearTimeout(rapat.poll);
+  const open = rapat.items.filter((r) => !r.jawab);
+  if (!open.length) return;
+  rapat.poll = setTimeout(async () => {
+    for (const r of open) { try { r.jawab = JSON.parse(await ghText(`data/rapat/jawab/${r.id}.json`)); } catch {} }
+    if (current === "rapat") drawRapat();
+    if (open.some((r) => r.jawab)) toast("💬 Tim sudah menjawab di Rapat");
+    pollRapat();
+  }, 15000);
+}
+async function renderRapat() {
+  const sel = $("#rapatKe");
+  if (!sel.options.length) sel.innerHTML = RAPAT_KE().map(([id, n]) => `<option value="${id}">${esc(n)}</option>`).join("");
+  if (!getTok()) { $("#rapatList").innerHTML = `<div class="empty">Pasang token GitHub dulu (⚙️ Token di menu Hasil) supaya bisa rapat.</div>`; return; }
+  if (!rapat.items.length) $("#rapatList").innerHTML = `<div class="empty">Memuat rapat…</div>`;
+  try { await loadRapat(); drawRapat(); pollRapat(); }
+  catch (e) { $("#rapatList").innerHTML = `<div class="empty">Rapat gagal dimuat: ${esc(e.detail || e.message)}</div>`; }
+}
+$("#rapatForm").onsubmit = async (e) => {
+  e.preventDefault();
+  const tanya = $("#rapatTanya").value.trim();
+  if (!tanya) return;
+  if (!getTok()) return openTokenSheet("Pasang token dulu supaya bisa kirim pertanyaan rapat.");
+  const btn = $("#rapatKirim"); btn.disabled = true;
+  const q = { id: rapatStamp(), t: new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 19) + "+07:00", ke: $("#rapatKe").value, tanya };
+  try {
+    await putJSON(`data/rapat/tanya/${q.id}.json`, q, undefined, `rapat: tanya ${q.id}`);
+    $("#rapatTanya").value = "";
+    rapat.items.push(q); drawRapat(); pollRapat();
+    window.scrollTo(0, document.body.scrollHeight);
+  } catch (err) { toast("Gagal kirim: " + (err.detail || err.message)); }
+  btn.disabled = false;
+};
+
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 window.addEventListener("hashchange", () => {
   const [pg, ar] = location.hash.slice(1).split("/");
-  if (["beranda", "kantor", "jadwal", "hasil", "log"].includes(pg) && pg !== current) show(pg, ar);
+  if (["beranda", "kantor", "jadwal", "hasil", "log", "rapat"].includes(pg) && pg !== current) show(pg, ar);
 });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 (async () => {
   const [page, arg] = location.hash.slice(1).split("/");
-  current = ["beranda", "kantor", "jadwal", "hasil", "log"].includes(page) ? page : /^\d{4}-/.test(page) ? "hasil" : "beranda";
+  current = ["beranda", "kantor", "jadwal", "hasil", "log", "rapat"].includes(page) ? page : /^\d{4}-/.test(page) ? "hasil" : "beranda";
   await load();
   show(current, /^\d{4}-/.test(page) ? page : arg);
   setTimeout(() => document.body.classList.remove("boot"), 1000); // first-load stagger only; later tab switches are instant
