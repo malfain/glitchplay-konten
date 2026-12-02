@@ -26,12 +26,15 @@ Untuk **setiap** file di `data/rapat/tanya/` yang **belum** punya pasangan `data
      `dc715cfa-7610-4fe8-b664-7e9dfba7f29e`, YouTube fakta anak `4b030b36-4c11-4514-8ec5-31d10179ea77`,
      TikTok `86ec34e3-b88b-4b3b-9830-6b845ddc1596`.
    - `git log --since=...` untuk apa yang dikerjakan tim (commit "konten", "postdun", "video: render").
+   - Untuk pertanyaan kendala/status: cek **keempat** channel Postdun (`status: "failed"` dan `"draft"`), item data
+     berstatus `render ulang` / `perlu dicek` / `menunggu`, dan catatan jeda di `POSTDUN.md` (mis. TikTok yang sedang
+     dijeda). Sebutkan semuanya, jangan hanya Instagram.
 2. Tulis jawaban sebagai agen yang ditanya: bahasa Indonesia santai (boleh "bro"), langsung ke inti, singkat
    (maks ±12 baris), angka & jam jelas (WIB). Kendala ditulis apa adanya beserta apa yang sudah/akan dilakukan.
    Kalau pertanyaan di luar bidang agen itu, jawab singkat lalu sebut agen yang lebih tepat.
 3. Simpan `data/rapat/jawab/<id>.json`:
    ```json
-   {"id": "<id>", "t": "<ISO WIB sekarang>", "dari": "<id agen yang menjawab>", "jawab": "teks jawaban"}
+   {"id": "<id>", "t": "<jam sekarang dari `TZ=Asia/Jakarta date -Iseconds`>", "dari": "<id agen yang menjawab>", "jawab": "teks jawaban"}
    ```
    Kalau Bos menjawab tapi bagian tertentu dari divisi lain, boleh tulis "dari": "bos" dan sebut nama agennya di teks.
 
