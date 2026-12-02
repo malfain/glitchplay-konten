@@ -457,6 +457,7 @@
   .rp-meta { font-size: 12px; line-height: 16px; color: var(--muted); margin-bottom: 3px; }
   .rp-q .rp-meta { color: rgba(255,255,255,.75); }
   .rp-wait { color: var(--muted); font-style: italic; }
+  .rp-alert { background: #3a2a12; box-shadow: inset 3px 0 0 #ff9f0a; }
   .rapat-form { position: sticky; bottom: calc(58px + env(safe-area-inset-bottom)); background: var(--bg); padding: 10px 0 6px; display: grid; gap: 8px; }
   .rapat-form select, .rapat-form textarea { width: 100%; box-sizing: border-box; background: var(--card); color: var(--text); border: 1px solid var(--line);
     border-radius: 12px; padding: 10px 12px; font: 400 16px/1.35 var(--font); }
@@ -1476,6 +1477,10 @@ function drawRapat() {
   const box = $("#rapatList");
   if (!rapat.items.length) { box.innerHTML = `<div class="empty">Belum ada rapat. Tulis pertanyaan di bawah, misalnya "Apakah ada kendala hari ini?"</div>`; return; }
   box.innerHTML = rapat.items.map((r) => {
+    if (r.pesan) {
+      const from = AGENTS[r.dari] ? `${AGENTS[r.dari].emoji} ${AGENTS[r.dari].nama}` : keName(r.dari);
+      return `<div class="rp-a rp-alert"><div class="rp-meta">⚠️ ${esc(from)} melapor · ${esc(fmtShort(r.t.slice(0, 10)))} ${esc(fmtTime(r.t))}</div>${esc(r.pesan)}</div>`;
+    }
     const who = r.jawab ? (AGENTS[r.jawab.dari] ? `${AGENTS[r.jawab.dari].emoji} ${AGENTS[r.jawab.dari].nama}` : keName(r.jawab.dari)) : keName(r.ke);
     return `<div class="rp-q"><div class="rp-meta">Kamu → ${esc(keName(r.ke))} · ${esc(fmtTime(r.t))}</div>${esc(r.tanya)}</div>` +
       (r.jawab ? `<div class="rp-a"><div class="rp-meta">${esc(who)} · ${esc(fmtTime(r.jawab.t))}</div>${esc(r.jawab.jawab)}</div>`
@@ -1483,13 +1488,32 @@ function drawRapat() {
   }).join("");
 }
 async function loadRapat() {
-  const [tanya, jawab] = await Promise.all([ghList("data/rapat/tanya"), ghList("data/rapat/jawab")]);
-  const ids = tanya.sort().slice(-15), done = new Set(jawab);
-  rapat.items = await Promise.all(ids.map(async (id) => {
+  const [tanya, jawab, pesan] = await Promise.all([ghList("data/rapat/tanya"), ghList("data/rapat/jawab"), ghList("data/rapat/pesan")]);
+  const done = new Set(jawab);
+  const qs = Promise.all(tanya.sort().slice(-15).map(async (id) => {
     const q = JSON.parse(await ghText(`data/rapat/tanya/${id}.json`));
     if (done.has(id)) { try { q.jawab = JSON.parse(await ghText(`data/rapat/jawab/${id}.json`)); } catch {} }
     return q;
   }));
+  const ps = Promise.all(pesan.sort().slice(-10).map(async (id) => JSON.parse(await ghText(`data/rapat/pesan/${id}.json`))));
+  rapat.items = [...(await qs), ...(await ps)].sort((a, b) => String(a.t).localeCompare(String(b.t)));
+  markRapatSeen(pesan);
+}
+// unread Bos reports (data/rapat/pesan) → red badge on the Rapat tab + a toast once
+const RP_SEEN = "gp-rapat-seen";
+const rpSeen = () => { try { return localStorage.getItem(RP_SEEN) || ""; } catch { return ""; } };
+function markRapatSeen(names) {
+  const last = names.sort().at(-1) || "";
+  if (last > rpSeen()) { try { localStorage.setItem(RP_SEEN, last); } catch {} }
+  $("#rapatBadge").hidden = true;
+}
+async function checkRapatPesan() {
+  if (!getTok() || current === "rapat") return;
+  try {
+    const unread = (await ghList("data/rapat/pesan")).filter((n) => n > rpSeen());
+    const b = $("#rapatBadge"); b.hidden = !unread.length; b.textContent = unread.length;
+    if (unread.length && !checkRapatPesan.told) { checkRapatPesan.told = true; toast(`⚠️ Bos Glitch mengirim ${unread.length} laporan kendala. Buka tab Rapat.`, 5000); }
+  } catch {}
 }
 function pollRapat() {
   clearTimeout(rapat.poll);
@@ -1540,6 +1564,7 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catc
   show(current, /^\d{4}-/.test(page) ? page : arg);
   setTimeout(() => document.body.classList.remove("boot"), 1000); // first-load stagger only; later tab switches are instant
   tick(); setInterval(tick, 1000);
+  checkRapatPesan(); setInterval(() => { if (document.visibilityState === "visible") checkRapatPesan(); }, 120000);
   setInterval(() => { if (document.visibilityState === "visible" && state.status.run?.status === "berjalan") load(); }, 30000);
 })();
 </script>
