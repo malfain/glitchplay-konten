@@ -264,7 +264,11 @@
           "nama": "Hidayatuna: Doa Rasulullah saat Perang Badar",
           "url": "https://hidayatuna.com/doa-rasulullah-saat-perang-badar/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-01-eps-26-perang-badar.mp4",
+      "poster": "video/sirah/2026-12-03/01-eps-26-perang-badar.jpg",
+      "video_durasi": 96.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 27,
@@ -528,7 +532,11 @@
           "nama": "Detik Jabar: Abdullah bin Jubair, pemanah Perang Uhud",
           "url": "https://www.detik.com/jabar/berita/d-7463904/abdullah-bin-jubair-pemanah-perang-uhud-yang-syahid-tepati-janji-ke-nabi"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-02-eps-27-perang-uhud.mp4",
+      "poster": "video/sirah/2026-12-03/02-eps-27-perang-uhud.jpg",
+      "video_durasi": 83.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 28,
@@ -801,7 +809,11 @@
           "nama": "Hadits.id: Mukjizat memecah batu (Khandaq)",
           "url": "https://www.hadits.id/kumpulan/memecah-batu-perang-khandaq"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-03-eps-28-perang-khandaq-parit.mp4",
+      "poster": "video/sirah/2026-12-03/03-eps-28-perang-khandaq-parit.jpg",
+      "video_durasi": 103.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
