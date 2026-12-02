@@ -609,7 +609,7 @@
     <div id="rapatList"></div>
     <form class="rapat-form" id="rapatForm">
       <select id="rapatKe" aria-label="Tanya ke"></select>
-      <div class="rapat-row"><textarea id="rapatTanya" rows="2" maxlength="600" placeholder="Mis. ada kendala hari ini?"></textarea>
+      <div class="rapat-row"><textarea id="rapatTanya" rows="2" maxlength="600" placeholder="Mis. Apakah ada kendala hari ini?"></textarea>
       <button class="btn" id="rapatKirim" type="submit">Kirim</button></div>
     </form>
   </section>
@@ -1474,12 +1474,12 @@ async function ghText(path) { const f = await gh(`contents/${path}?ref=main`); r
 async function ghList(dir) { try { return (await gh(`contents/${dir}?ref=main`)).filter((f) => f.name.endsWith(".json")).map((f) => f.name.slice(0, -5)); } catch (e) { if (e.status === 404) return []; throw e; } }
 function drawRapat() {
   const box = $("#rapatList");
-  if (!rapat.items.length) { box.innerHTML = `<div class="empty">Belum ada rapat. Tulis pertanyaan di bawah, misalnya "ada kendala hari ini?"</div>`; return; }
+  if (!rapat.items.length) { box.innerHTML = `<div class="empty">Belum ada rapat. Tulis pertanyaan di bawah, misalnya "Apakah ada kendala hari ini?"</div>`; return; }
   box.innerHTML = rapat.items.map((r) => {
     const who = r.jawab ? (AGENTS[r.jawab.dari] ? `${AGENTS[r.jawab.dari].emoji} ${AGENTS[r.jawab.dari].nama}` : keName(r.jawab.dari)) : keName(r.ke);
     return `<div class="rp-q"><div class="rp-meta">Kamu → ${esc(keName(r.ke))} · ${esc(fmtTime(r.t))}</div>${esc(r.tanya)}</div>` +
       (r.jawab ? `<div class="rp-a"><div class="rp-meta">${esc(who)} · ${esc(fmtTime(r.jawab.t))}</div>${esc(r.jawab.jawab)}</div>`
-               : `<div class="rp-a rp-wait"><div class="rp-meta">${esc(who)}</div>⏳ lagi ngecek data… (±1–3 menit)</div>`);
+               : `<div class="rp-a rp-wait"><div class="rp-meta">${esc(who)}</div>⏳ Sedang memeriksa data… (±1–3 menit)</div>`);
   }).join("");
 }
 async function loadRapat() {

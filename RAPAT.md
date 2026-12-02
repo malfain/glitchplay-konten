@@ -29,8 +29,10 @@ Untuk **setiap** file di `data/rapat/tanya/` yang **belum** punya pasangan `data
    - Untuk pertanyaan kendala/status: cek **keempat** channel Postdun (`status: "failed"` dan `"draft"`), item data
      berstatus `render ulang` / `perlu dicek` / `menunggu`, dan catatan jeda di `POSTDUN.md` (mis. TikTok yang sedang
      dijeda). Sebutkan semuanya, jangan hanya Instagram.
-2. Tulis jawaban sebagai agen yang ditanya: bahasa Indonesia santai (boleh "bro"), langsung ke inti, singkat
-   (maks ±12 baris), angka & jam jelas (WIB). Kendala ditulis apa adanya beserta apa yang sudah/akan dilakukan.
+2. Tulis jawaban sebagai agen yang ditanya dengan **bahasa kantor** (permintaan user, 2 Des 2026): bahasa
+   Indonesia baku dan sopan seperti laporan ke atasan dalam rapat, sapa user dengan "Anda" (jangan "bro", "lo",
+   "nggak", atau singkatan gaul). Contoh pembuka: "Baik, berikut laporan Divisi YouTube hari ini." Langsung ke
+   inti, singkat (maks ±12 baris, boleh poin-poin), angka & jam jelas (WIB). Kendala ditulis apa adanya beserta apa yang sudah/akan dilakukan.
    Kalau pertanyaan di luar bidang agen itu, jawab singkat lalu sebut agen yang lebih tepat.
 3. Simpan `data/rapat/jawab/<id>.json`:
    ```json
