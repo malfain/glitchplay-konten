@@ -64,7 +64,7 @@ const LOUNGE = { minX: -3.5, maxX: 3.5, minZ: 7.6, maxZ: 8.4 }; // first-load id
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 3; // floor-plan version: snapshots from an older plan are ignored
+const SNAP_VER = 4; // floor-plan version: snapshots from an older plan are ignored
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -408,8 +408,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   wall(X0, 2.6, WX, 2.6);
   wall(X0, SZ, WX, SZ);
   wallWithDoors(WX, -4, SZ, [[-2.1, -0.95], [1.3, 2.45], [4.55, 5.75]], false);
-  put(F.makeMeetingTable(3.2, 1.05, 4), -12.6, -2.3);
-  block(-12.6 - 2.25, -2.3 - 1.2, -12.6 + 2.25, -2.3 + 1.2);
+  // long table: 9 chairs a side + the head by the TV = 19 seats, so the whole team sits in the morning meeting
+  put(F.makeMeetingTable(5.4, 1.05, 9, { ends: 'head' }), -12.45, -2.3);
+  block(-12.45 - 2.75, -2.3 - 0.6, -12.45 + 2.75, -2.3 + 0.6); // table top only: the chairs are seats, the aisles stay walkable
   put(F.makeTV(), X0 + 0.02, -2.3, Math.PI / 2);
   put(F.makeMeetingTable(2.3, 1.0, 3), -12.6, 1.0);
   block(-12.6 - 1.8, 1.0 - 1.15, -12.6 + 1.8, 1.0 + 1.15);
@@ -981,29 +982,26 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   }
 
   // ---------------------------------------------------------------- rapat pagi (morning meeting in the Rapat besar room)
-  // Everyone walks into the big meeting room: 10 chairs around the table (Bos at the head by the TV), the rest stand
-  // along the walls. Then each speaker of the minutes talks in turn (speech bubble + talking pose), and afterwards
+  // Everyone walks into the big meeting room and sits: 19 chairs around the long table (Bos at the head by the TV).
+  // Then each speaker of the minutes talks in turn (speech bubble + talking pose), and afterwards
   // everybody goes back to what data/status.json says they are doing.
-  const MEET = { x: -12.6, z: -2.3, len: 3.2, depth: 1.05 };
+  const MEET = { x: -12.45, z: -2.3, len: 5.4, depth: 1.05, perSide: 9 };
   const MEET_SEATS = [];
   {
     const zc = MEET.depth / 2 + 0.36;
-    MEET_SEATS.push({ x: MEET.x - MEET.len / 2 - 0.4, z: MEET.z, ax: MEET.x - MEET.len / 2 - 1.0, az: MEET.z }); // head (TV end)
-    for (let i = 0; i < 4; i++) {
-      const x = MEET.x - MEET.len / 2 + (MEET.len / 4) * (i + 0.5);
-      MEET_SEATS.push({ x, z: MEET.z - zc, ax: x, az: MEET.z - zc - 0.6 });
-      MEET_SEATS.push({ x, z: MEET.z + zc, ax: x, az: MEET.z + zc + 0.6 });
+    MEET_SEATS.push({ x: MEET.x - MEET.len / 2 - 0.4, z: MEET.z, ax: MEET.x - MEET.len / 2 - 0.4, az: MEET.z - 0.75 }); // head (TV end)
+    for (let i = 0; i < MEET.perSide; i++) {
+      const x = MEET.x - MEET.len / 2 + (MEET.len / MEET.perSide) * (i + 0.5);
+      MEET_SEATS.push({ x, z: MEET.z - zc, ax: x, az: MEET.z - zc - 0.35 });
+      MEET_SEATS.push({ x, z: MEET.z + zc, ax: x, az: MEET.z + zc + 0.35 });
     }
-    MEET_SEATS.push({ x: MEET.x + MEET.len / 2 + 0.4, z: MEET.z, ax: MEET.x + MEET.len / 2 + 1.0, az: MEET.z });
     for (const m of MEET_SEATS) { // ends face along the table, sides across it
       m.h = faceTo(m.x, m.z, Math.abs(m.z - MEET.z) < 0.01 ? MEET.x : m.x, MEET.z);
       nav.addSeat(m.x, m.z, m.ax, m.az);
     }
   }
   const MEET_STAND = [];
-  for (const z of [-3.72, -0.88]) for (const x of [-14.9, -14.1, -11.1, -10.3]) MEET_STAND.push([x, z]);
-  for (const z of [-3.3, -2.3, -1.3]) MEET_STAND.push([-9.55, z]);
-  for (const x of [-15.5]) for (const z of [-3.5, -1.1]) MEET_STAND.push([x, z]);
+  for (const z of [-3.3, -1.5]) MEET_STAND.push([-9.3, z]); // overflow only (more agents than the 19 chairs)
   const MEET_ORDER = ['bos', 'editor', 'yt_editor', 'tt_kurator', 'strategist', 'yt_riset', 'tt_editor', 'qc', 'yt_qc', 'studio',
     'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy'];
   const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator' };
@@ -1013,8 +1011,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     stopMeeting(false);
     const ids = [...MEET_ORDER.filter((id) => chars[id]), ...Object.keys(chars).filter((id) => !MEET_ORDER.includes(id))];
     const stands = MEET_STAND.map(([x, z]) => nav.snap(x, z));
-    const m = { timers: [], cb };
+    const m = { events: [], cb, clock: 0, t0: -1, seats: [] };
     meeting = m;
+    labels.classList.add('in-meeting'); // name tags off during the meeting so the speech bubbles stay readable
     ids.forEach((id, i) => {
       const ch = chars[id];
       release(ch);
@@ -1022,6 +1021,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       const delay = { type: 'pose', name: ch.sit > 0.5 ? 'idleSeat' : 'stand', dur: 0.15 * i }; // staggered walk-in
       if (i < MEET_SEATS.length) {
         const st = MEET_SEATS[i];
+        m.seats.push(ch);
         ch.setPlan('rapat', [{ type: 'do', fn: (c) => c.setProp(null) }, delay, { type: 'walk', to: new THREE.Vector3(st.x, 0, st.z), speed: 'walk' },
           { type: 'sit', heading: st.h }, { type: 'pose', name: 'listen', dur: 999 }], 'Rapat pagi');
       } else {
@@ -1032,26 +1032,39 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       }
     });
     focusOn(new THREE.Vector3(MEET.x, 0.5, MEET.z), 2.4);
-    let t = 9000; // everybody walks in first
+    // the minutes start once everyone has sat down (or after 40 s of animation); timing runs on animation time, so a
+    // hidden/minimised app pauses the meeting instead of letting the talk run ahead of the walk-in
+    let t = 1.2;
     const say = (id, text, dur) => {
       const ch = chars[id];
       if (!ch) return;
-      ch.say(text.length > 110 ? text.slice(0, 107) + '…' : text, dur);
+      for (const c of Object.values(chars)) c.labelEl.classList.toggle('speaking', c === ch); // only the speaker's name shows
       ch.setPlan('rapat', [{ type: 'pose', name: 'talk', dur }, { type: 'pose', name: 'listen', dur: 999 }], 'Rapat pagi');
     };
     lines.forEach((ln, i) => {
       const who = chars[ln.dari] ? ln.dari : HEADS[ln.dari] || 'bos';
       const dur = Math.min(10, Math.max(4.5, 2.5 + String(ln.teks).length / 22));
-      m.timers.push(setTimeout(() => { say(who, String(ln.teks), dur); cb.onLine?.(i, ln, who); }, t));
-      t += dur * 1000 + 600;
+      m.events.push({ at: t, fn: () => { say(who, String(ln.teks), dur); cb.onLine?.(i, ln, who); } });
+      t += dur + 0.6;
     });
-    m.timers.push(setTimeout(() => stopMeeting(true), t + 1500));
+    m.events.push({ at: t + 1.5, fn: () => stopMeeting(true) });
+  }
+  function meetingTick(dt) {
+    const m = meeting;
+    if (!m) return;
+    m.clock += dt;
+    if (m.t0 < 0) {
+      if (m.clock > 40 || m.seats.every((c) => c.sit > 0.9 && !c.step?.path)) m.t0 = m.clock;
+      return;
+    }
+    while (m.events.length && m.events[0].at <= m.clock - m.t0) m.events.shift().fn();
   }
   function stopMeeting(done) {
     const m = meeting;
     if (!m) return;
     meeting = null;
-    m.timers.forEach(clearTimeout);
+    labels.classList.remove('in-meeting');
+    for (const c of Object.values(chars)) c.labelEl.classList.remove('speaking');
     for (const id of Object.keys(chars)) { chars[id].planKey = ''; apply(id); }
     if (done) animateTo(1, 0, 0);
     m.cb.onEnd?.(done);
@@ -1269,6 +1282,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     const dt = Math.min(0.05, (now - last) / 1000);
     last = now;
     const t = now / 1000;
+    meetingTick(dt);
     if (!REDUCED_MOTION.matches) {
       F.SWAY_U.value = t;
       for (const w of walkers) { // people stroll their routes; legs and arms swing with the step
@@ -1322,7 +1336,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       v.project(camera);
       return { ch, x: ((v.x + 1) / 2) * w, y: ((1 - v.y) / 2) * h, w: ch.lw || 40, h: ch.lh || 20 };
     }).sort((a, b) => b.y - a.y);
+    const inMeet = Boolean(meeting);
     for (const L of lab) {
+      const y0 = L.y; // above the head, before the name tags are stacked out of each other's way
       for (let k = 0; k < 4; k++) {
         const o = placed.find((p) => Math.abs(p.x - L.x) < (p.w + L.w) / 2 + 2 && Math.abs(p.y - L.y) < (p.h + L.h) / 2 + 1);
         if (!o) break;
@@ -1331,7 +1347,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       placed.push(L);
       const { ch } = L;
       const off = L.x < -80 || L.x > w + 80 || L.y < -40 || L.y > h + 80;
-      ch.labelEl.style.transform = `translate(${L.x.toFixed(1)}px, ${L.y.toFixed(1)}px) translate(-50%, -100%)`;
+      ch.labelEl.style.transform = `translate(${L.x.toFixed(1)}px, ${(inMeet ? y0 : L.y).toFixed(1)}px) translate(-50%, -100%)`;
       ch.labelEl.style.visibility = off ? 'hidden' : '';
       const b = ch.bubble;
       const on = b.until > now && b.text;
@@ -1340,7 +1356,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
         ch.bubbleEl.textContent = b.text;
       }
       ch.bubbleEl.classList.toggle('show', Boolean(on));
-      if (on) ch.bubbleEl.style.transform = `translate(${L.x.toFixed(1)}px, ${(L.y - L.h - 3).toFixed(1)}px) translate(-50%, -100%)`;
+      // in the meeting the name tags are hidden, so the bubble sits right above the speaker's head
+      if (on) ch.bubbleEl.style.transform = `translate(${L.x.toFixed(1)}px, ${(inMeet ? y0 : L.y - L.h - 3).toFixed(1)}px) translate(-50%, -100%)`;
     }
     for (const z of zoneLabels) place(z.el, z.anchor, w, h);
     if (now - countAt > 1000) {

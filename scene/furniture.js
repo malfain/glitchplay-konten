@@ -1360,7 +1360,7 @@ export function makeMeetingTable(len, depth, perSide, { ends = true } = {}) {
   }
   if (ends) {
     add(-len / 2 - 0.4, 0, Math.PI / 2);
-    add(len / 2 + 0.4, 0, -Math.PI / 2);
+    if (ends !== 'head') add(len / 2 + 0.4, 0, -Math.PI / 2); // 'head': one chair at the -x end only
   }
   return g;
 }
