@@ -563,7 +563,11 @@
         "t": "2026-12-02T07:42:00+07:00",
         "ulang": 1,
         "alasan": "slide kotak game palsu bertulisan acak, tidak nyambung dengan AoT3"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-04-attack-on-titan-3-rilis-10-desember-demo.mp4",
+      "poster": "video/2026-12-02/04-attack-on-titan-3-rilis-10-desember-demo.jpg",
+      "video_durasi": 26.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",

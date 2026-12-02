@@ -506,7 +506,11 @@
         "t": "2026-12-02T07:42:00+07:00",
         "ulang": 1,
         "alasan": "gambar atom/semut/badai tidak nyambung dengan topik otak"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-02-5-fakta-seru-otak-86-miliar-sel-saraf-he.mp4",
+      "poster": "video/kids/2026-12-01/02-5-fakta-seru-otak-86-miliar-sel-saraf-he.jpg",
+      "video_durasi": 88.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
