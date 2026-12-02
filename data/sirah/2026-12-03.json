@@ -1,0 +1,807 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "episode": 26,
+      "judul_episode": "Perang Badar",
+      "judul": "Eps 26: Perang Badar",
+      "hook": {
+        "judul": "313 Orang Melawan 1.000 Pasukan: Apa yang Terjadi di Badar?",
+        "tiga_detik": "Tiga ratus orang menghadapi seribu pasukan bersenjata lengkap.",
+        "layar": "313 ORANG LAWAN 1.000 PASUKAN",
+        "visual": "Pasukan kecil berjubah gelap menghadap pasukan besar di dataran Badar, cahaya fajar dramatis"
+      },
+      "judul_alternatif": [
+        "Doa Panjang Malam Badar Sampai Selendang Terjatuh",
+        "Hari Pemisah Antara Hak dan Batil: Perang Badar",
+        "Pasukan Kecil, Pertolongan Besar | Kisah Badar",
+        "Dari Kafilah Dagang Menjadi Medan Badar"
+      ],
+      "hook_alternatif": [
+        "Doa itu begitu lama, hingga selendang beliau terjatuh.",
+        "Mereka hanya berangkat untuk menghadang kafilah dagang.",
+        "Seribu pasukan melawan tiga ratus orang yang kurang perbekalan.",
+        "Abu Bakar berkata, Allah pasti menepati janji-Nya."
+      ],
+      "hook_layar": "313 ORANG LAWAN 1.000 PASUKAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: tiga ratus melawan seribu",
+          "visual": "Pasukan kecil berjubah gelap menghadap pasukan besar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "313 ORANG"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang pelan",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks kafilah Abu Sufyan dan keberangkatan",
+          "visual": "Madinah, kafilah unta di lembah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "KAFILAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Dua pasukan bertemu di Badar",
+          "visual": "Dataran Badar, dua pasukan berhadapan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BADAR"
+          ],
+          "sfx": "angin",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Doa Rasulullah dan ayat Al-Anfal 9",
+          "visual": "Cahaya keemasan lembut menghadap kiblat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DOA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:25-2:10",
+          "narasi": "Pertolongan Allah, hikmah, teaser Uhud",
+          "visual": "Fajar, cahaya turun, panji di padang",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "PERTOLONGAN ALLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "313 ORANG",
+        "KAFILAH",
+        "BADAR",
+        "DOA",
+        "PERTOLONGAN ALLAH"
+      ],
+      "alasan_menarik": "Menghadapi pasukan jauh lebih besar lalu doa panjang di malam sebelum perang memancing rasa ingin tahu dan memberi pelajaran sabar dan tawakal.",
+      "catatan_verifikasi": "Tanggal 17 Ramadhan 2 H (pendapat yang masyhur; sebagian riwayat menyebut hari/tanggal lain). Jumlah Quraisy 'sekitar 1.000' (sebagian sumber 950). Riwayat doa dan selendang terjatuh bersumber dari riwayat Umar bin Khattab (Muslim/Ahmad) dan sirah; redaksi doa tidak dikutip langsung. Detail jumlah korban Quraisy tidak disebut; syuhada Muslim 14 orang.",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurut kamu, apa pelajaran terbesar dari doa Rasulullah ﷺ di malam Badar?",
+      "durasi_detik": 94,
+      "naskah_vo": [
+        "Tiga ratus orang menghadapi seribu pasukan bersenjata lengkap.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh enam.",
+        "Di episode sebelumnya, Muhajirin dan Anshar dipersaudarakan di Madinah.",
+        "Pada bulan Ramadhan tahun kedua Hijriyah, kabar penting sampai ke Madinah.",
+        "Sebuah kafilah dagang Quraisy dipimpin Abu Sufyan sedang melintas.",
+        "Kaum Muslimin keluar untuk menghadangnya, dengan perbekalan seadanya.",
+        "Abu Sufyan lalu meminta bantuan dari Makkah.",
+        "Maka Quraisy berangkat dengan sekitar seribu orang.",
+        "Pasukan kaum Muslimin hanya tiga ratus tiga belas orang.",
+        "Dua pasukan itu bertemu di dekat sumur Badar.",
+        "Malam itu Rasulullah berdoa menghadap kiblat, sambil mengangkat kedua tangan.",
+        "Beliau memohon agar Allah menepati janji pertolongan-Nya.",
+        "Begitu lama beliau berdoa, hingga selendang beliau terjatuh dari bahu.",
+        "Abu Bakar radhiyallahu 'anhu menenangkan beliau, bahwa Allah pasti menepati janji-Nya.",
+        "Lalu turunlah ayat dalam surah Al-Anfal ayat sembilan.",
+        "Allah akan membantu dengan para malaikat yang datang berurutan.",
+        "Tapi apa yang terjadi di medan itu sungguh di luar dugaan.",
+        "Pasukan kecil itu bertahan dengan penuh keteguhan.",
+        "Abu Jahal, tokoh yang paling keras memusuhi Islam, tewas di hari itu.",
+        "Kemenangan jatuh kepada kaum Muslimin, dan Quraisy pulang dengan kekalahan.",
+        "Empat belas sahabat gugur sebagai syuhada.",
+        "Hikmahnya: pertolongan Allah datang kepada mereka yang bersabar dan sungguh-sungguh berdoa.",
+        "Namun ujian berikutnya akan lebih berat, dan menguji kesetiaan pada perintah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Uhud."
+      ],
+      "subtitle": [
+        "Tiga ratus orang menghadapi seribu pasukan bersenjata lengkap.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 26.",
+        "Di episode sebelumnya, Muhajirin dan Anshar dipersaudarakan di Madinah.",
+        "Pada bulan Ramadhan tahun 2 Hijriyah, kabar penting sampai ke Madinah.",
+        "Sebuah kafilah dagang Quraisy dipimpin Abu Sufyan sedang melintas.",
+        "Kaum Muslimin keluar untuk menghadangnya, dengan perbekalan seadanya.",
+        "Abu Sufyan lalu meminta bantuan dari Makkah.",
+        "Maka Quraisy berangkat dengan sekitar 1.000 orang.",
+        "Pasukan kaum Muslimin hanya 313 orang.",
+        "Dua pasukan itu bertemu di dekat sumur Badar.",
+        "Malam itu Rasulullah berdoa menghadap kiblat, sambil mengangkat kedua tangan.",
+        "Beliau memohon agar Allah menepati janji pertolongan-Nya.",
+        "Begitu lama beliau berdoa, hingga selendang beliau terjatuh dari bahu.",
+        "Abu Bakar radhiyallahu 'anhu menenangkan beliau, bahwa Allah pasti menepati janji-Nya.",
+        "Lalu turunlah ayat dalam surah Al-Anfal ayat 9.",
+        "Allah akan membantu dengan para malaikat yang datang berurutan.",
+        "Tapi apa yang terjadi di medan itu sungguh di luar dugaan.",
+        "Pasukan kecil itu bertahan dengan penuh keteguhan.",
+        "Abu Jahal, tokoh yang paling keras memusuhi Islam, tewas di hari itu.",
+        "Kemenangan jatuh kepada kaum Muslimin, dan Quraisy pulang dengan kekalahan.",
+        "Empat belas sahabat gugur sebagai syuhada.",
+        "Hikmahnya: pertolongan Allah datang kepada mereka yang bersabar dan sungguh-sungguh berdoa.",
+        "Namun ujian berikutnya akan lebih berat, dan menguji kesetiaan pada perintah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Uhud."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "313 MELAWAN 1.000",
+          "visual": "dua pasukan"
+        },
+        {
+          "t": "0:20",
+          "teks": "Kafilah Abu Sufyan",
+          "visual": "kafilah"
+        },
+        {
+          "t": "0:45",
+          "teks": "Dua pasukan di Badar",
+          "visual": "medan"
+        },
+        {
+          "t": "1:10",
+          "teks": "Doa Rasulullah ﷺ",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:45",
+          "teks": "Hikmah: sabar dan berdoa",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A small group of men in dark brown and indigo robes standing on a desert plain facing a vast distant army with banners, storybook painting, dramatic dawn light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "The ancient city of Madinah at dusk, palm groves and mud-brick houses, travelers in dark robes gathering on the road, warm lantern light"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A long caravan of camels laden with goods crossing a rocky desert valley under a golden sky, seen from far"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A wide plain near ancient wells of Badr with two armies facing each other from opposite sides, the small group in dark robes on one side, hills in the distance"
+        },
+        {
+          "kalimat": 10,
+          "nabi": true,
+          "prompt": "A simple tent at night under a starry sky with a soft radiant golden glow of light inside, a companion in a dark brown robe standing guard, seen from behind"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light facing the direction of the Kaaba under a sky full of stars, a cloak resting on the sand beside it, quiet desert night"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "Streaks of bright light descending from a dawn sky over a desert battlefield, fighters in dark robes looking up in awe, painterly storybook style"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "Banners of the small group raised on a desert plain at sunrise, men in indigo and green robes gathered in quiet relief, seen from far"
+        },
+        {
+          "kalimat": 22,
+          "prompt": "A rocky mountain range in the distance at sunset with dark clouds gathering, a path winding toward it, tense mood"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "313 Orang Melawan 1.000 Pasukan: Apa yang Terjadi di Badar? | Kisah Nabi ﷺ Eps 26 #Shorts",
+        "deskripsi": "Nabi Muhammad ﷺ dan 313 sahabat menghadapi sekitar 1.000 pasukan Quraisy di Badar pada Ramadhan tahun 2 H. Kisah doa beliau dan pertolongan Allah mengajarkan pentingnya sabar dan berdoa. Sumber: kitab sirah dan Al-Qur'an surah Al-Anfal.\n\nEpisode sebelumnya: Persaudaraan kaum Muhajirin dan Anshar. Episode berikutnya: Perang Uhud.\n\nSumber: Wikipedia Indonesia: Pertempuran Badar; PWMU: Perang Badar, 17 Ramadan 2H; Kisah Muslim: 17 Ramadhan, Perang Badar; Bincang Syariah: Sejarah Perang Badar Kubro; Hidayatuna: Doa Rasulullah saat Perang Badar.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "perang badar",
+          "17 ramadhan",
+          "pertolongan allah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tiga ratus orang menghadapi seribu pasukan: kisah doa Rasulullah ﷺ di malam Badar. Kisah Nabi ﷺ episode 26.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Wikipedia Indonesia: Pertempuran Badar",
+          "url": "https://id.wikipedia.org/wiki/Pertempuran_Badar"
+        },
+        {
+          "nama": "PWMU: Perang Badar, 17 Ramadan 2H",
+          "url": "https://pwmu.co/perang-badar-17-ramadan-2h-dan-pelajaran-besar/"
+        },
+        {
+          "nama": "Kisah Muslim: 17 Ramadhan, Perang Badar",
+          "url": "https://kisahmuslim.com/5119-17-ramadhan-perang-badar.html"
+        },
+        {
+          "nama": "Bincang Syariah: Sejarah Perang Badar Kubro",
+          "url": "https://bincangsyariah.com/khazanah/sejarah-perang-badar-kubro-17-ramadhan-tahun-ke-2-h/"
+        },
+        {
+          "nama": "Hidayatuna: Doa Rasulullah saat Perang Badar",
+          "url": "https://hidayatuna.com/doa-rasulullah-saat-perang-badar/"
+        }
+      ]
+    },
+    {
+      "episode": 27,
+      "judul_episode": "Perang Uhud",
+      "judul": "Eps 27: Perang Uhud",
+      "hook": {
+        "judul": "Satu Pesan yang Terlupa di Bukit Uhud, Kemenangan Berbalik",
+        "tiga_detik": "Satu pesan beliau dilupakan, dan kemenangan berubah arah.",
+        "layar": "PESAN DI BUKIT YANG TERLUPA",
+        "visual": "Bukit kecil dengan para pemanah berjubah gelap di bawah langit senja, dataran pertempuran di bawahnya"
+      },
+      "judul_alternatif": [
+        "50 Pemanah di Bukit: Pesan Rasulullah yang Terlupakan",
+        "Kenapa Kemenangan di Uhud Berubah Arah?",
+        "Celah di Belakang Barisan | Kisah Perang Uhud",
+        "Harta yang Menggoda dan Pelajaran dari Uhud"
+      ],
+      "hook_alternatif": [
+        "Lima puluh pemanah diberi satu pesan: jangan turun.",
+        "Pasukan Quraisy mundur, tapi ini belum berakhir.",
+        "Khalid bin Walid melihat celah di belakang barisan.",
+        "Satu keputusan di bukit mengubah jalannya perang."
+      ],
+      "hook_layar": "PESAN DI BUKIT YANG TERLUPA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: satu pesan dilupakan",
+          "visual": "Bukit kecil dengan pemanah di bawah langit senja",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SATU PESAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Balasan Quraisy dan pasukan di Uhud",
+          "visual": "Gunung Uhud, pasukan di dataran",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "UHUD"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:00",
+          "narasi": "Rasulullah menempatkan 50 pemanah",
+          "visual": "Bukit pemanah, barisan rapi",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "50 PEMANAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Pemanah turun dan serangan Khalid",
+          "visual": "Pasukan berkuda memutar dari belakang",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "JANGAN TURUN"
+          ],
+          "sfx": "hentakan pelan",
+          "musik": "musik tegang",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:15",
+          "narasi": "Gugurnya Hamzah, hikmah, teaser Khandaq",
+          "visual": "Panji di padang senja, Madinah malam",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "TAAT"
+          ],
+          "sfx": "-",
+          "musik": "musik sendu",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SATU PESAN",
+        "UHUD",
+        "50 PEMANAH",
+        "JANGAN TURUN",
+        "TAAT"
+      ],
+      "alasan_menarik": "Satu pesan sederhana yang terlupa lalu mengubah jalannya perang memancing rasa ingin tahu dan memberi pelajaran ketaatan.",
+      "catatan_verifikasi": "Perang Uhud tahun 3 H; tanggal (7 atau 15 Syawal) berbeda antar sumber sehingga tidak disebut. Jumlah pemanah yang tetap bertahan berbeda antar sumber, jadi hanya disebut 'sebagian' dan 'yang bertahan'. Penamaan 'Abdullah bin Jubair' bukan Zubair. Kisah Mush'ab dan detail luka Rasulullah tidak dipakai karena belum terverifikasi 2 sumber dalam riset ini.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurut kamu, pelajaran apa dari Uhud yang paling relevan untuk hidup kita hari ini?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Satu pesan beliau dilupakan, dan kemenangan berubah arah.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh tujuh.",
+        "Di episode sebelumnya, kaum Muslimin menang di Badar.",
+        "Setahun kemudian, Quraisy datang membalas dengan tiga ribu pasukan.",
+        "Mereka tiba di dekat Gunung Uhud, di luar kota Madinah.",
+        "Kaum Muslimin keluar menghadang, dengan sekitar tujuh ratus orang.",
+        "Sebelumnya, sekitar tiga ratus orang mundur bersama Abdullah bin Ubay.",
+        "Rasulullah mengatur barisan dengan rapi.",
+        "Di sebuah bukit kecil, beliau menempatkan lima puluh pemanah.",
+        "Pemimpinnya Abdullah bin Jubair radhiyallahu 'anhu.",
+        "Pesan beliau jelas: jangan tinggalkan bukit ini, apa pun yang terjadi.",
+        "Pertempuran dimulai, dan pasukan Quraisy mulai mundur.",
+        "Tapi tak ada yang menyangka apa yang terjadi sesudahnya.",
+        "Sebagian pemanah melihat harta yang ditinggalkan, lalu mengira perang telah usai.",
+        "Abdullah bin Jubair mengingatkan mereka akan pesan Rasulullah.",
+        "Namun sebagian besar tetap turun dari bukit.",
+        "Khalid bin Walid, yang saat itu belum masuk Islam, melihat celah itu.",
+        "Ia memutar pasukan berkudanya, menyerang dari belakang barisan.",
+        "Barisan kaum Muslimin pun tercerai-berai.",
+        "Hamzah bin Abdul Muththalib radhiyallahu 'anhu gugur sebagai syahid.",
+        "Abdullah bin Jubair dan yang bertahan bersamanya juga gugur.",
+        "Hikmahnya: taat pada pesan pemimpin yang benar, dan jangan tergiur oleh dunia.",
+        "Tapi kisah ini belum selesai, dan ujian besar masih menunggu di Madinah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Khandaq."
+      ],
+      "subtitle": [
+        "Satu pesan beliau dilupakan, dan kemenangan berubah arah.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 27.",
+        "Di episode sebelumnya, kaum Muslimin menang di Badar.",
+        "Setahun kemudian, Quraisy datang membalas dengan 3.000 pasukan.",
+        "Mereka tiba di dekat Gunung Uhud, di luar kota Madinah.",
+        "Kaum Muslimin keluar menghadang, dengan sekitar 700 orang.",
+        "Sebelumnya, sekitar 300 orang mundur bersama Abdullah bin Ubay.",
+        "Rasulullah mengatur barisan dengan rapi.",
+        "Di sebuah bukit kecil, beliau menempatkan 50 pemanah.",
+        "Pemimpinnya Abdullah bin Jubair radhiyallahu 'anhu.",
+        "Pesan beliau jelas: jangan tinggalkan bukit ini, apa pun yang terjadi.",
+        "Pertempuran dimulai, dan pasukan Quraisy mulai mundur.",
+        "Tapi tak ada yang menyangka apa yang terjadi sesudahnya.",
+        "Sebagian pemanah melihat harta yang ditinggalkan, lalu mengira perang telah usai.",
+        "Abdullah bin Jubair mengingatkan mereka akan pesan Rasulullah.",
+        "Namun sebagian besar tetap turun dari bukit.",
+        "Khalid bin Walid, yang saat itu belum masuk Islam, melihat celah itu.",
+        "Ia memutar pasukan berkudanya, menyerang dari belakang barisan.",
+        "Barisan kaum Muslimin pun tercerai-berai.",
+        "Hamzah bin Abdul Muththalib radhiyallahu 'anhu gugur sebagai syahid.",
+        "Abdullah bin Jubair dan yang bertahan bersamanya juga gugur.",
+        "Hikmahnya: taat pada pesan pemimpin yang benar, dan jangan tergiur oleh dunia.",
+        "Tapi kisah ini belum selesai, dan ujian besar masih menunggu di Madinah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perang Khandaq."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SATU PESAN DILUPAKAN",
+          "visual": "bukit"
+        },
+        {
+          "t": "0:25",
+          "teks": "3.000 pasukan Quraisy",
+          "visual": "pasukan"
+        },
+        {
+          "t": "0:50",
+          "teks": "50 pemanah di bukit",
+          "visual": "pemanah"
+        },
+        {
+          "t": "1:20",
+          "teks": "Celah di belakang barisan",
+          "visual": "berkuda"
+        },
+        {
+          "t": "1:50",
+          "teks": "Hikmah: taat dan zuhud",
+          "visual": "madinah"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A rocky small hill with a few archers in dark robes holding bows against a golden sunset sky, a battlefield plain below, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A vast desert army with banners and horses marching across the plain toward a mountain, dust in the air, seen from far"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Mount Uhud, a great reddish-brown rocky mountain rising from a desert plain outside an oasis city, dramatic afternoon light"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "prompt": "A soft radiant golden glow of light on a rocky hillside arranging rows of men in dark brown and indigo robes, seen from behind, calm focused mood"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Fifty archers in dark robes on a rocky hill with bows ready, a commander at the front pointing toward the plain, seen from behind"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A scattered pile of goods on a battlefield plain, shields and cloth in warm light, men looking down from a small hill, tense mood"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A horse cavalry sweeping around the back of a rocky hill in a cloud of dust, banners fluttering, dramatic sky"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "A lone fallen banner on a quiet rocky plain at dusk, men in dark robes standing with bowed heads, seen from far, sorrowful mood"
+        },
+        {
+          "kalimat": 22,
+          "prompt": "The ancient oasis city of Madinah at night with palm trees and a quiet mosque of palm trunks under starry sky, lamps glowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Satu Pesan yang Terlupa di Bukit Uhud, Kemenangan Berbalik | Kisah Nabi ﷺ Eps 27 #Shorts",
+        "deskripsi": "Dalam Perang Uhud, Nabi Muhammad ﷺ menempatkan 50 pemanah di bukit dengan satu pesan. Ketika sebagian meninggalkan pos, jalannya perang berubah. Kisah ini mengajarkan ketaatan dan tidak tergiur dunia. Sumber: kitab sirah dan Al-Qur'an surah Ali Imran.\n\nEpisode sebelumnya: Perang Badar. Episode berikutnya: Perang Khandaq.\n\nSumber: ANTARA: Menyusuri jejak perang Rasul di Bukit Uhud; Wikipedia Indonesia: Pertempuran Uhud; Detik Hikmah: Kisah Perang Uhud dan lalainya pasukan; Jurnal Rihlah UIN Alauddin: Perang Uhud; Detik Jabar: Abdullah bin Jubair, pemanah Perang Uhud.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "perang uhud",
+          "abdullah bin jubair",
+          "hamzah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Satu pesan di bukit Uhud yang terlupa mengubah jalannya perang. Kisah Nabi ﷺ episode 27.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "ANTARA: Menyusuri jejak perang Rasul di Bukit Uhud",
+          "url": "https://jatim.antaranews.com/berita/624017/menyusuri-jejak-perang-rasul-melawan-kafir-quraisy-di-bukit-uhud"
+        },
+        {
+          "nama": "Wikipedia Indonesia: Pertempuran Uhud",
+          "url": "https://id.wikipedia.org/wiki/Pertempuran_Uhud"
+        },
+        {
+          "nama": "Detik Hikmah: Kisah Perang Uhud dan lalainya pasukan",
+          "url": "https://www.detik.com/hikmah/kisah/d-7162926/kisah-perang-uhud-dan-lalainya-pasukan-muslim-akibat-harta-rampasan"
+        },
+        {
+          "nama": "Jurnal Rihlah UIN Alauddin: Perang Uhud",
+          "url": "https://journal.uin-alauddin.ac.id/index.php/rihlah/article/download/668/1286/2704"
+        },
+        {
+          "nama": "Detik Jabar: Abdullah bin Jubair, pemanah Perang Uhud",
+          "url": "https://www.detik.com/jabar/berita/d-7463904/abdullah-bin-jubair-pemanah-perang-uhud-yang-syahid-tepati-janji-ke-nabi"
+        }
+      ]
+    },
+    {
+      "episode": 28,
+      "judul_episode": "Perang Khandaq (Parit)",
+      "judul": "Eps 28: Perang Khandaq (Parit)",
+      "hook": {
+        "judul": "10.000 Pasukan Tertahan oleh Sebuah Parit di Madinah",
+        "tiga_detik": "Sepuluh ribu pasukan tertahan oleh sebuah parit.",
+        "layar": "10.000 PASUKAN TERTAHAN PARIT",
+        "visual": "Parit dalam di depan kota oase, pasukan besar berhenti di tepinya, langit senja dramatis"
+      },
+      "judul_alternatif": [
+        "Ide Parit dari Persia: Strategi Salman al-Farisi",
+        "Batu Keras di Dasar Parit Khandaq",
+        "Angin Kencang yang Mengakhiri Kepungan Ahzab",
+        "Perut Diganjal Batu, Parit Terus Digali"
+      ],
+      "hook_alternatif": [
+        "Kota tanpa tembok itu dikepung sepuluh ribu pasukan.",
+        "Ide dari seorang sahabat Persia menyelamatkan Madinah.",
+        "Mereka menggali parit dalam keadaan lapar.",
+        "Pasukan sebesar itu pulang tanpa bisa menyeberang."
+      ],
+      "hook_layar": "10.000 PASUKAN TERTAHAN PARIT",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: sepuluh ribu pasukan tertahan parit",
+          "visual": "Parit dalam di depan kota, pasukan besar berhenti",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "10.000 PASUKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Pasukan Ahzab dan musyawarah",
+          "visual": "Kemah besar, lingkaran musyawarah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "AHZAB"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Usul Salman dan penggalian parit",
+          "visual": "Gotong royong menggali, pasir keemasan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "PARIT"
+          ],
+          "sfx": "gali",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Lapar, batu besar dipecah",
+          "visual": "Batu besar di dasar parit, cahaya lembut",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "BATU KERAS"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:20",
+          "narasi": "Angin, hikmah, teaser Hudaibiyah",
+          "visual": "Angin kencang malam, fajar di jalan",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "PERTOLONGAN ALLAH"
+          ],
+          "sfx": "angin",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "10.000 PASUKAN",
+        "AHZAB",
+        "PARIT",
+        "BATU KERAS",
+        "PERTOLONGAN ALLAH"
+      ],
+      "alasan_menarik": "Pasukan raksasa yang tertahan parit dan kisah Salman al-Farisi memancing penasaran dan memberi pelajaran strategi, gotong royong, dan sabar.",
+      "catatan_verifikasi": "Perang Khandaq 5 H (pendapat yang masyhur; sebagian menyebut tahun lain). Peran Salman al-Farisi sebagai pengusul parit berasal dari kitab sirah (Ibnu Hisyam, Ibnu Sa'ad), bukan dari Shahih Bukhari; Bukhari meriwayatkan penggalian parit dan perut yang diganjal batu (riwayat Jabir). Panjang parit dan lama penggalian berbeda antar riwayat sehingga tidak disebut. Isi 'kabar tentang Persia/Romawi' dari pecahnya batu tidak dipakai karena belum terverifikasi penuh.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurut kamu, apa pelajaran dari kerja sama menggali parit bagi kita hari ini?",
+      "durasi_detik": 99,
+      "naskah_vo": [
+        "Sepuluh ribu pasukan tertahan oleh sebuah parit.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh delapan.",
+        "Di episode sebelumnya, kaum Muslimin diuji di Uhud.",
+        "Beberapa tahun kemudian, berbagai kabilah bersatu menyerang Madinah.",
+        "Mereka disebut Ahzab, artinya golongan-golongan yang bersekutu.",
+        "Jumlah mereka sekitar sepuluh ribu pasukan.",
+        "Kaum Muslimin jauh lebih sedikit, dan kota itu tak bertembok.",
+        "Rasulullah bermusyawarah dengan para sahabat.",
+        "Salman al-Farisi radhiyallahu 'anhu, sahabat dari Persia, mengusulkan agar menggali parit.",
+        "Parit itu akan menghalangi pasukan berkuda musuh.",
+        "Maka semua bergotong royong menggali, termasuk Rasulullah sendiri.",
+        "Mereka bekerja dalam keadaan lapar.",
+        "Rasulullah ikut mengangkut tanah galian, hingga debu menutupi perut beliau.",
+        "Parit itu digali bersama-sama, dari ujung ke ujung.",
+        "Dalam riwayat Jabir radhiyallahu 'anhu, Rasulullah mengganjal perut beliau dengan batu.",
+        "Saat itu mereka bertemu batu yang sangat keras.",
+        "Para sahabat melaporkannya kepada Rasulullah.",
+        "Beliau turun ke parit, lalu memukul batu itu.",
+        "Batu keras itu pun pecah.",
+        "Para sahabat pun melanjutkan kerja mereka hingga parit itu selesai.",
+        "Kini kota Madinah terlindungi oleh parit itu.",
+        "Pasukan Ahzab mengepung berhari-hari, namun tak mampu menyeberangi parit.",
+        "Tapi yang terjadi malam itu justru di luar dugaan.",
+        "Allah mengirimkan angin kencang dan pasukan yang tak terlihat.",
+        "Musuh pun kacau, dan pulang tanpa hasil.",
+        "Hikmahnya: berusaha dengan strategi terbaik, bersabar, dan yakin pada pertolongan Allah.",
+        "Tapi perjalanan Rasulullah berikutnya membawa kejutan lain, yaitu sebuah perjanjian damai.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perjanjian Hudaibiyah."
+      ],
+      "subtitle": [
+        "10.000 pasukan tertahan oleh sebuah parit.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 28.",
+        "Di episode sebelumnya, kaum Muslimin diuji di Uhud.",
+        "Beberapa tahun kemudian, berbagai kabilah bersatu menyerang Madinah.",
+        "Mereka disebut Ahzab, artinya golongan-golongan yang bersekutu.",
+        "Jumlah mereka sekitar 10.000 pasukan.",
+        "Kaum Muslimin jauh lebih sedikit, dan kota itu tak bertembok.",
+        "Rasulullah bermusyawarah dengan para sahabat.",
+        "Salman al-Farisi radhiyallahu 'anhu, sahabat dari Persia, mengusulkan agar menggali parit.",
+        "Parit itu akan menghalangi pasukan berkuda musuh.",
+        "Maka semua bergotong royong menggali, termasuk Rasulullah sendiri.",
+        "Mereka bekerja dalam keadaan lapar.",
+        "Rasulullah ikut mengangkut tanah galian, hingga debu menutupi perut beliau.",
+        "Parit itu digali bersama-sama, dari ujung ke ujung.",
+        "Dalam riwayat Jabir radhiyallahu 'anhu, Rasulullah mengganjal perut beliau dengan batu.",
+        "Saat itu mereka bertemu batu yang sangat keras.",
+        "Para sahabat melaporkannya kepada Rasulullah.",
+        "Beliau turun ke parit, lalu memukul batu itu.",
+        "Batu keras itu pun pecah.",
+        "Para sahabat pun melanjutkan kerja mereka hingga parit itu selesai.",
+        "Kini kota Madinah terlindungi oleh parit itu.",
+        "Pasukan Ahzab mengepung berhari-hari, namun tak mampu menyeberangi parit.",
+        "Tapi yang terjadi malam itu justru di luar dugaan.",
+        "Allah mengirimkan angin kencang dan pasukan yang tak terlihat.",
+        "Musuh pun kacau, dan pulang tanpa hasil.",
+        "Hikmahnya: berusaha dengan strategi terbaik, bersabar, dan yakin pada pertolongan Allah.",
+        "Tapi perjalanan Rasulullah berikutnya membawa kejutan lain, yaitu sebuah perjanjian damai.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Perjanjian Hudaibiyah."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "10.000 PASUKAN TERTAHAN",
+          "visual": "parit"
+        },
+        {
+          "t": "0:25",
+          "teks": "Ahzab: golongan bersekutu",
+          "visual": "kemah"
+        },
+        {
+          "t": "0:50",
+          "teks": "Usul Salman: gali parit",
+          "visual": "parit"
+        },
+        {
+          "t": "1:15",
+          "teks": "Batu keras di parit",
+          "visual": "batu"
+        },
+        {
+          "t": "1:50",
+          "teks": "Angin kencang dari Allah",
+          "visual": "angin"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A deep wide trench dug in front of an ancient oasis city, a huge army with banners and horses stopped at its edge, storybook painting, dramatic sky"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Many tribes gathering with tents and banners across a desert plain at sunset, a great encampment seen from far"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light in the courtyard of a simple mosque of palm trunks, men in dark brown and indigo robes seated in a circle discussing, seen from behind"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A man in a dark green robe pointing across the plain toward the edge of the city, sketching a long line in the sand, seen from behind, warm light"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Rows of men in colorful robes digging a long trench together with baskets and shovels, dust in golden light, teamwork, seen from far"
+        },
+        {
+          "kalimat": 15,
+          "nabi": true,
+          "prompt": "A huge rock in the bottom of a trench with a soft radiant golden glow of light beside it, a few men in dark robes watching, seen from behind"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "A great army camp at the edge of a deep trench under moonlight, horses and tents, watchers on the far side, quiet tense mood"
+        },
+        {
+          "kalimat": 23,
+          "prompt": "A strong desert wind whipping tents and banners at night, sand swirling, a stormy sky with distant lightning, painterly style"
+        },
+        {
+          "kalimat": 26,
+          "prompt": "A quiet road leading across a desert plain toward distant hills at dawn, a small caravan of travelers in dark robes, hopeful golden sky"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "10.000 Pasukan Tertahan oleh Sebuah Parit di Madinah | Kisah Nabi ﷺ Eps 28 #Shorts",
+        "deskripsi": "Madinah dikepung sekitar 10.000 pasukan Ahzab, tapi sebuah parit dan pertolongan Allah menyelamatkan kota. Kisah Nabi Muhammad ﷺ, Salman al-Farisi, dan para sahabat di Perang Khandaq. Sumber: kitab sirah, Shahih Bukhari, dan surah Al-Ahzab.\n\nEpisode sebelumnya: Perang Uhud. Episode berikutnya: Perjanjian Hudaibiyah.\n\nSumber: Rumaysho: Faedah Sirah Nabi, Perang Ahzab (Khandaq); Detik Hikmah: Kisah Salman Al Farisi, pembuat parit; Aku Islam: Perang Khandaq, sejarah dan kronologi; Risalah Muslim: HR. Bukhari, Pertempuran Khandaq; Hadits.id: Mukjizat memecah batu (Khandaq).",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "glitchplay",
+          "perang khandaq",
+          "salman al farisi",
+          "perang ahzab"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Sepuluh ribu pasukan tertahan oleh sebuah parit di Madinah. Kisah Nabi ﷺ episode 28.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rumaysho: Faedah Sirah Nabi, Perang Ahzab (Khandaq)",
+          "url": "https://rumaysho.com/37895-faedah-sirah-nabi-perang-ahzab-perang-khandaq-dan-pelajaran-di-dalamnya.html"
+        },
+        {
+          "nama": "Detik Hikmah: Kisah Salman Al Farisi, pembuat parit",
+          "url": "https://www.detik.com/hikmah/kisah/d-6412875/kisah-salman-al-farisi-sahabat-nabi-pembuat-parit-dalam-perang-khandaq"
+        },
+        {
+          "nama": "Aku Islam: Perang Khandaq, sejarah dan kronologi",
+          "url": "https://akuislam.com/sirah-nabawiyah/perang-khandaq/"
+        },
+        {
+          "nama": "Risalah Muslim: HR. Bukhari, Pertempuran Khandaq",
+          "url": "https://risalahmuslim.id/hadits/bukhari-3792/"
+        },
+        {
+          "nama": "Hadits.id: Mukjizat memecah batu (Khandaq)",
+          "url": "https://www.hadits.id/kumpulan/memecah-batu-perang-khandaq"
+        }
+      ]
+    }
+  ]
+}
