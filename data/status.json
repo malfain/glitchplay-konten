@@ -68,8 +68,8 @@
     },
     "editor": {
       "status": "selesai",
-      "aktivitas": "IG: 9 terjadwal (4 untuk besok), 1 render ulang",
-      "t": "2026-12-02T07:42:19+07:00"
+      "aktivitas": "1 terjadwal (render ulang lolos)",
+      "t": "2026-12-02T13:38:19+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -88,8 +88,8 @@
     },
     "yt_editor": {
       "status": "selesai",
-      "aktivitas": "YT: 6 terjadwal (3 kisah nabi, 3 anak), 1 render ulang, Eps 14-16 dobel",
-      "t": "2026-12-02T07:42:19+07:00"
+      "aktivitas": "1 terjadwal (render ulang lolos)",
+      "t": "2026-12-02T13:38:19+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -108,6 +108,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T13:38:19+07:00",
+      "agen": "yt_editor",
+      "pesan": "1 terjadwal (render ulang lolos)"
+    },
+    {
+      "t": "2026-12-02T13:38:19+07:00",
+      "agen": "editor",
+      "pesan": "1 terjadwal (render ulang lolos)"
+    },
     {
       "t": "2026-12-02T08:46:33+07:00",
       "agen": "asisten",
@@ -397,18 +407,8 @@
       "t": "2026-12-02T04:08:27+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Naskah Eps 23-25 selesai"
-    },
-    {
-      "t": "2026-12-02T04:08:27+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset & cek fakta Eps 23-25 selesai"
-    },
-    {
-      "t": "2026-12-02T04:06:12+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 23-25"
     }
   ],
-  "updated_at": "2026-12-02T08:46:33+07:00",
+  "updated_at": "2026-12-02T13:38:19+07:00",
   "kesimpulan_t": "2026-12-02T06:11:59+07:00"
 }

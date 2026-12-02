@@ -502,10 +502,12 @@
         "made_for_kids": true
       },
       "postdun": {
-        "status": "render ulang",
-        "t": "2026-12-02T07:42:00+07:00",
+        "post": "43ecd017-01be-4551-acca-ed146d75978a",
+        "t": "2026-12-02T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T17:00:00+07:00",
         "ulang": 1,
-        "alasan": "gambar atom/semut/badai tidak nyambung dengan topik otak"
+        "catatan": "lolos setelah render ulang (gambar nyambung topik otak)"
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-02-5-fakta-seru-otak-86-miliar-sel-saraf-he.mp4",
       "poster": "video/kids/2026-12-01/02-5-fakta-seru-otak-86-miliar-sel-saraf-he.jpg",
