@@ -47,9 +47,9 @@
       "t": "2026-12-03T06:12:02+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-03",
-      "t": "2026-12-03T06:13:00+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-03T06:24:12+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -118,6 +118,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T06:24:12+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-03T06:24:05+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: PC Gaming Show dan Devolver Direct"
+    },
+    {
+      "t": "2026-12-03T06:23:59+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Professor Layton seri baru rilis 1"
+    },
+    {
+      "t": "2026-12-03T06:23:53+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Trilogi BioShock dilaporkan segera"
+    },
+    {
+      "t": "2026-12-03T06:23:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Panzer Dragoon Zwei: Remake rilis "
+    },
+    {
+      "t": "2026-12-03T06:23:41+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: State of Decay 3 dapat tanggal ear"
+    },
+    {
+      "t": "2026-12-03T06:21:15+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: RRQ dilaporkan punya roster baru V"
+    },
+    {
+      "t": "2026-12-03T06:19:15+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Mega Squad Survivors rilis Februar"
+    },
+    {
+      "t": "2026-12-03T06:17:08+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Marvel's Iron Man dari EA Motive t"
+    },
+    {
+      "t": "2026-12-03T06:15:05+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Demo game lokal ANDALAS hadir di S"
+    },
+    {
+      "t": "2026-12-03T06:13:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Asphalt Legends tak bisa diunduh l"
+    },
     {
       "t": "2026-12-03T06:13:00+07:00",
       "agen": "studio",
@@ -362,63 +417,8 @@
       "t": "2026-12-02T08:03:34+07:00",
       "agen": "asisten",
       "pesan": "Render video 2/5: Eps 10: Peletakan Hajar Aswad saat"
-    },
-    {
-      "t": "2026-12-02T07:52:08+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/5: Eps 9: Berdagang untuk Khadijah da"
-    },
-    {
-      "t": "2026-12-02T07:52:06+07:00",
-      "agen": "asisten",
-      "pesan": "Render 5 video untuk ulang-eps9-13"
-    },
-    {
-      "t": "2026-12-02T07:52:05+07:00",
-      "agen": "asisten",
-      "pesan": "1/1 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-02T07:48:24+07:00",
-      "agen": "studio",
-      "pesan": "1/1 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-02T07:44:15+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/1: Attack on Titan 3 rilis 10 Desembe"
-    },
-    {
-      "t": "2026-12-02T07:44:13+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/1: 5 fakta seru otak: 86 miliar sel s"
-    },
-    {
-      "t": "2026-12-02T07:44:12+07:00",
-      "agen": "studio",
-      "pesan": "Render 1 video untuk 2026-12-02"
-    },
-    {
-      "t": "2026-12-02T07:44:11+07:00",
-      "agen": "asisten",
-      "pesan": "Render 1 video untuk 2026-12-01"
-    },
-    {
-      "t": "2026-12-02T07:42:19+07:00",
-      "agen": "yt_editor",
-      "pesan": "YT: 6 terjadwal (3 kisah nabi, 3 anak), 1 render ulang, Eps 14-16 dobel"
-    },
-    {
-      "t": "2026-12-02T07:42:19+07:00",
-      "agen": "editor",
-      "pesan": "IG: 9 terjadwal (4 untuk besok), 1 render ulang"
-    },
-    {
-      "t": "2026-12-02T06:26:33+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-03T06:13:00+07:00",
+  "updated_at": "2026-12-03T06:24:12+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
