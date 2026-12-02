@@ -185,7 +185,21 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
      sudah dilakukan tim, dan keputusan apa yang dibutuhkan dari user. Maks ±10 baris. Satu file per jadwal.
    - Lalu kirim **PushNotification** singkat: "Bos Glitch: ada kendala, silakan cek tab Rapat." + satu kalimat inti.
    - Tidak ada kendala baru = jangan tulis pesan apa pun.
+8. **Rapat pagi semua divisi** (user, 2 Des 2026: "setiap pagi abis render, semua divisi rapat"). Hanya di jadwal
+   **pagi** (07:30 WIB) dan hanya kalau `data/rapat/pagi/<tanggal>.json` hari ini belum ada. Setelah langkah 1–7, tulis
+   notulen rapat dengan **bahasa kantor** (baku, sopan, sapa "Anda"), dari data asli hari ini:
+   `{"tanggal": "<YYYY-MM-DD>", "t": "<TZ=Asia/Jakarta date -Iseconds>", "notulen": [{"dari": "<id>", "teks": "..."}]}`
+   Urutan `notulen` (5–7 baris, tiap `teks` maks ±220 karakter):
+   1. `bos`: membuka rapat ("Selamat pagi. Rapat pagi <tanggal> kita mulai…").
+   2. `div_ig`: konten Instagram yang dibuat & dirender, berapa yang terjadwal hari ini (rentang jam), yang
+      diperbaiki/digeser.
+   3. `div_yt`: kisah Nabi (episode + jam) dan fakta anak (topik + jam), yang dirender ulang.
+   4. `div_tt`: status antrean TikTok (episode yang terjadwal, atau masih dijeda dan alasannya).
+   5. (opsional) agen lain yang punya catatan penting, mis. `affiliate` (produk katalog tanpa foto) atau `studio`.
+   6. `bos`: menutup rapat: kendala yang perlu keputusan user (atau "tidak ada kendala"), lalu "Rapat selesai,
+      silakan kembali bekerja."
+   Aplikasi memutar notulen ini sebagai animasi rapat di Kantor 3D dan menampilkannya di tab Rapat.
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), dan file baru di `data/rapat/pesan/` (laporan kendala, langkah 7)
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), dan `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8)
 (dan status agen `editor` lewat `tools/status.py`).

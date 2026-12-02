@@ -457,6 +457,13 @@
   .rp-meta { font-size: 12px; line-height: 16px; color: var(--muted); margin-bottom: 3px; }
   .rp-q .rp-meta { color: rgba(255,255,255,.75); }
   .rp-wait { color: var(--muted); font-style: italic; }
+  .hq-meet { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 5; background: rgba(18,18,20,.88); color: #fff; border-radius: 14px;
+    padding: 10px 12px; font-size: 14px; line-height: 19px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .hq-meet-h { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 12px; color: #ffd23f; margin-bottom: 4px; }
+  .hq-meet-h button { background: none; border: 0; color: rgba(255,255,255,.7); font: 500 12px var(--font); cursor: pointer; }
+  .rapat-pagi h3 { margin: 0 0 8px; font-size: 17px; }
+  .rapat-pagi ol { margin: 0 0 12px; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+  .rapat-pagi li b { display: block; font-size: 13px; color: var(--muted); font-weight: 600; }
   .rp-alert { background: #3a2a12; box-shadow: inset 3px 0 0 #ff9f0a; }
   .rapat-form { position: sticky; bottom: calc(58px + env(safe-area-inset-bottom)); background: var(--bg); padding: 10px 0 6px; display: grid; gap: 8px; }
   .rapat-form select, .rapat-form textarea { width: 100%; box-sizing: border-box; background: var(--card); color: var(--text); border: 1px solid var(--line);
@@ -548,7 +555,8 @@
   <section class="page" id="p-kantor">
     <div class="hq3d" id="hq3d"><div class="loading">Menyiapkan kantor 3D…</div>
       <button class="hq-team" id="hqTeam" type="button"><span aria-hidden="true">👥</span> Tim &amp; status <span class="hq-team-n" id="siagaChip">…</span></button>
-      <button class="hq-fs" id="hqFull" type="button" aria-label="Layar penuh">⛶ Layar penuh</button></div>
+      <button class="hq-fs" id="hqFull" type="button" aria-label="Layar penuh">⛶ Layar penuh</button>
+      <div class="hq-meet" id="hqMeet" hidden><div class="hq-meet-h">📋 Rapat Pagi <button type="button" id="hqMeetStop">Selesai ✕</button></div><div id="hqMeetLine">Semua divisi menuju ruang rapat…</div></div></div>
     <!-- shown in the "Tim & status" pop-up -->
     <div id="kantorInfo" hidden>
       <div class="stats" id="taskStats"></div>
@@ -607,6 +615,7 @@
     <div class="eyebrow">Ruang Rapat <span class="chip" id="rapatChip">tanya tim</span></div>
     <h2 class="title">Rapat dengan Tim</h2>
     <p class="sub">Tanya kerjaan agen: kendala, jadwal, hasil konten. Dijawab dari data asli tim, biasanya 1–3 menit.</p>
+    <div class="card rapat-pagi" id="rapatPagi" hidden></div>
     <div id="rapatList"></div>
     <form class="rapat-form" id="rapatForm">
       <select id="rapatKe" aria-label="Tanya ke"></select>
@@ -1416,7 +1425,8 @@ function show(page, arg) {
   history.replaceState(null, "", "#" + page + (arg ? "/" + arg : ""));
   window.scrollTo(0, 0);
   if (page === "hasil") renderHasil(arg);
-  if (page === "rapat") renderRapat();
+  if (page === "rapat") { renderRapat(); loadPagi().then(drawPagi); }
+  if (page === "kantor") maybeAutoPagi();
   document.body.classList.toggle("on-kantor", page === "kantor");
   if (page === "kantor") { fitKantor(); ensureHQ(); hq?.start(); } else hq?.stop();
 }
@@ -1549,6 +1559,46 @@ $("#rapatForm").onsubmit = async (e) => {
   } catch (err) { toast("Gagal kirim: " + (err.detail || err.message)); }
   btn.disabled = false;
 };
+
+/* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator" }[id] || id);
+const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
+let pagi = null;
+async function loadPagi() {
+  for (const d of [todayWIB(), new Date(Date.now() + 7 * 3600e3 - 864e5).toISOString().slice(0, 10)]) {
+    try { pagi = await getJSON(`data/rapat/pagi/${d}.json`); return pagi; } catch {}
+  }
+  return (pagi = null);
+}
+function drawPagi() {
+  const box = $("#rapatPagi");
+  if (!pagi?.notulen?.length) { box.hidden = true; return; }
+  box.hidden = false;
+  box.innerHTML = `<h3>📋 Rapat Pagi · ${esc(fmtShort(pagi.tanggal))}</h3><ol>${pagi.notulen.map((l) => `<li><b>${esc(spName(l.dari))}</b>${esc(l.teks)}</li>`).join("")}</ol>
+    <button class="btn" type="button" id="pagiPlay">▶ Tonton rapat di Kantor</button>`;
+  $("#pagiPlay").onclick = () => { show("kantor"); playPagi(); };
+}
+async function playPagi() {
+  if (!pagi?.notulen?.length) await loadPagi();
+  if (!pagi?.notulen?.length) return toast("Belum ada rapat pagi hari ini.");
+  await ensureHQ();
+  if (!hq?.playMeeting) return;
+  try { localStorage.setItem("gp-pagi-seen", pagi.tanggal); } catch {}
+  $("#hqMeet").hidden = false;
+  $("#hqMeetLine").textContent = "Semua divisi menuju ruang rapat…";
+  hq.playMeeting(pagi.notulen, {
+    onLine: (i, l) => { $("#hqMeetLine").innerHTML = `<b>${esc(spName(l.dari))}:</b> ${esc(l.teks)}`; },
+    onEnd: () => { $("#hqMeet").hidden = true; },
+  });
+}
+$("#hqMeetStop").onclick = (e) => { e.stopPropagation(); hq?.stopMeeting(); $("#hqMeet").hidden = true; };
+// first visit to Kantor after today's meeting: play it once
+async function maybeAutoPagi() {
+  await loadPagi();
+  drawPagi();
+  let seen = ""; try { seen = localStorage.getItem("gp-pagi-seen") || ""; } catch {}
+  if (current === "kantor" && pagi?.tanggal === todayWIB() && seen !== pagi.tanggal && !hq?.inMeeting) playPagi();
+}
 
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 window.addEventListener("hashchange", () => {

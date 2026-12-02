@@ -980,12 +980,89 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     }
   }
 
+  // ---------------------------------------------------------------- rapat pagi (morning meeting in the Rapat besar room)
+  // Everyone walks into the big meeting room: 10 chairs around the table (Bos at the head by the TV), the rest stand
+  // along the walls. Then each speaker of the minutes talks in turn (speech bubble + talking pose), and afterwards
+  // everybody goes back to what data/status.json says they are doing.
+  const MEET = { x: -12.6, z: -2.3, len: 3.2, depth: 1.05 };
+  const MEET_SEATS = [];
+  {
+    const zc = MEET.depth / 2 + 0.36;
+    MEET_SEATS.push({ x: MEET.x - MEET.len / 2 - 0.4, z: MEET.z, ax: MEET.x - MEET.len / 2 - 1.0, az: MEET.z }); // head (TV end)
+    for (let i = 0; i < 4; i++) {
+      const x = MEET.x - MEET.len / 2 + (MEET.len / 4) * (i + 0.5);
+      MEET_SEATS.push({ x, z: MEET.z - zc, ax: x, az: MEET.z - zc - 0.6 });
+      MEET_SEATS.push({ x, z: MEET.z + zc, ax: x, az: MEET.z + zc + 0.6 });
+    }
+    MEET_SEATS.push({ x: MEET.x + MEET.len / 2 + 0.4, z: MEET.z, ax: MEET.x + MEET.len / 2 + 1.0, az: MEET.z });
+    for (const m of MEET_SEATS) { // ends face along the table, sides across it
+      m.h = faceTo(m.x, m.z, Math.abs(m.z - MEET.z) < 0.01 ? MEET.x : m.x, MEET.z);
+      nav.addSeat(m.x, m.z, m.ax, m.az);
+    }
+  }
+  const MEET_STAND = [];
+  for (const z of [-3.72, -0.88]) for (const x of [-14.9, -14.1, -11.1, -10.3]) MEET_STAND.push([x, z]);
+  for (const z of [-3.3, -2.3, -1.3]) MEET_STAND.push([-9.55, z]);
+  for (const x of [-15.5]) for (const z of [-3.5, -1.1]) MEET_STAND.push([x, z]);
+  const MEET_ORDER = ['bos', 'editor', 'yt_editor', 'tt_kurator', 'strategist', 'yt_riset', 'tt_editor', 'qc', 'yt_qc', 'studio',
+    'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy'];
+  const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator' };
+  let meeting = null;
+  /** lines: [{dari, teks}] → plays the meeting; cb.onLine(i, line, speakerId) / cb.onEnd() */
+  function playMeeting(lines, cb = {}) {
+    stopMeeting(false);
+    const ids = [...MEET_ORDER.filter((id) => chars[id]), ...Object.keys(chars).filter((id) => !MEET_ORDER.includes(id))];
+    const stands = MEET_STAND.map(([x, z]) => nav.snap(x, z));
+    const m = { timers: [], cb };
+    meeting = m;
+    ids.forEach((id, i) => {
+      const ch = chars[id];
+      release(ch);
+      ch.onPlanDone = null;
+      const delay = { type: 'pose', name: ch.sit > 0.5 ? 'idleSeat' : 'stand', dur: 0.15 * i }; // staggered walk-in
+      if (i < MEET_SEATS.length) {
+        const st = MEET_SEATS[i];
+        ch.setPlan('rapat', [{ type: 'do', fn: (c) => c.setProp(null) }, delay, { type: 'walk', to: new THREE.Vector3(st.x, 0, st.z), speed: 'walk' },
+          { type: 'sit', heading: st.h }, { type: 'pose', name: 'listen', dur: 999 }], 'Rapat pagi');
+      } else {
+        const p = stands[(i - MEET_SEATS.length) % stands.length];
+        const face = Math.atan2(MEET.x - p.x, MEET.z - p.z);
+        ch.setPlan('rapat', [{ type: 'do', fn: (c) => c.setProp(null) }, delay, { type: 'walk', to: p, speed: 'walk' },
+          { type: 'pose', name: 'listen', dur: 999, face }], 'Rapat pagi');
+      }
+    });
+    focusOn(new THREE.Vector3(MEET.x, 0.5, MEET.z), 2.4);
+    let t = 9000; // everybody walks in first
+    const say = (id, text, dur) => {
+      const ch = chars[id];
+      if (!ch) return;
+      ch.say(text.length > 110 ? text.slice(0, 107) + '…' : text, dur);
+      ch.setPlan('rapat', [{ type: 'pose', name: 'talk', dur }, { type: 'pose', name: 'listen', dur: 999 }], 'Rapat pagi');
+    };
+    lines.forEach((ln, i) => {
+      const who = chars[ln.dari] ? ln.dari : HEADS[ln.dari] || 'bos';
+      const dur = Math.min(10, Math.max(4.5, 2.5 + String(ln.teks).length / 22));
+      m.timers.push(setTimeout(() => { say(who, String(ln.teks), dur); cb.onLine?.(i, ln, who); }, t));
+      t += dur * 1000 + 600;
+    });
+    m.timers.push(setTimeout(() => stopMeeting(true), t + 1500));
+  }
+  function stopMeeting(done) {
+    const m = meeting;
+    if (!m) return;
+    meeting = null;
+    m.timers.forEach(clearTimeout);
+    for (const id of Object.keys(chars)) { chars[id].planKey = ''; apply(id); }
+    if (done) animateTo(1, 0, 0);
+    m.cb.onEnd?.(done);
+  }
+
   function setAgents(map) {
     let busy = 0;
     for (const id of Object.keys(chars)) {
       const prev = want[id]?.status;
       want[id] = map[id] || { status: 'idle' };
-      if (prev !== want[id].status || !chars[id].plan) apply(id);
+      if (!meeting && (prev !== want[id].status || !chars[id].plan)) apply(id);
       const st = want[id].status;
       if (st === 'kerja') busy += 1;
       const lbl = chars[id].labelEl;
@@ -1286,6 +1363,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   }
   return {
     setAgents,
+    playMeeting,
+    stopMeeting: () => stopMeeting(false),
+    get inMeeting() { return Boolean(meeting); },
     start() { if (!running) { running = true; last = performance.now(); raf = requestAnimationFrame(frame); } },
     stop() { running = false; cancelAnimationFrame(raf); },
   };
