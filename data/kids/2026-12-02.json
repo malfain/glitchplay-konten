@@ -239,7 +239,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/kids-01-6-fakta-seru-gajah-belalai-40-000-otot-g.mp4",
       "poster": "video/kids/2026-12-02/01-6-fakta-seru-gajah-belalai-40-000-otot-g.jpg",
       "video_durasi": 94.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "ffa60307-2bbb-478f-865b-cc5eb4d2179e",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T16:00:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -493,7 +499,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/kids-02-6-fakta-seru-kupu-kupu-mencicipi-lewat-k.mp4",
       "poster": "video/kids/2026-12-02/02-6-fakta-seru-kupu-kupu-mencicipi-lewat-k.jpg",
       "video_durasi": 101.6,
-      "video_suara": "gemini-3.8-flash-tts/Leda"
+      "video_suara": "gemini-3.8-flash-tts/Leda",
+      "postdun": {
+        "post": "f9dcded5-da3e-4f2a-9809-6552e02ca944",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T19:30:00+07:00"
+      }
     }
   ]
 }

@@ -67,9 +67,9 @@
       "t": "2026-12-02T06:11:59+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-02T06:06:23+07:00"
+      "status": "selesai",
+      "aktivitas": "IG: 9 terjadwal (4 untuk besok), 1 render ulang",
+      "t": "2026-12-02T07:42:19+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-02T06:06:23+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-02T06:06:23+07:00"
+      "status": "selesai",
+      "aktivitas": "YT: 6 terjadwal (3 kisah nabi, 3 anak), 1 render ulang, Eps 14-16 dobel",
+      "t": "2026-12-02T07:42:19+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -108,6 +108,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-02T07:42:19+07:00",
+      "agen": "yt_editor",
+      "pesan": "YT: 6 terjadwal (3 kisah nabi, 3 anak), 1 render ulang, Eps 14-16 dobel"
+    },
+    {
+      "t": "2026-12-02T07:42:19+07:00",
+      "agen": "editor",
+      "pesan": "IG: 9 terjadwal (4 untuk besok), 1 render ulang"
+    },
     {
       "t": "2026-12-02T06:26:33+07:00",
       "agen": "studio",
@@ -397,18 +407,8 @@
       "t": "2026-12-01T17:24:50+07:00",
       "agen": "asisten",
       "pesan": "Render 5 video untuk ulang-eps9-13"
-    },
-    {
-      "t": "2026-12-01T16:58:26+07:00",
-      "agen": "asisten",
-      "pesan": "5/5 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-01T16:49:28+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 5/5: Eps 13: Dakwah sembunyi-sembunyi d"
     }
   ],
-  "updated_at": "2026-12-02T06:26:33+07:00",
+  "updated_at": "2026-12-02T07:42:19+07:00",
   "kesimpulan_t": "2026-12-02T06:11:59+07:00"
 }

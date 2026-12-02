@@ -269,7 +269,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-01-eps-23-hijrah-ke-madinah-dan-persembunyi.mp4",
       "poster": "video/sirah/2026-12-02/01-eps-23-hijrah-ke-madinah-dan-persembunyi.jpg",
       "video_durasi": 95.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ad0bc473-0c6e-4a11-8e4e-2c02f78af6b3",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T09:00:00+07:00"
+      }
     },
     {
       "episode": 24,
@@ -540,7 +546,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-02-eps-24-tiba-di-madinah-dan-membangun-mas.mp4",
       "poster": "video/sirah/2026-12-02/02-eps-24-tiba-di-madinah-dan-membangun-mas.jpg",
       "video_durasi": 88.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "8ea3ea9f-ec68-45ef-be85-14ed137ad5a4",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T12:30:00+07:00"
+      }
     },
     {
       "episode": 25,
@@ -811,7 +823,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/sirah-03-eps-25-persaudaraan-kaum-muhajirin-dan-a.mp4",
       "poster": "video/sirah/2026-12-02/03-eps-25-persaudaraan-kaum-muhajirin-dan-a.jpg",
       "video_durasi": 93.4,
-      "video_suara": "gemini-3.8-flash-tts/Charon"
+      "video_suara": "gemini-3.8-flash-tts/Charon",
+      "postdun": {
+        "post": "8ed54596-ca3d-4119-a01f-6456f1ee77a0",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T18:30:00+07:00"
+      }
     }
   ]
 }

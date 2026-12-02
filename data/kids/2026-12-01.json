@@ -256,7 +256,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-01-6-fakta-seru-venus-terpanas-hari-lebih-p.mp4",
       "poster": "video/kids/2026-12-01/01-6-fakta-seru-venus-terpanas-hari-lebih-p.jpg",
       "video_durasi": 92.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "0562f37d-256f-485f-8be1-1e94b61fdb1d",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T09:00:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -448,22 +454,19 @@
       "adegan": [
         {
           "kalimat": 0,
-          "prompt": "Curious child in a classroom looking up thoughtfully, soft natural light"
+          "prompt": "A friendly cartoon-style illustration of a happy child with a glowing brain icon above the head, bright colors, kid friendly, no text"
         },
         {
           "kalimat": 2,
-          "3d": "sains",
-          "prompt": "Glowing atom and cells representing the human body and science"
+          "prompt": "A colorful illustration of a human brain with glowing blue neurons connecting, kid friendly science poster style, no text"
         },
         {
           "kalimat": 3,
-          "3d": "sains",
-          "prompt": "Glowing neurons and atoms, science concept"
+          "prompt": "Close up illustration of many tiny glowing nerve cells connected by light, colorful, kid friendly, no text"
         },
         {
           "kalimat": 9,
-          "3d": "sains",
-          "prompt": "Atoms and cells spinning, science concept"
+          "prompt": "A cheerful illustration of a human brain sending light signals down to hands and feet of a smiling child, no text"
         },
         {
           "kalimat": 11,
@@ -471,8 +474,7 @@
         },
         {
           "kalimat": 15,
-          "3d": "sains",
-          "prompt": "Glowing atom with electrons orbiting, science concept"
+          "prompt": "A cute illustration of a light bulb next to a glowing brain, comparing small energy, kid friendly, no text"
         },
         {
           "kalimat": 19,
@@ -499,10 +501,12 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-01/kids-02-5-fakta-seru-otak-86-miliar-sel-saraf-he.mp4",
-      "poster": "video/kids/2026-12-01/02-5-fakta-seru-otak-86-miliar-sel-saraf-he.jpg",
-      "video_durasi": 88.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "t": "2026-12-02T07:42:00+07:00",
+        "ulang": 1,
+        "alasan": "gambar atom/semut/badai tidak nyambung dengan topik otak"
+      }
     }
   ]
 }

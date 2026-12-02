@@ -140,7 +140,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-01-dmz-modern-warfare-4-dapat-mode-pve-lewa.mp4",
       "poster": "video/2026-12-02/01-dmz-modern-warfare-4-dapat-mode-pve-lewa.jpg",
       "video_durasi": 28.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d7950d5b-31d0-48e2-b037-6a1dc63bd2fa",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -276,7 +282,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-02-arc-raiders-bawa-mode-pve-permanen-cease.mp4",
       "poster": "video/2026-12-02/02-arc-raiders-bawa-mode-pve-permanen-cease.jpg",
       "video_durasi": 27.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a718ce74-ba22-4f9f-815f-397c2881f3ec",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T19:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -409,7 +421,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-03-kirby-and-the-world-beyond-akhirnya-puny.mp4",
       "poster": "video/2026-12-02/03-kirby-and-the-world-beyond-akhirnya-puny.jpg",
       "video_durasi": 25.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "5c221d33-9931-4d6a-83e0-c0a97fcf3f62",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -507,7 +525,8 @@
         },
         {
           "kalimat": 6,
-          "prompt": "A collector's steelbook game case on a shelf with soft lighting, no text"
+          "game": "Attack on Titan 3",
+          "prompt": "Official key art of the game, dramatic scout regiment emblem scene, no text"
         }
       ],
       "caption": "Attack on Titan 3 siap rilis 10 Desember 2026! ⚔️ Game dari Koei Tecmo ini hadir di PS5, Xbox Series X|S, Switch 2, dan PC lewat Steam. Mereka juga rilis trailer cerita baru dan demo gratis yang bisa dicoba dulu. Ceritanya mencakup perjalanan Scout Regiment dari awal sampai akhir serial, dan ada edisi SteelBook Launch Edition dengan bonus item DLC. Kamu tim Levi atau tim Eren? Tag temen satu Scout Regiment kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -539,10 +558,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-04-attack-on-titan-3-rilis-10-desember-demo.mp4",
-      "poster": "video/2026-12-02/04-attack-on-titan-3-rilis-10-desember-demo.jpg",
-      "video_durasi": 26.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "t": "2026-12-02T07:42:00+07:00",
+        "ulang": 1,
+        "alasan": "slide kotak game palsu bertulisan acak, tidak nyambung dengan AoT3"
+      }
     },
     {
       "segmen": "esports",
@@ -668,7 +689,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-02/glitch-05-windah-basudara-dan-miawaug-jadi-four-ki.mp4",
       "poster": "video/2026-12-02/05-windah-basudara-dan-miawaug-jadi-four-ki.jpg",
       "video_durasi": 28.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "58245aa0-7735-4941-a84f-079c71f16426",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -727,7 +754,13 @@
       "foto_slides": [
         "video/2026-12-02/06-studio-spec-ops-the-line-yager-ajukan-ke.jpg",
         "video/2026-12-02/06-studio-spec-ops-the-line-yager-ajukan-ke-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "bac43a83-31f0-46be-a157-62d1cc11976f",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -786,7 +819,13 @@
       "foto_slides": [
         "video/2026-12-02/07-xbox-dilaporkan-hampir-menjual-arkane-ly.jpg",
         "video/2026-12-02/07-xbox-dilaporkan-hampir-menjual-arkane-ly-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "a02ad98b-ee7d-40e5-867d-9cdaa0a43680",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -845,7 +884,13 @@
       "foto_slides": [
         "video/2026-12-02/08-todd-howard-the-elder-scrolls-vi-sentine.jpg",
         "video/2026-12-02/08-todd-howard-the-elder-scrolls-vi-sentine-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "98380157-4331-43da-b34f-958a6e8dba20",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-02T20:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -908,7 +953,13 @@
       "foto_slides": [
         "video/2026-12-02/09-valve-perpanjang-act-1-event-carnival-do.jpg",
         "video/2026-12-02/09-valve-perpanjang-act-1-event-carnival-do-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "acdc0ae2-00b6-49a2-bf00-150079694258",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -963,7 +1014,13 @@
       "foto_slides": [
         "video/2026-12-02/10-metro-tutup-gamecentral-setelah-16-tahun.jpg",
         "video/2026-12-02/10-metro-tutup-gamecentral-setelah-16-tahun-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "17fcded2-b88b-4b7a-9065-0e39bea47db1",
+        "t": "2026-12-02T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T20:30:00+07:00"
+      }
     }
   ]
 }

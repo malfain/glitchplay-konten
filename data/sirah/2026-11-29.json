@@ -260,7 +260,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-01-eps-14-dakwah-terang-terangan-di-bukit-s.mp4",
       "poster": "video/sirah/2026-11-29/01-eps-14-dakwah-terang-terangan-di-bukit-s.jpg",
       "video_durasi": 108.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "dobel",
+        "t": "2026-12-02T07:42:00+07:00",
+        "alasan": "Eps 14 sudah ada di youtube_tayang.json"
+      }
     },
     {
       "episode": 15,
@@ -519,7 +524,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-02-eps-15-gangguan-kaum-quraisy-dan-keteguh.mp4",
       "poster": "video/sirah/2026-11-29/02-eps-15-gangguan-kaum-quraisy-dan-keteguh.jpg",
       "video_durasi": 82.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "dobel",
+        "t": "2026-12-02T07:42:00+07:00",
+        "alasan": "Eps 15 sudah ada di youtube_tayang.json"
+      }
     },
     {
       "episode": 16,
@@ -781,7 +791,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-11-29/sirah-03-eps-16-hijrah-pertama-ke-negeri-habasyah.mp4",
       "poster": "video/sirah/2026-11-29/03-eps-16-hijrah-pertama-ke-negeri-habasyah.jpg",
       "video_durasi": 88.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "dobel",
+        "t": "2026-12-02T07:42:00+07:00",
+        "alasan": "Eps 16 sudah ada di youtube_tayang.json"
+      }
     }
   ]
 }
