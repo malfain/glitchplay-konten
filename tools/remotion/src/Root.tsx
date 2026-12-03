@@ -4,6 +4,7 @@ import { ProductSlide, productSchema } from "./ProductCard";
 import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
+import { AnimalTest } from "./Animals3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
@@ -87,6 +88,7 @@ export const RemotionRoot: React.FC = () => {
         scenes: [{ id: "beach", start: 0, end: 5 }, { id: "salt", start: 5, end: 10 }],
       }}
     />
+    <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />
     <Still id="ChannelIcon" component={ChannelIcon} width={800} height={800} schema={channelIconSchema} defaultProps={{ variant: "kuning" as const }} />
     <Still
       id="NewsPost"

@@ -6,7 +6,9 @@ import { AbsoluteFill, Easing, interpolate, random, Sequence, staticFile, useCur
 import * as THREE from "three";
 import { z } from "zod";
 import { loadFont as loadFredoka } from "@remotion/google-fonts/Fredoka";
-import { Earth, Fish, StarField } from "./Kids3D";
+import { Earth, StarField } from "./Kids3D";
+import { Crab, SeaFish, Turtle, Whale } from "./Animals3D";
+export { Crab, SeaFish, Turtle, Whale };
 
 // "Can We Drink the Whole Ocean?": an original 3D cartoon for the kids channel (user, 3 Des 2026). Everything is
 // built in code (no AI pictures): Glitchy (the GlitchPlay mascot, backwards pink cap + headset) and Bubbles the crab
@@ -126,33 +128,7 @@ export const Glitchy: React.FC<{ t: number; talk: boolean; face?: "happy" | "puc
 };
 
 // ---------------------------------------------------------------- Bubbles the crab
-export const Crab: React.FC<{ t: number; talk: boolean }> = ({ t, talk }) => {
-  const claw = talk ? Math.sin(t * 10) * 0.35 : Math.sin(t * 2) * 0.1;
-  return (
-    <group>
-      <mesh position={[0, 0.35, 0]} scale={[1, 0.6, 0.8]}><sphereGeometry args={[0.5, 28, 20]} /><Mat c="#ff5a36" /></mesh>
-      {[-0.18, 0.18].map((x) => (
-        <group key={x} position={[x, 0.62, 0.15]} rotation={[0, 0, x * 0.6 + Math.sin(t * 3 + x * 9) * 0.1]}>
-          <mesh position={[0, 0.15, 0]}><cylinderGeometry args={[0.035, 0.035, 0.3, 8]} /><Mat c="#ff5a36" /></mesh>
-          <mesh position={[0, 0.34, 0]}><sphereGeometry args={[0.1, 16, 12]} /><Mat c="#fff" /></mesh>
-          <mesh position={[0, 0.35, 0.08]}><sphereGeometry args={[0.05, 10, 8]} /><Mat c="#141824" /></mesh>
-        </group>
-      ))}
-      {[-1, 1].map((s) => (
-        <group key={s} position={[s * 0.55, 0.45, 0.2]} rotation={[0, 0, s * (0.5 + claw)]}>
-          <mesh position={[s * 0.18, 0, 0]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.05, 0.05, 0.36, 8]} /><Mat c="#ff5a36" /></mesh>
-          <mesh position={[s * 0.42, 0.05, 0]} scale={[1, 0.8, 0.6]}><sphereGeometry args={[0.17, 16, 12]} /><Mat c="#ff7043" /></mesh>
-        </group>
-      ))}
-      {[-1, 1].flatMap((s) => [0, 1, 2].map((i) => (
-        <mesh key={`${s}${i}`} position={[s * 0.45, 0.15, -0.15 + i * 0.18]} rotation={[0, 0, s * (1.1 + Math.sin(t * 8 + i) * 0.15)]}>
-          <cylinderGeometry args={[0.03, 0.03, 0.4, 6]} /><Mat c="#e64a19" />
-        </mesh>
-      )))}
-      <mesh position={[0, 0.3, 0.38]} scale={[1, talk ? 0.5 + Math.abs(Math.sin(t * 16)) * 0.6 : 0.3, 0.4]}><sphereGeometry args={[0.07, 12, 10]} /><Mat c="#7a1f2b" /></mesh>
-    </group>
-  );
-};
+// Bubbles the crab, the whale, the turtle and the fish live in Animals3D.tsx (detailed models)
 
 // ---------------------------------------------------------------- world pieces
 export const Water: React.FC<{ t: number; y: number; color?: string; size?: number; opacity?: number }> = ({ t, y, color = "#1e9be0", size = 80, opacity = 0.92 }) => {
@@ -214,27 +190,6 @@ export const Duck: React.FC<{ s: number; t: number }> = ({ s, t }) => (
     <mesh position={[1.65, 2.2, 0]} scale={[1.3, 0.45, 0.9]}><sphereGeometry args={[0.32, 16, 12]} /><Mat c="#ff8f1f" /></mesh>
     {[-0.32, 0.32].map((z) => (
       <mesh key={z} position={[1.35, 2.55, z]}><sphereGeometry args={[0.11, 12, 10]} /><Mat c="#141824" r={0.2} /></mesh>
-    ))}
-  </group>
-);
-
-export const Turtle: React.FC<{ t: number }> = ({ t }) => (
-  <group position={[((t * 1.1) % 26) - 13, 1.5 + Math.sin(t) * 0.4, -5]} rotation={[0, Math.PI / 2, 0]}>
-    <mesh scale={[1, 0.45, 1.25]}><sphereGeometry args={[1, 24, 16]} /><Mat c="#2e7d32" /></mesh>
-    <mesh position={[0, 0, 1.35]}><sphereGeometry args={[0.38, 16, 12]} /><Mat c="#8bc34a" /></mesh>
-    {[-1, 1].map((s) => (
-      <mesh key={s} position={[s * 0.95, 0, 0.5]} rotation={[0, 0, s * (0.4 + Math.sin(t * 4) * 0.4)]} scale={[1, 0.15, 0.5]}><sphereGeometry args={[0.6, 12, 10]} /><Mat c="#8bc34a" /></mesh>
-    ))}
-  </group>
-);
-
-export const Whale: React.FC<{ t: number }> = ({ t }) => (
-  <group position={[12 - ((t * 0.8) % 30), 5, -14]} rotation={[0, -Math.PI / 2, Math.sin(t * 0.8) * 0.05]}>
-    <mesh scale={[1.3, 1, 3.2]}><sphereGeometry args={[1.6, 32, 20]} /><Mat c="#3f6fb5" /></mesh>
-    <mesh position={[0, -0.6, 0.2]} scale={[1.2, 0.6, 2.9]}><sphereGeometry args={[1.5, 24, 16]} /><Mat c="#cfe3f7" /></mesh>
-    <mesh position={[0, 0.3 + Math.sin(t * 2) * 0.3, -5.2]} rotation={[Math.PI / 2, 0, 0]} scale={[2.2, 0.2, 0.9]}><sphereGeometry args={[0.8, 16, 12]} /><Mat c="#3f6fb5" /></mesh>
-    {[-1.3, 1.3].map((x) => (
-      <mesh key={x} position={[x, 0.6, 3.2]}><sphereGeometry args={[0.18, 10, 8]} /><Mat c="#141824" /></mesh>
     ))}
   </group>
 );
@@ -379,8 +334,8 @@ const Animals: React.FC<SceneArgs> = ({ t, talk }) => (
     <directionalLight position={[0, 12, 5]} intensity={1.6} color="#e1f5fe" />
     <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -1.5, 0]}><planeGeometry args={[60, 60]} /><Mat c="#e8cf98" r={1} /></mesh>
     <group position={[-1.8, -1.4, 1]} rotation={[0, 0.4, 0]} scale={0.9}><Glitchy t={t} talk={talk("glitchy")} /></group>
-    <group position={[1.6, -1.4, 2]} rotation={[0, -0.5, 0]} scale={1.2}><Crab t={t} talk={talk("bubbles")} /></group>
-    {Array.from({ length: 8 }).map((_, i) => <Fish key={i} i={i} t={t} />)}
+    <group position={[1.5, -0.35, 2.2]} rotation={[0.15, -0.5, 0]} scale={1.35}><Crab t={t} talk={talk("bubbles")} /></group>
+    {Array.from({ length: 8 }).map((_, i) => <SeaFish key={i} i={i} t={t} />)}
     <Turtle t={t} />
     <Whale t={t} />
     <Bubbles3D t={t} n={26} spread={7} y0={-1.5} seed="an" />
@@ -478,7 +433,7 @@ const Overlays: React.FC<{ scene: string; lt: number; d: number; title: string }
         <div style={{ fontSize: 96, color: "#fff", textShadow: `0 8px 0 ${INK}`, lineHeight: 1.05, scale: String(interpolate(lt, [0, 0.5], [0.6, 1], { ...clamp, easing: Easing.out(Easing.back(2)) })) }}>
           What should Glitchy try next?
         </div>
-        <div style={{ marginTop: 50, fontSize: 56, background: PINK, color: "#fff", padding: "18px 44px", borderRadius: 999, border: `6px solid ${INK}` }}>Tell us in the comments! 💬</div>
+        <div style={{ marginTop: 50, fontSize: 56, background: PINK, color: "#fff", padding: "18px 44px", borderRadius: 999, border: `6px solid ${INK}` }}>See you next time! 👋</div>
         <div style={{ marginTop: 40, fontSize: 44, color: INK }}>Subscribe for more fun facts ⭐</div>
       </AbsoluteFill>
     );
@@ -534,7 +489,7 @@ export const OceanStory: React.FC<OceanStoryProps> = ({ audio, lines, scenes, ti
       <Overlays scene={sc.id} lt={lt} d={d} title={title} />
       {sc.id !== "end" ? <Caption line={line} t={t} /> : null}
       <div style={{ position: "absolute", top: 60, left: 60, fontFamily: FREDOKA, fontWeight: 700, fontSize: 34, color: "#fff", background: "rgba(29,43,83,.55)",
-        padding: "8px 22px", borderRadius: 999 }}>GlitchPlayClips</div>
+        padding: "8px 22px", borderRadius: 999 }}>Glitchplay Kids</div>
       {scenes.map((s, i) => (i ? (
         <Sequence key={s.id + i} from={Math.round(s.start * fps)} durationInFrames={Math.round(0.8 * fps)}>
           <Audio src={staticFile("sfx/whoosh.wav")} volume={0.12} />
