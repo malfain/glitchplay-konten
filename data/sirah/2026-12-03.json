@@ -268,7 +268,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-01-eps-26-perang-badar.mp4",
       "poster": "video/sirah/2026-12-03/01-eps-26-perang-badar.jpg",
       "video_durasi": 96.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "2128f657-f1e7-491a-8446-4cdfb0ff5de2",
+        "t": "2026-12-03T07:46:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T09:00:00+07:00"
+      }
     },
     {
       "episode": 27,
@@ -536,7 +542,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-02-eps-27-perang-uhud.mp4",
       "poster": "video/sirah/2026-12-03/02-eps-27-perang-uhud.jpg",
       "video_durasi": 83.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "84c4f48b-e004-41bf-8bbc-7e855a16a146",
+        "t": "2026-12-03T07:46:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T12:30:00+07:00"
+      }
     },
     {
       "episode": 28,
@@ -813,7 +825,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/sirah-03-eps-28-perang-khandaq-parit.mp4",
       "poster": "video/sirah/2026-12-03/03-eps-28-perang-khandaq-parit.jpg",
       "video_durasi": 103.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "9b12bf5f-2407-4999-8e04-e152ab6ed4b8",
+        "t": "2026-12-03T07:46:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-03T18:30:00+07:00"
+      }
     }
   ]
 }

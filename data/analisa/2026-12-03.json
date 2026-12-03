@@ -1,0 +1,66 @@
+{
+  "tanggal": "2026-12-03",
+  "t": "2026-12-03T07:42:36+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 202,
+      "naik_1hari": 0,
+      "views_1hari": 475,
+      "top": [
+        {
+          "judul": "Separuh Harta untuk Orang yang Baru Dikenal | Kisah Nabi ﷺ Eps 25 #Shorts",
+          "views": 1100,
+          "naik": 273
+        },
+        {
+          "judul": "Dilempari Batu, Beliau Justru Mendoakan Mereka | Kisah Nabi ﷺ Eps 20 #Shorts",
+          "views": 1500,
+          "naik": 100
+        },
+        {
+          "judul": "Satu Malam ke Langit Ketujuh, Lahirnya Shalat Lima Waktu | Kisah Nabi ﷺ Eps 21 #Shorts",
+          "views": 1300,
+          "naik": 100
+        }
+      ]
+    },
+    "kids": {
+      "subscriber": 176,
+      "naik_1hari": 0,
+      "views_1hari": 6,
+      "top": [
+        {
+          "judul": "🐘 Belalai gajah punya 40.000 otot, tapi tanpa tulang! #Shorts",
+          "views": 3,
+          "naik": 3
+        },
+        {
+          "judul": "🧠 Otakmu lebih hemat listrik dari lampu, kok bisa? #Shorts",
+          "views": 2,
+          "naik": 2
+        },
+        {
+          "judul": "🦋 Kupu-kupu mencicipi makanan pakai kakinya! #Shorts",
+          "views": 1,
+          "naik": 1
+        }
+      ]
+    }
+  },
+  "temuan": [
+    "Glitchplay (kisah Nabi): subscriber tetap 202 dan views total naik 475 dalam sehari (dari 26.892 ke 27.367); Eps 25 menyumbang kenaikan terbesar, yaitu 273.",
+    "Eps 20 (kisah Thaif) dan Eps 21 (Isra' Mi'raj) masing-masing naik 100 views; judul berbentuk pertanyaan atau momen emosional cenderung lebih banyak ditonton, sedangkan Eps 15 (112 views) dan Eps 17 (225 views) tertinggal.",
+    "GlitchPlayClips: subscriber tetap 176 dan views hanya naik 6 dalam sehari; kenaikan datang dari tiga video fakta anak terbaru (belalai gajah, otak, kupu-kupu) yang masih 1–3 views.",
+    "Riwayat baru dua hari, sehingga pembanding 7 hari lalu belum ada; belum bisa disimpulkan topik fakta anak mana yang paling berhasil."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan atau momen emosional seperti Eps 20 dan 21 untuk episode perang (Eps 26–28), dan buka dengan hook kuat di tiga detik pertama."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Fakta anak masih sangat rendah views; pastikan setiap gambar cocok dengan topik, dan pantau topik hewan (gajah) yang naik paling awal sebelum menambah tema serupa."
+    }
+  ]
+}
