@@ -1,0 +1,75 @@
+{
+  "items": [
+    {
+      "id": "guess-penguin",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Who Lives in the Snow?",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "There's an animal inside this box! Can you guess who it is?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue number one: it's a bird... but it can't fly!",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "a bird that can't fly 🐦"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Clue number two: it lives where it's super cold and snowy.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "lives in the cold ❄️"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Clue number three: it waddles and slides on its belly!",
+          "ekspresi": "wow",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "waddles & slides 🛷"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "hewan": "penguin",
+          "siapa": "narrator",
+          "teks": "It's an emperor penguin!"
+        },
+        {
+          "adegan": "hewan",
+          "hewan": "penguin",
+          "siapa": "narrator",
+          "teks": "Emperor penguin dads keep the egg warm on their feet for about two months!",
+          "kartu": {
+            "besar": "2 months",
+            "kecil": "dad keeps the egg warm 🥚"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "Wow! Best dads ever!"
+        }
+      ],
+      "penutup": {
+        "besar": "Which animal should we guess next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": []
+      }
+    }
+  ]
+}

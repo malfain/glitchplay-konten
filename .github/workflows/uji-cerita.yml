@@ -1,0 +1,45 @@
+# Manual test: render the sample Glitchplay Kids story (tools/uji/cerita-contoh.json) on the GitHub runner and keep
+# the MP4 as a workflow artifact. Publishes nothing, commits nothing.
+name: Uji render cerita 3D
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uji:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tools/remotion/package-lock.json
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - name: Dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q edge-tts certifi pillow
+          (cd tools/remotion && npm ci --silent)
+      - name: Render the sample story
+        run: |
+          cp tools/uji/cerita-contoh.json data/cerita/2099-01-01.json
+          time .venv/bin/python tools/cerita_3d.py --date 2099-01-01
+          ls -la video/cerita/2099-01-01/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uji-cerita
+          path: video/cerita/2099-01-01/
+          retention-days: 3
