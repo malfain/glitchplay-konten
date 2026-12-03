@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "kategori": "Hewan",
+      "judul": "5 fakta seru penyu: menyelam 1.200 meter, makan ubur-ubur, tukik mungil",
+      "ringkasan": "Penyu belimbing menyelam sekitar 1.200 meter dan bertahan sampai 85 menit, makan ubur-ubur dengan mulut berduri, betina bertelur di pasir tanpa menjaga telur, suhu sarang menentukan jantan atau betina, dan tukik mungil bisa salah arah karena lampu.",
+      "status_fakta": "resmi",
+      "hook_formula": "Angka spesifik + rasa penasaran",
+      "hook": {
+        "judul": "Penyu bisa menyelam 1.200 meter, kok bisa tahan napas?",
+        "tiga_detik": "Penyu belimbing bisa menyelam sedalam 1.200 meter!",
+        "layar": "MENYELAM 1.200 METER!",
+        "visual": "penyu belimbing berenang di air biru dalam"
+      },
+      "hook_layar": "MENYELAM 1.200 METER!",
+      "skor_viral": 8,
+      "jam_posting": "15:30",
+      "caption": "5 fakta seru penyu: bisa menyelam sampai 1.200 meter! 🐢",
+      "hashtags": [
+        "#faktaseru",
+        "#penyu",
+        "#belajarsains"
+      ],
+      "sumber": [
+        {
+          "nama": "National Geographic Kids: Leatherback sea turtle",
+          "url": "https://kids.nationalgeographic.com/animals/reptiles/facts/leatherback-sea-turtle"
+        },
+        {
+          "nama": "National Park Service: The Leatherback Sea Turtle",
+          "url": "https://www.nps.gov/pais/learn/nature/leatherback.htm"
+        },
+        {
+          "nama": "SEE Turtles: Baby Sea Turtles",
+          "url": "https://www.seeturtles.org/baby-turtles"
+        },
+        {
+          "nama": "NatGeo Kids UK: Leatherback turtle facts",
+          "url": "https://www.natgeokids.com/uk/discover/animals/sea-life/leatherback-turtle-facts/"
+        }
+      ],
+      "durasi_detik": 98,
+      "naskah_vo": [
+        "Penyu belimbing bisa menyelam sedalam seribu dua ratus meter!",
+        "Padahal ia bernapas dengan paru-paru, lho!",
+        "Yuk, kenali lima fakta seru penyu!",
+        "Fakta pertama. Penyu belimbing adalah penyelam terdalam di antara semua penyu.",
+        "Ia bisa turun sekitar seribu dua ratus meter ke laut gelap.",
+        "Ia juga bisa bertahan di bawah air sampai delapan puluh lima menit.",
+        "Hebat, kan?",
+        "Tapi fakta kedua lebih seru lagi!",
+        "Fakta kedua. Makanan favorit penyu belimbing adalah ubur-ubur.",
+        "Ubur-ubur itu licin, jadi mulutnya punya duri kecil.",
+        "Duri itu mengarah ke belakang dan menahan makanan agar tidak lepas.",
+        "Fakta ketiga. Penyu betina bertelur di pantai berpasir.",
+        "Ia merangkak ke darat pada malam hari dan menggali sarang.",
+        "Setelah itu, ia kembali ke laut dan tidak menjaga telurnya.",
+        "Fakta keempat. Telur penyu menetas setelah sekitar dua bulan.",
+        "Suhu pasir menentukan anak penyu jantan atau betina.",
+        "Kalau sarangnya hangat, lebih banyak yang jadi betina!",
+        "Tapi fakta kelima paling menyentuh!",
+        "Fakta kelima. Anak penyu atau tukik panjangnya hanya sekitar lima sampai delapan sentimeter.",
+        "Begitu menetas, mereka langsung berlari menuju laut.",
+        "Cahaya lampu dari bangunan bisa membuat mereka salah arah.",
+        "Karena itu, pantai tempat penyu bertelur sebaiknya dibuat gelap.",
+        "Keren sekali, kan?",
+        "Sekarang saatnya kuis!",
+        "Makanan favorit penyu belimbing itu apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta kedua.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, penyu belimbing bisa menyelam sampai seribu dua ratus meter!"
+      ],
+      "subtitle": [
+        "Penyu belimbing bisa menyelam sedalam 1.200 meter!",
+        "Padahal ia bernapas dengan paru-paru, lho!",
+        "Yuk, kenali 5 fakta seru penyu!",
+        "Fakta pertama. Penyu belimbing adalah penyelam terdalam di antara semua penyu.",
+        "Ia bisa turun sekitar 1.200 meter ke laut gelap.",
+        "Ia juga bisa bertahan di bawah air sampai 85 menit.",
+        "Hebat, kan?",
+        "Tapi fakta kedua lebih seru lagi!",
+        "Fakta kedua. Makanan favorit penyu belimbing adalah ubur-ubur.",
+        "Ubur-ubur itu licin, jadi mulutnya punya duri kecil.",
+        "Duri itu mengarah ke belakang dan menahan makanan agar tidak lepas.",
+        "Fakta ketiga. Penyu betina bertelur di pantai berpasir.",
+        "Ia merangkak ke darat pada malam hari dan menggali sarang.",
+        "Setelah itu, ia kembali ke laut dan tidak menjaga telurnya.",
+        "Fakta keempat. Telur penyu menetas setelah sekitar 2 bulan.",
+        "Suhu pasir menentukan anak penyu jantan atau betina.",
+        "Kalau sarangnya hangat, lebih banyak yang jadi betina!",
+        "Tapi fakta kelima paling menyentuh!",
+        "Fakta kelima. Anak penyu atau tukik panjangnya hanya sekitar 5 sampai 8 sentimeter.",
+        "Begitu menetas, mereka langsung berlari menuju laut.",
+        "Cahaya lampu dari bangunan bisa membuat mereka salah arah.",
+        "Karena itu, pantai tempat penyu bertelur sebaiknya dibuat gelap.",
+        "Keren sekali, kan?",
+        "Sekarang saatnya kuis!",
+        "Makanan favorit penyu belimbing itu apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta kedua.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, penyu belimbing bisa menyelam sampai 1.200 meter!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "1.200 METER DALAMNYA!",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:03",
+          "teks": "TAHAN NAPAS 85 MENIT",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:06",
+          "teks": "5 FAKTA SERU PENYU",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:10",
+          "teks": "#1 PENYELAM TERDALAM",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:17",
+          "teks": "SEKITAR 1.200 METER",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:24",
+          "teks": "#2 MAKAN UBUR-UBUR",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:31",
+          "teks": "MULUT BERDURI",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:38",
+          "teks": "#3 BERTELUR DI PASIR",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:46",
+          "teks": "TIDAK DIJAGA",
+          "visual": "penyu"
+        },
+        {
+          "t": "0:52",
+          "teks": "#4 MENETAS 2 BULAN",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:00",
+          "teks": "SUHU MENENTUKAN",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:08",
+          "teks": "#5 TUKIK MUNGIL",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:16",
+          "teks": "LARI KE LAUT",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:23",
+          "teks": "LAMPU BIKIN SALAH ARAH",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:33",
+          "teks": "KUIS: MAKANAN FAVORIT?",
+          "visual": "penyu"
+        },
+        {
+          "t": "1:42",
+          "teks": "SUBSCRIBE!",
+          "visual": "penyu"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "laut",
+          "prompt": "A leatherback sea turtle swimming in deep blue ocean water, wide photo, sunlight rays"
+        },
+        {
+          "kalimat": 3,
+          "3d": "laut",
+          "prompt": "A sea turtle swimming down into dark blue deep water, underwater photo"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Close-up of a leatherback sea turtle head underwater, soft light"
+        },
+        {
+          "kalimat": 11,
+          "3d": "laut",
+          "prompt": "A sea turtle swimming near a floating jellyfish in clear blue water, underwater photo"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A sea turtle crawling on a quiet sandy beach at dusk, wide photo"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "Sand nest on a beach with small turtle eggs, close-up photo, soft light"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "Tiny baby sea turtles hatchlings on sand heading toward the sea, wide photo"
+        },
+        {
+          "kalimat": 25,
+          "3d": "laut",
+          "prompt": "Baby sea turtle swimming in clear blue ocean water, underwater photo"
+        }
+      ],
+      "youtube": {
+        "judul": "🐢 Penyu bisa menyelam sedalam 1.200 meter! #Shorts",
+        "deskripsi": "Penyu belimbing bisa menyelam sekitar 1.200 meter dan bertahan di bawah air sampai 85 menit. Yuk kenali fakta seru penyu lainnya!\n\nFakta serunya:\n1. Penyu belimbing menyelam sekitar 1.200 meter.\n2. Makanan favoritnya ubur-ubur.\n3. Induk bertelur di pasir dan tidak menjaga telurnya.\n4. Suhu sarang menentukan anak penyu jantan atau betina.\n5. Tukik mungil bisa salah arah karena lampu.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: National Geographic Kids, National Park Service, SEE Turtles",
+        "tags": [
+          "fakta seru",
+          "penyu",
+          "fakta penyu",
+          "edukasi anak",
+          "hewan laut",
+          "belajar sains",
+          "laut",
+          "hewan",
+          "shorts"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Luar Angkasa",
+      "judul": "5 fakta seru komet: bola salju kotor, ekor, koma, komet Halley",
+      "ringkasan": "Komet adalah gumpalan es, batu, gas, dan debu yang dijuluki bola salju kotor; intinya kecil, ekornya tumbuh saat dekat Matahari karena dorongan panas dan partikel, komanya bisa lebih besar dari Bumi, dan Komet Halley terlihat sekitar tiap 75-76 tahun.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Bola salju kotor terbang di luar angkasa, apa itu?",
+        "tiga_detik": "Komet itu bola salju kotor yang terbang di luar angkasa!",
+        "layar": "BOLA SALJU KOTOR!",
+        "visual": "komet berekor bercahaya melintas di langit berbintang"
+      },
+      "hook_layar": "BOLA SALJU KOTOR!",
+      "skor_viral": 8,
+      "jam_posting": "18:45",
+      "caption": "5 fakta seru komet: bola salju kotor di luar angkasa! ☄️",
+      "hashtags": [
+        "#faktaseru",
+        "#komet",
+        "#luarangkasa"
+      ],
+      "sumber": [
+        {
+          "nama": "Britannica Kids: Comet",
+          "url": "https://kids.britannica.com/kids/article/comet/352987"
+        },
+        {
+          "nama": "National Geographic Kids: Comets",
+          "url": "https://kids.nationalgeographic.com/space/article/comets"
+        },
+        {
+          "nama": "Kiddle: Halley's Comet",
+          "url": "https://kids.kiddle.co/Halley's_Comet"
+        },
+        {
+          "nama": "Kiddle: Comet",
+          "url": "https://kids.kiddle.co/Comet"
+        }
+      ],
+      "durasi_detik": 91,
+      "naskah_vo": [
+        "Komet itu bola salju kotor yang terbang di luar angkasa!",
+        "Dan kadang ekornya sangat panjang!",
+        "Yuk, kenali lima fakta seru komet!",
+        "Fakta pertama. Komet adalah gumpalan es, batu, gas, dan debu.",
+        "Karena campurannya seperti itu, komet dijuluki bola salju kotor.",
+        "Komet mengelilingi Matahari, sama seperti Bumi.",
+        "Hebat, kan?",
+        "Tapi fakta kedua lebih seru lagi!",
+        "Fakta kedua. Bagian padat di tengah komet disebut inti.",
+        "Inti komet ternyata kecil, lebarnya hanya beberapa ratus meter sampai puluhan kilometer.",
+        "Fakta ketiga. Saat dekat Matahari, komet tumbuh ekor.",
+        "Panas dan aliran partikel dari Matahari mendorong gas dan debunya.",
+        "Jadi, ekor itu terbentuk karena dorongan dari Matahari!",
+        "Fakta keempat. Inti komet dikelilingi awan bercahaya bernama koma.",
+        "Koma ini bisa lebih besar dari Bumi!",
+        "Padahal inti di dalamnya sangat kecil.",
+        "Tapi fakta kelima paling ditunggu-tunggu!",
+        "Fakta kelima. Ada komet terkenal bernama Halley.",
+        "Komet Halley terlihat dari Bumi sekitar setiap tujuh puluh lima atau tujuh puluh enam tahun.",
+        "Kunjungan berikutnya diperkirakan pada tahun dua ribu enam puluh satu.",
+        "Mungkin kamu bisa melihatnya bersama keluarga!",
+        "Keren sekali, kan?",
+        "Sekarang saatnya kuis!",
+        "Bagian komet yang mirip awan bercahaya itu namanya apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta keempat.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, komet itu bola salju kotor yang terbang di luar angkasa!"
+      ],
+      "subtitle": [
+        "Komet itu bola salju kotor yang terbang di luar angkasa!",
+        "Dan kadang ekornya sangat panjang!",
+        "Yuk, kenali 5 fakta seru komet!",
+        "Fakta pertama. Komet adalah gumpalan es, batu, gas, dan debu.",
+        "Karena campurannya seperti itu, komet dijuluki bola salju kotor.",
+        "Komet mengelilingi Matahari, sama seperti Bumi.",
+        "Hebat, kan?",
+        "Tapi fakta kedua lebih seru lagi!",
+        "Fakta kedua. Bagian padat di tengah komet disebut inti.",
+        "Inti komet ternyata kecil, lebarnya hanya beberapa ratus meter sampai puluhan kilometer.",
+        "Fakta ketiga. Saat dekat Matahari, komet tumbuh ekor.",
+        "Panas dan aliran partikel dari Matahari mendorong gas dan debunya.",
+        "Jadi, ekor itu terbentuk karena dorongan dari Matahari!",
+        "Fakta keempat. Inti komet dikelilingi awan bercahaya bernama koma.",
+        "Koma ini bisa lebih besar dari Bumi!",
+        "Padahal inti di dalamnya sangat kecil.",
+        "Tapi fakta kelima paling ditunggu-tunggu!",
+        "Fakta kelima. Ada komet terkenal bernama Halley.",
+        "Komet Halley terlihat dari Bumi sekitar setiap 75 atau 76 tahun.",
+        "Kunjungan berikutnya diperkirakan pada tahun 2061.",
+        "Mungkin kamu bisa melihatnya bersama keluarga!",
+        "Keren sekali, kan?",
+        "Sekarang saatnya kuis!",
+        "Bagian komet yang mirip awan bercahaya itu namanya apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta keempat.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, komet itu bola salju kotor yang terbang di luar angkasa!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BOLA SALJU KOTOR!",
+          "visual": "komet"
+        },
+        {
+          "t": "0:03",
+          "teks": "EKORNYA PANJANG",
+          "visual": "komet"
+        },
+        {
+          "t": "0:06",
+          "teks": "5 FAKTA SERU KOMET",
+          "visual": "komet"
+        },
+        {
+          "t": "0:10",
+          "teks": "#1 ES, BATU, DEBU",
+          "visual": "komet"
+        },
+        {
+          "t": "0:17",
+          "teks": "MENGELILINGI MATAHARI",
+          "visual": "komet"
+        },
+        {
+          "t": "0:25",
+          "teks": "#2 INTI KECIL",
+          "visual": "komet"
+        },
+        {
+          "t": "0:31",
+          "teks": "BERPULUH KILOMETER",
+          "visual": "komet"
+        },
+        {
+          "t": "0:39",
+          "teks": "#3 TUMBUH EKOR",
+          "visual": "komet"
+        },
+        {
+          "t": "0:46",
+          "teks": "DIDORONG MATAHARI",
+          "visual": "komet"
+        },
+        {
+          "t": "0:54",
+          "teks": "#4 AWAN BERCAHAYA",
+          "visual": "komet"
+        },
+        {
+          "t": "1:01",
+          "teks": "KOMA LEBIH BESAR DARI BUMI",
+          "visual": "komet"
+        },
+        {
+          "t": "1:09",
+          "teks": "#5 KOMET HALLEY",
+          "visual": "komet"
+        },
+        {
+          "t": "1:15",
+          "teks": "SETIAP 76 TAHUN",
+          "visual": "komet"
+        },
+        {
+          "t": "1:23",
+          "teks": "KEMBALI 2061",
+          "visual": "komet"
+        },
+        {
+          "t": "1:33",
+          "teks": "KUIS: NAMA AWANNYA?",
+          "visual": "komet"
+        },
+        {
+          "t": "1:42",
+          "teks": "SUBSCRIBE!",
+          "visual": "komet"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "luarangkasa",
+          "prompt": "A bright comet with a long glowing tail streaking across a starry night sky, wide photo"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Comet with a glowing tail above a calm dark landscape under the stars, wide photo"
+        },
+        {
+          "kalimat": 5,
+          "3d": "luarangkasa",
+          "prompt": "A comet nucleus of rock and ice in space, realistic space photo"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A small rocky icy comet nucleus close-up in space, realistic photo"
+        },
+        {
+          "kalimat": 10,
+          "3d": "tatasurya",
+          "prompt": "A comet approaching the Sun with a long tail pointing away, space illustration"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "Glowing comet head with a bright cloud around it in the night sky, photo"
+        },
+        {
+          "kalimat": 17,
+          "3d": "luarangkasa",
+          "prompt": "A famous bright comet seen above a mountain at dawn, wide night sky photo"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A happy family looking at the night sky together with a telescope, wide photo"
+        }
+      ],
+      "youtube": {
+        "judul": "☄️ Komet itu bola salju kotor di luar angkasa! #Shorts",
+        "deskripsi": "Komet adalah gumpalan es, batu, gas, dan debu yang dijuluki bola salju kotor. Yuk kenali fakta seru komet!\n\nFakta serunya:\n1. Komet adalah gumpalan es, batu, gas, dan debu.\n2. Inti komet kecil, lebarnya beberapa ratus meter sampai puluhan kilometer.\n3. Ekor komet tumbuh saat dekat Matahari.\n4. Koma, awan bercahaya di sekitar inti, bisa lebih besar dari Bumi.\n5. Komet Halley terlihat sekitar setiap 75-76 tahun.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Britannica Kids, National Geographic Kids, Kiddle",
+        "tags": [
+          "fakta seru",
+          "komet",
+          "fakta komet",
+          "edukasi anak",
+          "luar angkasa",
+          "belajar sains",
+          "antariksa",
+          "bumi dan langit",
+          "shorts"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}

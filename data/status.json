@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift, pilih tema penyu & komet",
-      "t": "2026-12-04T05:08:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift selesai: penyu & komet",
+      "t": "2026-12-04T05:09:26+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,19 +72,19 @@
       "t": "2026-12-03T06:06:33+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Riset fakta penyu laut & komet",
-      "t": "2026-12-04T05:08:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 tema terverifikasi",
+      "t": "2026-12-04T05:09:26+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 29-31 siap",
-      "t": "2026-12-04T04:07:57+07:00"
+      "aktivitas": "[Anak] 2 naskah siap",
+      "t": "2026-12-04T05:09:26+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] QC lolos 3 episode",
-      "t": "2026-12-04T04:07:57+07:00"
+      "aktivitas": "[Anak] 2 konten lolos QC",
+      "t": "2026-12-04T05:09:26+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -138,6 +138,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T05:09:26+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift selesai: penyu & komet"
+    },
+    {
+      "t": "2026-12-04T05:09:26+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten lolos QC"
+    },
+    {
+      "t": "2026-12-04T05:09:26+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] 2 naskah siap"
+    },
+    {
+      "t": "2026-12-04T05:09:26+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 tema terverifikasi"
+    },
     {
       "t": "2026-12-04T05:08:09+07:00",
       "agen": "yt_riset",
@@ -417,28 +437,8 @@
       "t": "2026-12-03T06:06:33+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-03T05:23:20+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-03T05:18:08+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru tulang: lahir 300 tul"
-    },
-    {
-      "t": "2026-12-03T05:12:37+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru ubur-ubur: tanpa otak"
-    },
-    {
-      "t": "2026-12-03T05:12:35+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-03"
     }
   ],
-  "updated_at": "2026-12-04T05:08:09+07:00",
+  "updated_at": "2026-12-04T05:09:26+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
