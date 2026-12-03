@@ -258,7 +258,11 @@
         "alasan": "gambar 3D ikan/atom tidak cocok topik; prompt ditulis ulang tanpa template 3D",
         "ulang": 2,
         "t": "2026-12-03T13:45:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/kids-01-5-fakta-seru-ubur-ubur-tanpa-otak-dan-ja.mp4",
+      "poster": "video/kids/2026-12-03/01-5-fakta-seru-ubur-ubur-tanpa-otak-dan-ja.jpg",
+      "video_durasi": 89.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -519,7 +523,11 @@
         "alasan": "gambar 3D ikan/atom tidak cocok topik; prompt ditulis ulang tanpa template 3D",
         "ulang": 2,
         "t": "2026-12-03T13:45:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-03/kids-02-5-fakta-seru-tulang-lahir-300-tulang-tul.mp4",
+      "poster": "video/kids/2026-12-03/02-5-fakta-seru-tulang-lahir-300-tulang-tul.jpg",
+      "video_durasi": 96.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
