@@ -521,7 +521,11 @@
           "nama": "Sindonews Kalam: 5 penguasa yang bersurat dengan Nabi",
           "url": "https://kalam.sindonews.com/read/869805/70/5-penguasa-yang-pernah-bersurat-dengan-nabi-muhammad-saw-1661760531?showpage=all"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-02-eps-30-surat-surat-dakwah-kepada-para-ra.mp4",
+      "poster": "video/sirah/2026-12-04/02-eps-30-surat-surat-dakwah-kepada-para-ra.jpg",
+      "video_durasi": 101.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 31,
@@ -780,7 +784,11 @@
           "nama": "NU Online Jateng: Peristiwa Fathu Makkah",
           "url": "https://jateng.nu.or.id/fragmen/1-januari-630-masehi-sejarah-hari-peristiwa-fathu-makkah-CxEPB"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-03-eps-31-fathu-makkah-pembebasan-kota-makk.mp4",
+      "poster": "video/sirah/2026-12-04/03-eps-31-fathu-makkah-pembebasan-kota-makk.jpg",
+      "video_durasi": 104.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
