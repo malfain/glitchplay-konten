@@ -29,7 +29,7 @@ const Cam: React.FC<{ pos: [number, number, number]; look: [number, number, numb
   return null;
 };
 
-const StarField: React.FC<{ count: number; seed: string; spin: number }> = ({ count, seed, spin }) => {
+export const StarField: React.FC<{ count: number; seed: string; spin: number }> = ({ count, seed, spin }) => {
   const geo = useMemo(() => {
     const g = new THREE.BufferGeometry();
     const p = new Float32Array(count * 3);
@@ -78,7 +78,7 @@ const Space: React.FC<{ t: number }> = ({ t }) => (
   </>
 );
 
-const Earth: React.FC<{ t: number }> = ({ t }) => {
+export const Earth: React.FC<{ t: number }> = ({ t }) => {
   // stylised continents: flattened green blobs stuck on the ocean sphere
   const blobs = useMemo(
     () =>
@@ -115,7 +115,7 @@ const Earth: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-const Fish: React.FC<{ i: number; t: number }> = ({ i, t }) => {
+export const Fish: React.FC<{ i: number; t: number }> = ({ i, t }) => {
   const y = -3 + random(`fy${i}`) * 7;
   const z = -6 + random(`fz${i}`) * 6;
   const speed = 1.2 + random(`fs${i}`) * 1.2;

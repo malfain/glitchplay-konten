@@ -4,6 +4,7 @@ import { ProductSlide, productSchema } from "./ProductCard";
 import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
+import { OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -11,6 +12,10 @@ const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => (
 });
 
 const photoMetadata: CalculateMetadataFunction<PhotoReelProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+const storyMetadata: CalculateMetadataFunction<OceanStoryProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
 });
 
@@ -65,6 +70,21 @@ export const RemotionRoot: React.FC = () => {
           { text: "tiga", start: 2.5, end: 2.9, chunk: 2 },
           { text: "jantung!", start: 2.9, end: 3.6, chunk: 2 },
         ],
+      }}
+    />
+    <Composition
+      id="OceanStory"
+      component={OceanStory}
+      durationInFrames={300}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={oceanStorySchema}
+      calculateMetadata={storyMetadata}
+      defaultProps={{
+        audio: null, total: 10, title: "Can We Drink the Whole Ocean?",
+        lines: [{ scene: "beach", who: "glitchy", text: "Today's mission... drink the WHOLE ocean! Slurp!", start: 1, end: 4 }],
+        scenes: [{ id: "beach", start: 0, end: 5 }, { id: "salt", start: 5, end: 10 }],
       }}
     />
     <Still

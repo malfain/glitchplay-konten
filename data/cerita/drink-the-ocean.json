@@ -1,0 +1,22 @@
+{
+  "id": "drink-the-ocean",
+  "judul": "Can We Drink the Whole Ocean?",
+  "bahasa": "en",
+  "catatan": "Cerita orisinal Glitchplay (3 Des 2026), animasi 3D buatan kode (tanpa kuota gambar AI), suara Edge TTS. Naskah disetujui user.",
+  "suara": {"glitchy": ["en-US-AnaNeural", "+0%", "+0Hz"], "bubbles": ["en-GB-MaisieNeural", "+6%", "+25Hz"], "narrator": ["en-US-EmmaNeural", "-4%", "+0Hz"]},
+  "baris": [
+    {"adegan": "beach", "siapa": "glitchy", "teks": "Today's mission... drink the WHOLE ocean! Slurp!"},
+    {"adegan": "crab", "siapa": "bubbles", "teks": "Wait, wait! Do you know how BIG the ocean is?"},
+    {"adegan": "earth", "siapa": "narrator", "teks": "The ocean covers about 71 percent of our planet. That's more than two-thirds of the Earth!"},
+    {"adegan": "slurp", "siapa": "glitchy", "teks": "Slurrrp... Hmm, it's not going down!"},
+    {"adegan": "counter", "siapa": "narrator", "teks": "If you sipped one liter every second, it would take more than 40 trillion years. That's longer than the universe has existed!"},
+    {"adegan": "salt", "siapa": "glitchy", "teks": "Bleh! It's so salty!"},
+    {"adegan": "salt", "siapa": "narrator", "teks": "One liter of seawater has about 35 grams of salt. Never drink seawater. It makes your body even thirstier!"},
+    {"adegan": "deep", "siapa": "narrator", "teks": "The deepest place, the Mariana Trench, is about 11 kilometers deep. You could hide Mount Everest inside it!"},
+    {"adegan": "animals", "siapa": "bubbles", "teks": "And the ocean is home to millions of animals... including me!"},
+    {"adegan": "duck", "siapa": "glitchy", "teks": "Whoa! A GIANT rubber duck?!"},
+    {"adegan": "bath", "siapa": "narrator", "teks": "Oops... it was just bath time!"},
+    {"adegan": "bath", "siapa": "glitchy", "teks": "Okay, okay... I'll keep the real ocean clean instead!"},
+    {"adegan": "end", "siapa": "narrator", "teks": "What should Glitchy try next? Tell us in the comments!"}
+  ]
+}
