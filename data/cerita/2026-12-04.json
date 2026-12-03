@@ -1,0 +1,154 @@
+{
+  "tanggal": "2026-12-04",
+  "items": [
+    {
+      "id": "drink-the-ocean",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Can We Drink the Whole Ocean?",
+      "komposisi": "OceanStory",
+      "baris": [
+        {
+          "adegan": "beach",
+          "siapa": "glitchy",
+          "teks": "Today's mission... drink the WHOLE ocean! Slurp!"
+        },
+        {
+          "adegan": "crab",
+          "siapa": "bubbles",
+          "teks": "Wait, wait! Do you know how BIG the ocean is?"
+        },
+        {
+          "adegan": "earth",
+          "siapa": "narrator",
+          "teks": "The ocean covers about 71 percent of our planet. That's more than two-thirds of the Earth!"
+        },
+        {
+          "adegan": "slurp",
+          "siapa": "glitchy",
+          "teks": "Slurrrp... Hmm, it's not going down!"
+        },
+        {
+          "adegan": "counter",
+          "siapa": "narrator",
+          "teks": "If you sipped one liter every second, it would take more than 40 trillion years. That's longer than the universe has existed!"
+        },
+        {
+          "adegan": "salt",
+          "siapa": "glitchy",
+          "teks": "Bleh! It's so salty!"
+        },
+        {
+          "adegan": "salt",
+          "siapa": "narrator",
+          "teks": "One liter of seawater has about 35 grams of salt. Never drink seawater. It makes your body even thirstier!"
+        },
+        {
+          "adegan": "deep",
+          "siapa": "narrator",
+          "teks": "The deepest place in the ocean, the Mariana Trench, is about 11 kilometers deep. You could hide Mount Everest inside it!"
+        },
+        {
+          "adegan": "animals",
+          "siapa": "bubbles",
+          "teks": "And the ocean is home to millions of animals... including me!"
+        },
+        {
+          "adegan": "duck",
+          "siapa": "glitchy",
+          "teks": "Whoa! A GIANT rubber duck?!"
+        },
+        {
+          "adegan": "bath",
+          "siapa": "narrator",
+          "teks": "Oops... it was just bath time!"
+        },
+        {
+          "adegan": "bath",
+          "siapa": "glitchy",
+          "teks": "Okay, okay... I'll keep the real ocean clean instead!"
+        },
+        {
+          "adegan": "end",
+          "siapa": "narrator",
+          "teks": "What should Glitchy try next? Find out next time!"
+        }
+      ],
+      "suara": {
+        "glitchy": [
+          "en-US-AnaNeural",
+          "+0%",
+          "+0Hz"
+        ],
+        "bubbles": [
+          "en-GB-MaisieNeural",
+          "+6%",
+          "+25Hz"
+        ],
+        "narrator": [
+          "en-US-EmmaNeural",
+          "-4%",
+          "+0Hz"
+        ]
+      },
+      "youtube": {
+        "judul": "Can We Drink the Whole Ocean? 🌊 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy has a giant straw and one big mission: drink the WHOLE ocean! 🌊 But Bubbles the crab has some surprising facts...\n\n🌍 The ocean covers about 71% of our planet.\n⏳ Sipping one liter every second would take more than 40 trillion years!\n🧂 One liter of seawater has about 35 grams of salt, so never drink seawater.\n🏔️ The Mariana Trench is about 11 km deep, deep enough to hide Mount Everest!\n\nWhat should Glitchy try next? Find out next time! 👋\n\n#kids #learning #ocean #sciencefacts #funfacts #animation #shorts",
+        "tags": [
+          "kids",
+          "ocean",
+          "science facts",
+          "animation"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "naskah_vo": [
+        "Glitchy: Today's mission... drink the WHOLE ocean! Slurp!",
+        "Bubbles: Wait, wait! Do you know how BIG the ocean is?",
+        "Narrator: The ocean covers about 71 percent of our planet. That's more than two-thirds of the Earth!",
+        "Glitchy: Slurrrp... Hmm, it's not going down!",
+        "Narrator: If you sipped one liter every second, it would take more than 40 trillion years. That's longer than the universe has existed!",
+        "Glitchy: Bleh! It's so salty!",
+        "Narrator: One liter of seawater has about 35 grams of salt. Never drink seawater. It makes your body even thirstier!",
+        "Narrator: The deepest place in the ocean, the Mariana Trench, is about 11 kilometers deep. You could hide Mount Everest inside it!",
+        "Bubbles: And the ocean is home to millions of animals... including me!",
+        "Glitchy: Whoa! A GIANT rubber duck?!",
+        "Narrator: Oops... it was just bath time!",
+        "Glitchy: Okay, okay... I'll keep the real ocean clean instead!",
+        "Narrator: What should Glitchy try next? Find out next time!"
+      ],
+      "sumber": [
+        {
+          "nama": "NOAA – How much water is in the ocean?",
+          "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+        },
+        {
+          "nama": "Smithsonian Ocean – Mariana Trench",
+          "url": "https://www.ocean.si.edu/node/109150"
+        },
+        {
+          "nama": "Britannica – How deep is the ocean?",
+          "url": "https://britannica.com/topic/Understanding-the-depth-of-Earths-oceans-2231362"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "'The deepest place in the ocean' (lebih jelas)",
+          "ajakan berkomentar dihapus (Made for Kids)"
+        ]
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-04/kids-2026-12-04-01-drink-the-ocean.mp4",
+      "poster": "video/cerita/2026-12-04/01-drink-the-ocean.jpg",
+      "video_durasi": 81.4,
+      "postdun": {
+        "post": "b66068a0-d7f6-4d6f-8478-843853a1ee3b",
+        "t": "2026-12-03T19:49:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T06:00:00+07:00",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4"
+      }
+    }
+  ]
+}

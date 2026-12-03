@@ -320,7 +320,7 @@
     .toast.out { transform: translateY(8px); }
   }
   /* channel switcher: iOS segmented control (solid track, raised solid thumb) */
-  .chtabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; padding: 3px; border-radius: 12px; background: var(--card); margin-bottom: 12px; } /* 12 = 9 + 3 */
+  .chtabs { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; padding: 3px; border-radius: 12px; background: var(--card); margin-bottom: 12px; } /* 12 = 9 + 3 */
   .chtabs button { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; padding: 7px 4px; border: 0; border-radius: 9px; background: none;
                    color: var(--text); font: 600 13px/1.2 var(--font); letter-spacing: -0.006em; cursor: pointer; text-align: center; min-height: 44px; }
   .chtabs button b { display: flex; align-items: center; gap: 5px; font-weight: 600; }
@@ -605,6 +605,7 @@
     <div class="chtabs" role="tablist">
       <button data-ch="glitch" role="tab"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</b><small>GlitchPlayClips · berita game</small></button>
       <button data-ch="kids" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>GlitchPlayClips · fakta anak</small></button>
+      <button data-ch="cerita" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Kids</b><small>animasi 3D · English</small></button>
       <button data-ch="sirah" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>Glitchplay · kisah Nabi ﷺ</small></button>
     </div>
     <div class="hasil-head"><select id="day" aria-label="Pilih tanggal"></select><button class="tokbtn delall" id="delAll" type="button" hidden>🗑️ Hapus semua</button><button class="tokbtn" id="katBtn" type="button">🛒 Katalog</button><button class="tokbtn" id="tokBtn" type="button">⚙️ Token</button></div>
@@ -667,6 +668,10 @@ const AGENTS = {
   tt_editor:  { nama: "Editor TikTok", peran: "Cek & Jadwal TikTok", emoji: "📲", tugas: "Memeriksa video TikTok (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, tidak dobel) lalu menjadwalkannya di Postdun." },
   analis:     { nama: "Analis Data", peran: "Analisa Sosmed", emoji: "📊", tugas: "Mengumpulkan angka performa YouTube tiap hari: subscriber & views setiap Short di channel Kisah Nabi dan fakta anak (data publik)." },
   an_strategi:{ nama: "Strategist Performa", peran: "Rekomendasi Konten", emoji: "📈", tugas: "Membaca hasil Analis Data: video & topik YouTube mana yang paling banyak ditonton, lalu memberi rekomendasi ke Divisi YouTube dan melaporkannya di rapat pagi." },
+  gk_penulis: { nama: "Penulis Cerita", peran: "Cerita Glitchplay Kids", emoji: "📖", tugas: "Setiap hari menulis 3 cerita animasi bahasa Inggris untuk Glitchplay Kids (What if…?, Guess the Animal, Normal vs Extreme/musiman) dari tema yang sedang ramai di luar negeri, dengan fakta yang dicek 2 sumber." },
+  gk_bahasa:  { nama: "Editor Bahasa Inggris", peran: "Cek Bahasa Inggris", emoji: "🔤", tugas: "Memeriksa semua teks bahasa Inggris (naskah, kartu, judul, deskripsi): tata bahasa & ejaan American English, kalimat natural untuk anak 4–10, tanpa ajakan berkomentar (Made for Kids)." },
+  gk_animator:{ nama: "Animator 3D", peran: "Render Animasi 3D", emoji: "🎨", tugas: "Menyuarakan cerita (Glitchy, Bubbles, Narrator) dan merender animasi 3D di server GitHub, tanpa kuota gambar AI." },
+  gk_editor:  { nama: "Editor Kids", peran: "Cek & Jadwal Glitchplay Kids", emoji: "🌍", tugas: "Memeriksa video animasi yang jadi (gambar, bahasa Inggris, aman untuk anak) lalu menjadwalkannya di channel YouTube Glitchplay Kids jam 06:00–08:00 WIB (sore hari di AS)." },
   qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
@@ -676,6 +681,7 @@ const DIVISI = [
   { id: "ig", nama: "📸 Divisi Instagram", sub: "@glitchplayclips", ids: ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "editor"] },
   { id: "yt", nama: "▶️ Divisi YouTube", sub: "Kisah Nabi ﷺ + fakta anak", ids: ["yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor"] },
   { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
+  { id: "gk", nama: "🌍 Divisi Glitchplay Kids", sub: "YouTube @glitchplaykids · animasi 3D (EN)", ids: ["gk_penulis", "gk_bahasa", "gk_animator", "gk_editor"] },
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
@@ -704,10 +710,10 @@ async function getJSON(path) {
   return r.json();
 }
 
-const CHDIR = { glitch: "data", kids: "data/kids", sirah: "data/sirah" };
+const CHDIR = { glitch: "data", kids: "data/kids", sirah: "data/sirah", cerita: "data/cerita" };
 let savedCh = "glitch";
 try { savedCh = localStorage.getItem("gp-ch") || "glitch"; } catch {}
-const state = { status: null, days: [], kidsDays: [], sirahDays: [], dayCache: {}, ch: CHDIR[savedCh] ? savedCh : "glitch" };
+const state = { status: null, days: [], kidsDays: [], sirahDays: [], ceritaDays: [], dayCache: {}, ch: CHDIR[savedCh] ? savedCh : "glitch" };
 async function getDay(d, ch = "glitch") {
   const k = ch + ":" + d;
   if (!state.dayCache[k]) state.dayCache[k] = getJSON(`${CHDIR[ch]}/${d}.json`).catch(() => null);
@@ -715,12 +721,13 @@ async function getDay(d, ch = "glitch") {
 }
 
 async function load() {
-  const [status, idx, kidx, sidx] = await Promise.all([getJSON("data/status.json").catch(() => null), getJSON("data/index.json").catch(() => ({ days: [] })),
-    getJSON("data/kids/index.json").catch(() => ({ days: [] })), getJSON("data/sirah/index.json").catch(() => ({ days: [] }))]);
+  const [status, idx, kidx, sidx, cidx] = await Promise.all([getJSON("data/status.json").catch(() => null), getJSON("data/index.json").catch(() => ({ days: [] })),
+    getJSON("data/kids/index.json").catch(() => ({ days: [] })), getJSON("data/sirah/index.json").catch(() => ({ days: [] })), getJSON("data/cerita/index.json").catch(() => ({ days: [] }))]);
   state.status = status || { run: {}, tasks: {}, agents: {}, log: [], kesimpulan_bos: [] };
   state.days = (idx.days || []).slice().sort().reverse();
   state.kidsDays = (kidx.days || []).slice().sort().reverse();
   state.sirahDays = (sidx.days || []).slice().sort().reverse();
+  state.ceritaDays = (cidx.days || []).slice().sort().reverse();
   state.dayCache = {};
   render();
 }
@@ -792,7 +799,7 @@ async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
-    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff" };
+    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -967,12 +974,14 @@ async function renderHasil(date) {
   const ch = state.ch;
   if (ch === "glitch" && !katalog) await loadKatalog(); // product photos + the user's own affiliate links
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });
-  $("#hasilSub").textContent = ch === "kids"
+  $("#hasilSub").textContent = ch === "cerita"
+    ? "Channel Glitchplay Kids: animasi 3D bahasa Inggris untuk anak (What if, Guess the Animal, Normal vs Extreme), sudah dicek Editor Bahasa Inggris."
+    : ch === "kids"
     ? "Channel GlitchPlayClips: Shorts fakta seru anak (6–10 th), plus judul, deskripsi, dan tags YouTube untuk di-copy."
     : ch === "sirah"
       ? "Channel Glitchplay: Shorts kisah Nabi Muhammad ﷺ berseri, plus judul, deskripsi, dan tags YouTube untuk di-copy."
       : "Instagram @glitchplayclips: 5 reel + 5 postingan carousel berita game & esports (semua dengan produk Shopee Affiliate dari Katalog), plus naskah dan caption untuk di-copy.";
-  const days = ch === "kids" ? state.kidsDays : ch === "sirah" ? state.sirahDays : state.days;
+  const days = ch === "kids" ? state.kidsDays : ch === "sirah" ? state.sirahDays : ch === "cerita" ? state.ceritaDays : state.days;
   const sel = $("#day");
   const list = $("#list");
   if (!days.length) { sel.innerHTML = ""; $("#hasilChip").textContent = "0 konten"; list.innerHTML = '<div class="empty">Belum ada hasil.</div>'; return; }
@@ -1489,7 +1498,7 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
 }));
 /* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
    that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
-const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_an", "📈 Divisi Analisa"],
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"],
   ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
 const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
 const rapat = { items: [], poll: null };
@@ -1574,7 +1583,7 @@ $("#rapatForm").onsubmit = async (e) => {
 };
 
 /* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
-const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis" }[id] || id);
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor" }[id] || id);
 const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
 let pagi = null;
 async function loadPagi() {
@@ -1617,7 +1626,7 @@ async function drawAnalisa() {
     try { an = await getJSON(`data/analisa/${d}.json`); break; } catch {}
   }
   if (!yt && !an) { box.hidden = true; return; }
-  const NAMA = { sirah: "▶️ Glitchplay · Kisah Nabi ﷺ", kids: "▶️ GlitchPlayClips · fakta anak" };
+  const NAMA = { sirah: "▶️ Glitchplay · Kisah Nabi ﷺ", kids: "▶️ GlitchPlayClips · fakta anak", gkids: "🌍 Glitchplay Kids · English" };
   const chs = Object.entries(yt?.channels || {}).map(([k, c]) => {
     const vids = (c.videos || []).filter((v) => v.views != null);
     const total = vids.reduce((a, v) => a + v.views, 0);

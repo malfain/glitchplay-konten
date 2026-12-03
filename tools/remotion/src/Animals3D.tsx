@@ -199,6 +199,152 @@ export const Crab: React.FC<{ t: number; talk: boolean }> = ({ t, talk }) => {
   );
 };
 
+/** octopus: round head, big eyes, eight curling tentacles with suckers */
+export const Octopus: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => (
+  <group position={at}>
+    <mesh position={[0, 1.15, 0]} scale={[1, 1.15, 0.95]}><sphereGeometry args={[0.75, 32, 24]} /><Mat c="#b05ad6" r={0.35} /></mesh>
+    {[[-0.3, 1.5, 0.45], [0.25, 1.75, 0.3], [0.05, 1.35, 0.62]].map((p, k) => (
+      <mesh key={k} position={p as [number, number, number]} scale={[1, 1, 0.3]}><sphereGeometry args={[0.08, 10, 8]} /><Mat c="#d38bef" /></mesh>
+    ))}
+    {[1, -1].map((s) => <group key={s} position={[s * 0.3, 1.0, 0.6]} rotation={[0, s * 0.35, 0]}><Eye s={1.6} blink={t % 3 < 0.12 ? 0.15 : 1} /></group>)}
+    <mesh position={[0, 0.72, 0.68]} rotation={[0, 0, Math.PI]}><torusGeometry args={[0.12, 0.03, 8, 16, Math.PI]} /><Mat c="#6a1b9a" /></mesh>
+    {Array.from({ length: 8 }).map((_, k) => {
+      const a = (k / 8) * Math.PI * 2;
+      return (
+        <group key={k} position={[Math.cos(a) * 0.45, 0.55, Math.sin(a) * 0.45]} rotation={[0, -a, 0]}>
+          {Array.from({ length: 7 }).map((__, j) => {
+            const curl = Math.sin(t * 2.5 + k * 0.8 + j * 0.5) * 0.25 + j * 0.12;
+            const x = 0.18 * j + Math.sin(curl) * 0.1 * j;
+            const y = -0.12 * j + Math.cos(t * 2 + k + j * 0.6) * 0.04 * j;
+            const r = 0.17 - j * 0.019;
+            return (
+              <group key={j} position={[x, y, 0]}>
+                <mesh><sphereGeometry args={[r, 14, 10]} /><Mat c="#b05ad6" r={0.35} /></mesh>
+                {j % 2 ? <mesh position={[0, -r * 0.8, 0]} scale={[1, 0.4, 1]}><sphereGeometry args={[r * 0.45, 10, 6]} /><Mat c="#f3c1ff" /></mesh> : null}
+              </group>
+            );
+          })}
+        </group>
+      );
+    })}
+  </group>
+);
+
+/** emperor-style penguin: black back, white belly with a yellow neck patch, orange beak and feet, flapping flippers */
+export const Penguin: React.FC<{ t: number; at?: [number, number, number]; scale?: number }> = ({ t, at = [0, 0, 0], scale = 1 }) => {
+  const flap = Math.sin(t * 6) * 0.35;
+  const waddle = Math.sin(t * 4) * 0.08;
+  return (
+    <group position={at} scale={scale} rotation={[0, 0, waddle]}>
+      <mesh position={[0, 0.85, 0]} scale={[0.72, 1.05, 0.68]}><sphereGeometry args={[0.75, 32, 24]} /><Mat c="#1d2433" r={0.4} /></mesh>
+      <mesh position={[0, 0.8, 0.2]} scale={[0.58, 0.9, 0.5]}><sphereGeometry args={[0.75, 28, 20]} /><Mat c="#f7f7f2" /></mesh>
+      <mesh position={[0, 1.42, 0.2]} scale={[0.6, 0.25, 0.35]}><sphereGeometry args={[0.6, 20, 12]} /><Mat c="#ffc93c" /></mesh>
+      <mesh position={[0, 1.72, 0]} scale={[0.95, 0.9, 0.95]}><sphereGeometry args={[0.42, 28, 20]} /><Mat c="#1d2433" r={0.4} /></mesh>
+      {[1, -1].map((s) => <group key={s} position={[s * 0.16, 1.8, 0.33]} rotation={[0, s * 0.3, 0]}><Eye s={0.9} /></group>)}
+      <mesh position={[0, 1.66, 0.43]} rotation={[Math.PI / 2, 0, 0]}><coneGeometry args={[0.08, 0.28, 12]} /><Mat c="#ff8a1f" /></mesh>
+      {[1, -1].map((s) => (
+        <mesh key={s} position={[s * 0.55, 0.95, 0]} rotation={[0, 0, s * (0.25 + flap)]} scale={[0.14, 0.6, 0.35]}><sphereGeometry args={[0.75, 16, 12]} /><Mat c="#1d2433" /></mesh>
+      ))}
+      {[1, -1].map((s) => (
+        <mesh key={s} position={[s * 0.2, 0.06, 0.18]} scale={[0.6, 0.18, 1]}><sphereGeometry args={[0.25, 14, 8]} /><Mat c="#ff8a1f" /></mesh>
+      ))}
+    </group>
+  );
+};
+
+/** axolotl: pink body, wide smiling head, three feathery gills each side, little legs, tail fin */
+export const Axolotl: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  const swim = Math.sin(t * 3) * 0.25;
+  return (
+    <group position={at} rotation={[0, 0, Math.sin(t * 1.5) * 0.04]}>
+      <mesh position={[-0.2, 0.55, 0]} scale={[1.5, 0.55, 0.6]}><sphereGeometry args={[0.6, 32, 20]} /><Mat c="#ffb3c7" r={0.3} /></mesh>
+      <group position={[-1.2, 0.58, 0]} rotation={[0, swim, 0]}>
+        <mesh position={[-0.35, 0, 0]} scale={[0.9, 0.45, 0.08]}><sphereGeometry args={[0.6, 20, 12]} /><Mat c="#ffc7d6" /></mesh>
+      </group>
+      <mesh position={[0.85, 0.65, 0]} scale={[0.75, 0.6, 0.9]}><sphereGeometry args={[0.55, 32, 20]} /><Mat c="#ffb3c7" r={0.3} /></mesh>
+      {[1, -1].map((s) => [0, 1, 2].map((k) => (
+        <group key={`${s}${k}`} position={[0.62, 0.85 + k * 0.17 - 0.1, s * 0.42]} rotation={[s * (0.6 + k * 0.35), 0, 0.5 - k * 0.15 + Math.sin(t * 4 + k) * 0.08]}>
+          {[0, 1, 2, 3].map((j) => (
+            <mesh key={j} position={[0, 0.1 + j * 0.1, 0]}><sphereGeometry args={[0.07 - j * 0.008, 10, 8]} /><Mat c="#ff4f7b" /></mesh>
+          ))}
+        </group>
+      )))}
+      {[1, -1].map((s) => <group key={s} position={[1.12, 0.78, s * 0.3]} rotation={[0, s * 0.8 + 0.6, 0]}><Eye s={0.8} /></group>)}
+      <mesh position={[1.22, 0.62, 0]} rotation={[0, Math.PI / 2, Math.PI]} scale={[1, 0.6, 1]}><torusGeometry args={[0.14, 0.022, 8, 20, Math.PI]} /><Mat c="#c2185b" /></mesh>
+      {[[0.35, 1], [0.35, -1], [-0.75, 1], [-0.75, -1]].map(([x, s], k) => (
+        <mesh key={k} position={[x, 0.2, s * 0.35]} rotation={[s * 0.4, 0, Math.sin(t * 5 + k) * 0.4]}><capsuleGeometry args={[0.06, 0.25, 4, 8]} /><Mat c="#ffb3c7" /></mesh>
+      ))}
+    </group>
+  );
+};
+
+/** narwhal: spotted grey whale with a long spiral tusk */
+export const Narwhal: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  const beat = Math.sin(t * 2.6) * 0.3;
+  const spots = useMemo(() => Array.from({ length: 14 }).map((_, k) => [-1.2 + random(`nx${k}`) * 2.6, 0.2 + random(`ny${k}`) * 0.55, -0.55 + random(`nz${k}`) * 1.1] as [number, number, number]), []);
+  return (
+    <group position={at} rotation={[0, 0, Math.sin(t) * 0.04]}>
+      <mesh scale={[2.0, 0.75, 0.8]}><sphereGeometry args={[1, 36, 22]} /><Mat c="#8a9bb0" r={0.5} /></mesh>
+      <mesh position={[0, -0.25, 0]} scale={[1.8, 0.5, 0.72]}><sphereGeometry args={[1, 28, 16]} /><Mat c="#e3e8ef" /></mesh>
+      {spots.map((p, k) => <mesh key={k} position={p} scale={[1, 0.4, 1]}><sphereGeometry args={[0.1, 8, 6]} /><Mat c="#5b6b80" /></mesh>)}
+      <mesh position={[2.05, 0.05, 0]} rotation={[0, 0, Math.PI / 2]}><coneGeometry args={[0.5, 1.3, 24]} /><Mat c="#8a9bb0" /></mesh>
+      <group position={[2.75, 0.06, 0]} rotation={[0, 0, beat]}>
+        {[1, -1].map((s) => <mesh key={s} position={[0.3, 0, s * 0.42]} rotation={[0, s * 0.5, 0]} scale={[0.55, 0.08, 0.42]}><sphereGeometry args={[1, 20, 10]} /><Mat c="#6f8199" /></mesh>)}
+      </group>
+      {/* the tusk: a long thin cone with spiral rings */}
+      <group position={[-2.0, 0.15, 0]} rotation={[0, 0, Math.PI / 2 + 0.08]}>
+        <mesh position={[0, 1.2, 0]}><coneGeometry args={[0.09, 2.4, 16]} /><Mat c="#f4ecd8" r={0.3} /></mesh>
+        {Array.from({ length: 9 }).map((_, k) => (
+          <mesh key={k} position={[0, 0.25 + k * 0.24, 0]} rotation={[Math.PI / 2 + 0.3, 0, 0]}><torusGeometry args={[0.085 - k * 0.008, 0.012, 6, 16]} /><Mat c="#d9cdb0" /></mesh>
+        ))}
+      </group>
+      {[1, -1].map((s) => <mesh key={s} position={[-0.6, -0.45, s * 0.7]} rotation={[s * 0.6, s * 0.3, 0.4 + Math.sin(t * 2) * 0.15]} scale={[0.5, 0.06, 0.2]}><sphereGeometry args={[1, 14, 8]} /><Mat c="#6f8199" /></mesh>)}
+      {[1, -1].map((s) => <group key={s} position={[-1.55, 0.18, s * 0.55]} rotation={[0, s > 0 ? -0.5 : Math.PI + 0.5, 0]}><Eye s={1.1} /></group>)}
+    </group>
+  );
+};
+
+/** arctic fox: fluffy white body, pointy ears, black nose, big bushy tail */
+export const ArcticFox: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  const wag = Math.sin(t * 5) * 0.35;
+  return (
+    <group position={at}>
+      <mesh position={[0, 0.75, 0]} scale={[1.1, 0.62, 0.6]}><sphereGeometry args={[0.7, 32, 22]} /><Mat c="#f4f6fb" r={0.8} /></mesh>
+      <group position={[-0.62, 0.85, 0]} rotation={[0, wag, 0.45]}>
+        <mesh position={[-0.38, 0, 0]} scale={[1.0, 0.46, 0.46]}><sphereGeometry args={[0.6, 22, 16]} /><Mat c="#ffffff" r={0.9} /></mesh>
+        <mesh position={[-0.92, 0.02, 0]} scale={[0.5, 0.34, 0.34]}><sphereGeometry args={[0.5, 16, 12]} /><Mat c="#dfe6f2" r={0.9} /></mesh>
+      </group>
+      <group position={[0.85, 1.2, 0]} rotation={[0, 0, Math.sin(t * 1.5) * 0.08]}>
+        <mesh scale={[0.85, 0.75, 0.75]}><sphereGeometry args={[0.45, 28, 20]} /><Mat c="#f4f6fb" r={0.8} /></mesh>
+        <mesh position={[0.42, -0.08, 0]} rotation={[0, 0, -Math.PI / 2]}><coneGeometry args={[0.18, 0.4, 16]} /><Mat c="#f4f6fb" r={0.8} /></mesh>
+        <mesh position={[0.63, -0.08, 0]}><sphereGeometry args={[0.055, 10, 8]} /><Mat c="#141824" /></mesh>
+        {[1, -1].map((s) => (
+          <mesh key={s} position={[-0.02, 0.38, s * 0.2]} rotation={[s * 0.25, 0, 0]}><coneGeometry args={[0.12, 0.32, 12]} /><Mat c="#f4f6fb" r={0.8} /></mesh>
+        ))}
+        {[1, -1].map((s) => <group key={s} position={[0.22, 0.08, s * 0.24]} rotation={[0, s > 0 ? 0.4 : Math.PI - 0.4, 0]}><Eye s={0.75} /></group>)}
+      </group>
+      {[[0.45, 0.25], [0.45, -0.25], [-0.45, 0.25], [-0.45, -0.25]].map(([x, z], k) => (
+        <mesh key={k} position={[x, 0.22, z]} rotation={[0, 0, Math.sin(t * 6 + k * 1.6) * 0.15]}><capsuleGeometry args={[0.11, 0.28, 4, 10]} /><Mat c="#e8ecf4" r={0.8} /></mesh>
+      ))}
+    </group>
+  );
+};
+
+/** every animal a story can show, by name (the writers' list in ROUTINE_GLITCHPLAY_KIDS.md) */
+export const HEWAN = ["ikan", "paus", "penyu", "kepiting", "gurita", "penguin", "axolotl", "narwhal", "rubahArktik"] as const;
+export const Hewan: React.FC<{ nama: string; t: number }> = ({ nama, t }) => {
+  if (nama === "ikan") return <group>{[0, 1, 2].map((i) => <SeaFish key={i} i={i} t={t} at={[-1.6 + i * 1.6, 0.8 + (i % 2) * 0.5, 0]} />)}</group>;
+  if (nama === "paus") return <group scale={0.55}><Whale t={t} at={[0, 1.4, 0]} /></group>;
+  if (nama === "penyu") return <Turtle t={t} at={[0, 0.9, 0]} />;
+  if (nama === "kepiting") return <group scale={1.6}><Crab t={t} talk={false} /></group>;
+  if (nama === "gurita") return <Octopus t={t} />;
+  if (nama === "penguin") return <Penguin t={t} />;
+  if (nama === "axolotl") return <Axolotl t={t} />;
+  if (nama === "narwhal") return <group scale={0.6}><Narwhal t={t} at={[0, 1.2, 0]} /></group>;
+  if (nama === "rubahArktik") return <ArcticFox t={t} />;
+  return null;
+};
+
 // ---------------------------------------------------------------- close-up test sheet (Remotion still "AnimalTest")
 const TestCam: React.FC<{ pos: [number, number, number] }> = ({ pos }) => {
   const { camera } = useThree();
@@ -215,6 +361,7 @@ export const AnimalTest: React.FC<{ who: string }> = ({ who }) => (
       {who === "turtle" && <><TestCam pos={[2.5, 2.2, 3.2]} /><Turtle t={0.6} at={[0, 0, 0]} /></>}
       {who === "fish" && <><TestCam pos={[0, 0.4, 4.2]} />{[0, 1, 2].map((i) => <SeaFish key={i} i={i} t={0.3 + i} at={[-1.7 + i * 1.7, 0, 0]} />)}</>}
       {who === "crab" && <><TestCam pos={[0, 1.4, 2.6]} /><group position={[0, -0.4, 0]}><Crab t={0.5} talk /></group></>}
+      {HEWAN.includes(who as (typeof HEWAN)[number]) && <><TestCam pos={[0, 1.6, 5.2]} /><group position={[0, -0.9, 0]} rotation={[0, -0.5, 0]}><Hewan nama={who} t={0.7} /></group></>}
     </ThreeCanvas>
   </AbsoluteFill>
 );

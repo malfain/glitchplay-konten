@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "youtube_tayang.json"
 ANA = ROOT / "data" / "analisa"
-CHANNELS = {"sirah": "glitchplay-clips", "kids": "glitchplayclips"}
+CHANNELS = {"sirah": "glitchplay-clips", "kids": "glitchplayclips", "gkids": "glitchplaykids"}
 WIB = timezone(timedelta(hours=7))
 
 

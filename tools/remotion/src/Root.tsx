@@ -5,6 +5,7 @@ import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
 import { AnimalTest } from "./Animals3D";
+import { Cerita3D, cerita3DSchema, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
@@ -17,6 +18,10 @@ const photoMetadata: CalculateMetadataFunction<PhotoReelProps> = ({ props }) => 
 });
 
 const storyMetadata: CalculateMetadataFunction<OceanStoryProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+const ceritaMetadata: CalculateMetadataFunction<Cerita3DProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
 });
 
@@ -86,6 +91,22 @@ export const RemotionRoot: React.FC = () => {
         audio: null, total: 10, title: "Can We Drink the Whole Ocean?",
         lines: [{ scene: "beach", who: "glitchy", text: "Today's mission... drink the WHOLE ocean! Slurp!", start: 1, end: 4 }],
         scenes: [{ id: "beach", start: 0, end: 5 }, { id: "salt", start: 5, end: 10 }],
+      }}
+    />
+    <Composition
+      id="Cerita3D"
+      component={Cerita3D}
+      durationInFrames={300}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={cerita3DSchema}
+      calculateMetadata={ceritaMetadata}
+      defaultProps={{
+        audio: null, total: 10, title: "Guess the Animal!", series: "Guess the Animal",
+        lines: [{ scene: "tebak", who: "glitchy", text: "What's in the box?", start: 1, end: 3 }],
+        scenes: [{ id: "tebak", start: 0, end: 5 }, { id: "hewan", start: 5, end: 8, hewan: "penguin" }, { id: "akhir", start: 8, end: 10 }],
+        ending: { big: "Who should we meet next?", pill: "See you next time! 👋", sub: "Subscribe for more fun facts ⭐" },
       }}
     />
     <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />

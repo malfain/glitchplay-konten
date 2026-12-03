@@ -198,12 +198,31 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
       diperbaiki/digeser.
    3. `div_yt`: kisah Nabi (episode + jam) dan fakta anak (topik + jam), yang dirender ulang.
    4. `div_tt`: status antrean TikTok (episode yang terjadwal, atau masih dijeda dan alasannya).
+   4a. `div_gk` (dibacakan Editor Kids): 3 animasi Glitchplay Kids hari ini (judul + jam), yang dirender ulang.
    4b. `div_an` (dibacakan Analis Data): angka YouTube kemarin (subscriber naik/turun, video terlaris kedua channel)
        + 1 rekomendasi dari Strategist Performa.
    5. (opsional) agen lain yang punya catatan penting, mis. `affiliate` (produk katalog tanpa foto) atau `studio`.
    6. `bos`: menutup rapat: kendala yang perlu keputusan user (atau "tidak ada kendala"), lalu "Rapat selesai,
       silakan kembali bekerja."
    Aplikasi memutar notulen ini sebagai animasi rapat di Kantor 3D dan menampilkannya di tab Rapat.
+
+## Glitchplay Kids (user, 3 Des 2026; aturan tim di ROUTINE_GLITCHPLAY_KIDS.md)
+
+Channel YouTube **Glitchplay Kids** `ebbbe6a0-fc22-4072-9764-6b9477b203e4` (@glitchplaykids, grup "Glitchplay Kids"),
+animasi 3D bahasa Inggris untuk anak. Data: `data/cerita/<tanggal>.json` (`items`). Editor: `gk_editor` (Editor Kids).
+- Ambil item yang `video`-nya URL `https://…` dan belum punya `postdun`, untuk file **hari ini dan besok**.
+- **Cek** (lihat ±6 frame video, seperti biasa): animasi tidak rusak (layar hitam, karakter terpotong parah, teks keluar
+  layar), kartu & caption terbaca, ramah anak; `cek_bahasa.status` = `"lolos"`; **bahasa Inggris** di `youtube.judul` &
+  `youtube.deskripsi` benar (American English) dan **tidak ada ajakan berkomentar** (Made for Kids = komentar mati).
+  Teks salah → perbaiki di data lalu lanjut; video rusak → hapus `video`/`poster`/`video_durasi` (dirender ulang),
+  `postdun.status = "render ulang"` (maks 2×, lalu `perlu dicek` + lapor Rapat).
+- Tidak dobel: judul yang sama tidak boleh sudah ada di `list-posts` channel ini.
+- Lolos → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `video_durasi` × 1000),
+  `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` = `youtube.deskripsi`,
+  `options: {title: youtube.judul, privacy: "public", made_for_kids: true}`, tags `["glitchplay kids", "<format>"]`.
+- **Jam tayang** (sore hari di AS): item ke-1/2/3 dari file tanggal D → D pukul **06:00 / 07:00 / 08:00 WIB**; kalau
+  jamnya sudah lewat, slot kosong berikutnya di hari yang sama (06:00–10:00), selalu ≥ 45 menit antar video.
+- Catat `postdun` di item (format sama seperti channel lain).
 
 ## Video gabungan Season Kisah Nabi (user, 3 Des 2026)
 
@@ -240,14 +259,17 @@ Agen: `analis` (Analis Data) dan `an_strategi` (Strategist Performa); laporkan s
   subscriber + views setiap Short kedua channel (`sirah` = Glitchplay kisah Nabi, `kids` = GlitchPlayClips), diisi
   otomatis oleh job render (`tools/yt_tayang.py`). Bandingkan dengan riwayat kemarin / 7 hari lalu.
 - **Hanya YouTube** (user, 2 Des 2026: "yang dianalisa akun YouTube aja"). Instagram dan TikTok tidak dianalisa.
+  Termasuk channel **Glitchplay Kids** (`gkids` di youtube.json, sejak 3 Des 2026): bandingkan format whatif / animal /
+  versus (views per video) supaya tim tahu format mana yang paling disukai penonton luar negeri.
 Jangan mengarang angka; kalau data belum ada, tulis "belum ada data".
 
 `analis` menulis `data/analisa/<tanggal>.json`:
 ```json
 {"tanggal": "YYYY-MM-DD", "t": "<TZ=Asia/Jakarta date -Iseconds>",
  "youtube": {"sirah": {"subscriber": 0, "naik_1hari": 0, "views_1hari": 0, "top": [{"judul": "", "views": 0, "naik": 0}]},
-             "kids": {"subscriber": 0, "naik_1hari": 0, "views_1hari": 0, "top": []}},
- "temuan": ["kalimat singkat"], "rekomendasi": [{"untuk": "kisah_nabi|fakta_anak", "isi": "kalimat singkat"}]}
+             "kids": {"subscriber": 0, "naik_1hari": 0, "views_1hari": 0, "top": []},
+             "gkids": {"subscriber": 0, "naik_1hari": 0, "views_1hari": 0, "top": [], "per_format": {"whatif": 0, "animal": 0, "versus": 0}}},
+ "temuan": ["kalimat singkat"], "rekomendasi": [{"untuk": "kisah_nabi|fakta_anak|glitchplay_kids", "isi": "kalimat singkat"}]}
 ```
 `top` = 3 video dengan views terbanyak naik dalam 1 hari (kalau riwayat kemarin belum ada: views total terbanyak).
 `an_strategi` mengisi `temuan` (2–4 poin: topik/jam/gaya yang berhasil atau tidak) dan `rekomendasi` (1–3 poin
@@ -255,5 +277,5 @@ yang bisa langsung dipakai Divisi YouTube, mis. "fakta hewan laut paling banyak 
 Bahasa kantor. Divisi YouTube membaca `rekomendasi` terbaru saat memilih topik (lihat ROUTINE_KIDS.md, ROUTINE_SIRAH.md).
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), `data/analisa/<tanggal>.json` (Divisi Analisa), `data/sirah/ulang-s*.json` (field `cek`/`ulang`/prompt + hapus field render) dan `data/sirah/gabung-s*.json` (field `postdun`, atau dikosongkan untuk dirakit ulang)
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), `data/analisa/<tanggal>.json` (Divisi Analisa), `data/sirah/ulang-s*.json` (field `cek`/`ulang`/prompt + hapus field render), `data/cerita/<tanggal>.json` (field `postdun`, perbaikan teks youtube/baris, hapus field render) dan `data/sirah/gabung-s*.json` (field `postdun`, atau dikosongkan untuk dirakit ulang)
 (dan status agen `editor` lewat `tools/status.py`).
