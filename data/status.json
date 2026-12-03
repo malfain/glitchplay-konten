@@ -87,9 +87,9 @@
       "t": "2026-12-03T06:06:33+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "selesai",
+      "aktivitas": "2 video anak dirender ulang ke-2 (gambar tak cocok topik)",
+      "t": "2026-12-03T13:37:50+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -118,6 +118,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T13:37:50+07:00",
+      "agen": "yt_editor",
+      "pesan": "2 video anak dirender ulang ke-2 (gambar tak cocok topik)"
+    },
     {
       "t": "2026-12-03T08:19:31+07:00",
       "agen": "asisten",
@@ -412,13 +417,8 @@
       "t": "2026-12-03T04:05:53+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Buka shift, Eps 26-28"
-    },
-    {
-      "t": "2026-12-02T13:38:19+07:00",
-      "agen": "yt_editor",
-      "pesan": "1 terjadwal (render ulang lolos)"
     }
   ],
-  "updated_at": "2026-12-03T08:19:31+07:00",
+  "updated_at": "2026-12-03T13:37:50+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
