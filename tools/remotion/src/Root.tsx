@@ -4,7 +4,7 @@ import { ProductSlide, productSchema } from "./ProductCard";
 import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
-import { OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
+import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -87,6 +87,7 @@ export const RemotionRoot: React.FC = () => {
         scenes: [{ id: "beach", start: 0, end: 5 }, { id: "salt", start: 5, end: 10 }],
       }}
     />
+    <Still id="ChannelIcon" component={ChannelIcon} width={800} height={800} schema={channelIconSchema} defaultProps={{ variant: "kuning" as const }} />
     <Still
       id="NewsPost"
       component={NewsPost}

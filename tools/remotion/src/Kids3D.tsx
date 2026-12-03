@@ -11,7 +11,7 @@ export const KIDS3D_KINDS: Kids3DKind[] = ["luarangkasa", "bumi", "laut", "alam"
 const W = 1080;
 const H = 1920;
 
-const SKY: Record<Kids3DKind, string> = {
+export const SKY: Record<Kids3DKind, string> = {
   luarangkasa: "radial-gradient(circle at 50% 40%, #2a2f7a 0%, #0b0d2a 70%)",
   bumi: "radial-gradient(circle at 50% 45%, #1d3a7a 0%, #070b22 75%)",
   laut: "linear-gradient(180deg, #4fc3f7 0%, #0277bd 55%, #01395e 100%)",
@@ -49,7 +49,7 @@ export const StarField: React.FC<{ count: number; seed: string; spin: number }> 
   );
 };
 
-const Space: React.FC<{ t: number }> = ({ t }) => (
+export const Space: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[0, 4, 26]} look={[0, 0, 0]} />
     <ambientLight intensity={0.35} />
@@ -169,7 +169,7 @@ const Sea: React.FC<{ t: number }> = ({ t }) => (
   </>
 );
 
-const Nature: React.FC<{ t: number }> = ({ t }) => (
+export const Nature: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[Math.sin(t * 0.15) * 3, 3, 14]} look={[0, 0.5, 0]} />
     <hemisphereLight args={["#ffffff", "#7cb342", 1.2]} />
@@ -214,7 +214,7 @@ const Nature: React.FC<{ t: number }> = ({ t }) => (
   </>
 );
 
-const Atom: React.FC<{ t: number }> = ({ t }) => (
+export const Atom: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[0, 0, 19]} look={[0, 0, 0]} />
     <ambientLight intensity={0.5} />
@@ -259,7 +259,7 @@ const PLANETS = [
   { r: 0.78, d: 18.6, c: "#3f6fd8", sp: 0.2 }, // Neptunus
 ];
 
-const SolarSystem: React.FC<{ t: number }> = ({ t }) => (
+export const SolarSystem: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[Math.sin(t * 0.08) * 4, 30, 34]} look={[0, 0, 0]} />
     <ambientLight intensity={0.6} />
@@ -300,7 +300,7 @@ const SolarSystem: React.FC<{ t: number }> = ({ t }) => (
 );
 
 // Erupting volcano: glowing crater, lava bombs flying out and falling back, smoke puffs rising and growing.
-const Volcano: React.FC<{ t: number }> = ({ t }) => (
+export const Volcano: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[0, 6, 38]} look={[0, 6, 0]} />
     <hemisphereLight args={["#ffb37a", "#3b2418", 0.9]} />
@@ -391,7 +391,7 @@ const Dino: React.FC<{ t: number; x: number; z: number; s: number; color: string
   );
 };
 
-const Prehistoric: React.FC<{ t: number }> = ({ t }) => (
+export const Prehistoric: React.FC<{ t: number }> = ({ t }) => (
   <>
     <Cam pos={[0, 5, 24]} look={[0, 3, 0]} />
     <hemisphereLight args={["#ffffff", "#6d8b3a", 1.1]} />

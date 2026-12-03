@@ -1,0 +1,42 @@
+{
+  "catatan": "Bank tema Glitchplay Kids (riset tren konten anak luar negeri, 3 Des 2026). 3 video/hari: slot 1 = What if/Why, slot 2 = Animal, slot 3 = Normal vs Extreme / musiman / mini story. Penulis memilih tema yang belum dipakai (cek data/cerita/*.json) dan boleh menambah tema baru sejenis.",
+  "format": {
+    "whatif": "Pertanyaan 'What if...?' / 'Can we...?' / 'Why...?' dijawab Glitchy & Bubbles dengan 3-4 fakta nyata, ending lucu + pesan baik.",
+    "animal": "Guess the Animal: 3 petunjuk lucu, anak menebak, lalu hewan muncul + 1 fakta aneh. Utamakan hewan yang jarang didengar anak (axolotl, olm, mantis shrimp, pangolin).",
+    "versus": "Normal vs Extreme: satu hal dibandingkan versi biasa dan versi ekstrem berdampingan (mis. 'Normal snowflake vs giant snowflake'), format yang sedang naik di Shorts.",
+    "musiman": "Tema musim/peristiwa: Desember = salju, musim dingin, Natal (netral, tanpa unsur agama), bulan & astronot (Artemis II 2026)."
+  },
+  "tema": [
+    {"format": "whatif", "judul": "What if the Moon disappeared?"},
+    {"format": "whatif", "judul": "Can we dig a hole to the other side of Earth?"},
+    {"format": "whatif", "judul": "What if you jumped on the Moon?"},
+    {"format": "whatif", "judul": "Why is the sky blue?"},
+    {"format": "whatif", "judul": "Why do we yawn?"},
+    {"format": "whatif", "judul": "What happens if you don't sleep?"},
+    {"format": "whatif", "judul": "Why are mosquito bites so itchy?"},
+    {"format": "whatif", "judul": "What if dinosaurs were still alive?"},
+    {"format": "whatif", "judul": "How big was a T-Rex really?"},
+    {"format": "whatif", "judul": "Could we live on Mars?"},
+    {"format": "whatif", "judul": "Why does snow look white?"},
+    {"format": "whatif", "judul": "What if it snowed in the desert?"},
+    {"format": "animal", "judul": "Guess the Animal: the axolotl (it can regrow its legs!)"},
+    {"format": "animal", "judul": "Guess the Animal: the pangolin (a walking pinecone)"},
+    {"format": "animal", "judul": "Guess the Animal: the mantis shrimp (the fastest punch)"},
+    {"format": "animal", "judul": "Guess the Animal: the olm (lives its whole life in dark caves)"},
+    {"format": "animal", "judul": "Guess the Animal: the emperor penguin (dads keep the egg warm)"},
+    {"format": "animal", "judul": "Guess the Animal: the octopus (three hearts, blue blood)"},
+    {"format": "animal", "judul": "Guess the Animal: the sloth (slowest mammal)"},
+    {"format": "animal", "judul": "Guess the Animal: the hummingbird (flies backwards)"},
+    {"format": "animal", "judul": "Guess the Animal: the narwhal (unicorn of the sea)"},
+    {"format": "animal", "judul": "Guess the Animal: the arctic fox (changes color in winter)"},
+    {"format": "versus", "judul": "Normal ant vs giant ant"},
+    {"format": "versus", "judul": "A day on Earth vs a day on Venus"},
+    {"format": "versus", "judul": "Normal snowflake vs giant snowflake"},
+    {"format": "versus", "judul": "Your jump on Earth vs on the Moon vs on Jupiter"},
+    {"format": "versus", "judul": "Normal rain vs rain on other planets"},
+    {"format": "musiman", "judul": "How do penguins stay warm in the snow?"},
+    {"format": "musiman", "judul": "Could Santa deliver every present in one night?"},
+    {"format": "musiman", "judul": "Why do some animals sleep all winter?"},
+    {"format": "musiman", "judul": "What did the astronauts see on their trip around the Moon?"}
+  ]
+}

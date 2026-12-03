@@ -11,12 +11,12 @@ import { Earth, Fish, StarField } from "./Kids3D";
 // "Can We Drink the Whole Ocean?": an original 3D cartoon for the kids channel (user, 3 Des 2026). Everything is
 // built in code (no AI pictures): Glitchy (the GlitchPlay mascot, backwards pink cap + headset) and Bubbles the crab
 // in one Three.js world whose set changes per scene; the voice lines (Edge TTS) and their timings come in the props.
-const { fontFamily: FREDOKA } = loadFredoka("normal", { weights: ["500", "700"], subsets: ["latin"] });
+export const { fontFamily: FREDOKA } = loadFredoka("normal", { weights: ["500", "700"], subsets: ["latin"] });
 
 const W = 1080;
 const H = 1920;
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
 
 export const oceanStorySchema = z.object({
   audio: z.string().nullable(),
@@ -27,12 +27,12 @@ export const oceanStorySchema = z.object({
 });
 export type OceanStoryProps = z.infer<typeof oceanStorySchema>;
 
-const SKIN = "#f3c9a4";
-const PINK = "#ff6fb5";
-const CYAN = "#29b6f6";
-const LIME = "#c6f02c";
-const INK = "#1d2b53";
-const WHO: Record<string, { name: string; color: string }> = {
+export const SKIN = "#f3c9a4";
+export const PINK = "#ff6fb5";
+export const CYAN = "#29b6f6";
+export const LIME = "#c6f02c";
+export const INK = "#1d2b53";
+export const WHO: Record<string, { name: string; color: string }> = {
   glitchy: { name: "Glitchy", color: PINK },
   bubbles: { name: "Bubbles", color: "#ff7043" },
   narrator: { name: "", color: CYAN },
@@ -53,20 +53,20 @@ const BG: Record<string, string> = {
 };
 
 // ---------------------------------------------------------------- helpers
-const Cam: React.FC<{ pos: [number, number, number]; look: [number, number, number] }> = ({ pos, look }) => {
+export const Cam: React.FC<{ pos: [number, number, number]; look: [number, number, number] }> = ({ pos, look }) => {
   const { camera } = useThree();
   camera.position.set(...pos);
   camera.lookAt(...look);
   return null;
 };
-const mix = (a: number[], b: number[], k: number) => a.map((v, i) => v + (b[i] - v) * k) as [number, number, number];
+export const mix = (a: number[], b: number[], k: number) => a.map((v, i) => v + (b[i] - v) * k) as [number, number, number];
 
-const Mat: React.FC<{ c: string; e?: string; ei?: number; r?: number; o?: number }> = ({ c, e, ei = 0, r = 0.55, o }) => (
+export const Mat: React.FC<{ c: string; e?: string; ei?: number; r?: number; o?: number }> = ({ c, e, ei = 0, r = 0.55, o }) => (
   <meshStandardMaterial color={c} emissive={e || "#000"} emissiveIntensity={ei} roughness={r} transparent={o !== undefined} opacity={o ?? 1} />
 );
 
 // ---------------------------------------------------------------- Glitchy (3D version of the GlitchPlay mascot)
-const Glitchy: React.FC<{ t: number; talk: boolean; face?: "happy" | "pucker" | "wow"; straw?: number; wave?: boolean }> = ({
+export const Glitchy: React.FC<{ t: number; talk: boolean; face?: "happy" | "pucker" | "wow"; straw?: number; wave?: boolean }> = ({
   t, talk, face = "happy", straw = 0, wave = false,
 }) => {
   const mouthOpen = face === "wow" ? 0.9 : face === "pucker" ? 0.25 : talk ? 0.35 + Math.abs(Math.sin(t * 16)) * 0.55 : 0.18;
@@ -126,7 +126,7 @@ const Glitchy: React.FC<{ t: number; talk: boolean; face?: "happy" | "pucker" | 
 };
 
 // ---------------------------------------------------------------- Bubbles the crab
-const Crab: React.FC<{ t: number; talk: boolean }> = ({ t, talk }) => {
+export const Crab: React.FC<{ t: number; talk: boolean }> = ({ t, talk }) => {
   const claw = talk ? Math.sin(t * 10) * 0.35 : Math.sin(t * 2) * 0.1;
   return (
     <group>
@@ -155,7 +155,7 @@ const Crab: React.FC<{ t: number; talk: boolean }> = ({ t, talk }) => {
 };
 
 // ---------------------------------------------------------------- world pieces
-const Water: React.FC<{ t: number; y: number; color?: string; size?: number; opacity?: number }> = ({ t, y, color = "#1e9be0", size = 80, opacity = 0.92 }) => {
+export const Water: React.FC<{ t: number; y: number; color?: string; size?: number; opacity?: number }> = ({ t, y, color = "#1e9be0", size = 80, opacity = 0.92 }) => {
   const geo = useMemo(() => new THREE.PlaneGeometry(size, size, 70, 70), [size]);
   const pos = geo.attributes.position as THREE.BufferAttribute;
   for (let i = 0; i < pos.count; i++) {
@@ -172,18 +172,18 @@ const Water: React.FC<{ t: number; y: number; color?: string; size?: number; opa
   );
 };
 
-const Sand: React.FC = () => (
+export const Sand: React.FC = () => (
   <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 8]}>
     <planeGeometry args={[80, 30]} />
     <Mat c="#f6d9a0" r={0.95} />
   </mesh>
 );
 
-const Sun: React.FC = () => (
+export const Sun: React.FC = () => (
   <mesh position={[9, 14, -40]}><sphereGeometry args={[3, 24, 16]} /><meshBasicMaterial color="#fff3b0" /></mesh>
 );
 
-const Clouds: React.FC<{ t: number }> = ({ t }) => (
+export const Clouds: React.FC<{ t: number }> = ({ t }) => (
   <>
     {[0, 1, 2, 3].map((i) => (
       <group key={i} position={[-14 + i * 9 + ((t * 0.4) % 6), 11 + (i % 2) * 2, -32]}>
@@ -196,7 +196,7 @@ const Clouds: React.FC<{ t: number }> = ({ t }) => (
 );
 
 /** giant red-and-white striped straw, from the hand down into the water */
-const Straw: React.FC<{ len: number; r?: number }> = ({ len, r = 0.16 }) => (
+export const Straw: React.FC<{ len: number; r?: number }> = ({ len, r = 0.16 }) => (
   <group>
     {Array.from({ length: 10 }).map((_, i) => (
       <mesh key={i} position={[0, -len / 2 + (i + 0.5) * (len / 10), 0]}>
@@ -206,7 +206,7 @@ const Straw: React.FC<{ len: number; r?: number }> = ({ len, r = 0.16 }) => (
   </group>
 );
 
-const Duck: React.FC<{ s: number; t: number }> = ({ s, t }) => (
+export const Duck: React.FC<{ s: number; t: number }> = ({ s, t }) => (
   <group scale={s} rotation={[0, -0.5 + Math.sin(t * 1.2) * 0.1, Math.sin(t * 1.8) * 0.05]}>
     <mesh position={[0, 0.9, 0]} scale={[1.35, 0.85, 1]}><sphereGeometry args={[1.2, 32, 24]} /><Mat c="#ffd21f" r={0.3} /></mesh>
     <mesh position={[-1.4, 1.3, 0]} rotation={[0, 0, 0.6]} scale={[0.8, 0.5, 0.7]}><sphereGeometry args={[0.6, 16, 12]} /><Mat c="#ffd21f" r={0.3} /></mesh>
@@ -218,7 +218,7 @@ const Duck: React.FC<{ s: number; t: number }> = ({ s, t }) => (
   </group>
 );
 
-const Turtle: React.FC<{ t: number }> = ({ t }) => (
+export const Turtle: React.FC<{ t: number }> = ({ t }) => (
   <group position={[((t * 1.1) % 26) - 13, 1.5 + Math.sin(t) * 0.4, -5]} rotation={[0, Math.PI / 2, 0]}>
     <mesh scale={[1, 0.45, 1.25]}><sphereGeometry args={[1, 24, 16]} /><Mat c="#2e7d32" /></mesh>
     <mesh position={[0, 0, 1.35]}><sphereGeometry args={[0.38, 16, 12]} /><Mat c="#8bc34a" /></mesh>
@@ -228,7 +228,7 @@ const Turtle: React.FC<{ t: number }> = ({ t }) => (
   </group>
 );
 
-const Whale: React.FC<{ t: number }> = ({ t }) => (
+export const Whale: React.FC<{ t: number }> = ({ t }) => (
   <group position={[12 - ((t * 0.8) % 30), 5, -14]} rotation={[0, -Math.PI / 2, Math.sin(t * 0.8) * 0.05]}>
     <mesh scale={[1.3, 1, 3.2]}><sphereGeometry args={[1.6, 32, 20]} /><Mat c="#3f6fb5" /></mesh>
     <mesh position={[0, -0.6, 0.2]} scale={[1.2, 0.6, 2.9]}><sphereGeometry args={[1.5, 24, 16]} /><Mat c="#cfe3f7" /></mesh>
@@ -239,7 +239,7 @@ const Whale: React.FC<{ t: number }> = ({ t }) => (
   </group>
 );
 
-const GlowFish: React.FC<{ i: number; t: number; depth: number }> = ({ i, t, depth }) => {
+export const GlowFish: React.FC<{ i: number; t: number; depth: number }> = ({ i, t, depth }) => {
   const x = ((t * (0.6 + random(`gx${i}`)) + random(`go${i}`) * 20) % 20) - 10;
   const y = depth - random(`gy${i}`) * 14;
   const c = ["#7cf7ff", "#c6f02c", "#ff6fb5", "#ffd23f"][i % 4];
@@ -251,7 +251,7 @@ const GlowFish: React.FC<{ i: number; t: number; depth: number }> = ({ i, t, dep
   );
 };
 
-const Bubbles3D: React.FC<{ t: number; n: number; spread: number; y0: number; seed: string }> = ({ t, n, spread, y0, seed }) => (
+export const Bubbles3D: React.FC<{ t: number; n: number; spread: number; y0: number; seed: string }> = ({ t, n, spread, y0, seed }) => (
   <>
     {Array.from({ length: n }).map((_, i) => {
       const y = y0 + ((t * (0.8 + random(`${seed}v${i}`)) + random(`${seed}o${i}`) * 10) % 10);
@@ -266,7 +266,7 @@ const Bubbles3D: React.FC<{ t: number; n: number; spread: number; y0: number; se
 );
 
 // ---------------------------------------------------------------- scenes (lt = seconds into the scene, d = its length)
-type SceneArgs = { t: number; lt: number; d: number; talk: (who: string) => boolean };
+export type SceneArgs = { t: number; lt: number; d: number; talk: (who: string) => boolean };
 
 const Beach: React.FC<SceneArgs & { crab?: boolean; slurp?: boolean }> = ({ t, lt, d, talk, crab, slurp }) => {
   const k = interpolate(lt, [0, d], [0, 1], clamp);
@@ -436,7 +436,7 @@ const Bath: React.FC<SceneArgs> = ({ t, lt, d, talk }) => {
 };
 
 // ---------------------------------------------------------------- 2D layers: title, fact cards, captions, end card
-const Card: React.FC<{ lt: number; children: React.ReactNode; top?: number }> = ({ lt, children, top = 300 }) => {
+export const Card: React.FC<{ lt: number; children: React.ReactNode; top?: number }> = ({ lt, children, top = 300 }) => {
   const s = interpolate(lt, [0, 0.45], [0.6, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
   return (
     <div style={{ position: "absolute", left: 90, right: 90, top, display: "flex", justifyContent: "center", scale: String(s), opacity: interpolate(lt, [0, 0.2], [0, 1], clamp) }}>
@@ -446,10 +446,10 @@ const Card: React.FC<{ lt: number; children: React.ReactNode; top?: number }> = 
   );
 };
 
-const Big: React.FC<{ children: React.ReactNode; c?: string; size?: number }> = ({ children, c = "#ff7a59", size = 120 }) => (
+export const Big: React.FC<{ children: React.ReactNode; c?: string; size?: number }> = ({ children, c = "#ff7a59", size = 120 }) => (
   <div style={{ fontSize: size, lineHeight: 1, color: c }}>{children}</div>
 );
-const Small: React.FC<{ children: React.ReactNode }> = ({ children }) => <div style={{ fontSize: 46, lineHeight: 1.15, marginTop: 10 }}>{children}</div>;
+export const Small: React.FC<{ children: React.ReactNode }> = ({ children }) => <div style={{ fontSize: 46, lineHeight: 1.15, marginTop: 10 }}>{children}</div>;
 
 const Overlays: React.FC<{ scene: string; lt: number; d: number; title: string }> = ({ scene, lt, d, title }) => {
   if (scene === "beach" && lt < 3.2) {
@@ -541,6 +541,28 @@ export const OceanStory: React.FC<OceanStoryProps> = ({ audio, lines, scenes, ti
         </Sequence>
       ) : null))}
       {audio ? <Audio src={staticFile(audio)} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- channel profile picture (800x800, shown as a circle)
+export const channelIconSchema = z.object({ variant: z.enum(["kuning", "laut", "pink"]) });
+export const ChannelIcon: React.FC<z.infer<typeof channelIconSchema>> = ({ variant }) => {
+  const bg = { kuning: "radial-gradient(circle at 50% 40%, #ffe66d 0%, #ffb627 75%)", laut: "radial-gradient(circle at 50% 35%, #6fd3ff 0%, #0277bd 80%)", pink: "radial-gradient(circle at 50% 40%, #ffb3d9 0%, #ff4fa3 80%)" }[variant];
+  const q = { kuning: PINK, laut: "#ffd23f", pink: "#ffd23f" }[variant];
+  return (
+    <AbsoluteFill style={{ background: bg }}>
+      <ThreeCanvas width={800} height={800} camera={{ fov: 32 }} gl={{ alpha: true, antialias: true }}>
+        <Cam pos={[0.15, 2.15, 4.4]} look={[0.15, 1.95, 0]} />
+        <hemisphereLight args={["#ffffff", "#ffd7a8", 1.4]} />
+        <directionalLight position={[3, 5, 6]} intensity={2.3} />
+        <group position={[-0.25, 0, 0]} rotation={[0, 0.25, 0]}>
+          <Glitchy t={0.6} talk={false} face="wow" />
+        </group>
+        {variant === "laut" ? <group position={[1.25, 1.05, 0.6]} rotation={[0, -0.5, 0]} scale={0.75}><Crab t={0.4} talk={false} /></group> : null}
+      </ThreeCanvas>
+      <div style={{ position: "absolute", right: 120, top: 70, fontFamily: FREDOKA, fontWeight: 700, fontSize: 260, lineHeight: 1, color: q,
+        WebkitTextStroke: `14px ${INK}`, paintOrder: "stroke", rotate: "14deg", textShadow: `0 12px 0 ${INK}` }}>?</div>
     </AbsoluteFill>
   );
 };
