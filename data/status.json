@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-04",
-      "t": "2026-12-04T05:11:27+07:00"
+      "aktivitas": "Render 1 video untuk 2026-12-04",
+      "t": "2026-12-04T05:22:47+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T05:22:47+07:00",
+      "agen": "asisten",
+      "pesan": "Render 1 video untuk 2026-12-04"
+    },
+    {
+      "t": "2026-12-04T05:22:46+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-04T05:18:05+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru komet: bola salju kot"
+    },
+    {
+      "t": "2026-12-04T05:11:28+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru penyu: menyelam 1.200"
+    },
     {
       "t": "2026-12-04T05:11:27+07:00",
       "agen": "asisten",
@@ -417,28 +437,8 @@
       "t": "2026-12-03T06:08:49+07:00",
       "agen": "detektif",
       "pesan": "10 lolos, 12 dibuang"
-    },
-    {
-      "t": "2026-12-03T06:08:49+07:00",
-      "agen": "detektif",
-      "pesan": "Cek fakta tiap kandidat"
-    },
-    {
-      "t": "2026-12-03T06:08:46+07:00",
-      "agen": "radar",
-      "pesan": "22 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-03T06:06:40+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-03T06:06:33+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
     }
   ],
-  "updated_at": "2026-12-04T05:11:27+07:00",
+  "updated_at": "2026-12-04T05:22:47+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
