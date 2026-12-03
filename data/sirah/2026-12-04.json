@@ -261,7 +261,11 @@
           "nama": "Islami.co: Lima isi Perjanjian Hudaibiyah",
           "url": "https://islami.co/ini-lima-isi-perjanjian-hudaibiyah/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-01-eps-29-perjanjian-hudaibiyah.mp4",
+      "poster": "video/sirah/2026-12-04/01-eps-29-perjanjian-hudaibiyah.jpg",
+      "video_durasi": 85.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 30,
