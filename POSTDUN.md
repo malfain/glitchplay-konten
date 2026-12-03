@@ -205,6 +205,32 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
       silakan kembali bekerja."
    Aplikasi memutar notulen ini sebagai animasi rapat di Kantor 3D dan menampilkannya di tab Rapat.
 
+## Video gabungan Season Kisah Nabi (user, 3 Des 2026)
+
+Setelah satu season selesai, semua episodenya digabung jadi **satu video YouTube panjang 16:9 (bukan Short)** di
+channel Glitchplay `dc715cfa-7610-4fe8-b664-7e9dfba7f29e`. Manifest: `data/sirah/gabung-s<N>.json`. Tugas `yt_editor`:
+
+1. **Cek render ulang Season** (setiap jadwal): item di `data/sirah/ulang-s1*.json` yang `video`-nya sudah ada tapi belum
+   punya `cek`: lihat frame-nya dengan aturan cahaya **ketat** (lihat atas). Lolos → isi `"cek": "lolos"`. Gagal →
+   perbaikan otomatis seperti biasa (tulis ulang `prompt` adegan bermasalah: Nabi ﷺ hanya "a warm golden glowing orb of
+   light", nabi lain juga tidak digambar sebagai sosok, tanpa kata "white"; hapus `video`/`poster`/`video_durasi`/
+   `video_suara`; `"ulang"` +1, maks 2× lalu `"cek": "perlu dicek"` dan laporkan ke Rapat). File ini **tidak** diupload
+   ke YouTube sebagai Short (YouTube Eps lama dibiarkan, kata user); dipakai untuk video gabungan dan antrean TikTok.
+2. `tools/gabung_sirah.py` (job render) merakit videonya sendiri begitu semua episode punya sumber lolos; manifest
+   lalu berisi `video`, `durasi`, `bab` (jam mulai tiap episode), `status: "jadi"`.
+3. Kalau `status` = `"jadi"` dan belum ada `postdun`: lihat 1 frame per episode (detik `bab.t` + 20) dengan aturan
+   ketat. Lolos → `upload-media` (url `video`, `width: 1920`, `height: 1080`, `duration_ms` = `durasi` × 1000), lalu
+   `create-post` `action: "schedule"` ke channel Glitchplay, `content_type: "youtube_video"` (BUKAN short),
+   `options: {title: <judul manifest, maks 100>, privacy: "public", made_for_kids: false}`, `content` =
+   2–3 kalimat pengantar (bahasa santun, isi season ini) + baris kosong + **daftar bab** satu per baris
+   `"<t> Eps <n> – <judul>"` (baris pertama harus `0:00`) + baris kosong + `#kisahnabi #sirahnabawiyah #sejarahislam`;
+   `scheduled_at` = hari berikutnya pukul 19:00 WIB; tags `["kisah nabi", "season 1", "video panjang"]`.
+   Catat `"postdun": {"post", "t", "status": "terjadwal", "jam"}` di manifest.
+   Gagal di satu episode → buat/isi ulang item episode itu di `data/sirah/ulang-s1*.json` (perbaikan seperti langkah 1),
+   lalu kosongkan `video`, `durasi`, `bab` dan set `status: "menunggu"` di manifest supaya dirakit ulang.
+4. Cek dobel: kalau `data/youtube_tayang.json` (`sirah`) atau `list-posts` sudah punya judul berisi "Season 1 Lengkap",
+   jangan upload lagi.
+
 ## Divisi Analisa (user, 2 Des 2026: "tim analisa buat menganalisa akun sosmed")
 
 Agen: `analis` (Analis Data) dan `an_strategi` (Strategist Performa); laporkan status mereka lewat
@@ -229,5 +255,5 @@ yang bisa langsung dipakai Divisi YouTube, mis. "fakta hewan laut paling banyak 
 Bahasa kantor. Divisi YouTube membaca `rekomendasi` terbaru saat memilih topik (lihat ROUTINE_KIDS.md, ROUTINE_SIRAH.md).
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), dan `data/analisa/<tanggal>.json` (Divisi Analisa)
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), `data/analisa/<tanggal>.json` (Divisi Analisa), `data/sirah/ulang-s*.json` (field `cek`/`ulang`/prompt + hapus field render) dan `data/sirah/gabung-s*.json` (field `postdun`, atau dikosongkan untuk dirakit ulang)
 (dan status agen `editor` lewat `tools/status.py`).

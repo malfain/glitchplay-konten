@@ -36,4 +36,6 @@ yday=$(TZ=Asia/Jakarta date -d yesterday +%F 2>/dev/null || TZ=Asia/Jakarta date
   done
 ) &
 wait
+# Kisah Nabi season compilation (16:9, not a Short): only acts once every episode of the season is ready
+.venv/bin/python tools/gabung_sirah.py --season 1 || echo "gabung season gagal (lanjut)"
 tools/publish.sh "video: render $today"

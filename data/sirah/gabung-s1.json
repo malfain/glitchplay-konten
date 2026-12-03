@@ -1,0 +1,13 @@
+{
+  "season": 1,
+  "judul": "Kisah Nabi Muhammad ﷺ Season 1 Lengkap (Eps 1–33) | Dari Tahun Gajah hingga Wafatnya Rasulullah ﷺ",
+  "episode_awal": 1,
+  "episode_akhir": 33,
+  "status": "menunggu",
+  "catatan": "Video gabungan 16:9 (bukan Short) untuk YouTube Glitchplay, permintaan user 3 Des 2026. Dirakit otomatis oleh tools/gabung_sirah.py setelah semua episode punya sumber yang lolos aturan Nabi ﷺ hanya cahaya. Eps 4-8 dan 14-22 memakai render ulang (data/sirah/ulang-s1*.json), Eps 9-13 dari ulang-eps9-13.json.",
+  "sumber": {
+    "1": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps01.mp4",
+    "2": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps02.mp4",
+    "3": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps03.mp4"
+  }
+}
