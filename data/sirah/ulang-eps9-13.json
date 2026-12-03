@@ -178,7 +178,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-01-eps-9-berdagang-untuk-khadijah-dan-perni.mp4",
       "poster": "video/sirah/ulang-eps9-13/01-eps-9-berdagang-untuk-khadijah-dan-perni.jpg",
       "video_durasi": 107.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 10,
@@ -361,7 +362,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-02-eps-10-peletakan-hajar-aswad-saat-ka-bah.mp4",
       "poster": "video/sirah/ulang-eps9-13/02-eps-10-peletakan-hajar-aswad-saat-ka-bah.jpg",
       "video_durasi": 91.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 11,
@@ -648,7 +650,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-03-eps-11-menyendiri-dan-beribadah-di-gua-h.mp4",
       "poster": "video/sirah/ulang-eps9-13/03-eps-11-menyendiri-dan-beribadah-di-gua-h.jpg",
       "video_durasi": 92.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 12,
@@ -942,7 +945,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-04-eps-12-wahyu-pertama-iqra.mp4",
       "poster": "video/sirah/ulang-eps9-13/04-eps-12-wahyu-pertama-iqra.jpg",
       "video_durasi": 109.2,
-      "video_suara": "gemini-3.8-flash-tts/Charon"
+      "video_suara": "gemini-3.8-flash-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 13,
@@ -1235,7 +1239,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-eps9-13/sirah-05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.mp4",
       "poster": "video/sirah/ulang-eps9-13/05-eps-13-dakwah-sembunyi-sembunyi-dan-oran.jpg",
       "video_durasi": 102.6,
-      "video_suara": "gemini-3.8-flash-tts/Charon"
+      "video_suara": "gemini-3.8-flash-tts/Charon",
+      "cek": "lolos"
     }
   ]
 }
