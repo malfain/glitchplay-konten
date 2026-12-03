@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 14,
     "jalan": 0,
     "kelar": 0
   },
@@ -22,14 +22,14 @@
       "t": "2026-12-04T06:05:48+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer, IGN SEA",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "14 kandidat ditemukan",
+      "t": "2026-12-04T06:08:09+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi 2 sumber tiap kandidat",
+      "t": "2026-12-04T06:08:09+07:00"
     },
     "narator": {
       "status": "idle",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T06:08:09+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi 2 sumber tiap kandidat"
+    },
+    {
+      "t": "2026-12-04T06:08:09+07:00",
+      "agen": "radar",
+      "pesan": "14 kandidat ditemukan"
+    },
     {
       "t": "2026-12-04T06:05:48+07:00",
       "agen": "radar",
@@ -427,18 +437,8 @@
       "t": "2026-12-03T06:11:06+07:00",
       "agen": "affiliate",
       "pesan": "Pilih produk katalog"
-    },
-    {
-      "t": "2026-12-03T06:11:06+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption siap"
-    },
-    {
-      "t": "2026-12-03T06:11:06+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption & hashtag"
     }
   ],
-  "updated_at": "2026-12-04T06:05:48+07:00",
+  "updated_at": "2026-12-04T06:08:09+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
