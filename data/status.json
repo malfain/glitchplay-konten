@@ -57,9 +57,9 @@
       "t": "2026-12-03T06:08:51+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-03T06:06:33+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-03",
+      "t": "2026-12-03T08:10:53+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -118,6 +118,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-03T08:10:53+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-03"
+    },
     {
       "t": "2026-12-03T07:42:36+07:00",
       "agen": "an_strategi",
@@ -412,13 +417,8 @@
       "t": "2026-12-02T08:36:50+07:00",
       "agen": "asisten",
       "pesan": "Render video 5/5: Eps 13: Dakwah sembunyi-sembunyi d"
-    },
-    {
-      "t": "2026-12-02T08:28:33+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 4/5: Eps 12: Wahyu pertama: Iqra'"
     }
   ],
-  "updated_at": "2026-12-03T07:42:36+07:00",
+  "updated_at": "2026-12-03T08:10:53+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
