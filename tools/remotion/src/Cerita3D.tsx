@@ -412,3 +412,77 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
 };
 
 export { HEWAN };
+
+// ---------------------------------------------------------------- channel banner (2560x1440; the safe area every
+// device shows is the middle 1546x423, so the name, tagline and the two hosts stay inside it)
+export const ChannelBanner: React.FC = () => (
+  <AbsoluteFill style={{ background: "linear-gradient(180deg, #6fd3ff 0%, #b9ecff 48%, #fff4d6 100%)" }}>
+    <ThreeCanvas width={2560} height={1440} camera={{ fov: 26 }} gl={{ alpha: true, antialias: true }}>
+      <Cam pos={[0, 3.2, 30]} look={[0, 2.2, 0]} />
+      <Light />
+      <Sun /><Clouds t={1} />
+      <group position={[0, 0, -14]}><Water t={1} y={-0.05} /></group>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 14]}><planeGeometry args={[120, 40]} /><Mat c="#f6d9a0" r={0.95} /></mesh>
+      <group position={[-5.75, 0.45, 3]} rotation={[0, 0.5, 0]} scale={0.98}><Glitchy t={0.6} talk={false} face="wow" /></group>
+      <group position={[5.7, 0.45, 3.5]} rotation={[0, -0.6, 0]} scale={1.3}><Crab t={0.4} talk={false} /></group>
+      <group position={[-11.6, 0.3, -1]} rotation={[0, 0.6, 0]} scale={1.5}><Hewan nama="penguin" t={0.5} /></group>
+      <group position={[11.2, 0.2, -1]} rotation={[0, -0.5, 0]} scale={1.25}><Hewan nama="gurita" t={0.8} /></group>
+      <group position={[-17, 4.6, -4]} rotation={[0, 0.3, 0]}><SeaFish i={0} t={0} at={[0, 0, 0]} scale={1.4} /></group>
+      <group position={[17.5, 5.2, -4]} rotation={[0, Math.PI - 0.3, 0]}><SeaFish i={1} t={0} at={[0, 0, 0]} scale={1.4} /></group>
+    </ThreeCanvas>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 560, textAlign: "center", fontFamily: FREDOKA, fontWeight: 700 }}>
+      <div style={{ fontSize: 148, lineHeight: 1, color: "#fff", WebkitTextStroke: `16px ${INK}`, paintOrder: "stroke", textShadow: `0 14px 0 ${INK}` }}>
+        Glitchplay <span style={{ color: "#ffd23f" }}>Kids</span>
+      </div>
+      <div style={{ display: "inline-block", marginTop: 30, fontSize: 52, color: "#fff", background: PINK, padding: "12px 46px", borderRadius: 999, border: `8px solid ${INK}` }}>
+        Big questions · Fun facts · Cute animals!
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+
+// banner variant that shows the range of the channel: space on the left, the beach in the middle, snow on the right
+export const ChannelBannerMix: React.FC = () => (
+  <AbsoluteFill style={{ background: "linear-gradient(90deg, #070b2a 0%, #1a2470 20%, #5fc4f5 36%, #8fdcff 64%, #d7efff 80%, #f4faff 100%)" }}>
+    <ThreeCanvas width={2560} height={1440} camera={{ fov: 26 }} gl={{ alpha: true, antialias: true }}>
+      <Cam pos={[0, 3.2, 30]} look={[0, 2.2, 0]} />
+      <Light />
+      {/* space: stars, moon, a ringed planet */}
+      {Array.from({ length: 90 }).map((_, i) => (
+        <mesh key={i} position={[-21 + random(`bs${i}`) * 11, 1 + random(`by${i}`) * 13, -12]}><sphereGeometry args={[0.06 + random(`br${i}`) * 0.07, 6, 4]} /><Mat c="#fff6d8" e="#fff6d8" ei={1} /></mesh>
+      ))}
+      <mesh position={[-14.2, 8.4, -8]}><sphereGeometry args={[1.5, 32, 24]} /><Mat c="#d9d9e0" r={0.9} /></mesh>
+      {[[-14.6, 8.9, 0.33], [-13.7, 7.9, 0.26], [-13.9, 9.1, 0.19]].map(([x, y, r], k) => (
+        <mesh key={k} position={[x, y, -6.45]}><circleGeometry args={[r, 20]} /><Mat c="#b9b9c4" r={1} /></mesh>
+      ))}
+      <group position={[-9.6, 6.1, -6]} rotation={[0.35, 0, 0.3]}>
+        <mesh><sphereGeometry args={[1.0, 32, 24]} /><Mat c="#ffb74d" r={0.6} /></mesh>
+        <mesh rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[1.65, 0.16, 8, 48]} /><Mat c="#ffe0b2" r={0.5} /></mesh>
+      </group>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-20, 0.02, 6]}><planeGeometry args={[22, 40]} /><Mat c="#b9b9c2" r={1} /></mesh>
+      {/* beach in the middle */}
+      <group position={[0, 0, -14]}><Water t={1} y={-0.05} size={40} /></group>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 14]}><planeGeometry args={[18, 40]} /><Mat c="#f6d9a0" r={0.95} /></mesh>
+      {/* snow on the right */}
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[18, 0.03, 6]}><planeGeometry args={[18, 40]} /><Mat c="#ffffff" r={0.95} e="#e8f4ff" ei={0.55} /></mesh>
+      {[[12.2, -4, 2.0], [10.0, -7, 2.8]].map(([x, z, h], i) => (
+        <mesh key={i} position={[x, h / 2, z]} rotation={[0, i, 0]}><boxGeometry args={[h * 1.2, h, h]} /><Mat c="#cfe9ff" r={0.2} /></mesh>
+      ))}
+      {Array.from({ length: 55 }).map((_, i) => (
+        <mesh key={i} position={[8.2 + random(`nx${i}`) * 5, 0.5 + random(`ny${i}`) * 10, -2 + random(`nz${i}`) * 5]}><sphereGeometry args={[0.07 + random(`nr${i}`) * 0.06, 8, 6]} /><Mat c="#ffffff" e="#ffffff" ei={0.3} /></mesh>
+      ))}
+      <group position={[-5.75, 0.45, 3]} rotation={[0, 0.5, 0]} scale={0.98}><Glitchy t={0.6} talk={false} face="wow" /></group>
+      <group position={[5.7, 0.45, 3.5]} rotation={[0, -0.6, 0]} scale={1.3}><Crab t={0.4} talk={false} /></group>
+      <group position={[11.2, 0.3, -1.5]} rotation={[0, -0.5, 0]} scale={1.4}><Hewan nama="penguin" t={0.5} /></group>
+      <group position={[8.9, 0.3, 1.6]} rotation={[0, -0.6, 0]} scale={1.1}><Hewan nama="rubahArktik" t={0.7} /></group>
+    </ThreeCanvas>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 560, textAlign: "center", fontFamily: FREDOKA, fontWeight: 700 }}>
+      <div style={{ fontSize: 148, lineHeight: 1, color: "#fff", WebkitTextStroke: `16px ${INK}`, paintOrder: "stroke", textShadow: `0 14px 0 ${INK}` }}>
+        Glitchplay <span style={{ color: "#ffd23f" }}>Kids</span>
+      </div>
+      <div style={{ display: "inline-block", marginTop: 30, fontSize: 52, color: "#fff", background: PINK, padding: "12px 46px", borderRadius: 999, border: `8px solid ${INK}` }}>
+        Big questions · Fun facts · Cute animals!
+      </div>
+    </div>
+  </AbsoluteFill>
+);

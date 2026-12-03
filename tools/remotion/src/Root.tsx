@@ -5,7 +5,7 @@ import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
 import { AnimalTest } from "./Animals3D";
-import { Cerita3D, cerita3DSchema, type Cerita3DProps } from "./Cerita3D";
+import { Cerita3D, cerita3DSchema, ChannelBanner, ChannelBannerMix, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
@@ -109,6 +109,8 @@ export const RemotionRoot: React.FC = () => {
         ending: { big: "Who should we meet next?", pill: "See you next time! 👋", sub: "Subscribe for more fun facts ⭐" },
       }}
     />
+    <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
+    <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
     <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />
     <Still id="ChannelIcon" component={ChannelIcon} width={800} height={800} schema={channelIconSchema} defaultProps={{ variant: "kuning" as const }} />
     <Still
