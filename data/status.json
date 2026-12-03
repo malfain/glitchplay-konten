@@ -57,9 +57,9 @@
       "t": "2026-12-03T06:08:51+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-03T13:47:34+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-04",
+      "t": "2026-12-04T04:09:56+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T04:09:56+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-04"
+    },
     {
       "t": "2026-12-04T04:07:57+07:00",
       "agen": "bos",
@@ -432,13 +437,8 @@
       "t": "2026-12-03T04:34:09+07:00",
       "agen": "asisten",
       "pesan": "Render video 3/3: Eps 28: Perang Khandaq (Parit)"
-    },
-    {
-      "t": "2026-12-03T04:29:08+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Eps 27: Perang Uhud"
     }
   ],
-  "updated_at": "2026-12-04T04:07:57+07:00",
+  "updated_at": "2026-12-04T04:09:56+07:00",
   "kesimpulan_t": "2026-12-03T06:12:02+07:00"
 }
