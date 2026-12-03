@@ -1,0 +1,960 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "GTA 6 dikabarkan dapat konten tambahan lebih cepat lewat sideways expansion",
+      "ringkasan": "Jason Schreier (Bloomberg) melaporkan di podcast bahwa Rockstar menyebut teknologi dan tim mereka memungkinkan GTA 6 diperluas ke samping dan dapat konten lebih cepat; belum ada DLC atau tanggal yang diumumkan.",
+      "status_fakta": "rumor",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "GTA 6 bisa dapat konten lebih cepat, tapi ini baru laporan",
+        "tiga_detik": "GTA enam bakal dapat konten lebih cepat?",
+        "layar": "KONTEN LEBIH CEPAT?!",
+        "visual": "Peta Leonida dari udara lalu teks sideways expansion"
+      },
+      "hook_layar": "KONTEN LEBIH CEPAT?!",
+      "judul_cover": "ROCKSTAR DIKABARKAN SIAPKAN *SIDEWAYS EXPANSION* BUAT *GTA 6*, KONTEN LEBIH CEPAT?",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 33,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A neon-lit tropical coastal city skyline at night seen from above, cinematic"
+        },
+        {
+          "kalimat": 2,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A glowing world map hologram expanding sideways on a dark desk, blue light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A podcast studio with two microphones and warm lights, no faces, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A retro-style sunny beach boulevard with palm trees and classic cars, cinematic"
+        },
+        {
+          "kalimat": 7,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A gamer on a sofa staring at a TV with a question mark glow, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "GTA 6 bisa dapat konten lebih cepat, tapi ini baru laporan! 👀 Jason Schreier dari Bloomberg bilang di podcast bahwa Rockstar menyebut teknologi, pipeline, dan timnya memungkinkan GTA 6 diperluas \"ke samping\" dengan konten lebih banyak dan lebih cepat. Rockstar disebut mencontohkan GTA 3 yang jadi pijakan Vice City, rilis kurang dari setahun kemudian. Belum ada DLC cerita, area baru, maupun tanggal GTA Online yang diumumkan. Kamu lebih pengin DLC cerita atau GTA Online dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gta6",
+        "#grandtheftautovi",
+        "#rockstargames",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Digital Trends",
+          "url": "https://www.digitaltrends.com/gaming/gta-6-expansion-sideways-content-rockstar/"
+        },
+        {
+          "nama": "TBreak",
+          "url": "https://tbreak.com/gta-6-sideways-expansion-rockstar/"
+        },
+        {
+          "nama": "Tech Times",
+          "url": "https://www.techtimes.co.uk/gta-6-rockstar-faster-expansions-development-1810638"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nikmatin suara dunia terbuka game aksi di konsol atau PC.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "GTA enam bakal dapat konten lebih cepat?",
+        "Laporan baru bilang, Rockstar siapkan sideways expansion.",
+        "Artinya, konten tambahan datang lebih banyak dan lebih cepat.",
+        "Ini kata Jason Schreier dari Bloomberg di sebuah podcast.",
+        "Katanya, Rockstar yakin teknologi dan timnya mendukung rencana itu.",
+        "Contohnya GTA tiga, yang jadi fondasi Vice City.",
+        "Vice City sendiri rilis kurang dari setahun setelahnya.",
+        "Tapi ingat, belum ada DLC cerita yang diumumkan.",
+        "Jadi anggap ini masih laporan, belum resmi!",
+        "Siap nunggu konten GTA enam berikutnya? Komen, ya!"
+      ],
+      "subtitle": [
+        "GTA 6 bakal dapat konten lebih cepat?",
+        "Laporan baru bilang, Rockstar siapkan sideways expansion.",
+        "Artinya, konten tambahan datang lebih banyak dan lebih cepat.",
+        "Ini kata Jason Schreier dari Bloomberg di sebuah podcast.",
+        "Katanya, Rockstar yakin teknologi dan timnya mendukung rencana itu.",
+        "Contohnya GTA 3, yang jadi fondasi Vice City.",
+        "Vice City sendiri rilis kurang dari setahun setelahnya.",
+        "Tapi ingat, belum ada DLC cerita yang diumumkan.",
+        "Jadi anggap ini masih laporan, belum resmi!",
+        "Siap nunggu konten GTA 6 berikutnya? Komen, ya!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GTA 6 KONTEN LEBIH CEPAT?",
+          "visual": "peta Leonida"
+        },
+        {
+          "t": "0:04",
+          "teks": "SIDEWAYS EXPANSION",
+          "visual": "teks"
+        },
+        {
+          "t": "0:09",
+          "teks": "KATA JASON SCHREIER",
+          "visual": "podcast"
+        },
+        {
+          "t": "0:14",
+          "teks": "BELUM ADA DLC RESMI",
+          "visual": "status"
+        },
+        {
+          "t": "0:19",
+          "teks": "MASIH LAPORAN",
+          "visual": "rumor"
+        },
+        {
+          "t": "0:24",
+          "teks": "KOMEN: DLC ATAU ONLINE?",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Kuro Games umumkan Burn Nor Blaze, game aksi co-op multiplayer baru",
+      "ringkasan": "Kuro Games, pembuat Wuthering Waves, mengumumkan Burn Nor Blaze, game aksi multiplayer co-op bergaya anime dengan dua trailer dan pre-registration; platform dan tanggal rilis belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Burn Nor Blaze, game co-op baru dari Kuro Games",
+        "tiga_detik": "Pembuat Wuthering Waves umumkan game baru!",
+        "layar": "GAME CO-OP BARU KURO!",
+        "visual": "Trailer Burn Nor Blaze dengan mech dan karakter anime"
+      },
+      "hook_layar": "GAME CO-OP BARU KURO!",
+      "judul_cover": "KURO GAMES, PEMBUAT *WUTHERING WAVES*, UMUMKAN GAME CO-OP BARU *BURN NOR BLAZE*",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A glowing anime-style fantasy city with towering gears and steam, cinematic concept art"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A team of four stylized adventurers fighting a giant mechanical creature in a ruined factory, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A fantasy industrial landscape where magic crystals power huge machines, golden hour"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Three stylized fighters in different armor roles standing together, dramatic backlight, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A hand holding a smartphone showing a sign-up form glow, dark room"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends high-fiving in front of a gaming PC, neon lights"
+        }
+      ],
+      "caption": "Burn Nor Blaze, game co-op baru dari Kuro Games, resmi diumumkan! 🔥 Studio di balik Wuthering Waves ini membawa game aksi multiplayer co-op bergaya anime dengan dunia industrial fantasy. Peran tim dibagi jadi Assault, Support, dan Aegis, dengan karakter bernama Ignitus. Dua trailer sudah rilis dan pre-registration dibuka lewat akun Kuro, tapi platform serta tanggal rilis belum diumumkan. Kamu bakal daftar Burn Nor Blaze? Tag temen mabar kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#burnnorblaze",
+        "#kurogames",
+        "#wutheringwaves",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze"
+        },
+        {
+          "nama": "Automaton",
+          "url": "https://automaton-media.com/en/news/wuthering-waves-developers-announce-brand-new-co-op-action-game-burn-nor-blaze/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29447/kuro-games-reveals-new-multiplayer-action-title-burn-nor-blaze"
+        },
+        {
+          "nama": "OpenCritic",
+          "url": "https://opencritic.com/news/40775/kuro-games-introduce-its-newest-game-on-the-horizon-burn-nor-blaze"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat sesi game aksi co-op yang panjang di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Pembuat Wuthering Waves umumkan game baru!",
+        "Namanya Burn Nor Blaze, dari Kuro Games.",
+        "Ini game aksi multiplayer co-op bergaya anime.",
+        "Dunianya industrial fantasy, sihir dan mesin menyatu.",
+        "Karakternya disebut Ignitus, tiap orang punya kemampuan unik.",
+        "Peran tim ada tiga: Assault, Support, dan Aegis.",
+        "Dua trailer sudah rilis buat pamer konsepnya.",
+        "Pre-registration sudah buka, tinggal bikin akun Kuro.",
+        "Tapi platform dan tanggal rilis belum diumumkan.",
+        "Tag temen yang nunggu game baru Kuro!"
+      ],
+      "subtitle": [
+        "Pembuat Wuthering Waves umumkan game baru!",
+        "Namanya Burn Nor Blaze, dari Kuro Games.",
+        "Ini game aksi multiplayer co-op bergaya anime.",
+        "Dunianya industrial fantasy, sihir dan mesin menyatu.",
+        "Karakternya disebut Ignitus, tiap orang punya kemampuan unik.",
+        "Peran tim ada tiga: Assault, Support, dan Aegis.",
+        "Dua trailer sudah rilis buat pamer konsepnya.",
+        "Pre-registration sudah buka, tinggal bikin akun Kuro.",
+        "Tapi platform dan tanggal rilis belum diumumkan.",
+        "Tag temen yang nunggu game baru Kuro!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "KURO GAMES GAME BARU",
+          "visual": "umum"
+        },
+        {
+          "t": "0:04",
+          "teks": "BURN NOR BLAZE",
+          "visual": "logo"
+        },
+        {
+          "t": "0:09",
+          "teks": "CO-OP BERGAYA ANIME",
+          "visual": "aksi"
+        },
+        {
+          "t": "0:14",
+          "teks": "ASSAULT, SUPPORT, AEGIS",
+          "visual": "peran"
+        },
+        {
+          "t": "0:19",
+          "teks": "PRE-REGISTRATION BUKA",
+          "visual": "daftar"
+        },
+        {
+          "t": "0:24",
+          "teks": "RILIS: BELUM ADA TANGGAL",
+          "visual": "status"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Take-Two hapus ribuan port GTA 6 PC tidak resmi dari GitHub",
+      "ringkasan": "Pada 1 Desember 2026 Take-Two mengirim 11 pemberitahuan DMCA yang menghapus sekitar 7.800 sampai 7.900 repositori GitHub port PC GTA 6 tidak resmi, termasuk proyek VIctory dan fork-nya.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "Take-Two hapus ribuan port GTA 6 PC tidak resmi dari GitHub",
+        "tiga_detik": "Take-Two hapus ribuan port GTA enam PC!",
+        "layar": "PORT GTA 6 PC DIHAPUS!",
+        "visual": "Halaman GitHub kosong lalu logo GTA 6"
+      },
+      "hook_layar": "PORT GTA 6 PC DIHAPUS!",
+      "judul_cover": "TAKE-TWO SAPU *7.800 REPO* PORT *GTA 6 PC* TIDAK RESMI DARI GITHUB",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 34,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A laptop screen glowing with an empty code repository page in a dark room, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A gaming PC with a monitor showing a tropical neon city skyline, cinematic"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A stack of legal documents with a gavel on a desk, dramatic light, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A glowing game console next to a computer with a thin line of code floating between them, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A progress bar of folders disappearing one by one on a dark monitor, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A gamer waiting at a PC desk with a question mark glow on screen, no text"
+        }
+      ],
+      "caption": "Take-Two hapus ribuan port GTA 6 PC tidak resmi dari GitHub! 💥 Pada 1 Desember 2026, Take-Two mengirim 11 pemberitahuan DMCA yang menghapus sekitar 7.800 sampai 7.900 repositori, termasuk proyek VIctory dan fork-nya. Take-Two beralasan mengubah build konsol bocoran jadi versi PC menciptakan karya turunan tanpa izin. Sebelumnya pada 24 November, sekitar 3.000 repositori Project Leonida juga dihapus. Sebagian proyek lain dilaporkan masih online, dan belum ada pengumuman versi PC resmi. Kamu nungguin GTA 6 PC? Tag temen kamu di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gta6",
+        "#grandtheftautovi",
+        "#taketwo",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "XDA Developers",
+          "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+        },
+        {
+          "nama": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet/index.html"
+        },
+        {
+          "nama": "PCGames.de",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Take-Two-GitHub-takedowns-PC-ports-1561718/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming wireless buat setup PC yang dipakai nungguin GTA 6 versi PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Take-Two hapus ribuan port GTA enam PC!",
+        "Sekitar tujuh ribu delapan ratus repositori hilang dari GitHub.",
+        "Itu proyek tidak resmi yang membawa GTA enam ke PC.",
+        "Take-Two kirim sebelas pemberitahuan DMCA pada satu Desember.",
+        "Proyek terbesarnya bernama VIctory, lengkap dengan para fork-nya.",
+        "Take-Two bilang, mengubah build konsol bocoran itu melanggar hak cipta.",
+        "Sebelumnya, tanggal dua puluh empat November, tiga ribu repositori juga dihapus.",
+        "Tapi sebagian proyek lain katanya masih online.",
+        "Sejauh ini belum ada pengumuman versi PC resmi.",
+        "Tag temen yang nungguin GTA enam PC!"
+      ],
+      "subtitle": [
+        "Take-Two hapus ribuan port GTA 6 PC!",
+        "Sekitar 7.800 repositori hilang dari GitHub.",
+        "Itu proyek tidak resmi yang membawa GTA 6 ke PC.",
+        "Take-Two kirim 11 pemberitahuan DMCA pada 1 Desember.",
+        "Proyek terbesarnya bernama VIctory, lengkap dengan para fork-nya.",
+        "Take-Two bilang, mengubah build konsol bocoran itu melanggar hak cipta.",
+        "Sebelumnya, tanggal 24 November, 3.000 repositori juga dihapus.",
+        "Tapi sebagian proyek lain katanya masih online.",
+        "Sejauh ini belum ada pengumuman versi PC resmi.",
+        "Tag temen yang nungguin GTA 6 PC!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PORT GTA 6 PC DIHAPUS",
+          "visual": "judul"
+        },
+        {
+          "t": "0:04",
+          "teks": "± 7.800 REPO GITHUB",
+          "visual": "angka"
+        },
+        {
+          "t": "0:09",
+          "teks": "11 NOTICE DMCA",
+          "visual": "dmca"
+        },
+        {
+          "t": "0:14",
+          "teks": "PROYEK VICTORY",
+          "visual": "proyek"
+        },
+        {
+          "t": "0:19",
+          "teks": "SEBAGIAN MASIH ONLINE",
+          "visual": "status"
+        },
+        {
+          "t": "0:24",
+          "teks": "PC RESMI: BELUM ADA",
+          "visual": "status"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Turnamen Honor of Kings US$1 juta digelar di Jakarta, 4 tim Indonesia ikut",
+      "ringkasan": "Kings International Championship 2026 digelar di Tennis Indoor Senayan, Jakarta, 26 Desember 2026 sampai 10 Januari 2027 dengan 16 tim dari 6 negara, hadiah sekitar US$1 juta, dan empat wakil Indonesia.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "Turnamen Honor of Kings US$1 juta digelar di Jakarta",
+        "tiga_detik": "Turnamen satu juta dolar mampir ke Jakarta!",
+        "layar": "1 JUTA DOLAR DI JAKARTA!",
+        "visual": "Arena esports Jakarta dengan piala"
+      },
+      "hook_layar": "1 JUTA DOLAR DI JAKARTA!",
+      "judul_cover": "*HONOR OF KINGS* HADIAH *1 JUTA DOLAR* DI JAKARTA, 4 TIM RI!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 33,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A huge esports arena in Jakarta at night with a glowing trophy on stage, blue and pink lights"
+        },
+        {
+          "kalimat": 2,
+          "game": "Honor of Kings",
+          "prompt": "A packed indoor stadium with big LED screens and cheering fans, cinematic"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Sixteen national flags on a stage backdrop with spotlights, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Honor of Kings",
+          "prompt": "Five esports players in matching jerseys on stage with headsets, dramatic light, faces not visible"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Excited fans queueing outside an arena in Jakarta in the evening"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Jakarta skyline at dusk with a glowing stadium in the foreground"
+        }
+      ],
+      "caption": "Turnamen Honor of Kings US$1 juta digelar di Jakarta! 🏆 Kings International Championship 2026 berlangsung di Tennis Indoor Senayan pada 26 Desember 2026 sampai 10 Januari 2027. Ada 16 tim dari 6 negara, dan Indonesia dapat jatah 4 tim: Dominator by NEMESIS, Kagendra, Bigetron by Vitality, dan RRQ. Penonton bisa datang ke arena secara gratis, dan semua match disiarkan di YouTube Honor of Kings Esports. Kamu jagoin tim mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#honorofkings",
+        "#kic2026",
+        "#esportsindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/kic-2026-jadwal-format-total-hadiah-dan-cara-nonton-20084"
+        },
+        {
+          "nama": "Medcom",
+          "url": "https://www.medcom.id/teknologi/esports/8N0X5mrN-jadwal-kic-2026-di-gbk-jakarta-4-wakil-indonesia-siap-bersaing"
+        },
+        {
+          "nama": "Media Kompeten",
+          "url": "https://www.mediakompeten.co.id/kic-2026-turnamen-honor-kings-jakarta"
+        },
+        {
+          "nama": "Bantenraya",
+          "url": "https://bantenraya.co/olah-raga/indonesia-empat-wakil-kic-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton pertandingan atau push rank Honor of Kings dengan suara jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Turnamen satu juta dolar mampir ke Jakarta!",
+        "Namanya Kings International Championship dua ribu dua puluh enam.",
+        "Main di Tennis Indoor Senayan, mulai dua puluh enam Desember.",
+        "Final-nya sepuluh Januari dua ribu dua puluh tujuh.",
+        "Ada enam belas tim dari enam negara.",
+        "Tuan rumah dapat jatah empat tim.",
+        "Mereka Dominator, Kagendra, Bigetron by Vitality, dan RRQ.",
+        "Nonton langsung di arena gratis, lho!",
+        "Siarannya juga ada di YouTube Honor of Kings Esports.",
+        "Siapin jadwal, Jakarta bakal rame banget!"
+      ],
+      "subtitle": [
+        "Turnamen 1 juta dolar mampir ke Jakarta!",
+        "Namanya Kings International Championship 2026.",
+        "Main di Tennis Indoor Senayan, mulai 26 Desember.",
+        "Final-nya 10 Januari 2027.",
+        "Ada 16 tim dari 6 negara.",
+        "Tuan rumah dapat jatah 4 tim.",
+        "Mereka Dominator, Kagendra, Bigetron by Vitality, dan RRQ.",
+        "Nonton langsung di arena gratis, lho!",
+        "Siarannya juga ada di YouTube Honor of Kings Esports.",
+        "Siapin jadwal, Jakarta bakal rame banget!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "KIC 2026 DI JAKARTA",
+          "visual": "judul"
+        },
+        {
+          "t": "0:04",
+          "teks": "26 DES - 10 JAN",
+          "visual": "tanggal"
+        },
+        {
+          "t": "0:09",
+          "teks": "HADIAH US$1 JUTA",
+          "visual": "hadiah"
+        },
+        {
+          "t": "0:14",
+          "teks": "16 TIM, 6 NEGARA",
+          "visual": "tim"
+        },
+        {
+          "t": "0:19",
+          "teks": "4 WAKIL INDONESIA",
+          "visual": "indonesia"
+        },
+        {
+          "t": "0:24",
+          "teks": "NONTON ARENA GRATIS",
+          "visual": "tiket"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Streamer",
+      "judul": "IShowSpeed luncurkan merek sepatu Balun dengan Speedy 01",
+      "ringkasan": "IShowSpeed mengumumkan merek sepatu Balun pada 2 Desember 2026 dengan model Speedy 01, slip-on busa EVA seharga sekitar US$60, 11 warna, dan belum ada tanggal rilis.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "IShowSpeed bikin merek sepatu sendiri bernama Balun",
+        "tiga_detik": "IShowSpeed resmi jualan sepatu sendiri!",
+        "layar": "SPEED JUALAN SEPATU!",
+        "visual": "Sepatu slip-on Balun Speedy 01"
+      },
+      "hook_layar": "SPEED JUALAN SEPATU!",
+      "judul_cover": "*ISHOWSPEED* RILIS SEPATU SENDIRI *BALUN SPEEDY 01*, HARGANYA SEKITAR 60 DOLAR",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A single white foam slip-on shoe on a glowing pedestal in a dark studio, product photo, no logo"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A minimalist foam slip-on shoe with ventilation holes on a clean background, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A row of foam slip-on shoes in many solid colors on a shelf, bright studio"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A bullet train station platform in Japan at dusk, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A person scrolling a phone with a puzzled expression in a cozy room, no face details"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends comparing shoes on a table, casual street style"
+        }
+      ],
+      "caption": "IShowSpeed bikin merek sepatu sendiri bernama Balun! 👟 Pada 2 Desember 2026, kreator yang belakangan viral karena pidato bahasa Indonesia di Streamer Awards ini mengumumkan model pertamanya, Speedy 01. Sepatunya slip-on dari busa EVA tanpa tali, harga sekitar US$60, tersedia 11 warna plus edisi terbatas bareng JR East untuk Jepang. Tanggal rilis belum diumumkan dan reaksi netizen campur aduk. Menurut kamu, layak dibeli? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ishowspeed",
+        "#balun",
+        "#streamer",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/ishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info"
+        },
+        {
+          "nama": "Sneaker News",
+          "url": "https://sneakernews.com/2026/12/02/ishowspeed-balun-footwear-brand/"
+        },
+        {
+          "nama": "Dexerto",
+          "url": "https://www.dexerto.com/youtube/ishowspeed-launches-his-own-sportswear-brand-balun-after-years-of-secret-development-3433445/"
+        },
+        {
+          "nama": "Sole Retriever",
+          "url": "https://www.soleretriever.com/news/articles/ishowspeed-balun-speedy-01-slip-on-shoe-release-date"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming wireless buat setup streaming dan nonton konten gaming sehari-hari.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "IShowSpeed resmi jualan sepatu sendiri!",
+        "Mereknya Balun, diumumkan dua Desember.",
+        "Sepatu pertamanya bernama Speedy nol satu.",
+        "Modelnya slip-on dari busa EVA, tanpa tali.",
+        "Harganya sekitar enam puluh dolar.",
+        "Ada sebelas pilihan warna polos.",
+        "Plus edisi terbatas bareng JR East untuk Jepang.",
+        "Tanggal rilisnya belum ada, baru bisa daftar info.",
+        "Netizen kasih reaksi campur aduk soal desain dan harga.",
+        "Menurut kamu, sepatu Speed ini layak dibeli? Komen!"
+      ],
+      "subtitle": [
+        "IShowSpeed resmi jualan sepatu sendiri!",
+        "Mereknya Balun, diumumkan 2 Desember.",
+        "Sepatu pertamanya bernama Speedy 01.",
+        "Modelnya slip-on dari busa EVA, tanpa tali.",
+        "Harganya sekitar 60 dolar.",
+        "Ada 11 pilihan warna polos.",
+        "Plus edisi terbatas bareng JR East untuk Jepang.",
+        "Tanggal rilisnya belum ada, baru bisa daftar info.",
+        "Netizen kasih reaksi campur aduk soal desain dan harga.",
+        "Menurut kamu, sepatu Speed ini layak dibeli? Komen!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SPEED JUALAN SEPATU",
+          "visual": "judul"
+        },
+        {
+          "t": "0:04",
+          "teks": "MEREK BALUN",
+          "visual": "logo"
+        },
+        {
+          "t": "0:09",
+          "teks": "SPEEDY 01: SLIP-ON EVA",
+          "visual": "produk"
+        },
+        {
+          "t": "0:14",
+          "teks": "± 60 DOLAR",
+          "visual": "harga"
+        },
+        {
+          "t": "0:19",
+          "teks": "11 WARNA",
+          "visual": "warna"
+        },
+        {
+          "t": "0:24",
+          "teks": "RILIS: BELUM ADA TANGGAL",
+          "visual": "status"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Dan Houser teken kesepakatan terbit kedua dengan Smilegate untuk game open-world satir",
+      "ringkasan": "Smilegate menandatangani kesepakatan penerbitan kedua dengan Absurd Ventures milik Dan Houser untuk game AAA open-world satir yang belum berjudul; platform dan jendela rilis belum diumumkan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DAN HOUSER* GARAP GAME OPEN-WORLD SATIR BARU, *SMILEGATE* JADI PENERBITNYA",
+      "hook_layar": "PENULIS GTA BALIK LAGI!",
+      "skor_viral": 7,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A satirical neon open-world city with absurd billboards and colorful traffic at sunset, cinematic, no text"
+        },
+        "lingkaran": {
+          "prompt": "A writer's desk with scripts and a glowing laptop in a dark room, no face, no text"
+        }
+      },
+      "caption": "Penulis GTA, Dan Houser, siap bikin game open-world satir baru! 🎮 Smilegate menandatangani kesepakatan penerbitan kedua dengan Absurd Ventures, studio milik Houser. Game ini berstatus AAA open-world action-adventure bergaya satir komedi di semesta Absurdaverse, dan sudah dalam pengembangan penuh. Houser menjabat creative director sekaligus lead writer, bersama Michael Unsworth dan Lazlow yang dikenal lewat era Rockstar. Judul, platform, dan jendela rilis belum diumumkan, dan detail pertama dijanjikan keluar pada 2027. Ini kesepakatan kedua setelah game sci-fi A Better Paradise yang diumumkan 2025. Kamu penasaran game satir ala Houser? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#danhouser",
+        "#smilegate",
+        "#openworld",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/6-years-after-leaving-rockstar-co-founder-and-former-grand-theft-auto-writer-dan-houser-has-signed-up-to-make-a-new-satirical-open-world-game/"
+        },
+        {
+          "nama": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261203/smilegate-expands-partnership-with-gta-writer-dan-houser-to-2nd-project"
+        },
+        {
+          "nama": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/03/smilegate-signs-second-publishing-deal-with-gtas-dan-houser"
+        },
+        {
+          "nama": "Games.gg",
+          "url": "https://games.gg/news/absurdaverse-smilegate-publishing-deal/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nikmatin game open-world bernarasi dengan suara dan dialog yang jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Metro 2039 resmi gold, rilis 4 Februari 2027 dan tayang 18 menit gameplay",
+      "ringkasan": "4A Games menyatakan Metro 2039 sudah gold pada 1 Desember 2026 dan rilis 4 Februari 2027 di PS5, Xbox Series X|S, dan PC, bersama 18 menit gameplay baru.",
+      "status_fakta": "resmi",
+      "judul_cover": "*METRO 2039* RESMI GOLD, RILIS *4 FEBRUARI 2027* DI PS5, XBOX, PC",
+      "hook_layar": "TEROWONGAN SIAP DIBUKA!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Metro 2039",
+          "n": 0,
+          "prompt": "A lone gas-masked survivor in a dark post-apocalyptic metro tunnel with a flashlight, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Metro 2039",
+          "n": 1,
+          "prompt": "A ruined metro station with dim lanterns, no text"
+        }
+      },
+      "caption": "Metro 2039 sudah selesai dikembangkan dan siap rilis! ☢️ 4A Games menyatakan game ini gone gold pada 1 Desember 2026, artinya versi final untuk dirilis sudah rampung. Metro 2039 meluncur 4 Februari 2027 di PS5, Xbox Series X|S, dan PC, sementara sebagian wilayah Asia, Australia, dan Selandia Baru kebagian sehari kemudian, 5 Februari. Bersamaan dengan itu, 18 menit gameplay PC baru dirilis. Gold lebih dari dua bulan sebelum rilis memberi ruang waktu untuk perbaikan akhir. Kamu siap kembali ke terowongan metro? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#metro2039",
+        "#4agames",
+        "#infogame",
+        "#pcgaming"
+      ],
+      "sumber": [
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/metro-2039-gone-gold-official/"
+        },
+        {
+          "nama": "TBreak",
+          "url": "https://tbreak.com/metro-2039-gold-4-february-2027-release/"
+        },
+        {
+          "nama": "Games.gg",
+          "url": "https://games.gg/news/metro-2039-goes-gold-ahead-of-its-february-4-2027-debut/"
+        },
+        {
+          "nama": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/metro-2039-has-gone-gold-new-gameplay-revealed-ahead-of-february-launch/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main shooter atmosferik Metro di PC dengan tracking halus.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "VALORANT Flashback 2026 hadir, ada 2 player card gratis",
+      "ringkasan": "Riot Games membuka VALORANT Flashback 2026 pada 1 Desember: rekap statistik pemain (1 Januari sampai 31 Oktober 2026) dengan dua player card gratis.",
+      "status_fakta": "resmi",
+      "judul_cover": "*VALORANT FLASHBACK 2026* HADIR, CEK STATISTIKMU DAN KLAIM *2 PLAYER CARD* GRATIS",
+      "hook_layar": "REKAP VALORANT KAMU!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A tactical shooter arena with glowing blue and pink holographic stats floating in the air, cinematic, no text, no logo"
+        },
+        "lingkaran": {
+          "prompt": "A gamer silhouette in front of a monitor with colorful charts, no face, no text"
+        }
+      },
+      "caption": "Statistik VALORANT kamu setahun ini sudah bisa dicek! 📊 Riot Games membuka VALORANT Flashback 2026 pada 1 Desember. Kamu bisa melihat rekap statistik dari pertandingan 1 Januari sampai 31 Oktober 2026 lewat situs flashback.playvalorant.com dengan login Riot ID. Setelah rekap selesai, ada dua player card eksklusif gratis: Drag Path dan Dozens, Then Hundreds. Kodenya perlu ditukar sesuai instruksi yang muncul di akhir rekap. Agent apa yang paling sering kamu mainkan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#valorant",
+        "#valorantflashback",
+        "#esportsindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/valorant-flashback-2026-resmi-hadir-ini-cara-melihat-statistik-dan-klaim-2-player-card-gratis-20106"
+        },
+        {
+          "nama": "NoPing",
+          "url": "https://noping.com/blog/valorant-flashback-2026"
+        },
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/valorant/news/valorant-flashback-2026"
+        },
+        {
+          "nama": "Romi Saputra",
+          "url": "https://www.romisaputra.com/2026/12/valorant-flashback-2026-kembali-klaim-dua-playercard-eksklusif-gratis.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming buat aim lebih presisi di game tembak-menembak PC seperti VALORANT.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "OG dikabarkan bubarkan seluruh roster CS2 dan jeda divisi",
+      "ringkasan": "HLTV melaporkan OG memberi tahu para pemain CS2 bahwa kontrak mereka diakhiri dan divisi CS2 jeda; OG belum mengonfirmasi secara resmi.",
+      "status_fakta": "rumor",
+      "judul_cover": "*OG* DIKABARKAN BUBARKAN SELURUH ROSTER *CS2*, DIVISI KABARNYA JEDA",
+      "hook_layar": "OG CS2 KABARNYA BUBAR!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Counter-Strike 2",
+          "n": 1,
+          "prompt": "An empty esports team gaming house with five gaming chairs and dim lights, no text"
+        },
+        "lingkaran": {
+          "game": "Counter-Strike 2",
+          "n": 3,
+          "prompt": "A single lonely gaming chair under a spotlight, no text"
+        }
+      },
+      "caption": "Kabar mengejutkan dari dunia CS2: OG dikabarkan bubarkan seluruh roster! 😮 HLTV melaporkan pada 1 Desember 2026 bahwa OG memberi tahu para pemain bahwa kontrak mereka diakhiri. Pemain yang disebut terdampak adalah bodyy, spooke, Ex3rcice, Chuckyy, nut nut, plus pelatih Lambert. Divisi CS2 OG kabarnya jeda, dan belum jelas apakah mereka akan kembali dengan roster baru. Roster ini baru dibangun ulang sekitar dua bulan lalu dan belum lolos ke PGL Singapore Major. Status: kabar ini belum dikonfirmasi resmi oleh OG. Menurut kamu, apa penyebabnya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#cs2",
+        "#og",
+        "#esports",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "HLTV",
+          "url": "https://www.hltv.org/news/46122/sources-og-set-to-release-team"
+        },
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/og-esports-dikabarkan-bubarkan-roster-cs2-seluruh-pemain-terdepak-20103"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OG-Esports-reportedly-pulls-the-plug-on-its-entire-CS2-team.1465727.0.html"
+        },
+        {
+          "nama": "The Loadout",
+          "url": "https://theloadout.com/og-esports-reportedly-cut-entire-cs2-roster-after-rebuild"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming buat latihan aim di CS2 seperti para pemain pro.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Epic Games siapkan gim misteri gratis liburan, pertama muncul 10 Desember",
+      "ringkasan": "Epic Games Store menyiapkan acara gim misteri gratis liburan 2026; gim misteri pertama dibuka 10 Desember, bertepatan dengan The Game Awards 2026, dan judulnya belum diumumkan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*GIM MISTERI GRATIS* EPIC BALIK LAGI, YANG PERTAMA MUNCUL *10 DESEMBER*",
+      "hook_layar": "KADO GRATIS LIBURAN!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A glowing gift box with a question mark made of light on a dark gaming desk, festive lights, no text"
+        },
+        "lingkaran": {
+          "prompt": "A gaming PC with colorful holiday lights around the monitor, no text"
+        }
+      },
+      "caption": "Epic Games Store siap bagi-bagi gim misteri gratis lagi di liburan 2026! 🎁 Gim misteri pertama akan dibuka pada 10 Desember 2026, hari yang sama dengan The Game Awards 2026. Sampai tanggal itu, Strange Antiquities masih gratis untuk diklaim sejak 3 Desember. Epic belum mengumumkan judul gim misterinya, jadi semuanya masih kejutan. Satu media memperkirakan pembagian harian baru mulai 17 Desember, tapi itu belum dikonfirmasi. Klaim gim gratisnya di akun Epic kamu, dan gim itu jadi milikmu selamanya. Kamu nebak gim apa yang muncul? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#epicgames",
+        "#gamegratis",
+        "#infogame",
+        "#pcgaming"
+      ],
+      "sumber": [
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/freebie/epic-mystery-freebies-holiday-2026/"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Epic-Games-Store-starts-countdown-to-first-mystery-free-game-of-2026-holiday-season.1467179.0.html"
+        },
+        {
+          "nama": "3DMGAME",
+          "url": "https://en.3dmgame.com/news/12494"
+        },
+        {
+          "nama": "Game Rant",
+          "url": "https://gamerant.com/epic-games-store-free-mystery-games-2026-dates-egs/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nemenin maraton gim gratis liburan di PC.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    }
+  ]
+}
