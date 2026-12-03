@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "episode": 29,
+      "judul_episode": "Perjanjian Hudaibiyah",
+      "judul": "Eps 29: Perjanjian Hudaibiyah",
+      "hook": {
+        "judul": "Dihalangi Masuk Makkah, Beliau Justru Memilih Damai",
+        "tiga_detik": "Seribu empat ratus sahabat dihalangi masuk Makkah.",
+        "layar": "DIHALANGI MASUK MAKKAH, BELIAU PILIH DAMAI",
+        "visual": "Rombongan besar berjubah gelap dan indigo berhenti di lembah gersang, pasukan penjaga menghadang di kejauhan, ada cahaya keemasan lembut di tengah rombongan"
+      },
+      "judul_alternatif": [
+        "Isi Perjanjian yang Terasa Berat, tapi Disebut Kemenangan Nyata",
+        "Kata Rasulullah yang Dihapus Beliau Sendiri",
+        "Kenapa Umar Gelisah di Hudaibiyah?",
+        "Perjanjian Damai Sepuluh Tahun yang Mengubah Segalanya"
+      ],
+      "hook_alternatif": [
+        "Mereka datang untuk umrah, tapi pulang tanpa menyentuh Ka'bah.",
+        "Satu kalimat dihapus dari perjanjian, dan semua sahabat terdiam.",
+        "Perjanjian itu terasa merugikan, tapi Allah menyebutnya kemenangan.",
+        "Rasulullah memilih damai saat sahabatnya siap membela."
+      ],
+      "hook_layar": "DIHALANGI MASUK MAKKAH, BELIAU PILIH DAMAI",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: dihalangi masuk Makkah",
+          "visual": "Rombongan berhenti di lembah gersang",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "1.400 SAHABAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Berangkat umrah, dihalangi di Hudaibiyah",
+          "visual": "Rombongan menuju Makkah, pos penjaga",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HUDAIBIYAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Perundingan Suhail dan isi perjanjian",
+          "visual": "Kemah perundingan, gulungan perjanjian",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SEPULUH TAHUN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Kata Rasulullah dihapus, sahabat gelisah",
+          "visual": "Lembaran naskah, cahaya lembut",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DIHAPUS"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:20",
+          "narasi": "Al-Fath, hikmah, teaser surat raja",
+          "visual": "Fajar di padang, utusan berkuda",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "KEMENANGAN NYATA"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "1.400 SAHABAT",
+        "HUDAIBIYAH",
+        "SEPULUH TAHUN",
+        "DIHAPUS",
+        "KEMENANGAN NYATA"
+      ],
+      "alasan_menarik": "Perjanjian yang terasa merugikan tapi disebut Al-Qur'an sebagai kemenangan nyata memancing penasaran dan memberi pelajaran sabar.",
+      "catatan_verifikasi": "Tahun perjanjian (6 H) dan jumlah sahabat (sekitar 1.400, riwayat Jabir dalam Bukhari) menurut pendapat yang masyhur; sebagian riwayat menyebut 1.500 atau 1.600. Masa gencatan 'sepuluh tahun' menurut riwayat yang masyhur; sebagian riwayat menyebut dua tahun. Redaksi 'Bismika Allahumma' tidak dipakai karena ada perbedaan penyebutan antar sumber. Tidak ada dialog yang dikarang; hanya peristiwa inti (Bukhari, Ibnu Hisyam).",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurut kamu, kenapa kadang keputusan yang terasa berat justru membawa kebaikan?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Seribu empat ratus sahabat dihalangi masuk Makkah.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode dua puluh sembilan.",
+        "Di episode sebelumnya, Madinah selamat dari pasukan Ahzab.",
+        "Pada tahun enam Hijriah, Rasulullah berangkat dari Madinah menuju Makkah untuk umrah.",
+        "Sekitar seribu empat ratus sahabat ikut bersama beliau.",
+        "Mereka hanya membawa bekal perjalanan dan pedang yang tersarung.",
+        "Di sebuah tempat bernama Hudaibiyah, Quraisy menghalangi mereka masuk.",
+        "Suhail bin Amr, utusan Quraisy, datang untuk berunding.",
+        "Tapi isi perjanjiannya terasa berat bagi kaum Muslimin.",
+        "Tahun itu mereka harus pulang tanpa umrah, dan baru boleh kembali tahun depan.",
+        "Kedua pihak juga sepakat tidak berperang selama sepuluh tahun.",
+        "Suhail meminta tulisan Rasulullah dihapus dari naskah perjanjian.",
+        "Ali bin Abi Thalib radhiyallahu 'anhu enggan menghapusnya.",
+        "Maka Rasulullah sendiri yang menghapus kalimat itu.",
+        "Sebagian sahabat gelisah, termasuk Umar bin Khattab radhiyallahu 'anhu.",
+        "Tapi Rasulullah tetap tenang dan menepati perjanjian itu.",
+        "Beliau lalu menyembelih hewan kurban dan mencukur rambut.",
+        "Para sahabat pun mengikuti beliau dengan penuh ketaatan.",
+        "Tak lama kemudian turun Surah Al-Fath, yang menyebut peristiwa ini kemenangan yang nyata.",
+        "Benar saja, dalam masa damai itu makin banyak orang masuk Islam.",
+        "Hikmahnya: tetaplah sabar dan percaya pada rencana Allah, meski terasa berat.",
+        "Masa damai itu Rasulullah pakai untuk hal besar: mengirim surat kepada para raja.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Surat-surat dakwah kepada para raja."
+      ],
+      "subtitle": [
+        "Seribu empat ratus sahabat dihalangi masuk Makkah.",
+        "Ini kisah Nabi Muhammad ﷺ, episode dua puluh sembilan.",
+        "Di episode sebelumnya, Madinah selamat dari pasukan Ahzab.",
+        "Pada tahun enam Hijriah, Rasulullah berangkat dari Madinah menuju Makkah untuk umrah.",
+        "Sekitar 1.400 sahabat ikut bersama beliau.",
+        "Mereka hanya membawa bekal perjalanan dan pedang yang tersarung.",
+        "Di sebuah tempat bernama Hudaibiyah, Quraisy menghalangi mereka masuk.",
+        "Suhail bin Amr, utusan Quraisy, datang untuk berunding.",
+        "Tapi isi perjanjiannya terasa berat bagi kaum Muslimin.",
+        "Tahun itu mereka harus pulang tanpa umrah, dan baru boleh kembali tahun depan.",
+        "Kedua pihak juga sepakat tidak berperang selama 10 tahun.",
+        "Suhail meminta tulisan Rasulullah dihapus dari naskah perjanjian.",
+        "Ali bin Abi Thalib radhiyallahu 'anhu enggan menghapusnya.",
+        "Maka Rasulullah sendiri yang menghapus kalimat itu.",
+        "Sebagian sahabat gelisah, termasuk Umar bin Khattab radhiyallahu 'anhu.",
+        "Tapi Rasulullah tetap tenang dan menepati perjanjian itu.",
+        "Beliau lalu menyembelih hewan kurban dan mencukur rambut.",
+        "Para sahabat pun mengikuti beliau dengan penuh ketaatan.",
+        "Tak lama kemudian turun Surah Al-Fath, yang menyebut peristiwa ini kemenangan yang nyata.",
+        "Benar saja, dalam masa damai itu makin banyak orang masuk Islam.",
+        "Hikmahnya: tetaplah sabar dan percaya pada rencana Allah, meski terasa berat.",
+        "Masa damai itu Rasulullah pakai untuk hal besar: mengirim surat kepada para raja.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Surat-surat dakwah kepada para raja."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "1.400 SAHABAT DIHALANGI",
+          "visual": "rombongan"
+        },
+        {
+          "t": "0:25",
+          "teks": "Perundingan di Hudaibiyah",
+          "visual": "kemah"
+        },
+        {
+          "t": "0:55",
+          "teks": "Damai 10 tahun",
+          "visual": "perjanjian"
+        },
+        {
+          "t": "1:20",
+          "teks": "Rasulullah menghapus sendiri",
+          "visual": "naskah"
+        },
+        {
+          "t": "1:50",
+          "teks": "Al-Fath: kemenangan nyata",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A large caravan of travelers in dark brown and indigo robes stopped in a rocky barren valley near Makkah, guards watching from far hills, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A long procession of men in colorful robes walking across a desert road toward distant mountains at sunrise, camels carrying supplies, seen from far"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A small valley outpost with tents, an acacia tree and a tense standoff between two groups at a distance, golden afternoon light"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Two men in dark robes seated across from each other in a tent, a scroll between them, seen from behind, warm lamplight"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light above a scroll on the sand while men in dark robes watch silently from behind, soft evening light"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A tall man in a dark green robe standing with head bowed among a crowd, seen from behind, dusty valley, thoughtful mood"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "prompt": "Flocks of animals and men in indigo and brown robes gathered on a hillside at dawn with a soft radiant golden glow among them"
+        },
+        {
+          "kalimat": 18,
+          "prompt": "A glowing sunrise over the desert valley with golden light streaming across the land, hopeful painterly sky"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "A rider on horseback carrying a rolled letter on a long desert road toward a distant city at dawn, seen from behind"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dihalangi Masuk Makkah, Beliau Justru Memilih Damai | Kisah Nabi ﷺ Eps 29 #Shorts",
+        "deskripsi": "Tahun 6 Hijriah, Rasulullah dan sekitar 1.400 sahabat dihalangi masuk Makkah di Hudaibiyah, lalu menerima perjanjian damai yang disebut Al-Qur'an sebagai kemenangan yang nyata. Pelajarannya: sabar dan percaya pada rencana Allah. Kisah Nabi Muhammad ﷺ.\n\nEpisode sebelumnya: Perang Khandaq. Episode berikutnya: Surat-surat dakwah kepada para raja.\n\nSumber: NU Online: Lima Butir Perjanjian Hudaibiyah; Tirto: Sejarah, isi, dan latar belakang Perjanjian Hudaibiyah; Detik Hikmah: Kisah Perjanjian Hudaibiyah; Pusat Studi Islam: Traktat Hudaibiyah; Islami.co: Lima isi Perjanjian Hudaibiyah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "perjanjian hudaibiyah",
+          "suhail bin amr",
+          "fathan mubina"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dihalangi masuk Makkah, beliau justru memilih damai. Kisah Nabi ﷺ episode 29.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "NU Online: Lima Butir Perjanjian Hudaibiyah",
+          "url": "https://nu.or.id/sirah-nabawiyah/lima-butir-perjanjian-hudaibiyah-Xxc3X"
+        },
+        {
+          "nama": "Tirto: Sejarah, isi, dan latar belakang Perjanjian Hudaibiyah",
+          "url": "https://tirto.id/sejarah-isi-perjanjian-hudaibiyah-serta-latar-belakang-hikmahnya-gnKV"
+        },
+        {
+          "nama": "Detik Hikmah: Kisah Perjanjian Hudaibiyah",
+          "url": "https://www.detik.com/hikmah/kisah/d-7788164/kisah-perjanjian-hudaibiyah-bukti-syiar-islam-penuh-kedamaian"
+        },
+        {
+          "nama": "Pusat Studi Islam: Traktat Hudaibiyah",
+          "url": "https://pusatstudiislam.com/traktat-hudaibiyah/"
+        },
+        {
+          "nama": "Islami.co: Lima isi Perjanjian Hudaibiyah",
+          "url": "https://islami.co/ini-lima-isi-perjanjian-hudaibiyah/"
+        }
+      ]
+    },
+    {
+      "episode": 30,
+      "judul_episode": "Surat-surat dakwah kepada para raja",
+      "judul": "Eps 30: Surat-surat dakwah kepada para raja",
+      "hook": {
+        "judul": "Raja Persia Merobek Surat Rasulullah, Lalu Apa Jadinya?",
+        "tiga_detik": "Sebuah surat dirobek oleh seorang raja besar.",
+        "layar": "SURAT YANG DIROBEK SANG RAJA",
+        "visual": "Gulungan surat di tangan seorang raja berjubah ungu dan merah tua di aula istana megah, para pengawal menunduk"
+      },
+      "judul_alternatif": [
+        "Surat Rasulullah untuk Kaisar Romawi, Apa Isinya?",
+        "Abu Sufyan Dipanggil Raja Romawi, Ini yang Ditanyakan",
+        "Cincin Perak untuk Menyegel Surat Dakwah",
+        "Dihyah al-Kalbi: Pembawa Surat ke Negeri Jauh"
+      ],
+      "hook_alternatif": [
+        "Kaisar Romawi sampai memanggil Abu Sufyan untuk bertanya.",
+        "Satu cincin perak dipakai untuk menyegel surat-surat dakwah.",
+        "Mereka menempuh jarak jauh membawa surat dari Madinah.",
+        "Raja Persia merobek surat itu, dan Rasulullah bersabda."
+      ],
+      "hook_layar": "SURAT YANG DIROBEK SANG RAJA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: surat dirobek raja",
+          "visual": "Raja menggenggam gulungan surat",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "DIROBEK"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Cincin perak, utusan berangkat",
+          "visual": "Cincin perak di atas gulungan, utusan berkuda",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "CINCIN PERAK"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Heraklius dan Abu Sufyan",
+          "visual": "Aula istana Romawi, pedagang berdiri",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HERAKLIUS"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Kisra merobek surat",
+          "visual": "Istana Persia, gulungan robek",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "KISRA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:20",
+          "narasi": "Ajakan lembut, hikmah, teaser Fathu Makkah",
+          "visual": "Peta jalur, fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SANTUN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "DIROBEK",
+        "CINCIN PERAK",
+        "HERAKLIUS",
+        "KISRA",
+        "SANTUN"
+      ],
+      "alasan_menarik": "Surat yang dirobek seorang raja memancing penasaran, lalu pelajaran dakwah yang santun menutup kisah.",
+      "catatan_verifikasi": "Peristiwa Heraklius-Abu Sufyan dan surat ke Kisra (dibawa Abdullah bin Hudzafah as-Sahmi) bersumber dari Shahih Bukhari. Surat kepada Muqauqis dan Najasyi tidak dipakai karena sanad/rinciannya belum terverifikasi dua sumber. Waktu pengiriman surat (sekitar 6-7 H, setelah Hudaibiyah) menurut pendapat yang masyhur. Tidak ada dialog yang dikarang.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurut kamu, kenapa cara menyampaikan kebaikan dengan santun lebih menyentuh hati?",
+      "durasi_detik": 95,
+      "naskah_vo": [
+        "Sebuah surat dirobek oleh seorang raja besar.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode tiga puluh.",
+        "Di episode sebelumnya, Perjanjian Hudaibiyah membuka masa damai.",
+        "Rasulullah memakai masa itu untuk mengirim surat kepada para penguasa.",
+        "Beliau membuat cincin dari perak untuk menyegel surat-surat itu.",
+        "Para sahabat pun berangkat membawa amanah ke negeri yang jauh.",
+        "Dihyah al-Kalbi radhiyallahu 'anhu membawa surat untuk Heraklius, kaisar Romawi.",
+        "Saat itu Abu Sufyan, yang belum masuk Islam, sedang berdagang di Syam.",
+        "Heraklius memanggilnya dan bertanya tentang Rasulullah.",
+        "Ia bertanya, apakah beliau pernah berdusta sebelum mengaku sebagai nabi?",
+        "Abu Sufyan menjawab, tidak pernah.",
+        "Ia juga bertanya, apakah beliau pernah berkhianat? Jawabannya juga tidak.",
+        "Heraklius berkata, jika ucapanmu benar, beliau kelak akan menguasai tempat berpijakku ini.",
+        "Tapi tidak semua raja menyambut surat itu dengan baik.",
+        "Abdullah bin Hudzafah as-Sahmi radhiyallahu 'anhu membawa surat untuk Kisra, raja Persia.",
+        "Kisra marah dan merobek surat itu.",
+        "Mendengar kabar itu, Rasulullah bersabda, semoga Allah mencabik-cabik kerajaannya.",
+        "Isi surat-surat itu adalah ajakan lembut untuk menyembah Allah yang Esa.",
+        "Tanpa paksaan, tanpa ancaman.",
+        "Para raja menanggapinya dengan cara yang berbeda-beda.",
+        "Namun kabar tentang Islam kini telah sampai ke negeri-negeri yang jauh.",
+        "Hikmahnya: sampaikan kebaikan dengan santun, dan serahkan hasilnya kepada Allah.",
+        "Tapi tak lama kemudian, sebuah pelanggaran perjanjian di Makkah mengubah segalanya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Fathu Makkah, pembebasan kota Makkah."
+      ],
+      "subtitle": [
+        "Sebuah surat dirobek oleh seorang raja besar.",
+        "Ini kisah Nabi Muhammad ﷺ, episode tiga puluh.",
+        "Di episode sebelumnya, Perjanjian Hudaibiyah membuka masa damai.",
+        "Rasulullah memakai masa itu untuk mengirim surat kepada para penguasa.",
+        "Beliau membuat cincin dari perak untuk menyegel surat-surat itu.",
+        "Para sahabat pun berangkat membawa amanah ke negeri yang jauh.",
+        "Dihyah al-Kalbi radhiyallahu 'anhu membawa surat untuk Heraklius, kaisar Romawi.",
+        "Saat itu Abu Sufyan, yang belum masuk Islam, sedang berdagang di Syam.",
+        "Heraklius memanggilnya dan bertanya tentang Rasulullah.",
+        "Ia bertanya, apakah beliau pernah berdusta sebelum mengaku sebagai nabi?",
+        "Abu Sufyan menjawab, tidak pernah.",
+        "Ia juga bertanya, apakah beliau pernah berkhianat? Jawabannya juga tidak.",
+        "Heraklius berkata, jika ucapanmu benar, beliau kelak akan menguasai tempat berpijakku ini.",
+        "Tapi tidak semua raja menyambut surat itu dengan baik.",
+        "Abdullah bin Hudzafah as-Sahmi radhiyallahu 'anhu membawa surat untuk Kisra, raja Persia.",
+        "Kisra marah dan merobek surat itu.",
+        "Mendengar kabar itu, Rasulullah bersabda, semoga Allah mencabik-cabik kerajaannya.",
+        "Isi surat-surat itu adalah ajakan lembut untuk menyembah Allah yang Esa.",
+        "Tanpa paksaan, tanpa ancaman.",
+        "Para raja menanggapinya dengan cara yang berbeda-beda.",
+        "Namun kabar tentang Islam kini telah sampai ke negeri-negeri yang jauh.",
+        "Hikmahnya: sampaikan kebaikan dengan santun, dan serahkan hasilnya kepada Allah.",
+        "Tapi tak lama kemudian, sebuah pelanggaran perjanjian di Makkah mengubah segalanya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Fathu Makkah, pembebasan kota Makkah."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SURAT DIROBEK SANG RAJA",
+          "visual": "raja"
+        },
+        {
+          "t": "0:20",
+          "teks": "Cincin perak penyegel surat",
+          "visual": "cincin"
+        },
+        {
+          "t": "0:45",
+          "teks": "Heraklius bertanya pada Abu Sufyan",
+          "visual": "istana"
+        },
+        {
+          "t": "1:15",
+          "teks": "Kisra merobek surat",
+          "visual": "persia"
+        },
+        {
+          "t": "1:50",
+          "teks": "Ajakan lembut tanpa paksaan",
+          "visual": "peta"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A king in a purple and deep red robe holding a rolled scroll in a grand ancient palace hall, guards bowing, storybook painting, dramatic light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A silver ring pressing a seal into a rolled letter on a wooden table, warm lamplight, close-up painterly"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A rider on horseback crossing a vast desert road with a rolled letter, mountains in the distance, seen from behind, golden dawn"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A grand Byzantine style palace hall with a seated emperor in a dark crimson robe receiving a messenger, seen from behind, warm light"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A merchant in a brown robe standing before a seated emperor in a great hall, tense mood, seen from behind"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "An emperor in a dark robe gazing out over a balcony toward the distant desert at sunset, thoughtful mood, seen from behind"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "A Persian palace hall with a king in a purple robe tearing a scroll, courtiers frozen in shock, dramatic torchlight"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "prompt": "A soft radiant golden glow of light in a simple courtyard of palm trunks, men in dark brown robes listening, seen from behind, calm evening"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A winding desert road leading across hills to distant cities at dawn, tiny riders in colorful robes, hopeful golden sky"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Raja Persia Merobek Surat Rasulullah, Lalu Apa Jadinya? | Kisah Nabi ﷺ Eps 30 #Shorts",
+        "deskripsi": "Setelah Perjanjian Hudaibiyah, Rasulullah mengirim surat berisi ajakan yang lembut kepada para penguasa, di antaranya Heraklius (Romawi) dan Kisra (Persia). Para raja menanggapinya dengan cara berbeda. Kisah Nabi Muhammad ﷺ dan para utusannya.\n\nEpisode sebelumnya: Perjanjian Hudaibiyah. Episode berikutnya: Fathu Makkah.\n\nSumber: Rumaysho: Surat Nabi kepada para raja; Almanhaj: Surat dakwah Rasulullah kepada penguasa dan raja kafir; Wikipedia Indonesia: Surat-surat Muhammad untuk kepala negara; Sindonews Kalam: 5 penguasa yang bersurat dengan Nabi.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "surat nabi kepada raja",
+          "heraklius",
+          "kisra",
+          "dihyah al kalbi"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Raja Persia merobek surat Rasulullah. Kisah Nabi ﷺ episode 30.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rumaysho: Surat Nabi kepada para raja",
+          "url": "https://rumaysho.com/39392-faedah-sirah-nabi-surat-nabi-kepada-para-raja-strategi-dakwah-yang-universal.html"
+        },
+        {
+          "nama": "Almanhaj: Surat dakwah Rasulullah kepada penguasa dan raja kafir",
+          "url": "https://almanhaj.or.id/4248-surat-dakwah-rasulullah-kepada-penguasa-dan-raja-kafir.html"
+        },
+        {
+          "nama": "Wikipedia Indonesia: Surat-surat Muhammad untuk kepala negara",
+          "url": "https://id.wikipedia.org/wiki/Surat-surat_Muhammad_untuk_kepala_negara"
+        },
+        {
+          "nama": "Sindonews Kalam: 5 penguasa yang bersurat dengan Nabi",
+          "url": "https://kalam.sindonews.com/read/869805/70/5-penguasa-yang-pernah-bersurat-dengan-nabi-muhammad-saw-1661760531?showpage=all"
+        }
+      ]
+    },
+    {
+      "episode": 31,
+      "judul_episode": "Fathu Makkah: pembebasan kota Makkah",
+      "judul": "Eps 31: Fathu Makkah: pembebasan kota Makkah",
+      "hook": {
+        "judul": "Menaklukkan Makkah dengan Kepala Tertunduk, Lalu Memaafkan",
+        "tiga_detik": "Sang pemimpin masuk Makkah dengan kepala tertunduk.",
+        "layar": "MASUK MAKKAH DENGAN KEPALA TERTUNDUK",
+        "visual": "Pasukan besar berjubah gelap dan hijau memasuki kota di lembah saat fajar, cahaya keemasan lembut di depan barisan"
+      },
+      "judul_alternatif": [
+        "Pergilah, Kalian Semua Bebas: Kata Beliau di Hari Penaklukan",
+        "Tiga Ratus Enam Puluh Berhala Tumbang di Sekitar Ka'bah",
+        "Rumah Abu Sufyan Jadi Tempat Aman",
+        "Mereka Takut Dibalas, tapi Beliau Memaafkan"
+      ],
+      "hook_alternatif": [
+        "Orang Makkah menanti balasan, tapi yang datang justru maaf.",
+        "Sepuluh ribu pasukan datang, tak ada dendam yang dibalas.",
+        "Beliau berdiri di depan orang yang dulu mengusirnya.",
+        "Tiga ratus enam puluh berhala di sekeliling Ka'bah tumbang."
+      ],
+      "hook_layar": "MASUK MAKKAH DENGAN KEPALA TERTUNDUK",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: masuk Makkah dengan kepala tertunduk",
+          "visual": "Pasukan memasuki kota saat fajar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KEPALA TERTUNDUK"
+          ],
+          "sfx": "-",
+          "musik": "musik tegang",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Pelanggaran perjanjian, pasukan berangkat",
+          "visual": "Pasukan menyeberang gurun",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "10.000 PASUKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Abu Sufyan dan jaminan aman",
+          "visual": "Rumah di kota, pintu tertutup",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AMAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Ka'bah dan berhala tumbang",
+          "visual": "Ka'bah 3D berputar",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "KEBENARAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:20",
+          "narasi": "Maaf untuk Quraisy, hikmah, teaser Haji Wada'",
+          "visual": "Kerumunan, fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "KALIAN BEBAS"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KEPALA TERTUNDUK",
+        "10.000 PASUKAN",
+        "AMAN",
+        "KEBENARAN",
+        "KALIAN BEBAS"
+      ],
+      "alasan_menarik": "Kontras antara pasukan besar dan sikap tunduk beliau, lalu maaf untuk musuh lama, sangat menyentuh dan membuat penasaran.",
+      "catatan_verifikasi": "Fathu Makkah 8 H (Ramadhan) menurut pendapat yang masyhur. Jumlah pasukan sekitar 10.000 dan 360 berhala menurut riwayat yang masyhur. Kata 'idzhabu fa antumuth-thulaqa' dinukil dalam kitab-kitab sirah (Ibnu Ishaq), kekuatan sanadnya diperbincangkan ulama, jadi disebut 'beliau bersabda' sesuai riwayat sirah. Jaminan aman rumah Abu Sufyan: Shahih Muslim; bacaan Al-Isra' 81 saat berhala jatuh: Shahih Bukhari. Detail posisi kepala beliau berbeda antar riwayat sehingga hanya disebut 'menundukkan kepala'.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Pelajaran apa yang paling menyentuh dari sikap memaafkan di hari penaklukan Makkah?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Sang pemimpin masuk Makkah dengan kepala tertunduk.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode tiga puluh satu.",
+        "Di episode sebelumnya, Rasulullah mengirim surat kepada para raja.",
+        "Lalu Quraisy melanggar Perjanjian Hudaibiyah dengan membantu pihak yang menyerang sekutu kaum Muslimin.",
+        "Pada tahun delapan Hijriah, Rasulullah berangkat ke Makkah bersama sekitar sepuluh ribu pasukan.",
+        "Abu Sufyan akhirnya bertemu beliau dan masuk Islam.",
+        "Rasulullah bersabda, siapa yang masuk ke rumah Abu Sufyan, ia aman.",
+        "Siapa menutup pintunya, ia aman; siapa masuk Masjidil Haram, ia juga aman.",
+        "Beliau memasuki Makkah dengan menundukkan kepala penuh rasa syukur.",
+        "Tapi penduduk Makkah menunggu satu hal yang mereka takutkan: pembalasan.",
+        "Di sekeliling Ka'bah ada tiga ratus enam puluh berhala.",
+        "Rasulullah menunjuk berhala itu sambil membaca, telah datang kebenaran dan lenyaplah kebatilan.",
+        "Berhala-berhala itu pun tumbang satu per satu.",
+        "Kaum Quraisy berkumpul, cemas memikirkan perbuatan mereka di masa lalu.",
+        "Dulu, mereka pernah mengusir beliau dari kota kelahirannya.",
+        "Rasulullah bertanya, menurut kalian, apa yang akan kulakukan terhadap kalian?",
+        "Mereka menjawab, engkau saudara yang mulia, putra dari saudara yang mulia.",
+        "Beliau bersabda, pergilah, kalian semua bebas.",
+        "Orang-orang yang dahulu memusuhi beliau pun dimaafkan.",
+        "Hikmahnya: kemenangan sejati adalah memaafkan, bukan membalas dendam.",
+        "Tapi perjalanan Rasulullah belum selesai, masih ada satu haji terakhir yang menyentuh hati.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Haji Wada', haji perpisahan."
+      ],
+      "subtitle": [
+        "Sang pemimpin masuk Makkah dengan kepala tertunduk.",
+        "Ini kisah Nabi Muhammad ﷺ, episode tiga puluh satu.",
+        "Di episode sebelumnya, Rasulullah mengirim surat kepada para raja.",
+        "Lalu Quraisy melanggar Perjanjian Hudaibiyah dengan membantu pihak yang menyerang sekutu kaum Muslimin.",
+        "Pada tahun 8 Hijriah, Rasulullah berangkat ke Makkah bersama sekitar 10.000 pasukan.",
+        "Abu Sufyan akhirnya bertemu beliau dan masuk Islam.",
+        "Rasulullah bersabda, siapa yang masuk ke rumah Abu Sufyan, ia aman.",
+        "Siapa menutup pintunya, ia aman; siapa masuk Masjidil Haram, ia juga aman.",
+        "Beliau memasuki Makkah dengan menundukkan kepala penuh rasa syukur.",
+        "Tapi penduduk Makkah menunggu satu hal yang mereka takutkan: pembalasan.",
+        "Di sekeliling Ka'bah ada 360 berhala.",
+        "Rasulullah menunjuk berhala itu sambil membaca, telah datang kebenaran dan lenyaplah kebatilan.",
+        "Berhala-berhala itu pun tumbang satu per satu.",
+        "Kaum Quraisy berkumpul, cemas memikirkan perbuatan mereka di masa lalu.",
+        "Dulu, mereka pernah mengusir beliau dari kota kelahirannya.",
+        "Rasulullah bertanya, menurut kalian, apa yang akan kulakukan terhadap kalian?",
+        "Mereka menjawab, engkau saudara yang mulia, putra dari saudara yang mulia.",
+        "Beliau bersabda, pergilah, kalian semua bebas.",
+        "Orang-orang yang dahulu memusuhi beliau pun dimaafkan.",
+        "Hikmahnya: kemenangan sejati adalah memaafkan, bukan membalas dendam.",
+        "Tapi perjalanan Rasulullah belum selesai, masih ada satu haji terakhir yang menyentuh hati.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Haji Wada', haji perpisahan."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MASUK MAKKAH BERKEPALA TUNDUK",
+          "visual": "kota"
+        },
+        {
+          "t": "0:20",
+          "teks": "10.000 pasukan berangkat",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:45",
+          "teks": "Rumah Abu Sufyan: aman",
+          "visual": "rumah"
+        },
+        {
+          "t": "1:10",
+          "teks": "Berhala tumbang di Ka'bah",
+          "visual": "kabah"
+        },
+        {
+          "t": "1:40",
+          "teks": "Pergilah, kalian semua bebas",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A great procession of men in dark green and indigo robes entering an ancient city in a rocky valley at dawn, a soft golden glow of light ahead of the column, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A huge army with banners marching across a vast desert plain at sunset, dust and long shadows, seen from far"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A tall stone house with its door closed on a quiet ancient street at dawn, a few men in brown robes walking past, seen from behind"
+        },
+        {
+          "kalimat": 8,
+          "nabi": true,
+          "prompt": "A soft radiant golden glow of light moving slowly through the narrow streets of an ancient city at dawn, crowds watching in dark robes from behind"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kabah",
+          "prompt": "Ancient Makkah at dawn with the Kaaba in a valley surrounded by rocky mountains, crowds gathered"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "Stone idols toppling around a courtyard in the dawn light with a soft golden glow of light moving among them, dust rising"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A crowd of men in dark brown and indigo robes gathered in an open square, heads lowered anxiously, seen from behind, soft morning light"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "prompt": "A soft golden glow of light before a gathered crowd in a quiet courtyard, men in dark robes listening in silence, warm sunrise"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A long road across a desert plain toward distant mountains at dawn, a caravan of travelers in dark robes, hopeful golden sky"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Menaklukkan Makkah dengan Kepala Tertunduk, Lalu Memaafkan | Kisah Nabi ﷺ Eps 31 #Shorts",
+        "deskripsi": "Tahun 8 Hijriah, Rasulullah memasuki Makkah bersama sekitar 10.000 pasukan dengan kepala tertunduk. Berhala-berhala di sekitar Ka'bah disingkirkan, dan kaum Quraisy yang dahulu memusuhi beliau dimaafkan. Kisah Nabi Muhammad ﷺ tentang kemenangan yang penuh kasih.\n\nEpisode sebelumnya: Surat-surat dakwah kepada para raja. Episode berikutnya: Haji Wada'.\n\nSumber: Rumaysho: Fathu Makkah, kemenangan tanpa pertumpahan darah; Muslim.or.id: Fathu Makkah, pelajaran dari penaklukan Makkah; Republika Khazanah: Sikap pemaaf yang dicontohkan Nabi; NU Online Jateng: Peristiwa Fathu Makkah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "fathu makkah",
+          "penaklukan makkah",
+          "abu sufyan",
+          "ka'bah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Beliau masuk Makkah dengan kepala tertunduk, lalu memaafkan. Kisah Nabi ﷺ episode 31.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rumaysho: Fathu Makkah, kemenangan tanpa pertumpahan darah",
+          "url": "https://rumaysho.com/40360-fathu-makkah-kemenangan-tanpa-pertumpahan-darah-dan-pelajaran-abadi-dari-sirah-nabawiyah.html"
+        },
+        {
+          "nama": "Muslim.or.id: Fathu Makkah, pelajaran dari penaklukan Makkah",
+          "url": "https://muslim.or.id/1318-fathu-makkah-pelajaran-dari-penaklukan-kota-mekkah.html"
+        },
+        {
+          "nama": "Republika Khazanah: Sikap pemaaf yang dicontohkan Nabi",
+          "url": "https://khazanah.republika.co.id/berita/t0me9b458/sikap-pemaaf-yang-dicontohkan-nabi"
+        },
+        {
+          "nama": "NU Online Jateng: Peristiwa Fathu Makkah",
+          "url": "https://jateng.nu.or.id/fragmen/1-januari-630-masehi-sejarah-hari-peristiwa-fathu-makkah-CxEPB"
+        }
+      ]
+    }
+  ]
+}
