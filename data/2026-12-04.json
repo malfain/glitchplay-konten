@@ -138,7 +138,11 @@
           "teks": "KOMEN: DLC ATAU ONLINE?",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-01-gta-6-dikabarkan-dapat-konten-tambahan-l.mp4",
+      "poster": "video/2026-12-04/01-gta-6-dikabarkan-dapat-konten-tambahan-l.jpg",
+      "video_durasi": 30.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -272,7 +276,11 @@
           "teks": "RILIS: BELUM ADA TANGGAL",
           "visual": "status"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-02-kuro-games-umumkan-burn-nor-blaze-game-a.mp4",
+      "poster": "video/2026-12-04/02-kuro-games-umumkan-burn-nor-blaze-game-a.jpg",
+      "video_durasi": 31.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -411,7 +419,11 @@
           "teks": "PC RESMI: BELUM ADA",
           "visual": "status"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-03-take-two-hapus-ribuan-port-gta-6-pc-tida.mp4",
+      "poster": "video/2026-12-04/03-take-two-hapus-ribuan-port-gta-6-pc-tida.jpg",
+      "video_durasi": 33.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -547,7 +559,11 @@
           "teks": "NONTON ARENA GRATIS",
           "visual": "tiket"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-04-turnamen-honor-of-kings-us-1-juta-digela.mp4",
+      "poster": "video/2026-12-04/04-turnamen-honor-of-kings-us-1-juta-digela.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -681,7 +697,11 @@
           "teks": "RILIS: BELUM ADA TANGGAL",
           "visual": "status"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-05-ishowspeed-luncurkan-merek-sepatu-balun.mp4",
+      "poster": "video/2026-12-04/05-ishowspeed-luncurkan-merek-sepatu-balun.jpg",
+      "video_durasi": 29.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -734,7 +754,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu.jpg",
+      "poster": "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu.jpg",
+      "foto_slides": [
+        "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu.jpg",
+        "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -791,7 +817,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2.jpg",
+      "poster": "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2.jpg",
+      "foto_slides": [
+        "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2.jpg",
+        "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -844,7 +876,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play.jpg",
+      "poster": "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play.jpg",
+      "foto_slides": [
+        "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play.jpg",
+        "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -901,7 +939,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs.jpg",
+      "poster": "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs.jpg",
+      "foto_slides": [
+        "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs.jpg",
+        "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -954,7 +998,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li.jpg",
+      "poster": "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li.jpg",
+      "foto_slides": [
+        "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li.jpg",
+        "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li-produk.jpg"
+      ]
     }
   ]
 }
