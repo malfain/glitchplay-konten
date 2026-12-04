@@ -25,9 +25,9 @@
       "t": "2026-12-05T06:07:36+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi 2 sumber per berita",
+      "t": "2026-12-05T06:07:39+07:00"
     },
     "narator": {
       "status": "idle",
@@ -136,6 +136,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-05T06:07:39+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi 2 sumber per berita"
+    },
     {
       "t": "2026-12-05T06:07:36+07:00",
       "agen": "radar",
@@ -430,13 +435,8 @@
       "t": "2026-12-04T07:05:16+07:00",
       "agen": "studio",
       "pesan": "Render video 4/10: Turnamen Honor of Kings US$1 juta "
-    },
-    {
-      "t": "2026-12-04T07:01:54+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Take-Two hapus ribuan port GTA 6 P"
     }
   ],
-  "updated_at": "2026-12-05T06:07:37+07:00",
+  "updated_at": "2026-12-05T06:07:39+07:00",
   "kesimpulan_t": "2026-12-05T05:09:49+07:00"
 }
