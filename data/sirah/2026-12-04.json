@@ -806,7 +806,11 @@
         "alasan": "Frame ~78 dtk: sosok berjubah pucat berkepala terlihat di tengah (aturan ketat cahaya)",
         "ulang": 1,
         "t": "2026-12-04T07:50:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-03-eps-31-fathu-makkah-pembebasan-kota-makk.mp4",
+      "poster": "video/sirah/2026-12-04/03-eps-31-fathu-makkah-pembebasan-kota-makk.jpg",
+      "video_durasi": 95.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
