@@ -1,0 +1,61 @@
+{
+  "tanggal": "2026-12-04",
+  "t": "2026-12-04T07:45:00+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 224,
+      "naik_1hari": 0,
+      "views_1hari": 685,
+      "top": [
+        {
+          "judul": "10.000 Pasukan Tertahan oleh Sebuah Parit di Madinah | Kisah Nabi ﷺ Eps 28 #Shorts",
+          "views": 1100,
+          "naik": 431
+        },
+        {
+          "judul": "313 Orang Melawan 1.000 Pasukan: Apa yang Terjadi di Badar? | Kisah Nabi ﷺ Eps 26 #Shorts",
+          "views": 534,
+          "naik": 146
+        },
+        {
+          "judul": "Bayi Yatim yang Diberi Nama Muhammad, Sang Terpuji | Kisah Nabi ﷺ Eps 2 #Shorts",
+          "views": 1500,
+          "naik": 100
+        }
+      ]
+    },
+    "kids": {
+      "subscriber": 176,
+      "naik_1hari": 0,
+      "views_1hari": 0,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {}
+    }
+  },
+  "temuan": [
+    "Glitchplay (kisah Nabi): subscriber 224 (tidak berubah dari kemarin) dan total views naik 685 dalam sehari (29.733 ke 30.418); Eps 28 (Khandaq) menyumbang kenaikan terbesar, 431.",
+    "Episode perang menarik penonton: Eps 28 naik 431 dan Eps 26 (Badar) naik 146 dalam sehari, sementara Eps 27 (Uhud) sudah 1.100 views; judul berbentuk pertanyaan atau angka pasukan tampak bekerja.",
+    "GlitchPlayClips: subscriber 176 dan views total tidak berubah dari kemarin; belum ada data views per video fakta anak yang cukup untuk menilai topik terbaik.",
+    "Glitchplay Kids: video pertama baru tayang, subscriber dan views belum ada data sehingga perbandingan format whatif/animal/versus belum bisa dilakukan."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan atau angka besar seperti Eps 26 dan 28 untuk Eps 29-31, dan jaga hook tiga detik pertama tetap kuat."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Views fakta anak masih sangat rendah; pastikan setiap gambar cocok dengan topik (dua video hari ini dirender ulang karena gambar tidak sesuai) dan tunggu data lebih banyak sebelum menilai tema."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Belum ada data views; kumpulkan beberapa hari data dahulu, lalu bandingkan format whatif, animal, dan versus."
+    }
+  ]
+}

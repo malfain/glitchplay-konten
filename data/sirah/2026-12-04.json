@@ -265,7 +265,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-01-eps-29-perjanjian-hudaibiyah.mp4",
       "poster": "video/sirah/2026-12-04/01-eps-29-perjanjian-hudaibiyah.jpg",
       "video_durasi": 85.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "2e5eafb2-afda-4b46-8139-03a4fb5e8f78",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T09:00:00+07:00"
+      }
     },
     {
       "episode": 30,
@@ -529,7 +535,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-02-eps-30-surat-surat-dakwah-kepada-para-ra.mp4",
       "poster": "video/sirah/2026-12-04/02-eps-30-surat-surat-dakwah-kepada-para-ra.jpg",
       "video_durasi": 101.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "2b56a086-9631-4d46-acb8-ac2d22219c13",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T12:30:00+07:00"
+      }
     },
     {
       "episode": 31,
@@ -734,12 +746,12 @@
         },
         {
           "kalimat": 13,
-          "prompt": "A crowd of men in dark brown and indigo robes gathered in an open square, heads lowered anxiously, seen from behind, soft morning light"
+          "prompt": "A crowd of men in dark brown, indigo and maroon robes gathered in an open square, heads lowered anxiously, seen from behind, soft morning light"
         },
         {
           "kalimat": 16,
           "nabi": true,
-          "prompt": "A soft golden glow of light before a gathered crowd in a quiet courtyard, men in dark robes listening in silence, warm sunrise"
+          "prompt": "A warm golden glowing orb of light floating above a quiet courtyard at sunrise, a gathered crowd of men in dark brown, indigo, green and maroon robes seen from behind facing the orb, storybook painting"
         },
         {
           "kalimat": 20,
@@ -789,10 +801,12 @@
           "url": "https://jateng.nu.or.id/fragmen/1-januari-630-masehi-sejarah-hari-peristiwa-fathu-makkah-CxEPB"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/sirah-03-eps-31-fathu-makkah-pembebasan-kota-makk.mp4",
-      "poster": "video/sirah/2026-12-04/03-eps-31-fathu-makkah-pembebasan-kota-makk.jpg",
-      "video_durasi": 104.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Frame ~78 dtk: sosok berjubah pucat berkepala terlihat di tengah (aturan ketat cahaya)",
+        "ulang": 1,
+        "t": "2026-12-04T07:50:00+07:00"
+      }
     }
   ]
 }

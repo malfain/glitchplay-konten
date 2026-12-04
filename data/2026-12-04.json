@@ -49,7 +49,7 @@
           "prompt": "Two friends pointing excitedly at a big TV in a cozy room"
         }
       ],
-      "caption": "GTA 6 bisa dapat konten lebih cepat, tapi ini baru laporan! 👀 Jason Schreier dari Bloomberg bilang di podcast bahwa Rockstar menyebut teknologi, pipeline, dan timnya memungkinkan GTA 6 diperluas \"ke samping\" dengan konten lebih banyak dan lebih cepat. Rockstar disebut mencontohkan GTA 3 yang jadi pijakan Vice City, rilis kurang dari setahun kemudian. Belum ada DLC cerita, area baru, maupun tanggal GTA Online yang diumumkan. Kamu lebih pengin DLC cerita atau GTA Online dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "GTA 6 bisa dapat konten lebih cepat, tapi ini masih rumor/belum resmi! 👀 Jason Schreier dari Bloomberg bilang di podcast bahwa Rockstar menyebut teknologi, pipeline, dan timnya memungkinkan GTA 6 diperluas \"ke samping\" dengan konten lebih banyak dan lebih cepat. Rockstar disebut mencontohkan GTA 3 yang jadi pijakan Vice City, rilis kurang dari setahun kemudian. Status: masih rumor/belum resmi dari Rockstar. Belum ada DLC cerita, area baru, maupun tanggal GTA Online yang diumumkan. Kamu lebih pengin DLC cerita atau GTA Online dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#gta6",
         "#grandtheftautovi",
@@ -142,7 +142,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-01-gta-6-dikabarkan-dapat-konten-tambahan-l.mp4",
       "poster": "video/2026-12-04/01-gta-6-dikabarkan-dapat-konten-tambahan-l.jpg",
       "video_durasi": 30.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "fb6473d0-9821-4634-9218-c335b50e87b0",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T12:00:00+07:00",
+        "diperbaiki": "caption: tulisan rumor/belum resmi"
+      }
     },
     {
       "segmen": "game",
@@ -280,7 +287,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-02-kuro-games-umumkan-burn-nor-blaze-game-a.mp4",
       "poster": "video/2026-12-04/02-kuro-games-umumkan-burn-nor-blaze-game-a.jpg",
       "video_durasi": 31.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d2e3df85-0d71-42e7-b7c4-09926799bba1",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -423,7 +436,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-03-take-two-hapus-ribuan-port-gta-6-pc-tida.mp4",
       "poster": "video/2026-12-04/03-take-two-hapus-ribuan-port-gta-6-pc-tida.jpg",
       "video_durasi": 33.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ae55187e-283c-46f4-83eb-22819846e880",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T22:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -563,7 +582,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-04-turnamen-honor-of-kings-us-1-juta-digela.mp4",
       "poster": "video/2026-12-04/04-turnamen-honor-of-kings-us-1-juta-digela.jpg",
       "video_durasi": 29.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "0a55c9af-4df1-4bac-8036-de80d83b5c19",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T09:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -701,7 +726,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/glitch-05-ishowspeed-luncurkan-merek-sepatu-balun.mp4",
       "poster": "video/2026-12-04/05-ishowspeed-luncurkan-merek-sepatu-balun.jpg",
       "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "27aa013a-07af-4bfa-90e8-3263f7f8a3ab",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -760,7 +791,13 @@
       "foto_slides": [
         "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu.jpg",
         "video/2026-12-04/06-dan-houser-teken-kesepakatan-terbit-kedu-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "4633d904-eb3e-47e0-b86d-13cc00812267",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T11:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -823,7 +860,13 @@
       "foto_slides": [
         "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2.jpg",
         "video/2026-12-04/07-metro-2039-resmi-gold-rilis-4-februari-2-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "bd485b7c-b740-4679-8a30-fb6036e272da",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T10:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -882,7 +925,13 @@
       "foto_slides": [
         "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play.jpg",
         "video/2026-12-04/08-valorant-flashback-2026-hadir-ada-2-play-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ca3b96ed-0213-40f2-9950-a646813b9a63",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T14:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -906,7 +955,7 @@
           "prompt": "A single lonely gaming chair under a spotlight, no text"
         }
       },
-      "caption": "Kabar mengejutkan dari dunia CS2: OG dikabarkan bubarkan seluruh roster! 😮 HLTV melaporkan pada 1 Desember 2026 bahwa OG memberi tahu para pemain bahwa kontrak mereka diakhiri. Pemain yang disebut terdampak adalah bodyy, spooke, Ex3rcice, Chuckyy, nut nut, plus pelatih Lambert. Divisi CS2 OG kabarnya jeda, dan belum jelas apakah mereka akan kembali dengan roster baru. Roster ini baru dibangun ulang sekitar dua bulan lalu dan belum lolos ke PGL Singapore Major. Status: kabar ini belum dikonfirmasi resmi oleh OG. Menurut kamu, apa penyebabnya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Kabar mengejutkan dari dunia CS2: OG dikabarkan bubarkan seluruh roster! 😮 HLTV melaporkan pada 1 Desember 2026 bahwa OG memberi tahu para pemain bahwa kontrak mereka diakhiri. Pemain yang disebut terdampak adalah bodyy, spooke, Ex3rcice, Chuckyy, nut nut, plus pelatih Lambert. Divisi CS2 OG kabarnya jeda, dan belum jelas apakah mereka akan kembali dengan roster baru. Roster ini baru dibangun ulang sekitar dua bulan lalu dan belum lolos ke PGL Singapore Major. Status: masih rumor/belum resmi, belum dikonfirmasi oleh OG. Menurut kamu, apa penyebabnya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#cs2",
         "#og",
@@ -945,7 +994,14 @@
       "foto_slides": [
         "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs.jpg",
         "video/2026-12-04/09-og-dikabarkan-bubarkan-seluruh-roster-cs-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "3b75472c-a114-4bd9-9c34-8cfbb52728d6",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T18:00:00+07:00",
+        "diperbaiki": "caption: tulisan rumor/belum resmi"
+      }
     },
     {
       "segmen": "game",
@@ -1004,7 +1060,13 @@
       "foto_slides": [
         "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li.jpg",
         "video/2026-12-04/10-epic-games-siapkan-gim-misteri-gratis-li-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "9e6d5795-be0a-4470-8771-f424670b8225",
+        "t": "2026-12-04T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-04T20:30:00+07:00"
+      }
     }
   ]
 }

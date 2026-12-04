@@ -67,9 +67,9 @@
       "t": "2026-12-04T06:11:41+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "Pagi 4 Des: selesai",
+      "t": "2026-12-04T07:41:44+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-04T06:05:48+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "Pagi 4 Des: selesai",
+      "t": "2026-12-04T07:41:44+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -107,14 +107,14 @@
       "t": "2026-12-04T06:05:48+07:00"
     },
     "analis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "Pagi 4 Des: selesai",
+      "t": "2026-12-04T07:41:44+07:00"
     },
     "an_strategi": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "Pagi 4 Des: selesai",
+      "t": "2026-12-04T07:41:44+07:00"
     },
     "gk_penulis": {
       "status": "idle",
@@ -132,12 +132,37 @@
       "t": "2026-12-04T06:05:48+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "Pagi 4 Des: selesai",
+      "t": "2026-12-04T07:41:44+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T07:41:44+07:00",
+      "agen": "an_strategi",
+      "pesan": "Pagi 4 Des: selesai"
+    },
+    {
+      "t": "2026-12-04T07:41:44+07:00",
+      "agen": "analis",
+      "pesan": "Pagi 4 Des: selesai"
+    },
+    {
+      "t": "2026-12-04T07:41:44+07:00",
+      "agen": "gk_editor",
+      "pesan": "Pagi 4 Des: selesai"
+    },
+    {
+      "t": "2026-12-04T07:41:44+07:00",
+      "agen": "yt_editor",
+      "pesan": "Pagi 4 Des: selesai"
+    },
+    {
+      "t": "2026-12-04T07:41:44+07:00",
+      "agen": "editor",
+      "pesan": "Pagi 4 Des: selesai"
+    },
     {
       "t": "2026-12-04T07:10:07+07:00",
       "agen": "studio",
@@ -412,33 +437,8 @@
       "t": "2026-12-04T04:05:39+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset Eps 29-31"
-    },
-    {
-      "t": "2026-12-04T04:05:39+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift Eps 29-31"
-    },
-    {
-      "t": "2026-12-03T13:47:34+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-03T13:43:22+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru tulang: lahir 300 tul"
-    },
-    {
-      "t": "2026-12-03T13:39:21+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru ubur-ubur: tanpa otak"
-    },
-    {
-      "t": "2026-12-03T13:39:19+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-03"
     }
   ],
-  "updated_at": "2026-12-04T07:10:07+07:00",
+  "updated_at": "2026-12-04T07:41:44+07:00",
   "kesimpulan_t": "2026-12-04T06:11:41+07:00"
 }

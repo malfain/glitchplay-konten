@@ -239,10 +239,12 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/kids-01-5-fakta-seru-penyu-menyelam-1-200-meter.mp4",
-      "poster": "video/kids/2026-12-04/01-5-fakta-seru-penyu-menyelam-1-200-meter.jpg",
-      "video_durasi": 98.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Gambar tidak cocok topik: tak ada penyu, hanya ikan kartun, ubur-ubur, dan camilan",
+        "ulang": 1,
+        "t": "2026-12-04T07:50:00+07:00"
+      }
     },
     {
       "kategori": "Luar Angkasa",
@@ -480,10 +482,12 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-04/kids-02-5-fakta-seru-komet-bola-salju-kotor-ekor.mp4",
-      "poster": "video/kids/2026-12-04/02-5-fakta-seru-komet-bola-salju-kotor-ekor.jpg",
-      "video_durasi": 93.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Gambar tidak cocok topik: Saturnus, matahari, gedung pencakar langit, bukan komet",
+        "ulang": 1,
+        "t": "2026-12-04T07:50:00+07:00"
+      }
     }
   ]
 }
