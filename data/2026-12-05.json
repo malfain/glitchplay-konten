@@ -136,7 +136,11 @@
           "teks": "TAG TEMENMU",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-01-drake-konser-di-fortnite-pertama-dalam-t.mp4",
+      "poster": "video/2026-12-05/01-drake-konser-di-fortnite-pertama-dalam-t.jpg",
+      "video_durasi": 32.7,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -270,7 +274,11 @@
           "teks": "TAG TEMENMU",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-02-ishowspeed-balik-ke-indonesia-lewat-asia.mp4",
+      "poster": "video/2026-12-05/02-ishowspeed-balik-ke-indonesia-lewat-asia.jpg",
+      "video_durasi": 30.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -406,7 +414,11 @@
           "teks": "KOMEN: HALO IDAMANMU",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-03-activision-beli-studio-baru-buat-garap-h.mp4",
+      "poster": "video/2026-12-05/03-activision-beli-studio-baru-buat-garap-h.jpg",
+      "video_durasi": 30.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -545,7 +557,11 @@
           "teks": "TAG TEMENMU",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-04-palworld-side-by-side-rilis-15-desember.mp4",
+      "poster": "video/2026-12-05/04-palworld-side-by-side-rilis-15-desember.jpg",
+      "video_durasi": 33.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -683,7 +699,11 @@
           "teks": "KOMEN JAGOANMU",
           "visual": "ajakan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-05-dispatch-season-2-resmi-diumumkan-aaron.mp4",
+      "poster": "video/2026-12-05/05-dispatch-season-2-resmi-diumumkan-aaron.jpg",
+      "video_durasi": 27.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -736,7 +756,13 @@
           "alasan": "Mouse wireless buat main versi PC dengan kontrol nyaman, karena controller belum didukung saat rilis."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis.jpg",
+      "poster": "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis.jpg",
+      "foto_slides": [
+        "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis.jpg",
+        "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -793,7 +819,13 @@
           "alasan": "Headset biar efek pukulan dan musik pertarungan lebih terasa."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1.jpg",
+      "poster": "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1.jpg",
+      "foto_slides": [
+        "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1.jpg",
+        "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -850,7 +882,13 @@
           "alasan": "Mouse buat main soulslike di PC dengan kontrol yang nyaman."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc.jpg",
+      "poster": "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc.jpg",
+      "foto_slides": [
+        "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc.jpg",
+        "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -903,7 +941,13 @@
           "alasan": "Mouse buat main sim luar angkasa di PC dengan kontrol yang nyaman."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des.jpg",
+      "poster": "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des.jpg",
+      "foto_slides": [
+        "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des.jpg",
+        "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -956,7 +1000,13 @@
           "alasan": "Headset buat main game kartu horor dengan suasana suara yang mencekam."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi.jpg",
+      "poster": "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi.jpg",
+      "foto_slides": [
+        "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi.jpg",
+        "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi-produk.jpg"
+      ]
     }
   ]
 }
