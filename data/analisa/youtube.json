@@ -1,20 +1,25 @@
 {
-  "diperbarui": "2026-12-04T16:30+07:00",
+  "diperbarui": "2026-12-05T01:10+07:00",
   "channels": {
     "sirah": {
       "handle": "@glitchplay-clips",
       "nama": "Glitchplay",
-      "subscriber": 226,
+      "subscriber": 238,
       "videos": [
+        {
+          "id": "DzAYoBgLSqE",
+          "judul": "Menaklukkan Makkah dengan Kepala Tertunduk, Lalu Memaafkan | Kisah Nabi ﷺ Eps 31 #Shorts",
+          "views": 295
+        },
         {
           "id": "Y69tJKtKThQ",
           "judul": "Raja Persia Merobek Surat Rasulullah, Lalu Apa Jadinya? | Kisah Nabi ﷺ Eps 30 #Shorts",
-          "views": 180
+          "views": 535
         },
         {
           "id": "Nux3e-RzzLs",
           "judul": "Dihalangi Masuk Makkah, Beliau Justru Memilih Damai | Kisah Nabi ﷺ Eps 29 #Shorts",
-          "views": 652
+          "views": 934
         },
         {
           "id": "jkG1dxwPAEY",
@@ -24,12 +29,12 @@
         {
           "id": "7f3of6FzsvI",
           "judul": "Satu Pesan yang Terlupa di Bukit Uhud, Kemenangan Berbalik | Kisah Nabi ﷺ Eps 27 #Shorts",
-          "views": 1100
+          "views": 1000
         },
         {
           "id": "iHUA08m82Kg",
           "judul": "313 Orang Melawan 1.000 Pasukan: Apa yang Terjadi di Badar? | Kisah Nabi ﷺ Eps 26 #Shorts",
-          "views": 596
+          "views": 691
         },
         {
           "id": "num27MYcxOc",
@@ -69,7 +74,7 @@
         {
           "id": "PXspALi1FQU",
           "judul": "Dikepung 3 Tahun, Lalu Rayap Mengubah Segalanya | Kisah Nabi ﷺ Eps 18 #Shorts #kisahnabi #jejakislam",
-          "views": 737
+          "views": 738
         },
         {
           "id": "lB2wtsisrv0",
@@ -161,7 +166,7 @@
     "kids": {
       "handle": "@glitchplayclips",
       "nama": "GlitchPlayClips",
-      "subscriber": 176,
+      "subscriber": null,
       "videos": [
         {
           "id": "XUv63pB9DtY",
