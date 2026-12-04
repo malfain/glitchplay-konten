@@ -55,9 +55,9 @@
       "t": "2026-12-04T06:11:40+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-05T04:29:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-05",
+      "t": "2026-12-05T05:12:18+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -136,6 +136,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-05T05:12:18+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-05"
+    },
     {
       "t": "2026-12-05T05:09:49+07:00",
       "agen": "bos",
@@ -430,13 +435,8 @@
       "t": "2026-12-04T06:11:41+07:00",
       "agen": "qc",
       "pesan": "Cek aturan dan validasi JSON"
-    },
-    {
-      "t": "2026-12-04T06:11:41+07:00",
-      "agen": "affiliate",
-      "pesan": "10 konten diberi produk"
     }
   ],
-  "updated_at": "2026-12-05T05:09:49+07:00",
+  "updated_at": "2026-12-05T05:12:18+07:00",
   "kesimpulan_t": "2026-12-05T05:09:49+07:00"
 }
