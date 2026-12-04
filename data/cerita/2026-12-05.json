@@ -1,0 +1,381 @@
+{
+ "tanggal": "2026-12-05",
+ "items": [
+  {
+   "id": "why-sky-blue",
+   "format": "whatif",
+   "seri": "Glitchy's Big Questions",
+   "judul": "Why Is the Sky Blue?",
+   "baris": [
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Bubbles, look up! Why is the sky blue? Is somebody painting it?"
+    },
+    {
+     "adegan": "pantai",
+     "siapa": "bubbles",
+     "teks": "No painter, Glitchy! The answer is hiding in sunlight."
+    },
+    {
+     "adegan": "sains",
+     "siapa": "narrator",
+     "teks": "Sunlight looks white, but it is really made of all the colors of the rainbow."
+    },
+    {
+     "adegan": "sains",
+     "siapa": "narrator",
+     "teks": "Our air is full of tiny, tiny bits of gas. Sunlight bumps into them on its way down.",
+     "kartu": {
+      "besar": "🌈",
+      "kecil": "Sunlight has every color"
+     }
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Bump, bump, bump! Do all the colors bounce the same?",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "pantai",
+     "siapa": "bubbles",
+     "teks": "Nope! Blue light bounces around the most. It zooms all over the sky.",
+     "kartu": {
+      "besar": "Blue bounces most!",
+      "kecil": "Blue light scatters all over the sky 💙"
+     }
+    },
+    {
+     "adegan": "alam",
+     "siapa": "narrator",
+     "teks": "So when you look up, blue light is coming at your eyes from every direction."
+    },
+    {
+     "adegan": "kota",
+     "siapa": "bubbles",
+     "teks": "At sunset, the light travels through more air. The blue bounces away, and red and orange stay!",
+     "kartu": {
+      "besar": "Sunset = red & orange",
+      "kecil": "Blue bounced away 🌅"
+     }
+    },
+    {
+     "adegan": "luarangkasa",
+     "siapa": "narrator",
+     "teks": "Up in space there is almost no air to bounce the light. So the sky there looks black.",
+     "kartu": {
+      "besar": "Space = black sky",
+      "kecil": "Not much air to bounce light 🚀"
+     }
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "So the sky is not paint. It is bouncing light! Wow!",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "pantai",
+     "siapa": "bubbles",
+     "teks": "And a clean sky is something we can all help keep, by taking care of our air!"
+    }
+   ],
+   "penutup": {
+    "besar": "What should Glitchy ask next?",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more fun facts ⭐"
+   },
+   "youtube": {
+    "judul": "Why Is the Sky Blue? 💙 | Glitchy's Big Questions #Shorts",
+    "deskripsi": "Glitchy wants to know why the sky is blue, and Bubbles has the bouncy answer!\n\n🌈 Sunlight is made of many colors\n💙 Blue light bounces around the most\n🌅 Sunsets look red and orange\n🚀 Space has a black sky\n\nFind out next time! 👋\n#kids #learning #funfacts #science #cartoon #glitchplaykids",
+    "tags": [
+     "why is the sky blue",
+     "kids science",
+     "sky for kids",
+     "sunset",
+     "learning for kids",
+     "glitchplay kids"
+    ],
+    "made_for_kids": true,
+    "channel": "Glitchplay Kids"
+   },
+   "sumber": [
+    {
+     "nama": "NOAA SciJinks",
+     "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue"
+    },
+    {
+     "nama": "Royal Museums Greenwich",
+     "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+    },
+    {
+     "nama": "National Weather Service",
+     "url": "https://www.weather.gov/fgz/SkyBlue"
+    }
+   ],
+   "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+     "Simplified sentences for ages 4-10",
+     "Removed any call to comment",
+     "Checked American spelling and consistent facts across lines, cards, and description"
+    ]
+   }
+  },
+  {
+   "id": "guess-axolotl",
+   "format": "animal",
+   "seri": "Guess the Animal",
+   "judul": "Guess the Animal!",
+   "baris": [
+    {
+     "adegan": "tebak",
+     "siapa": "glitchy",
+     "teks": "Mystery box time! Bubbles, can you guess today's animal?"
+    },
+    {
+     "adegan": "tebak",
+     "siapa": "bubbles",
+     "teks": "Ooh, give me a clue!"
+    },
+    {
+     "adegan": "tebak",
+     "siapa": "narrator",
+     "teks": "Clue one. I look like I am always smiling!",
+     "kartu": {
+      "besar": "Clue 1",
+      "kecil": "I always look like I'm smiling 😊"
+     }
+    },
+    {
+     "adegan": "tebak",
+     "siapa": "narrator",
+     "teks": "Clue two. I have feathery gills that stick out like a fancy crown.",
+     "kartu": {
+      "besar": "Clue 2",
+      "kecil": "Feathery gills like a crown 👑"
+     }
+    },
+    {
+     "adegan": "tebak",
+     "siapa": "glitchy",
+     "teks": "A crown? Is it a fish?",
+     "ekspresi": "pucker"
+    },
+    {
+     "adegan": "tebak",
+     "siapa": "narrator",
+     "teks": "Clue three. I live in the water in Mexico, and I can regrow my legs!",
+     "kartu": {
+      "besar": "Clue 3",
+      "kecil": "I live in Mexico and regrow my legs! 🦵"
+     }
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "narrator",
+     "teks": "It's an axolotl!",
+     "hewan": "axolotl",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "bubbles",
+     "teks": "An axolotl is not a fish. It is a kind of salamander!"
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "narrator",
+     "teks": "It breathes through those feathery gills. It can regrow a lost leg, and even a tail!",
+     "hewan": "axolotl",
+     "kartu": {
+      "besar": "Regrows legs!",
+      "kecil": "Axolotls can grow lost parts back 🌟"
+     }
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "bubbles",
+     "teks": "Wild axolotls live only in the lakes and canals near Mexico City.",
+     "hewan": "axolotl",
+     "kartu": {
+      "besar": "Only in Mexico",
+      "kecil": "Lakes and canals near Mexico City 🇲🇽"
+     }
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Wow, an animal with a built-in smile and superpowers!",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "bubbles",
+     "teks": "But wild axolotls are very rare. Keeping water clean helps them stay safe.",
+     "hewan": "axolotl"
+    }
+   ],
+   "penutup": {
+    "besar": "Who is the next mystery animal?",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more fun facts ⭐"
+   },
+   "youtube": {
+    "judul": "Guess the Animal! 😊 Axolotl | Guess the Animal #Shorts",
+    "deskripsi": "Can you guess the smiling mystery animal from three clues? Glitchy and Bubbles meet an axolotl!\n\n😊 It always looks like it is smiling\n👑 Feathery gills like a crown\n🦵 It can regrow its legs\n🇲🇽 Wild ones live near Mexico City\n\nFind out next time! 👋\n#kids #learning #funfacts #science #cartoon #glitchplaykids",
+    "tags": [
+     "axolotl",
+     "guess the animal",
+     "animals for kids",
+     "kids facts",
+     "learning for kids",
+     "glitchplay kids"
+    ],
+    "made_for_kids": true,
+    "channel": "Glitchplay Kids"
+   },
+   "sumber": [
+    {
+     "nama": "National Geographic Kids",
+     "url": "https://kids.nationalgeographic.com/animals/amphibians/facts/axolotl"
+    },
+    {
+     "nama": "Britannica Kids",
+     "url": "https://kids.britannica.com/students/article/axolotl/631212"
+    },
+    {
+     "nama": "PBS Nature",
+     "url": "https://www.pbs.org/wnet/nature/blog/axolotl-fact-sheet"
+    }
+   ],
+   "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+     "Used 'a kind of salamander' for clarity",
+     "No numbers used, so none to reconcile",
+     "No call to comment; ending uses 'See you next time!'"
+    ]
+   }
+  },
+  {
+   "id": "why-snow-white",
+   "format": "musiman",
+   "seri": "Glitchy's Big Questions",
+   "judul": "Why Is Snow White?",
+   "baris": [
+    {
+     "adegan": "kutub",
+     "siapa": "glitchy",
+     "teks": "Brrr! Bubbles, snow is so white! Is it made of white paint?"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "Ha! No paint, Glitchy. Snow is made of tiny ice crystals."
+    },
+    {
+     "adegan": "sains",
+     "siapa": "narrator",
+     "teks": "Ice on its own is clear, like a window. So why does snow look white?"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "glitchy",
+     "teks": "Clear ice makes white snow? That is so silly!",
+     "ekspresi": "pucker"
+    },
+    {
+     "adegan": "sains",
+     "siapa": "narrator",
+     "teks": "A snowflake has lots and lots of tiny sides. Light bounces off all of them.",
+     "kartu": {
+      "besar": "Lots of tiny sides",
+      "kecil": "Light bounces everywhere ✨"
+     }
+    },
+    {
+     "adegan": "alam",
+     "siapa": "narrator",
+     "teks": "When all the colors bounce together, our eyes see white!"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "Snowflakes also grow from a speck of dust. Then water freezes onto it as it falls.",
+     "kartu": {
+      "besar": "Starts with a speck",
+      "kecil": "Ice grows as it falls ❄️"
+     }
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "That makes a pretty shape with six arms!",
+     "kartu": {
+      "besar": "6 arms",
+      "kecil": "A snowflake has six arms ❄️"
+     }
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Wow! Six arms and lots of tiny mirrors!",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "So snow is clear ice, bouncing light, dressed up in white."
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "glitchy",
+     "teks": "Brrr! Time to put on a warm hat and go play in the snow!"
+    }
+   ],
+   "penutup": {
+    "besar": "Why do penguins love the snow?",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more fun facts ⭐"
+   },
+   "youtube": {
+    "judul": "Why Is Snow White? ❄️ | Glitchy's Big Questions #Shorts",
+    "deskripsi": "Glitchy wonders why snow is white when ice is clear, and Bubbles explains!\n\n❄️ Snow is made of tiny ice crystals\n🪟 Clear ice can look white\n✨ Light bounces off lots of tiny sides\n🔢 A snowflake has six arms\n\nFind out next time! 👋\n#kids #learning #funfacts #science #cartoon #glitchplaykids",
+    "tags": [
+     "why is snow white",
+     "snow for kids",
+     "winter",
+     "snowflake",
+     "kids science",
+     "glitchplay kids"
+    ],
+    "made_for_kids": true,
+    "channel": "Glitchplay Kids"
+   },
+   "sumber": [
+    {
+     "nama": "NSIDC / Snow FAQ",
+     "url": "https://snow-forecast.com/pages/nsidc-faq"
+    },
+    {
+     "nama": "NOAA NESDIS",
+     "url": "https://www.nesdis.noaa.gov/our-environment/ice-snow?page=1"
+    },
+    {
+     "nama": "Live Science",
+     "url": "https://www.livescience.com/why-is-snow-white.html"
+    }
+   ],
+   "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+     "Fixed 'six arms' consistent in line, card, description",
+     "Removed 'hundred' claim",
+     "No call to comment"
+    ]
+   }
+  }
+ ]
+}
