@@ -1,0 +1,861 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "episode": 32,
+      "judul_episode": "Haji Wada': haji perpisahan",
+      "judul": "Eps 32: Haji Wada': haji perpisahan",
+      "hook": {
+        "judul": "Ayat yang Menyempurnakan Agama Turun di Arafah, Hari Itu",
+        "tiga_detik": "Di Arafah, turunlah ayat yang menyempurnakan agama ini.",
+        "layar": "AYAT PENYEMPURNA AGAMA TURUN DI ARAFAH",
+        "visual": "Padang Arafah luas dipenuhi manusia berjubah gelap dan hijau saat senja, cahaya keemasan lembut di tengahnya"
+      },
+      "judul_alternatif": [
+        "Pesan Terakhir di Arafah: Darah dan Harta Kalian Terlindungi",
+        "Pertanyaan yang Membuat Arafah Hening: 'Apa yang Akan Kalian Katakan?'",
+        "Haji Perpisahan: Satu-satunya Haji Rasulullah ﷺ yang Penuh Pesan",
+        "Ya Allah, Saksikanlah: Saat Rasulullah ﷺ Mengangkat Jarinya"
+      ],
+      "hook_alternatif": [
+        "Di Arafah, beliau bertanya, dan semua orang terdiam.",
+        "Haji pertama sekaligus terakhir itu penuh pesan perpisahan.",
+        "Satu ayat turun saat beliau wukuf di Arafah.",
+        "Beliau mengangkat jari ke langit dan berseru, saksikanlah."
+      ],
+      "hook_layar": "AYAT PENYEMPURNA AGAMA TURUN DI ARAFAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: ayat penyempurna agama turun di Arafah",
+          "visual": "Padang Arafah senja",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "ARAFAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khidmat",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Haji Wada' tahun 10 H dan khutbah di atas Qashwa",
+          "visual": "Kafilah menuju padang luas",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HAJI WADA'"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Darah & harta terlindungi, pertanyaan kepada para sahabat",
+          "visual": "Kerumunan hening, cahaya lembut",
+          "ganti_scene": "slow cut",
+          "subtitle_besar": [
+            "DARAH & HARTA",
+            "SAKSIKANLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Pesan berpegang pada Kitabullah dan turunnya Al-Ma'idah 3",
+          "visual": "Cahaya keemasan, malam berbintang",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "KITABULLAH",
+            "SEMPURNA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah dan teaser: Wafatnya Rasulullah ﷺ",
+          "visual": "Langit senja meredup",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "TAK LAMA LAGI"
+          ],
+          "sfx": "-",
+          "musik": "musik haru",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "ARAFAH",
+        "HAJI WADA'",
+        "SAKSIKANLAH",
+        "SEMPURNA",
+        "KITABULLAH"
+      ],
+      "alasan_menarik": "Penonton diajak menyaksikan hari paling khidmat: pesan perpisahan di Arafah dan turunnya ayat penyempurna agama, dengan pertanyaan penuh haru yang dijawab ribuan sahabat.",
+      "catatan_verifikasi": "Khutbah di Arafah tahun 10 H dan pesan berpegang pada Kitabullah bersumber Shahih Muslim no. 1218 (Jabir). Turunnya QS Al-Ma'idah: 3 di Arafah: Shahih Bukhari no. 45/4407 (Umar). Redaksi khutbah punya banyak versi; yang dipakai hanya yang ada di Muslim 1218. Sahabat yang mengulang suara beliau disebut dalam kitab sirah (Ibnu Hisyam), bukan di teks Muslim 1218, jadi dikisahkan dengan bahasa umum. Jumlah jamaah haji tidak disebut karena berbeda-beda riwayat. Sebagian ulama berpendapat ayat Al-Ma'idah 3 turun juga di perjalanan pulang; dipakai pendapat riwayat Umar (Arafah).",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Pesan apa dari khutbah Arafah yang paling menyentuh bagimu?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Di Arafah, turunlah ayat yang menyempurnakan agama ini.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode tiga puluh dua.",
+        "Di episode sebelumnya, Rasulullah memasuki Makkah dan memaafkan kaum Quraisy.",
+        "Pada tahun sepuluh Hijriah, beliau berangkat haji bersama sangat banyak sahabat.",
+        "Inilah haji beliau yang terakhir, disebut Haji Wada', artinya haji perpisahan.",
+        "Di Arafah, beliau berkhutbah di atas untanya yang bernama Qashwa.",
+        "Suara beliau diulang oleh sahabat agar terdengar sampai ke barisan jauh.",
+        "Beliau bersabda, darah dan harta kalian haram atas kalian, seperti haramnya hari ini.",
+        "Seperti haramnya bulan ini, dan seperti haramnya negeri ini.",
+        "Tapi ada pertanyaan yang membuat suasana Arafah menjadi hening.",
+        "Rasulullah bertanya, kalian akan ditanya tentang aku, maka apa yang akan kalian katakan?",
+        "Mereka menjawab, kami bersaksi bahwa engkau telah menyampaikan, menunaikan, dan menasihati.",
+        "Beliau mengangkat jarinya ke langit, lalu berkata, ya Allah, saksikanlah.",
+        "Beliau juga berpesan, kalian tidak akan sesat selama berpegang pada Kitabullah.",
+        "Di hari wukuf itu, turun firman Allah dalam surah Al-Ma'idah ayat tiga.",
+        "Hari ini telah Aku sempurnakan agamamu untukmu, dan telah Aku ridai Islam sebagai agamamu.",
+        "Umar radhiyallahu 'anhu kelak mengenang, ayat itu turun saat beliau wukuf.",
+        "Hikmahnya: agama ini sempurna, maka jaga kehormatan sesama dan berpeganglah pada Al-Qur'an.",
+        "Tapi tak lama setelah haji itu, Rasulullah jatuh sakit.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wafatnya Rasulullah ﷺ."
+      ],
+      "subtitle": [
+        "Di Arafah, turunlah ayat yang menyempurnakan agama ini.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 32.",
+        "Di episode sebelumnya, Rasulullah memasuki Makkah dan memaafkan kaum Quraisy.",
+        "Pada tahun 10 Hijriah, beliau berangkat haji bersama sangat banyak sahabat.",
+        "Inilah haji beliau yang terakhir, disebut Haji Wada', artinya haji perpisahan.",
+        "Di Arafah, beliau berkhutbah di atas untanya yang bernama Qashwa.",
+        "Suara beliau diulang oleh sahabat agar terdengar sampai ke barisan jauh.",
+        "Beliau bersabda, darah dan harta kalian haram atas kalian, seperti haramnya hari ini.",
+        "Seperti haramnya bulan ini, dan seperti haramnya negeri ini.",
+        "Tapi ada pertanyaan yang membuat suasana Arafah menjadi hening.",
+        "Rasulullah bertanya, kalian akan ditanya tentang aku, maka apa yang akan kalian katakan?",
+        "Mereka menjawab, kami bersaksi bahwa engkau telah menyampaikan, menunaikan, dan menasihati.",
+        "Beliau mengangkat jarinya ke langit, lalu berkata, ya Allah, saksikanlah.",
+        "Beliau juga berpesan, kalian tidak akan sesat selama berpegang pada Kitabullah.",
+        "Di hari wukuf itu, turun firman Allah dalam surah Al-Ma'idah ayat 3.",
+        "Hari ini telah Aku sempurnakan agamamu untukmu, dan telah Aku ridai Islam sebagai agamamu.",
+        "Umar radhiyallahu 'anhu kelak mengenang, ayat itu turun saat beliau wukuf.",
+        "Hikmahnya: agama ini sempurna, maka jaga kehormatan sesama dan berpeganglah pada Al-Qur'an.",
+        "Tapi tak lama setelah haji itu, Rasulullah jatuh sakit.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wafatnya Rasulullah ﷺ."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Arafah, tahun 10 Hijriah",
+          "visual": "arafah"
+        },
+        {
+          "t": "0:20",
+          "teks": "Haji Wada': haji perpisahan",
+          "visual": "kafilah"
+        },
+        {
+          "t": "0:38",
+          "teks": "HR. Muslim no. 1218",
+          "visual": "kerumunan"
+        },
+        {
+          "t": "0:58",
+          "teks": "Ya Allah, saksikanlah",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:20",
+          "teks": "QS. Al-Ma'idah: 3",
+          "visual": "malam"
+        },
+        {
+          "t": "1:50",
+          "teks": "Tak lama setelah haji itu...",
+          "visual": "senja"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "prompt": "A vast plain at sunset crowded with people in dark brown, indigo and green robes, a soft radiant golden glow of light in the center, storybook painting"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A long caravan of camels and travelers in dark robes crossing a rocky desert road toward a wide plain at dawn"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kabah",
+          "prompt": "Ancient Makkah at dawn with the Kaaba in a valley surrounded by rocky mountains, pilgrims gathered"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "prompt": "A soft golden glow of light above a she-camel standing on a rocky hill before a sea of people in indigo and maroon robes seen from behind, sunset"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A silent crowd of men in dark robes seen from behind on a wide plain, a hush at dusk, soft amber light"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "A warm golden glowing beam of light rising toward the evening sky above a crowd in dark robes seen from behind"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A night sky full of stars over a wide desert plain with soft golden light on the horizon, still and peaceful"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A single open book resting on a low wooden stand in warm lamp light, storybook painting"
+        },
+        {
+          "kalimat": 18,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light fading slowly on the horizon over a quiet ancient city at dusk"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Ayat yang Menyempurnakan Agama Turun di Arafah, Hari Itu | Kisah Nabi ﷺ Eps 32 #Shorts",
+        "deskripsi": "Tahun 10 Hijriah, Rasulullah ﷺ berhaji bersama sangat banyak sahabat. Di Arafah beliau berkhutbah, bertanya kepada umatnya, dan mengangkat jari seraya berseru, ya Allah, saksikanlah. Di hari wukuf itu turun QS. Al-Ma'idah: 3. Pelajaran: jaga kehormatan sesama dan berpegang pada Kitabullah.\n\nEpisode sebelumnya: Fathu Makkah. Episode berikutnya: Wafatnya Rasulullah ﷺ.\n\nDalil: HR. Muslim no. 1218 (shahih); HR. Bukhari no. 45 dan 4407 (shahih); QS. Al-Ma'idah: 3.\nSumber: Hadits.id (syarah Muslim 1218), Alim.org (Bukhari 45), Tafsirweb, PWMU.CO, Hidayatullah.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "haji wada",
+          "khutbah arafah",
+          "haji perpisahan",
+          "al-maidah 3"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Di Arafah beliau berkhutbah dan turun ayat penyempurna agama. Kisah Nabi ﷺ episode 32.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Muslim no. 1218 (Hadits Jabir, shahih): hajj Nabi dan khutbah Arafah - Hadits.id",
+          "url": "https://www.hadits.id/hadits/muslim/1218/penjelasan"
+        },
+        {
+          "nama": "Shahih Muslim no. 1218a (shahih) - HadithUnlocked",
+          "url": "https://hadithunlocked.com/muslim:1218a"
+        },
+        {
+          "nama": "Shahih Bukhari no. 45 / 4407 (Umar, shahih): ayat Al-Ma'idah 3 turun di Arafah - Alim.org",
+          "url": "https://www.alim.org/hadith/sahih-bukhari/1/2/45/"
+        },
+        {
+          "nama": "QS Al-Ma'idah: 3 terjemah & tafsir - Tafsirweb",
+          "url": "https://tafsirweb.com/1887-surat-al-maidah-ayat-3.html"
+        },
+        {
+          "nama": "Khutbah Rasulullah di Haji Wada' - PWMU.CO (Sirah Ibnu Hisyam)",
+          "url": "https://pwmu.co/khutbah-rasulullah-di-haji-wada/"
+        },
+        {
+          "nama": "Inilah Isi Khutbah Wada' Nabi di Padang Arafah - Hidayatullah",
+          "url": "https://hidayatullah.com/kajian/2023/06/27/253837/inilah-isi-khutbah-wada-nabi-muhammad-%EF%B7%BA-di-padang-arafah.html"
+        }
+      ]
+    },
+    {
+      "episode": 33,
+      "judul_episode": "Wafatnya Rasulullah ﷺ",
+      "judul": "Eps 33: Wafatnya Rasulullah ﷺ",
+      "hook": {
+        "judul": "Senin Pagi Itu, Rasulullah ﷺ Menyingkap Tirai dan Tersenyum",
+        "tiga_detik": "Senin pagi itu, Rasulullah menyingkap tirai dan tersenyum.",
+        "layar": "SENIN PAGI TERAKHIR DI MADINAH",
+        "visual": "Pintu sederhana berpenutup tirai di kamar sederhana saat fajar, cahaya keemasan lembut menyibak tirai"
+      },
+      "judul_alternatif": [
+        "Kata Terakhir Rasulullah ﷺ: 'Bersama Teman yang Tertinggi'",
+        "Hari Madinah Berduka: Abu Bakar Menenangkan Para Sahabat",
+        "Siapa Menyembah Allah, Sungguh Allah Maha Hidup",
+        "Hari Terakhir Rasulullah ﷺ: Subuh di Belakang Abu Bakar"
+      ],
+      "hook_alternatif": [
+        "Beliau menyingkap tirai, melihat barisan shalat, dan tersenyum.",
+        "Abu Bakar berdiri, dan seluruh Madinah mendengarkan.",
+        "Hari itu, sebagian sahabat tak sanggup mempercayainya.",
+        "Kalimat terakhir beliau: bersama teman yang tertinggi."
+      ],
+      "hook_layar": "SENIN PAGI TERAKHIR DI MADINAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: tirai disingkap, beliau tersenyum",
+          "visual": "Tirai tersingkap, cahaya keemasan",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "TERSENYUM"
+          ],
+          "sfx": "-",
+          "musik": "musik haru",
+          "efek": "zoom in"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Sakit, rumah Aisyah, Abu Bakar menjadi imam",
+          "visual": "Masjid sederhana, jamaah dari belakang",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "ABU BAKAR"
+          ],
+          "sfx": "-",
+          "musik": "musik lirih",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:00",
+          "narasi": "Senin Subuh, tirai disingkap",
+          "visual": "Barisan shalat, cahaya lembut di tirai",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SENIN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Kalimat terakhir dan wafat beliau",
+          "visual": "Cahaya keemasan meredup perlahan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "TEMAN YANG TERTINGGI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:40-2:20",
+          "narasi": "Pidato Abu Bakar, hikmah, teaser Season 2",
+          "visual": "Kota Madinah berduka, langit fajar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "ALLAH MAHA HIDUP"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "TERSENYUM",
+        "ABU BAKAR",
+        "SENIN",
+        "TEMAN YANG TERTINGGI",
+        "ALLAH MAHA HIDUP"
+      ],
+      "alasan_menarik": "Episode penutup musim: momen paling emosional (senyum terakhir, kalimat terakhir, pidato Abu Bakar) dan teaser ke Season 2 yang memancing penonton lanjut.",
+      "catatan_verifikasi": "Wafat Senin 12 Rabiulawal 11 H menurut pendapat yang masyhur (ulama sepakat Senin tahun 11 H, berbeda soal tanggal). Air/sakarat/'ar-rafiq al-a'la': Shahih Bukhari no. 4449. Abu Bakar menjadi imam: Bukhari no. 680/687 (Aisyah). Beliau menyingkap tirai dan tersenyum saat Subuh disebut dalam riwayat Anas, dikutip sumber sirah (NU Online Lampung, PERSIS); nomor haditsnya tidak dipastikan di hasil pencarian, jadi tidak dicantumkan. Pidato Abu Bakar diriwayatkan Bukhari (Fadha'il Ash-hab an-Nabi, no. 3668 menurut salah satu edisi online; penomoran antar edisi berbeda) dengan pembacaan QS Ali 'Imran: 144 (menurut sebagian edisi disebut juga Az-Zumar: 30); yang dipakai hanya Ali 'Imran: 144 sesuai kutipan Ibnu Abbas. Makna 'ar-rafiq al-a'la' diperselisihkan ulama, jadi dipakai terjemah harfiah 'teman yang tertinggi' tanpa tafsir.",
+      "skor_viral": 10,
+      "jam_posting": "12:30",
+      "komentar_pin": "Pelajaran apa dari wafatnya Rasulullah ﷺ yang paling menyentuhmu?",
+      "durasi_detik": 107,
+      "naskah_vo": [
+        "Senin pagi itu, Rasulullah menyingkap tirai dan tersenyum.",
+        "Ini kisah Nabi Muhammad shallallahu 'alaihi wa sallam, episode tiga puluh tiga.",
+        "Di episode sebelumnya, beliau berkhutbah dan melepas umatnya di Arafah.",
+        "Tak lama setelah haji itu, beliau jatuh sakit.",
+        "Sakitnya makin berat, dan beliau meminta dirawat di rumah Aisyah radhiyallahu 'anha.",
+        "Beliau tak sanggup lagi mengimami shalat, lalu menyuruh Abu Bakar radhiyallahu 'anhu menggantikannya.",
+        "Aisyah berkata, Abu Bakar berhati lembut dan mudah menangis saat membaca ayat.",
+        "Namun Rasulullah tetap bersabda, suruhlah Abu Bakar mengimami shalat.",
+        "Beliau wafat pada Senin dua belas Rabiulawal tahun sebelas Hijriah, menurut pendapat masyhur.",
+        "Pagi itu, kaum Muslimin shalat Subuh di belakang Abu Bakar.",
+        "Rasulullah menyingkap tirai kamar Aisyah, melihat barisan mereka, dan tersenyum.",
+        "Tapi tak lama kemudian, saat-saat terakhir beliau tiba.",
+        "Di dekat beliau ada bejana berisi air, dan beliau mengusap wajahnya dengan air itu.",
+        "Beliau bersabda, tiada Tuhan selain Allah, sungguh kematian itu ada sakaratnya.",
+        "Lalu beliau mengangkat tangan dan berucap, bersama teman yang tertinggi.",
+        "Setelah itu tangan beliau terkulai, dan beliau wafat.",
+        "Madinah diliputi duka, dan sebagian sahabat tak sanggup mempercayainya.",
+        "Abu Bakar berkata, siapa menyembah Muhammad, sungguh Muhammad telah wafat.",
+        "Siapa menyembah Allah, sungguh Allah Maha Hidup dan tidak akan mati.",
+        "Lalu beliau membaca Ali 'Imran ayat seratus empat puluh empat: Muhammad hanyalah seorang rasul.",
+        "Hikmahnya: Rasulullah telah tiada, tetapi ajaran beliau tetap hidup selama kita berpegang padanya.",
+        "Kisah Nabi ﷺ tamat, tapi perjalanan kita sendiri belum: ia dimulai dari sakaratul maut.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Akhirat Eps 1, Sakaratul maut."
+      ],
+      "subtitle": [
+        "Senin pagi itu, Rasulullah menyingkap tirai dan tersenyum.",
+        "Ini kisah Nabi Muhammad ﷺ, episode 33.",
+        "Di episode sebelumnya, beliau berkhutbah dan melepas umatnya di Arafah.",
+        "Tak lama setelah haji itu, beliau jatuh sakit.",
+        "Sakitnya makin berat, dan beliau meminta dirawat di rumah Aisyah radhiyallahu 'anha.",
+        "Beliau tak sanggup lagi mengimami shalat, lalu menyuruh Abu Bakar radhiyallahu 'anhu menggantikannya.",
+        "Aisyah berkata, Abu Bakar berhati lembut dan mudah menangis saat membaca ayat.",
+        "Namun Rasulullah tetap bersabda, suruhlah Abu Bakar mengimami shalat.",
+        "Beliau wafat pada Senin 12 Rabiulawal tahun 11 Hijriah, menurut pendapat masyhur.",
+        "Pagi itu, kaum Muslimin shalat Subuh di belakang Abu Bakar.",
+        "Rasulullah menyingkap tirai kamar Aisyah, melihat barisan mereka, dan tersenyum.",
+        "Tapi tak lama kemudian, saat-saat terakhir beliau tiba.",
+        "Di dekat beliau ada bejana berisi air, dan beliau mengusap wajahnya dengan air itu.",
+        "Beliau bersabda, tiada Tuhan selain Allah, sungguh kematian itu ada sakaratnya.",
+        "Lalu beliau mengangkat tangan dan berucap, bersama teman yang tertinggi.",
+        "Setelah itu tangan beliau terkulai, dan beliau wafat.",
+        "Madinah diliputi duka, dan sebagian sahabat tak sanggup mempercayainya.",
+        "Abu Bakar berkata, siapa menyembah Muhammad, sungguh Muhammad telah wafat.",
+        "Siapa menyembah Allah, sungguh Allah Maha Hidup dan tidak akan mati.",
+        "Lalu beliau membaca Ali 'Imran ayat 144: Muhammad hanyalah seorang rasul.",
+        "Hikmahnya: Rasulullah telah tiada, tetapi ajaran beliau tetap hidup selama kita berpegang padanya.",
+        "Kisah Nabi ﷺ tamat, tapi perjalanan kita sendiri belum: ia dimulai dari sakaratul maut.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Akhirat Eps 1, Sakaratul maut."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Senin pagi, Madinah",
+          "visual": "tirai"
+        },
+        {
+          "t": "0:25",
+          "teks": "Abu Bakar menjadi imam",
+          "visual": "masjid"
+        },
+        {
+          "t": "0:50",
+          "teks": "HR. Bukhari no. 680 & 687",
+          "visual": "masjid"
+        },
+        {
+          "t": "1:10",
+          "teks": "HR. Bukhari no. 4449",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:30",
+          "teks": "Madinah diliputi duka",
+          "visual": "madinah"
+        },
+        {
+          "t": "1:45",
+          "teks": "QS. Ali 'Imran: 144",
+          "visual": "fajar"
+        },
+        {
+          "t": "2:05",
+          "teks": "Musim baru: Menuju Akhirat",
+          "visual": "malam"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "prompt": "A simple doorway of a palm-frond and mud-brick room with a curtain being gently drawn aside by a soft golden glow of light at dawn, storybook painting"
+        },
+        {
+          "kalimat": 4,
+          "nabi": true,
+          "prompt": "A small simple room lit by a warm golden glow of light with an oil lamp, a woman's shadow seen from behind in a dark green shawl"
+        },
+        {
+          "kalimat": 5,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks and mud-brick at dawn in the date-palm city of Madinah, worshippers in dark robes standing in rows seen from behind"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Rows of worshippers in indigo and brown robes praying in a simple palm-frond mosque at first light, seen from behind"
+        },
+        {
+          "kalimat": 10,
+          "nabi": true,
+          "prompt": "A curtain slightly drawn aside revealing a soft warm golden glow of light, the dawn rows of worshippers seen from behind"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "prompt": "A simple clay water vessel on a wooden floor beside a soft golden glow of light in a quiet room at dawn"
+        },
+        {
+          "kalimat": 15,
+          "nabi": true,
+          "prompt": "A gentle golden glow of light slowly rising upward toward the sky and fading, a quiet ancient room"
+        },
+        {
+          "kalimat": 16,
+          "3d": "madinah",
+          "prompt": "The date-palm city of Madinah at dawn, people in dark robes standing silently in the lanes seen from behind, grief in the air"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "A man in a dark brown robe standing before a gathering of people in dark robes in a courtyard at morning, seen from behind"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Senin Pagi Itu, Rasulullah ﷺ Menyingkap Tirai dan Tersenyum | Kisah Nabi ﷺ Eps 33 #Shorts",
+        "deskripsi": "Hari-hari terakhir Rasulullah ﷺ: sakit di rumah Aisyah, Abu Bakar menjadi imam, kalimat terakhir beliau, dan pidato Abu Bakar yang menenangkan Madinah. Pelajaran: Rasulullah telah tiada, tetapi ajaran beliau tetap hidup selama kita berpegang padanya. Ini episode penutup Season 1; Season 2 dimulai dari sakaratul maut.\n\nEpisode sebelumnya: Haji Wada'. Episode berikutnya: Akhirat Eps 1, Sakaratul maut.\n\nDalil: HR. Bukhari no. 4449, 680, 687 (shahih); QS. Ali 'Imran: 144.\nSumber: Sunnah.com (Bukhari 4449 & 687), Hadith Collection (Bukhari 680), Tafsirweb, Tafsir Al-Qur'an, NU Online Lampung, PERSIS.",
+        "tags": [
+          "kisah nabi",
+          "sirah nabawiyah",
+          "sejarah islam",
+          "nabi muhammad",
+          "shorts",
+          "cerita islami",
+          "wafatnya rasulullah",
+          "abu bakar",
+          "hari terakhir nabi",
+          "madinah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Hari terakhir Rasulullah ﷺ dan pidato Abu Bakar yang menenangkan Madinah. Kisah Nabi ﷺ episode 33, penutup Season 1.",
+      "hashtags": [
+        "#kisahnabi",
+        "#sejarahislam",
+        "#sirahnabawiyah",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Shahih Bukhari no. 4449 (Aisyah, shahih): air, sakarat, 'ar-rafiq al-a'la' - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4449"
+        },
+        {
+          "nama": "Shahih Bukhari no. 4449 - iHadis",
+          "url": "https://ihadis.com/en/bukhari/hadith/4449"
+        },
+        {
+          "nama": "Shahih Bukhari no. 687 (Aisyah, shahih): Abu Bakar menjadi imam saat sakit - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:687"
+        },
+        {
+          "nama": "Shahih Bukhari no. 680 (shahih): 'suruhlah Abu Bakar mengimami' - Hadith Collection",
+          "url": "https://hadithcollection.com/sahihbukhari/sahih-bukhari-book-11-call-to-prayers-adhaan/sahih-bukhari-volume-001-book-011-hadith-number-680"
+        },
+        {
+          "nama": "QS Ali 'Imran: 144 terjemah & tafsir - Tafsirweb",
+          "url": "https://tafsirweb.com/1276-surat-ali-imran-ayat-144.html"
+        },
+        {
+          "nama": "Tafsir Abu Bakar atas Wafatnya Nabi Muhammad Saw. - Tafsir Al-Qur'an",
+          "url": "https://tafsiralquran.id/tafsir-abu-bakar-atas-wafatnya-nabi-muhammad-saw/"
+        },
+        {
+          "nama": "Abu Bakr on Muhammad: Whoever worships the Prophet (Bukhari) - Abu Amina Elias",
+          "url": "https://www.abuaminaelias.com/dailyhadithonline/2019/04/10/whoever-worships-muhammad/"
+        },
+        {
+          "nama": "Saat-saat Terakhir Rasulullah Menjelang Wafat - NU Online Lampung",
+          "url": "https://lampung.nu.or.id/keislaman/saat-saat-terakhir-rasulullah-saw-menjelang-wafat-sJXTG"
+        },
+        {
+          "nama": "Detik-detik Wafatnya Rasulullah - PERSIS",
+          "url": "https://persis.or.id/news/read/detik-detik-wafatnya-muhammad-rasulullah-saw"
+        }
+      ]
+    },
+    {
+      "episode": 1,
+      "musim": 2,
+      "judul_episode": "Sakaratul maut: setiap jiwa pasti merasakan mati",
+      "judul": "Akhirat Eps 1: Sakaratul maut: setiap jiwa pasti merasakan mati",
+      "hook": {
+        "judul": "Apa yang Dirasakan Saat Nyawa Dicabut? Ini Kata Rasulullah ﷺ",
+        "tiga_detik": "Setiap yang bernyawa pasti akan mengalaminya, tanpa terkecuali.",
+        "layar": "SEMUA ORANG AKAN MENGALAMINYA",
+        "visual": "Lilin di kamar gelap meredup, cahayanya naik perlahan ke jendela"
+      },
+      "judul_alternatif": [
+        "Pasti Terjadi pada Semua Orang: Kisah Sakaratul Maut",
+        "Kabar Gembira Sebelum Nyawa Dicabut, Siapa yang Mendapatnya?",
+        "Nabi Pun Merasakan Sakaratul Maut: Ini Pelajarannya",
+        "Mulai Perjalanan Menuju Akhirat dari Titik Pertama: Kematian"
+      ],
+      "hook_alternatif": [
+        "Hanya satu hal yang pasti dialami setiap manusia.",
+        "Rasulullah mencelupkan tangan ke air dan mengusap wajah.",
+        "Seorang mukmin diberi kabar gembira sebelum wafat.",
+        "Perjalanan menuju akhirat dimulai dari satu momen ini."
+      ],
+      "hook_layar": "SEMUA ORANG AKAN MENGALAMINYA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: setiap yang bernyawa pasti mengalaminya",
+          "visual": "Lilin meredup di kamar gelap",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PASTI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Musim baru dan QS Ali 'Imran: 185",
+          "visual": "Langit malam, cahaya lembut",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "MUSIM BARU",
+            "MATI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:10",
+          "narasi": "Hadits 'cinta bertemu Allah' dan penjelasannya",
+          "visual": "Siluet merenung, berkas cahaya hijau",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KABAR GEMBIRA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:10-1:40",
+          "narasi": "Rasulullah ﷺ pun merasakan sakaratul maut",
+          "visual": "Kamar sederhana, cahaya keemasan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SAKARATNYA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 2",
+          "visual": "Fajar tenang",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "BEKAL"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PASTI",
+        "MUSIM BARU",
+        "KABAR GEMBIRA",
+        "SAKARATNYA",
+        "BEKAL"
+      ],
+      "alasan_menarik": "Topik universal (kematian) dibuka dengan hook yang pasti benar, nada lembut penuh harap, dan dalil jelas; penonton Season 1 diajak lanjut ke musim baru.",
+      "catatan_verifikasi": "Dalil: QS Ali 'Imran: 185; Shahih Bukhari no. 6507 (Ubadah bin Shamit) dengan penjelasan Aisyah, juga Shahih Muslim no. 2684; Shahih Bukhari no. 4449 (Aisyah) tentang bejana air dan sabda 'sungguh kematian ada sakaratnya'. Penjelasan 'tidak menyukai kematian yang dimaksud adalah saat sakaratul maut' sesuai penjelasan Nawawi (Syarh Muslim) yang dikutip Rumaysho dan Almanhaj. Penomoran Muslim 2684a/2684b berbeda antar edisi (Ubadah dan Aisyah). Tidak ada riwayat lemah atau israiliyat yang dipakai.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Satu kebaikan kecil apa yang ingin kamu mulai hari ini sebagai bekal?",
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Setiap yang bernyawa pasti akan mengalaminya, tanpa terkecuali.",
+        "Selamat datang di musim baru Glitchplay: Perjalanan Menuju Akhirat, episode satu.",
+        "Musim pertama, Kisah Nabi Muhammad shallallahu 'alaihi wa sallam, sudah tamat.",
+        "Kini kita mulai dari titik yang pasti dialami semua orang: kematian.",
+        "Allah berfirman, setiap yang bernyawa akan merasakan mati.",
+        "Tak ada yang luput, kaya atau miskin, muda atau tua.",
+        "Dan balasan yang sempurna baru diberikan pada hari kiamat.",
+        "Kita tak tahu kapan, di mana, atau bagaimana ia datang.",
+        "Tapi apa yang dirasakan seseorang di saat itu?",
+        "Rasulullah bersabda, siapa suka bertemu Allah, Allah suka bertemu dengannya.",
+        "Aisyah bertanya, bukankah kita semua tidak menyukai kematian?",
+        "Beliau menjelaskan, bukan itu maksudnya.",
+        "Seorang mukmin yang akan wafat diberi kabar gembira tentang rahmat dan keridaan Allah.",
+        "Maka tak ada yang lebih ia cintai daripada apa yang ada di hadapannya.",
+        "Sedangkan orang yang ingkar diberi kabar tentang azab, sehingga ia tak suka bertemu Allah.",
+        "Inilah yang disebut sakaratul maut: saat nyawa hendak dicabut.",
+        "Bahkan Rasulullah pun merasakan beratnya sakaratul maut.",
+        "Beliau mencelupkan tangan ke air, mengusap wajah, lalu bersabda, sungguh kematian itu ada sakaratnya.",
+        "Jika Nabi pun merasakannya, kita tentu perlu bersiap.",
+        "Hikmahnya: kematian pasti datang, maka siapkan bekal sebelum waktunya.",
+        "Amalan kecil hari ini: luangkan satu menit untuk beristighfar.",
+        "Tapi bisakah ajal ditunda barang sesaat?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Ajal tidak bisa ditunda walau sesaat."
+      ],
+      "subtitle": [
+        "Setiap yang bernyawa pasti akan mengalaminya, tanpa terkecuali.",
+        "Selamat datang di musim baru Glitchplay: Perjalanan Menuju Akhirat, episode 1.",
+        "Musim pertama, Kisah Nabi Muhammad ﷺ, sudah tamat.",
+        "Kini kita mulai dari titik yang pasti dialami semua orang: kematian.",
+        "Allah berfirman, setiap yang bernyawa akan merasakan mati.",
+        "Tak ada yang luput, kaya atau miskin, muda atau tua.",
+        "Dan balasan yang sempurna baru diberikan pada hari kiamat.",
+        "Kita tak tahu kapan, di mana, atau bagaimana ia datang.",
+        "Tapi apa yang dirasakan seseorang di saat itu?",
+        "Rasulullah bersabda, siapa suka bertemu Allah, Allah suka bertemu dengannya.",
+        "Aisyah bertanya, bukankah kita semua tidak menyukai kematian?",
+        "Beliau menjelaskan, bukan itu maksudnya.",
+        "Seorang mukmin yang akan wafat diberi kabar gembira tentang rahmat dan keridaan Allah.",
+        "Maka tak ada yang lebih ia cintai daripada apa yang ada di hadapannya.",
+        "Sedangkan orang yang ingkar diberi kabar tentang azab, sehingga ia tak suka bertemu Allah.",
+        "Inilah yang disebut sakaratul maut: saat nyawa hendak dicabut.",
+        "Bahkan Rasulullah pun merasakan beratnya sakaratul maut.",
+        "Beliau mencelupkan tangan ke air, mengusap wajah, lalu bersabda, sungguh kematian itu ada sakaratnya.",
+        "Jika Nabi pun merasakannya, kita tentu perlu bersiap.",
+        "Hikmahnya: kematian pasti datang, maka siapkan bekal sebelum waktunya.",
+        "Amalan kecil hari ini: luangkan satu menit untuk beristighfar.",
+        "Tapi bisakah ajal ditunda barang sesaat?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Ajal tidak bisa ditunda walau sesaat."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Setiap jiwa pasti mati",
+          "visual": "ajal"
+        },
+        {
+          "t": "0:12",
+          "teks": "Musim 2: Menuju Akhirat",
+          "visual": "malam"
+        },
+        {
+          "t": "0:25",
+          "teks": "QS. Ali 'Imran: 185",
+          "visual": "malam"
+        },
+        {
+          "t": "0:42",
+          "teks": "HR. Bukhari no. 6507",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:05",
+          "teks": "HR. Muslim no. 2684",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:25",
+          "teks": "HR. Bukhari no. 4449",
+          "visual": "madinah"
+        },
+        {
+          "t": "1:45",
+          "teks": "Amalan kecil: beristighfar",
+          "visual": "fajar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        },
+        {
+          "kalimat": 3,
+          "3d": "renungan",
+          "prompt": "A single silhouette sitting quietly in thought, drifting points of light"
+        },
+        {
+          "kalimat": 5,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a silent land"
+        },
+        {
+          "kalimat": 9,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 12,
+          "3d": "ajal",
+          "prompt": "A candle glowing steadily in a quiet dark room, light drifting to the window"
+        },
+        {
+          "kalimat": 14,
+          "3d": "malam",
+          "prompt": "A dark silent night with a faint red glow on the horizon"
+        },
+        {
+          "kalimat": 17,
+          "3d": "madinah",
+          "nabi": true,
+          "prompt": "A simple room in Madinah with a soft golden glow of light and a water vessel, quiet dawn"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A silhouette lowering its head in reflection, points of light drifting"
+        },
+        {
+          "kalimat": 20,
+          "3d": "cahaya",
+          "prompt": "A warm beam of light rising over a quiet horizon at dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Apa yang Dirasakan Saat Nyawa Dicabut? Ini Kata Rasulullah ﷺ | Menuju Akhirat Eps 1 #Shorts",
+        "deskripsi": "Musim baru Glitchplay: Perjalanan Menuju Akhirat, dimulai dari sakaratul maut. Setiap yang bernyawa pasti merasakan mati; seorang mukmin diberi kabar gembira, dan Rasulullah ﷺ sendiri merasakan sakaratnya. Amalan kecil hari ini: luangkan satu menit untuk beristighfar.\n\nEpisode berikutnya: Ajal tidak bisa ditunda walau sesaat.\n\nDalil: QS. Ali 'Imran: 185; HR. Bukhari no. 6507 (shahih); HR. Muslim no. 2684 (shahih); HR. Bukhari no. 4449 (shahih).\nSumber: Quranweb, Quran Arina, Sunnah.com, Rumaysho, Almanhaj.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "sakaratul maut",
+          "kematian",
+          "pengingat",
+          "ceramah singkat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "alam kubur"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Perjalanan menuju akhirat dimulai dari sakaratul maut. Menuju Akhirat episode 1.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS Ali 'Imran: 185 terjemah (Kemenag) & tafsir - Quranweb",
+          "url": "https://quranweb.id/3/185/"
+        },
+        {
+          "nama": "QS Ali 'Imran: 185 terjemah & tafsir - Quran Arina",
+          "url": "https://quran.arina.id/ali-imran/ayat-185"
+        },
+        {
+          "nama": "Shahih Bukhari no. 6507 (Ubadah bin Shamit, shahih): 'siapa suka bertemu Allah' - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:6507"
+        },
+        {
+          "nama": "Shahih Muslim no. 2684 (shahih): siapa suka bertemu Allah - Sunnah.com",
+          "url": "https://sunnah.com/muslim:2684b"
+        },
+        {
+          "nama": "Shahih Bukhari no. 4449 (Aisyah, shahih): 'sungguh kematian ada sakaratnya' - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4449"
+        },
+        {
+          "nama": "Penjelasan hadits 'cinta bertemu Allah' (sakaratul maut) - Rumaysho",
+          "url": "https://rumaysho.com/3388-cinta-dunia-dan-takut-mati.html"
+        },
+        {
+          "nama": "Bahagia dengan Husnul Khatimah - Almanhaj",
+          "url": "https://almanhaj.or.id/10700-bahagia-dengan-husnul-khatimah-sengsara-dengan-suul-khatimah.html"
+        }
+      ]
+    }
+  ]
+}
