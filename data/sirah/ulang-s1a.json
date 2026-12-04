@@ -184,7 +184,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1a/sirah-01-eps-4-peristiwa-pembelahan-dada-di-masa.mp4",
       "poster": "video/sirah/ulang-s1a/01-eps-4-peristiwa-pembelahan-dada-di-masa.jpg",
       "video_durasi": 94.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 5,
@@ -361,7 +362,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1a/sirah-02-eps-5-wafatnya-ibunda-aminah-di-abwa.mp4",
       "poster": "video/sirah/ulang-s1a/02-eps-5-wafatnya-ibunda-aminah-di-abwa.jpg",
       "video_durasi": 92.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 6,
@@ -542,7 +544,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1a/sirah-03-eps-6-diasuh-kakek-abdul-muththalib-lalu.mp4",
       "poster": "video/sirah/ulang-s1a/03-eps-6-diasuh-kakek-abdul-muththalib-lalu.jpg",
       "video_durasi": 95.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 7,
@@ -715,7 +718,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1a/sirah-04-eps-7-perjalanan-dagang-ke-syam-dan-pend.mp4",
       "poster": "video/sirah/ulang-s1a/04-eps-7-perjalanan-dagang-ke-syam-dan-pend.jpg",
       "video_durasi": 89.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 8,
@@ -892,7 +896,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1a/sirah-05-eps-8-pemuda-jujur-bergelar-al-amin.mp4",
       "poster": "video/sirah/ulang-s1a/05-eps-8-pemuda-jujur-bergelar-al-amin.jpg",
       "video_durasi": 91.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     }
   ]
 }

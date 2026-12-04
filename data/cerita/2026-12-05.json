@@ -137,7 +137,14 @@
       ],
       "poster": "video/cerita/2026-12-05/01-why-sky-blue.jpg",
       "video_durasi": 76.14,
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-01-why-sky-blue.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-01-why-sky-blue.mp4",
+      "postdun": {
+        "post": "b48ae3a7-6629-4753-9f8e-6afcf8c2d215",
+        "t": "2026-12-04T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T06:00:00+07:00",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4"
+      }
     },
     {
       "id": "guess-axolotl",
@@ -290,7 +297,14 @@
       ],
       "poster": "video/cerita/2026-12-05/02-guess-axolotl.jpg",
       "video_durasi": 63.99,
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-02-guess-axolotl.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-02-guess-axolotl.mp4",
+      "postdun": {
+        "post": "40f440ac-18bc-4513-bcbd-4b7332706046",
+        "t": "2026-12-04T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T07:00:00+07:00",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4"
+      }
     },
     {
       "id": "why-snow-white",
@@ -424,7 +438,14 @@
       ],
       "poster": "video/cerita/2026-12-05/03-why-snow-white.jpg",
       "video_durasi": 69.46,
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-03-why-snow-white.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-03-why-snow-white.mp4",
+      "postdun": {
+        "post": "729e0903-c8c1-4036-997d-ece198cb5f05",
+        "t": "2026-12-04T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T08:00:00+07:00",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4"
+      }
     }
   ]
 }
