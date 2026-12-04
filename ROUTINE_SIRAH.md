@@ -27,7 +27,8 @@ episode hari ini dibuat, **naikkan `episode_terakhir`** ke nomor episode
 terakhir yang dibuat (ikut di commit yang sama), dan tambahkan
 `{"tanggal", "judul"}` tiap episode ke `data/riwayat_topik.json` → `sirah`. Kalau daftar Sebelum commit jalankan `python3 tools/cek_topik.py sirah data/sirah/<tanggal>.json` (harus "OK": tidak ada nomor/judul episode yang terulang).
 sudah habis, **Musim 1 tamat**: lanjut ke **Season 2 "Perjalanan Menuju Akhirat"** (lihat bagian di bawah,
-pakai `data/sirah/seri-s2.json`). Season 2 juga habis → jangan membuat episode baru, lapor `bos selesai "Season 2 tamat"`.
+pakai `data/sirah/seri-s2.json`). Kalau sisa Season 1 kurang dari 3, **sisa slot hari itu langsung diisi Season 2**
+(user, 4 Des 2026: 5 Des = Kisah Nabi Eps 32, Eps 33, lalu Akhirat Eps 1). Season 2 juga habis → jangan membuat episode baru, lapor `bos selesai "Season 2 tamat"`.
 Di awal tiap episode (setelah hook) ada kalimat sambung singkat dari episode
 sebelumnya ("Di episode sebelumnya, …"), kecuali Episode 1.
 
