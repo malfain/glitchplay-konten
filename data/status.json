@@ -57,9 +57,9 @@
       "t": "2026-12-04T06:11:40+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-04T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-04",
+      "t": "2026-12-04T07:48:50+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-04T07:48:50+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-04"
+    },
     {
       "t": "2026-12-04T07:41:44+07:00",
       "agen": "an_strategi",
@@ -432,13 +437,8 @@
       "t": "2026-12-04T04:07:57+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset Eps 29-31 selesai"
-    },
-    {
-      "t": "2026-12-04T04:05:39+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 29-31"
     }
   ],
-  "updated_at": "2026-12-04T07:41:44+07:00",
+  "updated_at": "2026-12-04T07:48:50+07:00",
   "kesimpulan_t": "2026-12-04T06:11:41+07:00"
 }
