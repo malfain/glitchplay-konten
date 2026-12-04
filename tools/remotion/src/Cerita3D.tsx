@@ -382,7 +382,7 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
         <div style={{ position: "absolute", left: 60, right: 60, top: 170, textAlign: "center", fontFamily: FREDOKA, fontWeight: 700, color: "#fff",
           scale: String(interpolate(lt, [0, 0.5], [0.5, 1], { ...clamp, easing: Easing.out(Easing.back(2)) })), opacity: interpolate(lt, [2.7, 3.2], [1, 0], clamp) }}>
           <div style={{ display: "inline-block", fontSize: 40, background: PINK, padding: "8px 26px", borderRadius: 999, border: `5px solid ${INK}`, marginBottom: 18 }}>{series}</div>
-          <div style={{ fontSize: 90, lineHeight: 1.03, textShadow: `0 8px 0 ${INK}` }}>{title}</div>
+          <div style={{ fontSize: 90, lineHeight: 1.03, WebkitTextStroke: `12px ${INK}`, paintOrder: "stroke", textShadow: `0 8px 0 ${INK}` }}>{title}</div>
         </div>
       ) : null}
       {cardLine?.card && !end ? (

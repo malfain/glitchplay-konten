@@ -122,8 +122,6 @@
           "Checked American spelling and consistent facts across lines, cards, and description"
         ]
       },
-      "poster": "video/cerita/2026-12-05/01-why-sky-blue.jpg",
-      "video_durasi": 76.14,
       "naskah_vo": [
         "Glitchy: Bubbles, look up! Why is the sky blue? Is somebody painting it?",
         "Bubbles: No painter, Glitchy! The answer is hiding in sunlight.",
@@ -137,6 +135,8 @@
         "Glitchy: So the sky is not paint. It is bouncing light! Wow!",
         "Bubbles: And a clean sky is something we can all help keep, by taking care of our air!"
       ],
+      "poster": "video/cerita/2026-12-05/01-why-sky-blue.jpg",
+      "video_durasi": 76.14,
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-01-why-sky-blue.mp4"
     },
     {
@@ -274,8 +274,6 @@
           "No call to comment; ending uses 'See you next time!'"
         ]
       },
-      "poster": "video/cerita/2026-12-05/02-guess-axolotl.jpg",
-      "video_durasi": 63.99,
       "naskah_vo": [
         "Glitchy: Mystery box time! Bubbles, can you guess today's animal?",
         "Bubbles: Ooh, give me a clue!",
@@ -290,6 +288,8 @@
         "Glitchy: Wow, an animal with a built-in smile and superpowers!",
         "Bubbles: But wild axolotls are very rare. Keeping water clean helps them stay safe."
       ],
+      "poster": "video/cerita/2026-12-05/02-guess-axolotl.jpg",
+      "video_durasi": 63.99,
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-02-guess-axolotl.mp4"
     },
     {
@@ -409,8 +409,6 @@
           "No call to comment"
         ]
       },
-      "poster": "video/cerita/2026-12-05/03-why-snow-white.jpg",
-      "video_durasi": 69.46,
       "naskah_vo": [
         "Glitchy: Brrr! Bubbles, snow is so white! Is it made of white paint?",
         "Bubbles: Ha! No paint, Glitchy. Snow is made of tiny ice crystals.",
@@ -424,6 +422,8 @@
         "Bubbles: So snow is clear ice, bouncing light, dressed up in white.",
         "Glitchy: Brrr! Time to put on a warm hat and go play in the snow!"
       ],
+      "poster": "video/cerita/2026-12-05/03-why-snow-white.jpg",
+      "video_durasi": 69.46,
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-05/kids-2026-12-05-03-why-snow-white.mp4"
     }
   ]
