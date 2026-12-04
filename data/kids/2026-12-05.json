@@ -239,7 +239,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/kids-01-6-fakta-seru-cheetah-lari-100-km-jam-3-d.mp4",
+      "poster": "video/kids/2026-12-05/01-6-fakta-seru-cheetah-lari-100-km-jam-3-d.jpg",
+      "video_durasi": 100.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Bumi & Cuaca",
@@ -486,7 +490,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/kids-02-6-fakta-seru-awan-seberat-500-ton-kabut.mp4",
+      "poster": "video/kids/2026-12-05/02-6-fakta-seru-awan-seberat-500-ton-kabut.jpg",
+      "video_durasi": 97.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
