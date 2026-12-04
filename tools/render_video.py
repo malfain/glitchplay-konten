@@ -1448,7 +1448,8 @@ def hook_text(item):
 
 
 KIDS3D = ("luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus")
-SIRAH_SCENES = ("malam", "gurun", "kabah", "gua", "madinah")
+SIRAH_SCENES = ("malam", "gurun", "kabah", "gua", "madinah",  # Season 2 "Perjalanan Menuju Akhirat" (AkhiratScene.tsx):
+                "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
 
 
 def kids3d_for(prompt, n):
@@ -1990,8 +1991,9 @@ def heal_index(date, items):
         ix.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"index: {date} ditambahkan ke {ix.relative_to(ROOT)}")
     if CH["theme"] == "sirah":
-        sf = ROOT / CH["data"] / "seri.json"
-        eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit()]
+        s2 = any(str(it.get("musim")) == "2" for it in items)  # Season 2 "Perjalanan Menuju Akhirat" counts on its own
+        sf = ROOT / CH["data"] / ("seri-s2.json" if s2 else "seri.json")
+        eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit() and (str(it.get("musim")) == "2") == s2]
         if eps and sf.exists():
             seri = json.loads(sf.read_text(encoding="utf-8"))
             if int(seri.get("episode_terakhir", 0)) < max(eps):

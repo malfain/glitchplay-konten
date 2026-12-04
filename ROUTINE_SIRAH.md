@@ -26,7 +26,8 @@ diupload). Judul/tema episode = `episode[nomor - 1]` di file yang sama. Setelah
 episode hari ini dibuat, **naikkan `episode_terakhir`** ke nomor episode
 terakhir yang dibuat (ikut di commit yang sama), dan tambahkan
 `{"tanggal", "judul"}` tiap episode ke `data/riwayat_topik.json` → `sirah`. Kalau daftar Sebelum commit jalankan `python3 tools/cek_topik.py sirah data/sirah/<tanggal>.json` (harus "OK": tidak ada nomor/judul episode yang terulang).
-sudah habis, jangan membuat episode baru: lapor `bos selesai "Musim 1 tamat"`.
+sudah habis, **Musim 1 tamat**: lanjut ke **Season 2 "Perjalanan Menuju Akhirat"** (lihat bagian di bawah,
+pakai `data/sirah/seri-s2.json`). Season 2 juga habis → jangan membuat episode baru, lapor `bos selesai "Season 2 tamat"`.
 Di awal tiap episode (setelah hook) ada kalimat sambung singkat dari episode
 sebelumnya ("Di episode sebelumnya, …"), kecuali Episode 1.
 
@@ -235,3 +236,49 @@ ada ciri wajah di prompt, `sumber` ≥ 2 URL. Validasi JSON, commit
 
 Sebelum memilih topik, baca `data/analisa/` file tanggal terbaru (kalau ada): `temuan` dan `rekomendasi` dengan
 `"untuk": "kisah_nabi"`. Ikuti rekomendasinya selama tidak melanggar aturan di file ini (aturan di file ini selalu menang).
+
+## Season 2: "Perjalanan Menuju Akhirat" (user, 4 Des 2026)
+
+Dimulai begitu Season 1 (Kisah Nabi, 33 episode) tamat. Tema: perjalanan manusia **mulai dari pencabutan nyawa**
+(sakaratul maut; permintaan user), alam kubur, tiupan sangkakala, kebangkitan,
+Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semua aturan di atas tetap berlaku
+(sumber sahih, adab, hook, naskah, QC, 3 episode per hari), dengan perbedaan ini:
+
+- **Daftar & nomor**: `data/sirah/seri-s2.json` (bukan `seri.json`). Nomor episode mulai dari **1**; episode
+  berikutnya = `episode_terakhir` di `seri-s2.json` + 1, lalu naikkan angka itu. Tiap item diberi `"musim": 2`.
+  Tulis di `riwayat_topik.json` → `sirah` dengan judul "Akhirat Eps <n>: …". Episode 1 tidak punya
+  "Di episode sebelumnya"; boleh 1 kalimat bahwa Kisah Nabi ﷺ Season 1 sudah tamat dan ini season baru.
+- **Judul**: `judul` = "Akhirat Eps <n>: <judul_episode>", YouTube `judul` = "<hook> | Menuju Akhirat Eps <n> #Shorts".
+  Jangan pakai kata "Kisah Nabi Eps" di Season 2 (supaya cek dobel tidak tertukar dengan Season 1).
+  Hashtag: #hariakhir #akhirat #pengingat (+ #glitchplay boleh).
+- **Dalil wajib tampil**: setiap klaim tentang hari akhir harus dari **ayat Al-Qur'an atau hadits shahih/hasan**
+  (sebut perawi: "HR. Bukhari", "HR. Muslim no. …", "QS. Az-Zumar: 68"). Riwayat lemah, israiliyat, dan kisah
+  populer tanpa sanad **tidak dipakai**. Sumber dalil tampil di layar lewat `teks_layar` (mis. "HR. Muslim",
+  "QS. Yasin: 51"), minimal 1 kartu per dalil yang dikutip. Terjemahan ayat/hadits dikutip dari situs
+  terpercaya (Kemenag/quran.kemenag.go.id, sunnah.com, NU Online, Rumaysho, Muslim.or.id), jangan diparafrasekan
+  sampai maknanya bergeser.
+- **Sumber yang jelas (user, 4 Des 2026)**: tiap dalil di `sumber` wajib lengkap: nama kitab + **nomor hadits**
+  (mis. "Shahih Bukhari no. 6510", "Shahih Muslim no. 2864") atau surah:ayat, plus derajatnya (shahih/hasan) dan
+  siapa yang menilai kalau bukan Bukhari/Muslim (mis. "dishahihkan Al-Albani"). URL harus halaman dalil itu sendiri
+  dari hasil WebSearch (sunnah.com, quran.kemenag.go.id, NU Online, Rumaysho, Muslim.or.id, Islamweb, Dorar),
+  bukan blog/forum/video tanpa rujukan, dan dicocokkan di **minimal 2 situs**. Dalil yang nomor/derajatnya tidak
+  bisa dipastikan → tidak dipakai, ganti dalil lain. Tulis daftar dalil + nomor juga di `youtube.deskripsi`.
+- **Nada**: mengingatkan dengan lembut, penuh harap (raja') sekaligus takut (khauf); tidak menakut-nakuti
+  berlebihan, tidak menghakimi orang/kelompok, tidak menentukan waktu kiamat. Penutup: hikmah + amalan kecil
+  yang bisa dilakukan hari ini, lalu ajakan subscribe + judul episode berikutnya.
+- **Visual: animasi siluet Glitchplay** (tanpa gambar AI, tanpa kuota): **setiap** adegan wajib diberi `"3d"`
+  dari daftar ini (tetap isi `prompt` pendek sebagai cadangan):
+  `ajal` (lilin di kamar gelap meredup, cahayanya naik perlahan ke jendela) · `jenazah` (iring-iringan siluet
+  memikul keranda tertutup menuju pemakaman saat senja) ·
+  `sangkakala` (langit malam, gelombang cahaya, debu naik) · `kubur` (siluet bangkit dari tanah) ·
+  `mahsyar` (lautan manusia di padang luas, matahari merah) · `matahari` (matahari sangat dekat di atas kerumunan) ·
+  `keringat` (empat siluet, air setinggi mata kaki sampai leher) · `naungan` (kelompok bercahaya di bawah naungan) ·
+  `catatan` (lembaran catatan amal beterbangan) · `mizan` (timbangan emas berayun) · `telaga` (telaga biru
+  di malam berbintang) · `shirath` (jembatan tipis di atas cahaya merah, siluet menyeberang dengan kecepatan beda) ·
+  `cahaya` (berkas cahaya hijau di atas orang-orang beriman) · `renungan` (satu siluet merenung, butir cahaya) ·
+  juga boleh `malam`, `gurun`, `kabah`, `gua`, `madinah` dari Season 1. 7–9 adegan, variasikan (jangan satu adegan
+  dipakai lebih dari 2x per episode).
+- **Batas gambar**: tokoh hanya siluet tanpa wajah. **Allah, para Nabi, dan malaikat tidak pernah digambarkan**
+  (syafaat, Jibril, malaikat maut, Munkar-Nakir, Malik, Ridwan: cukup disebut di narasi; adegannya suasana saja).
+  Orang yang sedang sakaratul maut **tidak digambar** (pakai `ajal`/`renungan`/`malam`); jenazah hanya keranda tertutup.
+  Surga dan neraka tidak digambar secara harfiah: cukup cahaya/warna (`cahaya`, `shirath`).

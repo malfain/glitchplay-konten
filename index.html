@@ -679,7 +679,7 @@ const AGENTS = {
 // 3 divisi (permintaan user, 1 Des 2026); Bos Glitch memimpin semuanya
 const DIVISI = [
   { id: "ig", nama: "📸 Divisi Instagram", sub: "@glitchplayclips", ids: ["radar", "detektif", "strategist", "narator", "copywriter", "affiliate", "qc", "studio", "editor"] },
-  { id: "yt", nama: "▶️ Divisi YouTube", sub: "Kisah Nabi ﷺ + fakta anak", ids: ["yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor"] },
+  { id: "yt", nama: "▶️ Divisi YouTube", sub: "Kisah Nabi ﷺ / Menuju Akhirat + fakta anak", ids: ["yt_riset", "yt_naskah", "yt_qc", "asisten", "yt_editor"] },
   { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
   { id: "gk", nama: "🌍 Divisi Glitchplay Kids", sub: "YouTube @glitchplaykids · animasi 3D (EN)", ids: ["gk_penulis", "gk_bahasa", "gk_animator", "gk_editor"] },
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
@@ -935,7 +935,7 @@ function renderItem(it, n, ctx) {
       const m = document.createElement("div");
       m.className = "mfk";
       m.innerHTML = "👤 Saat upload di YouTube Studio, pilih <b>“Tidak, ini tidak dibuat untuk anak-anak”</b>.<br>🤖 Video ini pakai ilustrasi AI: di bagian <b>“Konten yang diubah”</b> pilih <b>Ya</b>." +
-        (it.episode ? "<br>📂 Masukkan ke playlist <b>“Kisah Nabi Muhammad ﷺ”</b> supaya penonton lanjut ke episode berikutnya." : "");
+        (it.episode ? "<br>📂 Masukkan ke playlist <b>“" + (String(it.musim) === "2" ? "Perjalanan Menuju Akhirat" : "Kisah Nabi Muhammad ﷺ") + "”</b> supaya penonton lanjut ke episode berikutnya." : "");
       el.appendChild(m);
     }
     if (y.made_for_kids) {
@@ -1626,7 +1626,7 @@ async function drawAnalisa() {
     try { an = await getJSON(`data/analisa/${d}.json`); break; } catch {}
   }
   if (!yt && !an) { box.hidden = true; return; }
-  const NAMA = { sirah: "▶️ Glitchplay · Kisah Nabi ﷺ", kids: "▶️ GlitchPlayClips · fakta anak", gkids: "🌍 Glitchplay Kids · English" };
+  const NAMA = { sirah: "▶️ Glitchplay · Kisah Nabi ﷺ & Menuju Akhirat", kids: "▶️ GlitchPlayClips · fakta anak", gkids: "🌍 Glitchplay Kids · English" };
   const chs = Object.entries(yt?.channels || {}).map(([k, c]) => {
     const vids = (c.videos || []).filter((v) => v.views != null);
     const total = vids.reduce((a, v) => a + v.views, 0);

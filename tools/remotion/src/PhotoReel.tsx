@@ -16,6 +16,7 @@ const G_PINK = "#ff3a6e";
 const G_TEAL = "#0e1b21";
 import type { Beat } from "./schema";
 import { Kids3D, KIDS3D_KINDS, type Kids3DKind } from "./Kids3D";
+import { AkhiratScene, AKHIRAT_KINDS, type AkhiratKind } from "./AkhiratScene";
 
 // "Documentary" Shorts: full-bleed AI photos with a slow Ken Burns move, big word-by-word captions (active word yellow),
 // voiceover. Scenes and caption words carry their own start/end seconds (computed by tools/render_video.py).
@@ -28,7 +29,8 @@ export const photoReelSchema = z.object({
   total: z.number(),
   scenes: z.array(z.object({ src: z.string(), start: z.number(), end: z.number(), video: z.boolean().optional(), cut: z.boolean().optional(), light: z.boolean().optional(),
     heads: z.array(z.object({ x: z.number(), y: z.number(), r: z.number(), white: z.boolean().optional() })).optional(),
-    vector: z.enum(["malam", "gurun", "kabah", "gua", "madinah", "luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus"]).optional() })),
+    vector: z.enum(["malam", "gurun", "kabah", "gua", "madinah", "luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus",
+      "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan"]).optional() })),
   words: z.array(z.object({ text: z.string(), start: z.number(), end: z.number(), chunk: z.number() })),
   label: z.string().optional(),
   hook: z.string().optional(),
@@ -69,6 +71,8 @@ export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avat
         >
           {s.vector && KIDS3D_KINDS.includes(s.vector as Kids3DKind) ? (
             <Kids3D kind={s.vector as Kids3DKind} dur={s.end - s.start + FADE} />
+          ) : s.vector && AKHIRAT_KINDS.includes(s.vector as AkhiratKind) ? (
+            <AkhiratScene kind={s.vector as AkhiratKind} index={i} dur={s.end - s.start + FADE} />
           ) : s.vector ? (
             <SirahBackdrop kind={s.vector as "malam" | "gurun" | "kabah" | "gua" | "madinah"} index={i} dur={s.end - s.start + FADE} />
           ) : (

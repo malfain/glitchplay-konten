@@ -76,6 +76,9 @@ Untuk tiap item, **lolos hanya kalau semua benar**:
      `data/sirah/*.json`. Kalau episode itu sudah pernah masuk Postdun
      (status apa pun), **jangan upload**: catat `"postdun": {"status": "dobel", "alasan": "Eps <N> sudah ada (<uuid>)"}`.
      Dua item dengan nomor episode sama di data = hanya yang pertama yang diproses.
+     **Season 2 "Perjalanan Menuju Akhirat"** (item `"musim": 2`, judul "Akhirat Eps <N>", mulai 6 Des 2026): nomornya
+     mulai dari 1 lagi, jadi semua cek dobel & urutan memakai teks **"Akhirat Eps <N>"** (bukan "Eps <N>"), dan hanya
+     dibandingkan dengan item Season 2. Akhirat Eps 1 boleh langsung dijadwalkan setelah Kisah Nabi Eps 33.
    - **Urutan**: episode N dijadwalkan **setelah** episode N−1 (jam tayang lebih lambat). Kalau Eps N−1 belum
      terjadwal/terbit, Eps N jadi draft dengan status **`menunggu`** dan alasan "menunggu Eps N−1" (dicek ulang tiap jadwal).
    - **IG**: judul/berita yang sama tidak boleh dijadwalkan dua kali: cek `list-posts` channel Instagram

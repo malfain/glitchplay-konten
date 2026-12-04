@@ -87,8 +87,10 @@ def main():
                 if age <= 60 and shared:
                     why = "tema sama dalam 60 hari: " + ", ".join(sorted(shared))
             else:
+                # Season 2 is "Akhirat Eps <n>": its numbers start at 1 again, so compare within the same season only
                 ep = re.search(r"Eps\s*(\d+)", t)
-                if t.lower() == h["judul"].strip().lower() or (ep and re.search(rf"Eps\s*{ep[1]}\b", h["judul"])):
+                same_season = t.lower().startswith("akhirat") == h["judul"].strip().lower().startswith("akhirat")
+                if t.lower() == h["judul"].strip().lower() or (ep and same_season and re.search(rf"Eps\s*{ep[1]}\b", h["judul"])):
                     why = "episode sudah pernah dibuat"
             if why:
                 problems.append(f"[{i}] {t}\n     bentrok dengan {h['tanggal']}: {h['judul']}\n     ({why})")
