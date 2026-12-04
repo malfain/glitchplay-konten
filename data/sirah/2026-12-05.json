@@ -270,7 +270,11 @@
           "nama": "Inilah Isi Khutbah Wada' Nabi di Padang Arafah - Hidayatullah",
           "url": "https://hidayatullah.com/kajian/2023/06/27/253837/inilah-isi-khutbah-wada-nabi-muhammad-%EF%B7%BA-di-padang-arafah.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-01-eps-32-haji-wada-haji-perpisahan.mp4",
+      "poster": "video/sirah/2026-12-05/01-eps-32-haji-wada-haji-perpisahan.jpg",
+      "video_durasi": 100.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 33,
@@ -564,7 +568,11 @@
           "nama": "Detik-detik Wafatnya Rasulullah - PERSIS",
           "url": "https://persis.or.id/news/read/detik-detik-wafatnya-muhammad-rasulullah-saw"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-02-eps-33-wafatnya-rasulullah.mp4",
+      "poster": "video/sirah/2026-12-05/02-eps-33-wafatnya-rasulullah.jpg",
+      "video_durasi": 114.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 1,
@@ -855,7 +863,11 @@
           "nama": "Bahagia dengan Husnul Khatimah - Almanhaj",
           "url": "https://almanhaj.or.id/10700-bahagia-dengan-husnul-khatimah-sengsara-dengan-suul-khatimah.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.mp4",
+      "poster": "video/sirah/2026-12-05/03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.jpg",
+      "video_durasi": 91.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
