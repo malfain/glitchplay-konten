@@ -1,0 +1,962 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Event",
+      "judul": "Drake konser di Fortnite, pertama dalam tiga tahun",
+      "ringkasan": "Drake jadi headliner konser dan live event Out of Time di Fortnite pada Sabtu 5 Desember jam 2 siang ET; banyak media menyebut dia juga Captain X.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Drake konser di Fortnite, pertama dalam tiga tahun",
+        "tiga_detik": "Drake bakal manggung di dalam Fortnite!",
+        "layar": "KONSER SEKALI SAJA!",
+        "visual": "Panggung neon raksasa di pulau Fortnite"
+      },
+      "hook_layar": "KONSER SEKALI SAJA!",
+      "judul_cover": "*DRAKE* MANGGUNG DI *FORTNITE*, KONSER SEKALI SAJA BUAT GAMER!",
+      "skor_viral": 9,
+      "jam_posting": "19:30",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Fortnite",
+          "prompt": "A giant neon concert stage floating over a colorful island at dusk, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Fortnite",
+          "prompt": "A glowing countdown clock on a dark stage with purple lights, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A huge crowd of fans from behind with phones raised toward a bright stage, no faces"
+        },
+        {
+          "kalimat": 5,
+          "game": "Fortnite",
+          "prompt": "A mysterious masked silhouette on a stage in blue smoke, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Gold coins raining down in a dark treasure cave, cinematic"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Drake manggung di dalam Fortnite, sekali aja! 🎤 Acara Out of Time di Fortnite jadi konser dan live event pertama Drake setelah tiga tahun, Sabtu 5 Desember jam 2 siang waktu Amerika Timur. Banyak media menyebut dia juga si misterius Captain X, tapi sebagian menulis Epic belum konfirmasi soal itu. Skin Drake diperkirakan hadir bareng Fortnite Infinite Season 1 setelah acara. Kamu bakal nonton konsernya di Fortnite? Tag temen mabarmu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fortnite",
+        "#drake",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.gg",
+          "url": "https://esports.gg/news/fortnite/drake-fortnite-concert/"
+        },
+        {
+          "nama": "The Loadout",
+          "url": "https://theloadout.com/drake-is-fortnites-captain-x-with-a-live-concert-on-december-5"
+        },
+        {
+          "nama": "Digital Music News",
+          "url": "https://www.digitalmusicnews.com/2026/12/03/drake-headline-fortnite-concert-2026/"
+        },
+        {
+          "nama": "Rolling Out",
+          "url": "https://rollingout.com/2026/12/04/drake-fortnite-out-of-time-concert/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset biar suara konser di Fortnite kerasa nendang."
+        }
+      ],
+      "naskah_vo": [
+        "Drake bakal manggung di dalam Fortnite!",
+        "Namanya Out of Time, konser dan live event sekali saja.",
+        "Jadwalnya Sabtu lima Desember, jam dua siang waktu Amerika Timur.",
+        "Itu pertunjukan pertama Drake setelah tiga tahun.",
+        "Banyak media bilang Drake juga si misterius Captain X.",
+        "Tapi sebagian bilang, Epic belum konfirmasi soal itu.",
+        "Skin Drake diperkirakan hadir bareng Fortnite Infinite Season satu.",
+        "Sebelum acara, Pirate Tokens jatuh sepuluh kali lebih sering.",
+        "Siapin akun, jangan telat masuk lobi!",
+        "Tag temen yang mau nonton Drake bareng!"
+      ],
+      "subtitle": [
+        "Drake bakal manggung di dalam Fortnite!",
+        "Namanya Out of Time, konser dan live event sekali saja.",
+        "Jadwalnya Sabtu 5 Desember, jam 2 siang waktu Amerika Timur.",
+        "Itu pertunjukan pertama Drake setelah 3 tahun.",
+        "Banyak media bilang Drake juga si misterius Captain X.",
+        "Tapi sebagian bilang, Epic belum konfirmasi soal itu.",
+        "Skin Drake diperkirakan hadir bareng Fortnite Infinite Season 1.",
+        "Sebelum acara, Pirate Tokens jatuh 10 kali lebih sering.",
+        "Siapin akun, jangan telat masuk lobi!",
+        "Tag temen yang mau nonton Drake bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DRAKE DI FORTNITE!",
+          "visual": "panggung neon"
+        },
+        {
+          "t": "0:04",
+          "teks": "OUT OF TIME",
+          "visual": "judul event"
+        },
+        {
+          "t": "0:08",
+          "teks": "5 DES, 2 SIANG ET",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:13",
+          "teks": "TAMPIL PERTAMA 3 TAHUN",
+          "visual": "konser"
+        },
+        {
+          "t": "0:18",
+          "teks": "CAPTAIN X = DRAKE?",
+          "visual": "misteri"
+        },
+        {
+          "t": "0:24",
+          "teks": "TAG TEMENMU",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Streamer",
+      "judul": "IShowSpeed balik ke Indonesia lewat Asia Tour Part 2",
+      "ringkasan": "IShowSpeed mengumumkan Asia Tour Part 2 mulai 7 Desember 2026 ke 13 negara, dan Indonesia masuk daftar; kota dan tanggalnya belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "IShowSpeed balik ke Indonesia lewat Asia Tour Part 2",
+        "tiga_detik": "IShowSpeed bakal mampir ke Indonesia lagi!",
+        "layar": "TUR 13 NEGARA ASIA!",
+        "visual": "Peta Asia dengan garis rute menyala"
+      },
+      "hook_layar": "TUR 13 NEGARA ASIA!",
+      "judul_cover": "*ISHOWSPEED* KELILING 13 NEGARA ASIA, *INDONESIA* MASUK RUTE!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A glowing world map with route lines across Asia on a dark screen, cinematic"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A livestream camera on a tripod on a busy Asian street at night, neon signs, no faces, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Jakarta skyline at night with light trails of traffic, cinematic"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A phone screen showing a livestream countdown glow in a dark room, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A crowd of fans seen from behind holding phones up in a city plaza at night"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "An airplane wing over sunset clouds, cinematic"
+        }
+      ],
+      "caption": "IShowSpeed bakal mampir ke Indonesia lagi! 🔥 Dia mengumumkan Asia Tour Part 2 yang keliling 13 negara dan Indonesia resmi masuk daftar. Siaran pertama tur ini dijadwalkan 7 Desember jam 11.00 WIB, tapi kota dan tanggal di Indonesia belum diumumkan. Pantau terus kanal resmi IShowSpeed ya. Kamu pengin dia mampir ke kota mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ishowspeed",
+        "#streamer",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "IDN Times",
+          "url": "https://www.idntimes.com/hype/entertainment/ishowspeed-umumkan-tur-asia-part-2-bakal-ke-indonesia-lagi-00-sd4vv-plndkh"
+        },
+        {
+          "nama": "Time Today",
+          "url": "https://timetoday.id/2026/12/04/ishowspeed-umumkan-asia-tour-part-2-indonesia-masuk-daftar-kunjungan/"
+        },
+        {
+          "nama": "Bola.com",
+          "url": "https://www.bola.com/ragam/read/8348604/siap-bikin-heboh-lagi-ishowspeed-umumkan-tur-irl-asia-indonesia-masuk-daftar-kunjungan"
+        },
+        {
+          "nama": "Media Kompeten",
+          "url": "https://www.mediakompeten.co.id/ishowspeed-tur-asia-indonesia"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless buat setup nonton live stream di laptop atau PC."
+        }
+      ],
+      "naskah_vo": [
+        "IShowSpeed bakal mampir ke Indonesia lagi!",
+        "Dia umumkan Asia Tour Part dua, keliling tiga belas negara.",
+        "Indonesia resmi masuk daftar kunjungan.",
+        "Ini kunjungan kedua setelah sekitar dua tahun.",
+        "Siaran pertama tur ini mulai tujuh Desember, jam sebelas WIB.",
+        "Tapi kota dan tanggal di Indonesia belum diumumkan.",
+        "Jadi pantau terus kanal resmi dia buat kabar jadwalnya.",
+        "Bayangin kalau dia mampir ke kotamu!",
+        "Tag temen yang bakal nongkrong nonton langsung!",
+        "Siap-siap, IShowSpeed segera mendarat!"
+      ],
+      "subtitle": [
+        "IShowSpeed bakal mampir ke Indonesia lagi!",
+        "Dia umumkan Asia Tour Part 2, keliling 13 negara.",
+        "Indonesia resmi masuk daftar kunjungan.",
+        "Ini kunjungan kedua setelah sekitar 2 tahun.",
+        "Siaran pertama tur ini mulai 7 Desember, jam 11.00 WIB.",
+        "Tapi kota dan tanggal di Indonesia belum diumumkan.",
+        "Jadi pantau terus kanal resmi dia buat kabar jadwalnya.",
+        "Bayangin kalau dia mampir ke kotamu!",
+        "Tag temen yang bakal nongkrong nonton langsung!",
+        "Siap-siap, IShowSpeed segera mendarat!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ISHOWSPEED KE INDONESIA!",
+          "visual": "peta Asia"
+        },
+        {
+          "t": "0:04",
+          "teks": "ASIA TOUR PART 2",
+          "visual": "judul tur"
+        },
+        {
+          "t": "0:08",
+          "teks": "13 NEGARA",
+          "visual": "peta"
+        },
+        {
+          "t": "0:13",
+          "teks": "MULAI 7 DES, 11.00 WIB",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:18",
+          "teks": "KOTA BELUM DIUMUMKAN",
+          "visual": "status"
+        },
+        {
+          "t": "0:25",
+          "teks": "TAG TEMENMU",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Activision beli studio baru buat garap Halo berikutnya",
+      "ringkasan": "Activision mengakuisisi Methodical Games (Raleigh, didirikan 2022 oleh mantan Infinity Ward dan Respawn) untuk memimpin game Halo berikutnya; studio ini belum merilis atau mengumumkan game apa pun.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Activision beli studio baru buat garap Halo berikutnya",
+        "tiga_detik": "Halo berikutnya dipegang studio yang belum punya game!",
+        "layar": "HALO PINDAH TANGAN!",
+        "visual": "Master Chief berdiri di depan gedung studio"
+      },
+      "hook_layar": "HALO PINDAH TANGAN!",
+      "judul_cover": "*HALO* BERIKUTNYA DIGARAP *METHODICAL GAMES*, STUDIO YANG BELUM PUNYA GAME",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Halo: The Master Chief Collection",
+          "prompt": "A lone armored space soldier standing before a futuristic glass studio building at dusk, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Halo: The Master Chief Collection",
+          "prompt": "A handshake between two silhouettes in a modern corporate office with city lights, no faces"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A modern small game studio office with monitors and warm lights at night, no faces, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "An empty game developer desk with a glowing blank monitor, cinematic"
+        },
+        {
+          "kalimat": 5,
+          "game": "Halo: The Master Chief Collection",
+          "prompt": "A sci-fi ring-shaped structure floating in space, cinematic"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A gamer on a sofa staring at a TV with a question mark glow, no text"
+        }
+      ],
+      "caption": "Halo berikutnya dipegang studio yang belum punya game! 👀 Activision mengakuisisi Methodical Games, studio di Raleigh yang berdiri 2022 oleh mantan developer Infinity Ward dan Respawn, dan diumumkan 3 Desember. Ini lanjutan keputusan Xbox September lalu yang mengalihkan Halo berikutnya ke Activision, sementara Halo Studios tetap mendukung game Halo yang sekarang. Methodical sendiri belum merilis atau mengumumkan game apa pun. Kamu pengin Halo berikutnya kayak gimana? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#halo",
+        "#xbox",
+        "#activision",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Windows Central",
+          "url": "https://www.windowscentral.com/gaming/halo/xbox-and-activision-acquire-methodical-games-to-lead-halo-respawn-and-infinity-ward-alumni-in-tow"
+        },
+        {
+          "nama": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game"
+        },
+        {
+          "nama": "TechRaptor",
+          "url": "https://techraptor.net/gaming/news/xbox-acquires-methodical-games-and-primes-new-halo-game-with-studio"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat main game FPS di PC dengan kontrol yang presisi."
+        }
+      ],
+      "naskah_vo": [
+        "Halo berikutnya dipegang studio yang belum punya game!",
+        "Activision resmi beli Methodical Games, diumumkan tanggal tiga Desember.",
+        "Studio ini berbasis di Raleigh, Amerika, berdiri dua ribu dua puluh dua.",
+        "Pendirinya mantan developer Infinity Ward dan Respawn.",
+        "Sejauh ini mereka belum rilis atau umumin satu game pun.",
+        "Ini lanjutan keputusan Xbox September lalu, Halo dialihkan ke Activision.",
+        "Halo Studios tetap bantu garap game Halo yang sekarang.",
+        "Bakal kayak apa ya, versi mereka?",
+        "Komen: kamu pengin Halo berikutnya kayak gimana?"
+      ],
+      "subtitle": [
+        "Halo berikutnya dipegang studio yang belum punya game!",
+        "Activision resmi beli Methodical Games, diumumkan tanggal 3 Desember.",
+        "Studio ini berbasis di Raleigh, Amerika, berdiri 2022.",
+        "Pendirinya mantan developer Infinity Ward dan Respawn.",
+        "Sejauh ini mereka belum rilis atau umumin satu game pun.",
+        "Ini lanjutan keputusan Xbox September lalu, Halo dialihkan ke Activision.",
+        "Halo Studios tetap bantu garap game Halo yang sekarang.",
+        "Bakal kayak apa ya, versi mereka?",
+        "Komen: kamu pengin Halo berikutnya kayak gimana?"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "HALO PINDAH TANGAN!",
+          "visual": "Master Chief"
+        },
+        {
+          "t": "0:04",
+          "teks": "ACTIVISION BELI METHODICAL",
+          "visual": "logo studio"
+        },
+        {
+          "t": "0:09",
+          "teks": "RALEIGH, BERDIRI 2022",
+          "visual": "kota"
+        },
+        {
+          "t": "0:14",
+          "teks": "EKS INFINITY WARD + RESPAWN",
+          "visual": "developer"
+        },
+        {
+          "t": "0:19",
+          "teks": "BELUM ADA GAME RILIS",
+          "visual": "status"
+        },
+        {
+          "t": "0:25",
+          "teks": "KOMEN: HALO IDAMANMU",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Palworld Side by Side rilis 15 Desember, bos tower bisa direkrut",
+      "ringkasan": "Pocketpair mengonfirmasi update Palworld 1.1 Side by Side rilis Selasa 15 Desember 2026, gratis untuk pemilik game di PS5, Xbox, dan PC; fitur utamanya merekrut bos tower sebagai sekutu.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Palworld Side by Side rilis 15 Desember, bos tower bisa direkrut",
+        "tiga_detik": "Di Palworld, bos tower sekarang bisa direkrut!",
+        "layar": "BOS JADI TEMAN!",
+        "visual": "Pal raksasa berdiri di puncak tower"
+      },
+      "hook_layar": "BOS JADI TEMAN!",
+      "judul_cover": "*PALWORLD SIDE BY SIDE* RILIS 15 DESEMBER, BOS TOWER BISA JADI TEMAN!",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Palworld",
+          "prompt": "A cute creature catcher hero standing next to a giant friendly monster on a tower rooftop, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Palworld",
+          "prompt": "A calendar page glowing on a dark desk with a game console nearby, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Palworld",
+          "prompt": "Console controller, gaming PC and phone on a desk with neon lights"
+        },
+        {
+          "kalimat": 5,
+          "game": "Palworld",
+          "trailer": true,
+          "prompt": "A tall fantasy tower in a green open world with glowing monsters at dusk, cinematic"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A group of gamers discussing around a table with laptops, no faces, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Di Palworld, bos tower sekarang bisa direkrut! 🔥 Pocketpair mengonfirmasi update 1.1 Side by Side rilis Selasa 15 Desember 2026, gratis untuk pemilik game di PS5, Xbox, dan PC lewat Steam. Fitur utamanya merekrut bos tower sebagai sekutu, dengan beberapa nama yang disebut seperti Zoe, Lily, Saya, dan Marcus. Pocketpair menyebut ini update berdasarkan masukan komunitas. Kabarnya Palworld juga lagi diskon 30% di Steam. Bos tower mana yang pengin kamu rekrut? Tag temen mabarmu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#palworld",
+        "#pocketpair",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "The Gamer",
+          "url": "https://www.thegamer.com/palworld-1-1-side-by-side-update-details/"
+        },
+        {
+          "nama": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/pocketpair-announces-the-palworld-side-by-side-update/"
+        },
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/04/palworld-side-by-side-update-release-date/"
+        },
+        {
+          "nama": "Games.gg",
+          "url": "https://games.gg/news/palworld-side-by-side-update/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless buat main Palworld di PC atau laptop dengan kontrol nyaman."
+        }
+      ],
+      "naskah_vo": [
+        "Di Palworld, bos tower sekarang bisa direkrut!",
+        "Pocketpair umumin update Side by Side, versi satu koma satu.",
+        "Rilisnya Selasa, lima belas Desember.",
+        "Gratis buat yang udah punya gamenya.",
+        "Tersedia di PS5, Xbox, dan PC lewat Steam.",
+        "Fitur utamanya, rekrut bos tower jadi sekutu.",
+        "Beberapa nama yang disebut, Zoe, Lily, Saya, dan Marcus.",
+        "Pocketpair bilang, ini update berdasarkan masukan komunitas.",
+        "Sambil nunggu, Palworld katanya lagi diskon tiga puluh persen di Steam.",
+        "Tag temen yang mau rekrut bos tower bareng!"
+      ],
+      "subtitle": [
+        "Di Palworld, bos tower sekarang bisa direkrut!",
+        "Pocketpair umumin update Side by Side, versi 1.1.",
+        "Rilisnya Selasa, 15 Desember.",
+        "Gratis buat yang udah punya gamenya.",
+        "Tersedia di PS5, Xbox, dan PC lewat Steam.",
+        "Fitur utamanya, rekrut bos tower jadi sekutu.",
+        "Beberapa nama yang disebut, Zoe, Lily, Saya, dan Marcus.",
+        "Pocketpair bilang, ini update berdasarkan masukan komunitas.",
+        "Sambil nunggu, Palworld katanya lagi diskon 30% di Steam.",
+        "Tag temen yang mau rekrut bos tower bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BOS TOWER BISA DIREKRUT!",
+          "visual": "Pal bos"
+        },
+        {
+          "t": "0:04",
+          "teks": "SIDE BY SIDE 1.1",
+          "visual": "judul update"
+        },
+        {
+          "t": "0:08",
+          "teks": "RILIS 15 DESEMBER",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:13",
+          "teks": "GRATIS BUAT PEMILIK GAME",
+          "visual": "status"
+        },
+        {
+          "t": "0:19",
+          "teks": "ZOE, LILY, SAYA, MARCUS",
+          "visual": "nama bos"
+        },
+        {
+          "t": "0:26",
+          "teks": "TAG TEMENMU",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Dispatch Season 2 resmi diumumkan, Aaron Paul balik lagi",
+      "ringkasan": "AdHoc Studio mengumumkan Dispatch Season 2 di acara Night Shift Los Angeles pada 3 Desember; Aaron Paul kembali sebagai Robert Robertson III dan pilihan Season 1 terbawa; tanggal rilis belum ada.",
+      "status_fakta": "resmi",
+      "hook_formula": "Head To Head",
+      "hook": {
+        "judul": "Dispatch Season 2 resmi diumumkan, Aaron Paul balik lagi",
+        "tiga_detik": "Dispatch resmi lanjut ke Season dua!",
+        "layar": "SEASON 2 RESMI ADA!",
+        "visual": "Teaser halaman naskah bertanda In Development"
+      },
+      "hook_layar": "SEASON 2 RESMI ADA!",
+      "judul_cover": "*DISPATCH SEASON 2* RESMI DIUMUMKAN, *AARON PAUL* BALIK JADI ROBERT!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 32,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Dispatch",
+          "prompt": "A superhero dispatch call center at night with glowing monitors and city lights, stylized comic look, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Dispatch",
+          "prompt": "A stage with spotlights and a big screen at a game event in Los Angeles, crowd from behind"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A microphone on a stage under a single spotlight, dark theater, no faces"
+        },
+        {
+          "kalimat": 5,
+          "game": "Dispatch",
+          "trailer": true,
+          "prompt": "A stylized armored hero silhouette in a city skyline at dusk, no face, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A script page on a dark desk lit by a warm lamp, no readable text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Dispatch resmi lanjut ke Season 2! 🎧 AdHoc Studio mengumumkannya di acara Dispatch: Night Shift di Los Angeles pada 3 Desember, dan Aaron Paul naik panggung untuk memastikan dia kembali sebagai Robert Robertson III. Cerita Season 1 berlanjut dan pilihan yang kamu ambil akan memengaruhi ceritanya. Teaser-nya berupa halaman naskah bertanda In Development. Tanggal rilis, jendela rilis, dan platform belum diumumkan. Kamu pengin siapa balik di Season 2? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#dispatch",
+        "#adhocstudio",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+        },
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul/"
+        },
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/general/news/dispatch-season-2-announced"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29598/adhoc-studio-confirms-dispatch-season-2-with-aaron-paul-returning"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat nikmatin akting suara dan dialog game naratif."
+        }
+      ],
+      "naskah_vo": [
+        "Dispatch resmi lanjut ke Season dua!",
+        "AdHoc Studio umumin di acara Night Shift, Los Angeles.",
+        "Tanggalnya tiga Desember.",
+        "Aaron Paul naik panggung dan konfirmasi dia balik.",
+        "Dia kembali jadi Robert Robertson ketiga.",
+        "Ceritanya lanjut, dan pilihanmu di Season satu kebawa.",
+        "Teaser-nya cuma halaman naskah bertuliskan In Development.",
+        "Tanggal rilis dan platform belum diumumkan.",
+        "Kamu pengin siapa balik lagi?",
+        "Komen jagoanmu, biar Dispatch makin rame!"
+      ],
+      "subtitle": [
+        "Dispatch resmi lanjut ke Season 2!",
+        "AdHoc Studio umumin di acara Night Shift, Los Angeles.",
+        "Tanggalnya 3 Desember.",
+        "Aaron Paul naik panggung dan konfirmasi dia balik.",
+        "Dia kembali jadi Robert Robertson III.",
+        "Ceritanya lanjut, dan pilihanmu di Season 1 kebawa.",
+        "Teaser-nya cuma halaman naskah bertuliskan In Development.",
+        "Tanggal rilis dan platform belum diumumkan.",
+        "Kamu pengin siapa balik lagi?",
+        "Komen jagoanmu, biar Dispatch makin rame!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DISPATCH SEASON 2!",
+          "visual": "teaser"
+        },
+        {
+          "t": "0:04",
+          "teks": "DIUMUMKAN DI NIGHT SHIFT",
+          "visual": "acara LA"
+        },
+        {
+          "t": "0:09",
+          "teks": "AARON PAUL BALIK",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:14",
+          "teks": "PILIHAN SEASON 1 TERBAWA",
+          "visual": "cerita"
+        },
+        {
+          "t": "0:19",
+          "teks": "BELUM ADA TANGGAL RILIS",
+          "visual": "status"
+        },
+        {
+          "t": "0:25",
+          "teks": "KOMEN JAGOANMU",
+          "visual": "ajakan"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Petit Planet dari HoYoverse rilis, gratis di PC dan HP",
+      "ringkasan": "Petit Planet, cozy galactic life sim free-to-play HoYoverse, rilis 4 Desember di PC (HoYoPlay dan Epic Games Store), iOS, dan Android; Switch 2 menyusul 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PETIT PLANET* HOYOVERSE RESMI RILIS, GRATIS DI *PC DAN HP*!",
+      "hook_layar": "GAME SANTAI GRATIS!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A cozy tiny colorful planet with small houses and gardens floating in a starry galaxy, cute stylized, no text"
+        },
+        "lingkaran": {
+          "prompt": "A cute round spaceship landing on a flower field on a small planet, no text"
+        }
+      },
+      "caption": "Game santai galaksi dari HoYoverse sudah bisa kamu mainkan gratis! 🌍 Petit Planet resmi rilis 4 Desember jam 09.00 (UTC+8) sebagai cozy galactic life sim free-to-play. Di PC, game ini tersedia lewat HoYoPlay dan Epic Games Store, sementara di HP ada di App Store dan Google Play. Akun HoYoverse yang sudah ada bisa dipakai. Di PC, controller belum didukung saat peluncuran tapi direncanakan menyusul. Versi Switch 2 dijadwalkan tahun 2027 tanpa tanggal pasti. Kamu bakal coba Petit Planet? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#petitplanet",
+        "#hoyoverse",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "HoYoLAB",
+          "url": "https://www.hoyolab.com/article/47616708"
+        },
+        {
+          "nama": "Gaming Trend",
+          "url": "https://gamingtrend.com/news/hoyoverses-cozy-life-sim-petit-planet-is-out-now-on-pc-ios-and-android/"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/petit-planet-now-available-pc-ios-android-switch-2-2027/"
+        },
+        {
+          "nama": "MMORPG.com",
+          "url": "https://www.mmorpg.com/news/today-hoyoverse-launches-cozy-galactic-life-sim-petit-planet-2000139422"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless buat main versi PC dengan kontrol nyaman, karena controller belum didukung saat rilis."
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Guilty Gear Strive dapat kontrol NEXUS 11 Desember, karakter tamu baru diungkap di Game Awards",
+      "ringkasan": "Guilty Gear -Strive- menambah skema kontrol pemula NEXUS pada 11 Desember 2026 dan akan mengungkap karakter tamu berikutnya secara langsung di The Game Awards; identitasnya belum diumumkan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*GUILTY GEAR STRIVE* BAWA KONTROL *NEXUS*, TAMU BARU DIUNGKAP DI TGA!",
+      "hook_layar": "KONTROL PEMULA 11 DES!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Guilty Gear -Strive-",
+          "n": 0,
+          "prompt": "Two stylized anime fighters clashing in a neon arena with sparks, no text"
+        },
+        "lingkaran": {
+          "game": "Guilty Gear -Strive-",
+          "n": 2,
+          "prompt": "A fighting game controller glowing on a dark desk, neon, no text"
+        }
+      },
+      "caption": "Guilty Gear Strive makin ramah buat pemula! 🥊 Arc System Works menambah skema kontrol baru bernama NEXUS pada 11 Desember 2026. NEXUS dibuat sederhana untuk pemula dan berdampingan dengan layout CLASSIC, jadi pemain bisa pindah-pindah di antara keduanya. Selain itu, karakter tamu berikutnya akan diungkap langsung di The Game Awards. Identitas karakternya dan asal franchise-nya belum diumumkan. Karakter tamu pertama Strive adalah Lucy dari Cyberpunk: Edgerunners. Kamu nebak siapa tamu barunya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#guiltygear",
+        "#strive",
+        "#fightinggame",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/guilty-gear-strive-nexus-controls-guest-fighter-reveal/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29588/guilty-gear-strive-adds-simplified-nexus-controls-on-december-11th-teases-game-awards-guest-character"
+        },
+        {
+          "nama": "Capsule Computers",
+          "url": "https://www.capsulecomputers.com.au/2026/12/guilty-gear-strive-add-nexus-controls-guest-reveal-at-the-game-awards/"
+        },
+        {
+          "nama": "The Outer Haven",
+          "url": "https://www.theouterhaven.net/guilty-gear-strive-to-get-a-new-character-reveal-at-the-game-awards/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset biar efek pukulan dan musik pertarungan lebih terasa."
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Memoria Wake rilis 5 Februari 2027 di PC, PS5, dan Xbox Series",
+      "ringkasan": "Team Crescendo mengumumkan tanggal rilis isometric soulslike Memoria Wake: 5 Februari 2027 untuk PC, PS5, dan Xbox Series X|S.",
+      "status_fakta": "resmi",
+      "judul_cover": "*MEMORIA WAKE* ISOMETRIC SOULSLIKE RILIS *5 FEBRUARI 2027*!",
+      "hook_layar": "SOULSLIKE BAWA PAYUNG!",
+      "skor_viral": 5,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Memoria Wake",
+          "n": 0,
+          "prompt": "A surreal dreamscape of light and shadow with a lone figure holding an umbrella, isometric view, no text"
+        },
+        "lingkaran": {
+          "game": "Memoria Wake",
+          "n": 2,
+          "prompt": "A glowing boss silhouette in a dark dreamlike arena, no text"
+        }
+      },
+      "caption": "Soulslike isometrik dengan parry pakai payung, Memoria Wake akhirnya punya tanggal rilis! 🎮 Team Crescendo mengumumkan game ini rilis 5 Februari 2027 di PC, PS5, dan Xbox Series X|S. Dunianya berupa mimpi surealis yang dibangun dari cahaya dan bayangan. Gameplay-nya mengandalkan membaca pola musuh, dodge di detik terakhir, dan parry pakai payung. Buat kamu penggemar game susah, ini patut masuk wishlist Steam. Kamu bakal ambil Memoria Wake? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#memoriawake",
+        "#soulslike",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/memoria-wake-february-5-2027-ps5-xbox-pc/"
+        },
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/03/memoria-wake-releases-on-february-5-2027/"
+        },
+        {
+          "nama": "Handheld Guru",
+          "url": "https://handheld.guru/memoria-wake-launches-february-2027-ps5-xbox-series-pc/"
+        },
+        {
+          "nama": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/today-in-gaming-news-december-3-2026"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat main soulslike di PC dengan kontrol yang nyaman."
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Elite Dangerous Law & Disorder rilis 9 Desember bareng kapal Copperhead",
+      "ringkasan": "Frontier menetapkan update Law & Disorder pada 9 Desember 2026 yang merombak sistem kriminal dan membawa kapal penyelundup Copperhead.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ELITE DANGEROUS* *LAW & DISORDER* RILIS 9 DESEMBER, KAPAL COPPERHEAD IKUT MENDARAT",
+      "hook_layar": "SISTEM KRIMINAL DIROMBAK!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Elite Dangerous",
+          "n": 0,
+          "prompt": "A sleek stealth spaceship flying past a dark space station, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Elite Dangerous",
+          "n": 3,
+          "prompt": "A small smuggling spaceship in deep space with purple nebula, no text"
+        }
+      },
+      "caption": "Update besar Elite Dangerous soal kriminal akhirnya punya tanggal! 🚀 Frontier menetapkan Law & Disorder rilis 9 Desember 2026. Update ini merombak sistem kejahatan dan hukuman, termasuk perubahan cara kerja bounty, denda, dan notoriety. Sistem Anarchy yang berpenghuni berganti jadi sistem Criminal, di mana faksi kriminal menjaga wilayahnya sendiri, menerbitkan bounty, dan mengirim penegak untuk mengejar ancaman. Kapal penyelundup Faulcon DeLacy Copperhead ikut meluncur dengan dua modul khusus, Emissions Sink Stabiliser dan Manifest Scan Neutraliser. Copperhead dijual lewat Arx, mulai 16.520 Arx untuk edisi Standard, dan Frontier belum bilang kapan bisa dibeli pakai kredit dalam game. Kamu bakal jadi penyelundup atau pemburu bounty? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#elitedangerous",
+        "#frontier",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Elite Dangerous",
+          "url": "https://www.elitedangerous.com/news/sneak-first-look-faulcon-delacys-copperhead"
+        },
+        {
+          "nama": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/elite-dangerous-law-disorder-copperhead/"
+        },
+        {
+          "nama": "MMO Huts",
+          "url": "https://mmohuts.com/news/elite-dangerous-law-disorder-update-arrives-december-9-with-crime-rework-and-new-copperhead-ship"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat main sim luar angkasa di PC dengan kontrol yang nyaman."
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Arkham Horror: The Card Game dapat edisi digital PC dan Mac di 2027",
+      "ringkasan": "Fantasy Flight Games mengumumkan edisi digital Arkham Horror: The Card Game di PAX Unplugged; dikembangkan Tree Fort Games untuk PC dan Mac, rilis 2027 tanpa tanggal pasti.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ARKHAM HORROR* GAME KARTU CO-OP RESMI JADI DIGITAL DI *PC DAN MAC*!",
+      "hook_layar": "KARTU HOROR JADI DIGITAL!",
+      "skor_viral": 5,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "prompt": "Tarot-style horror playing cards spread on a dark wooden table lit by candlelight, gothic mood, no text"
+        },
+        "lingkaran": {
+          "prompt": "A lone investigator silhouette with a lantern in a foggy old town street, no face, no text"
+        }
+      },
+      "caption": "Game kartu horor co-op yang terkenal akhirnya jadi digital! 🕯️ Fantasy Flight Games mengumumkan Arkham Horror: The Card Game edisi digital di PAX Unplugged pada 4 Desember. Game ini dikembangkan Tree Fort Games untuk PC dan Mac. Jendela rilisnya 2027, tapi tanggal pastinya belum ada. Sebagian besar laporan menyebut paket awalnya berisi Revised Core Set plus kampanye Night of the Zealot dan The Dunwich Legacy. Kamu sudah bisa wishlist di Steam, dan ada daftar tunggu playtest di situs resminya. Kamu tim main kartu fisik atau nunggu versi digital? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#arkhamhorror",
+        "#cardgame",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Wargamer",
+          "url": "https://www.wargamer.com/arkham-horror-card-game/digital-version"
+        },
+        {
+          "nama": "Gamevaro",
+          "url": "https://gamevaro.com/news/arkham-horror-card-game-jumps-to-pc-and-mac-in-2027"
+        },
+        {
+          "nama": "Urgent.news",
+          "url": "https://urgent.news/2026/12/04/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027"
+        },
+        {
+          "nama": "BozokMedia",
+          "url": "https://www.bozokmedia.com/en/technology/2026/12/04/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital-464576/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat main game kartu horor dengan suasana suara yang mencekam."
+        }
+      ],
+      "format": "foto"
+    }
+  ]
+}
