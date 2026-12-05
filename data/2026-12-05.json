@@ -140,7 +140,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-01-drake-konser-di-fortnite-pertama-dalam-t.mp4",
       "poster": "video/2026-12-05/01-drake-konser-di-fortnite-pertama-dalam-t.jpg",
       "video_durasi": 32.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "f869733d-4528-454c-9294-f2a594b1218a",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T19:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -278,7 +284,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-02-ishowspeed-balik-ke-indonesia-lewat-asia.mp4",
       "poster": "video/2026-12-05/02-ishowspeed-balik-ke-indonesia-lewat-asia.jpg",
       "video_durasi": 30.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a6bcd0bd-1c70-416d-9f77-5b410cecfe0f",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -418,7 +430,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-03-activision-beli-studio-baru-buat-garap-h.mp4",
       "poster": "video/2026-12-05/03-activision-beli-studio-baru-buat-garap-h.jpg",
       "video_durasi": 30.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "5b29c478-8b0b-4861-ae40-74c2eac935d0",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -561,7 +579,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-04-palworld-side-by-side-rilis-15-desember.mp4",
       "poster": "video/2026-12-05/04-palworld-side-by-side-rilis-15-desember.jpg",
       "video_durasi": 33.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "56173a59-2cfa-44ba-8d64-ab639df2920c",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -703,7 +727,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/glitch-05-dispatch-season-2-resmi-diumumkan-aaron.mp4",
       "poster": "video/2026-12-05/05-dispatch-season-2-resmi-diumumkan-aaron.jpg",
       "video_durasi": 27.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2059b362-6e17-4db0-9d7e-f7fac6d4fb32",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -762,7 +792,13 @@
       "foto_slides": [
         "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis.jpg",
         "video/2026-12-05/06-petit-planet-dari-hoyoverse-rilis-gratis-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "14c48b51-790a-42b2-8053-9ee06d2d6959",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T18:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -825,7 +861,13 @@
       "foto_slides": [
         "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1.jpg",
         "video/2026-12-05/07-guilty-gear-strive-dapat-kontrol-nexus-1-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "bd98bb15-2d1c-42b3-b0cc-5c62e74bc0a8",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -888,7 +930,13 @@
       "foto_slides": [
         "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc.jpg",
         "video/2026-12-05/08-memoria-wake-rilis-5-februari-2027-di-pc-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "57d0f88e-6676-43f3-91a8-cd3ceb1fc11b",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -947,7 +995,13 @@
       "foto_slides": [
         "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des.jpg",
         "video/2026-12-05/09-elite-dangerous-law-disorder-rilis-9-des-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "07600ec5-1916-4612-bed2-fa7fa53b372e",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T14:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1006,7 +1060,13 @@
       "foto_slides": [
         "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi.jpg",
         "video/2026-12-05/10-arkham-horror-the-card-game-dapat-edisi-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7274f1fb-6262-4d6c-aff1-72678addbba6",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T10:00:00+07:00"
+      }
     }
   ]
 }

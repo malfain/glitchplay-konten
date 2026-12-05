@@ -1,0 +1,67 @@
+{
+  "tanggal": "2026-12-05",
+  "t": "2026-12-05T07:41:31+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 238,
+      "naik_1hari": 12,
+      "views_1hari": 1624,
+      "top": [
+        {
+          "judul": "Raja Persia Merobek Surat Rasulullah, Lalu Apa Jadinya? | Kisah Nabi ﷺ Eps 30 #Shorts",
+          "views": 972,
+          "naik": 792
+        },
+        {
+          "judul": "Menaklukkan Makkah dengan Kepala Tertunduk, Lalu Memaafkan | Kisah Nabi ﷺ Eps 31 #Shorts",
+          "views": 499,
+          "naik": 499
+        },
+        {
+          "judul": "Dihalangi Masuk Makkah, Beliau Justru Memilih Damai | Kisah Nabi ﷺ Eps 29 #Shorts",
+          "views": 942,
+          "naik": 290
+        }
+      ]
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": 2,
+      "top": [
+        {
+          "judul": "🪐 Planet terpanas, padahal bukan yang terdekat ke Matahari #Shorts",
+          "views": 7,
+          "naik": 2
+        }
+      ]
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {}
+    }
+  },
+  "temuan": [
+    "Glitchplay (kisah Nabi): subscriber 238, naik 12 dari kemarin (226); total views naik 1.624 dalam sehari (31.311 ke 32.935).",
+    "Eps 30 (surat kepada para raja) naik 792 dan Eps 31 (Fathu Makkah) langsung 499 views di hari tayang; Eps 29 naik 290. Judul berbentuk pertanyaan (\"Lalu Apa Jadinya?\") tampak paling efektif.",
+    "GlitchPlayClips: views fakta anak masih satu digit per video (terbanyak 7 views, naik 2); data subscriber hari ini belum tersedia.",
+    "Glitchplay Kids: dua video tayang, views belum ada data sehingga perbandingan format whatif/animal/versus belum bisa dilakukan."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan atau teka-teki seperti Eps 30 dan gunakan pola serupa untuk episode berikutnya."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Views masih sangat rendah; uji judul berbentuk pertanyaan dan pastikan gambar sesuai topik sebelum menambah jumlah video."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Belum ada data views; kumpulkan beberapa hari data dahulu sebelum membandingkan format."
+    }
+  ]
+}

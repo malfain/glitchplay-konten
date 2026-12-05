@@ -208,7 +208,7 @@
         },
         {
           "kalimat": 14,
-          "prompt": "A night sky full of stars over a wide desert plain with soft golden light on the horizon, still and peaceful"
+          "prompt": "An empty desert plain under a night sky full of stars, soft golden light on the horizon, still and peaceful, storybook painting"
         },
         {
           "kalimat": 17,
@@ -271,10 +271,12 @@
           "url": "https://hidayatullah.com/kajian/2023/06/27/253837/inilah-isi-khutbah-wada-nabi-muhammad-%EF%B7%BA-di-padang-arafah.html"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-01-eps-32-haji-wada-haji-perpisahan.mp4",
-      "poster": "video/sirah/2026-12-05/01-eps-32-haji-wada-haji-perpisahan.jpg",
-      "video_durasi": 100.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Frame ke-5: tokoh berjubah putih/kepala terlihat; adegan malam ditulis ulang",
+        "ulang": 1,
+        "t": "2026-12-05T07:41:19+07:00"
+      }
     },
     {
       "episode": 33,
@@ -572,7 +574,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-02-eps-33-wafatnya-rasulullah.mp4",
       "poster": "video/sirah/2026-12-05/02-eps-33-wafatnya-rasulullah.jpg",
       "video_durasi": 114.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "menunggu Eps 32 (render ulang)",
+        "t": "2026-12-05T07:41:19+07:00"
+      }
     },
     {
       "episode": 1,
@@ -867,7 +874,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.mp4",
       "poster": "video/sirah/2026-12-05/03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.jpg",
       "video_durasi": 91.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "menunggu Eps 33 (Season 1 selesai)",
+        "t": "2026-12-05T07:41:19+07:00"
+      }
     }
   ]
 }

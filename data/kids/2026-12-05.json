@@ -243,7 +243,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/kids-01-6-fakta-seru-cheetah-lari-100-km-jam-3-d.mp4",
       "poster": "video/kids/2026-12-05/01-6-fakta-seru-cheetah-lari-100-km-jam-3-d.jpg",
       "video_durasi": 100.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "e807c3a7-23c0-4746-92af-eef16a5594fd",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Bumi & Cuaca",
@@ -494,7 +500,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/kids-02-6-fakta-seru-awan-seberat-500-ton-kabut.mp4",
       "poster": "video/kids/2026-12-05/02-6-fakta-seru-awan-seberat-500-ton-kabut.jpg",
       "video_durasi": 97.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "daea9666-427f-41a6-b732-b0e27ae73dea",
+        "t": "2026-12-05T07:41:19+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T18:45:00+07:00"
+      }
     }
   ]
 }

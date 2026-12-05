@@ -67,9 +67,9 @@
       "t": "2026-12-05T06:12:04+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "10 terjadwal",
+      "t": "2026-12-05T07:41:35+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-05T06:05:41+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "2 terjadwal, 1 render ulang, 2 menunggu",
+      "t": "2026-12-05T07:41:35+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -107,14 +107,14 @@
       "t": "2026-12-05T06:05:41+07:00"
     },
     "analis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "analisa YouTube ditulis",
+      "t": "2026-12-05T07:41:35+07:00"
     },
     "an_strategi": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "rekomendasi ditulis",
+      "t": "2026-12-05T07:41:35+07:00"
     },
     "gk_penulis": {
       "status": "idle",
@@ -132,12 +132,37 @@
       "t": "2026-12-05T06:05:41+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "3 sudah terjadwal/tayang",
+      "t": "2026-12-05T07:41:35+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-05T07:41:35+07:00",
+      "agen": "an_strategi",
+      "pesan": "rekomendasi ditulis"
+    },
+    {
+      "t": "2026-12-05T07:41:35+07:00",
+      "agen": "analis",
+      "pesan": "analisa YouTube ditulis"
+    },
+    {
+      "t": "2026-12-05T07:41:35+07:00",
+      "agen": "gk_editor",
+      "pesan": "3 sudah terjadwal/tayang"
+    },
+    {
+      "t": "2026-12-05T07:41:35+07:00",
+      "agen": "yt_editor",
+      "pesan": "2 terjadwal, 1 render ulang, 2 menunggu"
+    },
+    {
+      "t": "2026-12-05T07:41:35+07:00",
+      "agen": "editor",
+      "pesan": "10 terjadwal"
+    },
     {
       "t": "2026-12-05T06:26:43+07:00",
       "agen": "studio",
@@ -412,33 +437,8 @@
       "t": "2026-12-04T08:58:50+07:00",
       "agen": "asisten",
       "pesan": "5/5 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-04T08:47:43+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 5/5: Eps 8: Pemuda jujur bergelar Al-Am"
-    },
-    {
-      "t": "2026-12-04T08:41:51+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 4/5: Eps 7: Perjalanan dagang ke Syam d"
-    },
-    {
-      "t": "2026-12-04T08:34:14+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/5: Eps 6: Diasuh kakek Abdul Muththal"
-    },
-    {
-      "t": "2026-12-04T08:29:49+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/5: Eps 5: Wafatnya ibunda Aminah di A"
-    },
-    {
-      "t": "2026-12-04T08:24:40+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/5: Eps 4: Peristiwa pembelahan dada d"
     }
   ],
-  "updated_at": "2026-12-05T06:26:43+07:00",
+  "updated_at": "2026-12-05T07:41:35+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
