@@ -1449,7 +1449,7 @@ def hook_text(item):
 
 KIDS3D = ("luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus")
 SIRAH_SCENES = ("malam", "gurun", "kabah", "gua", "madinah",  # Season 2 "Perjalanan Menuju Akhirat" (AkhiratScene.tsx):
-                "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
+                "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
 
 
 def kids3d_for(prompt, n):

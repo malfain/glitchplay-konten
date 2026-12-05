@@ -5,9 +5,10 @@ import { AbsoluteFill, interpolate, random, useCurrentFrame, useVideoConfig } fr
 // desert-gold palette, film grain). People are faceless robed silhouettes with a thin gold rim; nothing depicts Allah,
 // the Prophets or the angels. No AI pictures, so no image quota.
 export type AkhiratKind =
+  | "quran" | "kitab" | "manusia" | "wadah" | "jam" | "sujud" | "tasbih"
   | "ajal" | "jenazah" | "sangkakala" | "kubur" | "mahsyar" | "matahari" | "keringat" | "naungan"
   | "catatan" | "mizan" | "telaga" | "shirath" | "cahaya" | "renungan";
-export const AKHIRAT_KINDS: AkhiratKind[] = ["ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan"];
+export const AKHIRAT_KINDS: AkhiratKind[] = ["quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan"];
 
 const W = 1080;
 const H = 1920;
@@ -15,6 +16,13 @@ const GOLD = "#e9b949";
 const INDIGO = "#121733";
 
 const SKY: Record<AkhiratKind, [string, string, string]> = {
+  quran: ["#06142a", "#123a4a", "#2f6a5e"],
+  kitab: ["#120c08", "#2c1c10", "#5a3a1c"],
+  manusia: ["#1a1430", "#5a3a5a", "#d08a5a"],
+  wadah: ["#050b16", "#0d1e33", "#1d3a52"],
+  jam: ["#0e0a16", "#2a1a2c", "#6a3a2a"],
+  sujud: ["#07101e", "#14283a", "#2a4a4a"],
+  tasbih: ["#0a0e1c", "#1a2340", "#33305a"],
   ajal: ["#04050c", "#0b0f22", "#171b36"],
   jenazah: ["#1a1030", "#6a3550", "#e08a5a"],
   sangkakala: ["#04060f", "#121a3d", "#2b2f5c"],
@@ -87,6 +95,147 @@ export const AkhiratScene: React.FC<{ kind: AkhiratKind; index: number; dur: num
           <radialGradient id="ak-sun"><stop offset="0%" stopColor="#fff6d6" /><stop offset="45%" stopColor="#ffd27a" /><stop offset="100%" stopColor="#ff8a3d" stopOpacity="0" /></radialGradient>
           <radialGradient id="ak-glow"><stop offset="0%" stopColor="#bff7e3" stopOpacity="0.9" /><stop offset="100%" stopColor="#3fa08a" stopOpacity="0" /></radialGradient>
         </defs>
+
+        {kind === "quran" && (
+          <>
+            {/* an open mushaf on a wooden stand under a soft light: shown while an ayat is read */}
+            <circle cx={540} cy={900} r={520} fill="url(#ak-glow)" opacity={0.55 + Math.sin(t * 1.5) * 0.08} />
+            {Array.from({ length: 30 }).map((_, i) => (
+              <circle key={i} cx={240 + random(`qx${i}`) * 600} cy={1100 - ((t * (18 + random(`qv${i}`) * 20) + random(`qo${i}`) * 600) % 600)} r={2 + random(`qr${i}`) * 3} fill="#e9fff7" opacity={0.6} />
+            ))}
+            <path d="M 300 1420 L 540 1210 L 780 1420 M 330 1420 L 540 1260 L 750 1420" stroke="#6a4424" strokeWidth={26} strokeLinecap="round" fill="none" />
+            <g transform="translate(540 1150)">
+              <path d="M 0 0 C -90 -40 -220 -30 -300 10 L -300 190 C -220 150 -90 140 0 180 Z" fill="#f4ead0" />
+              <path d="M 0 0 C 90 -40 220 -30 300 10 L 300 190 C 220 150 90 140 0 180 Z" fill="#efe2c2" />
+              <path d="M -300 10 L -300 190 C -220 150 -90 140 0 180 C 90 140 220 150 300 190 L 300 10" fill="none" stroke={GOLD} strokeWidth={8} />
+              {[0, 1, 2, 3, 4, 5].map((l) => (
+                <g key={l}>
+                  <path d={`M -260 ${36 + l * 24} C -180 ${14 + l * 24} -90 ${18 + l * 24} -30 ${36 + l * 24}`} stroke="#5a4a3a" strokeWidth={4} fill="none" opacity={0.55} />
+                  <path d={`M 30 ${36 + l * 24} C 90 ${18 + l * 24} 180 ${14 + l * 24} 260 ${36 + l * 24}`} stroke="#5a4a3a" strokeWidth={4} fill="none" opacity={0.55} />
+                </g>
+              ))}
+              <rect x={-300} y={190} width={600} height={14} rx={7} fill="#0d5a4a" />
+            </g>
+            <Layer y={1520} c="#0a2028" amp={10} seed={19} />
+          </>
+        )}
+
+        {kind === "kitab" && (
+          <>
+            {/* a stack of hadith books by an oil lamp: shown while a hadith and its number are cited */}
+            <circle cx={720} cy={1080} r={330} fill="url(#ak-sun)" opacity={0.55 + Math.sin(t * 6) * 0.04} />
+            <rect x={0} y={1420} width={W} height={500} fill="#1a110a" />
+            {[0, 1, 2, 3].map((i) => (
+              <g key={i}>
+                <rect x={200 + (i % 2) * 20} y={1340 - i * 70} width={440 - i * 20} height={66} rx={8} fill={["#5a1e1e", "#1e3a5a", "#2a4a2a", "#5a3a1e"][i]} />
+                <rect x={200 + (i % 2) * 20} y={1340 - i * 70} width={440 - i * 20} height={66} rx={8} fill="none" stroke={GOLD} strokeWidth={3} />
+                <rect x={260 + (i % 2) * 20} y={1365 - i * 70} width={180} height={8} rx={4} fill={GOLD} opacity={0.85} />
+              </g>
+            ))}
+            <path d="M 650 1410 Q 720 1350 790 1410 Z" fill="#8a6a3a" />
+            <ellipse cx={720} cy={1300 + Math.sin(t * 9) * 2} rx={12} ry={30} fill="#ffd27a" />
+            <ellipse cx={720} cy={1310} rx={6} ry={14} fill="#fff6d6" />
+          </>
+        )}
+
+        {kind === "manusia" && (
+          <>
+            {/* everyone: an old man with a stick, a mother and child, a young man, a rich man; all walk the same way */}
+            <circle cx={820} cy={1150} r={300} fill="url(#ak-sun)" opacity={0.7} />
+            <Layer y={1260} c="#3a2440" amp={30} seed={20} />
+            {(() => {
+              const x0 = 120 + Math.min(t, 12) * 18;
+              const b = Math.sin(t * 4);
+              return (
+                <g>
+                  <g><Sosok x={x0} y={1520} s={1.05} c="#160c1a" sway={-4 + b} /><line x1={x0 + 40} y1={1520} x2={x0 + 30} y2={1380} stroke="#160c1a" strokeWidth={8} strokeLinecap="round" /></g>
+                  <Sosok x={x0 + 210} y={1520} s={1.15} c="#160c1a" sway={b} />
+                  <Sosok x={x0 + 290} y={1520} s={0.6} c="#160c1a" sway={-b} />
+                  <Sosok x={x0 + 450} y={1520} s={1.3} c="#160c1a" sway={b * 1.4} />
+                  <g><Sosok x={x0 + 660} y={1520} s={1.25} c="#160c1a" sway={-b} /><path d={`M ${x0 + 610} 1360 L ${x0 + 710} 1360`} stroke={GOLD} strokeWidth={6} opacity={0.8} /></g>
+                </g>
+              );
+            })()}
+            <Layer y={1560} c="#1c0f20" amp={12} seed={21} />
+          </>
+        )}
+
+        {kind === "wadah" && (
+          <>
+            {/* a bowl of water in a quiet dim room, drops falling and rings spreading */}
+            <circle cx={540} cy={1180} r={420} fill="url(#ak-sun)" opacity={0.28} />
+            <rect x={0} y={1380} width={W} height={540} fill="#08101c" />
+            <ellipse cx={540} cy={1330} rx={260} ry={60} fill="#3a2a1c" />
+            <path d="M 280 1330 Q 300 1470 540 1480 Q 780 1470 800 1330 Z" fill="#6a4a2c" />
+            <path d="M 280 1330 Q 300 1470 540 1480 Q 780 1470 800 1330" fill="none" stroke={GOLD} strokeWidth={4} />
+            <ellipse cx={540} cy={1330} rx={240} ry={50} fill="#4fa6c8" opacity={0.85} />
+            {[0, 1, 2].map((k) => {
+              const r = ((t * 70 + k * 70) % 210);
+              return <ellipse key={k} cx={540} cy={1330} rx={r * 1.1} ry={r * 0.23} fill="none" stroke="#dff6ff" strokeWidth={3} opacity={Math.max(0, 0.8 - r / 210)} />;
+            })}
+            {[0, 1].map((k) => {
+              const y = 900 + ((t * 260 + k * 215) % 430);
+              return <ellipse key={k} cx={540} cy={y} rx={9} ry={14} fill="#bfeaff" opacity={0.9} />;
+            })}
+          </>
+        )}
+
+        {kind === "jam" && (
+          <>
+            {/* an hourglass: time running out, it cannot be stopped */}
+            <circle cx={540} cy={1000} r={460} fill="url(#ak-sun)" opacity={0.3} />
+            {(() => {
+              const k = Math.min(1, t / 14);
+              return (
+                <g transform="translate(540 1000)">
+                  <rect x={-230} y={-430} width={460} height={40} rx={12} fill="#6a4424" />
+                  <rect x={-230} y={390} width={460} height={40} rx={12} fill="#6a4424" />
+                  <path d="M -180 -390 L 180 -390 C 180 -200 30 -60 20 0 C 30 60 180 200 180 390 L -180 390 C -180 200 -30 60 -20 0 C -30 -60 -180 -200 -180 -390 Z" fill="#cfe8ff" opacity={0.18} stroke="#f6d98c" strokeWidth={5} />
+                  <path d={`M ${-150 + k * 120} ${-300 + k * 280} L ${150 - k * 120} ${-300 + k * 280} L 0 -10 Z`} fill={GOLD} />
+                  <rect x={-3} y={-10} width={6} height={380} fill={GOLD} opacity={0.9} />
+                  <path d={`M -170 385 Q 0 ${380 - 120 - k * 140} 170 385 Z`} fill={GOLD} />
+                  {[-200, 200].map((x) => <rect key={x} x={x - 10} y={-400} width={20} height={800} rx={8} fill="#6a4424" />)}
+                </g>
+              );
+            })()}
+          </>
+        )}
+
+        {kind === "sujud" && (
+          <>
+            {/* a figure bowing in prayer on a mat by a window: salat, dhikr, getting ready */}
+            <path d="M 600 400 L 600 1020 L 940 1020 L 940 400 A 170 170 0 0 0 600 400 Z" fill="#1d3a5a" />
+            {Array.from({ length: 20 }).map((_, i) => <circle key={i} cx={620 + random(`sj${i}`) * 300} cy={300 + random(`sk${i}`) * 700} r={1.5 + random(`sl${i}`) * 2} fill="#fff8e1" opacity={0.7} />)}
+            <circle cx={500} cy={1320} r={420} fill="url(#ak-glow)" opacity={0.5 + Math.sin(t * 1.2) * 0.08} />
+            <rect x={0} y={1420} width={W} height={500} fill="#08121c" />
+            <path d="M 200 1440 L 880 1440 L 840 1400 L 240 1400 Z" fill="#7a2a2a" />
+            <path d="M 200 1440 L 880 1440 L 840 1400 L 240 1400 Z" fill="none" stroke={GOLD} strokeWidth={3} />
+            <g transform={`translate(560 1400) scale(1.25) translate(0 ${Math.sin(t * 0.8) * 1.5})`}>
+              <path d="M -150 0 C -150 -90 -120 -120 -60 -125 C 10 -128 70 -80 110 -20 L 120 0 Z" fill="#0b1420" />
+              <circle cx={140} cy={-18} r={22} fill="#0b1420" />
+              <path d="M -60 -125 C 10 -128 70 -80 110 -20" fill="none" stroke={GOLD} strokeWidth={2.4} opacity={0.85} />
+            </g>
+          </>
+        )}
+
+        {kind === "tasbih" && (
+          <>
+            {/* prayer beads slipping one by one: dhikr */}
+            <circle cx={540} cy={960} r={480} fill="url(#ak-glow)" opacity={0.35} />
+            {(() => {
+              const n = 33;
+              const off = (t * 0.9) % 1;
+              return Array.from({ length: n }).map((_, i) => {
+                const a = ((i + off) / n) * Math.PI * 2;
+                const x = 540 + Math.cos(a) * 300;
+                const y = 980 + Math.sin(a) * 420;
+                return <circle key={i} cx={x} cy={y} r={24} fill={i === 0 ? GOLD : "#6a4a8a"} stroke="#f6d98c" strokeWidth={3} />;
+              });
+            })()}
+            <path d="M 540 1400 L 540 1560" stroke={GOLD} strokeWidth={6} />
+            <circle cx={540} cy={1580} r={26} fill={GOLD} />
+          </>
+        )}
 
         {kind === "ajal" && (
           <>

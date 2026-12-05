@@ -267,8 +267,17 @@ Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semu
 - **Nada**: mengingatkan dengan lembut, penuh harap (raja') sekaligus takut (khauf); tidak menakut-nakuti
   berlebihan, tidak menghakimi orang/kelompok, tidak menentukan waktu kiamat. Penutup: hikmah + amalan kecil
   yang bisa dilakukan hari ini, lalu ajakan subscribe + judul episode berikutnya.
+- **Gambar mengikuti suara** (user, 4 Des 2026): adegan berganti **setiap 1–2 kalimat** dan isinya harus sama
+  dengan yang sedang diucapkan di kalimat itu (Season 2: **14–22 adegan** per episode, aturan "7–9 adegan" tidak
+  berlaku). Contoh: kalimat menyebut ayat → `quran`; menyebut hadits/perawi/nomor → `kitab`; "kaya, miskin, muda,
+  tua" → `manusia`; waktu/ajal tidak bisa ditunda → `jam`; air/wudhu → `wadah`; shalat/doa → `sujud`; dzikir →
+  `tasbih`; Rasulullah ﷺ → `madinah`/`malam` dengan `"nabi": true`. Adegan yang sama boleh dipakai lagi kalau
+  kalimatnya memang membahas hal itu lagi. QC mengecek pasangan kalimat ↔ adegan satu per satu.
 - **Visual: animasi siluet Glitchplay** (tanpa gambar AI, tanpa kuota): **setiap** adegan wajib diberi `"3d"`
   dari daftar ini (tetap isi `prompt` pendek sebagai cadangan):
+  `quran` (mushaf terbuka di rehal, bercahaya) · `kitab` (tumpukan kitab hadits & pelita) · `manusia` (orang tua
+  bertongkat, ibu & anak, pemuda, orang kaya berjalan bersama) · `wadah` (wadah air, tetesan & riak) · `jam` (jam
+  pasir yang terus mengalir) · `sujud` (siluet sujud di sajadah dekat jendela) · `tasbih` (butir tasbih berputar) ·
   `ajal` (lilin di kamar gelap meredup, cahayanya naik perlahan ke jendela) · `jenazah` (iring-iringan siluet
   memikul keranda tertutup menuju pemakaman saat senja) ·
   `sangkakala` (langit malam, gelombang cahaya, debu naik) · `kubur` (siluet bangkit dari tanah) ·
@@ -277,8 +286,7 @@ Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semu
   `catatan` (lembaran catatan amal beterbangan) · `mizan` (timbangan emas berayun) · `telaga` (telaga biru
   di malam berbintang) · `shirath` (jembatan tipis di atas cahaya merah, siluet menyeberang dengan kecepatan beda) ·
   `cahaya` (berkas cahaya hijau di atas orang-orang beriman) · `renungan` (satu siluet merenung, butir cahaya) ·
-  juga boleh `malam`, `gurun`, `kabah`, `gua`, `madinah` dari Season 1. 7–9 adegan, variasikan (jangan satu adegan
-  dipakai lebih dari 2x per episode).
+  juga boleh `malam`, `gurun`, `kabah`, `gua`, `madinah` dari Season 1. 
 - **Batas gambar**: tokoh hanya siluet tanpa wajah. **Allah, para Nabi, dan malaikat tidak pernah digambarkan**
   (syafaat, Jibril, malaikat maut, Munkar-Nakir, Malik, Ridwan: cukup disebut di narasi; adegannya suasana saja).
   Orang yang sedang sakaratul maut **tidak digambar** (pakai `ajal`/`renungan`/`malam`); jenazah hanya keranda tertutup.
