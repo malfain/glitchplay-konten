@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-05T06:12:04+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift S2, Akhirat Eps 2-4",
+      "t": "2026-12-06T04:05:32+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-06T04:05:32+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift S2, Akhirat Eps 2-4"
+    },
     {
       "t": "2026-12-05T12:27:33+07:00",
       "agen": "gk_animator",
@@ -432,13 +437,8 @@
       "t": "2026-12-05T05:09:48+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] QC 2 konten"
-    },
-    {
-      "t": "2026-12-05T05:09:48+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah selesai"
     }
   ],
-  "updated_at": "2026-12-05T12:27:33+07:00",
+  "updated_at": "2026-12-06T04:05:32+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
