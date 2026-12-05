@@ -119,7 +119,23 @@
         "catatan": [
           "Changed 'a jump that is small' to a clearer 'could get about six times higher' wording; 'thankful' replaces harder words; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-06/01-jump-on-the-moon.jpg",
+      "video_durasi": 74.58,
+      "naskah_vo": [
+        "Glitchy: Bubbles, what if I jumped on the Moon? Would I fly away?",
+        "Bubbles: Ha! You would not fly away, Glitchy. But you would jump very, very high!",
+        "Narrator: The Moon is much smaller than Earth. So it pulls on you much less.",
+        "Narrator: The Moon's pull, called gravity, is only about one-sixth of Earth's.",
+        "Glitchy: One-sixth? So I would feel super light!",
+        "Bubbles: Yes! A jump that is small on Earth could get about six times higher on the Moon.",
+        "Glitchy: Boing! Boing! Look at me go!",
+        "Narrator: Apollo astronauts walked on the Moon long ago. They did not float. They hopped and skipped!",
+        "Bubbles: But you can't breathe on the Moon, Glitchy. You would need a space suit.",
+        "Glitchy: A space suit? Then I will jump here on Earth, and be thankful for our air!",
+        "Bubbles: Good idea! Earth is our one special home, so let's take care of it."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-01-jump-on-the-moon.mp4"
     },
     {
       "id": "guess-emperor-penguin",
@@ -250,7 +266,23 @@
         "catatan": [
           "Simplified clue wording; 'two months' matches 2+ months card and description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-06/02-guess-emperor-penguin.jpg",
+      "video_durasi": 71.17,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, can you guess who is inside?",
+        "Bubbles: Here is Clue 1! I live where it is icy, snowy, and super cold.",
+        "Glitchy: Brrr! Give us another clue, please!",
+        "Bubbles: Clue 2! I wear a black and white suit, but I can't fly. I swim instead!",
+        "Glitchy: A black and white suit? Is it a... Wait, one more clue!",
+        "Bubbles: Clue 3! My dad keeps my egg warm on top of his feet.",
+        "Narrator: It's an emperor penguin!",
+        "Narrator: The dad holds the egg on his feet, under a warm fold of skin. It stays toasty, even on the ice.",
+        "Bubbles: He waits for more than two months, and he does not eat the whole time!",
+        "Narrator: Penguins also snuggle in a big huddle. They take turns standing on the cold, windy edge.",
+        "Glitchy: Teamwork! Penguins take care of each other. We can take care of each other too!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-02-guess-emperor-penguin.mp4"
     },
     {
       "id": "why-animals-sleep-winter",
@@ -370,7 +402,23 @@
         "catatan": [
           "Made 'about 100 days' consistent in text, card, and description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-06/03-why-animals-sleep-winter.jpg",
+      "video_durasi": 77.02,
+      "naskah_vo": [
+        "Glitchy: Bubbles, it is so cold! Why do some animals sleep all winter?",
+        "Bubbles: It's called hibernation, Glitchy. It helps animals get through the cold season.",
+        "Narrator: In winter, food gets hard to find. So some animals rest and save their energy.",
+        "Narrator: Before winter, they eat lots and lots to build up body fat. That fat is their snack for later.",
+        "Glitchy: So hibernation is like a super long nap?",
+        "Bubbles: Not exactly! It is deeper than a normal nap. Animals are far less active.",
+        "Narrator: Many hibernators wake up now and then, and then they go back to rest.",
+        "Narrator: Bears rest in cozy dens. They can stay inside for about 100 days without eating.",
+        "Glitchy: About 100 days? I get hungry in 100 minutes!",
+        "Bubbles: Ha ha! And when spring comes, the animals wake up and find food again.",
+        "Glitchy: Sweet dreams, little animals! Let's keep their forest homes safe and quiet."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-03-why-animals-sleep-winter.mp4"
     }
   ]
 }
