@@ -140,7 +140,11 @@
           "teks": "THOR & CYCLOPS",
           "visual": "karakter Marvel"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-01-fortnite-infinite-season-1-rilis-nomor-c.mp4",
+      "poster": "video/2026-12-06/01-fortnite-infinite-season-1-rilis-nomor-c.jpg",
+      "video_durasi": 32.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -281,7 +285,11 @@
           "teks": "TAG TEMEN KAMU",
           "visual": "akhir"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-02-genshin-impact-7-3-rilis-16-desember-tsa.mp4",
+      "poster": "video/2026-12-06/02-genshin-impact-7-3-rilis-16-desember-tsa.jpg",
+      "video_durasi": 33.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -417,7 +425,11 @@
           "teks": "GTA 6: 8 NOMINASI",
           "visual": "trofi"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-03-geoff-keighley-pamer-teknologi-misterius.mp4",
+      "poster": "video/2026-12-06/03-geoff-keighley-pamer-teknologi-misterius.jpg",
+      "video_durasi": 32.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -558,7 +570,11 @@
           "teks": "FINALS 11-13 DES",
           "visual": "Istanbul"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-04-bigetron-masih-berebut-tiket-grand-final.mp4",
+      "poster": "video/2026-12-06/04-bigetron-masih-berebut-tiket-grand-final.jpg",
+      "video_durasi": 31.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -695,7 +711,11 @@
           "teks": "TAG TEMEN KAMU",
           "visual": "akhir"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-05-update-symbiosis-marathon-tiba-8-desembe.mp4",
+      "poster": "video/2026-12-06/05-update-symbiosis-marathon-tiba-8-desembe.jpg",
+      "video_durasi": 28.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
@@ -752,6 +772,12 @@
           "alasan": "Mouse wireless biar nyaman main game PC gratisan akhir pekan ini.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka.jpg",
+      "poster": "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka.jpg",
+      "foto_slides": [
+        "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka.jpg",
+        "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka-produk.jpg"
       ]
     },
     {
@@ -805,6 +831,12 @@
           "alasan": "Headset biar komunikasi tim saat main game 3v3 lebih enak.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b.jpg",
+      "poster": "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b.jpg",
+      "foto_slides": [
+        "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b.jpg",
+        "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b-produk.jpg"
       ]
     },
     {
@@ -853,6 +885,12 @@
           "alasan": "Mouse nyaman buat sesi bangun dan jelajah Hytale yang panjang.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe.jpg",
+      "poster": "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe.jpg",
+      "foto_slides": [
+        "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe.jpg",
+        "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe-produk.jpg"
       ]
     },
     {
@@ -906,6 +944,12 @@
           "alasan": "Headset buat nonton siaran Major dan dengerin caster dengan jelas.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d.jpg",
+      "poster": "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d.jpg",
+      "foto_slides": [
+        "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d.jpg",
+        "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d-produk.jpg"
       ]
     },
     {
@@ -959,6 +1003,12 @@
           "alasan": "Headset buat dengerin efek suara game pertarungan favoritmu.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1.jpg",
+      "poster": "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1.jpg",
+      "foto_slides": [
+        "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1.jpg",
+        "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1-produk.jpg"
       ]
     }
   ]
