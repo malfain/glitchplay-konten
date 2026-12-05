@@ -27,9 +27,9 @@
       "t": "2026-12-06T06:08:10+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Cek fakta 2 sumber per berita",
+      "t": "2026-12-06T06:08:12+07:00"
     },
     "narator": {
       "status": "idle",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-06T06:08:12+07:00",
+      "agen": "detektif",
+      "pesan": "Cek fakta 2 sumber per berita"
+    },
     {
       "t": "2026-12-06T06:08:10+07:00",
       "agen": "radar",
@@ -432,13 +437,8 @@
       "t": "2026-12-05T06:16:47+07:00",
       "agen": "studio",
       "pesan": "Render video 2/10: IShowSpeed balik ke Indonesia lewa"
-    },
-    {
-      "t": "2026-12-05T06:14:08+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: Drake konser di Fortnite, pertama "
     }
   ],
-  "updated_at": "2026-12-06T06:08:10+07:00",
+  "updated_at": "2026-12-06T06:08:12+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
