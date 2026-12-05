@@ -1,0 +1,1010 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "episode": 2,
+      "musim": 2,
+      "judul_episode": "Ajal tidak bisa ditunda walau sesaat",
+      "judul": "Akhirat Eps 2: Ajal tidak bisa ditunda walau sesaat",
+      "hook": {
+        "judul": "Bisakah Ajal Ditunda Sesaat Saja? Jawaban Al-Qur'an",
+        "tiga_detik": "Ajal datang, dan tak ada yang bisa menundanya.",
+        "layar": "AJAL TAK BISA DITUNDA SESAAT",
+        "visual": "Lilin meredup di kamar gelap, cahayanya naik ke jendela"
+      },
+      "judul_alternatif": [
+        "Ajal Tak Bisa Maju atau Mundur, Ini Ayatnya",
+        "Penyesalan Orang yang Minta Ditunda Kematiannya",
+        "Tunda Apa Saja, Tapi Jangan Ini",
+        "Jam Pasir yang Tak Bisa Dibalik: Pesan Al-Qur'an"
+      ],
+      "hook_alternatif": [
+        "Kita bisa menunda janji, tapi satu hal ini tidak.",
+        "Ada orang yang memohon penundaan, dan Allah menjawabnya.",
+        "Berapa sisa butir jam pasir milikmu?",
+        "Satu ayat menjawab pertanyaan yang kita takuti."
+      ],
+      "hook_layar": "AJAL TAK BISA DITUNDA SESAAT",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: ajal tak bisa ditunda",
+          "visual": "Lilin meredup di kamar gelap",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "AJAL"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:22",
+          "narasi": "Sambungan Eps 1 dan pertanyaan: bisakah diundur?",
+          "visual": "Pemakaman tenang, jam pasir",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SESAAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:22-1:00",
+          "narasi": "QS. Al-A'raf: 34 dan penjelasannya",
+          "visual": "Mushaf bercahaya, jam pasir, manusia",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BATAS WAKTU"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "QS. Al-Munafiqun: 10-11, penyesalan yang meminta penundaan",
+          "visual": "Mushaf, sujud, renungan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "PENUNDAAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, sedekah hari ini, teaser Eps 3",
+          "visual": "Jam pasir, lilin",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SEKARANG"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "AJAL",
+        "SESAAT",
+        "BATAS WAKTU",
+        "PENUNDAAN",
+        "SEKARANG"
+      ],
+      "alasan_menarik": "Pertanyaan yang pasti pernah terlintas ('bisakah ditunda?') dijawab langsung oleh dua ayat; hook pendek, nada lembut, dan ajakan amal kecil yang mudah.",
+      "catatan_verifikasi": "Dalil: QS Al-A'raf: 34 (Kemenag: 'tidak dapat meminta penundaan sesaat pun dan tidak (pula) meminta percepatan'); QS Al-Munafiqun: 10-11. Tafsir Kemenag di quranweb.id menyebut konteks ayat 34 sebagai ketetapan waktu bagi umat dan bangsa, sementara para ulama juga memahaminya sebagai ajal setiap orang (ayat 63:11 jelas berbicara tentang kematian seseorang). Redaksi terjemahan antar situs sedikit berbeda; naskah mengikuti makna terjemahan Kemenag. Tidak ada riwayat lemah.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Kebaikan apa yang sering kamu tunda, dan akan kamu mulai hari ini?",
+      "durasi_detik": 98,
+      "naskah_vo": [
+        "Ajal datang, dan tak ada yang bisa menundanya.",
+        "Di episode sebelumnya, kita belajar bahwa setiap jiwa pasti merasakan mati.",
+        "Tapi bisakah ajal diundur, walau hanya sesaat?",
+        "Allah berfirman dalam surah Al-A'raf ayat tiga puluh empat.",
+        "Setiap umat mempunyai batas waktu.",
+        "Apabila telah datang waktunya, mereka tidak dapat meminta penundaan sesaat pun, dan tidak pula meminta percepatan.",
+        "Artinya, ajal sudah ditetapkan, tidak maju dan tidak mundur.",
+        "Kita bisa menunda janji, menunda pekerjaan, bahkan menunda tidur.",
+        "Tapi ajal tidak bisa ditunda.",
+        "Allah juga mengingatkan dalam surah Al-Munafiqun ayat sepuluh.",
+        "Infakkanlah sebagian dari apa yang Kami berikan kepadamu, sebelum kematian datang kepada salah seorang di antara kamu.",
+        "Lalu ia berkata, Ya Tuhanku, andai Engkau menunda kematianku sedikit waktu lagi, aku akan bersedekah dan menjadi orang saleh.",
+        "Ia menyesal, tapi kesempatan itu sudah lewat.",
+        "Maka ayat berikutnya menjawab dengan tegas.",
+        "Allah tidak akan menunda kematian seseorang apabila waktunya telah datang.",
+        "Dan Allah Mahateliti terhadap apa yang kamu kerjakan.",
+        "Perhatikan, yang ia sesali adalah sedekah dan kebaikan yang tertunda.",
+        "Kebaikan kecil yang ditunda bisa kehilangan waktunya.",
+        "Jam pasir terus mengalir, dan tak ada yang tahu berapa butir yang tersisa.",
+        "Hikmahnya: jangan menunda taubat dan kebaikan, sebab waktu tak bisa dibeli kembali.",
+        "Amalan kecil hari ini: bersedekahlah, sekecil apa pun, sebelum hari berganti.",
+        "Tapi apa yang terjadi ketika ruh benar-benar dicabut?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Saat ruh orang beriman dan orang durhaka dicabut."
+      ],
+      "subtitle": [
+        "Ajal datang, dan tak ada yang bisa menundanya.",
+        "Di episode sebelumnya, kita belajar bahwa setiap jiwa pasti merasakan mati.",
+        "Tapi bisakah ajal diundur, walau hanya sesaat?",
+        "Allah berfirman dalam surah Al-A'raf ayat 34.",
+        "Setiap umat mempunyai batas waktu.",
+        "Apabila telah datang waktunya, mereka tidak dapat meminta penundaan sesaat pun, dan tidak pula meminta percepatan.",
+        "Artinya, ajal sudah ditetapkan, tidak maju dan tidak mundur.",
+        "Kita bisa menunda janji, menunda pekerjaan, bahkan menunda tidur.",
+        "Tapi ajal tidak bisa ditunda.",
+        "Allah juga mengingatkan dalam surah Al-Munafiqun ayat 10.",
+        "Infakkanlah sebagian dari apa yang Kami berikan kepadamu, sebelum kematian datang kepada salah seorang di antara kamu.",
+        "Lalu ia berkata, Ya Tuhanku, andai Engkau menunda kematianku sedikit waktu lagi, aku akan bersedekah dan menjadi orang saleh.",
+        "Ia menyesal, tapi kesempatan itu sudah lewat.",
+        "Maka ayat berikutnya menjawab dengan tegas.",
+        "Allah tidak akan menunda kematian seseorang apabila waktunya telah datang.",
+        "Dan Allah Mahateliti terhadap apa yang kamu kerjakan.",
+        "Perhatikan, yang ia sesali adalah sedekah dan kebaikan yang tertunda.",
+        "Kebaikan kecil yang ditunda bisa kehilangan waktunya.",
+        "Jam pasir terus mengalir, dan tak ada yang tahu berapa butir yang tersisa.",
+        "Hikmahnya: jangan menunda taubat dan kebaikan, sebab waktu tak bisa dibeli kembali.",
+        "Amalan kecil hari ini: bersedekahlah, sekecil apa pun, sebelum hari berganti.",
+        "Tapi apa yang terjadi ketika ruh benar-benar dicabut?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Saat ruh orang beriman dan orang durhaka dicabut."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Ajal tak bisa ditunda",
+          "visual": "ajal"
+        },
+        {
+          "t": "0:11",
+          "teks": "QS. Al-A'raf: 34",
+          "visual": "quran"
+        },
+        {
+          "t": "0:34",
+          "teks": "QS. Al-Munafiqun: 10",
+          "visual": "quran"
+        },
+        {
+          "t": "0:58",
+          "teks": "QS. Al-Munafiqun: 11",
+          "visual": "quran"
+        },
+        {
+          "t": "1:19",
+          "teks": "Jangan tunda kebaikan",
+          "visual": "renungan"
+        },
+        {
+          "t": "1:24",
+          "teks": "Amalan kecil: bersedekah",
+          "visual": "manusia"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        },
+        {
+          "kalimat": 1,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 6,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 7,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 8,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 11,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer mat near a window"
+        },
+        {
+          "kalimat": 12,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 16,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 17,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 21,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Bisakah Ajal Ditunda Sesaat Saja? Jawaban Al-Qur'an | Menuju Akhirat Eps 2 #Shorts",
+        "deskripsi": "Ajal sudah ditetapkan dan tidak bisa ditunda barang sesaat. Dua ayat Al-Qur'an mengingatkan kita agar tidak menunda taubat dan sedekah. Amalan kecil hari ini: bersedekah sebelum hari berganti.\n\nEpisode berikutnya: Saat ruh orang beriman dan orang durhaka dicabut.\n\nDalil: QS. Al-A'raf: 34; QS. Al-Munafiqun: 10-11.\nSumber: Quranweb, Rumah Fiqih, Quranweb, Quranweb, Quran.com.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "ajal",
+          "kematian",
+          "pengingat",
+          "ceramah singkat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "sedekah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Ajal tidak bisa ditunda, maka jangan tunda kebaikan. Menuju Akhirat episode 2.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS Al-A'raf: 34 terjemah (Kemenag) & tafsir - Quranweb",
+          "url": "https://quranweb.id/7/34/"
+        },
+        {
+          "nama": "QS Al-A'raf: 34 terjemah Kemenag RI 2019 - Rumah Fiqih",
+          "url": "https://www.rumahfiqih.com/quran/7/34"
+        },
+        {
+          "nama": "QS Al-Munafiqun: 10 terjemah & tafsir (Kemenag) - Quranweb",
+          "url": "https://quranweb.id/63/10/"
+        },
+        {
+          "nama": "QS Al-Munafiqun: 11 terjemah & tafsir (Kemenag) - Quranweb",
+          "url": "https://quranweb.id/63/11/"
+        },
+        {
+          "nama": "QS Al-Munafiqun: 10-11 - Quran.com",
+          "url": "https://quran.com/al-munafiqun/10-11"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 3,
+          "ayat": 34,
+          "rujukan": "QS. Al-A'raf: 34"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 11,
+          "surah": 63,
+          "ayat": 10,
+          "rujukan": "QS. Al-Munafiqun: 10"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 15,
+          "surah": 63,
+          "ayat": 11,
+          "rujukan": "QS. Al-Munafiqun: 11"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "musim": 2,
+      "judul_episode": "Saat ruh orang beriman dan orang durhaka dicabut",
+      "judul": "Akhirat Eps 3: Saat ruh orang beriman dan orang durhaka dicabut",
+      "hook": {
+        "judul": "Dua Jiwa, Dua Cara Dicabut: Kata Rasulullah ﷺ",
+        "tiga_detik": "Dua jiwa, dua cara dicabut yang sangat berbeda.",
+        "layar": "DUA JIWA, DUA AKHIR BERBEDA",
+        "visual": "Lilin di kamar gelap, cahayanya naik perlahan ke jendela"
+      },
+      "judul_alternatif": [
+        "Begini Ruh Orang Beriman Dicabut Menurut Hadits",
+        "Kabar Gembira atau Kabar Murka Saat Ajal Tiba",
+        "Hadits Al-Bara' bin 'Azib tentang Detik Terakhir",
+        "Dua Akhir Hidup yang Sangat Berbeda"
+      ],
+      "hook_alternatif": [
+        "Ada kabar yang datang sebelum ruh pergi.",
+        "Rasulullah ﷺ menceritakan apa yang terjadi saat itu.",
+        "Satu jiwa disambut, satu jiwa tidak.",
+        "Di pemakaman Anshar, beliau menceritakan sesuatu."
+      ],
+      "hook_layar": "DUA JIWA, DUA AKHIR BERBEDA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: dua jiwa dicabut berbeda",
+          "visual": "Lilin meredup",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "DUA JIWA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 2 dan pertanyaan cara ruh dicabut",
+          "visual": "Jam, kitab, iring-iringan senja",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "RUH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Hadits Al-Bara': kabar gembira bagi mukmin",
+          "visual": "Malam, cahaya hijau",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KABAR GEMBIRA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Keadaan orang durhaka",
+          "visual": "Malam, cahaya merah samar",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DURHAKA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-2:10",
+          "narasi": "Catatan ulama, hikmah, teaser Eps 4",
+          "visual": "Tasbih, makam",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "KALIMAT TAUHID"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "DUA JIWA",
+        "KABAR GEMBIRA",
+        "DURHAKA",
+        "TAUHID",
+        "BEKAL"
+      ],
+      "alasan_menarik": "Hook kontras dua jiwa memancing rasa ingin tahu; kisahnya bersumber satu hadits yang jelas, nada penuh harap dan khauf seimbang, dengan catatan adab agar tidak menghakimi.",
+      "catatan_verifikasi": "Dalil: Sunan Abu Dawud no. 4753 (hadits Al-Bara' bin 'Azib, juga diriwayatkan An-Nasa'i dan Ibnu Majah, dan Ahmad): dinilai shahih oleh Al-Albani; sebagian pentahqiq (Al-A'zami, via semakhadis) menyebutnya hasan. Nomor Musnad Ahmad antar edisi berbeda (Rumaysho: 18557) sehingga tidak dikutip di layar. Hanya detail yang terkonfirmasi di sumber yang dipakai (malaikat membawa kabar gembira, seruan dari langit, pakaian & wewangian surga; malaikat berwajah hitam dengan kain kasar dari neraka untuk orang durhaka). Detail panjang lain dalam hadits (naik ke langit, dsb.) tidak dipakai. Penjelasan Rumaysho: kelembutan bagi mukmin tidak berarti tanpa rasa sakit di badan.",
+      "skor_viral": 7,
+      "jam_posting": "12:30",
+      "komentar_pin": "Satu kebiasaan baik apa yang ingin kamu jaga sampai akhir hayat?",
+      "durasi_detik": 95,
+      "naskah_vo": [
+        "Dua jiwa, dua cara dicabut yang sangat berbeda.",
+        "Di episode sebelumnya, kita belajar bahwa ajal tak bisa ditunda.",
+        "Lalu, bagaimana ruh dicabut ketika ajal tiba?",
+        "Al-Bara' bin 'Azib radhiyallahu 'anhu menceritakan sebuah peristiwa.",
+        "Mereka mengantar jenazah seorang Anshar ke pemakaman.",
+        "Rasulullah shallallahu 'alaihi wa sallam duduk, dan para sahabat duduk tenang di sekitar beliau.",
+        "Lalu beliau menceritakan keadaan seorang hamba yang beriman.",
+        "Ketika ia akan meninggalkan dunia, para malaikat turun kepadanya.",
+        "Mereka membawa kabar gembira tentang rahmat dan keridaan Allah.",
+        "Maka ruhnya dicabut dengan lembut.",
+        "Setelah itu terdengar seruan dari langit.",
+        "Disebutkan bahwa ia diberi pakaian dari surga, dan harum wewangian surga sampai kepadanya.",
+        "Sekarang bandingkan dengan orang yang durhaka.",
+        "Para malaikat yang datang menjemputnya berwajah hitam kelam.",
+        "Mereka membawa kain kasar dari neraka.",
+        "Ruhnya dicabut dengan keras, dan ia diberi kabar tentang kemurkaan Allah.",
+        "Hadits ini mengingatkan kita bahwa hidup hari ini adalah persiapan untuk saat itu.",
+        "Namun ulama mengingatkan, ini tidak selalu berarti orang beriman tak merasakan sakit di badannya.",
+        "Rasulullah pun merasakan sakaratul maut, seperti yang kita pelajari di episode pertama.",
+        "Hikmahnya: jaga hidup hari ini, karena akhir hidup adalah buah dari perjalanan.",
+        "Amalan kecil hari ini: ucapkan laa ilaaha illallah dengan penuh kesadaran.",
+        "Tapi setelah ruh pergi, siapa yang mengantar jasad ke kubur?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiga yang mengantar ke kubur, hanya satu yang tinggal."
+      ],
+      "subtitle": [
+        "Dua jiwa, dua cara dicabut yang sangat berbeda.",
+        "Di episode sebelumnya, kita belajar bahwa ajal tak bisa ditunda.",
+        "Lalu, bagaimana ruh dicabut ketika ajal tiba?",
+        "Al-Bara' bin 'Azib radhiyallahu 'anhu menceritakan sebuah peristiwa.",
+        "Mereka mengantar jenazah seorang Anshar ke pemakaman.",
+        "Rasulullah ﷺ duduk, dan para sahabat duduk tenang di sekitar beliau.",
+        "Lalu beliau menceritakan keadaan seorang hamba yang beriman.",
+        "Ketika ia akan meninggalkan dunia, para malaikat turun kepadanya.",
+        "Mereka membawa kabar gembira tentang rahmat dan keridaan Allah.",
+        "Maka ruhnya dicabut dengan lembut.",
+        "Setelah itu terdengar seruan dari langit.",
+        "Disebutkan bahwa ia diberi pakaian dari surga, dan harum wewangian surga sampai kepadanya.",
+        "Sekarang bandingkan dengan orang yang durhaka.",
+        "Para malaikat yang datang menjemputnya berwajah hitam kelam.",
+        "Mereka membawa kain kasar dari neraka.",
+        "Ruhnya dicabut dengan keras, dan ia diberi kabar tentang kemurkaan Allah.",
+        "Hadits ini mengingatkan kita bahwa hidup hari ini adalah persiapan untuk saat itu.",
+        "Namun ulama mengingatkan, ini tidak selalu berarti orang beriman tak merasakan sakit di badannya.",
+        "Rasulullah pun merasakan sakaratul maut, seperti yang kita pelajari di episode pertama.",
+        "Hikmahnya: jaga hidup hari ini, karena akhir hidup adalah buah dari perjalanan.",
+        "Amalan kecil hari ini: ucapkan laa ilaaha illallah dengan penuh kesadaran.",
+        "Tapi setelah ruh pergi, siapa yang mengantar jasad ke kubur?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiga yang mengantar ke kubur, hanya satu yang tinggal."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Dua jiwa, dua cara",
+          "visual": "ajal"
+        },
+        {
+          "t": "0:11",
+          "teks": "HR. Abu Dawud no. 4753",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:30",
+          "teks": "Kabar gembira dari malaikat",
+          "visual": "cahaya"
+        },
+        {
+          "t": "0:47",
+          "teks": "Keadaan orang durhaka",
+          "visual": "malam"
+        },
+        {
+          "t": "1:03",
+          "teks": "Jangan lupa: bukan tanpa rasa sakit",
+          "visual": "renungan"
+        },
+        {
+          "t": "1:20",
+          "teks": "Amalan kecil: kalimat tauhid",
+          "visual": "tasbih"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        },
+        {
+          "kalimat": 1,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 2,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 5,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 6,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 7,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a silent land"
+        },
+        {
+          "kalimat": 8,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 10,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a silent land"
+        },
+        {
+          "kalimat": 11,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 12,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a silent land"
+        },
+        {
+          "kalimat": 15,
+          "3d": "shirath",
+          "prompt": "A dark silent night with a faint red glow on the horizon"
+        },
+        {
+          "kalimat": 16,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 17,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 20,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 22,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dua Jiwa, Dua Cara Dicabut: Kata Rasulullah ﷺ | Menuju Akhirat Eps 3 #Shorts",
+        "deskripsi": "Hadits Al-Bara' bin 'Azib menggambarkan perbedaan pencabutan ruh orang beriman dan orang durhaka. Ingatlah bahwa hidup hari ini adalah persiapan untuk saat itu. Amalan kecil hari ini: ucapkan laa ilaaha illallah dengan penuh kesadaran.\n\nEpisode berikutnya: Tiga yang mengantar ke kubur, hanya satu yang tinggal.\n\nDalil: HR. Abu Dawud no. 4753 (shahih menurut Al-Albani; hasan menurut sebagian pentahqiq).\nSumber: Sunnah.com, Rumaysho, Semak Hadis, Bimbingan Islam.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "sakaratul maut",
+          "pencabutan ruh",
+          "pengingat",
+          "ceramah singkat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "husnul khatimah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dua jiwa, dua cara dicabut: apa kata hadits Al-Bara' bin 'Azib? Menuju Akhirat episode 3.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sunan Abi Dawud no. 4753 (hadits Al-Bara' bin 'Azib) - Sunnah.com",
+          "url": "https://sunnah.com/abudawud:4753"
+        },
+        {
+          "nama": "Mukmin Pasti Tidak Sakit Saat Sakratul Maut? (takhrij Abu Dawud 4753, shahih Al-Albani) - Rumaysho",
+          "url": "https://rumaysho.com/42784-mukmin-pasti-tidak-sakit-saat-sakratul-maut.html"
+        },
+        {
+          "nama": "Malaikat Maut Menjemput Roh Manusia (Abu Dawud 4753, Nasa'i 2001, Ibnu Majah 1549) - Semak Hadis",
+          "url": "https://semakhadis.com/malaikat-maut-menjemput-roh-manusia"
+        },
+        {
+          "nama": "Proses Perjalanan Ruh Mukmin dan Kafir Setelah Kematian - Bimbingan Islam",
+          "url": "https://bimbinganislam.com/proses-perjalanan-ruh-mukmin-dan-kafir-setelah-kematian/"
+        }
+      ]
+    },
+    {
+      "episode": 4,
+      "musim": 2,
+      "judul_episode": "Tiga yang mengantar ke kubur, hanya satu yang tinggal",
+      "judul": "Akhirat Eps 4: Tiga yang mengantar ke kubur, hanya satu yang tinggal",
+      "hook": {
+        "judul": "Tiga Ikut ke Kubur, Dua Pulang: Siapa yang Tinggal?",
+        "tiga_detik": "Tiga mengikutimu ke kubur, hanya satu yang tinggal.",
+        "layar": "TIGA MENGIKUTIMU KE KUBUR",
+        "visual": "Iring-iringan siluet memikul keranda tertutup menuju pemakaman saat senja"
+      },
+      "judul_alternatif": [
+        "Keluarga, Harta, atau Amal: Siapa yang Menemanimu di Kubur?",
+        "Hanya Satu yang Tinggal Setelah Pemakaman",
+        "Hadits Anas tentang Yang Mengantar ke Kubur",
+        "Harta Kembali, Keluarga Pulang, Lalu Apa?"
+      ],
+      "hook_alternatif": [
+        "Dua akan pulang setelah pemakaman, satu tinggal.",
+        "Setelah semua pulang, siapa yang masih bersamamu?",
+        "Rasulullah ﷺ menyebut tiga yang mengikuti jenazah.",
+        "Harta dan keluarga kembali, satu hal tidak."
+      ],
+      "hook_layar": "TIGA MENGIKUTIMU KE KUBUR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: tiga mengikuti, satu tinggal",
+          "visual": "Iring-iringan senja",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "TIGA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 3 dan sabda tentang tiga yang mengikuti",
+          "visual": "Madinah, kitab hadits",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "TIGA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Keluarga dan harta kembali, amal tinggal",
+          "visual": "Makam, manusia, cahaya",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Renungan: apa yang kita kumpulkan",
+          "visual": "Renungan, manusia",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "KUMPULKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 5",
+          "visual": "Sujud, tasbih, makam",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "TIGA",
+        "AMAL",
+        "KUMPULKAN",
+        "TINGGAL",
+        "SENDIRIAN"
+      ],
+      "alasan_menarik": "Hook angka ('tiga, dua pulang, satu tinggal') memicu rasa ingin tahu dan dijawab jelas; hadits muttafaq 'alaih, nada reflektif tanpa menakut-nakuti.",
+      "catatan_verifikasi": "Dalil: Shahih Bukhari no. 6514 dan Shahih Muslim no. 2960 (Anas bin Malik; muttafaq 'alaih, shahih; Rumaysho mengutip Syu'aib Al-Arnauth: sanad shahih). Redaksi: keluarga, harta, dan amalnya; keluarga dan harta kembali, amal tinggal. Penjelasan 'bukan untuk menakut-nakuti' adalah refleksi penulis. Tidak ada riwayat lemah.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Kebaikan kecil apa yang ingin kamu 'tabung' hari ini?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Tiga mengikutimu ke kubur, hanya satu yang tinggal.",
+        "Di episode sebelumnya, kita belajar bagaimana ruh dicabut.",
+        "Setelah itu, jasad dibawa menuju pemakaman.",
+        "Rasulullah shallallahu 'alaihi wa sallam bersabda, dari Anas bin Malik radhiyallahu 'anhu.",
+        "Yang mengikuti jenazah ada tiga: keluarganya, hartanya, dan amalnya.",
+        "Dua kembali, dan satu tinggal bersamanya.",
+        "Keluarga dan hartanya kembali.",
+        "Amalnya tinggal bersamanya.",
+        "Coba bayangkan iring-iringan itu berjalan pelan menuju pemakaman saat senja.",
+        "Keluarga ikut mengantar, mereka menangis dan mendoakan.",
+        "Tapi setelah jenazah dikuburkan, mereka pulang ke rumah masing-masing.",
+        "Harta yang dikumpulkan seumur hidup pun tidak ikut tinggal di sana, hanya sampai di pemakaman.",
+        "Banyak orang bekerja keras untuk keluarga dan harta, dan itu hal yang baik.",
+        "Tapi hadits ini mengajak kita melihat sisi yang lebih jauh.",
+        "Yang menemani sendirian di dalam sana hanya satu: amal.",
+        "Maka hadits ini bukan untuk menakut-nakuti, tapi untuk mengingatkan dengan lembut.",
+        "Ia mengajak kita bertanya dengan jujur: apa yang sedang kita kumpulkan?",
+        "Keluarga perlu kita sayangi, dan harta perlu kita kelola dengan cara yang halal.",
+        "Tapi jangan lupa menabung amal, karena hanya amal yang tinggal.",
+        "Hikmahnya: kebaikan kecil hari ini bisa menjadi teman yang tinggal.",
+        "Amalan kecil hari ini: lakukan satu kebaikan tanpa diketahui orang lain.",
+        "Tapi di dalam kubur, siapa yang akan datang bertanya?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Pertanyaan di alam kubur."
+      ],
+      "subtitle": [
+        "Tiga mengikutimu ke kubur, hanya satu yang tinggal.",
+        "Di episode sebelumnya, kita belajar bagaimana ruh dicabut.",
+        "Setelah itu, jasad dibawa menuju pemakaman.",
+        "Rasulullah ﷺ bersabda, dari Anas bin Malik radhiyallahu 'anhu.",
+        "Yang mengikuti jenazah ada tiga: keluarganya, hartanya, dan amalnya.",
+        "Dua kembali, dan satu tinggal bersamanya.",
+        "Keluarga dan hartanya kembali.",
+        "Amalnya tinggal bersamanya.",
+        "Coba bayangkan iring-iringan itu berjalan pelan menuju pemakaman saat senja.",
+        "Keluarga ikut mengantar, mereka menangis dan mendoakan.",
+        "Tapi setelah jenazah dikuburkan, mereka pulang ke rumah masing-masing.",
+        "Harta yang dikumpulkan seumur hidup pun tidak ikut tinggal di sana, hanya sampai di pemakaman.",
+        "Banyak orang bekerja keras untuk keluarga dan harta, dan itu hal yang baik.",
+        "Tapi hadits ini mengajak kita melihat sisi yang lebih jauh.",
+        "Yang menemani sendirian di dalam sana hanya satu: amal.",
+        "Maka hadits ini bukan untuk menakut-nakuti, tapi untuk mengingatkan dengan lembut.",
+        "Ia mengajak kita bertanya dengan jujur: apa yang sedang kita kumpulkan?",
+        "Keluarga perlu kita sayangi, dan harta perlu kita kelola dengan cara yang halal.",
+        "Tapi jangan lupa menabung amal, karena hanya amal yang tinggal.",
+        "Hikmahnya: kebaikan kecil hari ini bisa menjadi teman yang tinggal.",
+        "Amalan kecil hari ini: lakukan satu kebaikan tanpa diketahui orang lain.",
+        "Tapi di dalam kubur, siapa yang akan datang bertanya?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Pertanyaan di alam kubur."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Tiga mengikuti, satu tinggal",
+          "visual": "jenazah"
+        },
+        {
+          "t": "0:09",
+          "teks": "HR. Bukhari no. 6514",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:18",
+          "teks": "HR. Muslim no. 2960",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:51",
+          "teks": "Yang tinggal: amal",
+          "visual": "makam"
+        },
+        {
+          "t": "1:19",
+          "teks": "Amalan kecil: kebaikan tersembunyi",
+          "visual": "sujud"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 1,
+          "3d": "ajal",
+          "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 3,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 5,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 6,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 7,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 8,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 9,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 10,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 11,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 13,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 14,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 16,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 18,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 19,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer mat near a window"
+        },
+        {
+          "kalimat": 20,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Tiga Ikut ke Kubur, Dua Pulang: Siapa yang Tinggal? | Menuju Akhirat Eps 4 #Shorts",
+        "deskripsi": "Rasulullah ﷺ bersabda bahwa yang mengikuti jenazah ada tiga: keluarga, harta, dan amalnya. Dua kembali, satu tinggal. Amalan kecil hari ini: lakukan satu kebaikan tanpa diketahui orang lain.\n\nEpisode berikutnya: Pertanyaan di alam kubur.\n\nDalil: HR. Bukhari no. 6514 (shahih); HR. Muslim no. 2960 (shahih).\nSumber: Sunnah.com, Sunnah.com, Hadits.id, Rumaysho, Hadeethenc.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "alam kubur",
+          "kematian",
+          "pengingat",
+          "ceramah singkat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "amal"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tiga mengikuti jenazah, dua pulang, satu tinggal. Menuju Akhirat episode 4.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Shahih al-Bukhari no. 6514 (Anas bin Malik, shahih) - Sunnah.com",
+          "url": "https://sunnah.com/bukhari/81/103"
+        },
+        {
+          "nama": "Shahih Muslim no. 2960 (shahih) - Sunnah.com",
+          "url": "https://sunnah.com/muslim:2960"
+        },
+        {
+          "nama": "Hadits Bukhari No. 6514 - Hadits.id",
+          "url": "https://www.hadits.id/hadits/bukhari/6514"
+        },
+        {
+          "nama": "Tiga yang Menemani, Dua Pulang, Satu Tersisa - Rumaysho",
+          "url": "https://rumaysho.com/14414-tiga-yang-menemani-dua-pulang-satu-tersisa.html"
+        },
+        {
+          "nama": "Hadits Anas (Muttafaq 'alaih) - Hadeethenc",
+          "url": "https://hadeethenc.com/id/browse/hadith/4240"
+        }
+      ]
+    }
+  ]
+}

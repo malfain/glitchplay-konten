@@ -72,19 +72,19 @@
       "t": "2026-12-05T07:41:35+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Dalil Eps 2-4 terverifikasi",
+      "t": "2026-12-06T04:08:19+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Naskah Akhirat Eps 2-4 siap",
+      "t": "2026-12-06T04:08:19+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-05T06:05:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] QC Akhirat Eps 2-4",
+      "t": "2026-12-06T04:08:19+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -138,6 +138,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-06T04:08:19+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Akhirat Eps 2-4"
+    },
+    {
+      "t": "2026-12-06T04:08:19+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Akhirat Eps 2-4 siap"
+    },
+    {
+      "t": "2026-12-06T04:08:19+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Dalil Eps 2-4 terverifikasi"
+    },
     {
       "t": "2026-12-06T04:05:32+07:00",
       "agen": "bos",
@@ -422,23 +437,8 @@
       "t": "2026-12-05T05:12:18+07:00",
       "agen": "asisten",
       "pesan": "Render 2 video untuk 2026-12-05"
-    },
-    {
-      "t": "2026-12-05T05:09:49+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift selesai"
-    },
-    {
-      "t": "2026-12-05T05:09:48+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten lolos, terbit"
-    },
-    {
-      "t": "2026-12-05T05:09:48+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] QC 2 konten"
     }
   ],
-  "updated_at": "2026-12-06T04:05:32+07:00",
+  "updated_at": "2026-12-06T04:08:19+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
