@@ -22,9 +22,9 @@
       "t": "2026-12-06T06:05:51+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-06T06:06:01+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-06T06:06:01+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-06T06:05:51+07:00",
       "agen": "bos",
@@ -432,13 +437,8 @@
       "t": "2026-12-05T06:14:06+07:00",
       "agen": "studio",
       "pesan": "Render 10 video untuk 2026-12-05"
-    },
-    {
-      "t": "2026-12-05T06:12:04+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2026-12-06T06:05:51+07:00",
+  "updated_at": "2026-12-06T06:06:01+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
