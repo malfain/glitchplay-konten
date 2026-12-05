@@ -135,7 +135,13 @@
         "Glitchy: A space suit? Then I will jump here on Earth, and be thankful for our air!",
         "Bubbles: Good idea! Earth is our one special home, so let's take care of it."
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-01-jump-on-the-moon.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-01-jump-on-the-moon.mp4",
+      "postdun": {
+        "post": "c62b9e31-e1ef-4e09-a6d1-976cbf0e259e",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T06:00:00+07:00"
+      }
     },
     {
       "id": "guess-emperor-penguin",
@@ -282,7 +288,13 @@
         "Narrator: Penguins also snuggle in a big huddle. They take turns standing on the cold, windy edge.",
         "Glitchy: Teamwork! Penguins take care of each other. We can take care of each other too!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-02-guess-emperor-penguin.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-02-guess-emperor-penguin.mp4",
+      "postdun": {
+        "post": "26a977cb-a18f-40b9-a7c4-3a5129e7690b",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T07:00:00+07:00"
+      }
     },
     {
       "id": "why-animals-sleep-winter",
@@ -418,7 +430,13 @@
         "Bubbles: Ha ha! And when spring comes, the animals wake up and find food again.",
         "Glitchy: Sweet dreams, little animals! Let's keep their forest homes safe and quiet."
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-03-why-animals-sleep-winter.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-06/kids-2026-12-06-03-why-animals-sleep-winter.mp4",
+      "postdun": {
+        "post": "edb987ea-d926-4fe5-9763-69c362b2508e",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T08:00:00+07:00"
+      }
     }
   ]
 }

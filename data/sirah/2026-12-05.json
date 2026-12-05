@@ -272,10 +272,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Frame ke-5: tokoh berjubah putih/kepala terlihat; adegan malam ditulis ulang",
-        "ulang": 1,
-        "t": "2026-12-05T07:41:19+07:00"
+        "post": "89c64694-ac9f-4181-a1ae-dfebef6385f1",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T15:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-01-eps-32-haji-wada-haji-perpisahan.mp4",
       "poster": "video/sirah/2026-12-05/01-eps-32-haji-wada-haji-perpisahan.jpg",
@@ -580,9 +581,10 @@
       "video_durasi": 114.8,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "menunggu Eps 32 (render ulang)",
-        "t": "2026-12-05T07:41:19+07:00"
+        "post": "9f13bfce-7c98-4fd0-adb5-7bca75907f2d",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T17:00:00+07:00"
       }
     },
     {
@@ -880,9 +882,10 @@
       "video_durasi": 91.1,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "menunggu Eps 33 (Season 1 selesai)",
-        "t": "2026-12-05T07:41:19+07:00"
+        "post": "63afa886-b673-4db5-b315-7f91e326035e",
+        "t": "2026-12-05T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-05T19:00:00+07:00"
       }
     }
   ]
