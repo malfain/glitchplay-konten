@@ -17,6 +17,7 @@ import shutil
 import subprocess
 import sys
 import textwrap
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -1479,6 +1480,65 @@ def backdrop_for(prompt, n):
     return ("malam", "gurun", "kabah", "madinah")[n % 4]
 
 
+QURAN_CACHE = Path.home() / ".glitchplay" / "quran"
+ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+
+def quran_ayat(surah, ayat):
+    """(Arabic uthmani text, Indonesian Kemenag translation, surah name) of one verse, from api.alquran.cloud, cached.
+    The writer only gives surah:ayat, so the Arabic on screen can never carry a typo (user, 5 Des 2026)."""
+    QURAN_CACHE.mkdir(parents=True, exist_ok=True)
+    f = QURAN_CACHE / f"{surah}-{ayat}.json"
+    if not f.exists():
+        url = f"https://api.alquran.cloud/v1/ayah/{surah}:{ayat}/editions/quran-uthmani,id.indonesian"
+        try:
+            import certifi, ssl
+            ctx = ssl.create_default_context(cafile=certifi.where())
+        except ImportError:
+            ctx = None
+        with urllib.request.urlopen(url, timeout=30, context=ctx) as r:
+            d = json.load(r)["data"]
+        f.write_text(json.dumps({"arab": d[0]["text"], "arti": d[1]["text"], "surah": d[0]["surah"]["englishName"]}, ensure_ascii=False))
+    d = json.loads(f.read_text())
+    arab = d["arab"].lstrip("\ufeff")
+    if int(ayat) == 1 and int(surah) not in (1, 9) and arab.split()[0].startswith("بِسْمِ"):
+        arab = " ".join(arab.split()[4:])  # the API puts the basmalah in front of every first verse
+    return arab, d["arti"], d["surah"]
+
+
+def verse_cards(item, spans, starts):
+    """item["ayat_layar"] → on-screen verse cards: [{"kalimat": 4, "surah": 3, "ayat": 185, "rujukan": "QS. Ali 'Imran: 185"}]
+    ("ayat" may be a list for consecutive verses; "sampai_kalimat" keeps the card up longer; "kata": [a, b] shows only
+    Arabic words a..b of a long verse, then "arti" must be the matching part of the Kemenag translation)."""
+    out = []
+    for v in item.get("ayat_layar") or []:
+        try:
+            ayats = v["ayat"] if isinstance(v["ayat"], list) else [v["ayat"]]
+            parts = [quran_ayat(v["surah"], a) for a in ayats]
+        except Exception as e:
+            print(f"[ayat] {v}: gagal ambil teks ({e}), dilewati", file=sys.stderr)
+            continue
+        if len(ayats) == 1:
+            arab = parts[0][0]
+        else:
+            arab = " ".join(f"{p[0]} ﴿{str(a).translate(ARABIC_DIGITS)}﴾" for p, a in zip(parts, ayats))
+        arti = " ".join(p[1] for p in parts)
+        if v.get("kata"):
+            a, b = v["kata"]
+            arab = " ".join(arab.split()[a:b])
+            arti = v.get("arti") or arti
+        k = max(0, min(len(spans) - 1, int(v.get("kalimat", 0))))
+        last = max(k, min(len(spans) - 1, int(v.get("sampai_kalimat", k + 1))))
+        start = starts[k] + 0.1
+        end = max(spans[last][1] + 0.5, start + 4.5)
+        ref = v.get("rujukan") or f"QS. {parts[0][2]}: {ayats[0]}" + (f"-{ayats[-1]}" if len(ayats) > 1 else "")
+        out.append({"arab": arab, "arti": arti, "ref": ref, "start": round(start, 2), "end": round(end, 2)})
+    out.sort(key=lambda c: c["start"])
+    for a, b in zip(out, out[1:]):  # never two cards on screen at once
+        a["end"] = round(min(a["end"], b["start"] - 0.1), 2)
+    return [c for c in out if c["end"] - c["start"] >= 1.5]
+
+
 def render_item_photo(item, idx, date, outdir, tmp):
     sents = [s.strip() for s in item.get("naskah_vo", []) if s.strip()]
     scenes_in = item.get("adegan") or []
@@ -1705,7 +1765,7 @@ def render_item_photo(item, idx, date, outdir, tmp):
     props = {"theme": CH["theme"], "handle": CH["handle"], "audio": f"_render/{audio.name}", "avatar": "profile.jpg", "total": round(total, 3),
              "label": label, "hook": hook_text(item), "episode": item.get("episode"), "cover": news_cover(item, imgs),
              "emphasis": [w.lower() for w in (item.get("kata_penting") or []) if isinstance(w, str)][:40] or None,
-             "scenes": scenes, "words": words}
+             "scenes": scenes, "words": words, "verses": verse_cards(item, spans, starts) or None}
     props["maskot"] = maskot_frames()
     props["logo"] = logo_frames()
     prod = pick_product(item, idx, date)

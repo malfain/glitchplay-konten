@@ -7,10 +7,12 @@ import { LogoBadge, LogoOutro } from "./BrandLogo";
 import { ProductCard } from "./ProductCard";
 import { Mascot } from "./Mascot";
 import { loadFont as loadChakra } from "@remotion/google-fonts/ChakraPetch";
+import { loadFont as loadAmiri } from "@remotion/google-fonts/AmiriQuran";
 
 // Glitchplay's own news look (same as the feed posts in NewsPost.tsx): Chakra Petch, cyan keywords with a pink/cyan
 // RGB-split shadow, slanted cyan label, tilted rounded-square photo on a pink plate, dark teal base
 const { fontFamily: CHAKRA } = loadChakra("normal", { weights: ["600", "700"], subsets: ["latin"] });
+const { fontFamily: AMIRI } = loadAmiri("normal", { weights: ["400"], subsets: ["arabic"] });
 const G_CYAN = "#2ad4f0";
 const G_PINK = "#ff3a6e";
 const G_TEAL = "#0e1b21";
@@ -36,6 +38,8 @@ export const photoReelSchema = z.object({
   hook: z.string().optional(),
   episode: z.number().optional(),
   // Instagram news cover (2 s opening, also the grid thumbnail): headline with *highlighted* words + round inset picture
+  // Quran verse cards (Season 2 sirah): Arabic from the Quran database + Kemenag translation, shown while it is read
+  verses: z.array(z.object({ arab: z.string(), arti: z.string(), ref: z.string(), start: z.number(), end: z.number() })).optional(),
   emphasis: z.array(z.string()).optional(), // words to show bigger + accent colour (storyboard "subtitle besar")
   cover: z.object({ title: z.string(), inset: z.string().optional(), tag: z.string().optional(), brand: z.string().optional(), hook: z.string().optional() }).optional(),
   // character drawn in OpenToonz, exported as a PNG sequence with transparency (tools/render_video.py fills this)
@@ -55,7 +59,7 @@ const ACCENT = { kids: "#ffd23f", glitch: "#c6f02c", sirah: "#e9b949" } as const
 
 const HOOK_END = 3.0; // the big hook card covers the first 3 s (the scroll-stopping moment)
 
-export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avatar, total, scenes, words, label, hook, episode, maskot, logo, cover, emphasis, product }) => {
+export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avatar, total, scenes, words, label, hook, episode, maskot, logo, cover, emphasis, product, verses }) => {
   const th = theme ?? "kids";
   applyTheme(th);
   const accent = ACCENT[th];
@@ -114,6 +118,11 @@ export const PhotoReel: React.FC<PhotoReelProps> = ({ theme, handle, audio, avat
         durationInFrames={product ? Math.round(OUTRO * fps) : undefined}>
         {logo && logo.frames.length ? <Outro frames={logo.frames} fps={logo.fps} /> : <LogoOutro variant={th === "sirah" ? "sirah" : "clips"} />}
       </Sequence>
+      {(verses ?? []).map((v, i) => (
+        <Sequence key={`ayat${i}`} name={`ayat ${v.ref}`} from={Math.round(v.start * fps)} durationInFrames={Math.max(1, Math.round((v.end - v.start) * fps))}>
+          <VerseCard {...v} />
+        </Sequence>
+      ))}
       <Progress total={total} accent={accent} />
       <Badge handle={handle} avatar={avatar ?? null} accent={accent} episode={episode} logo={logo} variant={th === "sirah" ? "sirah" : "clips"} />
       <Sequence name="label gambar" from={cover ? Math.round(COVER_END * fps) : 0}>
@@ -437,3 +446,29 @@ const NewsFooter: React.FC<{ brand?: string }> = ({ brand }) => (
     <span style={{ color: G_CYAN }}>FOLLOW ▸</span>
   </div>
 );
+
+/** a Quran verse on screen: Arabic (Amiri Quran) over a soft dark panel, Kemenag translation and the reference */
+const VerseCard: React.FC<{ arab: string; arti: string; ref: string; start: number; end: number }> = ({ arab, arti, ref, start, end }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const dur = (end - start) * fps;
+  const op = interpolate(frame, [0, 10, dur - 10, dur], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const y = interpolate(frame, [0, 14], [30, 0], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const n = arab.length;
+  const size = n < 70 ? 70 : n < 140 ? 58 : n < 240 ? 48 : n < 360 ? 40 : 34;
+  const tn = arti.length;
+  const tsize = tn < 120 ? 34 : tn < 220 ? 30 : tn < 340 ? 27 : 24;
+  return (
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: op, transform: `translateY(${y}px)` }}>
+      <div style={{ position: "absolute", top: 560, left: 60, right: 60, padding: "46px 48px 40px", borderRadius: 36,
+        background: "linear-gradient(180deg, rgba(8,12,30,.86), rgba(8,12,30,.78))", border: "3px solid rgba(233,185,73,.85)",
+        boxShadow: "0 30px 80px rgba(0,0,0,.45)", textAlign: "center" }}>
+        <div style={{ fontFamily: AMIRI, fontSize: size, lineHeight: 1.9, color: "#fff6dc", direction: "rtl" }}>{arab}</div>
+        <div style={{ height: 3, width: 160, margin: "26px auto 22px", background: "rgba(233,185,73,.8)", borderRadius: 2 }} />
+        <div style={{ font: `500 ${tsize}px/1.45 ${F.sans}`, color: "rgba(255,255,255,.92)", fontStyle: "italic" }}>“{arti}”</div>
+        <div style={{ display: "inline-block", marginTop: 24, padding: "10px 26px", borderRadius: 999, background: "#e9b949",
+          color: "#1a1206", font: `800 28px ${F.sans}`, letterSpacing: 0.5 }}>{ref}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};

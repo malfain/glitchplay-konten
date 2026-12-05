@@ -264,6 +264,17 @@ Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semu
   dari hasil WebSearch (sunnah.com, quran.kemenag.go.id, NU Online, Rumaysho, Muslim.or.id, Islamweb, Dorar),
   bukan blog/forum/video tanpa rujukan, dan dicocokkan di **minimal 2 situs**. Dalil yang nomor/derajatnya tidak
   bisa dipastikan → tidak dipakai, ganti dalil lain. Tulis daftar dalil + nomor juga di `youtube.deskripsi`.
+- **Ayat tampil di layar** (user, 5 Des 2026): setiap ayat yang dikutip di naskah wajib punya kartu ayat lewat field
+  `ayat_layar`, isinya **hanya nomor surah & ayat** (teks Arab + terjemahan Kemenag diambil otomatis dari database
+  Al-Qur'an saat render, jadi jangan menulis teks Arab sendiri):
+  ```json
+  "ayat_layar": [{"kalimat": 4, "surah": 3, "ayat": 185, "rujukan": "QS. Ali 'Imran: 185"},
+                 {"kalimat": 9, "surah": 36, "ayat": [51, 52], "sampai_kalimat": 11, "rujukan": "QS. Yasin: 51-52"}]
+  ```
+  `kalimat` = kalimat `naskah_vo` saat kartu muncul (biasanya kalimat yang menyebut/membacakan ayat), `sampai_kalimat`
+  (opsional) = kartu tetap tampil sampai kalimat itu selesai. Ayat panjang yang hanya dikutip sebagian: tambah
+  `"kata": [awal, akhir]` (potongan kata teks Arab, mulai 0) dan `"arti"` = bagian terjemahan Kemenag yang sesuai.
+  Adegan di kalimat itu sebaiknya `quran`.
 - **Nada**: mengingatkan dengan lembut, penuh harap (raja') sekaligus takut (khauf); tidak menakut-nakuti
   berlebihan, tidak menghakimi orang/kelompok, tidak menentukan waktu kiamat. Penutup: hikmah + amalan kecil
   yang bisa dilakukan hari ini, lalu ajakan subscribe + judul episode berikutnya.
