@@ -338,7 +338,11 @@
           "ayat": 11,
           "rujukan": "QS. Al-Munafiqun: 11"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-01-akhirat-eps-2-ajal-tidak-bisa-ditunda-wa.mp4",
+      "poster": "video/sirah/2026-12-06/01-akhirat-eps-2-ajal-tidak-bisa-ditunda-wa.jpg",
+      "video_durasi": 100.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 3,
@@ -672,7 +676,11 @@
           "nama": "Proses Perjalanan Ruh Mukmin dan Kafir Setelah Kematian - Bimbingan Islam",
           "url": "https://bimbinganislam.com/proses-perjalanan-ruh-mukmin-dan-kafir-setelah-kematian/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-02-akhirat-eps-3-saat-ruh-orang-beriman-dan.mp4",
+      "poster": "video/sirah/2026-12-06/02-akhirat-eps-3-saat-ruh-orang-beriman-dan.jpg",
+      "video_durasi": 92.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 4,
@@ -1004,7 +1012,11 @@
           "nama": "Hadits Anas (Muttafaq 'alaih) - Hadeethenc",
           "url": "https://hadeethenc.com/id/browse/hadith/4240"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-03-akhirat-eps-4-tiga-yang-mengantar-ke-kub.mp4",
+      "poster": "video/sirah/2026-12-06/03-akhirat-eps-4-tiga-yang-mengantar-ke-kub.jpg",
+      "video_durasi": 93.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
