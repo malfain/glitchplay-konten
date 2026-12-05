@@ -225,7 +225,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/kids-01-5-fakta-seru-kuda-laut-ayah-melahirkan-t.mp4",
+      "poster": "video/kids/2026-12-06/01-5-fakta-seru-kuda-laut-ayah-melahirkan-t.jpg",
+      "video_durasi": 95.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Luar Angkasa",
@@ -453,7 +457,11 @@
           "shorts"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/kids-02-6-fakta-seru-merkurius-planet-terkecil-s.mp4",
+      "poster": "video/kids/2026-12-06/02-6-fakta-seru-merkurius-planet-terkecil-s.jpg",
+      "video_durasi": 89.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
