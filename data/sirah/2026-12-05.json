@@ -781,35 +781,83 @@
           "prompt": "A candle dimming in a dark room, its light rising slowly toward a window"
         },
         {
-          "kalimat": 3,
+          "kalimat": 1,
           "3d": "renungan",
+          "prompt": "renungan"
+        },
+        {
+          "kalimat": 2,
+          "3d": "madinah",
+          "prompt": "madinah",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "3d": "jenazah",
           "prompt": "A single silhouette sitting quietly in thought, drifting points of light"
         },
         {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "quran"
+        },
+        {
           "kalimat": 5,
-          "3d": "malam",
+          "3d": "manusia",
           "prompt": "A calm night sky full of stars over a silent land"
         },
         {
+          "kalimat": 6,
+          "3d": "mizan",
+          "prompt": "mizan"
+        },
+        {
+          "kalimat": 7,
+          "3d": "jam",
+          "prompt": "jam"
+        },
+        {
+          "kalimat": 8,
+          "3d": "renungan",
+          "prompt": "renungan"
+        },
+        {
           "kalimat": 9,
-          "3d": "cahaya",
+          "3d": "kitab",
           "prompt": "Soft green beams of light above a group of silhouettes"
         },
         {
+          "kalimat": 10,
+          "3d": "madinah",
+          "prompt": "madinah",
+          "nabi": true
+        },
+        {
           "kalimat": 12,
-          "3d": "ajal",
+          "3d": "cahaya",
           "prompt": "A candle glowing steadily in a quiet dark room, light drifting to the window"
         },
         {
           "kalimat": 14,
-          "3d": "malam",
+          "3d": "shirath",
           "prompt": "A dark silent night with a faint red glow on the horizon"
         },
         {
-          "kalimat": 17,
+          "kalimat": 15,
+          "3d": "ajal",
+          "prompt": "ajal"
+        },
+        {
+          "kalimat": 16,
           "3d": "madinah",
-          "nabi": true,
-          "prompt": "A simple room in Madinah with a soft golden glow of light and a water vessel, quiet dawn"
+          "prompt": "madinah",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "wadah",
+          "prompt": "A simple room in Madinah with a soft golden glow of light and a water vessel, quiet dawn",
+          "nabi": true
         },
         {
           "kalimat": 18,
@@ -817,9 +865,19 @@
           "prompt": "A silhouette lowering its head in reflection, points of light drifting"
         },
         {
+          "kalimat": 19,
+          "3d": "sujud",
+          "prompt": "sujud"
+        },
+        {
           "kalimat": 20,
-          "3d": "cahaya",
+          "3d": "tasbih",
           "prompt": "A warm beam of light rising over a quiet horizon at dawn"
+        },
+        {
+          "kalimat": 21,
+          "3d": "jam",
+          "prompt": "jam"
         }
       ],
       "youtube": {
@@ -879,7 +937,7 @@
       ],
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.mp4",
       "poster": "video/sirah/2026-12-05/03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.jpg",
-      "video_durasi": 91.1,
+      "video_durasi": 97.9,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
         "post": "63afa886-b673-4db5-b315-7f91e326035e",

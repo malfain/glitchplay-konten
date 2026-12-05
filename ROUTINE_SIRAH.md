@@ -269,13 +269,13 @@ Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semu
   yang bisa dilakukan hari ini, lalu ajakan subscribe + judul episode berikutnya.
 - **Gambar mengikuti suara** (user, 4 Des 2026): adegan berganti **setiap 1–2 kalimat** dan isinya harus sama
   dengan yang sedang diucapkan di kalimat itu (Season 2: **14–22 adegan** per episode, aturan "7–9 adegan" tidak
-  berlaku). Contoh: kalimat menyebut ayat → `quran`; menyebut hadits/perawi/nomor → `kitab`; "kaya, miskin, muda,
+  berlaku). Contoh: kalimat menyebut kuburan/makam/alam kubur → `makam`; bangkit dari kubur → `kubur`; menyebut ayat → `quran`; menyebut hadits/perawi/nomor → `kitab`; "kaya, miskin, muda,
   tua" → `manusia`; waktu/ajal tidak bisa ditunda → `jam`; air/wudhu → `wadah`; shalat/doa → `sujud`; dzikir →
   `tasbih`; Rasulullah ﷺ → `madinah`/`malam` dengan `"nabi": true`. Adegan yang sama boleh dipakai lagi kalau
   kalimatnya memang membahas hal itu lagi. QC mengecek pasangan kalimat ↔ adegan satu per satu.
 - **Visual: animasi siluet Glitchplay** (tanpa gambar AI, tanpa kuota): **setiap** adegan wajib diberi `"3d"`
   dari daftar ini (tetap isi `prompt` pendek sebagai cadangan):
-  `quran` (mushaf terbuka di rehal, bercahaya) · `kitab` (tumpukan kitab hadits & pelita) · `manusia` (orang tua
+  `makam` (pemakaman tenang di malam hari, nisan sederhana, pohon kamboja) · `quran` (mushaf terbuka di rehal, bercahaya) · `kitab` (tumpukan kitab hadits & pelita) · `manusia` (orang tua
   bertongkat, ibu & anak, pemuda, orang kaya berjalan bersama) · `wadah` (wadah air, tetesan & riak) · `jam` (jam
   pasir yang terus mengalir) · `sujud` (siluet sujud di sajadah dekat jendela) · `tasbih` (butir tasbih berputar) ·
   `ajal` (lilin di kamar gelap meredup, cahayanya naik perlahan ke jendela) · `jenazah` (iring-iringan siluet

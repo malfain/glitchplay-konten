@@ -1449,7 +1449,7 @@ def hook_text(item):
 
 KIDS3D = ("luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus")
 SIRAH_SCENES = ("malam", "gurun", "kabah", "gua", "madinah",  # Season 2 "Perjalanan Menuju Akhirat" (AkhiratScene.tsx):
-                "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
+                "makam", "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
 
 
 def kids3d_for(prompt, n):
@@ -1724,7 +1724,9 @@ def render_item_photo(item, idx, date, outdir, tmp):
     try:
         raw_mp4 = tmp / "photo_raw.mp4"
         r = subprocess.run([npx, "remotion", "render", "PhotoReel", str(raw_mp4), f"--props={pfile}", "--license-key=free-license",
-                            "--codec=h264", "--crf=18", "--log=error"], cwd=REMOTION, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+                            "--codec=h264", "--crf=18", "--log=error", *(["--gl=angle"] if sys.platform == "darwin" else [])],
+                           cwd=REMOTION, capture_output=True, text=True, stdin=subprocess.DEVNULL,
+                           timeout=45 * 60)  # a stuck headless Chrome once hung a Mac render for 3 hours (5 Des 2026)
         if r.returncode != 0:
             raise RuntimeError("remotion render gagal: " + (r.stderr or r.stdout)[-800:])
         # moving photos are bitrate-hungry: re-encode once with a slower preset so a 2-min Short stays ~15-20 MB

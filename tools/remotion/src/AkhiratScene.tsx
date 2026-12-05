@@ -5,10 +5,10 @@ import { AbsoluteFill, interpolate, random, useCurrentFrame, useVideoConfig } fr
 // desert-gold palette, film grain). People are faceless robed silhouettes with a thin gold rim; nothing depicts Allah,
 // the Prophets or the angels. No AI pictures, so no image quota.
 export type AkhiratKind =
-  | "quran" | "kitab" | "manusia" | "wadah" | "jam" | "sujud" | "tasbih"
+  | "makam" | "quran" | "kitab" | "manusia" | "wadah" | "jam" | "sujud" | "tasbih"
   | "ajal" | "jenazah" | "sangkakala" | "kubur" | "mahsyar" | "matahari" | "keringat" | "naungan"
   | "catatan" | "mizan" | "telaga" | "shirath" | "cahaya" | "renungan";
-export const AKHIRAT_KINDS: AkhiratKind[] = ["quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan"];
+export const AKHIRAT_KINDS: AkhiratKind[] = ["makam", "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan"];
 
 const W = 1080;
 const H = 1920;
@@ -16,6 +16,7 @@ const GOLD = "#e9b949";
 const INDIGO = "#121733";
 
 const SKY: Record<AkhiratKind, [string, string, string]> = {
+  makam: ["#070b18", "#141c36", "#2c3358"],
   quran: ["#06142a", "#123a4a", "#2f6a5e"],
   kitab: ["#120c08", "#2c1c10", "#5a3a1c"],
   manusia: ["#1a1430", "#5a3a5a", "#d08a5a"],
@@ -95,6 +96,36 @@ export const AkhiratScene: React.FC<{ kind: AkhiratKind; index: number; dur: num
           <radialGradient id="ak-sun"><stop offset="0%" stopColor="#fff6d6" /><stop offset="45%" stopColor="#ffd27a" /><stop offset="100%" stopColor="#ff8a3d" stopOpacity="0" /></radialGradient>
           <radialGradient id="ak-glow"><stop offset="0%" stopColor="#bff7e3" stopOpacity="0.9" /><stop offset="100%" stopColor="#3fa08a" stopOpacity="0" /></radialGradient>
         </defs>
+
+        {kind === "makam" && (
+          <>
+            {/* a quiet graveyard at night: low mounds with simple headstones, a frangipani tree, mist drifting */}
+            <circle cx={800} cy={420} r={90} fill="#f4ecd0" opacity={0.9} />
+            <circle cx={830} cy={400} r={80} fill="#141c36" />
+            {Array.from({ length: 50 }).map((_, i) => <circle key={i} cx={random(`gx${i}`) * W} cy={random(`gy${i}`) * 900} r={1.3 + random(`gr${i}`) * 2} fill="#fff8e1" opacity={0.6} />)}
+            <Layer y={1150} c="#1a2140" amp={30} seed={22} />
+            <g transform="translate(170 1180)">
+              <path d="M 0 0 C -10 -120 -40 -220 -20 -330 M -20 -330 C -80 -360 -140 -340 -160 -300 M -20 -330 C 30 -380 100 -370 120 -320 M -20 -330 C -30 -400 20 -440 60 -420" stroke="#0c1124" strokeWidth={18} fill="none" strokeLinecap="round" />
+              {[[-160, -300], [120, -320], [60, -420], [-90, -360], [20, -380]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={34} fill="#0c1124" />)}
+              {[[-150, -320], [110, -340], [70, -440]].map(([x, y], i) => <circle key={`f${i}`} cx={x} cy={y} r={7} fill="#f4ecd0" opacity={0.8} />)}
+            </g>
+            {Array.from({ length: 3 }).flatMap((_, r) => Array.from({ length: 5 - r }).map((__, i) => {
+              const s2 = 0.6 + r * 0.25;
+              const x = 140 + i * (800 / (4 - r)) + r * 60 + (random(`mk${r}${i}`) - 0.5) * 40;
+              const y = 1260 + r * 170;
+              return (
+                <g key={`${r}-${i}`} transform={`translate(${x} ${y}) scale(${s2})`}>
+                  <ellipse cx={0} cy={10} rx={110} ry={26} fill="#0e1430" />
+                  <rect x={-60} y={-8} width={120} height={22} rx={10} fill="#181f3e" />
+                  <path d="M -16 0 L -16 -90 Q 0 -110 16 -90 L 16 0 Z" fill="#c9c2ac" />
+                  <path d="M 16 -90 L 16 0" stroke={GOLD} strokeWidth={2} opacity={0.6} />
+                  <path d="M -16 0 L -16 -60 Q 0 -74 16 -60 L 16 0" fill="none" stroke="#8a826c" strokeWidth={2} transform="translate(140 0)" opacity={0} />
+                </g>
+              );
+            }))}
+            {[0, 1].map((k) => <ellipse key={k} cx={((t * 25 + k * 500) % 1500) - 200} cy={1480 + k * 160} rx={420} ry={50} fill="#c9d2f0" opacity={0.08} />)}
+          </>
+        )}
 
         {kind === "quran" && (
           <>
