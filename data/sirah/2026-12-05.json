@@ -937,14 +937,28 @@
       ],
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.mp4",
       "poster": "video/sirah/2026-12-05/03-akhirat-eps-1-sakaratul-maut-setiap-jiwa.jpg",
-      "video_durasi": 97.9,
+      "video_durasi": 104.6,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
         "post": "63afa886-b673-4db5-b315-7f91e326035e",
         "t": "2026-12-05T13:40:00+07:00",
         "status": "terjadwal",
         "jam": "2026-12-05T19:00:00+07:00"
-      }
+      },
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 3,
+          "ayat": 185,
+          "kata": [
+            0,
+            11
+          ],
+          "arti": "Tiap-tiap yang berjiwa akan merasakan mati. Dan sesungguhnya pada hari kiamat sajalah disempurnakan pahalamu.",
+          "rujukan": "QS. Ali 'Imran: 185"
+        }
+      ]
     }
   ]
 }
