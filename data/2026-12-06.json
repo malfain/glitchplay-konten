@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Fortnite Infinite Season 1 rilis, nomor Chapter resmi dipensiunkan",
+      "ringkasan": "Fortnite Infinite Season 1 rilis 5 Desember setelah finale Out of Time: tanpa nomor Chapter, locker tetap aman, pemenang match membawa loadout ke match berikutnya, pulau baru Barrier Bay, karakter Marvel seperti Thor dan Cyclops.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Fortnite ganti total, tidak ada Chapter baru lagi",
+        "tiga_detik": "Fortnite resmi berhenti pakai nomor Chapter!",
+        "layar": "ERA BARU FORTNITE!",
+        "visual": "Logo Fortnite Infinite di pulau baru"
+      },
+      "hook_layar": "ERA BARU FORTNITE!",
+      "judul_cover": "*FORTNITE INFINITE* RESMI RILIS, NOMOR CHAPTER PENSIUN, MENANG AUTO *LANJUT RUN*!",
+      "skor_viral": 9,
+      "jam_posting": "19:30",
+      "durasi_detik": 34,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Fortnite",
+          "prompt": "A colorful battle royale island at sunrise with a giant glowing infinity symbol in the sky, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Fortnite",
+          "prompt": "A calendar with pages flying away in the wind on a bright island, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Fortnite",
+          "prompt": "A winning gamer celebrating at a glowing PC, neon light, cinematic"
+        },
+        {
+          "kalimat": 7,
+          "game": "Fortnite",
+          "prompt": "A foggy coastal bay with an unusual metallic barrier in the water at dusk, no text"
+        },
+        {
+          "kalimat": 8,
+          "game": "Fortnite",
+          "prompt": "Silhouettes of two caped heroes on a rooftop under lightning, no faces, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Fortnite resmi berhenti pakai nomor Chapter! 🔥 Fortnite Infinite Season 1 mulai rilis 5 Desember setelah finale Out of Time. Isi locker kamu tetap aman. Konsep barunya: menang match berarti run lanjut dan loadout dibawa ke match berikutnya. Ada pulau baru Barrier Bay dan karakter Marvel seperti Thor dan Cyclops. Di LEGO Fortnite ada event Odyssey dengan Doctor Doom sebagai bos. Kamu bakal mabar Fortnite Infinite sama siapa? Tag temen squad kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fortnite",
+        "#fortniteinfinite",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.gg",
+          "url": "https://esports.gg/guides/fortnite/fortnite-infinite-details/"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/fortnite-infinite-season-1-trailer-released/"
+        },
+        {
+          "nama": "TechEBlog",
+          "url": "https://www.techeblog.com/fortnite-infinite-season-1-trailer-launch-features/"
+        },
+        {
+          "nama": "The Circuitry",
+          "url": "https://thecircuitry.to/article/fortnite-infinite-launches-with-first-person-mode-and-barrier-bay-map-mxavft99"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar suara pertarungan dan voice chat squad Fortnite kerasa jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Fortnite resmi berhenti pakai nomor Chapter!",
+        "Mulai lima Desember, giliran Fortnite Infinite Season satu.",
+        "Ini datang setelah finale Out of Time selesai.",
+        "Selamat tinggal nomor Chapter, kamu pensiun dini!",
+        "Tenang, semua isi locker kamu tetap aman.",
+        "Konsepnya baru, menang berarti run kamu lanjut.",
+        "Pemenang bawa loadout ke match berikutnya.",
+        "Pulau barunya bernama Barrier Bay.",
+        "Karakter Marvel ikut main, ada Thor dan Cyclops.",
+        "Di LEGO Fortnite, Doctor Doom jadi bos Odyssey.",
+        "Tag temen squad, Fortnite era baru dimulai!"
+      ],
+      "subtitle": [
+        "Fortnite resmi berhenti pakai nomor Chapter!",
+        "Mulai 5 Desember, giliran Fortnite Infinite Season 1.",
+        "Ini datang setelah finale Out of Time selesai.",
+        "Selamat tinggal nomor Chapter, kamu pensiun dini!",
+        "Tenang, semua isi locker kamu tetap aman.",
+        "Konsepnya baru, menang berarti run kamu lanjut.",
+        "Pemenang bawa loadout ke match berikutnya.",
+        "Pulau barunya bernama Barrier Bay.",
+        "Karakter Marvel ikut main, ada Thor dan Cyclops.",
+        "Di LEGO Fortnite, Doctor Doom jadi bos Odyssey.",
+        "Tag temen squad, Fortnite era baru dimulai!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ERA BARU FORTNITE",
+          "visual": "logo Fortnite Infinite"
+        },
+        {
+          "t": "0:04",
+          "teks": "TANPA NOMOR CHAPTER",
+          "visual": "pulau baru"
+        },
+        {
+          "t": "0:10",
+          "teks": "LOCKER AMAN",
+          "visual": "locker skin"
+        },
+        {
+          "t": "0:16",
+          "teks": "MENANG = LANJUT RUN",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:22",
+          "teks": "BARRIER BAY",
+          "visual": "pulau baru"
+        },
+        {
+          "t": "0:27",
+          "teks": "THOR & CYCLOPS",
+          "visual": "karakter Marvel"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Genshin Impact 7.3 rilis 16 Desember, Tsaritsa jadi karakter playable",
+      "ringkasan": "Genshin Impact Versi 7.3 The World She Loves rilis 16 Desember (diumumkan di livestream 4 Desember): Anastasya (Tsaritsa) bintang 5 Cryo busur dan Danica bintang 5 Electro claymore, Archon Quest Bab VII Act VII-VIII, bos mingguan baru M.E.T.A.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Genshin 7.3 datang 16 Desember, Tsaritsa bisa dimainkan",
+        "tiga_detik": "Tsaritsa akhirnya jadi karakter playable di Genshin!",
+        "layar": "TSARITSA PLAYABLE!",
+        "visual": "Siluet Tsaritsa di salju Snezhnaya"
+      },
+      "hook_layar": "TSARITSA PLAYABLE!",
+      "judul_cover": "*TSARITSA* AKHIRNYA PLAYABLE, *GENSHIN 7.3* RILIS 16 DESEMBER, SIAPIN PRIMOGEM!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 35,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Genshin Impact",
+          "prompt": "A frozen palace in a snowy fantasy land under a pale blue sky, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Genshin Impact",
+          "prompt": "A glowing ice crystal floating above a snowy throne room, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Genshin Impact",
+          "prompt": "A silhouette of an elegant archer made of frost, no face, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Genshin Impact",
+          "prompt": "A lightning-wrapped greatsword stuck in a stone floor, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Genshin Impact",
+          "prompt": "A giant mechanical boss silhouette in a dark arena with glowing eyes, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Two friends pointing excitedly at a phone in a cozy room"
+        }
+      ],
+      "caption": "Tsaritsa akhirnya jadi karakter playable di Genshin! ❄️ Genshin Impact Versi 7.3 The World She Loves rilis 16 Desember, diumumkan di livestream 4 Desember. Tsaritsa hadir sebagai Anastasya, karakter bintang 5 Cryo pengguna busur. Dia datang bareng Danica, kepala pelayannya, bintang 5 Electro pengguna claymore. Ada juga Archon Quest Bab 7 Act 7 dan 8, serta bos mingguan baru bernama M.E.T.A. Siapin primogem dari sekarang! Kamu bakal tarik Anastasya atau Danica? Tag temen yang nungguin Tsaritsa!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#genshinimpact",
+        "#genshin73",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16"
+        },
+        {
+          "nama": "Anime Corner",
+          "url": "https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins/"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/genshin-impact-7-3-livestream-summary-new-characters-events-redemption-codes"
+        },
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/genshin-impact-7-3-livestream/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar musik dan voice line Genshin kerasa maksimal.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Tsaritsa akhirnya jadi karakter playable di Genshin!",
+        "Genshin Impact versi tujuh koma tiga rilis enam belas Desember.",
+        "Judul updatenya, The World She Loves.",
+        "Tsaritsa hadir sebagai Anastasya, bintang lima Cryo, pakai busur.",
+        "Dia datang bareng Danica, kepala pelayannya.",
+        "Danica bintang lima Electro, pakai claymore.",
+        "Ada Archon Quest Bab tujuh, Act tujuh dan delapan.",
+        "Bos mingguan baru bernama META juga hadir.",
+        "Update ini jadi awal pertempuran terakhir Teyvat.",
+        "Siapin primogem dari sekarang, Traveler!",
+        "Tag temen yang nungguin Tsaritsa di Genshin!"
+      ],
+      "subtitle": [
+        "Tsaritsa akhirnya jadi karakter playable di Genshin!",
+        "Genshin Impact versi 7.3 rilis 16 Desember.",
+        "Judul updatenya, The World She Loves.",
+        "Tsaritsa hadir sebagai Anastasya, bintang 5 Cryo, pakai busur.",
+        "Dia datang bareng Danica, kepala pelayannya.",
+        "Danica bintang 5 Electro, pakai claymore.",
+        "Ada Archon Quest Bab 7, Act 7 dan 8.",
+        "Bos mingguan baru bernama M.E.T.A. juga hadir.",
+        "Update ini jadi awal pertempuran terakhir Teyvat.",
+        "Siapin primogem dari sekarang, Traveler!",
+        "Tag temen yang nungguin Tsaritsa di Genshin!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TSARITSA PLAYABLE!",
+          "visual": "salju Snezhnaya"
+        },
+        {
+          "t": "0:04",
+          "teks": "VERSI 7.3: 16 DES",
+          "visual": "logo update"
+        },
+        {
+          "t": "0:09",
+          "teks": "ANASTASYA: 5* CRYO BUSUR",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:15",
+          "teks": "DANICA: 5* ELECTRO CLAYMORE",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:21",
+          "teks": "ARCHON QUEST BAB 7",
+          "visual": "cerita"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "akhir"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Event",
+      "judul": "Geoff Keighley pamer teknologi misterius Soul di Game Awards 2026",
+      "ringkasan": "Geoff Keighley mengunggah teaser di X pada 4 Desember: teknologi baru bernama Soul akan tayang perdana di Game Awards 10 Desember; belum ada detail resmi, spekulasi fans masih teori.",
+      "status_fakta": "rumor",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "Teknologi misterius Soul bakal muncul di Game Awards",
+        "tiga_detik": "Geoff Keighley bawa teknologi misterius ke Game Awards!",
+        "layar": "SOUL ITU APA?!",
+        "visual": "Panggung Game Awards dengan cahaya berwarna"
+      },
+      "hook_layar": "SOUL ITU APA?!",
+      "judul_cover": "*TEKNOLOGI MISTERIUS SOUL* BAKAL TAYANG PERDANA DI *GAME AWARDS*, APAAN NIH?",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 36,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A giant stage in a dark theater with colorful spotlights and a glowing mysterious circular object, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A hand holding a phone showing a blurry glowing teaser image, dark room, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A big question mark made of light floating in dark smoke, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Several gamers whispering and guessing around a table with laptops, neon light"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A golden trophy on a stage under bright spotlights, cinematic, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A crowd of excited fans from behind watching a huge screen, no faces"
+        }
+      ],
+      "caption": "Teknologi misterius apa sih yang disebut Soul? 👀 Geoff Keighley memposting teaser di X pada 4 Desember: ada teknologi baru yang akan tayang perdana di Game Awards 10 Desember dan disebut bisa mengubah masa depan. Sampai sekarang belum ada detail resmi, jadi tebakan fans soal hardware atau AI masih sebatas teori. Di acara yang sama, GTA 6 memimpin nominasi dengan delapan kategori. Tebakan kamu Soul itu apa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gameawards",
+        "#gta6",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "tbreak",
+          "url": "https://tbreak.com/game-awards-tech-reveal-soul/"
+        },
+        {
+          "nama": "Tech4Gamers",
+          "url": "https://tech4gamers.com/future-changing-technology-soul-the-game-awards-2026/"
+        },
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/game-awards-2026-new-premiere-soul-teaser/"
+        },
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton siaran Game Awards dengan suara jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Geoff Keighley bawa teknologi misterius ke Game Awards!",
+        "Namanya cuma satu kata, Soul.",
+        "Dia posting teaser di X pada empat Desember.",
+        "Katanya teknologi ini bakal mengubah masa depan kamu.",
+        "Tapi sampai sekarang, belum ada detail resmi.",
+        "Belum jelas ini hardware, software, atau terkait game.",
+        "Fans menebak macam macam, itu masih sebatas teori.",
+        "Game Awards tayang sepuluh Desember.",
+        "GTA enam juga memimpin nominasi dengan delapan kategori.",
+        "Kamu nebak Soul itu apa? Tulis di komentar!",
+        "Siapin cemilan, Soul bakal kebuka di Game Awards!"
+      ],
+      "subtitle": [
+        "Geoff Keighley bawa teknologi misterius ke Game Awards!",
+        "Namanya cuma satu kata, Soul.",
+        "Dia posting teaser di X pada 4 Desember.",
+        "Katanya teknologi ini bakal mengubah masa depan kamu.",
+        "Tapi sampai sekarang, belum ada detail resmi.",
+        "Belum jelas ini hardware, software, atau terkait game.",
+        "Fans menebak macam macam, itu masih sebatas teori.",
+        "Game Awards tayang 10 Desember.",
+        "GTA 6 juga memimpin nominasi dengan 8 kategori.",
+        "Kamu nebak Soul itu apa? Tulis di komentar!",
+        "Siapin cemilan, Soul bakal kebuka di Game Awards!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TEKNOLOGI MISTERIUS",
+          "visual": "teaser Soul"
+        },
+        {
+          "t": "0:04",
+          "teks": "NAMANYA: SOUL",
+          "visual": "kata SOUL"
+        },
+        {
+          "t": "0:10",
+          "teks": "BELUM ADA DETAIL RESMI",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "0:17",
+          "teks": "FANS MASIH NEBAK",
+          "visual": "teori"
+        },
+        {
+          "t": "0:23",
+          "teks": "GAME AWARDS 10 DES",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:28",
+          "teks": "GTA 6: 8 NOMINASI",
+          "visual": "trofi"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Bigetron masih berebut tiket Grand Finals PMGC 2026 lewat Last Chance",
+      "ringkasan": "Bigetron by Vitality gagal lolos langsung dari fase grup PMGC 2026 dan main di Last Chance 5-6 Desember (12 match, 3 tiket); hari pertama 51 poin, sama dengan 4K Esports. AK Gold sudah lolos lewat The Gauntlet; Grand Finals 11-13 Desember di Istanbul.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Bigetron punya satu hari lagi buat kejar tiket PMGC",
+        "tiga_detik": "Bigetron masih punya satu hari terakhir!",
+        "layar": "TINGGAL SATU HARI!",
+        "visual": "Logo PMGC dan arena turnamen"
+      },
+      "hook_layar": "TINGGAL SATU HARI!",
+      "judul_cover": "*BIGETRON* MASIH KEJAR TIKET *GRAND FINALS PMGC*, TINGGAL SATU HARI LAGI!",
+      "skor_viral": 8,
+      "jam_posting": "08:00",
+      "durasi_detik": 36,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "PUBG Mobile",
+          "prompt": "A gamer in a team jersey holding a phone tensely in an esports arena, blue and pink lights, no faces"
+        },
+        {
+          "kalimat": 2,
+          "game": "PUBG Mobile",
+          "prompt": "A big scoreboard with glowing numbers in a dark arena, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "The Istanbul skyline with a mosque and the Bosphorus at sunset, cinematic"
+        },
+        {
+          "kalimat": 5,
+          "game": "PUBG Mobile",
+          "prompt": "A row of esports players focused on phones on a stage, from behind, no faces"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A shiny trophy on a pedestal with spotlights, cinematic"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "A crowd of fans cheering from behind waving flags in an arena, no faces"
+        }
+      ],
+      "caption": "Bigetron masih punya satu hari terakhir! 🔥 Di PMGC 2026, Bigetron by Vitality gagal lolos langsung dari fase grup dan main di babak Last Chance 5 sampai 6 Desember. Ada 12 match dengan 3 tiket menuju Grand Finals di Istanbul. Hari pertama, Bigetron mengumpulkan 51 poin, sama dengan 4K Esports. Tim Indonesia lain, AK Gold Esports, sudah aman lewat The Gauntlet. Grand Finals PMGC digelar 11 sampai 13 Desember. Kamu yakin Bigetron bisa lolos? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#pmgc2026",
+        "#pubgmobile",
+        "#bigetron",
+        "#esportsindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Kontan",
+          "url": "https://lifestyle.kontan.co.id/news/gagal-di-fase-group-pmgc-2026-bigetron-siap-berjuang-di-babak-last-chance"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/news-pmgc-2026-last-chance-day-1-overall-standings-highlights"
+        },
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/pmgc-2026-ak-gold-grand-final-bigetron-group-red/"
+        },
+        {
+          "nama": "Koran Manado",
+          "url": "https://www.koranmanado.co.id/jadwal-bigetron-last-chance-5-desember-2026"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton live PMGC sambil dengar komentator dengan jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Bigetron masih punya satu hari terakhir!",
+        "Mereka gagal lolos langsung dari fase grup PMGC.",
+        "Jadi harus lewat babak Last Chance, lima dan enam Desember.",
+        "Ada dua belas match, tiga tim dapat tiket.",
+        "Tiketnya menuju Grand Finals di Istanbul.",
+        "Hari pertama, Bigetron mengumpulkan lima puluh satu poin.",
+        "Skornya sama persis dengan 4K Esports.",
+        "Sementara itu, AK Gold sudah lebih dulu aman.",
+        "Mereka lolos lewat The Gauntlet.",
+        "Grand Finals digelar sebelas sampai tiga belas Desember.",
+        "Kasih semangat buat Bigetron di komentar, ya!",
+        "Satu hari terakhir, Bigetron harus ngegas!"
+      ],
+      "subtitle": [
+        "Bigetron masih punya satu hari terakhir!",
+        "Mereka gagal lolos langsung dari fase grup PMGC.",
+        "Jadi harus lewat babak Last Chance, 5 dan 6 Desember.",
+        "Ada 12 match, 3 tim dapat tiket.",
+        "Tiketnya menuju Grand Finals di Istanbul.",
+        "Hari pertama, Bigetron mengumpulkan 51 poin.",
+        "Skornya sama persis dengan 4K Esports.",
+        "Sementara itu, AK Gold sudah lebih dulu aman.",
+        "Mereka lolos lewat The Gauntlet.",
+        "Grand Finals digelar 11 sampai 13 Desember.",
+        "Kasih semangat buat Bigetron di komentar, ya!",
+        "Satu hari terakhir, Bigetron harus ngegas!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TINGGAL SATU HARI",
+          "visual": "arena"
+        },
+        {
+          "t": "0:04",
+          "teks": "LAST CHANCE 5-6 DES",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:11",
+          "teks": "12 MATCH, 3 TIKET",
+          "visual": "klasemen"
+        },
+        {
+          "t": "0:17",
+          "teks": "BIGETRON: 51 POIN",
+          "visual": "tabel poin"
+        },
+        {
+          "t": "0:23",
+          "teks": "AK GOLD SUDAH AMAN",
+          "visual": "trofi"
+        },
+        {
+          "t": "0:29",
+          "teks": "FINALS 11-13 DES",
+          "visual": "Istanbul"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Update Symbiosis Marathon tiba 8 Desember bawa runner shell Bishop",
+      "ringkasan": "Update Symbiosis Marathon rilis 8 Desember di PS5, Xbox Series, dan PC Steam: mode PvE permanen Expedition bermekanik roguelike, 3v3 Team Deathmatch (beta), runner shell Bishop, dan zona Perimeter dirombak.",
+      "status_fakta": "resmi",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "Marathon akhirnya punya mode tanpa takut ditembak pemain",
+        "tiga_detik": "Marathon akhirnya punya mode khusus PvE!",
+        "layar": "PVE PERMANEN DATANG!",
+        "visual": "Runner shell Bishop di zona Perimeter"
+      },
+      "hook_layar": "PVE PERMANEN DATANG!",
+      "judul_cover": "*MARATHON* PUNYA MODE BARU TANPA PVP, UPDATE *SYMBIOSIS* RILIS 8 DESEMBER!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 34,
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Marathon",
+          "prompt": "A lone futuristic soldier exploring a neon-lit abandoned sci-fi facility, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Marathon",
+          "prompt": "A glowing portal door in a dark futuristic corridor, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Marathon",
+          "prompt": "A team of explorers walking together through a sci-fi ruin, from behind, cinematic"
+        },
+        {
+          "kalimat": 6,
+          "game": "Marathon",
+          "prompt": "Two squads facing off in a futuristic arena with neon lights, no faces"
+        },
+        {
+          "kalimat": 7,
+          "game": "Marathon",
+          "prompt": "A sleek futuristic armor suit on display with blue light, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Marathon akhirnya punya mode khusus PvE! 🎮 Update Symbiosis rilis 8 Desember di PS5, Xbox Series, dan PC Steam. Mode barunya Expedition: PvE permanen dengan mekanik roguelike. Ada juga Team Deathmatch 3v3 yang masih beta, runner shell baru Bishop, dan zona Perimeter yang dirombak. Bungie bilang ekstraksi tetap jadi cara tercepat buat kaya. Kamu tim PvE atau PvP? Tag temen yang mau coba Marathon!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#marathon",
+        "#bungie",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "MMORPG.com",
+          "url": "https://www.mmorpg.com/news/bungie-previews-marathons-symbiosis-update-with-first-pve-only-mode-new-weapons-bishop-shell-and-overhauled-perimeter-zone-2000139286"
+        },
+        {
+          "nama": "The Outer Haven",
+          "url": "https://www.theouterhaven.net/marathon-symbiosis-update-adds-pve-roguelike-mode-and-team-deathmatch/"
+        },
+        {
+          "nama": "Stupiddope",
+          "url": "https://stupiddope.com/2026/12/marathon-symbiosis-adds-a-permanent-pve-mode-and-a-free-week-on-december-8/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main Marathon di PC dengan kontrol presisi.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Marathon akhirnya punya mode khusus PvE!",
+        "Updatenya bernama Symbiosis, rilis delapan Desember.",
+        "Tersedia di PS lima, Xbox Series, dan PC Steam.",
+        "Mode barunya bernama Expedition.",
+        "Isinya PvE permanen dengan mekanik roguelike.",
+        "Tidak perlu takut ditembak pemain lain.",
+        "Ada juga Team Deathmatch tiga lawan tiga, masih beta.",
+        "Runner shell baru bernama Bishop ikut hadir.",
+        "Zona Perimeter juga dirombak total.",
+        "Ekstraksi tetap jadi cara tercepat buat kaya.",
+        "Tag temen yang mau coba PvE di Marathon!"
+      ],
+      "subtitle": [
+        "Marathon akhirnya punya mode khusus PvE!",
+        "Updatenya bernama Symbiosis, rilis 8 Desember.",
+        "Tersedia di PS5, Xbox Series, dan PC Steam.",
+        "Mode barunya bernama Expedition.",
+        "Isinya PvE permanen dengan mekanik roguelike.",
+        "Tidak perlu takut ditembak pemain lain.",
+        "Ada juga Team Deathmatch 3 lawan 3, masih beta.",
+        "Runner shell baru bernama Bishop ikut hadir.",
+        "Zona Perimeter juga dirombak total.",
+        "Ekstraksi tetap jadi cara tercepat buat kaya.",
+        "Tag temen yang mau coba PvE di Marathon!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MARATHON ADA PVE!",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:04",
+          "teks": "SYMBIOSIS 8 DES",
+          "visual": "poster update"
+        },
+        {
+          "t": "0:09",
+          "teks": "MODE: EXPEDITION",
+          "visual": "mode baru"
+        },
+        {
+          "t": "0:15",
+          "teks": "3V3 TDM (BETA)",
+          "visual": "pertarungan"
+        },
+        {
+          "t": "0:21",
+          "teks": "SHELL BARU: BISHOP",
+          "visual": "runner shell"
+        },
+        {
+          "t": "0:27",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "akhir"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "4 game Steam gratis dimainkan akhir pekan ini, Fallout 76 sampai 9 Desember",
+      "ringkasan": "Steam free weekend sejak 3 Desember: Starship Troopers: Extermination (sampai 7 Desember, diskon 67%), Fallout 76 (sampai 9 Desember, diskon 80%), Everybody's Golf Hot Shots, dan Across the Obelisk (sampai 7 Desember).",
+      "status_fakta": "resmi",
+      "judul_cover": "*4 GAME STEAM* GRATIS DIMAINKAN, *FALLOUT 76* AMAN SAMPAI 9 DESEMBER!",
+      "hook_layar": "GRATIS AKHIR PEKAN!",
+      "skor_viral": 7,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Fallout 76",
+          "n": 0,
+          "prompt": "A post-apocalyptic wasteland with a lone vault door, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Starship Troopers: Extermination",
+          "n": 0,
+          "prompt": "A futuristic soldier squad facing giant alien bugs on a desert planet, no text"
+        }
+      },
+      "caption": "Akhir pekan ini ada 4 game Steam yang bisa kamu mainkan gratis! 🎮 Free weekend dimulai 3 Desember. Starship Troopers: Extermination gratis sampai 7 Desember dan sedang diskon 67%. Fallout 76 gratis lebih lama, sampai 9 Desember, dengan diskon 80% yang berlaku sampai 16 Desember. Dua game lain, Everybody's Golf Hot Shots dan Across the Obelisk, juga gratis sampai 7 Desember. • Ini free weekend, bukan gratis selamanya. • Akses hilang setelah promo selesai kecuali kamu beli gamenya. • Cek jam berakhirnya di halaman Steam. Kamu mau coba yang mana duluan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#steam",
+        "#fallout76",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "GameRant",
+          "url": "https://gamerant.com/steam-free-weekend-games-4-december-7-2026/"
+        },
+        {
+          "nama": "GamingHQ",
+          "url": "https://gaminghq.eu/2026/12/04/steam-free-weekend-december-2026-four-games/"
+        },
+        {
+          "nama": "Steam News",
+          "url": "https://store.steampowered.com/news/app/1268750/view/668383840418398619"
+        },
+        {
+          "nama": "PCGames",
+          "url": "https://www.pcgames.de/Steam-Software-69900/News/Try-games-worth-130-euros-for-free-1561802/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless biar nyaman main game PC gratisan akhir pekan ini.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rumor",
+      "judul": "Riot Games dikabarkan garap game sepak bola 3v3 bocor lewat klip Project FLX",
+      "ringkasan": "Leaker SARGE mengunggah klip 1 menit pada 5 Desember yang diklaim gameplay Project FLX (juga disebut Project G/Griffin), game sepak bola 3v3 ala Rocket League dengan karakter berkemampuan; belum dikonfirmasi Riot.",
+      "status_fakta": "rumor",
+      "judul_cover": "*RIOT GAMES* KATANYA GARAP *GAME SEPAK BOLA*, KLIP PROJECT FLX BOCOR!",
+      "hook_layar": "MASIH RUMOR, BELUM RESMI!",
+      "skor_viral": 7,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A futuristic football stadium at night with glowing neon markings and a floating ball, cinematic, no text"
+        },
+        "lingkaran": {
+          "prompt": "A stylized football with glowing blue and pink energy trails on grass, no text"
+        }
+      },
+      "caption": "Riot Games katanya lagi bikin game sepak bola! ⚽ Pada 5 Desember, leaker SARGE mengunggah klip 1 menit yang diklaim gameplay Project FLX. Game ini juga disebut Project G atau Griffin. Menurut laporan, formatnya 3v3 ala Rocket League dengan karakter manusia yang punya kemampuan. Klip itu disebut menampilkan sekitar delapan karakter dan peta yang beragam. Game ini dikabarkan hadir di PC dan konsol saat rilis. Penting: Riot belum mengonfirmasi apa pun, jadi semua ini masih rumor dari satu leaker. Kamu tertarik game sepak bola versi Riot? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#riotgames",
+        "#projectflx",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/riot-games-soccer-football-game-leak-project-flx/"
+        },
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/riot-games-reportedly-working-on-a-3v3-football-game/en"
+        },
+        {
+          "nama": "Strafe",
+          "url": "https://www.strafe.com/news/read/riot-games-reportedly-developing-a-soccer-game-with-character-abilities/"
+        },
+        {
+          "nama": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176888-project-flx-leak-shows-3v3-gameplay-in-riots-football-game.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar komunikasi tim saat main game 3v3 lebih enak.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Hytale Update 8 rilis 10 Desember, ada perahu dayung dan kosmetik liburan",
+      "ringkasan": "Hypixel Studios merilis Hytale Update 8 pada 10 Desember: perahu dayung kayu untuk driver dan satu penumpang, kosmetik liburan; Update 9 menyusul Januari.",
+      "status_fakta": "resmi",
+      "judul_cover": "*HYTALE UPDATE 8* RILIS 10 DESEMBER, ADA *PERAHU DAYUNG* BARU!",
+      "hook_layar": "PERAHU BARU DATANG!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A wooden rowboat on a calm blue lake in a colorful blocky fantasy forest at sunset, no text"
+        },
+        "lingkaran": {
+          "prompt": "A cozy winter cabin with warm lights and snow in a fantasy world, no text"
+        }
+      },
+      "caption": "Hytale kebagian update liburan! ❄️ Hypixel Studios mengumumkan Update 8 rilis 10 Desember. Kabar utamanya perahu dayung kayu pertama yang bisa ditumpangi driver dan satu penumpang. Menurut catatan pre-release, perahu dibuat dari 20 batang kayu dan 1 iron ingot di Workbench. Perahu bisa maju, mundur, belok, dan dipercepat memakai stamina, tapi tidak bisa jalan di daratan. Ada juga kosmetik liburan seperti earmuffs, pom-pom beanie, dan tanduk rusa. Simon dari Hypixel bilang update ini ringan, dan Update 9 menyusul bulan Januari. Kamu mau ngajak siapa naik perahu pertamamu? Tag temen!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#hytale",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Hytale (resmi)",
+          "url": "https://hytale.com/news/2026/10/pre-release-patch-notes-update-8"
+        },
+        {
+          "nama": "Simon, Hypixel Studios (X)",
+          "url": "https://x.com/Simon_Hypixel/status/2128227927347376309"
+        },
+        {
+          "nama": "OrbisHytale",
+          "url": "https://orbishytale.com/en/news/update-8/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat sesi bangun dan jelajah Hytale yang panjang.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "PGL Major Singapore 2026 masuk Stage 3, delapan tim lolos ke playoff 10 sampai 13 Desember",
+      "ringkasan": "Stage 3 PGL Major Singapore (2-6 Desember) berformat Swiss 16 tim, best-of-three; delapan tim terbaik lanjut ke playoff di Singapore Indoor Stadium 10-13 Desember. Vitality menang 2-1 atas Natus Vincere pada 4 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*MAJOR CS2* DI *SINGAPURA* PANAS, VITALITY TUMBANGKAN NAVI LEWAT 3 MAP!",
+      "hook_layar": "MAJOR TETANGGA PANAS!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Counter-Strike 2",
+          "n": 0,
+          "prompt": "A packed esports stadium with a huge screen showing a tactical shooter map, blue and orange lights, no text"
+        },
+        "lingkaran": {
+          "game": "Counter-Strike 2",
+          "n": 1,
+          "prompt": "A tactical shooter player silhouette holding a rifle in a dusty alley, no text"
+        }
+      },
+      "caption": "Major Counter-Strike 2 lagi panas di Singapura! 🔥 PGL Major Singapore 2026 sudah masuk Stage 3, format Swiss dengan 16 tim dan semua match best-of-three. Stage ini berjalan 2 sampai 6 Desember. Delapan tim terbaik lanjut ke playoff di Singapore Indoor Stadium pada 10 sampai 13 Desember. Pada 4 Desember, Vitality menang 2-1 atas Natus Vincere. Venue-nya dekat banget dengan Indonesia, jadi pantas banget jadi tontonan akhir pekan. Kamu jagoin tim mana buat juara Major? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#cs2",
+        "#pglmajor",
+        "#esports",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports News UK",
+          "url": "https://esports-news.co.uk/2026/12/04/vitality-edge-natus-vincere-in-three-maps-for-second-stage-3-win-at-pgl-major-singapore/"
+        },
+        {
+          "nama": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026"
+        },
+        {
+          "nama": "SkinsMonkey",
+          "url": "https://skinsmonkey.com/blog/singapore-major-stage-3/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton siaran Major dan dengerin caster dengan jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Street Fighter: Duel resmi tutup global 1 Maret 2027, pembelian berhenti 22 Desember",
+      "ringkasan": "Street Fighter: Duel mengakhiri layanan global pada 1 Maret 2027; pembelian dalam game dan pembuatan akun baru ditutup 22 Desember 2026; dukungan pelanggan sampai 1 April 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*STREET FIGHTER: DUEL* RESMI TUTUP, SERVER MATI *1 MARET 2027*!",
+      "hook_layar": "SERVER AKAN MATI!",
+      "skor_viral": 5,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "Two silhouetted martial arts fighters facing off on a neon-lit rooftop arena at night, no text"
+        },
+        "lingkaran": {
+          "prompt": "A mobile phone showing a dark loading screen with a farewell glow, no text"
+        }
+      },
+      "caption": "Street Fighter: Duel resmi pamit! 🥋 Layanan global game mobile ini akan berakhir pada 1 Maret 2027, empat tahun setelah rilis 2023. Pengumumannya keluar 30 November. Pembelian dalam game dan pembuatan akun baru ditutup lebih awal, tepat 22 Desember 2026. Setelah 1 Maret 2027, game tidak bisa dimainkan lagi dan progres yang tidak bisa dipindahkan akan hilang. Dukungan pelanggan masih tersedia sampai 1 April 2027. Kalau kamu masih punya currency, sebaiknya dihabiskan sebelum tutup. Kamu masih main Street Fighter: Duel? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#streetfighter",
+        "#streetfighterduel",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/"
+        },
+        {
+          "nama": "EventHubs",
+          "url": "https://www.eventhubs.com/news/2026/nov/30/street-fighter-duel-shut-down/"
+        },
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/05/street-fighter-duel-ends-global-service-on-march-1/"
+        },
+        {
+          "nama": "Gaming On Phone",
+          "url": "https://gamingonphone.com/news/street-fighter-duel-to-shut-down-globally-on-march-1-2027-after-years-of-mobile-fighting-experience/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat dengerin efek suara game pertarungan favoritmu.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}
