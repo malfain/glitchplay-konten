@@ -1,0 +1,376 @@
+{
+  "tanggal": "2026-12-06",
+  "items": [
+    {
+      "id": "jump-on-the-moon",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "What If You Jumped on the Moon?",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Bubbles, what if I jumped on the Moon? Would I fly away?"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Ha! You would not fly away, Glitchy. But you would jump very, very high!"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "The Moon is much smaller than Earth. So it pulls on you much less."
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "narrator",
+          "teks": "The Moon's pull, called gravity, is only about one-sixth of Earth's.",
+          "kartu": {
+            "besar": "1/6",
+            "kecil": "The Moon's gravity vs. Earth's 🌙"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "One-sixth? So I would feel super light!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Yes! A jump that is small on Earth could get about six times higher on the Moon.",
+          "kartu": {
+            "besar": "6x higher",
+            "kecil": "About six times your Earth jump 🚀"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Boing! Boing! Look at me go!"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "Apollo astronauts walked on the Moon long ago. They did not float. They hopped and skipped!",
+          "kartu": {
+            "besar": "Hop, skip!",
+            "kecil": "Apollo astronauts bounced along 👩‍🚀"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "But you can't breathe on the Moon, Glitchy. You would need a space suit."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "A space suit? Then I will jump here on Earth, and be thankful for our air!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Good idea! Earth is our one special home, so let's take care of it."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If You Jumped on the Moon? 🌙 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy wonders what would happen if he jumped on the Moon, and Bubbles has a boingy answer!\n\n🌙 The Moon's gravity is about one-sixth of Earth's\n🚀 A jump could get about six times higher\n👩‍🚀 Apollo astronauts hopped and skipped\n\nFind out next time! 👋\n#kids #learning #funfacts #space #moon #glitchplaykids",
+        "tags": [
+          "what if you jumped on the moon",
+          "moon for kids",
+          "gravity for kids",
+          "space for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Space.com",
+          "url": "https://space.com/how-high-can-jump-on-other-worlds"
+        },
+        {
+          "nama": "Keele University, Curious Kids",
+          "url": "https://www.keele.ac.uk/about/news/2019/august/curious-kids/jump-moon.php"
+        },
+        {
+          "nama": "ESA",
+          "url": "https://www.esa.int/About_Us/EAC/Moving_on_the_Moon"
+        },
+        {
+          "nama": "Sky at Night Magazine",
+          "url": "https://www.skyatnightmagazine.com/space-science/how-high-jump-other-planets"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Changed 'a jump that is small' to a clearer 'could get about six times higher' wording; 'thankful' replaces harder words; no comment prompts"
+        ]
+      }
+    },
+    {
+      "id": "guess-emperor-penguin",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, can you guess who is inside?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live where it is icy, snowy, and super cold.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I love the ice and snow ❄️"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Brrr! Give us another clue, please!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I wear a black and white suit, but I can't fly. I swim instead!",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Black and white, and I swim! 🌊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A black and white suit? Is it a... Wait, one more clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! My dad keeps my egg warm on top of his feet.",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "Dad keeps the egg cozy 🥚"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an emperor penguin!",
+          "hewan": "penguin",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "The dad holds the egg on his feet, under a warm fold of skin. It stays toasty, even on the ice.",
+          "hewan": "penguin"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "He waits for more than two months, and he does not eat the whole time!",
+          "kartu": {
+            "besar": "2+ months",
+            "kecil": "Dad waits and keeps the egg warm 🐧"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Penguins also snuggle in a big huddle. They take turns standing on the cold, windy edge."
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Teamwork! Penguins take care of each other. We can take care of each other too!",
+          "ekspresi": "wow"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🐧 Who Keeps the Egg Warm? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles give three clues. Can you guess the animal in the mystery box?\n\n🐧 Emperor penguin dads keep the egg warm on their feet\n⏳ They wait for more than two months\n🤗 Penguins snuggle in a big huddle and take turns on the cold edge\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #penguin #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "emperor penguin",
+          "penguin for kids",
+          "animals for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin"
+        },
+        {
+          "nama": "Woods Hole Oceanographic Institution",
+          "url": "https://www.whoi.edu/oceanus/feature/fascinating-facts-about-emperor-penguins/"
+        },
+        {
+          "nama": "Australian Antarctic Program",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+        },
+        {
+          "nama": "WWF UK",
+          "url": "https://www.wwf.org.uk/node/35036"
+        },
+        {
+          "nama": "Live Science",
+          "url": "https://www.livescience.com/64765-how-penguins-keep-eggs-warm.html"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Simplified clue wording; 'two months' matches 2+ months card and description; no comment prompts"
+        ]
+      }
+    },
+    {
+      "id": "why-animals-sleep-winter",
+      "format": "musiman",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Why Do Animals Sleep All Winter?",
+      "baris": [
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Bubbles, it is so cold! Why do some animals sleep all winter?"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "It's called hibernation, Glitchy. It helps animals get through the cold season."
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "narrator",
+          "teks": "In winter, food gets hard to find. So some animals rest and save their energy.",
+          "kartu": {
+            "besar": "Save energy!",
+            "kecil": "Winter food is hard to find 🍂"
+          }
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Before winter, they eat lots and lots to build up body fat. That fat is their snack for later."
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "glitchy",
+          "teks": "So hibernation is like a super long nap?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Not exactly! It is deeper than a normal nap. Animals are far less active.",
+          "kartu": {
+            "besar": "Not just sleep",
+            "kecil": "A deep, slow, energy-saving rest 💤"
+          }
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Many hibernators wake up now and then, and then they go back to rest."
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "narrator",
+          "teks": "Bears rest in cozy dens. They can stay inside for about 100 days without eating.",
+          "kartu": {
+            "besar": "About 100 days",
+            "kecil": "A bear can stay in its den 🐻"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "About 100 days? I get hungry in 100 minutes!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Ha ha! And when spring comes, the animals wake up and find food again."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Sweet dreams, little animals! Let's keep their forest homes safe and quiet."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Why Do Animals Sleep All Winter? 🐻 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy wants to know why some animals sleep all winter, and Bubbles explains hibernation!\n\n🍂 Winter food is hard to find\n💤 Hibernation saves energy\n🐻 A bear can stay in its den for about 100 days\n🌸 Animals wake up in spring\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #winter #glitchplaykids",
+        "tags": [
+          "hibernation for kids",
+          "why animals hibernate",
+          "winter for kids",
+          "bears for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic Kids",
+          "url": "https://www.natgeokids.com/ie/discover/science/general-science/10-fascinating-facts-about-hibernation"
+        },
+        {
+          "nama": "Britannica Kids",
+          "url": "https://kids.britannica.com/students/article/hibernation/274872"
+        },
+        {
+          "nama": "National Geographic Education",
+          "url": "https://education.nationalgeographic.org/resource/some-animals-dont-actually-sleep-winter-and-other-surprises-about-hibernation/3rd-grade/"
+        },
+        {
+          "nama": "Britannica",
+          "url": "https://www.britannica.com:443/story/why-do-some-animals-hibernate"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Made 'about 100 days' consistent in text, card, and description; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
