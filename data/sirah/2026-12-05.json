@@ -276,7 +276,11 @@
         "alasan": "Frame ke-5: tokoh berjubah putih/kepala terlihat; adegan malam ditulis ulang",
         "ulang": 1,
         "t": "2026-12-05T07:41:19+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-05/sirah-01-eps-32-haji-wada-haji-perpisahan.mp4",
+      "poster": "video/sirah/2026-12-05/01-eps-32-haji-wada-haji-perpisahan.jpg",
+      "video_durasi": 96.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 33,

@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-05",
-      "t": "2026-12-05T07:55:20+07:00"
+      "aktivitas": "Render 5 video untuk ulang-s1b",
+      "t": "2026-12-05T08:00:30+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-05T08:00:30+07:00",
+      "agen": "asisten",
+      "pesan": "Render 5 video untuk ulang-s1b"
+    },
+    {
+      "t": "2026-12-05T08:00:30+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-05T07:55:22+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: Eps 32: Haji Wada': haji perpisaha"
+    },
     {
       "t": "2026-12-05T07:55:20+07:00",
       "agen": "asisten",
@@ -422,23 +437,8 @@
       "t": "2026-12-05T04:09:07+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset & cek dalil Eps 32, 33, Akhirat 1"
-    },
-    {
-      "t": "2026-12-05T04:05:37+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift: Eps 32, 33, Akhirat Eps 1"
-    },
-    {
-      "t": "2026-12-04T12:23:52+07:00",
-      "agen": "gk_animator",
-      "pesan": "3 animasi 2026-12-05 jadi"
-    },
-    {
-      "t": "2026-12-04T12:19:10+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Why Is Snow White?"
     }
   ],
-  "updated_at": "2026-12-05T07:55:20+07:00",
+  "updated_at": "2026-12-05T08:00:30+07:00",
   "kesimpulan_t": "2026-12-05T06:12:04+07:00"
 }
