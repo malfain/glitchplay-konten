@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Akhirat Eps 5-7 terbit",
-      "t": "2026-12-07T04:08:45+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift, bagi tugas ke Divisi YouTube",
+      "t": "2026-12-07T05:08:02+07:00"
     },
     "radar": {
       "status": "idle",
@@ -71,9 +71,9 @@
       "t": "2026-12-06T07:41:51+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 topik & dalil terverifikasi",
-      "t": "2026-12-07T04:08:32+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta Neptunus & hiu",
+      "t": "2026-12-07T05:08:02+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T05:08:02+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta Neptunus & hiu"
+    },
+    {
+      "t": "2026-12-07T05:08:02+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift, bagi tugas ke Divisi YouTube"
+    },
     {
       "t": "2026-12-07T04:27:48+07:00",
       "agen": "asisten",
@@ -426,18 +436,8 @@
       "t": "2026-12-06T06:11:23+07:00",
       "agen": "narator",
       "pesan": "5 naskah selesai"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah 5 reel"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
     }
   ],
-  "updated_at": "2026-12-07T04:27:48+07:00",
+  "updated_at": "2026-12-07T05:08:02+07:00",
   "kesimpulan_t": "2026-12-07T04:08:45+07:00"
 }
