@@ -229,7 +229,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/kids-01-5-fakta-seru-kuda-laut-ayah-melahirkan-t.mp4",
       "poster": "video/kids/2026-12-06/01-5-fakta-seru-kuda-laut-ayah-melahirkan-t.jpg",
       "video_durasi": 95.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "b3adf0d1-a14c-426c-b433-edbb02387b4f",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T18:45:00+07:00"
+      }
     },
     {
       "kategori": "Luar Angkasa",
@@ -461,7 +467,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/kids-02-6-fakta-seru-merkurius-planet-terkecil-s.mp4",
       "poster": "video/kids/2026-12-06/02-6-fakta-seru-merkurius-planet-terkecil-s.jpg",
       "video_durasi": 89.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "f2203cd1-4b25-4f86-8cbb-34a23f39a898",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T16:15:00+07:00"
+      }
     }
   ]
 }

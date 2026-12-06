@@ -144,7 +144,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-01-fortnite-infinite-season-1-rilis-nomor-c.mp4",
       "poster": "video/2026-12-06/01-fortnite-infinite-season-1-rilis-nomor-c.jpg",
       "video_durasi": 32.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d0d75c25-900a-4af2-8e21-28ba04abc8a5",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -289,7 +295,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-02-genshin-impact-7-3-rilis-16-desember-tsa.mp4",
       "poster": "video/2026-12-06/02-genshin-impact-7-3-rilis-16-desember-tsa.jpg",
       "video_durasi": 33.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1b1927d6-7dad-4d3a-8097-d0f096b621e4",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -335,7 +347,7 @@
           "prompt": "A crowd of excited fans from behind watching a huge screen, no faces"
         }
       ],
-      "caption": "Teknologi misterius apa sih yang disebut Soul? 👀 Geoff Keighley memposting teaser di X pada 4 Desember: ada teknologi baru yang akan tayang perdana di Game Awards 10 Desember dan disebut bisa mengubah masa depan. Sampai sekarang belum ada detail resmi, jadi tebakan fans soal hardware atau AI masih sebatas teori. Di acara yang sama, GTA 6 memimpin nominasi dengan delapan kategori. Tebakan kamu Soul itu apa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Teknologi misterius apa sih yang disebut Soul? 👀 Geoff Keighley memposting teaser di X pada 4 Desember: ada teknologi baru yang akan tayang perdana di Game Awards 10 Desember dan disebut bisa mengubah masa depan. Sampai sekarang belum ada detail resmi, jadi ini masih rumor/belum resmi dan tebakan fans soal hardware atau AI masih sebatas teori. Di acara yang sama, GTA 6 memimpin nominasi dengan delapan kategori. Tebakan kamu Soul itu apa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#gameawards",
         "#gta6",
@@ -429,7 +441,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-03-geoff-keighley-pamer-teknologi-misterius.mp4",
       "poster": "video/2026-12-06/03-geoff-keighley-pamer-teknologi-misterius.jpg",
       "video_durasi": 32.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "6509ade4-baf1-498e-98b3-26e1ebef1c2a",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T16:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -574,7 +592,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-04-bigetron-masih-berebut-tiket-grand-final.mp4",
       "poster": "video/2026-12-06/04-bigetron-masih-berebut-tiket-grand-final.jpg",
       "video_durasi": 31.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "424989b6-4b55-42d9-8b97-5ec9c691a3ad",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -715,7 +739,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/glitch-05-update-symbiosis-marathon-tiba-8-desembe.mp4",
       "poster": "video/2026-12-06/05-update-symbiosis-marathon-tiba-8-desembe.jpg",
       "video_durasi": 28.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "59ccd78e-4440-4dc8-abca-461b1725d48f",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T21:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -778,7 +808,13 @@
       "foto_slides": [
         "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka.jpg",
         "video/2026-12-06/06-4-game-steam-gratis-dimainkan-akhir-peka-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "a079d11a-f615-4c0e-a63c-c9f09991915b",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -837,7 +873,13 @@
       "foto_slides": [
         "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b.jpg",
         "video/2026-12-06/07-riot-games-dikabarkan-garap-game-sepak-b-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "8c678437-51d6-4a4e-8b75-83d585fd6f47",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T20:30:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -891,7 +933,13 @@
       "foto_slides": [
         "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe.jpg",
         "video/2026-12-06/08-hytale-update-8-rilis-10-desember-ada-pe-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "93df09da-9d3d-4e92-a0f0-87720c027dbc",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -950,7 +998,13 @@
       "foto_slides": [
         "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d.jpg",
         "video/2026-12-06/09-pgl-major-singapore-2026-masuk-stage-3-d-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "9e88b719-636c-4fcb-b396-4f86d284ce40",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -1009,7 +1063,13 @@
       "foto_slides": [
         "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1.jpg",
         "video/2026-12-06/10-street-fighter-duel-resmi-tutup-global-1-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "147add4b-25e5-441b-860d-5f100446a33f",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T11:00:00+07:00"
+      }
     }
   ]
 }

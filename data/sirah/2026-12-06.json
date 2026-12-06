@@ -342,7 +342,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-01-akhirat-eps-2-ajal-tidak-bisa-ditunda-wa.mp4",
       "poster": "video/sirah/2026-12-06/01-akhirat-eps-2-ajal-tidak-bisa-ditunda-wa.jpg",
       "video_durasi": 100.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "a6980300-3e0a-4f29-8093-caa752cfa774",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T09:00:00+07:00"
+      }
     },
     {
       "episode": 3,
@@ -680,7 +686,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-02-akhirat-eps-3-saat-ruh-orang-beriman-dan.mp4",
       "poster": "video/sirah/2026-12-06/02-akhirat-eps-3-saat-ruh-orang-beriman-dan.jpg",
       "video_durasi": 92.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "084cca5f-2465-4cc1-ad1c-53b993a53d8a",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T12:30:00+07:00"
+      }
     },
     {
       "episode": 4,
@@ -1016,7 +1028,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-06/sirah-03-akhirat-eps-4-tiga-yang-mengantar-ke-kub.mp4",
       "poster": "video/sirah/2026-12-06/03-akhirat-eps-4-tiga-yang-mengantar-ke-kub.jpg",
       "video_durasi": 93.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "0c953730-4a09-4a09-b296-4e05cf04cf65",
+        "t": "2026-12-06T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-06T18:30:00+07:00"
+      }
     }
   ]
 }
