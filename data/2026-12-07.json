@@ -4,7 +4,7 @@
     {
       "segmen": "game",
       "kategori": "Rilis Game",
-      "judul": "FromSoftware dikabarkan umumkan Ghostlights di Game Awards 10 Desember",
+      "judul": "FromSoftware dikabarkan umumkan game mech soulslike Ghostlights pada 10 Desember",
       "ringkasan": "Leaker Longqi Bangbangtang mengklaim FromSoftware akan mengungkap game soulslike berarmor mech bernama Ghostlights di The Game Awards 10 Desember 2026. Belum ada konfirmasi resmi.",
       "status_fakta": "rumor",
       "hook_formula": "The Reveal",
@@ -137,7 +137,7 @@
     {
       "segmen": "game",
       "kategori": "Update",
-      "judul": "Witcher 4 di-tease buat Game Awards 10 Desember, ini yang kita tahu",
+      "judul": "Witcher 4 di-tease lewat klip Ciri dan jam antik, tampil 10 Desember",
       "ringkasan": "Geoff Keighley dan akun resmi The Witcher saling memberi kode: klip Ciri membuka mata dan foto jam antik. Mengarah ke penampilan Witcher 4 di Game Awards 10 Desember; isinya belum diumumkan.",
       "status_fakta": "resmi",
       "hook_formula": "If This Then Watch",
@@ -270,7 +270,7 @@
     {
       "segmen": "esports",
       "kategori": "Esports",
-      "judul": "IESF World Esports Championship 2026 digelar di ICE BSD 15 sampai 20 Desember",
+      "judul": "Kejuaraan dunia esports IESF digelar di ICE BSD 15 sampai 20 Desember, 101 negara ikut",
       "ringkasan": "IESF WEC 2026 digelar 15-20 Desember di ICE BSD, Banten, diikuti 101 negara dengan tujuh nomor dari lima game (CS2, Dota 2, MLBB, PUBG Mobile, eFootball). Maskotnya Badak Jawa bernama Ryno.",
       "status_fakta": "resmi",
       "hook_formula": "The Callout",
@@ -403,7 +403,7 @@
     {
       "segmen": "game",
       "kategori": "Promo/Diskon",
-      "judul": "Diablo IV gratis lewat Xbox Free Play Days sampai 8 Desember",
+      "judul": "Diablo IV bisa dimainkan gratis sampai 8 Desember lewat promo Free Play Days",
       "ringkasan": "Diablo IV dimainkan gratis di Xbox Free Play Days dari 1 Desember sampai 8 Desember 10.00 waktu Pasifik, kampanye sampai level 30 untuk semua kelas termasuk Paladin dan Warlock dari ekspansi Lord of Hatred.",
       "status_fakta": "resmi",
       "hook_formula": "The Deadline",
@@ -539,7 +539,7 @@
     {
       "segmen": "esports",
       "kategori": "Esports",
-      "judul": "AK Gold dari Manado siap tampil di Grand Finals PMGC 2026 Istanbul",
+      "judul": "Tim komunitas AK Gold dari Manado wakil Indonesia pertama yang lolos langsung, tampil 11 Desember",
       "ringkasan": "AK Gold Esports, tim komunitas Manado, juara The Gauntlet PMGC 2026 dengan 108 poin dan jadi wakil Indonesia pertama di Grand Finals. Grand Finals digelar 11-13 Desember di Istanbul, 16 tim.",
       "status_fakta": "resmi",
       "hook_formula": "Underdog Reveal",
@@ -674,37 +674,41 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Update",
-      "judul": "MLBB x Avatar: The Last Airbender resmi hadir, ada skin Zilong Aang gratis",
-      "ringkasan": "Kolaborasi MLBB x Avatar: The Last Airbender dikonfirmasi mulai 4 Desember dengan empat skin, termasuk Zilong Aang yang bisa didapat gratis lewat event Friend Fest. Hero Dori diduga rilis 16 Desember (bocoran).",
-      "status_fakta": "resmi",
-      "judul_cover": "*MLBB X AVATAR* RESMI HADIR, SKIN *ZILONG AANG* BISA DIDAPAT GRATIS!",
-      "hook_layar": "SKIN AANG GRATIS!",
+      "judul": "Dori, hero ke-134 MLBB, dikabarkan hadir 16 Desember bareng Season 43",
+      "ringkasan": "Hero mage Dori (hero ke-134 MLBB, tanpa ultimate) sudah diuji di Advanced Server dan diperkirakan hadir 16 Desember 2026 bersama Ranked Season 43 bertema Whimsical Tour. Tanggal belum dikonfirmasi di semua sumber.",
+      "status_fakta": "rumor",
+      "judul_cover": "*HERO KE-134 DORI* DIKABARKAN HADIR 16 DESEMBER, MAGE TANPA *ULTIMATE*!",
+      "hook_layar": "MAGE TANPA ULTIMATE?!",
       "skor_viral": 8,
       "jam_posting": "18:00",
       "gambar": {
         "utama": {
           "game": "Mobile Legends: Bang Bang",
           "n": 0,
-          "prompt": "A fantasy mobile battle arena with a swordsman hero using swirling air and wind effects, cinematic, no text"
+          "prompt": "A whimsical fantasy mage character casting colorful magic in a bright magical forest, cinematic, no text"
         },
         "lingkaran": {
           "game": "Mobile Legends: Bang Bang",
           "n": 1,
-          "prompt": "A glowing wind spiral and a staff on a floating island, fantasy art, no text"
+          "prompt": "A glowing magic staff and swirling pastel sparkles on a dark background, fantasy art, no text"
         }
       },
-      "caption": "Skin Aang gratis di Mobile Legends, wajib tahu! 🔥 Kolaborasi MLBB x Avatar: The Last Airbender sudah dikonfirmasi resmi dan mulai 4 Desember. Ada empat skin dalam kolaborasi ini. Salah satunya, skin Zilong Aang, bisa didapat gratis lewat event Friend Fest. Event itu mengajak kamu mengumpulkan entri lewat mini-game untuk dapat Friend Coin. • Kolaborasi: resmi dari akun MLBB. • Hero baru Dori: reveal sudah ada, tapi tanggal rilis 16 Desember baru bocoran. Kamu bakal ikut event Friend Fest atau fokus push rank dulu? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Hero baru Mobile Legends MLBB ini unik banget: mage tanpa ultimate! 👀 Namanya Dori, hero ke-134 MLBB, yang sudah diuji di Advanced Server. Dia dibahas sebagai mage mid lane dengan poke dan crowd control. Dori diperkirakan hadir di server utama 16 Desember 2026 bareng Ranked Season 43 yang bertema Whimsical Tour. Hero ini masih dalam tahap uji, jadi angka damage, cooldown, dan efek skill-nya bisa berubah sebelum rilis. • Tanggal 16 Desember: diperkirakan, belum dikonfirmasi di semua sumber. • Harga hero: belum ada kepastian. Kamu bakal langsung beli Dori atau tunggu review dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#mlbb",
         "#mobilelegends",
-        "#avatar",
+        "#dori",
         "#infogame",
         "#gamingindonesia"
       ],
       "sumber": [
         {
           "nama": "Esports.gg",
-          "url": "https://esports.gg/news/mobile-legends-bang-bang/mlbb-avatar-the-last-airbender-collab-friend-fest/"
+          "url": "https://esports.gg/guides/mobile-legends-bang-bang/mlbb-dori-new-hero-abilities-kit-breakdown/"
+        },
+        {
+          "nama": "VGTimes",
+          "url": "https://vgtimes.com/articles/175950-mobile-legends-is-testing-dori-its-134th-hero-and-a-mage-with-no-ultimate.html"
         },
         {
           "nama": "Gaming On Phone",
@@ -724,7 +728,7 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Update",
-      "judul": "Free Fire OB56 diperkirakan rilis 16 Desember, isinya masih bocoran",
+      "judul": "OB56 diperkirakan hadir 16 Desember, isinya masih bocoran",
       "ringkasan": "Free Fire OB56 diperkirakan rilis sekitar 16 Desember 2026 (estimasi komunitas, belum konfirmasi Garena). Bocoran: karakter Frey, tema Winterlands, dual horse riding, Bermuda baru, dan Evo Bizon.",
       "status_fakta": "rumor",
       "judul_cover": "*FREE FIRE OB56* DIPERKIRAKAN RILIS 16 DESEMBER, *BOCORANNYA* BANYAK BANGET!",
@@ -776,7 +780,7 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Rilis Game",
-      "judul": "Spyro: A Realm Beyond dikabarkan buka pre-order usai Game Awards",
+      "judul": "Spyro: A Realm Beyond dikabarkan buka pre-order usai penampilan 10 Desember",
       "ringkasan": "Leaker billbil-kun mengklaim Activision akan menampilkan Spyro: A Realm Beyond di Game Awards 10 Desember, membuka pre-order, dua edisi (Standard dan Deluxe digital), dan cover art. Resminya masih rencana rilis musim semi 2027.",
       "status_fakta": "rumor",
       "judul_cover": "*SPYRO: A REALM BEYOND* KATANYA BUKA PRE-ORDER USAI *GAME AWARDS*!",
@@ -826,7 +830,7 @@
       "format": "foto",
       "segmen": "game",
       "kategori": "Promo/Diskon",
-      "judul": "15 lebih game PS5 akan dihapus dari PlayStation Store sepanjang Desember",
+      "judul": "Belasan game konsol Sony dihapus dari toko digital sepanjang Desember",
       "ringkasan": "Push Square mendata 15 lebih penghapusan game PS5/PS4 dan penutupan layanan online sepanjang Desember 2026, mulai 7 Desember sampai 31 Desember. Game yang sudah dibeli tetap ada di library.",
       "status_fakta": "resmi",
       "judul_cover": "*15+ GAME PS5* BAKAL HILANG DARI STORE, *31 DESEMBER* PALING RAME!",
@@ -876,7 +880,7 @@
       "format": "foto",
       "segmen": "esports",
       "kategori": "Esports",
-      "judul": "Paper Rex umumkan roster VCT 2027: Primmie masuk, PatMen kembali",
+      "judul": "Primmie masuk Paper Rex, PatMen kembali jelang musim 2027",
       "ringkasan": "Paper Rex mengumumkan roster VALORANT 2027: Primmie (dari FULL SENSE) bergabung dan PatMen kembali, bersama f0rsakeN, something, invy dan pelatih alecks; d4v41 dan Jinggg keluar. Debut di VCT Pacific Kickoff 11-31 Januari.",
       "status_fakta": "resmi",
       "judul_cover": "*PAPER REX* UMUMKAN ROSTER 2027, *PRIMMIE* MASUK DAN *PATMEN* BALIK!",
@@ -891,7 +895,7 @@
           "prompt": "A gaming keyboard and mouse glowing red on a dark desk, close-up, no text"
         }
       },
-      "caption": "Paper Rex resmi umumkan roster VALORANT untuk musim 2027! 🔥 Primmie, pemain baru yang datang dari FULL SENSE, bergabung, sementara PatMen kembali setelah semusim di Global Esports. Sisanya tidak berubah: f0rsakeN (pemain asal Indonesia), something, dan invy, dengan alecks sebagai head coach. d4v41 dan Jinggg meninggalkan tim. Debut mereka di VCT Pacific Kickoff yang berlangsung 11 sampai 31 Januari. Paper Rex juga mempertahankan status partner untuk 2027 dan 2028. Kamu optimis PRX bisa juara musim depan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Paper Rex resmi umumkan roster VALORANT untuk musim 2027! 🔥 Primmie, pemain baru yang datang dari FULL SENSE, bergabung, sementara PatMen kembali setelah semusim di Global Esports. Sisanya tidak berubah: f0rsakeN, something, dan invy, dengan alecks sebagai head coach. d4v41 dan Jinggg meninggalkan tim. Debut mereka di VCT Pacific Kickoff yang berlangsung 11 sampai 31 Januari. Kamu optimis PRX bisa juara musim depan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#paperrex",
         "#valorant",
