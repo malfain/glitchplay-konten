@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift, Akhirat Eps 5-7",
+      "t": "2026-12-07T04:05:41+07:00"
     },
     "radar": {
       "status": "idle",
@@ -72,9 +72,9 @@
       "t": "2026-12-06T07:41:51+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset dalil Eps 5-7",
+      "t": "2026-12-07T04:05:41+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T04:05:41+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset dalil Eps 5-7"
+    },
+    {
+      "t": "2026-12-07T04:05:41+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift, Akhirat Eps 5-7"
+    },
     {
       "t": "2026-12-06T12:34:54+07:00",
       "agen": "gk_animator",
@@ -427,18 +437,8 @@
       "t": "2026-12-06T05:10:45+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 5 fakta seru kuda laut: ayah melah"
-    },
-    {
-      "t": "2026-12-06T05:10:43+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-06"
-    },
-    {
-      "t": "2026-12-06T05:09:24+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift selesai: kuda laut & Merkurius"
     }
   ],
-  "updated_at": "2026-12-06T12:34:54+07:00",
+  "updated_at": "2026-12-07T04:05:41+07:00",
   "kesimpulan_t": "2026-12-06T06:11:23+07:00"
 }
