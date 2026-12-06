@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "FromSoftware dikabarkan umumkan Ghostlights di Game Awards 10 Desember",
+      "ringkasan": "Leaker Longqi Bangbangtang mengklaim FromSoftware akan mengungkap game soulslike berarmor mech bernama Ghostlights di The Game Awards 10 Desember 2026. Belum ada konfirmasi resmi.",
+      "status_fakta": "rumor",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Katanya FromSoftware bocorin game mech soulslike",
+        "tiga_detik": "Game baru FromSoftware katanya bocor duluan!",
+        "layar": "BOCOR DULUAN, MASIH RUMOR",
+        "visual": "Siluet robot raksasa di kabut"
+      },
+      "hook_layar": "BOCOR DULUAN, MASIH RUMOR",
+      "judul_cover": "*GAME BARU FROMSOFTWARE* KATANYA BOCOR, *GHOSTLIGHTS* SOULSLIKE ARMOR MECH!",
+      "skor_viral": 9,
+      "jam_posting": "19:30",
+      "durasi_detik": 35,
+      "naskah_vo": [
+        "Game baru FromSoftware katanya bocor duluan!",
+        "Namanya disebut Ghostlights, tapi ini masih rumor.",
+        "Bocorannya datang dari leaker China bernama Longqi Bangbangtang.",
+        "Katanya game ini tampil di Game Awards.",
+        "Tanggalnya sepuluh Desember, tinggal beberapa hari lagi.",
+        "Konsepnya soulslike yang dipadu armor mech, gokil kan?",
+        "Armor itu dipakai buat jalan dan lawan bos raksasa.",
+        "Sutradaranya disebut Masaru Yamamura, orang di balik Armored Core enam.",
+        "Rilisnya diduga akhir tahun depan, atau awal dua ribu dua puluh delapan.",
+        "Tapi ingat, FromSoftware belum konfirmasi apa pun.",
+        "Tag temen kamu, siapa tahu bocor ini beneran terjadi!"
+      ],
+      "subtitle": [
+        "Game baru FromSoftware katanya bocor duluan!",
+        "Namanya disebut Ghostlights, tapi ini masih rumor.",
+        "Bocorannya datang dari leaker China bernama Longqi Bangbangtang.",
+        "Katanya game ini tampil di Game Awards.",
+        "Tanggalnya 10 Desember, tinggal beberapa hari lagi.",
+        "Konsepnya soulslike yang dipadu armor mech, gokil kan?",
+        "Armor itu dipakai buat jalan dan lawan bos raksasa.",
+        "Sutradaranya disebut Masaru Yamamura, orang di balik Armored Core 6.",
+        "Rilisnya diduga akhir tahun depan, atau awal 2028.",
+        "Tapi ingat, FromSoftware belum konfirmasi apa pun.",
+        "Tag temen kamu, siapa tahu bocor ini beneran terjadi!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BOCOR DULUAN?",
+          "visual": "siluet mech raksasa"
+        },
+        {
+          "t": "0:04",
+          "teks": "GHOSTLIGHTS",
+          "visual": "kabut dan reruntuhan"
+        },
+        {
+          "t": "0:10",
+          "teks": "SOULSLIKE + MECH",
+          "visual": "armor raksasa"
+        },
+        {
+          "t": "0:17",
+          "teks": "GAME AWARDS 10 DES",
+          "visual": "panggung gelap"
+        },
+        {
+          "t": "0:24",
+          "teks": "MASIH RUMOR",
+          "visual": "tanda tanya besar"
+        },
+        {
+          "t": "0:30",
+          "teks": "BELUM RESMI",
+          "visual": "layar kosong"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A giant mech armor silhouette standing in a foggy ruined landscape at dusk, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A dark awards ceremony stage with spotlights and an empty podium, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A lone armored warrior facing a huge boss monster in a stormy ruin, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A game developer desk with concept art of robots on a monitor, moody light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A gamer at a glowing PC late at night looking at a mysterious teaser, neon light"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Game baru FromSoftware katanya bocor duluan! 👀 Leaker China Longqi Bangbangtang mengklaim studio pembuat Elden Ring ini bakal mengungkap game single-player bernama Ghostlights di The Game Awards 10 Desember 2026. Konsepnya soulslike yang dipadu armor mech untuk jalan-jalan dan melawan bos raksasa, dengan sutradara yang disebut Masaru Yamamura (Armored Core 6). Rilisnya diduga akhir 2027 atau awal 2028. PENTING: ini masih rumor, FromSoftware dan Game Awards belum konfirmasi, dan beberapa media mencatat rekam jejak leakernya tidak sempurna. Kamu tim soulslike atau tim mech? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fromsoftware",
+        "#ghostlights",
+        "#eldenring",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "TheGamer",
+          "url": "https://www.thegamer.com/the-game-awards-leak-fromsoftware-soulslike-singe-player-mech-game/"
+        },
+        {
+          "nama": "GuruGamer",
+          "url": "https://gurugamer.com/pc-console/fromsoftware-reportedly-preparing-ghostlights-reveal-at-the-game-awards-27656"
+        },
+        {
+          "nama": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/fromsoftwares-next-game-ghostlights-reportedly-leaks-ahead-of-the-game-awards-reveal/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar langkah mech dan raungan bos raksasa kerasa megah.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Witcher 4 di-tease buat Game Awards 10 Desember, ini yang kita tahu",
+      "ringkasan": "Geoff Keighley dan akun resmi The Witcher saling memberi kode: klip Ciri membuka mata dan foto jam antik. Mengarah ke penampilan Witcher 4 di Game Awards 10 Desember; isinya belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "Witcher 4 di-tease buat Game Awards, ini faktanya",
+        "tiga_detik": "Witcher empat kayaknya bakal muncul lagi!",
+        "layar": "CIRI BUKA MATA?!",
+        "visual": "Klip mata Ciri dan jam antik"
+      },
+      "hook_layar": "CIRI BUKA MATA?!",
+      "judul_cover": "*WITCHER 4* DI-TEASE BUAT GAME AWARDS, CIRI KASIH KODE LEWAT *JAM ANTIK*!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 35,
+      "naskah_vo": [
+        "Witcher empat kayaknya bakal muncul lagi!",
+        "Geoff Keighley dan CD Projekt Red saling kasih kode.",
+        "Akun resmi Witcher bales dengan klip Ciri membuka mata.",
+        "Ada juga foto jam antik yang bikin penasaran.",
+        "Semua kode itu mengarah ke Game Awards sepuluh Desember.",
+        "Isi tayangannya belum diumumkan, jadi masih tebak-tebakan.",
+        "Kalau jadi, ini cuplikan besar pertama sejak demo tahun lalu.",
+        "Perlu diingat, demo itu bukan tampilan final gamenya.",
+        "Target rilis resminya tahun dua ribu dua puluh delapan.",
+        "Witcher empat juga masuk nominasi Most Anticipated Game.",
+        "Tag temen penggemar Witcher, kita tunggu Ciri muncul lagi!"
+      ],
+      "subtitle": [
+        "Witcher 4 kayaknya bakal muncul lagi!",
+        "Geoff Keighley dan CD Projekt Red saling kasih kode.",
+        "Akun resmi Witcher bales dengan klip Ciri membuka mata.",
+        "Ada juga foto jam antik yang bikin penasaran.",
+        "Semua kode itu mengarah ke Game Awards 10 Desember.",
+        "Isi tayangannya belum diumumkan, jadi masih tebak-tebakan.",
+        "Kalau jadi, ini cuplikan besar pertama sejak demo tahun lalu.",
+        "Perlu diingat, demo itu bukan tampilan final gamenya.",
+        "Target rilis resminya tahun 2028.",
+        "Witcher 4 juga masuk nominasi Most Anticipated Game.",
+        "Tag temen penggemar Witcher, kita tunggu Ciri muncul lagi!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "WITCHER 4 MUNCUL?",
+          "visual": "mata terbuka dalam gelap"
+        },
+        {
+          "t": "0:05",
+          "teks": "KODE DARI CIRI",
+          "visual": "klip tease"
+        },
+        {
+          "t": "0:11",
+          "teks": "JAM ANTIK MISTERIUS",
+          "visual": "jam tua close-up"
+        },
+        {
+          "t": "0:17",
+          "teks": "GAME AWARDS 10 DES",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:24",
+          "teks": "RILIS TARGET 2028",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:30",
+          "teks": "NOMINASI MOST ANTICIPATED",
+          "visual": "trofi"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A close-up of a glowing eye opening slowly in darkness, cinematic fantasy mood, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A fantasy knight silhouette with a silver sword standing in a misty medieval forest at night, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "An ornate antique pocket watch with glowing gears on a dark table, macro photo, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A big awards show stage with spotlights and a cheering audience, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A game developer reviewing an unfinished tech demo on a large monitor, studio lighting"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Witcher 4 kayaknya bakal nongol lagi! 👀 Geoff Keighley dan CD Projekt Red saling kasih kode: akun resmi Witcher membalas dengan klip Ciri membuka mata dan foto jam antik. Semua mengarah ke The Game Awards 10 Desember 2026. Belum ada penjelasan isi tayangannya, jadi masih tebak-tebakan. Kalau jadi, ini bakal jadi cuplikan besar pertama sejak demo teknologi tahun lalu (yang bukan tampilan final). Rilis resminya ditarget 2028 dan game ini masuk nominasi Most Anticipated Game. Kamu pengen lihat apa dari Witcher 4? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#witcher4",
+        "#thewitcher",
+        "#gameawards",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "FinalWeapon",
+          "url": "https://finalweapon.net/2026/12/03/the-witcher-iv-announcement-teased-for-the-game-awards-2026/"
+        },
+        {
+          "nama": "XiaomiToday",
+          "url": "https://xiaomitoday.com/cd-projekt-red-teases-the-witcher-4-appearance-at-the-game-awards-2026/"
+        },
+        {
+          "nama": "SkipTheCritics",
+          "url": "https://skipthecritics.com/news/a-new-look-at-the-witcher-4-is-teased-for-next-week-s-game-awards"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat marathon Witcher 3 sambil nunggu Witcher 4.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "IESF World Esports Championship 2026 digelar di ICE BSD 15 sampai 20 Desember",
+      "ringkasan": "IESF WEC 2026 digelar 15-20 Desember di ICE BSD, Banten, diikuti 101 negara dengan tujuh nomor dari lima game (CS2, Dota 2, MLBB, PUBG Mobile, eFootball). Maskotnya Badak Jawa bernama Ryno.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Piala dunia esports mampir ke Indonesia, ini jadwalnya",
+        "tiga_detik": "Piala dunia esports bakal digelar di Indonesia!",
+        "layar": "PIALA DUNIA ESPORTS!",
+        "visual": "Arena ICE BSD dengan maskot badak"
+      },
+      "hook_layar": "PIALA DUNIA ESPORTS!",
+      "judul_cover": "*PIALA DUNIA ESPORTS* DIGELAR DI INDONESIA, *101 NEGARA* RAMAIKAN ICE BSD!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 34,
+      "naskah_vo": [
+        "Piala dunia esports bakal digelar di Indonesia!",
+        "Namanya IESF World Esports Championship dua ribu dua puluh enam.",
+        "Digelar lima belas sampai dua puluh Desember di ICE BSD.",
+        "Ada seratus satu negara yang ikut.",
+        "Ada tujuh nomor pertandingan dari lima judul game.",
+        "Game-nya CS dua, Dota dua, MLBB, PUBG Mobile, dan eFootball.",
+        "CS dua dan MLBB juga punya kategori putri.",
+        "Maskotnya Badak Jawa bernama Ryno, lucu banget!",
+        "Timnas esports Indonesia juga bidik juara umum.",
+        "Siapin dukungan, kita jadi tuan rumah!",
+        "Tag temen buat nonton esports dunia di rumah sendiri!"
+      ],
+      "subtitle": [
+        "Piala dunia esports bakal digelar di Indonesia!",
+        "Namanya IESF World Esports Championship 2026.",
+        "Digelar 15 sampai 20 Desember di ICE BSD.",
+        "Ada 101 negara yang ikut.",
+        "Ada 7 nomor pertandingan dari 5 judul game.",
+        "Game-nya CS2, Dota 2, MLBB, PUBG Mobile, dan eFootball.",
+        "CS2 dan MLBB juga punya kategori putri.",
+        "Maskotnya Badak Jawa bernama Ryno, lucu banget!",
+        "Timnas esports Indonesia juga bidik juara umum.",
+        "Siapin dukungan, kita jadi tuan rumah!",
+        "Tag temen buat nonton esports dunia di rumah sendiri!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PIALA DUNIA ESPORTS",
+          "visual": "arena esports"
+        },
+        {
+          "t": "0:05",
+          "teks": "15-20 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:10",
+          "teks": "101 NEGARA",
+          "visual": "bendera dunia"
+        },
+        {
+          "t": "0:16",
+          "teks": "5 GAME, 7 NOMOR",
+          "visual": "layar turnamen"
+        },
+        {
+          "t": "0:23",
+          "teks": "MASKOT: RYNO",
+          "visual": "badak lucu"
+        },
+        {
+          "t": "0:29",
+          "teks": "TIMNAS BIDIK JUARA",
+          "visual": "trofi"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A huge esports arena with big screens, blue and pink stage lights and a cheering crowd, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A modern convention hall exterior in a Jakarta suburb at dusk with glowing lights, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Many colorful flags from different countries hanging in an indoor arena, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Rows of gaming PCs with RGB lights and players wearing headsets, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A cute cartoon rhinoceros mascot costume waving at fans in an arena, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Piala dunia esports bakal digelar di Indonesia! 🔥 IESF World Esports Championship 2026 berlangsung 15 sampai 20 Desember di ICE BSD City, Banten, diikuti 101 negara. Ada tujuh nomor pertandingan dari lima game: CS2, Dota 2, Mobile Legends MLBB, PUBG Mobile, dan eFootball. CS2 dan MLBB juga punya kategori putri. Maskotnya Badak Jawa bernama Ryno. Timnas esports Indonesia bidik juara umum. Kamu bakal nonton langsung atau dari layar HP? Tag temen yang mau diajak!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#wec2026",
+        "#iesf",
+        "#mlbb",
+        "#infoesports"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/indonesia-jadi-tuan-rumah-iesf-world-esports-championship-2026-101-negara-siap-bersaing-di-ice-bsd-19905"
+        },
+        {
+          "nama": "Skor.id",
+          "url": "https://skor.id/posts/790609/besar-hadiah-iesf-wec26-di-indonesia-dan-7-game-esports-dipertandingkan"
+        },
+        {
+          "nama": "JawaPos",
+          "url": "https://www.jawapos.com/sports/2612060507/badak-jawa-jadi-maskot-world-esports-championship-2026-di-indonesia"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton live turnamen dunia dengan suara jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Diablo IV gratis lewat Xbox Free Play Days sampai 8 Desember",
+      "ringkasan": "Diablo IV dimainkan gratis di Xbox Free Play Days dari 1 Desember sampai 8 Desember 10.00 waktu Pasifik, kampanye sampai level 30 untuk semua kelas termasuk Paladin dan Warlock dari ekspansi Lord of Hatred.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Diablo IV gratis, tapi tinggal beberapa hari",
+        "tiga_detik": "Diablo empat bisa dimainin gratis, tapi cepetan!",
+        "layar": "GRATIS SAMPAI 8 DES!",
+        "visual": "Gameplay Diablo IV dengan hitung mundur"
+      },
+      "hook_layar": "GRATIS SAMPAI 8 DES!",
+      "judul_cover": "*DIABLO IV GRATIS* LEWAT XBOX FREE PLAY DAYS, CUMA SAMPAI *8 DESEMBER*!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Diablo empat bisa dimainin gratis, tapi cepetan!",
+        "Ini lewat promo Xbox Free Play Days.",
+        "Mulai satu Desember sampai delapan Desember jam sepuluh pagi waktu Pasifik.",
+        "Gak perlu langganan Game Pass, pemain Xbox bebas coba.",
+        "Kamu bisa main kampanye sampai level tiga puluh.",
+        "Semua kelas boleh dicoba, termasuk Paladin dan Warlock.",
+        "Dua kelas itu datang dari ekspansi Lord of Hatred.",
+        "Kalau suka, beli versi penuh biar progres lanjut.",
+        "Waktunya tinggal beberapa hari, jadi gas sekarang!",
+        "Tag temen satu party kamu, Diablo empat lagi gratis!"
+      ],
+      "subtitle": [
+        "Diablo 4 bisa dimainin gratis, tapi cepetan!",
+        "Ini lewat promo Xbox Free Play Days.",
+        "Mulai 1 Desember sampai 8 Desember jam 10 pagi waktu Pasifik.",
+        "Gak perlu langganan Game Pass, pemain Xbox bebas coba.",
+        "Kamu bisa main kampanye sampai level 30.",
+        "Semua kelas boleh dicoba, termasuk Paladin dan Warlock.",
+        "Dua kelas itu datang dari ekspansi Lord of Hatred.",
+        "Kalau suka, beli versi penuh biar progres lanjut.",
+        "Waktunya tinggal beberapa hari, jadi gas sekarang!",
+        "Tag temen satu party kamu, Diablo 4 lagi gratis!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DIABLO IV GRATIS!",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:04",
+          "teks": "XBOX FREE PLAY DAYS",
+          "visual": "logo promo"
+        },
+        {
+          "t": "0:10",
+          "teks": "SAMPAI 8 DESEMBER",
+          "visual": "hitung mundur"
+        },
+        {
+          "t": "0:15",
+          "teks": "LEVEL MAKS 30",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:21",
+          "teks": "ADA PALADIN & WARLOCK",
+          "visual": "kelas baru"
+        },
+        {
+          "t": "0:27",
+          "teks": "BELI BIAR LANJUT",
+          "visual": "layar toko"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Diablo IV",
+          "prompt": "A dark gothic fantasy hellscape with a lone warrior facing demons, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Diablo IV",
+          "prompt": "A calendar with a red circle and a countdown clock on a dark table, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Diablo IV",
+          "prompt": "A gamer playing on a console in a dark room with fiery game light on their face"
+        },
+        {
+          "kalimat": 5,
+          "game": "Diablo IV",
+          "prompt": "A holy paladin warrior with a glowing shield in a gloomy cathedral, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Diablo IV",
+          "prompt": "A sorcerer casting dark purple magic in a ruined dungeon, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Diablo IV bisa dimainin gratis, tapi cepetan! 🔥 Lewat Xbox Free Play Days, game ini terbuka untuk semua pemain Xbox dari 1 Desember sampai 8 Desember jam 10 pagi waktu Pasifik, tanpa perlu langganan Game Pass. Kamu bisa menamatkan kampanye sampai level 30 dengan kelas apa pun, termasuk Paladin dan Warlock dari ekspansi Lord of Hatred. Kalau suka, beli versi penuh supaya progres bisa lanjut. Satu sumber menulis batasnya sampai 9 Desember, jadi cek jam berakhirnya di Xbox kamu. Kamu mau coba kelas apa dulu? Tag temen satu party kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#diablo4",
+        "#diabloiv",
+        "#xbox",
+        "#gamegratis",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "HappyGamer",
+          "url": "https://happygamer.com/xbox-free-play-days-december-2026-diablo-iv-fallout-76-191653/"
+        },
+        {
+          "nama": "GamerHeadlines",
+          "url": "https://gamerheadlines.com/xbox-free-play-days-december-3-9-diablo-iv-fallout-76/"
+        },
+        {
+          "nama": "Gaming Route",
+          "url": "https://gamingroute.com/xbox-free-play-days-house-flipper-2-diablo-iv/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse ergonomis biar spam klik monster Diablo nggak bikin pegal.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "AK Gold dari Manado siap tampil di Grand Finals PMGC 2026 Istanbul",
+      "ringkasan": "AK Gold Esports, tim komunitas Manado, juara The Gauntlet PMGC 2026 dengan 108 poin dan jadi wakil Indonesia pertama di Grand Finals. Grand Finals digelar 11-13 Desember di Istanbul, 16 tim.",
+      "status_fakta": "resmi",
+      "hook_formula": "Underdog Reveal",
+      "hook": {
+        "judul": "Tim komunitas Manado siap guncang PMGC Istanbul",
+        "tiga_detik": "Wakil Manado siap guncang Grand Finals PMGC Istanbul!",
+        "layar": "WAKIL MANADO MELAJU!",
+        "visual": "AK Gold merayakan di panggung"
+      },
+      "hook_layar": "WAKIL MANADO MELAJU!",
+      "judul_cover": "*TIM KOMUNITAS MANADO* SIAP GUNCANG *GRAND FINALS PMGC 2026* DI ISTANBUL!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Wakil Manado siap guncang Grand Finals PMGC Istanbul!",
+        "AK Gold Esports juara The Gauntlet PMGC dua ribu dua puluh enam.",
+        "Mereka kumpulin seratus delapan poin.",
+        "Hasilnya, tiket langsung ke Grand Finals.",
+        "Mereka jadi wakil Indonesia pertama yang lolos.",
+        "Grand Finals digelar sebelas sampai tiga belas Desember di Istanbul.",
+        "Ada enam belas tim yang berebut gelar juara.",
+        "Maksimal sembilan belas match bakal dimainkan.",
+        "AK Gold datang dari komunitas, bukan tim raksasa, gokil!",
+        "Tag temen kamu, dukung wakil Manado ini!"
+      ],
+      "subtitle": [
+        "Wakil Manado siap guncang Grand Finals PMGC Istanbul!",
+        "AK Gold Esports juara The Gauntlet PMGC 2026.",
+        "Mereka kumpulin 108 poin.",
+        "Hasilnya, tiket langsung ke Grand Finals.",
+        "Mereka jadi wakil Indonesia pertama yang lolos.",
+        "Grand Finals digelar 11 sampai 13 Desember di Istanbul.",
+        "Ada 16 tim yang berebut gelar juara.",
+        "Maksimal 19 match bakal dimainkan.",
+        "AK Gold datang dari komunitas, bukan tim raksasa, gokil!",
+        "Tag temen kamu, dukung wakil Manado ini!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "WAKIL MANADO!",
+          "visual": "trofi dan arena"
+        },
+        {
+          "t": "0:05",
+          "teks": "JUARA THE GAUNTLET",
+          "visual": "klasemen"
+        },
+        {
+          "t": "0:11",
+          "teks": "108 POIN",
+          "visual": "angka besar"
+        },
+        {
+          "t": "0:16",
+          "teks": "TIKET KE ISTANBUL",
+          "visual": "peta Turki"
+        },
+        {
+          "t": "0:23",
+          "teks": "16 TIM, 19 MATCH",
+          "visual": "bracket"
+        },
+        {
+          "t": "0:29",
+          "teks": "DUKUNG AK GOLD",
+          "visual": "fans"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "PUBG Mobile",
+          "prompt": "A cheering esports team raising a trophy on a stage with confetti, blue and pink lights, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "PUBG Mobile",
+          "prompt": "A tense mobile esports tournament with players holding phones in a dark arena, cinematic"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A glowing ticket and a world map highlighting Istanbul at night, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "The Istanbul skyline with a mosque and the Bosphorus at sunset, travel photo"
+        },
+        {
+          "kalimat": 7,
+          "game": "PUBG Mobile",
+          "prompt": "A huge esports arena full of fans with big screens, cinematic, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends pointing excitedly at a big TV in a cozy room"
+        }
+      ],
+      "caption": "Wakil Manado siap guncang Grand Finals PMGC di Istanbul! 🔥 AK Gold Esports, tim komunitas asal Manado, juara The Gauntlet PMGC 2026 dengan 108 poin dan jadi wakil Indonesia pertama yang lolos langsung ke Grand Finals. Grand Finals digelar 11 sampai 13 Desember di Istanbul dengan 16 tim dan maksimal 19 match. AK Gold datang dari komunitas, bukan tim raksasa, jadi cerita ini seru banget. Dukung mereka di PUBG Mobile PMGC! Kamu jagoin siapa? Tag temen satu squad kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#pmgc2026",
+        "#pubgmobile",
+        "#akgold",
+        "#esportsindonesia",
+        "#infoesports"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/pmgc-2026-ak-gold-esports-menggila-jadi-tim-indonesia-pertama-ke-grand-finals-20053"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/news-pmgc-2026-grand-finals-all-16-qualified-teams-dates-watch"
+        },
+        {
+          "nama": "GGWP",
+          "url": "https://www.ggwp.id/esports/battle-royale/ak-gold-esports-lolos-ke-grand-finals-pmgc-2026-00-c57ll-lzvx64"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar komunikasi squad PUBG Mobile jelas pas push rank.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "MLBB x Avatar: The Last Airbender resmi hadir, ada skin Zilong Aang gratis",
+      "ringkasan": "Kolaborasi MLBB x Avatar: The Last Airbender dikonfirmasi mulai 4 Desember dengan empat skin, termasuk Zilong Aang yang bisa didapat gratis lewat event Friend Fest. Hero Dori diduga rilis 16 Desember (bocoran).",
+      "status_fakta": "resmi",
+      "judul_cover": "*MLBB X AVATAR* RESMI HADIR, SKIN *ZILONG AANG* BISA DIDAPAT GRATIS!",
+      "hook_layar": "SKIN AANG GRATIS!",
+      "skor_viral": 8,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Mobile Legends: Bang Bang",
+          "n": 0,
+          "prompt": "A fantasy mobile battle arena with a swordsman hero using swirling air and wind effects, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Mobile Legends: Bang Bang",
+          "n": 1,
+          "prompt": "A glowing wind spiral and a staff on a floating island, fantasy art, no text"
+        }
+      },
+      "caption": "Skin Aang gratis di Mobile Legends, wajib tahu! 🔥 Kolaborasi MLBB x Avatar: The Last Airbender sudah dikonfirmasi resmi dan mulai 4 Desember. Ada empat skin dalam kolaborasi ini. Salah satunya, skin Zilong Aang, bisa didapat gratis lewat event Friend Fest. Event itu mengajak kamu mengumpulkan entri lewat mini-game untuk dapat Friend Coin. • Kolaborasi: resmi dari akun MLBB. • Hero baru Dori: reveal sudah ada, tapi tanggal rilis 16 Desember baru bocoran. Kamu bakal ikut event Friend Fest atau fokus push rank dulu? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mlbb",
+        "#mobilelegends",
+        "#avatar",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.gg",
+          "url": "https://esports.gg/news/mobile-legends-bang-bang/mlbb-avatar-the-last-airbender-collab-friend-fest/"
+        },
+        {
+          "nama": "Gaming On Phone",
+          "url": "https://gamingonphone.com/news/mobile-legends-bang-bang-december-2026-leaks-upcoming-new-skins-events-and-more/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat main MLBB emulator PC sambil push rank.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Free Fire OB56 diperkirakan rilis 16 Desember, isinya masih bocoran",
+      "ringkasan": "Free Fire OB56 diperkirakan rilis sekitar 16 Desember 2026 (estimasi komunitas, belum konfirmasi Garena). Bocoran: karakter Frey, tema Winterlands, dual horse riding, Bermuda baru, dan Evo Bizon.",
+      "status_fakta": "rumor",
+      "judul_cover": "*FREE FIRE OB56* DIPERKIRAKAN RILIS 16 DESEMBER, *BOCORANNYA* BANYAK BANGET!",
+      "hook_layar": "BOCORAN OB56 BERMUNCULAN",
+      "skor_viral": 7,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Free Fire",
+          "prompt": "A snowy winter battle royale island with frozen buildings and mountains, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Free Fire",
+          "prompt": "A gamer holding a phone in a dark room with warm light, close-up, no text"
+        }
+      },
+      "caption": "Update Free Fire OB56 diperkirakan nongol 16 Desember! 👀 Tanggal itu masih estimasi komunitas dan tracker, Garena belum konfirmasi resmi. Versi aktif sekarang OB55 sejak 16 September 2026. Server uji coba OB56 sudah berjalan 13 sampai 26 November. Bocoran yang beredar: karakter Frey, tema Winterlands, dual horse riding, dan Bermuda yang diperbarui. Sumber Indonesia juga menyebut Evo Bizon dan bundle baru, bahkan hadiah gratis untuk ulang tahun ke-10 Free Fire, tapi itu belum terverifikasi. • Tanggal: estimasi. • Isi update: bocoran. Kamu paling nunggu apa dari OB56? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#freefire",
+        "#ob56",
+        "#garena",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Industry.co.id",
+          "url": "https://www.industry.co.id/read/160395/free-fire-update-ob56-terbaru-jadwal-dan-bocoran-event"
+        },
+        {
+          "nama": "LDPlayer",
+          "url": "https://www.ldplayer.net/weblog/free-fire-ob56-update.html"
+        },
+        {
+          "nama": "FreeFireKeeda",
+          "url": "https://freefirekeeda.co.in/guide/free-fire-new-update/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar suara langkah musuh di Bermuda kedengaran jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Spyro: A Realm Beyond dikabarkan buka pre-order usai Game Awards",
+      "ringkasan": "Leaker billbil-kun mengklaim Activision akan menampilkan Spyro: A Realm Beyond di Game Awards 10 Desember, membuka pre-order, dua edisi (Standard dan Deluxe digital), dan cover art. Resminya masih rencana rilis musim semi 2027.",
+      "status_fakta": "rumor",
+      "judul_cover": "*SPYRO: A REALM BEYOND* KATANYA BUKA PRE-ORDER USAI *GAME AWARDS*!",
+      "hook_layar": "KATANYA PRE-ORDER DIBUKA!",
+      "skor_viral": 7,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A cute purple dragon silhouette flying over a sunset river valley, colorful fantasy world, no text"
+        },
+        "lingkaran": {
+          "prompt": "A small purple dragon figurine on a gamer desk next to a controller, warm light, no text"
+        }
+      },
+      "caption": "Spyro bakal comeback dengan pre-order? 🐉 Leaker billbil-kun dari Dealabs mengklaim Activision bakal menampilkan Spyro: A Realm Beyond di The Game Awards 10 Desember 2026. Pre-order katanya dibuka tepat setelah penampilannya. Ada dua edisi yang bocor, Standard dan digital Deluxe, plus cover art bergambar Spyro dengan sungai berlatar matahari terbenam. Harga dan tanggal rilis belum diketahui. Secara resmi game ini masih ditargetkan rilis musim semi 2027 di PC, PS5, Xbox Series X|S, dan Nintendo Switch 2. • Status: rumor, belum ada konfirmasi Activision. Kamu mau beli edisi apa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#spyro",
+        "#spyroarealmbeyond",
+        "#gameawards",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "TheGamer",
+          "url": "https://www.thegamer.com/spyro-a-realm-beyond-the-game-awards-pre-orders-editions/"
+        },
+        {
+          "nama": "GameRant",
+          "url": "https://gamerant.com/spyro-realm-beyond-game-awards-2026-update-pre-orders-leak/"
+        },
+        {
+          "nama": "OpenCritic",
+          "url": "https://opencritic.com/news/40964/reliable-insider-says-spyro-a-realm-beyond-will-open-pre-orders-at-the-game-awards"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat main Spyro versi PC nanti.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "15 lebih game PS5 akan dihapus dari PlayStation Store sepanjang Desember",
+      "ringkasan": "Push Square mendata 15 lebih penghapusan game PS5/PS4 dan penutupan layanan online sepanjang Desember 2026, mulai 7 Desember sampai 31 Desember. Game yang sudah dibeli tetap ada di library.",
+      "status_fakta": "resmi",
+      "judul_cover": "*15+ GAME PS5* BAKAL HILANG DARI STORE, *31 DESEMBER* PALING RAME!",
+      "hook_layar": "SEGERA HILANG DARI STORE!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A PlayStation console and controller on a dark desk with a glowing empty store shelf on a TV screen, no text"
+        },
+        "lingkaran": {
+          "prompt": "A gamer holding a controller looking at a TV with a loading screen, no text"
+        }
+      },
+      "caption": "Cek library kamu, 15 lebih game PS5 mau hilang dari store! ⏳ Push Square mendata penghapusan dan penutupan layanan sepanjang Desember 2026. • 7 Desember: A Cafe at the End of the World, Mind Twist, dan Shattered Frames keluar dari PlayStation Store. • 15 Desember: Granblue Fantasy: Relink, Somerville, dan Fade to Silence keluar dari katalog PS Plus Extra. • 18 Desember: Synduality: Echo of Ada kehilangan pembelian dalam game. • 22 Desember: Akinakes dan Cat in Rain dihapus dari Store. • 31 Desember: paling banyak, termasuk Avatar: The Last Airbender, Quest for Balance karena lisensi habis, dan server online NBA 2K25 ditutup. Game yang sudah kamu beli tetap ada di library. Ada game incaran yang belum sempat kamu beli? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ps5",
+        "#playstation",
+        "#psplus",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026"
+        },
+        {
+          "nama": "Pro-Gamer.gg",
+          "url": "https://pro-gamer.gg/ps5-ps4-games-delisted-server-shutdowns-december-2026/"
+        },
+        {
+          "nama": "GameVaro",
+          "url": "https://gamevaro.com/news/15-ps5-games-going-offline-in-december-2026-what-collectors-need-to-know"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset gaming biar tetap puas main game PS5 yang masih ada.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Paper Rex umumkan roster VCT 2027: Primmie masuk, PatMen kembali",
+      "ringkasan": "Paper Rex mengumumkan roster VALORANT 2027: Primmie (dari FULL SENSE) bergabung dan PatMen kembali, bersama f0rsakeN, something, invy dan pelatih alecks; d4v41 dan Jinggg keluar. Debut di VCT Pacific Kickoff 11-31 Januari.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PAPER REX* UMUMKAN ROSTER 2027, *PRIMMIE* MASUK DAN *PATMEN* BALIK!",
+      "hook_layar": "ROSTER PRX 2027 RESMI!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A professional Valorant-style esports team lineup on a futuristic stage with red and white lights, no faces, no text"
+        },
+        "lingkaran": {
+          "prompt": "A gaming keyboard and mouse glowing red on a dark desk, close-up, no text"
+        }
+      },
+      "caption": "Paper Rex resmi umumkan roster VALORANT untuk musim 2027! 🔥 Primmie, pemain baru yang datang dari FULL SENSE, bergabung, sementara PatMen kembali setelah semusim di Global Esports. Sisanya tidak berubah: f0rsakeN (pemain asal Indonesia), something, dan invy, dengan alecks sebagai head coach. d4v41 dan Jinggg meninggalkan tim. Debut mereka di VCT Pacific Kickoff yang berlangsung 11 sampai 31 Januari. Paper Rex juga mempertahankan status partner untuk 2027 dan 2028. Kamu optimis PRX bisa juara musim depan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#paperrex",
+        "#valorant",
+        "#vct",
+        "#esports",
+        "#infoesports"
+      ],
+      "sumber": [
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/paper-rex-completed-roster-for-vct-pacific-2027/en"
+        },
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/paper-rex-full-roster-for-vct-2027-confirmed-primmie-joins-prx/"
+        },
+        {
+          "nama": "Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/paper-rex-primmie-patmen"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi biar aim ala duelist VALORANT makin pede.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    }
+  ]
+}
