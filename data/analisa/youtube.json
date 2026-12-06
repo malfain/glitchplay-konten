@@ -1,15 +1,20 @@
 {
-  "diperbarui": "2026-12-06T07:43+07:00",
+  "diperbarui": "2026-12-06T12:10+07:00",
   "channels": {
     "sirah": {
       "handle": "@glitchplay-clips",
       "nama": "Glitchplay",
-      "subscriber": 263,
+      "subscriber": null,
       "videos": [
+        {
+          "id": "pP-YHkfSTh4",
+          "judul": "Bisakah Ajal Ditunda Sesaat Saja? Jawaban Al-Qur'an | Menuju Akhirat Eps 2 #Shorts",
+          "views": 277
+        },
         {
           "id": "zwqEO6radjE",
           "judul": "Apa yang Dirasakan Saat Nyawa Dicabut? Ini Kata Rasulullah ﷺ | Menuju Akhirat Eps 1 #Shorts",
-          "views": 798
+          "views": 925
         },
         {
           "id": "iIKaebYnFPU",
@@ -19,7 +24,7 @@
         {
           "id": "vJ_lupP0rT8",
           "judul": "Ayat yang Menyempurnakan Agama Turun di Arafah, Hari Itu | Kisah Nabi ﷺ Eps 32 #Shorts",
-          "views": 974
+          "views": 982
         },
         {
           "id": "DzAYoBgLSqE",
@@ -49,7 +54,7 @@
         {
           "id": "iHUA08m82Kg",
           "judul": "313 Orang Melawan 1.000 Pasukan: Apa yang Terjadi di Badar? | Kisah Nabi ﷺ Eps 26 #Shorts",
-          "views": 766
+          "views": 767
         },
         {
           "id": "num27MYcxOc",
@@ -181,7 +186,7 @@
     "kids": {
       "handle": "@glitchplayclips",
       "nama": "GlitchPlayClips",
-      "subscriber": 176,
+      "subscriber": null,
       "videos": [
         {
           "id": "FewmRsAZUhY",
@@ -440,6 +445,11 @@
       "nama": "Glitchplay Kids",
       "subscriber": null,
       "videos": [
+        {
+          "id": "5BCn_ezISGU",
+          "judul": "Why Do Animals Sleep All Winter? 🐻 | Glitchy's Big Questions #Shorts",
+          "views": null
+        },
         {
           "id": "rnKU1aMO21I",
           "judul": "Guess the Animal! 🐧 Who Keeps the Egg Warm? | Guess the Animal #Shorts",

@@ -1,373 +1,422 @@
 {
- "tanggal": "2026-12-07",
- "items": [
-  {
-   "id": "dig-through-earth",
-   "format": "whatif",
-   "seri": "Glitchy's Big Questions",
-   "judul": "Can We Dig Through Earth?",
-   "baris": [
+  "tanggal": "2026-12-07",
+  "items": [
     {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "Bubbles, I have a big idea! Let's dig a hole all the way through the Earth!",
-     "ekspresi": "wow"
+      "id": "dig-through-earth",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Can We Dig Through Earth?",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Bubbles, I have a big idea! Let's dig a hole all the way through the Earth!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "Whoa! Earth is a giant ball. Digging through it would be a very, very long trip."
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "People have tried digging deep. The deepest hole ever made is called the Kola Borehole."
+        },
+        {
+          "adegan": "lab",
+          "siapa": "narrator",
+          "teks": "It goes down about 7.5 miles.",
+          "kartu": {
+            "besar": "About 7.5 miles",
+            "kecil": "Deepest hole ever dug ⛏️"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "glitchy",
+          "teks": "Wow! That sounds like a lot. Are we almost at the other side?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "Not even close! That hole only went through the thin outside layer of Earth, called the crust."
+        },
+        {
+          "adegan": "sains",
+          "siapa": "bubbles",
+          "teks": "Scientists worked on it for many years. It is still the deepest hole, since 1979!",
+          "kartu": {
+            "besar": "1979",
+            "kecil": "Still the deepest hole today 🏆"
+          }
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "Deep down, it gets hotter and hotter. Strong, special drills are needed."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So we can't dig to the other side. Our shovel is too small!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "But we can learn about the inside of Earth with machines and clever science."
+        },
+        {
+          "adegan": "kota",
+          "siapa": "glitchy",
+          "teks": "And we can be kind to the ground we stand on. Let's keep our planet clean!",
+          "ekspresi": "wow"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Can We Dig a Hole Through the Earth? ⛏️🌍 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles wonder if we can dig all the way through the Earth.\n\n⛏️ The deepest hole ever dug is about 7.5 miles deep\n🏆 It has been the deepest hole since 1979\n🌍 It only went through a thin part of Earth, the crust\n🔥 It gets hotter deeper down\n\nFind out next time! 👋\n#kids #learning #funfacts #science #earth #glitchplaykids",
+        "tags": [
+          "can we dig through the earth",
+          "deepest hole",
+          "earth for kids",
+          "science for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust"
+        },
+        {
+          "nama": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+        },
+        {
+          "nama": "Wikipedia: Kola Superdeep Borehole",
+          "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Removed vague claims; mile figure rounded with 'about'; 7.5 miles matches card and description; no comment prompts"
+        ]
+      },
+      "poster": "video/cerita/2026-12-07/01-dig-through-earth.jpg",
+      "video_durasi": 75.75,
+      "naskah_vo": [
+        "Glitchy: Bubbles, I have a big idea! Let's dig a hole all the way through the Earth!",
+        "Narrator: Whoa! Earth is a giant ball. Digging through it would be a very, very long trip.",
+        "Bubbles: People have tried digging deep. The deepest hole ever made is called the Kola Borehole.",
+        "Narrator: It goes down about 7.5 miles.",
+        "Glitchy: Wow! That sounds like a lot. Are we almost at the other side?",
+        "Narrator: Not even close! That hole only went through the thin outside layer of Earth, called the crust.",
+        "Bubbles: Scientists worked on it for many years. It is still the deepest hole, since 1979!",
+        "Narrator: Deep down, it gets hotter and hotter. Strong, special drills are needed.",
+        "Glitchy: So we can't dig to the other side. Our shovel is too small!",
+        "Narrator: But we can learn about the inside of Earth with machines and clever science.",
+        "Glitchy: And we can be kind to the ground we stand on. Let's keep our planet clean!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-01-dig-through-earth.mp4"
     },
     {
-     "adegan": "bumi",
-     "siapa": "narrator",
-     "teks": "Whoa! Earth is a giant ball. Digging through it would be a very, very long trip."
+      "id": "guess-octopus",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, can you guess who is inside?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live in the ocean, and I have a soft, squishy body.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Soft and squishy in the sea 🌊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Squishy! Give us another clue, please!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I have eight long arms. They are covered with little suckers!",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Eight arms with suckers! 🖐️"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Eight arms? Is it a... Wait, one more clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! I have a big heart. Actually, I have three hearts!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I have 3 hearts 💙"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an octopus!",
+          "hewan": "gurita",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "narrator",
+          "teks": "An octopus has three hearts. Two hearts send blood to the gills, and one sends it to the body.",
+          "hewan": "gurita",
+          "kartu": {
+            "besar": "3 hearts",
+            "kecil": "Two for the gills, one for the body 💙"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "And its blood is blue, not red! It has a special copper helper that carries air.",
+          "kartu": {
+            "besar": "Blue blood",
+            "kecil": "A copper helper carries air 🔵"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "Blue blood and three hearts? That is so cool!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "narrator",
+          "teks": "The octopus has eight arms. Each arm has lots of suckers to feel and hold things.",
+          "kartu": {
+            "besar": "8 arms",
+            "kecil": "Lots of suckers on each one 🐙"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "Octopuses are amazing. Let's keep the ocean clean for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🐙 Who Has Three Hearts? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles give three clues. Can you guess the animal in the mystery box?\n\n💙 An octopus has 3 hearts\n🔵 Its blood is blue\n🐙 It has 8 arms with lots of suckers\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #octopus #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "octopus",
+          "octopus for kids",
+          "animals for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+        },
+        {
+          "nama": "Live Science",
+          "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have"
+        },
+        {
+          "nama": "Britannica Kids",
+          "url": "https://kids.britannica.com/students/article/octopus/276161"
+        },
+        {
+          "nama": "Shedd Aquarium",
+          "url": "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Simplified blood explanation for kids; numbers match across lines, cards and description; no comment prompts"
+        ]
+      },
+      "poster": "video/cerita/2026-12-07/02-guess-octopus.jpg",
+      "video_durasi": 75.42,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, can you guess who is inside?",
+        "Bubbles: Here is Clue 1! I live in the ocean, and I have a soft, squishy body.",
+        "Glitchy: Squishy! Give us another clue, please!",
+        "Bubbles: Clue 2! I have eight long arms. They are covered with little suckers!",
+        "Glitchy: Eight arms? Is it a... Wait, one more clue!",
+        "Bubbles: Clue 3! I have a big heart. Actually, I have three hearts!",
+        "Narrator: It's an octopus!",
+        "Narrator: An octopus has three hearts. Two hearts send blood to the gills, and one sends it to the body.",
+        "Bubbles: And its blood is blue, not red! It has a special copper helper that carries air.",
+        "Glitchy: Blue blood and three hearts? That is so cool!",
+        "Narrator: The octopus has eight arms. Each arm has lots of suckers to feel and hold things.",
+        "Glitchy: Octopuses are amazing. Let's keep the ocean clean for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-02-guess-octopus.mp4"
     },
     {
-     "adegan": "lab",
-     "siapa": "bubbles",
-     "teks": "People have tried digging deep. The deepest hole ever made is called the Kola Borehole."
-    },
-    {
-     "adegan": "lab",
-     "siapa": "narrator",
-     "teks": "It goes down about 7.5 miles.",
-     "kartu": {
-      "besar": "About 7.5 miles",
-      "kecil": "Deepest hole ever dug ⛏️"
-     }
-    },
-    {
-     "adegan": "lab",
-     "siapa": "glitchy",
-     "teks": "Wow! That sounds like a lot. Are we almost at the other side?",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bumi",
-     "siapa": "narrator",
-     "teks": "Not even close! That hole only went through the thin outside layer of Earth, called the crust."
-    },
-    {
-     "adegan": "sains",
-     "siapa": "bubbles",
-     "teks": "Scientists worked on it for many years. It is still the deepest hole, since 1979!",
-     "kartu": {
-      "besar": "1979",
-      "kecil": "Still the deepest hole today 🏆"
-     }
-    },
-    {
-     "adegan": "sains",
-     "siapa": "narrator",
-     "teks": "Deep down, it gets hotter and hotter. Strong, special drills are needed."
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "So we can't dig to the other side. Our shovel is too small!",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "bumi",
-     "siapa": "narrator",
-     "teks": "But we can learn about the inside of Earth with machines and clever science."
-    },
-    {
-     "adegan": "kota",
-     "siapa": "glitchy",
-     "teks": "And we can be kind to the ground we stand on. Let's keep our planet clean!",
-     "ekspresi": "wow"
+      "id": "snowflake-six-sides",
+      "format": "musiman",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Why Six Sides?",
+      "baris": [
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Look, Bubbles, it's snowing! Let's catch a snowflake and count its sides!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "Good idea! Let's count together. One, two, three, four, five, six!"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Six! Is that a snowflake secret?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "Yes! A snow crystal always has six sides or six arms.",
+          "kartu": {
+            "besar": "6 sides",
+            "kecil": "Every snow crystal has six! ❄️"
+          }
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "Snow is made of ice. Ice is made of tiny water pieces that line up in rings with six corners."
+        },
+        {
+          "adegan": "sains",
+          "siapa": "bubbles",
+          "teks": "That six-corner pattern is why snow crystals grow with six sides!"
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "A snowflake starts very small. Tiny drops of water freeze onto a speck of dust, high up in a cloud."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Then it grows bit by bit as it floats down. Its shape changes with the air around it."
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "Very wet air makes fancy, branchy flakes. Drier air makes simple shapes!"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "So every flake has six sides, but the shapes can be different. Cool!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Oops, my snowflake melted on my hand. Brrr! Let's enjoy the snow and stay warm!",
+          "ekspresi": "pucker"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Why Do Snowflakes Have Six Sides? ❄️ | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles catch a snowflake and count its sides.\n\n❄️ Snow crystals always have 6 sides or arms\n🧊 Ice is made of tiny water pieces that line up in six-corner rings\n☁️ A snowflake starts around a speck of dust in a cloud\n✨ The shapes change with the air as the flake grows\n\nFind out next time! 👋\n#kids #learning #funfacts #snow #winter #glitchplaykids",
+        "tags": [
+          "snowflake",
+          "why snowflakes have six sides",
+          "snow for kids",
+          "winter for kids",
+          "science for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/"
+        },
+        {
+          "nama": "University at Buffalo",
+          "url": "https://www.buffalo.edu/ubnow/stories/2018/01/benedict-snowflakes.html"
+        },
+        {
+          "nama": "Met Office",
+          "url": "https://www.metoffice.gov.uk/learning/snow/snowflake"
+        },
+        {
+          "nama": "Science News Explores",
+          "url": "https://www.snexplores.org/article/how-snowflake-made"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Changed 'water molecules' to kid-friendly 'tiny water pieces'; kept sides count consistent (6); no comment prompts"
+        ]
+      },
+      "poster": "video/cerita/2026-12-07/03-snowflake-six-sides.jpg",
+      "video_durasi": 77.94,
+      "naskah_vo": [
+        "Glitchy: Look, Bubbles, it's snowing! Let's catch a snowflake and count its sides!",
+        "Bubbles: Good idea! Let's count together. One, two, three, four, five, six!",
+        "Glitchy: Six! Is that a snowflake secret?",
+        "Narrator: Yes! A snow crystal always has six sides or six arms.",
+        "Narrator: Snow is made of ice. Ice is made of tiny water pieces that line up in rings with six corners.",
+        "Bubbles: That six-corner pattern is why snow crystals grow with six sides!",
+        "Narrator: A snowflake starts very small. Tiny drops of water freeze onto a speck of dust, high up in a cloud.",
+        "Narrator: Then it grows bit by bit as it floats down. Its shape changes with the air around it.",
+        "Bubbles: Very wet air makes fancy, branchy flakes. Drier air makes simple shapes!",
+        "Glitchy: So every flake has six sides, but the shapes can be different. Cool!",
+        "Glitchy: Oops, my snowflake melted on my hand. Brrr! Let's enjoy the snow and stay warm!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-03-snowflake-six-sides.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "What should Glitchy try next?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Can We Dig a Hole Through the Earth? ⛏️🌍 | Glitchy's Big Questions #Shorts",
-    "deskripsi": "Glitchy and Bubbles wonder if we can dig all the way through the Earth.\n\n⛏️ The deepest hole ever dug is about 7.5 miles deep\n🏆 It has been the deepest hole since 1979\n🌍 It only went through a thin part of Earth, the crust\n🔥 It gets hotter deeper down\n\nFind out next time! 👋\n#kids #learning #funfacts #science #earth #glitchplaykids",
-    "tags": [
-     "can we dig through the earth",
-     "deepest hole",
-     "earth for kids",
-     "science for kids",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "Guinness World Records",
-     "url": "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust"
-    },
-    {
-     "nama": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
-    },
-    {
-     "nama": "Wikipedia: Kola Superdeep Borehole",
-     "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "Removed vague claims; mile figure rounded with 'about'; 7.5 miles matches card and description; no comment prompts"
-    ]
-   }
-  },
-  {
-   "id": "guess-octopus",
-   "format": "animal",
-   "seri": "Guess the Animal",
-   "judul": "Guess the Animal!",
-   "baris": [
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Mystery box time! Bubbles, can you guess who is inside?"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Here is Clue 1! I live in the ocean, and I have a soft, squishy body.",
-     "kartu": {
-      "besar": "Clue 1",
-      "kecil": "Soft and squishy in the sea 🌊"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Squishy! Give us another clue, please!"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Clue 2! I have eight long arms. They are covered with little suckers!",
-     "kartu": {
-      "besar": "Clue 2",
-      "kecil": "Eight arms with suckers! 🖐️"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Eight arms? Is it a... Wait, one more clue!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Clue 3! I have a big heart. Actually, I have three hearts!",
-     "kartu": {
-      "besar": "Clue 3",
-      "kecil": "I have 3 hearts 💙"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It's an octopus!",
-     "hewan": "gurita",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "narrator",
-     "teks": "An octopus has three hearts. Two hearts send blood to the gills, and one sends it to the body.",
-     "hewan": "gurita",
-     "kartu": {
-      "besar": "3 hearts",
-      "kecil": "Two for the gills, one for the body 💙"
-     }
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "bubbles",
-     "teks": "And its blood is blue, not red! It has a special copper helper that carries air.",
-     "kartu": {
-      "besar": "Blue blood",
-      "kecil": "A copper helper carries air 🔵"
-     }
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "glitchy",
-     "teks": "Blue blood and three hearts? That is so cool!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "narrator",
-     "teks": "The octopus has eight arms. Each arm has lots of suckers to feel and hold things.",
-     "kartu": {
-      "besar": "8 arms",
-      "kecil": "Lots of suckers on each one 🐙"
-     }
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "glitchy",
-     "teks": "Octopuses are amazing. Let's keep the ocean clean for them!"
-    }
-   ],
-   "penutup": {
-    "besar": "What should Glitchy try next?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Guess the Animal! 🐙 Who Has Three Hearts? | Guess the Animal #Shorts",
-    "deskripsi": "Glitchy and Bubbles give three clues. Can you guess the animal in the mystery box?\n\n💙 An octopus has 3 hearts\n🔵 Its blood is blue\n🐙 It has 8 arms with lots of suckers\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #octopus #glitchplaykids",
-    "tags": [
-     "guess the animal",
-     "octopus",
-     "octopus for kids",
-     "animals for kids",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
-    },
-    {
-     "nama": "Live Science",
-     "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have"
-    },
-    {
-     "nama": "Britannica Kids",
-     "url": "https://kids.britannica.com/students/article/octopus/276161"
-    },
-    {
-     "nama": "Shedd Aquarium",
-     "url": "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "Simplified blood explanation for kids; numbers match across lines, cards and description; no comment prompts"
-    ]
-   }
-  },
-  {
-   "id": "snowflake-six-sides",
-   "format": "musiman",
-   "seri": "Glitchy's Big Questions",
-   "judul": "Why Six Sides?",
-   "baris": [
-    {
-     "adegan": "kutub",
-     "siapa": "glitchy",
-     "teks": "Look, Bubbles, it's snowing! Let's catch a snowflake and count its sides!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "kutub",
-     "siapa": "bubbles",
-     "teks": "Good idea! Let's count together. One, two, three, four, five, six!"
-    },
-    {
-     "adegan": "kutub",
-     "siapa": "glitchy",
-     "teks": "Six! Is that a snowflake secret?",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "sains",
-     "siapa": "narrator",
-     "teks": "Yes! A snow crystal always has six sides or six arms.",
-     "kartu": {
-      "besar": "6 sides",
-      "kecil": "Every snow crystal has six! ❄️"
-     }
-    },
-    {
-     "adegan": "sains",
-     "siapa": "narrator",
-     "teks": "Snow is made of ice. Ice is made of tiny water pieces that line up in rings with six corners."
-    },
-    {
-     "adegan": "sains",
-     "siapa": "bubbles",
-     "teks": "That six-corner pattern is why snow crystals grow with six sides!"
-    },
-    {
-     "adegan": "alam",
-     "siapa": "narrator",
-     "teks": "A snowflake starts very small. Tiny drops of water freeze onto a speck of dust, high up in a cloud."
-    },
-    {
-     "adegan": "alam",
-     "siapa": "narrator",
-     "teks": "Then it grows bit by bit as it floats down. Its shape changes with the air around it."
-    },
-    {
-     "adegan": "kutub",
-     "siapa": "bubbles",
-     "teks": "Very wet air makes fancy, branchy flakes. Drier air makes simple shapes!"
-    },
-    {
-     "adegan": "kutub",
-     "siapa": "glitchy",
-     "teks": "So every flake has six sides, but the shapes can be different. Cool!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "kutub",
-     "siapa": "glitchy",
-     "teks": "Oops, my snowflake melted on my hand. Brrr! Let's enjoy the snow and stay warm!",
-     "ekspresi": "pucker"
-    }
-   ],
-   "penutup": {
-    "besar": "What should Glitchy try next?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Why Do Snowflakes Have Six Sides? ❄️ | Glitchy's Big Questions #Shorts",
-    "deskripsi": "Glitchy and Bubbles catch a snowflake and count its sides.\n\n❄️ Snow crystals always have 6 sides or arms\n🧊 Ice is made of tiny water pieces that line up in six-corner rings\n☁️ A snowflake starts around a speck of dust in a cloud\n✨ The shapes change with the air as the flake grows\n\nFind out next time! 👋\n#kids #learning #funfacts #snow #winter #glitchplaykids",
-    "tags": [
-     "snowflake",
-     "why snowflakes have six sides",
-     "snow for kids",
-     "winter for kids",
-     "science for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/"
-    },
-    {
-     "nama": "University at Buffalo",
-     "url": "https://www.buffalo.edu/ubnow/stories/2018/01/benedict-snowflakes.html"
-    },
-    {
-     "nama": "Met Office",
-     "url": "https://www.metoffice.gov.uk/learning/snow/snowflake"
-    },
-    {
-     "nama": "Science News Explores",
-     "url": "https://www.snexplores.org/article/how-snowflake-made"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "Changed 'water molecules' to kid-friendly 'tiny water pieces'; kept sides count consistent (6); no comment prompts"
-    ]
-   }
-  }
- ]
+  ]
 }
