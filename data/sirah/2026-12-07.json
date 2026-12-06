@@ -332,7 +332,11 @@
           "nama": "QS. Ibrahim: 27 - TafsirWeb",
           "url": "https://tafsirweb.com/4073-surat-ibrahim-ayat-27.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-01-akhirat-eps-5-pertanyaan-di-alam-kubur.mp4",
+      "poster": "video/sirah/2026-12-07/01-akhirat-eps-5-pertanyaan-di-alam-kubur.jpg",
+      "video_durasi": 88.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 6,
@@ -656,7 +660,11 @@
           "nama": "3 Amalan Hasil Kerja Keras dari Mayit - Rumaysho",
           "url": "https://rumaysho.com/7399-3-amalan-hasil-kerja-keras-dari-mayit-semasa-hidup.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-02-akhirat-eps-6-amal-yang-pahalanya-terus.mp4",
+      "poster": "video/sirah/2026-12-07/02-akhirat-eps-6-amal-yang-pahalanya-terus.jpg",
+      "video_durasi": 92.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 7,
@@ -966,7 +974,11 @@
           "nama": "Terjemahan dan Tafsir QS. Az-Zumar: 68 - Alkhoirot",
           "url": "https://alkhoirot.com/quran/39/68/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-03-akhirat-eps-7-tiupan-sangkakala.mp4",
+      "poster": "video/sirah/2026-12-07/03-akhirat-eps-7-tiupan-sangkakala.jpg",
+      "video_durasi": 89.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
