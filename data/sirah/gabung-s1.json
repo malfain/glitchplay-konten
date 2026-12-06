@@ -3,11 +3,180 @@
   "judul": "Kisah Nabi Muhammad ﷺ Season 1 Lengkap (Eps 1–33) | Dari Tahun Gajah hingga Wafatnya Rasulullah ﷺ",
   "episode_awal": 1,
   "episode_akhir": 33,
-  "status": "menunggu",
+  "status": "jadi",
   "catatan": "Video gabungan 16:9 (bukan Short) untuk YouTube Glitchplay, permintaan user 3 Des 2026. Dirakit otomatis oleh tools/gabung_sirah.py setelah semua episode punya sumber yang lolos aturan Nabi ﷺ hanya cahaya. Eps 4-8 dan 14-22 memakai render ulang (data/sirah/ulang-s1*.json), Eps 9-13 dari ulang-eps9-13.json.",
   "sumber": {
     "1": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps01.mp4",
     "2": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps02.mp4",
     "3": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-sumber-s1/sirah-s1-eps03.mp4"
-  }
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/sirah-gabung-s1/kisah-nabi-season-1-lengkap.mp4",
+  "durasi": 3192.4,
+  "bab": [
+    {
+      "t": "0:00",
+      "episode": 1,
+      "judul": "Makkah sebelum Nabi lahir dan peristiwa Tahun Gajah"
+    },
+    {
+      "t": "1:42",
+      "episode": 2,
+      "judul": "Kelahiran Nabi Muhammad ﷺ"
+    },
+    {
+      "t": "3:15",
+      "episode": 3,
+      "judul": "Disusui Halimah As-Sa'diyah di perkampungan Bani Sa'd"
+    },
+    {
+      "t": "4:49",
+      "episode": 4,
+      "judul": "Peristiwa pembelahan dada di masa kecil"
+    },
+    {
+      "t": "6:24",
+      "episode": 5,
+      "judul": "Wafatnya ibunda Aminah di Abwa"
+    },
+    {
+      "t": "7:56",
+      "episode": 6,
+      "judul": "Diasuh kakek Abdul Muththalib, lalu paman Abu Thalib"
+    },
+    {
+      "t": "9:31",
+      "episode": 7,
+      "judul": "Perjalanan dagang ke Syam dan pendeta Bahira"
+    },
+    {
+      "t": "11:01",
+      "episode": 8,
+      "judul": "Pemuda jujur bergelar Al-Amin"
+    },
+    {
+      "t": "12:32",
+      "episode": 9,
+      "judul": "Berdagang untuk Khadijah dan pernikahan yang penuh berkah"
+    },
+    {
+      "t": "14:20",
+      "episode": 10,
+      "judul": "Peletakan Hajar Aswad saat Ka'bah dibangun ulang"
+    },
+    {
+      "t": "15:51",
+      "episode": 11,
+      "judul": "Menyendiri dan beribadah di Gua Hira"
+    },
+    {
+      "t": "17:24",
+      "episode": 12,
+      "judul": "Wahyu pertama: Iqra'"
+    },
+    {
+      "t": "19:13",
+      "episode": 13,
+      "judul": "Dakwah sembunyi-sembunyi dan orang-orang pertama yang masuk Islam"
+    },
+    {
+      "t": "20:56",
+      "episode": 14,
+      "judul": "Dakwah terang-terangan di Bukit Shafa"
+    },
+    {
+      "t": "22:37",
+      "episode": 15,
+      "judul": "Gangguan kaum Quraisy dan keteguhan Bilal bin Rabah"
+    },
+    {
+      "t": "24:12",
+      "episode": 16,
+      "judul": "Hijrah pertama ke negeri Habasyah"
+    },
+    {
+      "t": "25:43",
+      "episode": 17,
+      "judul": "Masuk Islamnya Hamzah dan Umar bin Khattab"
+    },
+    {
+      "t": "27:23",
+      "episode": 18,
+      "judul": "Pemboikotan di lembah Syi'b Abi Thalib"
+    },
+    {
+      "t": "28:54",
+      "episode": 19,
+      "judul": "Tahun Kesedihan: wafatnya Khadijah dan Abu Thalib"
+    },
+    {
+      "t": "30:31",
+      "episode": 20,
+      "judul": "Dakwah ke kota Thaif"
+    },
+    {
+      "t": "32:16",
+      "episode": 21,
+      "judul": "Peristiwa Isra' Mi'raj"
+    },
+    {
+      "t": "34:02",
+      "episode": 22,
+      "judul": "Baiat Aqabah bersama penduduk Yatsrib"
+    },
+    {
+      "t": "35:37",
+      "episode": 23,
+      "judul": "Hijrah ke Madinah dan persembunyian di Gua Tsur"
+    },
+    {
+      "t": "37:12",
+      "episode": 24,
+      "judul": "Tiba di Madinah dan membangun Masjid Nabawi"
+    },
+    {
+      "t": "38:41",
+      "episode": 25,
+      "judul": "Persaudaraan kaum Muhajirin dan Anshar"
+    },
+    {
+      "t": "40:14",
+      "episode": 26,
+      "judul": "Perang Badar"
+    },
+    {
+      "t": "41:51",
+      "episode": 27,
+      "judul": "Perang Uhud"
+    },
+    {
+      "t": "43:14",
+      "episode": 28,
+      "judul": "Perang Khandaq (Parit)"
+    },
+    {
+      "t": "44:58",
+      "episode": 29,
+      "judul": "Perjanjian Hudaibiyah"
+    },
+    {
+      "t": "46:24",
+      "episode": 30,
+      "judul": "Surat-surat dakwah kepada para raja"
+    },
+    {
+      "t": "48:05",
+      "episode": 31,
+      "judul": "Fathu Makkah: pembebasan kota Makkah"
+    },
+    {
+      "t": "49:41",
+      "episode": 32,
+      "judul": "Haji Wada': haji perpisahan"
+    },
+    {
+      "t": "51:17",
+      "episode": 33,
+      "judul": "Wafatnya Rasulullah ﷺ"
+    }
+  ]
 }
