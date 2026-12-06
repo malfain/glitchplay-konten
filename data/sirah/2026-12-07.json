@@ -1,0 +1,972 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "episode": 5,
+      "musim": 2,
+      "judul_episode": "Pertanyaan di alam kubur",
+      "judul": "Akhirat Eps 5: Pertanyaan di alam kubur",
+      "hook": {
+        "judul": "Pertanyaan Pertama di Kubur: Apa Jawabanmu?",
+        "tiga_detik": "Ada pertanyaan di kubur yang tak bisa dicontek.",
+        "layar": "PERTANYAAN PERTAMA DI KUBUR",
+        "visual": "Pemakaman tenang di malam hari, nisan sederhana, pohon kamboja"
+      },
+      "judul_alternatif": [
+        "Siapa Tuhanmu? Pertanyaan yang Menunggu di Alam Kubur",
+        "Jawaban yang Diteguhkan Allah di Alam Kubur",
+        "Setelah Dikubur, Apa yang Ditanyakan?",
+        "Hadits Al-Bara' tentang Pertanyaan di Kubur"
+      ],
+      "hook_alternatif": [
+        "Siapa Tuhanmu? Pertanyaan itu menunggu di kubur.",
+        "Tak ada contekan di dalam kubur.",
+        "Setelah semua pulang, datang dua malaikat.",
+        "Satu jawaban yang diteguhkan Allah."
+      ],
+      "hook_layar": "PERTANYAAN PERTAMA DI KUBUR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: pertanyaan di kubur tak bisa dicontek",
+          "visual": "Makam malam hari",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PERTANYAAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 4 dan dalil Bukhari-Muslim serta QS. Ibrahim: 27",
+          "visual": "Madinah, kitab, mushaf",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "KUBUR"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Seorang Muslim ditanya, bersaksi, menjawab",
+          "visual": "Makam, cahaya",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "IMAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Jawaban lahir dari iman yang dijaga",
+          "visual": "Renungan, jam",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "TEGUH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 6",
+          "visual": "Tasbih, sujud",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "JAWABAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PERTANYAAN",
+        "KUBUR",
+        "IMAN",
+        "TEGUH",
+        "JAWABAN"
+      ],
+      "alasan_menarik": "Hook 'pertanyaan yang tak bisa dicontek' memancing rasa ingin tahu; dijawab dengan hadits muttafaq 'alaih dan ayat, nada lembut penuh harap tanpa menakut-nakuti.",
+      "catatan_verifikasi": "Dalil: Shahih Bukhari no. 1369 dan Shahih Muslim no. 2871 (Al-Bara' bin 'Azib; muttafaq 'alaih, shahih), ditautkan dengan QS. Ibrahim: 27 (terjemah gaya Kemenag). Pertanyaan yang disebut hanya 'siapa Tuhanmu' dan jawaban tentang Nabi, sesuai riwayat Muslim; nama malaikat dan rincian lain dari riwayat panjang (Abu Dawud/Ahmad) sengaja tidak dipakai karena derajat dan nomornya belum dikonfirmasi 2 situs. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Seberapa kenal kamu dengan makna dua kalimat syahadat?",
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Ada pertanyaan di kubur yang tak bisa dicontek.",
+        "Di episode sebelumnya, kita belajar bahwa hanya amal yang tinggal di kubur.",
+        "Hari ini, kita bahas apa yang terjadi setelah jenazah dikuburkan.",
+        "Rasulullah shallallahu 'alaihi wa sallam menjelaskannya dalam hadits dari Al-Bara' bin 'Azib radhiyallahu 'anhu.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor seribu tiga ratus enam puluh sembilan.",
+        "Juga dalam Shahih Muslim nomor dua ribu delapan ratus tujuh puluh satu.",
+        "Allah ta'ala berfirman dalam surah Ibrahim ayat dua puluh tujuh.",
+        "Allah meneguhkan orang-orang yang beriman dengan ucapan yang teguh, di dunia dan di akhirat.",
+        "Beliau bersabda, itulah maksud ayat tersebut.",
+        "Seorang Muslim didudukkan di kuburnya, lalu malaikat datang kepadanya.",
+        "Ia bersaksi bahwa tiada tuhan yang berhak disembah selain Allah.",
+        "Dan bahwa Muhammad adalah utusan Allah.",
+        "Dalam riwayat Muslim, ia ditanya: siapa Tuhanmu?",
+        "Ia menjawab: Tuhanku Allah, dan Nabiku Muhammad.",
+        "Jawaban itu bukan sekadar hafalan di lidah.",
+        "Ia lahir dari iman yang dijaga selama hidup.",
+        "Dan Allah-lah yang meneguhkan hamba-Nya untuk menjawab.",
+        "Maka teguhnya jawaban di sana dimulai dari teguhnya iman di sini.",
+        "Hikmahnya: iman yang kita rawat hari ini akan menolong kita nanti.",
+        "Amalan kecil hari ini: pelajari satu makna dari dua kalimat syahadat.",
+        "Lalu mohonlah keteguhan kepada Allah dalam doamu.",
+        "Tapi ada amal yang pahalanya terus mengalir, bahkan setelah kita tiada.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Amal yang pahalanya terus mengalir setelah mati."
+      ],
+      "subtitle": [
+        "Ada pertanyaan di kubur yang tak bisa dicontek.",
+        "Di episode sebelumnya, kita belajar bahwa hanya amal yang tinggal di kubur.",
+        "Hari ini, kita bahas apa yang terjadi setelah jenazah dikuburkan.",
+        "Rasulullah ﷺ menjelaskannya dalam hadits dari Al-Bara' bin 'Azib radhiyallahu 'anhu.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor 1369.",
+        "Juga dalam Shahih Muslim nomor 2871.",
+        "Allah ta'ala berfirman dalam surah Ibrahim ayat 27.",
+        "Allah meneguhkan orang-orang yang beriman dengan ucapan yang teguh, di dunia dan di akhirat.",
+        "Beliau bersabda, itulah maksud ayat tersebut.",
+        "Seorang Muslim didudukkan di kuburnya, lalu malaikat datang kepadanya.",
+        "Ia bersaksi bahwa tiada tuhan yang berhak disembah selain Allah.",
+        "Dan bahwa Muhammad adalah utusan Allah.",
+        "Dalam riwayat Muslim, ia ditanya: siapa Tuhanmu?",
+        "Ia menjawab: Tuhanku Allah, dan Nabiku Muhammad.",
+        "Jawaban itu bukan sekadar hafalan di lidah.",
+        "Ia lahir dari iman yang dijaga selama hidup.",
+        "Dan Allah-lah yang meneguhkan hamba-Nya untuk menjawab.",
+        "Maka teguhnya jawaban di sana dimulai dari teguhnya iman di sini.",
+        "Hikmahnya: iman yang kita rawat hari ini akan menolong kita nanti.",
+        "Amalan kecil hari ini: pelajari satu makna dari dua kalimat syahadat.",
+        "Lalu mohonlah keteguhan kepada Allah dalam doamu.",
+        "Tapi ada amal yang pahalanya terus mengalir, bahkan setelah kita tiada.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Amal yang pahalanya terus mengalir setelah mati."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Pertanyaan pertama di kubur",
+          "visual": "makam"
+        },
+        {
+          "t": "0:18",
+          "teks": "HR. Bukhari no. 1369",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:24",
+          "teks": "HR. Muslim no. 2871",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:53",
+          "teks": "Siapa Tuhanmu?",
+          "visual": "makam"
+        },
+        {
+          "t": "1:18",
+          "teks": "Amalan kecil: pahami syahadat",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 8,
+          "surah": 14,
+          "ayat": 27,
+          "rujukan": "QS. Ibrahim: 27"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 1,
+          "3d": "jenazah",
+          "prompt": "A procession of silhouettes carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 2,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 3,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 8,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 9,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 10,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 13,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 14,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 15,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 16,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 17,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 21,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 22,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Pertanyaan Pertama di Kubur: Apa Jawabanmu? | Menuju Akhirat Eps 5 #Shorts",
+        "deskripsi": "Rasulullah ﷺ menjelaskan bahwa Allah meneguhkan orang beriman dengan ucapan yang teguh, dan itu terjadi di dalam kubur (QS. Ibrahim: 27). Amalan kecil hari ini: pelajari satu makna dari dua kalimat syahadat.\n\nEpisode berikutnya: Amal yang pahalanya terus mengalir setelah mati.\n\nDalil: HR. Bukhari no. 1369 (shahih); HR. Muslim no. 2871 (shahih); QS. Ibrahim: 27.\nSumber: Sunnah.com, IslamicFinder, Hadeethenc, TafsirWeb.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "alam kubur",
+          "pertanyaan kubur",
+          "syahadat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "iman"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Satu pertanyaan yang menunggu di alam kubur. Menuju Akhirat episode 5.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Shahih al-Bukhari no. 1369 (Al-Bara' bin 'Azib, shahih) - IslamicFinder",
+          "url": "https://www.islamicfinder.org/hadith/bukhari/al-janaiz-funerals/1369/?language=en"
+        },
+        {
+          "nama": "Shahih Muslim no. 2871 (shahih) - Sunnah.com",
+          "url": "https://sunnah.com/muslim:2871"
+        },
+        {
+          "nama": "Hadits Al-Bara' tentang peneguhan di kubur - Hadeethenc",
+          "url": "https://hadeethenc.com/id/browse/hadith/4206"
+        },
+        {
+          "nama": "QS. Ibrahim: 27 - TafsirWeb",
+          "url": "https://tafsirweb.com/4073-surat-ibrahim-ayat-27.html"
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "musim": 2,
+      "judul_episode": "Amal yang pahalanya terus mengalir setelah mati",
+      "judul": "Akhirat Eps 6: Amal yang pahalanya terus mengalir setelah mati",
+      "hook": {
+        "judul": "Sudah Tiada, Tapi Pahalanya Masih Mengalir",
+        "tiga_detik": "Kamu sudah tiada, tapi pahalamu masih mengalir.",
+        "layar": "PAHALA MENGALIR SETELAH MATI",
+        "visual": "Berkas cahaya hijau di atas siluet orang-orang beriman"
+      },
+      "judul_alternatif": [
+        "3 Amal yang Tak Terputus Setelah Kematian",
+        "Apa yang Tersisa Setelah Kita Tiada?",
+        "Sedekah Jariyah, Ilmu, dan Anak Shalih",
+        "Hadits Abu Hurairah: Amal yang Tidak Terputus"
+      ],
+      "hook_alternatif": [
+        "Tiga amal yang tidak ikut terputus.",
+        "Sudah di kubur, tapi tabunganmu masih bertambah.",
+        "Apa yang tetap hidup setelah kita pergi?",
+        "Tiga pintu kebaikan yang tak pernah tutup."
+      ],
+      "hook_layar": "PAHALA MENGALIR SETELAH MATI",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: pahala masih mengalir",
+          "visual": "Cahaya hijau",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PAHALA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 5 dan hadits Muslim 1631",
+          "visual": "Kitab, Madinah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "MENGALIR"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Tiga amal: sedekah jariyah, ilmu, anak shalih",
+          "visual": "Wadah, kitab, sujud",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SEDEKAH JARIYAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Tiga pintu yang bisa dibuka hari ini",
+          "visual": "Manusia, renungan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "ILMU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 7",
+          "visual": "Kitab, sangkakala",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "ANAK SHALIH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PAHALA",
+        "MENGALIR",
+        "SEDEKAH JARIYAH",
+        "ILMU",
+        "ANAK SHALIH"
+      ],
+      "alasan_menarik": "Hook paradoks 'sudah tiada tapi pahala mengalir' memicu penasaran dan dijawab langsung oleh hadits shahih; amalan praktis yang bisa dilakukan siapa saja.",
+      "catatan_verifikasi": "Dalil: Shahih Muslim no. 1631 (Abu Hurairah; shahih), dicocokkan di Sunnah.com, Hadits.id, dan Rumaysho. Redaksi: sedekah jariyah, ilmu yang bermanfaat, anak shalih yang mendoakannya. Penjelasan wakaf menurut An-Nawawi dikutip dari Hadits.id (penjelasan hadits). Contoh sumur/masjid dan amalan kecil adalah penjelasan/refleksi penulis. Tidak ada riwayat lemah.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Ilmu apa yang ingin kamu bagikan hari ini?",
+      "durasi_detik": 91,
+      "naskah_vo": [
+        "Kamu sudah tiada, tapi pahalamu masih mengalir.",
+        "Di episode sebelumnya, kita belajar tentang pertanyaan di alam kubur.",
+        "Setelah itu, amal seseorang terhenti, kecuali tiga hal.",
+        "Dari Abu Hurairah radhiyallahu 'anhu, Shahih Muslim nomor seribu enam ratus tiga puluh satu.",
+        "Rasulullah shallallahu 'alaihi wa sallam bersabda.",
+        "Apabila manusia meninggal, terputuslah amalnya, kecuali dari tiga perkara berikut ini.",
+        "Pertama, sedekah jariyah.",
+        "Kedua, ilmu yang bermanfaat.",
+        "Ketiga, anak shalih yang mendoakannya.",
+        "Sedekah jariyah, artinya sedekah yang manfaatnya terus berjalan.",
+        "Imam An-Nawawi menjelaskan, maksud sedekah jariyah di sini antara lain wakaf.",
+        "Pahalanya terus mengalir selama harta wakaf itu dimanfaatkan.",
+        "Contohnya sumur yang dipakai warga, atau masjid yang dipakai untuk beribadah.",
+        "Ilmu yang bermanfaat, misalnya ilmu yang diajarkan lalu diamalkan orang lain.",
+        "Selama ilmu itu dipakai untuk kebaikan, pahalanya ikut mengalir.",
+        "Anak shalih yang mendoakan, doanya menjadi kiriman untuk orang tuanya.",
+        "Ada tiga pintu kebaikan, dan semuanya bisa kita buka mulai hari ini.",
+        "Sedekah kecil yang rutin, ilmu yang kita bagi, anak yang kita didik.",
+        "Hadits ini tidak menyebut kita harus kaya atau terkenal, cukup niat dan konsisten.",
+        "Hikmahnya: kebaikan yang manfaatnya berlanjut adalah tabungan terbaik untuk akhirat.",
+        "Amalan kecil hari ini: ajarkan satu ilmu bermanfaat kepada seseorang.",
+        "Tapi suatu hari, langit dan bumi akan berubah, saat sangkakala ditiup.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiupan sangkakala."
+      ],
+      "subtitle": [
+        "Kamu sudah tiada, tapi pahalamu masih mengalir.",
+        "Di episode sebelumnya, kita belajar tentang pertanyaan di alam kubur.",
+        "Setelah itu, amal seseorang terhenti, kecuali tiga hal.",
+        "Dari Abu Hurairah radhiyallahu 'anhu, Shahih Muslim nomor 1631.",
+        "Rasulullah ﷺ bersabda.",
+        "Apabila manusia meninggal, terputuslah amalnya, kecuali dari tiga perkara berikut ini.",
+        "Pertama, sedekah jariyah.",
+        "Kedua, ilmu yang bermanfaat.",
+        "Ketiga, anak shalih yang mendoakannya.",
+        "Sedekah jariyah, artinya sedekah yang manfaatnya terus berjalan.",
+        "Imam An-Nawawi menjelaskan, maksud sedekah jariyah di sini antara lain wakaf.",
+        "Pahalanya terus mengalir selama harta wakaf itu dimanfaatkan.",
+        "Contohnya sumur yang dipakai warga, atau masjid yang dipakai untuk beribadah.",
+        "Ilmu yang bermanfaat, misalnya ilmu yang diajarkan lalu diamalkan orang lain.",
+        "Selama ilmu itu dipakai untuk kebaikan, pahalanya ikut mengalir.",
+        "Anak shalih yang mendoakan, doanya menjadi kiriman untuk orang tuanya.",
+        "Ada tiga pintu kebaikan, dan semuanya bisa kita buka mulai hari ini.",
+        "Sedekah kecil yang rutin, ilmu yang kita bagi, anak yang kita didik.",
+        "Hadits ini tidak menyebut kita harus kaya atau terkenal, cukup niat dan konsisten.",
+        "Hikmahnya: kebaikan yang manfaatnya berlanjut adalah tabungan terbaik untuk akhirat.",
+        "Amalan kecil hari ini: ajarkan satu ilmu bermanfaat kepada seseorang.",
+        "Tapi suatu hari, langit dan bumi akan berubah, saat sangkakala ditiup.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tiupan sangkakala."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Pahala yang tak terputus",
+          "visual": "cahaya"
+        },
+        {
+          "t": "0:10",
+          "teks": "HR. Muslim no. 1631",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:24",
+          "teks": "1. Sedekah jariyah",
+          "visual": "wadah"
+        },
+        {
+          "t": "0:25",
+          "teks": "2. Ilmu yang bermanfaat",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:27",
+          "teks": "3. Anak shalih yang mendoakan",
+          "visual": "sujud"
+        },
+        {
+          "t": "1:18",
+          "teks": "Amalan kecil: ajarkan satu ilmu",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 1,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "madinah",
+          "prompt": "A simple mosque of palm trunks in Madinah at dawn with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 5,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 6,
+          "3d": "wadah",
+          "prompt": "A water vessel with drops and ripples"
+        },
+        {
+          "kalimat": 7,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 8,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 9,
+          "3d": "wadah",
+          "prompt": "A water vessel with drops and ripples"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 12,
+          "3d": "wadah",
+          "prompt": "A water vessel with drops and ripples"
+        },
+        {
+          "kalimat": 13,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 15,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 16,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 20,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 21,
+          "3d": "sangkakala",
+          "prompt": "A night sky with waves of light and rising dust"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Sudah Tiada, Tapi Pahalanya Masih Mengalir | Menuju Akhirat Eps 6 #Shorts",
+        "deskripsi": "Rasulullah ﷺ bersabda bahwa apabila manusia meninggal, terputuslah amalnya kecuali tiga: sedekah jariyah, ilmu yang bermanfaat, dan anak shalih yang mendoakannya. Amalan kecil hari ini: ajarkan satu ilmu bermanfaat kepada seseorang.\n\nEpisode berikutnya: Tiupan sangkakala.\n\nDalil: HR. Muslim no. 1631 (shahih).\nSumber: Sunnah.com, Hadits.id, Rumaysho.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "amal jariyah",
+          "sedekah jariyah",
+          "ilmu bermanfaat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "anak shalih"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tiga amal yang pahalanya tidak ikut terputus. Menuju Akhirat episode 6.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Shahih Muslim no. 1631 (Abu Hurairah, shahih) - Sunnah.com",
+          "url": "https://sunnah.com/muslim:1631"
+        },
+        {
+          "nama": "Hadits Muslim No. 1631 - Hadits.id",
+          "url": "https://www.hadits.id/hadits/muslim/1631"
+        },
+        {
+          "nama": "Penjelasan Hadits Muslim No. 1631 - Hadits.id",
+          "url": "https://www.hadits.id/hadits/muslim/1631/penjelasan"
+        },
+        {
+          "nama": "3 Amalan Hasil Kerja Keras dari Mayit - Rumaysho",
+          "url": "https://rumaysho.com/7399-3-amalan-hasil-kerja-keras-dari-mayit-semasa-hidup.html"
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "musim": 2,
+      "judul_episode": "Tiupan sangkakala",
+      "judul": "Akhirat Eps 7: Tiupan sangkakala",
+      "hook": {
+        "judul": "Satu Tiupan Sangkakala, Semua yang Hidup Terdiam",
+        "tiga_detik": "Sangkakala ditiup, dan semua yang hidup terdiam.",
+        "layar": "SATU TIUPAN MENGUBAH SEMUANYA",
+        "visual": "Langit malam dengan gelombang cahaya dan debu naik"
+      },
+      "judul_alternatif": [
+        "Dua Tiupan Sangkakala: Apa yang Terjadi?",
+        "Saat Sangkakala Ditiup, Matilah Semuanya",
+        "QS. Az-Zumar 68: Peristiwa Besar yang Pasti Terjadi",
+        "Tiupan Pertama dan Tiupan Kedua"
+      ],
+      "hook_alternatif": [
+        "Dua kali ditiup, dua peristiwa besar.",
+        "Semua yang di langit dan di bumi terdiam.",
+        "Tiupan pertama mematikan, tiupan kedua membangunkan.",
+        "Peristiwa yang pasti datang, tapi kita tak tahu kapan."
+      ],
+      "hook_layar": "SATU TIUPAN MENGUBAH SEMUANYA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: sangkakala ditiup",
+          "visual": "Langit malam",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SANGKAKALA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 6 dan QS. Az-Zumar: 68",
+          "visual": "Mushaf",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "TIUPAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Dua tiupan: mati dan bangkit",
+          "visual": "Makam, kubur",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BANGKIT"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Yang dikecualikan dan waktunya diserahkan kepada Allah; renungan",
+          "visual": "Renungan, manusia",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "BEKAL"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 8",
+          "visual": "Tasbih, kubur",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SEMENTARA"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SANGKAKALA",
+        "TIUPAN",
+        "BANGKIT",
+        "BEKAL",
+        "SEMENTARA"
+      ],
+      "alasan_menarik": "Hook visual 'satu tiupan, semua terdiam' dramatis namun khidmat; seluruh isi bersumber langsung dari ayat dan tafsir Kemenag, tanpa menentukan waktu kiamat.",
+      "catatan_verifikasi": "Dalil: QS. Az-Zumar: 68 (terjemah Kemenag), dicocokkan di Litequran, Detik Hikmah (mengutip Kemenag), dan Alkhoirot. Penjelasan dua tiupan dan selang waktu mengikuti Tafsir Kemenag; Tafsir Kemenag juga menyebut siapa yang dikecualikan tidak diidentifikasi dalam Al-Qur'an maupun hadits sahih. Hadits tentang jarak dua tiupan (empat puluh) sengaja tidak dipakai karena nomor hadits berbeda antar edisi dan belum dikonfirmasi 2 situs. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Apa satu bekal yang ingin kamu tambah sebelum hari itu?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Sangkakala ditiup, dan semua yang hidup terdiam.",
+        "Di episode sebelumnya, kita belajar tentang amal yang terus mengalir.",
+        "Kini kita sampai pada peristiwa besar yang pasti terjadi suatu hari nanti.",
+        "Allah ta'ala berfirman dalam surah Az-Zumar ayat enam puluh delapan.",
+        "Dan sangkakala pun ditiup, maka matilah semua makhluk di langit dan di bumi.",
+        "Kecuali mereka yang dikehendaki Allah.",
+        "Kemudian ditiup sekali lagi, maka seketika mereka bangun menunggu keputusan Allah.",
+        "Sangkakala, atau Ash-Shur, artinya terompet, yang ditiup atas kehendak Allah.",
+        "Ayat ini menyebut dua kali tiupan.",
+        "Tiupan pertama, semua yang hidup mati.",
+        "Tiupan kedua, semua bangkit dan menunggu.",
+        "Tafsir Kemenag menjelaskan, kata kemudian menunjukkan ada selang waktu di antara keduanya.",
+        "Siapa yang dikecualikan dari kematian itu? Pengetahuannya kita serahkan kepada Allah.",
+        "Kita juga tidak menentukan kapan terjadinya, karena itu ilmu milik Allah semata.",
+        "Yang bisa kita lakukan adalah bersiap, sebelum hari itu datang.",
+        "Bayangkan, semua yang kita banggakan hari ini berhenti oleh satu tiupan.",
+        "Harta, jabatan, dan kesibukan, semuanya terhenti seketika.",
+        "Tapi ayat ini juga membawa harapan, karena setelah tiupan pertama ada tiupan kedua.",
+        "Hikmahnya: yang berhenti akan dibangkitkan, dan hanya amal yang menjadi bekal.",
+        "Amalan kecil hari ini: luangkan semenit untuk mengingat bahwa dunia ini hanya sementara.",
+        "Lalu, bagaimana manusia bangkit dari kubur setelah tiupan kedua?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hari kebangkitan dari kubur."
+      ],
+      "subtitle": [
+        "Sangkakala ditiup, dan semua yang hidup terdiam.",
+        "Di episode sebelumnya, kita belajar tentang amal yang terus mengalir.",
+        "Kini kita sampai pada peristiwa besar yang pasti terjadi suatu hari nanti.",
+        "Allah ta'ala berfirman dalam surah Az-Zumar ayat 68.",
+        "Dan sangkakala pun ditiup, maka matilah semua makhluk di langit dan di bumi.",
+        "Kecuali mereka yang dikehendaki Allah.",
+        "Kemudian ditiup sekali lagi, maka seketika mereka bangun menunggu keputusan Allah.",
+        "Sangkakala, atau Ash-Shur, artinya terompet, yang ditiup atas kehendak Allah.",
+        "Ayat ini menyebut dua kali tiupan.",
+        "Tiupan pertama, semua yang hidup mati.",
+        "Tiupan kedua, semua bangkit dan menunggu.",
+        "Tafsir Kemenag menjelaskan, kata kemudian menunjukkan ada selang waktu di antara keduanya.",
+        "Siapa yang dikecualikan dari kematian itu? Pengetahuannya kita serahkan kepada Allah.",
+        "Kita juga tidak menentukan kapan terjadinya, karena itu ilmu milik Allah semata.",
+        "Yang bisa kita lakukan adalah bersiap, sebelum hari itu datang.",
+        "Bayangkan, semua yang kita banggakan hari ini berhenti oleh satu tiupan.",
+        "Harta, jabatan, dan kesibukan, semuanya terhenti seketika.",
+        "Tapi ayat ini juga membawa harapan, karena setelah tiupan pertama ada tiupan kedua.",
+        "Hikmahnya: yang berhenti akan dibangkitkan, dan hanya amal yang menjadi bekal.",
+        "Amalan kecil hari ini: luangkan semenit untuk mengingat bahwa dunia ini hanya sementara.",
+        "Lalu, bagaimana manusia bangkit dari kubur setelah tiupan kedua?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hari kebangkitan dari kubur."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Satu tiupan, semua terdiam",
+          "visual": "sangkakala"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Az-Zumar: 68",
+          "visual": "quran"
+        },
+        {
+          "t": "0:36",
+          "teks": "Tiupan pertama: semua mati",
+          "visual": "makam"
+        },
+        {
+          "t": "0:38",
+          "teks": "Tiupan kedua: semua bangkit",
+          "visual": "kubur"
+        },
+        {
+          "t": "1:18",
+          "teks": "Amalan kecil: ingat dunia sementara",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 39,
+          "ayat": 68,
+          "rujukan": "QS. Az-Zumar: 68"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "sangkakala",
+          "prompt": "A night sky with waves of light and rising dust"
+        },
+        {
+          "kalimat": 1,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 7,
+          "3d": "sangkakala",
+          "prompt": "A night sky with waves of light and rising dust"
+        },
+        {
+          "kalimat": 9,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 11,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 12,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 15,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 17,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 21,
+          "3d": "sangkakala",
+          "prompt": "A night sky with waves of light and rising dust"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Satu Tiupan Sangkakala, Semua yang Hidup Terdiam | Menuju Akhirat Eps 7 #Shorts",
+        "deskripsi": "Allah ta'ala berfirman bahwa sangkakala akan ditiup hingga semua makhluk di langit dan di bumi mati, kecuali yang dikehendaki Allah, lalu ditiup sekali lagi dan mereka bangun menunggu keputusan-Nya (QS. Az-Zumar: 68). Amalan kecil hari ini: luangkan semenit untuk mengingat bahwa dunia ini sementara.\n\nEpisode berikutnya: Hari kebangkitan dari kubur.\n\nDalil: QS. Az-Zumar: 68.\nSumber: Litequran (Tafsir Kemenag), Detik Hikmah, Alkhoirot.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "sangkakala",
+          "tiupan sangkakala",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "az-zumar"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dua tiupan sangkakala dalam QS. Az-Zumar: 68. Menuju Akhirat episode 7.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS. Az-Zumar: 68 - Arab, Latin & Tafsir Kemenag - Litequran",
+          "url": "https://litequran.net/az-zumar/68"
+        },
+        {
+          "nama": "Surat Az-Zumar Ayat 68 dan Berapa Kali Sangkakala Ditiup - Detik Hikmah",
+          "url": "https://www.detik.com/hikmah/khazanah/d-6189408/surat-az-zumar-ayat-68-dan-berapa-kali-sangkakala-ditiup"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir QS. Az-Zumar: 68 - Alkhoirot",
+          "url": "https://alkhoirot.com/quran/39/68/"
+        }
+      ]
+    }
+  ]
+}

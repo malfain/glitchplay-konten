@@ -72,19 +72,19 @@
       "t": "2026-12-06T07:41:51+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset dalil Eps 5-7",
-      "t": "2026-12-07T04:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] 3 topik & dalil terverifikasi",
+      "t": "2026-12-07T04:08:32+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Naskah Eps 5-7 siap",
+      "t": "2026-12-07T04:08:32+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] QC Eps 5-7",
+      "t": "2026-12-07T04:08:32+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -138,6 +138,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T04:08:32+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Eps 5-7"
+    },
+    {
+      "t": "2026-12-07T04:08:32+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Eps 5-7 siap"
+    },
+    {
+      "t": "2026-12-07T04:08:32+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] 3 topik & dalil terverifikasi"
+    },
     {
       "t": "2026-12-07T04:05:41+07:00",
       "agen": "yt_riset",
@@ -422,23 +437,8 @@
       "t": "2026-12-06T06:05:51+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-06T05:19:45+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-06T05:15:25+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 6 fakta seru Merkurius: planet ter"
-    },
-    {
-      "t": "2026-12-06T05:10:45+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru kuda laut: ayah melah"
     }
   ],
-  "updated_at": "2026-12-07T04:05:41+07:00",
+  "updated_at": "2026-12-07T04:08:32+07:00",
   "kesimpulan_t": "2026-12-06T06:11:23+07:00"
 }
