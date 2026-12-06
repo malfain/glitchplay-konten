@@ -255,7 +255,11 @@
         "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
         "Subscribe GlitchPlayClips buat fakta seru lainnya!",
         "Dan ingat, ada planet dengan angin lebih kencang dari pesawat jet!"
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
+      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
+      "video_durasi": 107.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan Laut",
@@ -509,7 +513,11 @@
         "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
         "Subscribe GlitchPlayClips buat fakta seru lainnya!",
         "Dan ingat, hiu itu ikan raksasa tanpa satu pun tulang keras!"
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.mp4",
+      "poster": "video/kids/2026-12-07/02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.jpg",
+      "video_durasi": 99.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
