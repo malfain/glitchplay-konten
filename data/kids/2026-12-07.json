@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "kategori": "Luar Angkasa",
+      "judul": "6 fakta seru Neptunus: angin tercepat, setahun 165 tahun, Triton terbalik",
+      "ringkasan": "Neptunus punya angin tercepat di tata surya (sekitar 2.000 km/jam), ditemukan lewat hitungan matematika tahun 1846, setahunnya sekitar 165 tahun Bumi, berwarna biru karena metana, bulan Triton berputar terbalik, dan hanya dikunjungi Voyager 2 pada 1989.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Planet mana yang anginnya 2.000 km per jam?",
+        "tiga_detik": "Ada planet yang anginnya lebih kencang dari pesawat jet!",
+        "layar": "ANGIN LEBIH CEPAT DARI JET!",
+        "visual": "A deep blue planet with swirling white clouds floating in dark space, cinematic"
+      },
+      "hook_layar": "ANGIN LEBIH CEPAT DARI JET!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ANGIN LEBIH CEPAT DARI JET!",
+          "visual": "planet biru"
+        },
+        {
+          "t": "0:03",
+          "teks": "PLANET BIRU JAUH",
+          "visual": "Neptunus"
+        },
+        {
+          "t": "0:07",
+          "teks": "NEPTUNUS!",
+          "visual": "Neptunus"
+        },
+        {
+          "t": "0:08",
+          "teks": "6 FAKTA SERU",
+          "visual": "angka 6"
+        },
+        {
+          "t": "0:10",
+          "teks": "#1 ANGIN TERCEPAT",
+          "visual": "angin kencang"
+        },
+        {
+          "t": "0:14",
+          "teks": "2.000 KM/JAM!",
+          "visual": "angka"
+        },
+        {
+          "t": "0:21",
+          "teks": "#2 DITEMUKAN LEWAT MATEMATIKA",
+          "visual": "hitungan"
+        },
+        {
+          "t": "0:29",
+          "teks": "PLANETNYA ADA!",
+          "visual": "teleskop"
+        },
+        {
+          "t": "0:33",
+          "teks": "#3 SETAHUN = 165 TAHUN",
+          "visual": "orbit"
+        },
+        {
+          "t": "0:42",
+          "teks": "ULANG TAHUN JARANG!",
+          "visual": "kue"
+        },
+        {
+          "t": "0:46",
+          "teks": "#4 BIRU KARENA METANA",
+          "visual": "gas biru"
+        },
+        {
+          "t": "0:49",
+          "teks": "METANA SERAP MERAH",
+          "visual": "cahaya"
+        },
+        {
+          "t": "0:57",
+          "teks": "#5 TRITON BERPUTAR TERBALIK",
+          "visual": "bulan Triton"
+        },
+        {
+          "t": "1:06",
+          "teks": "TERTANGKAP NEPTUNUS",
+          "visual": "bulan"
+        },
+        {
+          "t": "1:10",
+          "teks": "#6 VOYAGER 2 DATANG",
+          "visual": "pesawat angkasa"
+        },
+        {
+          "t": "1:16",
+          "teks": "ANGIN DAN BADAI",
+          "visual": "badai"
+        },
+        {
+          "t": "1:25",
+          "teks": "KUIS!",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:33",
+          "teks": "SUBSCRIBE!",
+          "visual": "logo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "luarangkasa",
+          "prompt": "A deep blue planet with swirling white clouds floating in dark space, cinematic"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Fast streaks of white clouds racing across a deep blue gas planet, space photo style"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "An old astronomer's brass telescope pointing at a starry night sky, warm light"
+        },
+        {
+          "kalimat": 10,
+          "3d": "tatasurya",
+          "prompt": "A tiny blue planet very far from a bright Sun in the dark outer solar system"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "Blue light glowing through clouds of gas in a planet's atmosphere, abstract space photo"
+        },
+        {
+          "kalimat": 17,
+          "3d": "luarangkasa",
+          "prompt": "A pale icy moon with a pinkish surface in front of a blue planet in space"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A small space probe with a dish antenna flying past a blue planet, realistic space illustration"
+        },
+        {
+          "kalimat": 22,
+          "3d": "tatasurya",
+          "prompt": "A glowing storm swirling on a blue planet, seen from space"
+        },
+        {
+          "kalimat": 25,
+          "3d": "luarangkasa",
+          "prompt": "A child looking at planets through a telescope at night with a parent, warm light"
+        }
+      ],
+      "caption": "6 fakta seru Neptunus: angin lebih cepat dari pesawat jet! 🪐",
+      "hashtags": [
+        "#faktaseru",
+        "#neptunus",
+        "#luarangkasa"
+      ],
+      "sumber": [
+        {
+          "nama": "NASA Science: Neptune Facts",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/"
+        },
+        {
+          "nama": "Britannica: Neptune",
+          "url": "https://www.britannica.com/place/Neptune-planet"
+        },
+        {
+          "nama": "Britannica: Triton",
+          "url": "https://www.britannica.com/place/Triton-astronomy"
+        },
+        {
+          "nama": "NASA Voyager Fact Sheet",
+          "url": "https://voyager.jpl.nasa.gov/frequently-asked-questions/fact-sheet/"
+        }
+      ],
+      "youtube": {
+        "judul": "🪐 Planet mana yang anginnya 2.000 km per jam? #Shorts",
+        "deskripsi": "Neptunus adalah planet biru yang sangat jauh dan punya angin tercepat di tata surya. Yuk kenali fakta serunya!\n\nFakta serunya:\n1. Angin Neptunus sekitar 2.000 km per jam atau lebih.\n2. Neptunus ditemukan lewat hitungan matematika pada tahun 1846.\n3. Satu tahun di Neptunus sekitar 165 tahun Bumi.\n4. Warna birunya karena gas metana.\n5. Bulan Triton berputar berlawanan arah dengan planetnya.\n6. Hanya Voyager 2 yang pernah mengunjungi Neptunus (1989).\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA Science, Britannica, NASA Voyager",
+        "tags": [
+          "fakta seru",
+          "neptunus",
+          "fakta neptunus",
+          "planet",
+          "luar angkasa",
+          "tata surya",
+          "edukasi anak",
+          "belajar sains",
+          "shorts"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 105,
+      "naskah_vo": [
+        "Ada planet yang anginnya lebih kencang dari pesawat jet!",
+        "Planet itu sangat jauh dan berwarna biru indah.",
+        "Namanya Neptunus!",
+        "Yuk, kenalan dengan enam fakta serunya!",
+        "Fakta pertama. Neptunus punya angin tercepat di tata surya.",
+        "Kecepatannya sekitar dua ribu kilometer per jam atau lebih.",
+        "Itu jauh lebih cepat daripada pesawat penumpang!",
+        "Fakta kedua. Neptunus ditemukan lewat hitungan matematika.",
+        "Pada tahun seribu delapan ratus empat puluh enam, para ilmuwan menghitung letaknya.",
+        "Lalu teleskop diarahkan ke sana, dan planetnya benar-benar ada!",
+        "Fakta ketiga. Satu tahun di Neptunus sangat panjang.",
+        "Neptunus butuh sekitar seratus enam puluh lima tahun Bumi untuk mengelilingi Matahari.",
+        "Jadi, kalau kamu tinggal di sana, ulang tahunmu jarang sekali!",
+        "Fakta keempat. Neptunus berwarna biru karena gas metana.",
+        "Gas metana menyerap cahaya merah, jadi yang tampak hanya cahaya biru.",
+        "Hebat, kan?",
+        "Tapi fakta kelima lebih aneh lagi!",
+        "Fakta kelima. Bulan Neptunus yang bernama Triton berputar terbalik.",
+        "Bulan besar lainnya berputar searah planetnya, tapi Triton berlawanan arah.",
+        "Para ilmuwan mengira Triton dulunya benda lain yang tertangkap Neptunus.",
+        "Fakta keenam. Hanya satu pesawat luar angkasa yang pernah mengunjungi Neptunus.",
+        "Namanya Voyager dua.",
+        "Pesawat itu lewat pada Agustus seribu sembilan ratus delapan puluh sembilan.",
+        "Voyager dua menemukan angin kencang dan badai di sana.",
+        "Hebat, kan?",
+        "Neptunus memang planet yang penuh kejutan!",
+        "Sekarang kuis! Planet yang ditemukan lewat hitungan matematika itu namanya apa?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, ada planet dengan angin lebih kencang dari pesawat jet!"
+      ],
+      "subtitle": [
+        "Ada planet yang anginnya lebih kencang dari pesawat jet!",
+        "Planet itu sangat jauh dan berwarna biru indah.",
+        "Namanya Neptunus!",
+        "Yuk, kenalan dengan 6 fakta serunya!",
+        "Fakta pertama. Neptunus punya angin tercepat di tata surya.",
+        "Kecepatannya sekitar 2.000 kilometer per jam atau lebih.",
+        "Itu jauh lebih cepat daripada pesawat penumpang!",
+        "Fakta kedua. Neptunus ditemukan lewat hitungan matematika.",
+        "Pada tahun 1846, para ilmuwan menghitung letaknya.",
+        "Lalu teleskop diarahkan ke sana, dan planetnya benar-benar ada!",
+        "Fakta ketiga. Satu tahun di Neptunus sangat panjang.",
+        "Neptunus butuh sekitar 165 tahun Bumi untuk mengelilingi Matahari.",
+        "Jadi, kalau kamu tinggal di sana, ulang tahunmu jarang sekali!",
+        "Fakta keempat. Neptunus berwarna biru karena gas metana.",
+        "Gas metana menyerap cahaya merah, jadi yang tampak hanya cahaya biru.",
+        "Hebat, kan?",
+        "Tapi fakta kelima lebih aneh lagi!",
+        "Fakta kelima. Bulan Neptunus yang bernama Triton berputar terbalik.",
+        "Bulan besar lainnya berputar searah planetnya, tapi Triton berlawanan arah.",
+        "Para ilmuwan mengira Triton dulunya benda lain yang tertangkap Neptunus.",
+        "Fakta keenam. Hanya satu pesawat luar angkasa yang pernah mengunjungi Neptunus.",
+        "Namanya Voyager 2.",
+        "Pesawat itu lewat pada Agustus 1989.",
+        "Voyager 2 menemukan angin kencang dan badai di sana.",
+        "Hebat, kan?",
+        "Neptunus memang planet yang penuh kejutan!",
+        "Sekarang kuis! Planet yang ditemukan lewat hitungan matematika itu namanya apa?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, ada planet dengan angin lebih kencang dari pesawat jet!"
+      ]
+    },
+    {
+      "kategori": "Hewan Laut",
+      "judul": "6 fakta seru hiu: tulang rawan, kulit bergigi, ribuan gigi, indra listrik",
+      "ringkasan": "Rangka hiu terbuat dari tulang rawan, kulitnya dilapisi dentikel mirip gigi, giginya terus diganti sepanjang hidup, hiu punya indra pendeteksi medan listrik, hiu paus adalah ikan terbesar dan pemakan plankton, dan hiu sudah ada lebih dari 400 juta tahun lalu.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Ikan raksasa ini tidak punya tulang keras. Siapa dia?",
+        "tiga_detik": "Ada ikan raksasa tanpa satu pun tulang keras!",
+        "layar": "IKAN TANPA TULANG KERAS!",
+        "visual": "A shark swimming in clear blue ocean water, side view, sunlight rays"
+      },
+      "hook_layar": "IKAN TANPA TULANG KERAS!",
+      "skor_viral": 9,
+      "jam_posting": "18:45",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "IKAN TANPA TULANG KERAS!",
+          "visual": "hiu"
+        },
+        {
+          "t": "0:03",
+          "teks": "HIU!",
+          "visual": "hiu"
+        },
+        {
+          "t": "0:06",
+          "teks": "6 FAKTA SERU",
+          "visual": "angka 6"
+        },
+        {
+          "t": "0:09",
+          "teks": "#1 RANGKA TULANG RAWAN",
+          "visual": "rangka"
+        },
+        {
+          "t": "0:17",
+          "teks": "LEBIH RINGAN",
+          "visual": "hiu berenang"
+        },
+        {
+          "t": "0:21",
+          "teks": "#2 KULIT BERGIGI",
+          "visual": "kulit hiu"
+        },
+        {
+          "t": "0:24",
+          "teks": "DENTIKEL RUNCING",
+          "visual": "close up"
+        },
+        {
+          "t": "0:31",
+          "teks": "#3 GIGI DIGANTI",
+          "visual": "gigi hiu"
+        },
+        {
+          "t": "0:35",
+          "teks": "BARISAN BELAKANG MAJU",
+          "visual": "gigi"
+        },
+        {
+          "t": "0:39",
+          "teks": "RIBUAN GIGI!",
+          "visual": "gigi"
+        },
+        {
+          "t": "0:43",
+          "teks": "#4 INDRA LISTRIK",
+          "visual": "hiu"
+        },
+        {
+          "t": "0:46",
+          "teks": "MERASA LISTRIK LEMAH",
+          "visual": "kepala hiu"
+        },
+        {
+          "t": "0:49",
+          "teks": "#5 HIU PAUS TERBESAR",
+          "visual": "hiu paus"
+        },
+        {
+          "t": "0:54",
+          "teks": "15 METER LEBIH",
+          "visual": "bus"
+        },
+        {
+          "t": "0:57",
+          "teks": "MAKAN PLANKTON",
+          "visual": "plankton"
+        },
+        {
+          "t": "1:03",
+          "teks": "#6 400 JUTA TAHUN",
+          "visual": "laut purba"
+        },
+        {
+          "t": "1:07",
+          "teks": "LEBIH TUA DARI DINO",
+          "visual": "dino"
+        },
+        {
+          "t": "1:19",
+          "teks": "KUIS!",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:28",
+          "teks": "SUBSCRIBE!",
+          "visual": "logo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "laut",
+          "prompt": "A shark swimming in clear blue ocean water, side view, sunlight rays"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A shark gliding smoothly above a coral reef, wide underwater photo"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Macro photo of rough textured grey skin of a shark, soft underwater light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "laut",
+          "prompt": "A shark's open jaw with rows of teeth in a museum-style close-up photo"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A shark swimming close above the sandy seabed in blue water"
+        },
+        {
+          "kalimat": 15,
+          "3d": "laut",
+          "prompt": "A huge whale shark with white spots swimming in blue ocean, wide photo"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A whale shark filtering tiny plankton near the surface, divers far away for scale"
+        },
+        {
+          "kalimat": 19,
+          "3d": "laut",
+          "prompt": "An ancient-looking underwater scene with sunlit blue water and sharks silhouettes"
+        },
+        {
+          "kalimat": 22,
+          "prompt": "A child and parent looking at a shark in a big aquarium tunnel, warm light"
+        }
+      ],
+      "caption": "6 fakta seru hiu: ikan raksasa tanpa tulang keras! 🦈",
+      "hashtags": [
+        "#faktaseru",
+        "#hiu",
+        "#hewanlaut"
+      ],
+      "sumber": [
+        {
+          "nama": "Smithsonian Ocean: Sharks",
+          "url": "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+        },
+        {
+          "nama": "Britannica: Shark",
+          "url": "https://www.britannica.com/animal/shark"
+        },
+        {
+          "nama": "Florida Museum: Shark Biology",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/"
+        },
+        {
+          "nama": "National Geographic Kids: Whale shark",
+          "url": "https://kids.nationalgeographic.com/animals/fish/facts/whale-sharks"
+        }
+      ],
+      "youtube": {
+        "judul": "🦈 Ikan raksasa ini tidak punya tulang keras! #Shorts",
+        "deskripsi": "Hiu ternyata punya rangka dari tulang rawan dan banyak keunikan lain. Yuk kenali fakta seru hiu!\n\nFakta serunya:\n1. Rangka hiu terbuat dari tulang rawan.\n2. Kulit hiu dilapisi dentikel yang mirip gigi kecil.\n3. Gigi hiu terus diganti dengan yang baru.\n4. Hiu punya indra untuk merasakan medan listrik lemah.\n5. Hiu paus adalah ikan terbesar di dunia dan makan plankton.\n6. Hiu sudah ada sejak lebih dari 400 juta tahun lalu.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Smithsonian Ocean, Britannica, Florida Museum, National Geographic Kids",
+        "tags": [
+          "fakta seru",
+          "hiu",
+          "fakta hiu",
+          "hewan laut",
+          "laut",
+          "edukasi anak",
+          "belajar sains",
+          "hewan",
+          "shorts"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Ada ikan raksasa tanpa satu pun tulang keras!",
+        "Ikan itu adalah hiu, dan ia penuh kejutan.",
+        "Yuk, kenalan dengan enam fakta serunya!",
+        "Fakta pertama. Rangka hiu terbuat dari tulang rawan.",
+        "Tulang rawan itu lentur, seperti ujung hidung dan telinga kita.",
+        "Karena lebih ringan dari tulang, hiu bisa berenang hemat tenaga.",
+        "Fakta kedua. Kulit hiu penuh gigi-gigi kecil!",
+        "Namanya dentikel, bentuknya runcing dan keras seperti gigi.",
+        "Kalau diraba dari ekor ke kepala, kulitnya terasa kasar.",
+        "Fakta ketiga. Gigi hiu selalu diganti dengan yang baru.",
+        "Gigi baru tumbuh di barisan belakang, lalu bergeser ke depan.",
+        "Selama hidupnya, hiu bisa memakai ribuan gigi!",
+        "Hebat, kan?",
+        "Tapi fakta keempat lebih keren lagi!",
+        "Fakta keempat. Hiu punya indra pendeteksi listrik.",
+        "Alat khusus di kepalanya bisa merasakan medan listrik yang sangat lemah.",
+        "Fakta kelima. Ikan terbesar di dunia adalah hiu paus.",
+        "Panjangnya bisa lebih dari lima belas meter, lebih panjang dari satu bus!",
+        "Tapi hiu paus ramah, ia makan plankton yang sangat kecil.",
+        "Fakta keenam. Hiu ada sejak lebih dari empat ratus juta tahun lalu.",
+        "Itu jauh lebih lama dari masa dinosaurus!",
+        "Hebat, kan?",
+        "Hiu memang hewan laut yang luar biasa!",
+        "Sekarang kuis! Rangka hiu terbuat dari tulang rawan atau tulang keras?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, hiu itu ikan raksasa tanpa satu pun tulang keras!"
+      ],
+      "subtitle": [
+        "Ada ikan raksasa tanpa satu pun tulang keras!",
+        "Ikan itu adalah hiu, dan ia penuh kejutan.",
+        "Yuk, kenalan dengan 6 fakta serunya!",
+        "Fakta pertama. Rangka hiu terbuat dari tulang rawan.",
+        "Tulang rawan itu lentur, seperti ujung hidung dan telinga kita.",
+        "Karena lebih ringan dari tulang, hiu bisa berenang hemat tenaga.",
+        "Fakta kedua. Kulit hiu penuh gigi-gigi kecil!",
+        "Namanya dentikel, bentuknya runcing dan keras seperti gigi.",
+        "Kalau diraba dari ekor ke kepala, kulitnya terasa kasar.",
+        "Fakta ketiga. Gigi hiu selalu diganti dengan yang baru.",
+        "Gigi baru tumbuh di barisan belakang, lalu bergeser ke depan.",
+        "Selama hidupnya, hiu bisa memakai ribuan gigi!",
+        "Hebat, kan?",
+        "Tapi fakta keempat lebih keren lagi!",
+        "Fakta keempat. Hiu punya indra pendeteksi listrik.",
+        "Alat khusus di kepalanya bisa merasakan medan listrik yang sangat lemah.",
+        "Fakta kelima. Ikan terbesar di dunia adalah hiu paus.",
+        "Panjangnya bisa lebih dari 15 meter, lebih panjang dari satu bus!",
+        "Tapi hiu paus ramah, ia makan plankton yang sangat kecil.",
+        "Fakta keenam. Hiu ada sejak lebih dari 400 juta tahun lalu.",
+        "Itu jauh lebih lama dari masa dinosaurus!",
+        "Hebat, kan?",
+        "Hiu memang hewan laut yang luar biasa!",
+        "Sekarang kuis! Rangka hiu terbuat dari tulang rawan atau tulang keras?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Dan ingat, hiu itu ikan raksasa tanpa satu pun tulang keras!"
+      ]
+    }
+  ]
+}

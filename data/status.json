@@ -8,7 +8,7 @@
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 2
   },
   "kesimpulan_bos": [
     "[Sirah] Akhirat Eps 5 (04:45), 6 (12:30), 7 (18:30) siap render",
@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift, bagi tugas ke Divisi YouTube",
-      "t": "2026-12-07T05:08:02+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift selesai: 2 konten",
+      "t": "2026-12-07T05:09:48+07:00"
     },
     "radar": {
       "status": "idle",
@@ -71,19 +71,19 @@
       "t": "2026-12-06T07:41:51+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Cari fakta Neptunus & hiu",
-      "t": "2026-12-07T05:08:02+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 topik, fakta terverifikasi",
+      "t": "2026-12-07T05:09:48+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 5-7 siap",
-      "t": "2026-12-07T04:08:32+07:00"
+      "aktivitas": "[Anak] 2 naskah + judul siap",
+      "t": "2026-12-07T05:09:48+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] 3 episode lolos QC",
-      "t": "2026-12-07T04:08:45+07:00"
+      "aktivitas": "[Anak] 2 konten lolos QC",
+      "t": "2026-12-07T05:09:48+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -137,6 +137,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T05:09:48+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift selesai: 2 konten"
+    },
+    {
+      "t": "2026-12-07T05:09:48+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten lolos QC"
+    },
+    {
+      "t": "2026-12-07T05:09:48+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] 2 naskah + judul siap"
+    },
+    {
+      "t": "2026-12-07T05:09:48+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 topik, fakta terverifikasi"
+    },
     {
       "t": "2026-12-07T05:08:02+07:00",
       "agen": "yt_riset",
@@ -416,28 +436,8 @@
       "t": "2026-12-06T06:11:23+07:00",
       "agen": "affiliate",
       "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "affiliate",
-      "pesan": "Pilih produk katalog"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption selesai"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption 10 item"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah selesai"
     }
   ],
-  "updated_at": "2026-12-07T05:08:02+07:00",
+  "updated_at": "2026-12-07T05:09:48+07:00",
   "kesimpulan_t": "2026-12-07T04:08:45+07:00"
 }
