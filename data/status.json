@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-06",
-    "status": "selesai",
-    "started_at": "2026-12-06T07:36:41+07:00",
-    "finished_at": "2026-12-06T07:41:52+07:00"
+    "date": "2026-12-07",
+    "status": "berjalan",
+    "started_at": "2026-12-07T06:05:47+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Sirah] Akhirat Eps 5 (04:45), 6 (12:30), 7 (18:30) siap render",
@@ -16,127 +16,142 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift selesai: 2 konten",
-      "t": "2026-12-07T05:09:48+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "detektif": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "narator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "copywriter": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "qc": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "studio": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "strategist": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-07T05:24:21+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "affiliate": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "6 Des: selesai",
-      "t": "2026-12-06T07:41:51+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 topik, fakta terverifikasi",
-      "t": "2026-12-07T05:09:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah + judul siap",
-      "t": "2026-12-07T05:09:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten lolos QC",
-      "t": "2026-12-07T05:09:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "6 Des: selesai",
-      "t": "2026-12-06T07:41:51+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-06T07:36:41+07:00"
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "6 Des: selesai",
-      "t": "2026-12-06T07:41:52+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "6 Des: selesai",
-      "t": "2026-12-06T07:41:52+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "3 cerita 2026-12-07",
-      "t": "2026-12-06T12:08:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "3 cerita lolos cek bahasa",
-      "t": "2026-12-06T12:08:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "3 animasi 2026-12-07 jadi",
-      "t": "2026-12-06T12:34:54+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     },
     "gk_editor": {
-      "status": "selesai",
-      "aktivitas": "6 Des: selesai",
-      "t": "2026-12-06T07:41:51+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-07T06:05:47+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T06:05:47+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2026-12-07T06:05:47+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-07T06:05:47+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-07T05:24:21+07:00",
       "agen": "asisten",
@@ -421,23 +436,8 @@
       "t": "2026-12-06T06:16:06+07:00",
       "agen": "studio",
       "pesan": "Render video 2/10: Genshin Impact 7.3 rilis 16 Desemb"
-    },
-    {
-      "t": "2026-12-06T06:13:14+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: Fortnite Infinite Season 1 rilis, "
-    },
-    {
-      "t": "2026-12-06T06:13:12+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-06"
-    },
-    {
-      "t": "2026-12-06T06:11:23+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2026-12-07T05:24:21+07:00",
+  "updated_at": "2026-12-07T06:05:47+07:00",
   "kesimpulan_t": "2026-12-07T04:08:45+07:00"
 }
