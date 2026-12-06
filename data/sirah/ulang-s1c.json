@@ -274,7 +274,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1c/sirah-01-eps-19-tahun-kesedihan-wafatnya-khadijah.mp4",
       "poster": "video/sirah/ulang-s1c/01-eps-19-tahun-kesedihan-wafatnya-khadijah.jpg",
       "video_durasi": 97.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 20,
@@ -544,7 +545,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1c/sirah-02-eps-20-dakwah-ke-kota-thaif.mp4",
       "poster": "video/sirah/ulang-s1c/02-eps-20-dakwah-ke-kota-thaif.jpg",
       "video_durasi": 104.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 21,
@@ -819,7 +821,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1c/sirah-03-eps-21-peristiwa-isra-mi-raj.mp4",
       "poster": "video/sirah/ulang-s1c/03-eps-21-peristiwa-isra-mi-raj.jpg",
       "video_durasi": 106.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     },
     {
       "episode": 22,
@@ -1087,7 +1090,8 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-ulang-s1c/sirah-04-eps-22-baiat-aqabah-bersama-penduduk-yat.mp4",
       "poster": "video/sirah/ulang-s1c/04-eps-22-baiat-aqabah-bersama-penduduk-yat.jpg",
       "video_durasi": 94.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "cek": "lolos"
     }
   ]
 }

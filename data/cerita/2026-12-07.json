@@ -129,7 +129,13 @@
         "Narrator: But we can learn about the inside of Earth with machines and clever science.",
         "Glitchy: And we can be kind to the ground we stand on. Let's keep our planet clean!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-01-dig-through-earth.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-01-dig-through-earth.mp4",
+      "postdun": {
+        "post": "5f97a600-6002-4cfd-815e-0c66d913b7f9",
+        "t": "2026-12-06T13:39:06+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T06:00:00+07:00"
+      }
     },
     {
       "id": "guess-octopus",
@@ -286,7 +292,13 @@
         "Narrator: The octopus has eight arms. Each arm has lots of suckers to feel and hold things.",
         "Glitchy: Octopuses are amazing. Let's keep the ocean clean for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-02-guess-octopus.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-02-guess-octopus.mp4",
+      "postdun": {
+        "post": "c7193c63-3e0c-4c5b-94aa-b1dde23689b0",
+        "t": "2026-12-06T13:39:06+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T07:00:00+07:00"
+      }
     },
     {
       "id": "snowflake-six-sides",
@@ -416,7 +428,13 @@
         "Glitchy: So every flake has six sides, but the shapes can be different. Cool!",
         "Glitchy: Oops, my snowflake melted on my hand. Brrr! Let's enjoy the snow and stay warm!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-03-snowflake-six-sides.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-07/kids-2026-12-07-03-snowflake-six-sides.mp4",
+      "postdun": {
+        "post": "d16e9ff4-b034-4390-860d-f24911e51e6d",
+        "t": "2026-12-06T13:39:06+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T08:00:00+07:00"
+      }
     }
   ]
 }
