@@ -117,7 +117,23 @@
         "catatan": [
           "American English checked; 'about' added to rounded numbers; 24 h 40 min matches card, line and description; 687 days consistent; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-08/01-live-on-mars.jpg",
+      "video_durasi": 70.39,
+      "naskah_vo": [
+        "Glitchy: Bubbles, I packed my bags! I want to live on Mars!",
+        "Narrator: Mars is the red planet. It is the fourth planet from the Sun.",
+        "Bubbles: A day on Mars is called a sol. It is a little longer than our day.",
+        "Narrator: A sol is about 24 hours and 40 minutes.",
+        "Glitchy: Wow! So I get 40 extra minutes to play every day!",
+        "Narrator: A year on Mars is much longer than a year on Earth. It takes about 687 Earth days.",
+        "Bubbles: Mars is far from the Sun, so it is very, very cold there.",
+        "Narrator: The air on Mars is thin, and people could not breathe it. We would need a special suit.",
+        "Glitchy: No beach, no pizza, and I need a space suit? Hmm...",
+        "Narrator: But robots called rovers are exploring Mars right now. They take pictures and study the rocks.",
+        "Glitchy: Earth is our home. Let's take good care of it!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-01-live-on-mars.mp4"
     },
     {
       "id": "guess-narwhal",
@@ -253,7 +269,24 @@
         "catatan": [
           "Clues simplified for ages 4-10; tusk length '8 to 9 feet' matches card and description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-08/02-guess-narwhal.jpg",
+      "video_durasi": 72.38,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live in the cold Arctic sea, where there is lots of ice.",
+        "Glitchy: Brr! That sounds chilly. Give us another clue!",
+        "Bubbles: Clue 2! I am a whale, and I sing and click under the water.",
+        "Glitchy: A whale? Wait, one more clue, please!",
+        "Bubbles: Clue 3! I have a super long spiral tooth that looks like a unicorn horn!",
+        "Narrator: It's a narwhal!",
+        "Narrator: The narwhal's long tusk is really a tooth! It can be 8 to 9 feet long.",
+        "Bubbles: The tusk is full of tiny nerve endings. It helps the narwhal feel the sea around it!",
+        "Glitchy: A unicorn tooth that can feel the ocean? That is so cool!",
+        "Narrator: Narwhals live in the Arctic, where the water is very cold. Clean seas help them stay safe.",
+        "Glitchy: Let's keep the ocean clean for narwhals!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-02-guess-narwhal.mp4"
     },
     {
       "id": "penguin-warm",
@@ -369,7 +402,23 @@
         "catatan": [
           "Used 'about half' consistently in line, card and description; avoided disputed huddle temperatures; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-08/03-penguin-warm.jpg",
+      "video_durasi": 65.75,
+      "naskah_vo": [
+        "Glitchy: Brr! It is snowy and freezing! Bubbles, how do penguins stay warm?",
+        "Bubbles: Emperor penguins live in Antarctica. It is one of the coldest places on Earth.",
+        "Narrator: They wear thick, tight feathers, like a puffy winter coat.",
+        "Narrator: But the best trick is a big penguin hug!",
+        "Narrator: Penguins stand close together in a group called a huddle. It cuts their heat loss by about half.",
+        "Glitchy: Wow! A giant warm hug made of penguins!",
+        "Bubbles: The ones in the middle are warmest. So the penguins take turns moving to the middle!",
+        "Narrator: Everyone gets a turn to be nice and cozy.",
+        "Glitchy: That is so fair! Sharing is a great way to keep warm.",
+        "Narrator: Penguins need ice and cold seas to live. We can help by taking care of our planet.",
+        "Glitchy: I will wear my warm hat and share a big hug today!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-03-penguin-warm.mp4"
     }
   ]
 }

@@ -1,20 +1,25 @@
 {
-  "diperbarui": "2026-12-07T07:43+07:00",
+  "diperbarui": "2026-12-07T12:10+07:00",
   "channels": {
     "sirah": {
       "handle": "@glitchplay-clips",
       "nama": "Glitchplay",
-      "subscriber": 279,
+      "subscriber": 284,
       "videos": [
+        {
+          "id": "NRzzLr_Bz-g",
+          "judul": "Pertanyaan Pertama di Kubur: Apa Jawabanmu? | Menuju Akhirat Eps 5 #Shorts",
+          "views": 683
+        },
         {
           "id": "Rr_Ps44qj9g",
           "judul": "Tiga Ikut ke Kubur, Dua Pulang: Siapa yang Tinggal? | Menuju Akhirat Eps 4 #Shorts",
-          "views": 977
+          "views": 986
         },
         {
           "id": "1SkbnqY3Cko",
           "judul": "Dua Jiwa, Dua Cara Dicabut: Kata Rasulullah ﷺ | Menuju Akhirat Eps 3 #Shorts",
-          "views": 975
+          "views": 977
         },
         {
           "id": "pP-YHkfSTh4",
@@ -196,7 +201,7 @@
     "kids": {
       "handle": "@glitchplayclips",
       "nama": "GlitchPlayClips",
-      "subscriber": 176,
+      "subscriber": null,
       "videos": [
         {
           "id": "nlGzsNmAu9c",
@@ -466,6 +471,11 @@
       "subscriber": null,
       "videos": [
         {
+          "id": "X9KGb8C_qmc",
+          "judul": "Why Do Snowflakes Have Six Sides? ❄️ | Glitchy's Big Questions #Shorts",
+          "views": null
+        },
+        {
           "id": "01E3joPpruQ",
           "judul": "Guess the Animal! 🐙 Who Has Three Hearts? | Guess the Animal #Shorts",
           "views": null
@@ -493,7 +503,7 @@
         {
           "id": "DVPQRk5bp10",
           "judul": "Why Is Snow White? ❄️ | Glitchy's Big Questions #Shorts",
-          "views": 1
+          "views": null
         },
         {
           "id": "tYyemkkocm8",
