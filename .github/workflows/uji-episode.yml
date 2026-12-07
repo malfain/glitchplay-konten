@@ -1,0 +1,50 @@
+# Manual: render one long Glitchplay Kids episode (16:9, composition Cerita3DWide) from a story file on the GitHub
+# runner and keep the MP4 as a workflow artifact. Publishes nothing, commits nothing.
+name: Render episode panjang
+
+on:
+  workflow_dispatch:
+    inputs:
+      cerita:
+        description: "File cerita, mis. data/episode/laut-1.json"
+        required: true
+        default: data/episode/laut-1.json
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tools/remotion/package-lock.json
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - name: Dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q edge-tts certifi pillow
+          (cd tools/remotion && npm ci --silent)
+      - name: Render
+        run: |
+          mkdir -p video/episode
+          time .venv/bin/python tools/cerita_3d.py "${{ inputs.cerita }}" --out video/episode/episode.mp4
+          ls -la video/episode/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode
+          path: video/episode/
+          retention-days: 7

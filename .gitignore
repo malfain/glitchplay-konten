@@ -6,3 +6,4 @@ __pycache__/
 node_modules/
 
 video/**/*.mp4
+tools/remotion/public/_demo/

@@ -82,7 +82,7 @@ def build(story, tmp, pub, key):
         t += dur + GAP
         prev = sid
     total = t - GAP + TAIL
-    if story.get("komposisi", "Cerita3D") == "Cerita3D":  # its own end card scene
+    if story.get("komposisi", "Cerita3D") in ("Cerita3D", "Cerita3DWide"):  # its own end card scene
         scenes[-1]["end"] = t - GAP + 0.3
         scenes.append({"id": "akhir", "start": t - GAP + 0.3, "end": total})
     else:

@@ -1,0 +1,148 @@
+{
+  "id": "motor-4tak",
+  "judul": "",
+  "seri": "CARA KERJA · MESIN 4 TAK",
+  "suara": "Charon",
+  "sumber": [
+    {
+      "nama": "CNN Indonesia: sistem kerja sepeda motor 4 tak",
+      "url": "https://www.cnnindonesia.com/otomotif/20240724202757-600-1125269/apa-itu-sistem-kerja-sepeda-motor-4-tak"
+    },
+    {
+      "nama": "detikOto: cara kerja mesin 4 tak",
+      "url": "https://oto.detik.com/tips-and-tricks-motor/d-7723586/mengetahui-cara-kerja-mesin-4-tak-dan-sejumlah-keunggulannya"
+    },
+    {
+      "nama": "Auto2000: cara kerja mesin 4 tak",
+      "url": "https://auto2000.co.id/berita-dan-tips/cara-kerja-mesin-4-tak"
+    }
+  ],
+  "kalimat": [
+    {
+      "teks": "Kalo kamu ledakin bensin di dalam tabung, kamu udah punya mesin.",
+      "gerak": "usaha",
+      "fokus": "umum",
+      "langkah": -1,
+      "label": [
+        "silinder",
+        "busi"
+      ]
+    },
+    {
+      "teks": "Tapi ledakannya cuma dorong piston turun sekali, terus diam.",
+      "gerak": "judul",
+      "fokus": "umum",
+      "langkah": -1,
+      "label": [
+        "piston"
+      ]
+    },
+    {
+      "teks": "Jadi kamu sambung pistonnya ke poros engkol pakai setang, biar dorongannya jadi putaran.",
+      "gerak": "putar",
+      "fokus": "bawah",
+      "langkah": -1,
+      "muncul": [
+        "stang",
+        "engkol"
+      ],
+      "label": [
+        "stang",
+        "engkol"
+      ]
+    },
+    {
+      "teks": "Tapi biar bisa meledak lagi, tabungnya harus diisi bensin baru.",
+      "gerak": "judul",
+      "fokus": "umum",
+      "langkah": -1
+    },
+    {
+      "teks": "Jadi kamu pasang katup masuk. Piston turun, campuran udara dan bensin keisap masuk.",
+      "gerak": "hisap",
+      "fokus": "atas",
+      "langkah": 0,
+      "muncul": [
+        "katupmasuk"
+      ],
+      "label": [
+        "katupmasuk",
+        "campuran"
+      ]
+    },
+    {
+      "teks": "Tapi kalo langsung dibakar, ledakannya kurang kuat.",
+      "gerak": "judul",
+      "fokus": "atas",
+      "langkah": 0
+    },
+    {
+      "teks": "Jadi katupnya ditutup, piston naik, campurannya dipadatkan dulu.",
+      "gerak": "kompresi",
+      "fokus": "umum",
+      "langkah": 1,
+      "label": [
+        "piston"
+      ]
+    },
+    {
+      "teks": "Pas lagi padat-padatnya, busi memercikkan api. Dorongannya jauh lebih kuat!",
+      "gerak": "usaha",
+      "fokus": "atas",
+      "langkah": 2,
+      "label": [
+        "busi"
+      ]
+    },
+    {
+      "teks": "Tapi sisa pembakarannya masih ketinggalan di dalam.",
+      "gerak": "judul",
+      "fokus": "atas",
+      "langkah": 2
+    },
+    {
+      "teks": "Jadi kamu tambah katup buang. Piston naik, gas sisanya didorong keluar ke knalpot.",
+      "gerak": "buang",
+      "fokus": "atas",
+      "langkah": 3,
+      "muncul": [
+        "katupbuang"
+      ],
+      "label": [
+        "katupbuang",
+        "knalpot"
+      ]
+    },
+    {
+      "teks": "Hisap, kompresi, usaha, buang. Empat langkah, dua putaran poros engkol.",
+      "gerak": "putar",
+      "fokus": "umum",
+      "langkah": 3,
+      "label": [
+        "engkol"
+      ]
+    },
+    {
+      "teks": "Tinggal sambung poros engkolnya pakai rantai ke roda.",
+      "gerak": "putar",
+      "fokus": "bawah",
+      "langkah": -1,
+      "label": [
+        "gir"
+      ]
+    },
+    {
+      "teks": "Selamat, kamu udah bikin mesin motor empat tak!",
+      "gerak": "cepat",
+      "fokus": "umum",
+      "langkah": -1
+    },
+    {
+      "teks": "Habis ini, mau kita bongkar apa?",
+      "gerak": "putar",
+      "fokus": "umum",
+      "langkah": -1
+    }
+  ],
+  "gaya_suara": "Kreator edukasi TikTok yang santai dan asik, bahasa Indonesia gaul ala Jakarta (kalo, udah, nggak), tempo cepat dan bersemangat seperti ngobrol sama teman, penekanan pada kata Tapi dan Jadi"
+}

@@ -5,6 +5,8 @@ import { GlitchReel } from "./GlitchReel";
 import { PhotoReel, photoReelSchema, type PhotoReelProps } from "./PhotoReel";
 import { reelSchema, type ReelProps } from "./schema";
 import { AnimalTest } from "./Animals3D";
+import { Mesin3D, mesin3DSchema } from "./Mesin3D";
+import { DemoReel, demoReelSchema, demoTotal } from "./DemoReel";
 import { Cerita3D, cerita3DSchema, ChannelBanner, ChannelBannerMix, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 
@@ -108,6 +110,48 @@ export const RemotionRoot: React.FC = () => {
         scenes: [{ id: "tebak", start: 0, end: 5 }, { id: "hewan", start: 5, end: 8, hewan: "penguin" }, { id: "akhir", start: 8, end: 10 }],
         ending: { big: "Who should we meet next?", pill: "See you next time! 👋", sub: "Subscribe for more fun facts ⭐" },
       }}
+    />
+    <Composition
+      id="Cerita3DWide"
+      component={Cerita3D}
+      durationInFrames={300}
+      fps={30}
+      width={1920}
+      height={1080}
+      schema={cerita3DSchema}
+      calculateMetadata={ceritaMetadata}
+      defaultProps={{
+        audio: null, total: 10, title: "Guess the Animal!", series: "Guess the Animal",
+        lines: [{ scene: "tebak", who: "glitchy", text: "What's in the box?", start: 1, end: 3 }],
+        scenes: [{ id: "tebak", start: 0, end: 5 }, { id: "hewan", start: 5, end: 8, hewan: "penguin" }, { id: "akhir", start: 8, end: 10 }],
+        ending: { big: "Who should we meet next?", pill: "See you next time! 👋", sub: "Subscribe for more fun facts ⭐" },
+      }}
+    />
+    <Composition
+      id="Mesin3D"
+      component={Mesin3D}
+      durationInFrames={300}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={mesin3DSchema}
+      calculateMetadata={({ props }) => ({ durationInFrames: Math.max(30, Math.ceil(props.total * 30)) })}
+      defaultProps={{
+        audio: null, total: 12, title: "KENAPA MOTOR BISA JALAN?", series: "CARA KERJA", words: [],
+        beats: [{ start: 0, end: 3, kind: "putar", focus: "umum", labels: ["piston", "silinder"] }, { start: 3, end: 4, kind: "judul", focus: "atas", labels: [] },
+          { start: 4, end: 8, kind: "hisap", focus: "atas", labels: ["katupmasuk", "campuran"] }, { start: 8, end: 12, kind: "kompresi", focus: "umum", labels: [] }],
+      }}
+    />
+    <Composition
+      id="DemoReel"
+      component={DemoReel}
+      durationInFrames={300}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={demoReelSchema}
+      calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(demoTotal(props.shots, props.outroDur) * 30) })}
+      defaultProps={{ music: null, shots: [], outro: { big: "GlitchPlay HQ", pill: "Komen AI", sub: "" } }}
     />
     <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />

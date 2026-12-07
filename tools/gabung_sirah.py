@@ -6,6 +6,9 @@ the season has an approved source:
   1. manifest "sumber" (episodes whose files were saved separately, e.g. Eps 1–3 in the sirah-sumber-s1 release);
   2. a re-render in data/sirah/ulang-*.json (light-only versions under the rule of 1 Des 2026), newest file first;
   3. the episode's own day file data/sirah/<date>.json.
+Each episode is cut so the film flows as one story (user, 7 Des 2026: the first compilation kept every episode's
+"Ini kisah Nabi… episode N", "Di episode sebelumnya…" and "Subscribe Glitchplay…" lines): Whisper finds those spoken
+lines and only the story in between is kept (episode 1 keeps its opening hook as the film's opening).
 Each vertical Short is placed in the middle of a 1920x1080 frame over a blurred, darkened copy of itself, loudness
 is evened out, and the parts are joined. The chapter list (YouTube "bab", one per episode) is written to the
 manifest together with the video URL, so the Editor YouTube can check and schedule it in Postdun.
@@ -71,16 +74,73 @@ def sources(man):
     return src, waiting
 
 
-def segment(url, out, tmp):
+_WHISPER = None
+
+
+def words_of(video, tmp):
+    """Word timings of the narration (faster-whisper on the Mac/runner, no TTS quota)."""
+    global _WHISPER
+    import wave
+    import numpy as np
+    from faster_whisper import WhisperModel
+    wav = tmp / "w.wav"
+    run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(video), "-ac", "1", "-ar", "16000", str(wav)])
+    w = wave.open(str(wav))
+    audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    w.close()
+    if _WHISPER is None:
+        _WHISPER = WhisperModel("small", compute_type="int8")
+    segs, _ = _WHISPER.transcribe(audio, language="id", word_timestamps=True)
+    return [(x.word.strip(), x.start, x.end) for sg in segs for x in (sg.words or [])]
+
+
+def story_span(video, ep, tmp):
+    """(start, end) of the part worth keeping: after the "episode N" / "di episode sebelumnya" intro, before the
+    "subscribe" outro (and the logo card after it)."""
+    total = duration(video)
+    try:
+        ws = words_of(video, tmp)
+    except Exception as e:  # never block the compilation: fall back to the whole episode
+        print(f"[gabung] Eps {ep}: transkrip gagal ({e}), episode utuh", file=sys.stderr)
+        return 0.0, total
+    norm = [re.sub(r"[^a-z]", "", w.lower()) for w, _, _ in ws]
+    start = 0.0
+    if ep > 1:
+        for i, (w, a, b) in enumerate(ws):
+            if a > min(40.0, total * 0.4):
+                break
+            if norm[i] in ("episode", "sebelumnya", "sebelumnyya"):
+                j = i  # the cut goes after the end of that sentence
+                while j < len(ws) - 1 and not re.search(r"[.!?]$", ws[j][0]):
+                    j += 1
+                start = ws[j][2] + 0.12
+    end = (ws[-1][2] + 0.4) if ws else total
+    for i, (w, a, b) in enumerate(ws):
+        if a > total * 0.5 and re.match(r"(subscri|subskri|langgan)", norm[i]):
+            k = i
+            while k > 0 and norm[k - 1] in ("jangan", "lupa", "yuk", "ayo", "dan"):
+                k -= 1
+            end = ws[k][1] - 0.15
+            break
+    if end - start < total * 0.4:  # something went wrong: keep the episode whole
+        return 0.0, total
+    return max(0.0, start), min(total, end)
+
+
+def segment(url, out, tmp, ep=1):
     raw = tmp / (out.stem + "-src.mp4")
     req = urllib.request.Request(url, headers={"User-Agent": "glitchplay-gabung"})
     with urllib.request.urlopen(req, timeout=300) as r, open(raw, "wb") as f:
         shutil.copyfileobj(r, f)
+    a, b = story_span(raw, ep, tmp)
+    d = b - a
+    print(f"[gabung] Eps {ep}: dipakai {a:.1f}s–{b:.1f}s dari {duration(raw):.1f}s")
+    fade = f"fade=t=in:st=0:d=0.25,fade=t=out:st={d - 0.35:.2f}:d=0.35"
     # vertical Short in the middle, a blurred darker copy of the same frame behind it; even loudness for one long watch
-    run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(raw), "-filter_complex",
+    run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{a:.2f}", "-to", f"{b:.2f}", "-i", str(raw), "-filter_complex",
          "[0:v]split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=28:4,"
-         "eq=brightness=-0.18:saturation=0.85[bg];[b]scale=-2:1080[fg];[bg][fg]overlay=(W-w)/2:0,fps=30,format=yuv420p[v];"
-         "[0:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[au]",
+         f"eq=brightness=-0.18:saturation=0.85[bg];[b]scale=-2:1080[fg];[bg][fg]overlay=(W-w)/2:0,fps=30,{fade},format=yuv420p[v];"
+         f"[0:a]afade=t=in:st=0:d=0.15,afade=t=out:st={d - 0.35:.2f}:d=0.35,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[au]",
          "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", "3M",
          "-bufsize", "6M", "-g", "60", "-c:a", "aac", "-b:a", "160k", "-ac", "2", str(out)])
     raw.unlink(missing_ok=True)
@@ -111,7 +171,7 @@ def main():
         for ep in range(first, last + 1):
             seg = tmp / f"eps{ep:02d}.mp4"
             print(f"[gabung] Eps {ep}: {src[ep]}")
-            segment(src[ep], seg, tmp)
+            segment(src[ep], seg, tmp, ep)
             judul = titles[ep - 1] if ep - 1 < len(titles) else f"Episode {ep}"
             bab.append({"t": stamp(t), "episode": ep, "judul": judul})
             t += duration(seg)

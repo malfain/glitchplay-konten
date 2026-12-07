@@ -326,14 +326,14 @@ const Cut: React.FC<{ id: string; t: number }> = ({ id, t }) => (
 );
 
 // ---------------------------------------------------------------- 2D layers
-const Caption: React.FC<{ line?: Cerita3DProps["lines"][number]; t: number }> = ({ line, t }) => {
+const Caption: React.FC<{ line?: Cerita3DProps["lines"][number]; t: number; wide?: boolean }> = ({ line, t, wide }) => {
   if (!line) return null;
   const w = WHO[line.who] || WHO.narrator;
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, bottom: 170, display: "flex", justifyContent: "center", opacity: interpolate(t - line.start, [0, 0.15], [0, 1], clamp) }}>
+    <div style={{ position: "absolute", left: wide ? 260 : 60, right: wide ? 260 : 60, bottom: wide ? 50 : 170, display: "flex", justifyContent: "center", opacity: interpolate(t - line.start, [0, 0.15], [0, 1], clamp) }}>
       <div style={{ background: "rgba(255,255,255,.95)", border: `5px solid ${INK}`, borderRadius: 34, padding: "18px 30px", fontFamily: FREDOKA, color: INK, textAlign: "center", boxShadow: `0 8px 0 ${INK}` }}>
-        {w.name ? <div style={{ fontWeight: 700, fontSize: 38, color: w.color, marginBottom: 4 }}>{w.name}</div> : null}
-        <div style={{ fontWeight: 500, fontSize: 50, lineHeight: 1.18 }}>{line.text}</div>
+        {w.name ? <div style={{ fontWeight: 700, fontSize: wide ? 30 : 38, color: w.color, marginBottom: 4 }}>{w.name}</div> : null}
+        <div style={{ fontWeight: 500, fontSize: wide ? 40 : 50, lineHeight: 1.18 }}>{line.text}</div>
       </div>
     </div>
   );
@@ -341,7 +341,8 @@ const Caption: React.FC<{ line?: Cerita3DProps["lines"][number]; t: number }> = 
 
 export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title, series, ending }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
+  const wide = width > height; // Cerita3DWide: 16:9 long episodes for TV / YouTube Kids
   const t = frame / fps;
   const sc = scenes.find((s) => t >= s.start && t < s.end) || scenes[scenes.length - 1];
   const lt = t - sc.start;
@@ -359,7 +360,7 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
     <AbsoluteFill style={{ background: end ? "radial-gradient(circle at 50% 40%, #ffd23f 0%, #ff9f43 70%)" : bg }}>
       {!end ? (
         <AbsoluteFill style={{ opacity: fade }}>
-          <ThreeCanvas width={W} height={H} camera={{ fov: 48 }} gl={{ alpha: true, antialias: true }}>
+          <ThreeCanvas width={wide ? width : W} height={wide ? height : H} camera={{ fov: wide ? 40 : 48 }} gl={{ alpha: true, antialias: true }}>
             {sc.id === "pantai" && <Pantai {...a} />}
             {sc.id === "dekat" && <Dekat {...a} />}
             {sc.id === "bawahlaut" && <BawahLaut {...a} />}
@@ -379,15 +380,15 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
         </AbsoluteFill>
       ) : null}
       {sc === scenes[0] && lt < 3.2 ? (
-        <div style={{ position: "absolute", left: 60, right: 60, top: 170, textAlign: "center", fontFamily: FREDOKA, fontWeight: 700, color: "#fff",
+        <div style={{ position: "absolute", left: 60, right: 60, top: wide ? 90 : 170, textAlign: "center", fontFamily: FREDOKA, fontWeight: 700, color: "#fff",
           scale: String(interpolate(lt, [0, 0.5], [0.5, 1], { ...clamp, easing: Easing.out(Easing.back(2)) })), opacity: interpolate(lt, [2.7, 3.2], [1, 0], clamp) }}>
           <div style={{ display: "inline-block", fontSize: 40, background: PINK, padding: "8px 26px", borderRadius: 999, border: `5px solid ${INK}`, marginBottom: 18 }}>{series}</div>
           <div style={{ fontSize: 90, lineHeight: 1.03, WebkitTextStroke: `12px ${INK}`, paintOrder: "stroke", textShadow: `0 8px 0 ${INK}` }}>{title}</div>
         </div>
       ) : null}
       {cardLine?.card && !end ? (
-        <Card lt={t - cardLine.start} top={sc === scenes[0] && lt < 3.2 ? 560 : 300}>
-          <Big c={CYAN} size={cardLine.card.big.length > 12 ? 96 : 140}>{cardLine.card.big}</Big>
+        <Card lt={t - cardLine.start} top={wide ? 110 : sc === scenes[0] && lt < 3.2 ? 560 : 300}>
+          <Big c={CYAN} size={(cardLine.card.big.length > 12 ? 96 : 140) * (wide ? 0.75 : 1)}>{cardLine.card.big}</Big>
           {cardLine.card.small ? <Small>{cardLine.card.small}</Small> : null}
         </Card>
       ) : null}
@@ -398,7 +399,7 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
           <div style={{ marginTop: 40, fontSize: 44, color: INK }}>{ending.sub}</div>
         </AbsoluteFill>
       ) : (
-        <Caption line={line} t={t} />
+        <Caption line={line} t={t} wide={wide} />
       )}
       <div style={{ position: "absolute", top: 60, left: 60, fontFamily: FREDOKA, fontWeight: 700, fontSize: 34, color: "#fff", background: "rgba(29,43,83,.55)", padding: "8px 22px", borderRadius: 999 }}>Glitchplay Kids</div>
       {scenes.map((s, i) => (i ? (

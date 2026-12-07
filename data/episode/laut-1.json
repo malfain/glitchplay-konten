@@ -1,0 +1,415 @@
+{
+  "id": "episode-laut-1",
+  "komposisi": "Cerita3DWide",
+  "judul": "Big Ocean Adventure",
+  "seri": "Glitchy's Adventures · Episode 1",
+  "penutup": {
+    "besar": "A new adventure is coming soon!",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more adventures ⭐"
+  },
+  "youtube": {
+    "judul": "Big Ocean Adventure 🌊🐙🐋 | Glitchy's Adventures Episode 1 | Learning Cartoon for Kids",
+    "made_for_kids": true
+  },
+  "sumber": [
+    {
+      "nama": "NOAA Fisheries: Blue whale",
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "nama": "WWF: biggest animal that has ever lived",
+      "url": "https://www.worldwildlife.org/resources/facts/whats-the-biggest-animal-that-has-ever-lived-and-other-blue-whale-facts/"
+    },
+    {
+      "nama": "NOAA JetStream: layers of the ocean",
+      "url": "https://noaa.gov/jetstream/ocean/layers-of-ocean"
+    },
+    {
+      "nama": "WHOI: midnight zone",
+      "url": "https://whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/midnight-zone"
+    },
+    {
+      "nama": "National Geographic Education: octopuses",
+      "url": "https://education.nationalgeographic.org/resource/animals-101-octopuses/"
+    },
+    {
+      "nama": "Smithsonian: octopuses have three hearts and blue blood",
+      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+    },
+    {
+      "nama": "NOAA Fisheries: sea turtle facts",
+      "url": "https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-terrific-sea-turtles"
+    },
+    {
+      "nama": "SWOT: how long can sea turtles hold their breath",
+      "url": "https://seaturtlestatus.org/articles/2024/2/14/faq-how-long-can-sea-turtles-hold-their-breath"
+    }
+  ],
+  "baris": [
+    {
+      "adegan": "pantai",
+      "siapa": "narrator",
+      "teks": "It's a sunny morning, and Glitchy and Bubbles are at the beach."
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "Bubbles, look how big the ocean is! Where does it end?"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "Far, far away! The ocean covers about seventy-one percent of our planet.",
+      "kartu": {
+        "besar": "71%",
+        "kecil": "of Earth is covered by ocean"
+      }
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "Whoa! That's most of the whole world!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "And a lot of the deep ocean has never been explored."
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "Then let's explore it! Today we're going on a Big Ocean Adventure!"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "Put on your diving mask. Here we go!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Deep breath... three, two, one... splash!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "narrator",
+      "teks": "Under the waves, the water is bright and blue, and fish swim everywhere."
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "glitchy",
+      "teks": "Hi, fish! How do you breathe underwater?"
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "bubbles",
+      "teks": "Fish have gills. Gills take oxygen right out of the water.",
+      "kartu": {
+        "besar": "Gills",
+        "kecil": "help fish breathe underwater"
+      }
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "glitchy",
+      "teks": "So cool! I need my mask, but fish don't need anything!"
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "bubbles",
+      "teks": "Look, Glitchy! A sea turtle is gliding by."
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "narrator",
+      "teks": "Sea turtles breathe air, just like us.",
+      "hewan": "penyu"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "Then why isn't it swimming up to breathe?",
+      "hewan": "penyu"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "A resting sea turtle can stay underwater for hours!",
+      "hewan": "penyu",
+      "kartu": {
+        "besar": "Hours!",
+        "kecil": "a resting sea turtle can stay underwater"
+      }
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "Hours? I can only hold my breath for a few seconds!",
+      "hewan": "penyu",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "bubbles",
+      "teks": "Come on, let's swim deeper. Something is hiding in the rocks."
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "glitchy",
+      "teks": "A mystery! Bubbles, give me a clue!"
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "bubbles",
+      "teks": "Clue one. It has eight arms.",
+      "kartu": {
+        "besar": "Clue 1",
+        "kecil": "8 arms"
+      }
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "glitchy",
+      "teks": "Eight arms? That's a lot of hugs!"
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "bubbles",
+      "teks": "Clue two. It can change color in the blink of an eye.",
+      "kartu": {
+        "besar": "Clue 2",
+        "kecil": "changes color"
+      }
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "bubbles",
+      "teks": "Clue three. It has three hearts!",
+      "kartu": {
+        "besar": "Clue 3",
+        "kecil": "3 hearts"
+      }
+    },
+    {
+      "adegan": "tebak",
+      "siapa": "glitchy",
+      "teks": "I know! I know! It's an octopus!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "narrator",
+      "teks": "It's an octopus!",
+      "hewan": "gurita"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "Correct! An octopus has three hearts and blue blood.",
+      "hewan": "gurita",
+      "kartu": {
+        "besar": "3 hearts",
+        "kecil": "and blue blood!"
+      }
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "Blue blood? That's amazing!",
+      "hewan": "gurita",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "It can also change color to hide from danger.",
+      "hewan": "gurita"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "Like a superhero with an invisibility suit!",
+      "hewan": "gurita"
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "narrator",
+      "teks": "Suddenly, a giant shadow moves across the water."
+    },
+    {
+      "adegan": "bawahlaut",
+      "siapa": "glitchy",
+      "teks": "Uh oh... Bubbles, what is that?",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "Don't worry! It's a blue whale, and it's very gentle.",
+      "hewan": "paus"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "Blue whales are the largest animals that have ever lived!",
+      "hewan": "paus",
+      "kartu": {
+        "besar": "Biggest ever!",
+        "kecil": "the largest animal on Earth"
+      }
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "The largest ever? Wow!",
+      "hewan": "paus",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "It can grow to about one hundred feet long. That's about three school buses in a row!",
+      "hewan": "paus",
+      "kartu": {
+        "besar": "100 feet",
+        "kecil": "about 3 school buses long"
+      }
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "And what does it eat? Not me, I hope!",
+      "hewan": "paus",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "bubbles",
+      "teks": "Not you! Blue whales eat tiny animals called krill.",
+      "hewan": "paus"
+    },
+    {
+      "adegan": "hewan",
+      "siapa": "glitchy",
+      "teks": "Phew! Goodbye, gentle giant!",
+      "hewan": "paus"
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "narrator",
+      "teks": "Glitchy and Bubbles swim down, down, down."
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "glitchy",
+      "teks": "Bubbles, it's getting darker and darker!"
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "bubbles",
+      "teks": "Sunlight can't reach very deep. Below about three thousand feet, it's always dark.",
+      "kartu": {
+        "besar": "Midnight Zone",
+        "kecil": "always dark below about 3,300 feet"
+      }
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "glitchy",
+      "teks": "It's so dark! I can't see anything..."
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "narrator",
+      "teks": "Then, tiny lights begin to twinkle all around them."
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "glitchy",
+      "teks": "Look! The fish are glowing!"
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "bubbles",
+      "teks": "Many deep-sea animals make their own light. It's called bioluminescence.",
+      "kartu": {
+        "besar": "Glow!",
+        "kecil": "deep-sea animals make their own light"
+      }
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "glitchy",
+      "teks": "Bio-lu-mi-nes-cence! That's a big word for a beautiful light."
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "bubbles",
+      "teks": "They use their light to find food and to find friends."
+    },
+    {
+      "adegan": "lautdalam",
+      "siapa": "glitchy",
+      "teks": "It's like a party in the dark!"
+    },
+    {
+      "adegan": "permukaan",
+      "siapa": "narrator",
+      "teks": "But Glitchy's air is getting low. It's time to go home."
+    },
+    {
+      "adegan": "permukaan",
+      "siapa": "bubbles",
+      "teks": "Follow the bubbles up, Glitchy! Swim slowly toward the light."
+    },
+    {
+      "adegan": "permukaan",
+      "siapa": "glitchy",
+      "teks": "Up, up, up... I can see the sunshine!"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "narrator",
+      "teks": "Back on the beach, the two friends rest in the warm sun."
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "That was the best adventure ever!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "Let's count what we learned today."
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "Fish breathe with gills, and sea turtles can stay underwater for hours."
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "An octopus has three hearts, and the blue whale is the biggest animal ever!"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "glitchy",
+      "teks": "And deep down in the dark, animals make their own light!"
+    },
+    {
+      "adegan": "pantai",
+      "siapa": "bubbles",
+      "teks": "The ocean is full of surprises."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Where should we go on our next adventure? See you next time, explorers!"
+    }
+  ]
+}
