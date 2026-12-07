@@ -61,9 +61,9 @@
       "t": "2026-12-08T06:05:51+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten diberi produk",
+      "t": "2026-12-08T06:15:10+07:00"
     },
     "editor": {
       "status": "idle",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:15:10+07:00",
+      "agen": "affiliate",
+      "pesan": "10 konten diberi produk"
+    },
+    {
+      "t": "2026-12-08T06:15:10+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog"
+    },
     {
       "t": "2026-12-08T06:15:08+07:00",
       "agen": "copywriter",
@@ -426,18 +436,8 @@
       "t": "2026-12-07T06:23:43+07:00",
       "agen": "studio",
       "pesan": "Render video 10/10: Primmie masuk Paper Rex, PatMen ke"
-    },
-    {
-      "t": "2026-12-07T06:23:34+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Belasan game konsol Sony dihapus d"
-    },
-    {
-      "t": "2026-12-07T06:23:25+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Spyro: A Realm Beyond dikabarkan b"
     }
   ],
-  "updated_at": "2026-12-08T06:15:08+07:00",
+  "updated_at": "2026-12-08T06:15:10+07:00",
   "kesimpulan_t": "2026-12-08T05:09:49+07:00"
 }
