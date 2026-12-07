@@ -254,9 +254,11 @@
         "Dan ingat, ada planet dengan angin lebih kencang dari pesawat jet!"
       ],
       "postdun": {
-        "status": "render ulang",
-        "ulang": 2,
-        "alasan": "gambar masih Bumi, bukan Neptunus; prompt ditulis ulang"
+        "post": "e501bae6-728a-474b-8b1a-42a367b96d30",
+        "t": "2026-12-07T18:38:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T20:00:00+07:00",
+        "ulang": 2
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
       "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",

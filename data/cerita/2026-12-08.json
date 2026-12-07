@@ -132,9 +132,11 @@
         "Glitchy: Earth is our home. Let's take good care of it!"
       ],
       "postdun": {
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "adegan planet bercincin mirip Saturnus, tidak cocok topik Mars"
+        "post": "4890ca50-ec0c-435b-a05d-8d8ed7e0d9e3",
+        "t": "2026-12-07T18:38:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T06:00:00+07:00",
+        "ulang": 1
       },
       "poster": "video/cerita/2026-12-08/01-live-on-mars.jpg",
       "video_durasi": 68.99,
