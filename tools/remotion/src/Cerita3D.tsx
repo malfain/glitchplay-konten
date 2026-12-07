@@ -54,7 +54,7 @@ const HABITAT: Record<string, string> = {
   penguin: BG.kutub, rubahArktik: BG.kutub, narwhal: "linear-gradient(180deg, #9fd4ff 0%, #2f6fb0 60%, #0d2f57 100%)", axolotl: "linear-gradient(180deg, #a8e6cf 0%, #4db6ac 60%, #00695c 100%)",
 };
 
-type A = { t: number; lt: number; d: number; talk: (who: string) => boolean; face: (who: string) => "happy" | "pucker" | "wow"; withBubbles: boolean; hewan?: string; benda?: string };
+type A = { t: number; lt: number; d: number; talk: (who: string) => boolean; face: (who: string) => "happy" | "pucker" | "wow"; withBubbles: boolean; hewan?: string; benda?: string; wide?: boolean };
 
 // ---------------------------------------------------------------- small set pieces
 const Tree: React.FC<{ x: number; z: number; s: number; t: number; i: number }> = ({ x, z, s, t, i }) => (
@@ -162,25 +162,36 @@ const BawahLaut: React.FC<A> = ({ t, talk, face, withBubbles }) => (
   </>
 );
 
-const LautDalam: React.FC<A> = ({ t, lt, d }) => {
+const LautDalam: React.FC<A> = ({ t, lt, d, talk, face, withBubbles }) => {
   const k = interpolate(lt, [0, d], [0, 1], ease);
   const camY = -k * 18;
   return (
     <>
       <Cam pos={[0, camY + 1, 14]} look={[0, camY - 1, 0]} />
-      <ambientLight intensity={interpolate(k, [0, 1], [0.9, 0.15])} color="#9fd8ff" />
+      <ambientLight intensity={interpolate(k, [0, 1], [0.9, 0.32])} color="#9fd8ff" />
+      {/* Glitchy and Bubbles dive along, lit by Glitchy's headlamp (user, 7 Des 2026: they vanished in this scene) */}
+      <pointLight position={[0, camY + 1.5, 9]} color="#e8f7ff" intensity={30} distance={9} />
+      <group position={[-1.7, camY - 1.6 + Math.sin(t * 1.5) * 0.12, 6]} rotation={[0.25, 0.35, Math.sin(t) * 0.08]} scale={0.8}>
+        <Glitchy t={t} talk={talk("glitchy")} face={face("glitchy")} />
+      </group>
+      {withBubbles ? <group position={[1.8, camY - 1.1 + Math.sin(t * 1.7 + 1) * 0.12, 6.5]} rotation={[0.3, -0.5, 0]} scale={1.05}><Crab t={t} talk={talk("bubbles")} /></group> : null}
       {[-1, 1].map((s) => <mesh key={s} position={[s * 7.5, -12, -4]} rotation={[0, 0, s * 0.12]}><boxGeometry args={[6, 30, 6]} /><Mat c="#16324f" r={1} /></mesh>)}
-      {Array.from({ length: 16 }).map((_, i) => <GlowFish key={i} i={i} t={t} depth={camY + 4} />)}
+      {Array.from({ length: 24 }).map((_, i) => <GlowFish key={i} i={i} t={t} depth={camY + 4} />)}
       <Bubbles3D t={t} n={20} spread={5} y0={camY - 6} seed="dp" />
     </>
   );
 };
 
-const Permukaan: React.FC<A> = ({ t }) => (
+const Permukaan: React.FC<A> = ({ t, lt, d, talk, face, withBubbles }) => (
   <>
     <Cam pos={[Math.sin(t * 0.3) * 2, 3, 12]} look={[0, 0, 0]} />
     <Light ground="#0d3d8a" i={1.2} />
     <Water t={t} y={-1} color="#1565c0" />
+    <group position={[-1.2, interpolate(lt, [0, d], [-3.2, -1.4], clamp), 3]} rotation={[0.5, 0.3, 0]} scale={0.75}>
+      <Glitchy t={t} talk={talk("glitchy")} face={face("glitchy")} />
+    </group>
+    {withBubbles ? <group position={[1.4, interpolate(lt, [0, d], [-2.4, -0.75], clamp), 3.4]} rotation={[0.4, -0.5, 0]}><Crab t={t} talk={talk("bubbles")} /></group> : null}
+    <Bubbles3D t={t} n={18} spread={4} y0={-4} seed="up" />
     {Array.from({ length: 5 }).map((_, i) => <group key={i} position={[-4 + i * 2, -0.6 + Math.sin(t * 2 + i) * 0.2, -2 - (i % 2) * 2]}><SeaFish i={i} t={0} at={[0, 0, 0]} scale={0.6} /></group>)}
   </>
 );
@@ -297,13 +308,19 @@ const Tebak: React.FC<A> = ({ t, lt, talk, face, withBubbles }) => (
   </>
 );
 
-const HewanScene: React.FC<A> = ({ t, lt, hewan }) => {
+const HewanScene: React.FC<A> = ({ t, lt, hewan, wide, talk, face, withBubbles }) => {
   const pop = interpolate(lt, [0, 0.7], [0.2, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
   return (
     <>
       <Cam pos={[0, 1.8, 6]} look={[0, 1.1, 0]} />
       <Light sky="#ffffff" ground="#b3e5fc" i={1.4} />
       <group scale={pop} rotation={[0, -0.4 + Math.sin(t * 0.6) * 0.35, 0]}><Hewan nama={hewan || "penguin"} t={t} /></group>
+      {wide ? (
+        <>
+          <group position={[-2.55, -0.2, -0.6]} rotation={[0, 0.6, 0]} scale={0.52}><Glitchy t={t} talk={talk("glitchy")} face={face("glitchy")} /></group>
+          {withBubbles ? <group position={[2.6, -0.1, -0.4]} rotation={[0, -0.65, 0]} scale={0.72}><Crab t={t} talk={talk("bubbles")} /></group> : null}
+        </>
+      ) : null}
       {Array.from({ length: 18 }).map((_, i) => {
         const a = (i / 18) * Math.PI * 2 + t * 0.4;
         const r = 2.6 + Math.sin(t * 2 + i) * 0.2;
@@ -351,7 +368,7 @@ export const Cerita3D: React.FC<Cerita3DProps> = ({ audio, lines, scenes, title,
   const talk = (who: string) => Boolean(line && line.who === who && t < line.end);
   const face = (who: string) => (line && line.who === who && (line.face === "wow" || line.face === "pucker") ? line.face : "happy") as "happy" | "pucker" | "wow";
   const withBubbles = lines.some((l) => l.who === "bubbles" && l.start >= sc.start && l.start < sc.end) || scenes.indexOf(sc) === 0 && lines.some((l) => l.who === "bubbles");
-  const a: A = { t, lt, d, talk, face, withBubbles, hewan: sc.hewan, benda: sc.benda };
+  const a: A = { t, lt, d, talk, face, withBubbles, hewan: sc.hewan, benda: sc.benda, wide };
   const fade = Math.min(interpolate(lt, [0, 0.25], [0, 1], clamp), interpolate(lt, [d - 0.2, d], [1, 0], clamp));
   const end = sc.id === "akhir";
   const bg = sc.id === "hewan" ? HABITAT[sc.hewan || ""] || BG.hewan : BG[sc.id] || BG.pantai;

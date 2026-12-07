@@ -199,10 +199,14 @@ export const GlowFish: React.FC<{ i: number; t: number; depth: number }> = ({ i,
   const y = depth - random(`gy${i}`) * 14;
   const c = ["#7cf7ff", "#c6f02c", "#ff6fb5", "#ffd23f"][i % 4];
   return (
-    <mesh position={[x, y + Math.sin(t * 2 + i) * 0.3, -3 - random(`gz${i}`) * 6]} scale={[1.6, 0.8, 0.6]}>
-      <sphereGeometry args={[0.18, 12, 10]} />
-      <meshStandardMaterial color={c} emissive={c} emissiveIntensity={2.5} />
-    </mesh>
+    <group position={[x, y + Math.sin(t * 2 + i) * 0.3, -1 - random(`gz${i}`) * 5]}>
+      <mesh scale={[1.6, 0.8, 0.6]}>
+        <sphereGeometry args={[0.3, 14, 10]} />
+        <meshStandardMaterial color={c} emissive={c} emissiveIntensity={3} />
+      </mesh>
+      {/* soft halo so the light reads on a phone screen */}
+      <mesh scale={[1.6, 1, 1]}><sphereGeometry args={[0.75, 14, 10]} /><meshBasicMaterial color={c} transparent opacity={0.16 + Math.sin(t * 3 + i) * 0.05} depthWrite={false} /></mesh>
+    </group>
   );
 };
 

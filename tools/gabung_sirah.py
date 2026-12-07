@@ -109,7 +109,10 @@ def story_span(video, ep, tmp):
         for i, (w, a, b) in enumerate(ws):
             if a > min(40.0, total * 0.4):
                 break
-            if norm[i] in ("episode", "sebelumnya", "sebelumnyya"):
+            nxt = norm[i + 1] if i + 1 < len(norm) else ""
+            # only the intro formulas: "episode <number>" and "di episode sebelumnya" (the word "sebelumnya" alone
+            # also appears inside stories, e.g. "para Nabi sebelumnya", and once cut away the Isra' part of Eps 21)
+            if norm[i] == "episode" and (nxt == "sebelumnya" or re.match(r"^(\d+|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh|sebelas|dua|tiga)", nxt)):
                 j = i  # the cut goes after the end of that sentence
                 while j < len(ws) - 1 and not re.search(r"[.!?]$", ws[j][0]):
                     j += 1
