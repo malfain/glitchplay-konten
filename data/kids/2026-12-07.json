@@ -111,11 +111,11 @@
       "adegan": [
         {
           "kalimat": 0,
-          "prompt": "A deep blue planet with swirling white clouds floating in dark space, cinematic"
+          "prompt": "The planet Neptune, a smooth deep azure-blue ice giant with faint pale cloud streaks and a dark storm spot, floating in black space, NASA Voyager 2 style"
         },
         {
           "kalimat": 4,
-          "prompt": "Fast streaks of white clouds racing across a deep blue gas planet, space photo style"
+          "prompt": "Close view of Neptune's azure atmosphere with thin bright cloud streaks racing sideways, Voyager style space photo"
         },
         {
           "kalimat": 7,
@@ -132,16 +132,16 @@
         },
         {
           "kalimat": 17,
-          "prompt": "A pale icy moon with a pinkish surface in front of a blue planet in space"
+          "prompt": "Triton, a small pale icy moon with a pinkish frosty surface, hanging in black space beside the distant azure planet Neptune"
         },
         {
           "kalimat": 20,
-          "prompt": "A small space probe with a dish antenna flying past a blue planet, realistic space illustration"
+          "prompt": "A small Voyager 2 space probe with a round dish antenna flying past the azure-blue planet Neptune in black space, realistic space illustration"
         },
         {
           "kalimat": 22,
           "3d": "tatasurya",
-          "prompt": "A glowing storm swirling on a blue planet, seen from space"
+          "prompt": "The Great Dark Spot, a dark oval storm swirling on azure-blue Neptune, seen from space"
         },
         {
           "kalimat": 25,
@@ -255,13 +255,9 @@
       ],
       "postdun": {
         "status": "render ulang",
-        "ulang": 1,
-        "alasan": "gambar 3D tidak cocok topik (Neptunus tampak seperti Saturnus)"
-      },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
-      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
-      "video_durasi": 101.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+        "ulang": 2,
+        "alasan": "gambar masih Bumi, bukan Neptunus; prompt ditulis ulang"
+      }
     },
     {
       "kategori": "Hewan Laut",
@@ -513,9 +509,10 @@
         "Dan ingat, hiu itu ikan raksasa tanpa satu pun tulang keras!"
       ],
       "postdun": {
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "gambar 3D ikan karang bukan hiu"
+        "post": "b05b3977-1394-41f9-949b-c9a2ea82477c",
+        "t": "2026-12-07T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T18:45:00+07:00"
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.mp4",
       "poster": "video/kids/2026-12-07/02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.jpg",

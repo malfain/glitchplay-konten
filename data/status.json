@@ -88,8 +88,8 @@
     },
     "yt_editor": {
       "status": "selesai",
-      "aktivitas": "07 Des: selesai",
-      "t": "2026-12-07T07:41:14+07:00"
+      "aktivitas": "1 terjadwal, 1 render ulang ke-2 (Neptunus)",
+      "t": "2026-12-07T13:38:14+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -133,11 +133,21 @@
     },
     "gk_editor": {
       "status": "selesai",
-      "aktivitas": "07 Des: selesai",
-      "t": "2026-12-07T07:41:14+07:00"
+      "aktivitas": "2 terjadwal, 1 render ulang (Mars)",
+      "t": "2026-12-07T13:38:14+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-07T13:38:14+07:00",
+      "agen": "yt_editor",
+      "pesan": "1 terjadwal, 1 render ulang ke-2 (Neptunus)"
+    },
+    {
+      "t": "2026-12-07T13:38:14+07:00",
+      "agen": "gk_editor",
+      "pesan": "2 terjadwal, 1 render ulang (Mars)"
+    },
     {
       "t": "2026-12-07T12:30:23+07:00",
       "agen": "gk_animator",
@@ -427,18 +437,8 @@
       "t": "2026-12-07T04:08:32+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 5-7"
-    },
-    {
-      "t": "2026-12-07T04:08:32+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 5-7 siap"
-    },
-    {
-      "t": "2026-12-07T04:08:32+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] 3 topik & dalil terverifikasi"
     }
   ],
-  "updated_at": "2026-12-07T12:30:23+07:00",
+  "updated_at": "2026-12-07T13:38:14+07:00",
   "kesimpulan_t": "2026-12-07T06:10:43+07:00"
 }

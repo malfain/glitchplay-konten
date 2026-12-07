@@ -19,12 +19,12 @@
           "teks": "Mars is the red planet. It is the fourth planet from the Sun."
         },
         {
-          "adegan": "luarangkasa",
+          "adegan": "tatasurya",
           "siapa": "bubbles",
           "teks": "A day on Mars is called a sol. It is a little longer than our day."
         },
         {
-          "adegan": "luarangkasa",
+          "adegan": "tatasurya",
           "siapa": "narrator",
           "teks": "A sol is about 24 hours and 40 minutes.",
           "kartu": {
@@ -53,7 +53,7 @@
           "teks": "Mars is far from the Sun, so it is very, very cold there."
         },
         {
-          "adegan": "luarangkasa",
+          "adegan": "tatasurya",
           "siapa": "narrator",
           "teks": "The air on Mars is thin, and people could not breathe it. We would need a special suit."
         },
@@ -118,8 +118,6 @@
           "American English checked; 'about' added to rounded numbers; 24 h 40 min matches card, line and description; 687 days consistent; no comment prompts"
         ]
       },
-      "poster": "video/cerita/2026-12-08/01-live-on-mars.jpg",
-      "video_durasi": 70.39,
       "naskah_vo": [
         "Glitchy: Bubbles, I packed my bags! I want to live on Mars!",
         "Narrator: Mars is the red planet. It is the fourth planet from the Sun.",
@@ -133,7 +131,11 @@
         "Narrator: But robots called rovers are exploring Mars right now. They take pictures and study the rocks.",
         "Glitchy: Earth is our home. Let's take good care of it!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-01-live-on-mars.mp4"
+      "postdun": {
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "adegan planet bercincin mirip Saturnus, tidak cocok topik Mars"
+      }
     },
     {
       "id": "guess-narwhal",
@@ -286,7 +288,13 @@
         "Narrator: Narwhals live in the Arctic, where the water is very cold. Clean seas help them stay safe.",
         "Glitchy: Let's keep the ocean clean for narwhals!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-02-guess-narwhal.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-02-guess-narwhal.mp4",
+      "postdun": {
+        "post": "662e80b9-6f15-4726-af4e-f0b525e06b64",
+        "t": "2026-12-07T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T07:00:00+07:00"
+      }
     },
     {
       "id": "penguin-warm",
@@ -418,7 +426,13 @@
         "Narrator: Penguins need ice and cold seas to live. We can help by taking care of our planet.",
         "Glitchy: I will wear my warm hat and share a big hug today!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-03-penguin-warm.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-03-penguin-warm.mp4",
+      "postdun": {
+        "post": "b92144d7-eee5-4ec4-bbd9-6f76431f3b35",
+        "t": "2026-12-07T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T08:00:00+07:00"
+      }
     }
   ]
 }
