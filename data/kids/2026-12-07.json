@@ -111,7 +111,6 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "luarangkasa",
           "prompt": "A deep blue planet with swirling white clouds floating in dark space, cinematic"
         },
         {
@@ -133,7 +132,6 @@
         },
         {
           "kalimat": 17,
-          "3d": "luarangkasa",
           "prompt": "A pale icy moon with a pinkish surface in front of a blue planet in space"
         },
         {
@@ -147,7 +145,6 @@
         },
         {
           "kalimat": 25,
-          "3d": "luarangkasa",
           "prompt": "A child looking at planets through a telescope at night with a parent, warm light"
         }
       ],
@@ -256,10 +253,11 @@
         "Subscribe GlitchPlayClips buat fakta seru lainnya!",
         "Dan ingat, ada planet dengan angin lebih kencang dari pesawat jet!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
-      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
-      "video_durasi": 107.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "gambar 3D tidak cocok topik (Neptunus tampak seperti Saturnus)"
+      }
     },
     {
       "kategori": "Hewan Laut",
@@ -376,7 +374,6 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "laut",
           "prompt": "A shark swimming in clear blue ocean water, side view, sunlight rays"
         },
         {
@@ -389,7 +386,6 @@
         },
         {
           "kalimat": 9,
-          "3d": "laut",
           "prompt": "A shark's open jaw with rows of teeth in a museum-style close-up photo"
         },
         {
@@ -398,7 +394,6 @@
         },
         {
           "kalimat": 15,
-          "3d": "laut",
           "prompt": "A huge whale shark with white spots swimming in blue ocean, wide photo"
         },
         {
@@ -407,7 +402,6 @@
         },
         {
           "kalimat": 19,
-          "3d": "laut",
           "prompt": "An ancient-looking underwater scene with sunlit blue water and sharks silhouettes"
         },
         {
@@ -514,10 +508,11 @@
         "Subscribe GlitchPlayClips buat fakta seru lainnya!",
         "Dan ingat, hiu itu ikan raksasa tanpa satu pun tulang keras!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.mp4",
-      "poster": "video/kids/2026-12-07/02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.jpg",
-      "video_durasi": 99.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "gambar 3D ikan karang bukan hiu"
+      }
     }
   ]
 }

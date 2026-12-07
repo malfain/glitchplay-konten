@@ -336,7 +336,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-01-akhirat-eps-5-pertanyaan-di-alam-kubur.mp4",
       "poster": "video/sirah/2026-12-07/01-akhirat-eps-5-pertanyaan-di-alam-kubur.jpg",
       "video_durasi": 88.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "8767b1a7-6d2b-431d-bc8a-bbe8fe7e35bc",
+        "t": "2026-12-07T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T09:00:00+07:00"
+      }
     },
     {
       "episode": 6,
@@ -664,7 +670,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-02-akhirat-eps-6-amal-yang-pahalanya-terus.mp4",
       "poster": "video/sirah/2026-12-07/02-akhirat-eps-6-amal-yang-pahalanya-terus.jpg",
       "video_durasi": 92.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "1656469c-231f-4c28-b604-e2dfebd6fca2",
+        "t": "2026-12-07T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T12:30:00+07:00"
+      }
     },
     {
       "episode": 7,
@@ -978,7 +990,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/sirah-03-akhirat-eps-7-tiupan-sangkakala.mp4",
       "poster": "video/sirah/2026-12-07/03-akhirat-eps-7-tiupan-sangkakala.jpg",
       "video_durasi": 89.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "168ba9a0-c412-42f9-a515-3af4bf676110",
+        "t": "2026-12-07T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-07T17:00:00+07:00"
+      }
     }
   ]
 }
