@@ -206,7 +206,7 @@ def main():
         return render_day(a.date, a.cek)
     story = json.loads(Path(a.story).read_text(encoding="utf-8"))
     story.setdefault("komposisi", "OceanStory")  # the first, hand-made story
-    out = Path(a.out) if a.out else ROOT / "video" / "cerita" / f"{story['id']}.mp4"
+    out = Path(a.out).resolve() if a.out else ROOT / "video" / "cerita" / f"{story['id']}.mp4"  # Remotion runs in tools/remotion
     render_story(story, out, story["id"], a.cek)
     return 0
 
