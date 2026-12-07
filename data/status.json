@@ -31,9 +31,9 @@
       "t": "2026-12-08T06:08:34+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "5 naskah reel siap",
+      "t": "2026-12-08T06:15:06+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:15:06+07:00",
+      "agen": "narator",
+      "pesan": "5 naskah reel siap"
+    },
+    {
+      "t": "2026-12-08T06:15:06+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah 5 reel"
+    },
     {
       "t": "2026-12-08T06:15:03+07:00",
       "agen": "strategist",
@@ -426,18 +436,8 @@
       "t": "2026-12-07T06:23:08+07:00",
       "agen": "studio",
       "pesan": "Render video 6/10: Dori, hero ke-134 MLBB, dikabarkan"
-    },
-    {
-      "t": "2026-12-07T06:20:54+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Tim komunitas AK Gold dari Manado "
-    },
-    {
-      "t": "2026-12-07T06:18:45+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Diablo IV bisa dimainkan gratis sa"
     }
   ],
-  "updated_at": "2026-12-08T06:15:03+07:00",
+  "updated_at": "2026-12-08T06:15:06+07:00",
   "kesimpulan_t": "2026-12-08T05:09:49+07:00"
 }
