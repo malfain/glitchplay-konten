@@ -1,947 +1,959 @@
 {
- "date": "2026-12-08",
- "items": [
-  {
-   "episode": 8,
-   "musim": 2,
-   "judul_episode": "Hari kebangkitan dari kubur",
-   "judul": "Akhirat Eps 8: Hari kebangkitan dari kubur",
-   "hook": {
-    "judul": "Siapa yang Membangkitkan Kami dari Kubur?",
-    "tiga_detik": "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
-    "layar": "MEREKA BANGKIT DENGAN TERHERAN-HERAN",
-    "visual": "Siluet bangkit dari tanah saat fajar"
-   },
-   "judul_alternatif": [
-    "Detik-Detik Manusia Bangkit dari Kubur",
-    "Seketika Mereka Bergerak dari Kubur",
-    "QS. Yasin 51-52: Hari Kebangkitan",
-    "Apa yang Mereka Ucapkan Saat Dibangkitkan?"
-   ],
-   "hook_alternatif": [
-    "Seketika itu, semua bergerak dari kubur.",
-    "Satu pertanyaan terucap saat mereka bangkit.",
-    "Tempat tidur mereka ternyata kubur.",
-    "Dari kubur yang sunyi, semua bangkit menuju Tuhannya."
-   ],
-   "hook_layar": "MEREKA BANGKIT DENGAN TERHERAN-HERAN",
-   "storyboard": [
+  "date": "2026-12-08",
+  "items": [
     {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook: bangkit dari kubur",
-     "visual": "Kubur, sangkakala",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "BANGKIT"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
+      "episode": 8,
+      "musim": 2,
+      "judul_episode": "Hari kebangkitan dari kubur",
+      "judul": "Akhirat Eps 8: Hari kebangkitan dari kubur",
+      "hook": {
+        "judul": "Siapa yang Membangkitkan Kami dari Kubur?",
+        "tiga_detik": "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
+        "layar": "MEREKA BANGKIT DENGAN TERHERAN-HERAN",
+        "visual": "Siluet bangkit dari tanah saat fajar"
+      },
+      "judul_alternatif": [
+        "Detik-Detik Manusia Bangkit dari Kubur",
+        "Seketika Mereka Bergerak dari Kubur",
+        "QS. Yasin 51-52: Hari Kebangkitan",
+        "Apa yang Mereka Ucapkan Saat Dibangkitkan?"
+      ],
+      "hook_alternatif": [
+        "Seketika itu, semua bergerak dari kubur.",
+        "Satu pertanyaan terucap saat mereka bangkit.",
+        "Tempat tidur mereka ternyata kubur.",
+        "Dari kubur yang sunyi, semua bangkit menuju Tuhannya."
+      ],
+      "hook_layar": "MEREKA BANGKIT DENGAN TERHERAN-HERAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: bangkit dari kubur",
+          "visual": "Kubur, sangkakala",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BANGKIT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 7 dan QS. Yasin: 51",
+          "visual": "Mushaf, kubur",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SEKETIKA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "QS. Yasin: 52, pertanyaan orang kafir dan tafsir Kemenag",
+          "visual": "Mushaf, makam, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KUBUR"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Janji Allah dan renungan",
+          "visual": "Cahaya, renungan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "JANJI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 9",
+          "visual": "Tasbih, mahsyar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "ISTIGHFAR"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BANGKIT",
+        "SEKETIKA",
+        "KUBUR",
+        "JANJI",
+        "ISTIGHFAR"
+      ],
+      "alasan_menarik": "Hook visual manusia bangkit dari kubur dengan pertanyaan yang menggugah; seluruh isi bersumber langsung dari ayat dan tafsir Kemenag, tanpa menentukan waktu kiamat.",
+      "catatan_verifikasi": "Dalil: QS. Yasin: 51-52 (terjemah Kemenag), dicocokkan di situs Bimas Islam Kemenag, Quran Arina, dan QuranWeb. Redaksi terjemah Kemenag berbeda antar edisi (mis. 'bergerak cepat dari kuburnya' vs 'keluar dari kuburnya'); naskah memakai versi situs Bimas Islam Kemenag, dan teks kartu ayat diambil otomatis dari database Al-Qur'an. Penjelasan tafsir mengikuti Tafsir Kemenag ringkas. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Apa satu hal yang ingin kamu perbaiki sebelum hari kebangkitan?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
+        "Di episode sebelumnya, kita belajar tentang dua tiupan sangkakala.",
+        "Kini kita sampai pada hari kebangkitan dari kubur.",
+        "Allah ta'ala berfirman dalam surah Yasin ayat lima puluh satu.",
+        "Sangkakala pun ditiup, dan seketika itu mereka bergerak cepat dari kuburnya menuju Tuhannya.",
+        "Perhatikan kata seketika, artinya tidak ada jeda dan tidak ada penundaan.",
+        "Mereka yang tadinya terbaring, kini bangkit dan bergerak.",
+        "Lalu, apa yang mereka ucapkan? Ayat berikutnya menjawabnya.",
+        "Dalam ayat lima puluh dua, mereka berkata, celakalah kami!",
+        "Siapakah yang membangkitkan kami dari tempat tidur kami?",
+        "Tempat tidur di sini maksudnya kubur, tempat mereka berbaring selama ini.",
+        "Tafsir Kemenag menjelaskan, ayat ini menggambarkan keheranan orang kafir saat dibangkitkan.",
+        "Mereka bertanya-tanya, siapa yang menghidupkan kami kembali?",
+        "Hari yang dahulu mereka ragukan, kini benar-benar terjadi.",
+        "Ayat itu pun berlanjut: inilah yang dijanjikan Allah Yang Maha Pengasih.",
+        "Kebangkitan adalah janji Allah, dan janji-Nya pasti benar.",
+        "Kita tidak menentukan kapan hari itu terjadi, karena itu ilmu milik Allah semata.",
+        "Yang bisa kita pilih hari ini adalah bagaimana kita menyiapkan diri.",
+        "Hikmahnya: dari kubur yang sunyi, semua manusia akan bangkit menuju Tuhannya.",
+        "Amalan kecil hari ini: ucapkan istighfar sepuluh kali sebelum tidur.",
+        "Lalu, bagaimana keadaan manusia saat berkumpul di Padang Mahsyar?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian."
+      ],
+      "subtitle": [
+        "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
+        "Di episode sebelumnya, kita belajar tentang dua tiupan sangkakala.",
+        "Kini kita sampai pada hari kebangkitan dari kubur.",
+        "Allah ta'ala berfirman dalam surah Yasin ayat 51.",
+        "Sangkakala pun ditiup, dan seketika itu mereka bergerak cepat dari kuburnya menuju Tuhannya.",
+        "Perhatikan kata seketika, artinya tidak ada jeda dan tidak ada penundaan.",
+        "Mereka yang tadinya terbaring, kini bangkit dan bergerak.",
+        "Lalu, apa yang mereka ucapkan? Ayat berikutnya menjawabnya.",
+        "Dalam ayat 52, mereka berkata, celakalah kami!",
+        "Siapakah yang membangkitkan kami dari tempat tidur kami?",
+        "Tempat tidur di sini maksudnya kubur, tempat mereka berbaring selama ini.",
+        "Tafsir Kemenag menjelaskan, ayat ini menggambarkan keheranan orang kafir saat dibangkitkan.",
+        "Mereka bertanya-tanya, siapa yang menghidupkan kami kembali?",
+        "Hari yang dahulu mereka ragukan, kini benar-benar terjadi.",
+        "Ayat itu pun berlanjut: inilah yang dijanjikan Allah Yang Maha Pengasih.",
+        "Kebangkitan adalah janji Allah, dan janji-Nya pasti benar.",
+        "Kita tidak menentukan kapan hari itu terjadi, karena itu ilmu milik Allah semata.",
+        "Yang bisa kita pilih hari ini adalah bagaimana kita menyiapkan diri.",
+        "Hikmahnya: dari kubur yang sunyi, semua manusia akan bangkit menuju Tuhannya.",
+        "Amalan kecil hari ini: ucapkan istighfar 10 kali sebelum tidur.",
+        "Lalu, bagaimana keadaan manusia saat berkumpul di Padang Mahsyar?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Bangkit dari kubur",
+          "visual": "kubur"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Yasin: 51",
+          "visual": "quran"
+        },
+        {
+          "t": "0:40",
+          "teks": "QS. Yasin: 52",
+          "visual": "quran"
+        },
+        {
+          "t": "1:18",
+          "teks": "Amalan kecil: istighfar",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 36,
+          "ayat": 51,
+          "rujukan": "QS. Yasin: 51"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 10,
+          "surah": 36,
+          "ayat": 52,
+          "rujukan": "QS. Yasin: 52"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 1,
+          "3d": "sangkakala",
+          "prompt": "A night sky with waves of light and rising dust"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 5,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 11,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 13,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 17,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 19,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Siapa yang Membangkitkan Kami dari Kubur? | Menuju Akhirat Eps 8 #Shorts",
+        "deskripsi": "Allah ta'ala berfirman bahwa sangkakala ditiup dan seketika itu manusia bergerak cepat dari kubur menuju Tuhannya (QS. Yasin: 51), lalu mereka bertanya, \"Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami (kubur)?\" (QS. Yasin: 52). Amalan kecil hari ini: ucapkan istighfar sebelum tidur.\n\nEpisode sebelumnya: Tiupan sangkakala. Episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian.\n\nDalil: QS. Yasin: 51-52 (terjemah dan tafsir Kemenag).\nSumber: Bimas Islam Kemenag, Quran Arina, QuranWeb.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "hari kebangkitan",
+          "yasin 51",
+          "bangkit dari kubur",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "yaumul ba'ts"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Hari kebangkitan dari kubur dalam QS. Yasin: 51-52. Menuju Akhirat episode 8.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Yasin - Al-Qur'an - Bimas Islam Kemenag",
+          "url": "https://bimasislam.kemenag.go.id/en/al-quran/yasin"
+        },
+        {
+          "nama": "Al-Quran Surat Yasin Ayat 51: Arab, Latin, Terjemah dan Tafsir - Quran Arina",
+          "url": "https://quran.arina.id/yasin/ayat-51"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir Quran surah Yasin ayat 51 - QuranWeb",
+          "url": "https://quranweb.id/36/51/"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir Quran surah Yasin ayat 52 - QuranWeb",
+          "url": "https://quranweb.id/36/52/"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-01-akhirat-eps-8-hari-kebangkitan-dari-kubu.mp4",
+      "poster": "video/sirah/2026-12-08/01-akhirat-eps-8-hari-kebangkitan-dari-kubu.jpg",
+      "video_durasi": 94.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:03-0:25",
-     "narasi": "Sambungan Eps 7 dan QS. Yasin: 51",
-     "visual": "Mushaf, kubur",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "SEKETIKA"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
+      "episode": 9,
+      "musim": 2,
+      "judul_episode": "Padang Mahsyar: tanpa alas kaki dan tanpa pakaian",
+      "judul": "Akhirat Eps 9: Padang Mahsyar: tanpa alas kaki dan tanpa pakaian",
+      "hook": {
+        "judul": "Pertanyaan Aisyah tentang Hari Mahsyar dan Jawaban Nabi ﷺ",
+        "tiga_detik": "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
+        "layar": "DIKUMPULKAN TANPA ALAS KAKI",
+        "visual": "Lautan siluet manusia di padang luas di bawah matahari merah"
+      },
+      "judul_alternatif": [
+        "Dikumpulkan Tanpa Alas Kaki di Padang Mahsyar",
+        "Aisyah Bertanya, Jawaban Nabi ﷺ Menggetarkan",
+        "HR. Bukhari 6527: Manusia Dikumpulkan",
+        "Hari Ketika Tak Ada yang Bisa Dibanggakan"
+      ],
+      "hook_alternatif": [
+        "Tak ada pangkat dan harta yang dibawa ke sana.",
+        "Satu pertanyaan Aisyah, satu jawaban yang menggetarkan.",
+        "Hari itu begitu dahsyat, sampai semua sibuk sendiri.",
+        "Semua berkumpul di tempat yang sama."
+      ],
+      "hook_layar": "DIKUMPULKAN TANPA ALAS KAKI",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: dikumpulkan tanpa alas kaki",
+          "visual": "Mahsyar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "DIKUMPULKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 8 dan hadits Aisyah",
+          "visual": "Kitab, madinah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "AISYAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Pertanyaan Aisyah dan jawaban Nabi",
+          "visual": "Manusia, madinah, jam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DAHSYAT"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Renungan: tak ada yang bisa dibanggakan",
+          "visual": "Renungan, manusia, mahsyar",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 10",
+          "visual": "Cahaya, tasbih, matahari",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "BEKAL"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "DIKUMPULKAN",
+        "AISYAH",
+        "DAHSYAT",
+        "AMAL",
+        "BEKAL"
+      ],
+      "alasan_menarik": "Hook visual dan kalimat pertama yang kuat; ada dialog nyata Aisyah dan Nabi dalam hadits shahih yang memancing renungan tanpa menakut-nakuti.",
+      "catatan_verifikasi": "Dalil: HR. Bukhari no. 6527 dan HR. Muslim no. 2859 dari Aisyah radhiyallahu 'anha, shahih muttafaq 'alaih (nomor Muslim mengikuti penomoran Muhammad Fu'ad Abdul Baqi; sebagian cetakan memberi nomor lain, mis. 5102). Dicocokkan di Rumaysho, Almanhaj, BimbinganIslam, dan Amrayn. Redaksi jawaban Nabi berbeda-beda antar terjemahan dengan makna sama; naskah memakai makna 'urusannya lebih dahsyat sehingga mereka tidak sempat memikirkan hal itu'. Bagian 'belum dikhitan' dan perbedaan pendapat soal pakaian para nabi sengaja tidak dibahas. Renungan, hikmah, dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Bekal apa yang ingin kamu perbanyak mulai hari ini?",
+      "durasi_detik": 105,
+      "naskah_vo": [
+        "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
+        "Di episode sebelumnya, kita belajar tentang bangkitnya manusia dari kubur.",
+        "Kini kita sampai di Padang Mahsyar, tempat semua manusia dikumpulkan.",
+        "Ummul Mukminin Aisyah radhiyallahu 'anha meriwayatkan sebuah hadits.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian.",
+        "Hadits ini diriwayatkan Imam Bukhari nomor enam ribu lima ratus dua puluh tujuh, dan Imam Muslim nomor dua ribu delapan ratus lima puluh sembilan.",
+        "Derajatnya shahih, karena disepakati oleh Bukhari dan Muslim.",
+        "Mendengar itu, Aisyah bertanya, apakah laki-laki dan perempuan akan saling memandang?",
+        "Rasulullah menjawab, urusan hari itu lebih dahsyat, hingga mereka tidak sempat memikirkan hal itu.",
+        "Tapi yang membuat hari itu begitu dahsyat bukan hanya keadaan mereka.",
+        "Ulama menjelaskan, kata hufah berarti tidak mengenakan sandal atau sepatu.",
+        "Bayangkan, tak seorang pun membawa harta atau jabatan yang kini dibanggakan.",
+        "Kaya dan miskin, muda dan tua, semua berkumpul di tempat yang sama.",
+        "Hari itu begitu dahsyat, hingga setiap orang sibuk dengan keadaannya sendiri.",
+        "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita.",
+        "Bahwa kita kembali kepada Allah tanpa membawa apa pun selain amal.",
+        "Karena itu, jangan terlalu sibuk menumpuk dunia dan melupakan bekal.",
+        "Hikmahnya: yang dibanggakan di dunia akan tertinggal, dan hanya amal yang menyertai.",
+        "Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat bagi orang lain.",
+        "Lalu, apa yang terjadi saat matahari didekatkan di Padang Mahsyar?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Matahari didekatkan sejauh satu mil."
+      ],
+      "subtitle": [
+        "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
+        "Di episode sebelumnya, kita belajar tentang bangkitnya manusia dari kubur.",
+        "Kini kita sampai di Padang Mahsyar, tempat semua manusia dikumpulkan.",
+        "Ummul Mukminin Aisyah radhiyallahu 'anha meriwayatkan sebuah hadits.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian.",
+        "Hadits ini diriwayatkan Imam Bukhari nomor 6527, dan Imam Muslim nomor 2859.",
+        "Derajatnya shahih, karena disepakati oleh Bukhari dan Muslim.",
+        "Mendengar itu, Aisyah bertanya, apakah laki-laki dan perempuan akan saling memandang?",
+        "Rasulullah menjawab, urusan hari itu lebih dahsyat, hingga mereka tidak sempat memikirkan hal itu.",
+        "Tapi yang membuat hari itu begitu dahsyat bukan hanya keadaan mereka.",
+        "Ulama menjelaskan, kata hufah berarti tidak mengenakan sandal atau sepatu.",
+        "Bayangkan, tak seorang pun membawa harta atau jabatan yang kini dibanggakan.",
+        "Kaya dan miskin, muda dan tua, semua berkumpul di tempat yang sama.",
+        "Hari itu begitu dahsyat, hingga setiap orang sibuk dengan keadaannya sendiri.",
+        "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita.",
+        "Bahwa kita kembali kepada Allah tanpa membawa apa pun selain amal.",
+        "Karena itu, jangan terlalu sibuk menumpuk dunia dan melupakan bekal.",
+        "Hikmahnya: yang dibanggakan di dunia akan tertinggal, dan hanya amal yang menyertai.",
+        "Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat bagi orang lain.",
+        "Lalu, apa yang terjadi saat matahari didekatkan di Padang Mahsyar?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Matahari didekatkan sejauh satu mil."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Dikumpulkan tanpa alas kaki",
+          "visual": "mahsyar"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Bukhari no. 6527",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:26",
+          "teks": "HR. Muslim no. 2859",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:25",
+          "teks": "Amalan kecil: bersedekah",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 1,
+          "3d": "kubur",
+          "prompt": "Silhouettes rising from the earth at dawn"
+        },
+        {
+          "kalimat": 2,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "madinah",
+          "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 7,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 8,
+          "3d": "madinah",
+          "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 9,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 11,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 13,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 14,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 15,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 16,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 18,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "matahari",
+          "prompt": "A huge sun very close above a crowd of silhouettes"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Pertanyaan Aisyah tentang Hari Mahsyar dan Jawaban Nabi ﷺ | Menuju Akhirat Eps 9 #Shorts",
+        "deskripsi": "Aisyah radhiyallahu 'anha meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian. Ketika Aisyah bertanya apakah mereka akan saling memandang, beliau menjawab bahwa urusan hari itu jauh lebih dahsyat. Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat.\n\nEpisode sebelumnya: Hari kebangkitan dari kubur. Episode berikutnya: Matahari didekatkan sejauh satu mil.\n\nDalil: HR. Bukhari no. 6527 dan HR. Muslim no. 2859 dari Aisyah radhiyallahu 'anha (shahih, muttafaq 'alaih).\nSumber: Rumaysho, Almanhaj, BimbinganIslam, Amrayn.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "padang mahsyar",
+          "hadits aisyah",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "bukhari 6527"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dikumpulkan tanpa alas kaki di Padang Mahsyar, hadits Aisyah (HR. Bukhari 6527 dan Muslim 2859). Menuju Akhirat episode 9.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Dahsyatnya Hari Kiamat: Manusia Dikumpulkan Tanpa Busana dan Tanpa Alas Kaki - Rumaysho",
+          "url": "https://rumaysho.com/41115-dahsyatnya-hari-kiamat-manusia-dikumpulkan-tanpa-busana-dan-tanpa-alas-kaki.html"
+        },
+        {
+          "nama": "Pemandangan Hari Kiamat (Padang Mahsyar) - Almanhaj",
+          "url": "https://almanhaj.or.id/60119-pemandangan-hari-kiamat-padang-mahsyar.html"
+        },
+        {
+          "nama": "Sahih al-Bukhari 6527 - Amrayn",
+          "url": "https://amrayn.com/bukhari:6527"
+        },
+        {
+          "nama": "Proses di Hari Kebangkitan Menurut Al-Qur'an dan Hadits - BimbinganIslam",
+          "url": "https://bimbinganislam.com/proses-di-hari-kebangkitan-menurut-al-quran-dan-hadits/"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-02-akhirat-eps-9-padang-mahsyar-tanpa-alas.mp4",
+      "poster": "video/sirah/2026-12-08/02-akhirat-eps-9-padang-mahsyar-tanpa-alas.jpg",
+      "video_durasi": 97.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:25-1:05",
-     "narasi": "QS. Yasin: 52, pertanyaan orang kafir dan tafsir Kemenag",
-     "visual": "Mushaf, makam, kitab",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "KUBUR"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:05-1:40",
-     "narasi": "Janji Allah dan renungan",
-     "visual": "Cahaya, renungan",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "JANJI"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:40-2:10",
-     "narasi": "Hikmah, amalan kecil, teaser Eps 9",
-     "visual": "Tasbih, mahsyar",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "ISTIGHFAR"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
+      "episode": 10,
+      "musim": 2,
+      "judul_episode": "Matahari didekatkan sejauh satu mil",
+      "judul": "Akhirat Eps 10: Matahari didekatkan sejauh satu mil",
+      "hook": {
+        "judul": "Matahari Didekatkan Hanya Satu Mil: Apa Maksudnya?",
+        "tiga_detik": "Matahari didekatkan hingga hanya satu mil di atas mereka.",
+        "layar": "MATAHARI SANGAT DEKAT DI ATAS KITA",
+        "visual": "Matahari sangat dekat di atas kerumunan siluet"
+      },
+      "judul_alternatif": [
+        "Hari Ketika Matahari Hanya Satu Mil di Atas Kita",
+        "HR. Muslim 2864: Matahari Didekatkan",
+        "Satu Mil, Jarak Bumi atau Alat Celak?",
+        "Hari yang Sangat Berat dan Cara Menyiapkannya"
+      ],
+      "hook_alternatif": [
+        "Perawinya sendiri tidak yakin arti kata mil.",
+        "Hari itu matahari sangat dekat di atas kepala.",
+        "Satu kata dalam hadits yang membuat perawinya ragu.",
+        "Hadits shahih tentang hari yang sangat berat."
+      ],
+      "hook_layar": "MATAHARI SANGAT DEKAT DI ATAS KITA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: matahari didekatkan",
+          "visual": "Matahari, mahsyar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "MATAHARI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 9 dan hadits Al-Miqdad",
+          "visual": "Kitab, madinah, matahari",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SATU MIL"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Makna mil menurut perawi dan Ibnu Utsaimin",
+          "visual": "Manusia, jam, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MIL"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Renungan dan naungan",
+          "visual": "Renungan, cahaya, sujud",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "BEKAL"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 11",
+          "visual": "Tasbih, keringat",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "DIAM-DIAM"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "MATAHARI",
+        "SATU MIL",
+        "MIL",
+        "BEKAL",
+        "DIAM-DIAM"
+      ],
+      "alasan_menarik": "Hook visual yang kuat dan satu misteri nyata dalam hadits (arti kata mil) yang dijawab di dalam video; seluruh isi bersumber dari hadits shahih Muslim.",
+      "catatan_verifikasi": "Dalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu, shahih. Dicocokkan di Sunnah.com, Hadits.id, Muslim.or.id, dan Almanhaj. Makna 'mil' diragukan perawi (Sulaim bin Amir); penjelasan Ibnu Utsaimin dikutip dari Muslim.or.id. Rincian keringat (mata kaki/tumit, lutut, pinggang) sengaja dibahas di Eps 11 karena terjemah antar situs sedikit berbeda. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Amal kecil apa yang ingin kamu lakukan agar siap menghadapi hari itu?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Matahari didekatkan hingga hanya satu mil di atas mereka.",
+        "Di episode sebelumnya, kita belajar tentang manusia yang dikumpulkan di Mahsyar.",
+        "Kini kita membahas satu peristiwa lain di hari yang sama.",
+        "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
+        "Matahari akan didekatkan kepada manusia, sampai jaraknya tinggal satu mil.",
+        "Hadits ini diriwayatkan Imam Muslim nomor dua ribu delapan ratus enam puluh empat.",
+        "Derajatnya shahih, karena terdapat dalam Shahih Muslim.",
+        "Perawinya, Sulaim bin Amir, mengaku tidak tahu apa yang dimaksud dengan mil itu.",
+        "Apakah jarak di bumi, atau alat kecil untuk celak mata?",
+        "Syaikh Ibnu Utsaimin menjelaskan, kedua makna itu sama-sama menunjukkan jarak yang sangat dekat.",
+        "Itu menggambarkan betapa beratnya hari itu.",
+        "Tapi tahukah kamu? Hadits yang sama menyebut keadaan manusia di bawah matahari itu.",
+        "Keadaan mereka berbeda-beda, sesuai amal masing-masing.",
+        "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita bersiap.",
+        "Bayangkan panasnya hari itu, lalu bayangkan betapa kita membutuhkan naungan.",
+        "Karena itu, perbanyaklah amal yang menjadi bekal di hari itu.",
+        "Hikmahnya: hari itu sangat berat, maka amal baik hari ini sangat berharga.",
+        "Amalan kecil hari ini: bantulah satu orang dengan diam-diam.",
+        "Lalu, seperti apa keadaan manusia yang tenggelam dalam keringat sesuai amalnya?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tenggelam dalam keringat sesuai amal."
+      ],
+      "subtitle": [
+        "Matahari didekatkan hingga hanya satu mil di atas mereka.",
+        "Di episode sebelumnya, kita belajar tentang manusia yang dikumpulkan di Mahsyar.",
+        "Kini kita membahas satu peristiwa lain di hari yang sama.",
+        "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
+        "Matahari akan didekatkan kepada manusia, sampai jaraknya tinggal satu mil.",
+        "Hadits ini diriwayatkan Imam Muslim nomor 2864.",
+        "Derajatnya shahih, karena terdapat dalam Shahih Muslim.",
+        "Perawinya, Sulaim bin Amir, mengaku tidak tahu apa yang dimaksud dengan mil itu.",
+        "Apakah jarak di bumi, atau alat kecil untuk celak mata?",
+        "Syaikh Ibnu Utsaimin menjelaskan, kedua makna itu sama-sama menunjukkan jarak yang sangat dekat.",
+        "Itu menggambarkan betapa beratnya hari itu.",
+        "Tapi tahukah kamu? Hadits yang sama menyebut keadaan manusia di bawah matahari itu.",
+        "Keadaan mereka berbeda-beda, sesuai amal masing-masing.",
+        "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita bersiap.",
+        "Bayangkan panasnya hari itu, lalu bayangkan betapa kita membutuhkan naungan.",
+        "Karena itu, perbanyaklah amal yang menjadi bekal di hari itu.",
+        "Hikmahnya: hari itu sangat berat, maka amal baik hari ini sangat berharga.",
+        "Amalan kecil hari ini: bantulah satu orang dengan diam-diam.",
+        "Lalu, seperti apa keadaan manusia yang tenggelam dalam keringat sesuai amalnya?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tenggelam dalam keringat sesuai amal."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Matahari sangat dekat",
+          "visual": "matahari"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Muslim no. 2864",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:40",
+          "teks": "Satu mil: jarak yang sangat dekat",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:25",
+          "teks": "Amalan kecil: bantu diam-diam",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "matahari",
+          "prompt": "A huge sun very close above a crowd of silhouettes"
+        },
+        {
+          "kalimat": 1,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 2,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "madinah",
+          "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 5,
+          "3d": "matahari",
+          "prompt": "A huge sun very close above a crowd of silhouettes"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 8,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 9,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 11,
+          "3d": "matahari",
+          "prompt": "A huge sun very close above a crowd of silhouettes"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 13,
+          "3d": "catatan",
+          "prompt": "A calm night scene"
+        },
+        {
+          "kalimat": 14,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 15,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 16,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer mat near a window"
+        },
+        {
+          "kalimat": 17,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 18,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "keringat",
+          "prompt": "A calm night scene"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Matahari Didekatkan Hanya Satu Mil: Apa Maksudnya? | Menuju Akhirat Eps 10 #Shorts",
+        "deskripsi": "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda matahari akan didekatkan kepada manusia pada hari kiamat sampai jaraknya tinggal satu mil. Perawi menjelaskan ia tidak yakin apakah mil itu jarak di bumi atau alat celak mata, dan ulama menjelaskan keduanya menunjukkan jarak yang sangat dekat. Amalan kecil hari ini: bantulah satu orang dengan diam-diam.\n\nEpisode sebelumnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian. Episode berikutnya: Tenggelam dalam keringat sesuai amal.\n\nDalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu (shahih).\nSumber: Sunnah.com, Hadits.id, Muslim.or.id, Almanhaj.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "padang mahsyar",
+          "matahari didekatkan",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "muslim 2864"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Matahari didekatkan sejauh satu mil, HR. Muslim 2864. Menuju Akhirat episode 10.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sahih Muslim 2864 - Sunnah.com",
+          "url": "https://sunnah.com/urn/268520"
+        },
+        {
+          "nama": "Hadits Muslim No. 2864 - Hadits.id",
+          "url": "https://www.hadits.id/hadits/muslim/2864"
+        },
+        {
+          "nama": "Padang Mahsyar: Inilah Peristiwa yang Terjadi Di Sana - Muslim.or.id",
+          "url": "https://muslim.or.id/7416-peristiwa-di-padang-mahsyar.html"
+        },
+        {
+          "nama": "Mahsyar, Sebuah Penantian yang Panjang - Almanhaj",
+          "url": "https://almanhaj.or.id/59408-mahsyar-sebuah-penantian-yang-panjang.html"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-03-akhirat-eps-10-matahari-didekatkan-sejau.mp4",
+      "poster": "video/sirah/2026-12-08/03-akhirat-eps-10-matahari-didekatkan-sejau.jpg",
+      "video_durasi": 92.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
-   ],
-   "kata_penting": [
-    "BANGKIT",
-    "SEKETIKA",
-    "KUBUR",
-    "JANJI",
-    "ISTIGHFAR"
-   ],
-   "alasan_menarik": "Hook visual manusia bangkit dari kubur dengan pertanyaan yang menggugah; seluruh isi bersumber langsung dari ayat dan tafsir Kemenag, tanpa menentukan waktu kiamat.",
-   "catatan_verifikasi": "Dalil: QS. Yasin: 51-52 (terjemah Kemenag), dicocokkan di situs Bimas Islam Kemenag, Quran Arina, dan QuranWeb. Redaksi terjemah Kemenag berbeda antar edisi (mis. 'bergerak cepat dari kuburnya' vs 'keluar dari kuburnya'); naskah memakai versi situs Bimas Islam Kemenag, dan teks kartu ayat diambil otomatis dari database Al-Qur'an. Penjelasan tafsir mengikuti Tafsir Kemenag ringkas. Hikmah dan amalan kecil adalah refleksi penulis.",
-   "skor_viral": 8,
-   "jam_posting": "04:45",
-   "komentar_pin": "Apa satu hal yang ingin kamu perbaiki sebelum hari kebangkitan?",
-   "durasi_detik": 93,
-   "naskah_vo": [
-    "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
-    "Di episode sebelumnya, kita belajar tentang dua tiupan sangkakala.",
-    "Kini kita sampai pada hari kebangkitan dari kubur.",
-    "Allah ta'ala berfirman dalam surah Yasin ayat lima puluh satu.",
-    "Sangkakala pun ditiup, dan seketika itu mereka bergerak cepat dari kuburnya menuju Tuhannya.",
-    "Perhatikan kata seketika, artinya tidak ada jeda dan tidak ada penundaan.",
-    "Mereka yang tadinya terbaring, kini bangkit dan bergerak.",
-    "Lalu, apa yang mereka ucapkan? Ayat berikutnya menjawabnya.",
-    "Dalam ayat lima puluh dua, mereka berkata, celakalah kami!",
-    "Siapakah yang membangkitkan kami dari tempat tidur kami?",
-    "Tempat tidur di sini maksudnya kubur, tempat mereka berbaring selama ini.",
-    "Tafsir Kemenag menjelaskan, ayat ini menggambarkan keheranan orang kafir saat dibangkitkan.",
-    "Mereka bertanya-tanya, siapa yang menghidupkan kami kembali?",
-    "Hari yang dahulu mereka ragukan, kini benar-benar terjadi.",
-    "Ayat itu pun berlanjut: inilah yang dijanjikan Allah Yang Maha Pengasih.",
-    "Kebangkitan adalah janji Allah, dan janji-Nya pasti benar.",
-    "Kita tidak menentukan kapan hari itu terjadi, karena itu ilmu milik Allah semata.",
-    "Yang bisa kita pilih hari ini adalah bagaimana kita menyiapkan diri.",
-    "Hikmahnya: dari kubur yang sunyi, semua manusia akan bangkit menuju Tuhannya.",
-    "Amalan kecil hari ini: ucapkan istighfar sepuluh kali sebelum tidur.",
-    "Lalu, bagaimana keadaan manusia saat berkumpul di Padang Mahsyar?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian."
-   ],
-   "subtitle": [
-    "Sangkakala ditiup, dan mereka keluar dari kubur dengan terheran-heran.",
-    "Di episode sebelumnya, kita belajar tentang dua tiupan sangkakala.",
-    "Kini kita sampai pada hari kebangkitan dari kubur.",
-    "Allah ta'ala berfirman dalam surah Yasin ayat 51.",
-    "Sangkakala pun ditiup, dan seketika itu mereka bergerak cepat dari kuburnya menuju Tuhannya.",
-    "Perhatikan kata seketika, artinya tidak ada jeda dan tidak ada penundaan.",
-    "Mereka yang tadinya terbaring, kini bangkit dan bergerak.",
-    "Lalu, apa yang mereka ucapkan? Ayat berikutnya menjawabnya.",
-    "Dalam ayat 52, mereka berkata, celakalah kami!",
-    "Siapakah yang membangkitkan kami dari tempat tidur kami?",
-    "Tempat tidur di sini maksudnya kubur, tempat mereka berbaring selama ini.",
-    "Tafsir Kemenag menjelaskan, ayat ini menggambarkan keheranan orang kafir saat dibangkitkan.",
-    "Mereka bertanya-tanya, siapa yang menghidupkan kami kembali?",
-    "Hari yang dahulu mereka ragukan, kini benar-benar terjadi.",
-    "Ayat itu pun berlanjut: inilah yang dijanjikan Allah Yang Maha Pengasih.",
-    "Kebangkitan adalah janji Allah, dan janji-Nya pasti benar.",
-    "Kita tidak menentukan kapan hari itu terjadi, karena itu ilmu milik Allah semata.",
-    "Yang bisa kita pilih hari ini adalah bagaimana kita menyiapkan diri.",
-    "Hikmahnya: dari kubur yang sunyi, semua manusia akan bangkit menuju Tuhannya.",
-    "Amalan kecil hari ini: ucapkan istighfar 10 kali sebelum tidur.",
-    "Lalu, bagaimana keadaan manusia saat berkumpul di Padang Mahsyar?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Bangkit dari kubur",
-     "visual": "kubur"
-    },
-    {
-     "t": "0:12",
-     "teks": "QS. Yasin: 51",
-     "visual": "quran"
-    },
-    {
-     "t": "0:40",
-     "teks": "QS. Yasin: 52",
-     "visual": "quran"
-    },
-    {
-     "t": "1:18",
-     "teks": "Amalan kecil: istighfar",
-     "visual": "tasbih"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 4,
-     "sampai_kalimat": 6,
-     "surah": 36,
-     "ayat": 51,
-     "rujukan": "QS. Yasin: 51"
-    },
-    {
-     "kalimat": 8,
-     "sampai_kalimat": 10,
-     "surah": 36,
-     "ayat": 52,
-     "rujukan": "QS. Yasin: 52"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "kubur",
-     "prompt": "Silhouettes rising from the earth at dawn"
-    },
-    {
-     "kalimat": 1,
-     "3d": "sangkakala",
-     "prompt": "A night sky with waves of light and rising dust"
-    },
-    {
-     "kalimat": 2,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 3,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 4,
-     "3d": "kubur",
-     "prompt": "Silhouettes rising from the earth at dawn"
-    },
-    {
-     "kalimat": 5,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 6,
-     "3d": "kubur",
-     "prompt": "Silhouettes rising from the earth at dawn"
-    },
-    {
-     "kalimat": 7,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 10,
-     "3d": "makam",
-     "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
-    },
-    {
-     "kalimat": 11,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 12,
-     "3d": "manusia",
-     "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
-    },
-    {
-     "kalimat": 13,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 15,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 16,
-     "3d": "cahaya",
-     "prompt": "Soft green beams of light above a group of silhouettes"
-    },
-    {
-     "kalimat": 17,
-     "3d": "renungan",
-     "prompt": "A single silhouette in reflection, drifting points of light"
-    },
-    {
-     "kalimat": 18,
-     "3d": "kubur",
-     "prompt": "Silhouettes rising from the earth at dawn"
-    },
-    {
-     "kalimat": 19,
-     "3d": "tasbih",
-     "prompt": "Prayer beads slowly rotating in warm light"
-    },
-    {
-     "kalimat": 20,
-     "3d": "mahsyar",
-     "prompt": "A vast plain crowded with silhouettes under a red sun"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Siapa yang Membangkitkan Kami dari Kubur? | Menuju Akhirat Eps 8 #Shorts",
-    "deskripsi": "Allah ta'ala berfirman bahwa sangkakala ditiup dan seketika itu manusia bergerak cepat dari kubur menuju Tuhannya (QS. Yasin: 51), lalu mereka bertanya, \"Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami (kubur)?\" (QS. Yasin: 52). Amalan kecil hari ini: ucapkan istighfar sebelum tidur.\n\nEpisode sebelumnya: Tiupan sangkakala. Episode berikutnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian.\n\nDalil: QS. Yasin: 51-52 (terjemah dan tafsir Kemenag).\nSumber: Bimas Islam Kemenag, Quran Arina, QuranWeb.",
-    "tags": [
-     "hari akhir",
-     "akhirat",
-     "hari kebangkitan",
-     "yasin 51",
-     "bangkit dari kubur",
-     "pengingat",
-     "shorts",
-     "islami",
-     "menuju akhirat",
-     "yaumul ba'ts"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Hari kebangkitan dari kubur dalam QS. Yasin: 51-52. Menuju Akhirat episode 8.",
-   "hashtags": [
-    "#hariakhir",
-    "#akhirat",
-    "#pengingat",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Yasin - Al-Qur'an - Bimas Islam Kemenag",
-     "url": "https://bimasislam.kemenag.go.id/en/al-quran/yasin"
-    },
-    {
-     "nama": "Al-Quran Surat Yasin Ayat 51: Arab, Latin, Terjemah dan Tafsir - Quran Arina",
-     "url": "https://quran.arina.id/yasin/ayat-51"
-    },
-    {
-     "nama": "Terjemahan dan Tafsir Quran surah Yasin ayat 51 - QuranWeb",
-     "url": "https://quranweb.id/36/51/"
-    },
-    {
-     "nama": "Terjemahan dan Tafsir Quran surah Yasin ayat 52 - QuranWeb",
-     "url": "https://quranweb.id/36/52/"
-    }
-   ]
-  },
-  {
-   "episode": 9,
-   "musim": 2,
-   "judul_episode": "Padang Mahsyar: tanpa alas kaki dan tanpa pakaian",
-   "judul": "Akhirat Eps 9: Padang Mahsyar: tanpa alas kaki dan tanpa pakaian",
-   "hook": {
-    "judul": "Pertanyaan Aisyah tentang Hari Mahsyar dan Jawaban Nabi ﷺ",
-    "tiga_detik": "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
-    "layar": "DIKUMPULKAN TANPA ALAS KAKI",
-    "visual": "Lautan siluet manusia di padang luas di bawah matahari merah"
-   },
-   "judul_alternatif": [
-    "Dikumpulkan Tanpa Alas Kaki di Padang Mahsyar",
-    "Aisyah Bertanya, Jawaban Nabi ﷺ Menggetarkan",
-    "HR. Bukhari 6527: Manusia Dikumpulkan",
-    "Hari Ketika Tak Ada yang Bisa Dibanggakan"
-   ],
-   "hook_alternatif": [
-    "Tak ada pangkat dan harta yang dibawa ke sana.",
-    "Satu pertanyaan Aisyah, satu jawaban yang menggetarkan.",
-    "Hari itu begitu dahsyat, sampai semua sibuk sendiri.",
-    "Semua berkumpul di tempat yang sama."
-   ],
-   "hook_layar": "DIKUMPULKAN TANPA ALAS KAKI",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook: dikumpulkan tanpa alas kaki",
-     "visual": "Mahsyar",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "DIKUMPULKAN"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:25",
-     "narasi": "Sambungan Eps 8 dan hadits Aisyah",
-     "visual": "Kitab, madinah",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "AISYAH"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:25-1:05",
-     "narasi": "Pertanyaan Aisyah dan jawaban Nabi",
-     "visual": "Manusia, madinah, jam",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "DAHSYAT"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:05-1:40",
-     "narasi": "Renungan: tak ada yang bisa dibanggakan",
-     "visual": "Renungan, manusia, mahsyar",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "AMAL"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:40-2:10",
-     "narasi": "Hikmah, amalan kecil, teaser Eps 10",
-     "visual": "Cahaya, tasbih, matahari",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "BEKAL"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "DIKUMPULKAN",
-    "AISYAH",
-    "DAHSYAT",
-    "AMAL",
-    "BEKAL"
-   ],
-   "alasan_menarik": "Hook visual dan kalimat pertama yang kuat; ada dialog nyata Aisyah dan Nabi dalam hadits shahih yang memancing renungan tanpa menakut-nakuti.",
-   "catatan_verifikasi": "Dalil: HR. Bukhari no. 6527 dan HR. Muslim no. 2859 dari Aisyah radhiyallahu 'anha, shahih muttafaq 'alaih (nomor Muslim mengikuti penomoran Muhammad Fu'ad Abdul Baqi; sebagian cetakan memberi nomor lain, mis. 5102). Dicocokkan di Rumaysho, Almanhaj, BimbinganIslam, dan Amrayn. Redaksi jawaban Nabi berbeda-beda antar terjemahan dengan makna sama; naskah memakai makna 'urusannya lebih dahsyat sehingga mereka tidak sempat memikirkan hal itu'. Bagian 'belum dikhitan' dan perbedaan pendapat soal pakaian para nabi sengaja tidak dibahas. Renungan, hikmah, dan amalan kecil adalah refleksi penulis.",
-   "skor_viral": 8,
-   "jam_posting": "12:30",
-   "komentar_pin": "Bekal apa yang ingin kamu perbanyak mulai hari ini?",
-   "durasi_detik": 105,
-   "naskah_vo": [
-    "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
-    "Di episode sebelumnya, kita belajar tentang bangkitnya manusia dari kubur.",
-    "Kini kita sampai di Padang Mahsyar, tempat semua manusia dikumpulkan.",
-    "Ummul Mukminin Aisyah radhiyallahu 'anha meriwayatkan sebuah hadits.",
-    "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian.",
-    "Hadits ini diriwayatkan Imam Bukhari nomor enam ribu lima ratus dua puluh tujuh, dan Imam Muslim nomor dua ribu delapan ratus lima puluh sembilan.",
-    "Derajatnya shahih, karena disepakati oleh Bukhari dan Muslim.",
-    "Mendengar itu, Aisyah bertanya, apakah laki-laki dan perempuan akan saling memandang?",
-    "Rasulullah menjawab, urusan hari itu lebih dahsyat, hingga mereka tidak sempat memikirkan hal itu.",
-    "Tapi yang membuat hari itu begitu dahsyat bukan hanya keadaan mereka.",
-    "Ulama menjelaskan, kata hufah berarti tidak mengenakan sandal atau sepatu.",
-    "Bayangkan, tak seorang pun membawa harta atau jabatan yang kini dibanggakan.",
-    "Kaya dan miskin, muda dan tua, semua berkumpul di tempat yang sama.",
-    "Hari itu begitu dahsyat, hingga setiap orang sibuk dengan keadaannya sendiri.",
-    "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita.",
-    "Bahwa kita kembali kepada Allah tanpa membawa apa pun selain amal.",
-    "Karena itu, jangan terlalu sibuk menumpuk dunia dan melupakan bekal.",
-    "Hikmahnya: yang dibanggakan di dunia akan tertinggal, dan hanya amal yang menyertai.",
-    "Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat bagi orang lain.",
-    "Lalu, apa yang terjadi saat matahari didekatkan di Padang Mahsyar?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Matahari didekatkan sejauh satu mil."
-   ],
-   "subtitle": [
-    "Mereka dikumpulkan tanpa alas kaki dan tanpa pakaian.",
-    "Di episode sebelumnya, kita belajar tentang bangkitnya manusia dari kubur.",
-    "Kini kita sampai di Padang Mahsyar, tempat semua manusia dikumpulkan.",
-    "Ummul Mukminin Aisyah radhiyallahu 'anha meriwayatkan sebuah hadits.",
-    "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian.",
-    "Hadits ini diriwayatkan Imam Bukhari nomor 6527, dan Imam Muslim nomor 2859.",
-    "Derajatnya shahih, karena disepakati oleh Bukhari dan Muslim.",
-    "Mendengar itu, Aisyah bertanya, apakah laki-laki dan perempuan akan saling memandang?",
-    "Rasulullah menjawab, urusan hari itu lebih dahsyat, hingga mereka tidak sempat memikirkan hal itu.",
-    "Tapi yang membuat hari itu begitu dahsyat bukan hanya keadaan mereka.",
-    "Ulama menjelaskan, kata hufah berarti tidak mengenakan sandal atau sepatu.",
-    "Bayangkan, tak seorang pun membawa harta atau jabatan yang kini dibanggakan.",
-    "Kaya dan miskin, muda dan tua, semua berkumpul di tempat yang sama.",
-    "Hari itu begitu dahsyat, hingga setiap orang sibuk dengan keadaannya sendiri.",
-    "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita.",
-    "Bahwa kita kembali kepada Allah tanpa membawa apa pun selain amal.",
-    "Karena itu, jangan terlalu sibuk menumpuk dunia dan melupakan bekal.",
-    "Hikmahnya: yang dibanggakan di dunia akan tertinggal, dan hanya amal yang menyertai.",
-    "Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat bagi orang lain.",
-    "Lalu, apa yang terjadi saat matahari didekatkan di Padang Mahsyar?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Matahari didekatkan sejauh satu mil."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Dikumpulkan tanpa alas kaki",
-     "visual": "mahsyar"
-    },
-    {
-     "t": "0:20",
-     "teks": "HR. Bukhari no. 6527",
-     "visual": "kitab"
-    },
-    {
-     "t": "0:26",
-     "teks": "HR. Muslim no. 2859",
-     "visual": "kitab"
-    },
-    {
-     "t": "1:25",
-     "teks": "Amalan kecil: bersedekah",
-     "visual": "tasbih"
-    }
-   ],
-   "ayat_layar": [],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "mahsyar",
-     "prompt": "A vast plain crowded with silhouettes under a red sun"
-    },
-    {
-     "kalimat": 1,
-     "3d": "kubur",
-     "prompt": "Silhouettes rising from the earth at dawn"
-    },
-    {
-     "kalimat": 2,
-     "3d": "mahsyar",
-     "prompt": "A vast plain crowded with silhouettes under a red sun"
-    },
-    {
-     "kalimat": 3,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 4,
-     "3d": "madinah",
-     "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
-     "nabi": true
-    },
-    {
-     "kalimat": 5,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 7,
-     "3d": "manusia",
-     "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
-    },
-    {
-     "kalimat": 8,
-     "3d": "madinah",
-     "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
-     "nabi": true
-    },
-    {
-     "kalimat": 9,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 10,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 11,
-     "3d": "renungan",
-     "prompt": "A single silhouette in reflection, drifting points of light"
-    },
-    {
-     "kalimat": 12,
-     "3d": "manusia",
-     "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
-    },
-    {
-     "kalimat": 13,
-     "3d": "mahsyar",
-     "prompt": "A vast plain crowded with silhouettes under a red sun"
-    },
-    {
-     "kalimat": 14,
-     "3d": "cahaya",
-     "prompt": "Soft green beams of light above a group of silhouettes"
-    },
-    {
-     "kalimat": 15,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 16,
-     "3d": "renungan",
-     "prompt": "A single silhouette in reflection, drifting points of light"
-    },
-    {
-     "kalimat": 17,
-     "3d": "cahaya",
-     "prompt": "Soft green beams of light above a group of silhouettes"
-    },
-    {
-     "kalimat": 18,
-     "3d": "tasbih",
-     "prompt": "Prayer beads slowly rotating in warm light"
-    },
-    {
-     "kalimat": 19,
-     "3d": "matahari",
-     "prompt": "A huge sun very close above a crowd of silhouettes"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Pertanyaan Aisyah tentang Hari Mahsyar dan Jawaban Nabi ﷺ | Menuju Akhirat Eps 9 #Shorts",
-    "deskripsi": "Aisyah radhiyallahu 'anha meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda manusia akan dikumpulkan pada hari kiamat dalam keadaan tidak beralas kaki dan tanpa pakaian. Ketika Aisyah bertanya apakah mereka akan saling memandang, beliau menjawab bahwa urusan hari itu jauh lebih dahsyat. Amalan kecil hari ini: bersedekahlah dengan sesuatu yang bermanfaat.\n\nEpisode sebelumnya: Hari kebangkitan dari kubur. Episode berikutnya: Matahari didekatkan sejauh satu mil.\n\nDalil: HR. Bukhari no. 6527 dan HR. Muslim no. 2859 dari Aisyah radhiyallahu 'anha (shahih, muttafaq 'alaih).\nSumber: Rumaysho, Almanhaj, BimbinganIslam, Amrayn.",
-    "tags": [
-     "hari akhir",
-     "akhirat",
-     "padang mahsyar",
-     "hadits aisyah",
-     "hari kiamat",
-     "pengingat",
-     "shorts",
-     "islami",
-     "menuju akhirat",
-     "bukhari 6527"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Dikumpulkan tanpa alas kaki di Padang Mahsyar, hadits Aisyah (HR. Bukhari 6527 dan Muslim 2859). Menuju Akhirat episode 9.",
-   "hashtags": [
-    "#hariakhir",
-    "#akhirat",
-    "#pengingat",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Dahsyatnya Hari Kiamat: Manusia Dikumpulkan Tanpa Busana dan Tanpa Alas Kaki - Rumaysho",
-     "url": "https://rumaysho.com/41115-dahsyatnya-hari-kiamat-manusia-dikumpulkan-tanpa-busana-dan-tanpa-alas-kaki.html"
-    },
-    {
-     "nama": "Pemandangan Hari Kiamat (Padang Mahsyar) - Almanhaj",
-     "url": "https://almanhaj.or.id/60119-pemandangan-hari-kiamat-padang-mahsyar.html"
-    },
-    {
-     "nama": "Sahih al-Bukhari 6527 - Amrayn",
-     "url": "https://amrayn.com/bukhari:6527"
-    },
-    {
-     "nama": "Proses di Hari Kebangkitan Menurut Al-Qur'an dan Hadits - BimbinganIslam",
-     "url": "https://bimbinganislam.com/proses-di-hari-kebangkitan-menurut-al-quran-dan-hadits/"
-    }
-   ]
-  },
-  {
-   "episode": 10,
-   "musim": 2,
-   "judul_episode": "Matahari didekatkan sejauh satu mil",
-   "judul": "Akhirat Eps 10: Matahari didekatkan sejauh satu mil",
-   "hook": {
-    "judul": "Matahari Didekatkan Hanya Satu Mil: Apa Maksudnya?",
-    "tiga_detik": "Matahari didekatkan hingga hanya satu mil di atas mereka.",
-    "layar": "MATAHARI SANGAT DEKAT DI ATAS KITA",
-    "visual": "Matahari sangat dekat di atas kerumunan siluet"
-   },
-   "judul_alternatif": [
-    "Hari Ketika Matahari Hanya Satu Mil di Atas Kita",
-    "HR. Muslim 2864: Matahari Didekatkan",
-    "Satu Mil, Jarak Bumi atau Alat Celak?",
-    "Hari yang Sangat Berat dan Cara Menyiapkannya"
-   ],
-   "hook_alternatif": [
-    "Perawinya sendiri tidak yakin arti kata mil.",
-    "Hari itu matahari sangat dekat di atas kepala.",
-    "Satu kata dalam hadits yang membuat perawinya ragu.",
-    "Hadits shahih tentang hari yang sangat berat."
-   ],
-   "hook_layar": "MATAHARI SANGAT DEKAT DI ATAS KITA",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook: matahari didekatkan",
-     "visual": "Matahari, mahsyar",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "MATAHARI"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:25",
-     "narasi": "Sambungan Eps 9 dan hadits Al-Miqdad",
-     "visual": "Kitab, madinah, matahari",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "SATU MIL"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:25-1:05",
-     "narasi": "Makna mil menurut perawi dan Ibnu Utsaimin",
-     "visual": "Manusia, jam, kitab",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "MIL"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:05-1:40",
-     "narasi": "Renungan dan naungan",
-     "visual": "Renungan, cahaya, sujud",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "BEKAL"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:40-2:10",
-     "narasi": "Hikmah, amalan kecil, teaser Eps 11",
-     "visual": "Tasbih, keringat",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "DIAM-DIAM"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "MATAHARI",
-    "SATU MIL",
-    "MIL",
-    "BEKAL",
-    "DIAM-DIAM"
-   ],
-   "alasan_menarik": "Hook visual yang kuat dan satu misteri nyata dalam hadits (arti kata mil) yang dijawab di dalam video; seluruh isi bersumber dari hadits shahih Muslim.",
-   "catatan_verifikasi": "Dalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu, shahih. Dicocokkan di Sunnah.com, Hadits.id, Muslim.or.id, dan Almanhaj. Makna 'mil' diragukan perawi (Sulaim bin Amir); penjelasan Ibnu Utsaimin dikutip dari Muslim.or.id. Rincian keringat (mata kaki/tumit, lutut, pinggang) sengaja dibahas di Eps 11 karena terjemah antar situs sedikit berbeda. Hikmah dan amalan kecil adalah refleksi penulis.",
-   "skor_viral": 8,
-   "jam_posting": "18:30",
-   "komentar_pin": "Amal kecil apa yang ingin kamu lakukan agar siap menghadapi hari itu?",
-   "durasi_detik": 92,
-   "naskah_vo": [
-    "Matahari didekatkan hingga hanya satu mil di atas mereka.",
-    "Di episode sebelumnya, kita belajar tentang manusia yang dikumpulkan di Mahsyar.",
-    "Kini kita membahas satu peristiwa lain di hari yang sama.",
-    "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
-    "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
-    "Matahari akan didekatkan kepada manusia, sampai jaraknya tinggal satu mil.",
-    "Hadits ini diriwayatkan Imam Muslim nomor dua ribu delapan ratus enam puluh empat.",
-    "Derajatnya shahih, karena terdapat dalam Shahih Muslim.",
-    "Perawinya, Sulaim bin Amir, mengaku tidak tahu apa yang dimaksud dengan mil itu.",
-    "Apakah jarak di bumi, atau alat kecil untuk celak mata?",
-    "Syaikh Ibnu Utsaimin menjelaskan, kedua makna itu sama-sama menunjukkan jarak yang sangat dekat.",
-    "Itu menggambarkan betapa beratnya hari itu.",
-    "Tapi tahukah kamu? Hadits yang sama menyebut keadaan manusia di bawah matahari itu.",
-    "Keadaan mereka berbeda-beda, sesuai amal masing-masing.",
-    "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita bersiap.",
-    "Bayangkan panasnya hari itu, lalu bayangkan betapa kita membutuhkan naungan.",
-    "Karena itu, perbanyaklah amal yang menjadi bekal di hari itu.",
-    "Hikmahnya: hari itu sangat berat, maka amal baik hari ini sangat berharga.",
-    "Amalan kecil hari ini: bantulah satu orang dengan diam-diam.",
-    "Lalu, seperti apa keadaan manusia yang tenggelam dalam keringat sesuai amalnya?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Tenggelam dalam keringat sesuai amal."
-   ],
-   "subtitle": [
-    "Matahari didekatkan hingga hanya satu mil di atas mereka.",
-    "Di episode sebelumnya, kita belajar tentang manusia yang dikumpulkan di Mahsyar.",
-    "Kini kita membahas satu peristiwa lain di hari yang sama.",
-    "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
-    "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
-    "Matahari akan didekatkan kepada manusia, sampai jaraknya tinggal satu mil.",
-    "Hadits ini diriwayatkan Imam Muslim nomor 2864.",
-    "Derajatnya shahih, karena terdapat dalam Shahih Muslim.",
-    "Perawinya, Sulaim bin Amir, mengaku tidak tahu apa yang dimaksud dengan mil itu.",
-    "Apakah jarak di bumi, atau alat kecil untuk celak mata?",
-    "Syaikh Ibnu Utsaimin menjelaskan, kedua makna itu sama-sama menunjukkan jarak yang sangat dekat.",
-    "Itu menggambarkan betapa beratnya hari itu.",
-    "Tapi tahukah kamu? Hadits yang sama menyebut keadaan manusia di bawah matahari itu.",
-    "Keadaan mereka berbeda-beda, sesuai amal masing-masing.",
-    "Hadits ini bukan untuk menakut-nakuti, melainkan untuk mengingatkan kita bersiap.",
-    "Bayangkan panasnya hari itu, lalu bayangkan betapa kita membutuhkan naungan.",
-    "Karena itu, perbanyaklah amal yang menjadi bekal di hari itu.",
-    "Hikmahnya: hari itu sangat berat, maka amal baik hari ini sangat berharga.",
-    "Amalan kecil hari ini: bantulah satu orang dengan diam-diam.",
-    "Lalu, seperti apa keadaan manusia yang tenggelam dalam keringat sesuai amalnya?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Tenggelam dalam keringat sesuai amal."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Matahari sangat dekat",
-     "visual": "matahari"
-    },
-    {
-     "t": "0:20",
-     "teks": "HR. Muslim no. 2864",
-     "visual": "kitab"
-    },
-    {
-     "t": "0:40",
-     "teks": "Satu mil: jarak yang sangat dekat",
-     "visual": "kitab"
-    },
-    {
-     "t": "1:25",
-     "teks": "Amalan kecil: bantu diam-diam",
-     "visual": "tasbih"
-    }
-   ],
-   "ayat_layar": [],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "matahari",
-     "prompt": "A huge sun very close above a crowd of silhouettes"
-    },
-    {
-     "kalimat": 1,
-     "3d": "mahsyar",
-     "prompt": "A vast plain crowded with silhouettes under a red sun"
-    },
-    {
-     "kalimat": 2,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 3,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 4,
-     "3d": "madinah",
-     "prompt": "A calm ancient Madinah at night with a soft golden glow of light",
-     "nabi": true
-    },
-    {
-     "kalimat": 5,
-     "3d": "matahari",
-     "prompt": "A huge sun very close above a crowd of silhouettes"
-    },
-    {
-     "kalimat": 6,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 8,
-     "3d": "manusia",
-     "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
-    },
-    {
-     "kalimat": 9,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 10,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 11,
-     "3d": "matahari",
-     "prompt": "A huge sun very close above a crowd of silhouettes"
-    },
-    {
-     "kalimat": 12,
-     "3d": "manusia",
-     "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
-    },
-    {
-     "kalimat": 13,
-     "3d": "catatan",
-     "prompt": "A calm night scene"
-    },
-    {
-     "kalimat": 14,
-     "3d": "cahaya",
-     "prompt": "Soft green beams of light above a group of silhouettes"
-    },
-    {
-     "kalimat": 15,
-     "3d": "renungan",
-     "prompt": "A single silhouette in reflection, drifting points of light"
-    },
-    {
-     "kalimat": 16,
-     "3d": "sujud",
-     "prompt": "A silhouette in prostration on a prayer mat near a window"
-    },
-    {
-     "kalimat": 17,
-     "3d": "jam",
-     "prompt": "An hourglass with sand flowing steadily"
-    },
-    {
-     "kalimat": 18,
-     "3d": "tasbih",
-     "prompt": "Prayer beads slowly rotating in warm light"
-    },
-    {
-     "kalimat": 19,
-     "3d": "keringat",
-     "prompt": "A calm night scene"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Matahari Didekatkan Hanya Satu Mil: Apa Maksudnya? | Menuju Akhirat Eps 10 #Shorts",
-    "deskripsi": "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda matahari akan didekatkan kepada manusia pada hari kiamat sampai jaraknya tinggal satu mil. Perawi menjelaskan ia tidak yakin apakah mil itu jarak di bumi atau alat celak mata, dan ulama menjelaskan keduanya menunjukkan jarak yang sangat dekat. Amalan kecil hari ini: bantulah satu orang dengan diam-diam.\n\nEpisode sebelumnya: Padang Mahsyar, tanpa alas kaki dan tanpa pakaian. Episode berikutnya: Tenggelam dalam keringat sesuai amal.\n\nDalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu (shahih).\nSumber: Sunnah.com, Hadits.id, Muslim.or.id, Almanhaj.",
-    "tags": [
-     "hari akhir",
-     "akhirat",
-     "padang mahsyar",
-     "matahari didekatkan",
-     "hari kiamat",
-     "pengingat",
-     "shorts",
-     "islami",
-     "menuju akhirat",
-     "muslim 2864"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Matahari didekatkan sejauh satu mil, HR. Muslim 2864. Menuju Akhirat episode 10.",
-   "hashtags": [
-    "#hariakhir",
-    "#akhirat",
-    "#pengingat",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Sahih Muslim 2864 - Sunnah.com",
-     "url": "https://sunnah.com/urn/268520"
-    },
-    {
-     "nama": "Hadits Muslim No. 2864 - Hadits.id",
-     "url": "https://www.hadits.id/hadits/muslim/2864"
-    },
-    {
-     "nama": "Padang Mahsyar: Inilah Peristiwa yang Terjadi Di Sana - Muslim.or.id",
-     "url": "https://muslim.or.id/7416-peristiwa-di-padang-mahsyar.html"
-    },
-    {
-     "nama": "Mahsyar, Sebuah Penantian yang Panjang - Almanhaj",
-     "url": "https://almanhaj.or.id/59408-mahsyar-sebuah-penantian-yang-panjang.html"
-    }
-   ]
-  }
- ]
+  ]
 }
