@@ -257,7 +257,11 @@
         "status": "render ulang",
         "ulang": 2,
         "alasan": "gambar masih Bumi, bukan Neptunus; prompt ditulis ulang"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
+      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
+      "video_durasi": 98.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan Laut",

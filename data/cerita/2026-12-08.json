@@ -135,7 +135,10 @@
         "status": "render ulang",
         "ulang": 1,
         "alasan": "adegan planet bercincin mirip Saturnus, tidak cocok topik Mars"
-      }
+      },
+      "poster": "video/cerita/2026-12-08/01-live-on-mars.jpg",
+      "video_durasi": 68.99,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-08/kids-2026-12-08-01-live-on-mars.mp4"
     },
     {
       "id": "guess-narwhal",
