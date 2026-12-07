@@ -6,8 +6,8 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
-    "jalan": 0,
+    "antri": 1,
+    "jalan": 1,
     "kelar": 0
   },
   "kesimpulan_bos": [
@@ -21,9 +21,9 @@
       "t": "2026-12-08T06:05:51+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-08T06:05:57+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -137,6 +137,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:05:57+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-08T06:05:51+07:00",
       "agen": "bos",
@@ -431,13 +436,8 @@
       "t": "2026-12-07T06:10:43+07:00",
       "agen": "bos",
       "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
-    },
-    {
-      "t": "2026-12-07T06:10:43+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai"
     }
   ],
-  "updated_at": "2026-12-08T06:05:51+07:00",
+  "updated_at": "2026-12-08T06:05:57+07:00",
   "kesimpulan_t": "2026-12-08T05:09:49+07:00"
 }
