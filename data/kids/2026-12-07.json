@@ -257,7 +257,11 @@
         "status": "render ulang",
         "ulang": 1,
         "alasan": "gambar 3D tidak cocok topik (Neptunus tampak seperti Saturnus)"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
+      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
+      "video_durasi": 101.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan Laut",
@@ -512,7 +516,11 @@
         "status": "render ulang",
         "ulang": 1,
         "alasan": "gambar 3D ikan karang bukan hiu"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.mp4",
+      "poster": "video/kids/2026-12-07/02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.jpg",
+      "video_durasi": 97.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
