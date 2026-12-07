@@ -229,6 +229,19 @@ animasi 3D bahasa Inggris untuk anak. Data: `data/cerita/<tanggal>.json` (`items
   2 video di hari yang sama.
 - Catat `postdun` di item (format sama seperti channel lain).
 
+### Episode panjang mingguan Glitchplay Kids (user, 7 Des 2026)
+
+`data/episode/<tanggal>.json` yang `video`-nya URL `https://…` dan belum punya `postdun` (Editor Kids `gk_editor`):
+- Cek seperti Short Glitchplay Kids (lihat ±8 frame di seluruh durasi, `cek_bahasa.status` = `"lolos"`, judul & deskripsi
+  bahasa Inggris benar, tanpa ajakan berkomentar). Episode = cerita utuh: tidak boleh ada ajakan subscribe di tengah.
+- Lolos → `upload-media` (`width: 1920`, `height: 1080`, `duration_ms` = `video_durasi` × 1000), lalu `create-post`
+  `action: "schedule"`, **`content_type: "youtube_video"`** (BUKAN short), channel Glitchplay Kids
+  `ebbbe6a0-fc22-4072-9764-6b9477b203e4`, `content` = `youtube.deskripsi`,
+  `options: {title: youtube.judul, privacy: "public", made_for_kids: true}`, tags `["glitchplay kids", "episode panjang"]`,
+  `scheduled_at` = `tayang` (Sabtu 21:00 WIB; kalau sudah lewat, jadwalkan 1 jam dari sekarang dan catat di ringkasan).
+- Episode panjang TIDAK dihitung dalam batas 1 Short per hari.
+- Catat `postdun` di file episode.
+
 ## Video gabungan Season Kisah Nabi (user, 3 Des 2026)
 
 Setelah satu season selesai, semua episodenya digabung jadi **satu video YouTube panjang 16:9 (bukan Short)** di

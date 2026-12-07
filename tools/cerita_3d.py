@@ -10,6 +10,9 @@ Two kinds of input:
   tools/cerita_3d.py --date 2026-12-04                         every story in data/cerita/<date>.json without a video
                                                                (composition Cerita3D, the scene library); with
                                                                GP_RELEASE=1 the MP4 goes to the release cerita-<date>
+  tools/cerita_3d.py --episode                                 every weekly long episode in data/episode/<date>.json
+                                                               (16:9, Cerita3DWide) that passed the English check and
+                                                               has no video yet → release episode-<date>
 """
 import argparse
 import asyncio
@@ -188,6 +191,46 @@ def render_day(date, cek=None):
     return 0
 
 
+EPISODE = ROOT / "data" / "episode"
+
+
+def render_episodes():
+    """Weekly long Glitchplay Kids episodes (user, 7 Des 2026): one continuous story, 16:9, ±5 minutes."""
+    done = 0
+    for f in sorted(EPISODE.glob("2*.json")):
+        ep = json.loads(f.read_text(encoding="utf-8"))
+        if ep.get("video") or not ep.get("baris"):
+            continue
+        if (ep.get("cek_bahasa") or {}).get("status") != "lolos":
+            print(f"[episode] {f.name}: belum lolos Editor Bahasa Inggris, dilewati", file=sys.stderr)
+            continue
+        ep.setdefault("komposisi", "Cerita3DWide")
+        key = f"episode-{f.stem}"
+        status("gk_animator", "kerja", f"Render episode panjang: {ep.get('judul', key)}")
+        out = ROOT / "video" / "episode" / f"{f.stem}.mp4"
+        try:
+            props = render_story(ep, out, key)
+        except Exception as e:
+            print(f"[episode] {f.name} gagal: {e}", file=sys.stderr)
+            continue
+        poster = out.with_suffix(".jpg")
+        subprocess.run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-ss", "8", "-i", str(out), "-frames:v", "1", "-vf", "scale=640:-1", str(poster)], check=True)
+        ep["poster"] = str(poster.relative_to(ROOT))
+        ep["video_durasi"] = props["total"]
+        if os.environ.get("GP_RELEASE"):
+            asset = out.with_name(f"glitchplay-kids-{f.stem}.mp4")
+            out.rename(asset)
+            ep["video"] = release(asset, f"episode-{f.stem}")
+            asset.unlink(missing_ok=True)
+        else:
+            ep["video"] = str(out.relative_to(ROOT))
+        f.write_text(json.dumps(ep, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        done += 1
+    if done:
+        status("gk_animator", "selesai", f"{done} episode panjang jadi")
+    return 0
+
+
 def status(agent, st, msg):
     subprocess.run([sys.executable, str(ROOT / "tools" / "status.py"), "agent", agent, st, msg], capture_output=True)
 
@@ -200,8 +243,11 @@ def main():
     ap.add_argument("story", nargs="?")
     ap.add_argument("--date")
     ap.add_argument("--out")
+    ap.add_argument("--episode", action="store_true", help="render the weekly long episodes in data/episode/")
     ap.add_argument("--cek", help="folder: only render one still per scene there (quick look before the full render)")
     a = ap.parse_args()
+    if a.episode:
+        return render_episodes()
     if a.date:
         return render_day(a.date, a.cek)
     story = json.loads(Path(a.story).read_text(encoding="utf-8"))

@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       cerita:
-        description: "File cerita, mis. data/episode/laut-1.json"
+        description: "File cerita, mis. data/episode/2026-12-13.json"
         required: true
-        default: data/episode/laut-1.json
+        default: data/episode/2026-12-13.json
 
 permissions:
   contents: read

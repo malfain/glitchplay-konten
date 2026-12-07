@@ -75,3 +75,38 @@ Perbaiki langsung lalu isi `cek_bahasa` (`status: "lolos"` + `catatan` daftar pe
 
 Kalau ada `data/analisa/<tanggal terbaru>.json` dengan `rekomendasi` `"untuk": "glitchplay_kids"`, ikuti selama tidak
 melanggar aturan di file ini.
+
+## Episode panjang mingguan (user, 7 Des 2026)
+
+Selain 1 Short per hari, setiap minggu ada **1 episode panjang 16:9 (±4–6 menit)**: satu cerita petualangan UTUH yang
+menyambung dari awal sampai akhir (BUKAN gabungan Shorts, tanpa ajakan subscribe di tengah cerita). Seri:
+**"Glitchy's Adventures"**. Tayang **Sabtu 21:00 WIB** (= Sabtu pagi di AS). Contoh: `data/episode/2026-12-13.json`
+(Episode 1, Big Ocean Adventure).
+
+**Kapan ditulis:** hari **Senin** (WIB), di shift penulis biasa, SETELAH Short harian. Tulis episode untuk **Sabtu
+berikutnya**: `data/episode/<tanggal Sabtu>.json`. Kalau file itu sudah ada, jangan tulis lagi. Nomor `episode` =
+jumlah file `data/episode/2*.json` yang sudah ada + 1.
+
+**Tema bergiliran** (cek `tema` di file episode sebelumnya, jangan ulang 8 minggu): laut → luar angkasa (`luarangkasa`,
+`bulan`, `tatasurya`, `bumi`) → kutub & salju (`kutub`, penguin, rubahArktik, narwhal) → hutan & alam (`hutan`, `alam`)
+→ dinosaurus & gunung berapi (`dinosaurus`, `gunungberapi`) → sains di lab (`lab`, `sains`, `bakmandi`) → ulang.
+
+**Format file** (sama dengan cerita harian, ditambah):
+```json
+{"id": "<tanggal>", "episode": 2, "tema": "luarangkasa", "komposisi": "Cerita3DWide",
+ "judul": "Trip to the Moon", "seri": "Glitchy's Adventures · Episode 2", "tayang": "<tanggal>T21:00:00+07:00",
+ "penutup": {"besar": "A new adventure is coming soon!", "pil": "See you next time! 👋", "kecil": "Subscribe for more adventures ⭐"},
+ "youtube": {"judul": "<judul> 🚀🌙 | Glitchy's Adventures Episode 2 | Learning Cartoon for Kids", "deskripsi": "...",
+             "tags": ["..."], "made_for_kids": true},
+ "sumber": [...], "cek_bahasa": {"status": "lolos", "catatan": [...]}, "baris": [...]}
+```
+- **55–65 baris** (±500–550 kata). Alur: pembuka (masalah/rasa ingin tahu) → 4–6 "pemberhentian" petualangan, masing-masing
+  1 fakta dengan `kartu` → momen tegang kecil yang aman untuk anak → pulang → merangkum pelajaran → penutup.
+- Boleh 1 segmen kotak misteri (`tebak` + 3 clue, lalu `hewan`). Tokoh: glitchy, bubbles, narrator (suara Edge, tanpa kuota).
+- Hanya adegan & hewan yang tersedia (daftar di atas). Di adegan `hewan`, Glitchy & Bubbles otomatis berdiri di samping.
+- Fakta: setiap angka/fakta di minimal 2 sumber tepercaya dari hasil WebSearch (NOAA, NASA, National Geographic, Smithsonian,
+  Britannica); satuan Amerika (feet, miles) seperti di Short.
+- `youtube.deskripsi`: 2 kalimat cerita + daftar fakta beremoji + "A new Glitchy's Adventures episode every Saturday!" +
+  hashtag. TANPA ajakan berkomentar (Made for Kids).
+- **Editor Bahasa Inggris** memeriksa semua teks episode (sama seperti Short) dan mengisi `cek_bahasa`.
+- Render otomatis di job GitHub (`tools/cerita_3d.py --episode`, ±20 menit); Kurir menjadwalkannya sebagai video panjang.

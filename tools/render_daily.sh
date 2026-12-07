@@ -42,6 +42,8 @@ for d in "$yday" "$today" "$tomorrow"; do
   [ -f "data/cerita/$d.json" ] || continue
   .venv/bin/python tools/cerita_3d.py --date "$d" || echo "cerita $d gagal (lanjut)"
 done
+# Glitchplay Kids weekly long episode (16:9), written on Mondays, airs on Saturday
+.venv/bin/python tools/cerita_3d.py --episode || echo "episode panjang gagal (lanjut)"
 # Kisah Nabi season compilation (16:9, not a Short): only acts once every episode of the season is ready
 .venv/bin/python tools/gabung_sirah.py --season 1 || echo "gabung season gagal (lanjut)"
 tools/publish.sh "video: render $today"

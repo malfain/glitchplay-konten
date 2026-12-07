@@ -1,5 +1,5 @@
 {
-  "id": "episode-laut-1",
+  "id": "2026-12-13",
   "komposisi": "Cerita3DWide",
   "judul": "Big Ocean Adventure",
   "seri": "Glitchy's Adventures · Episode 1",
@@ -10,6 +10,18 @@
   },
   "youtube": {
     "judul": "Big Ocean Adventure 🌊🐙🐋 | Glitchy's Adventures Episode 1 | Learning Cartoon for Kids",
+    "deskripsi": "Glitchy and Bubbles dive into the ocean on a Big Ocean Adventure! 🌊\n\nOn the way they find out:\n🐟 Fish breathe with gills\n🐢 A resting sea turtle can stay underwater for hours\n🐙 An octopus has three hearts and blue blood\n🐋 The blue whale is the largest animal that has ever lived\n✨ Many deep-sea animals make their own light\n\nA new Glitchy's Adventures episode every Saturday!\n#kids #learning #ocean #cartoon #glitchplaykids",
+    "tags": [
+      "kids cartoon",
+      "ocean for kids",
+      "learning video for kids",
+      "sea animals",
+      "blue whale",
+      "octopus",
+      "sea turtle",
+      "deep sea",
+      "glitchplay kids"
+    ],
     "made_for_kids": true
   },
   "sumber": [
@@ -411,5 +423,17 @@
       "siapa": "glitchy",
       "teks": "Where should we go on our next adventure? See you next time, explorers!"
     }
-  ]
+  ],
+  "episode": 1,
+  "tayang": "2026-12-13T21:00:00+07:00",
+  "tema": "laut",
+  "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+      "Dicek saat pembuatan contoh (7 Des 2026): American English, kalimat pendek untuk anak, tanpa ajakan berkomentar."
+    ]
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2026-12-13/glitchplay-kids-2026-12-13.mp4",
+  "poster": "video/episode/2026-12-13.jpg",
+  "video_durasi": 289.7
 }
