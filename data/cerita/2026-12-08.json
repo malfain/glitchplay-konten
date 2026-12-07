@@ -135,8 +135,9 @@
         "post": "4890ca50-ec0c-435b-a05d-8d8ed7e0d9e3",
         "t": "2026-12-07T18:38:00+07:00",
         "status": "terjadwal",
-        "jam": "2026-12-08T06:00:00+07:00",
-        "ulang": 1
+        "jam": "2026-12-09T07:00:00+07:00",
+        "ulang": 1,
+        "catatan": "digeser: Glitchplay Kids 1 video per hari (user, 7 Des 2026)"
       },
       "poster": "video/cerita/2026-12-08/01-live-on-mars.jpg",
       "video_durasi": 68.99,
@@ -436,7 +437,8 @@
         "post": "b92144d7-eee5-4ec4-bbd9-6f76431f3b35",
         "t": "2026-12-07T13:40:00+07:00",
         "status": "terjadwal",
-        "jam": "2026-12-08T08:00:00+07:00"
+        "jam": "2026-12-10T07:00:00+07:00",
+        "catatan": "digeser: Glitchplay Kids 1 video per hari (user, 7 Des 2026)"
       }
     }
   ]

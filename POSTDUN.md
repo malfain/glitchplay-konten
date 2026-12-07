@@ -201,7 +201,7 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
       diperbaiki/digeser.
    3. `div_yt`: kisah Nabi (episode + jam) dan fakta anak (topik + jam), yang dirender ulang.
    4. `div_tt`: status antrean TikTok (episode yang terjadwal, atau masih dijeda dan alasannya).
-   4a. `div_gk` (dibacakan Editor Kids): 3 animasi Glitchplay Kids hari ini (judul + jam), yang dirender ulang.
+   4a. `div_gk` (dibacakan Editor Kids): animasi Glitchplay Kids hari ini (1 per hari: judul + jam), yang dirender ulang.
    4b. `div_an` (dibacakan Analis Data): angka YouTube kemarin (subscriber naik/turun, video terlaris kedua channel)
        + 1 rekomendasi dari Strategist Performa.
    5. (opsional) agen lain yang punya catatan penting, mis. `affiliate` (produk katalog tanpa foto) atau `studio`.
@@ -223,8 +223,10 @@ animasi 3D bahasa Inggris untuk anak. Data: `data/cerita/<tanggal>.json` (`items
 - Lolos → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `video_durasi` × 1000),
   `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` = `youtube.deskripsi`,
   `options: {title: youtube.judul, privacy: "public", made_for_kids: true}`, tags `["glitchplay kids", "<format>"]`.
-- **Jam tayang** (sore hari di AS): item ke-1/2/3 dari file tanggal D → D pukul **06:00 / 07:00 / 08:00 WIB**; kalau
-  jamnya sudah lewat, slot kosong berikutnya di hari yang sama (06:00–10:00), selalu ≥ 45 menit antar video.
+- **Jam tayang: maksimal 1 video Glitchplay Kids per hari** (user, 7 Des 2026), pukul **07:00 WIB** (= sore hari di AS).
+  Ambil hari pertama mulai tanggal file (D) yang **belum punya** post Glitchplay Kids terjadwal/terbit (cek `list-posts`
+  channel ini); kalau 07:00 hari itu sudah lewat, pakai hari berikutnya. Video yang lebih lama didahulukan; jangan pernah
+  2 video di hari yang sama.
 - Catat `postdun` di item (format sama seperti channel lain).
 
 ## Video gabungan Season Kisah Nabi (user, 3 Des 2026)

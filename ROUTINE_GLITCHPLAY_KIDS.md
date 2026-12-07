@@ -6,18 +6,19 @@ Semua video dibuat dari kode (adegan 3D + suara Edge TTS), **tanpa kuota gambar 
 
 ## Divisi Glitchplay Kids (status lewat `python3 tools/status.py agent <id> ...`)
 
-- `gk_penulis` (Penulis Cerita): memilih tema dan menulis 3 cerita.
+- `gk_penulis` (Penulis Cerita): memilih tema dan menulis 1 cerita per hari.
 - `gk_bahasa` (Editor Bahasa Inggris): memeriksa SEMUA teks bahasa Inggris (wajib, permintaan user).
 - `gk_animator` (Animator 3D): merender di server (job render GitHub, `tools/cerita_3d.py`), tidak disentuh di sini.
 - `gk_editor` (Editor Kids): cek & jadwalkan di Postdun (bagian "Glitchplay Kids" di `POSTDUN.md`), tidak di sini.
 
-## Tugas harian: 3 cerita untuk BESOK
+## Tugas harian: 1 cerita untuk BESOK (user, 7 Des 2026: channel baru, 1 video per hari dulu)
 
-Tanggal besok (WIB): `TZ=Asia/Jakarta date -d tomorrow +%F`. Tulis `data/cerita/<besok>.json` = `{"tanggal": "<besok>", "items": [3 cerita]}`
+Tanggal besok (WIB): `TZ=Asia/Jakarta date -d tomorrow +%F`. Tulis `data/cerita/<besok>.json` = `{"tanggal": "<besok>", "items": [1 cerita]}`
 lalu tambahkan tanggalnya ke `data/cerita/index.json` (`{"days": [...]}`, urut) dan terbitkan:
-`tools/publish.sh "cerita: <besok> (3 cerita)"`. Kalau file besok sudah ada, jangan buat lagi.
+`tools/publish.sh "cerita: <besok> (1 cerita)"`. Kalau file besok sudah ada, jangan buat lagi.
 
-Slot (urutan item = jam tayang 06:00, 07:00, 08:00 WIB = sore hari di AS):
+Format bergiliran per hari (lihat format cerita terakhir di `data/cerita/2*.json`, lalu ambil yang berikutnya di urutan
+**animal → whatif → animal → versus/musiman → ulang**; Guess the Animal paling sering karena paling interaktif). Format:
 1. `"format": "whatif"` → seri **"Glitchy's Big Questions"**: "What if…?", "Can we…?", "Why…?" (bumi, luar angkasa, tubuh).
 2. `"format": "animal"` → seri **"Guess the Animal"**: kotak misteri (`tebak`), 3 petunjuk lucu dengan kartu "Clue 1/2/3",
    lalu hewan muncul (`hewan`) + 1–2 fakta mengejutkan.
