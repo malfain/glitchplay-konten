@@ -1,30 +1,35 @@
 {
-  "diperbarui": "2026-12-07T15:38+07:00",
+  "diperbarui": "2026-12-07T18:39+07:00",
   "channels": {
     "sirah": {
       "handle": "@glitchplay-clips",
       "nama": "Glitchplay",
-      "subscriber": 286,
+      "subscriber": null,
       "videos": [
+        {
+          "id": "BKcEK10S7fY",
+          "judul": "Satu Tiupan Sangkakala, Semua yang Hidup Terdiam | Menuju Akhirat Eps 7 #Shorts",
+          "views": 115
+        },
         {
           "id": "u_qfsnL8D7k",
           "judul": "Sudah Tiada, Tapi Pahalanya Masih Mengalir | Menuju Akhirat Eps 6 #Shorts",
-          "views": 81
+          "views": 227
         },
         {
           "id": "NRzzLr_Bz-g",
           "judul": "Pertanyaan Pertama di Kubur: Apa Jawabanmu? | Menuju Akhirat Eps 5 #Shorts",
-          "views": 1000
+          "views": 1100
         },
         {
           "id": "Rr_Ps44qj9g",
           "judul": "Tiga Ikut ke Kubur, Dua Pulang: Siapa yang Tinggal? | Menuju Akhirat Eps 4 #Shorts",
-          "views": 995
+          "views": 1000
         },
         {
           "id": "1SkbnqY3Cko",
           "judul": "Dua Jiwa, Dua Cara Dicabut: Kata Rasulullah ﷺ | Menuju Akhirat Eps 3 #Shorts",
-          "views": 985
+          "views": 992
         },
         {
           "id": "pP-YHkfSTh4",
@@ -34,7 +39,7 @@
         {
           "id": "zwqEO6radjE",
           "judul": "Apa yang Dirasakan Saat Nyawa Dicabut? Ini Kata Rasulullah ﷺ | Menuju Akhirat Eps 1 #Shorts",
-          "views": 982
+          "views": 1000
         },
         {
           "id": "iIKaebYnFPU",
@@ -206,7 +211,7 @@
     "kids": {
       "handle": "@glitchplayclips",
       "nama": "GlitchPlayClips",
-      "subscriber": 176,
+      "subscriber": null,
       "videos": [
         {
           "id": "nlGzsNmAu9c",
