@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-07T06:10:43+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift S2: Akhirat Eps 8-10",
+      "t": "2026-12-08T04:05:32+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-07T07:41:14+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-07T06:05:47+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset dalil Eps 8-10",
+      "t": "2026-12-08T04:05:32+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T04:05:32+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset dalil Eps 8-10"
+    },
+    {
+      "t": "2026-12-08T04:05:32+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift S2: Akhirat Eps 8-10"
+    },
     {
       "t": "2026-12-07T13:49:35+07:00",
       "agen": "gk_animator",
@@ -427,18 +437,8 @@
       "t": "2026-12-07T04:27:48+07:00",
       "agen": "asisten",
       "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-07T04:22:07+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Akhirat Eps 7: Tiupan sangkakala"
-    },
-    {
-      "t": "2026-12-07T04:16:32+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Akhirat Eps 6: Amal yang pahalanya"
     }
   ],
-  "updated_at": "2026-12-07T13:49:35+07:00",
+  "updated_at": "2026-12-08T04:05:32+07:00",
   "kesimpulan_t": "2026-12-07T06:10:43+07:00"
 }
