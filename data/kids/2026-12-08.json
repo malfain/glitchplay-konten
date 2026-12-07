@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "kategori": "Hewan",
+      "judul": "6 fakta seru katak: menelan pakai mata, lidah lengket, napas lewat kulit",
+      "ringkasan": "Katak menelan dengan bantuan bola matanya, lidahnya terlipat dan lengket, bernapas lewat kulit, berudu bernapas dengan insang lalu bermetamorfosis, katak panah mendapat racun dari makanannya, dan sebagian orang tuanya mengangkut berudu di punggung.",
+      "status_fakta": "resmi",
+      "hook_formula": "Pertanyaan + rasa penasaran",
+      "hook": {
+        "judul": "Kenapa katak berkedip saat menelan makanan?",
+        "tiga_detik": "Katak menelan makanan pakai bola matanya!",
+        "layar": "MATANYA BANTU MAKAN!",
+        "visual": "Close-up of a green tree frog with big bulging eyes sitting on a leaf, soft light"
+      },
+      "hook_layar": "MATANYA BANTU MAKAN!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MATANYA BANTU MAKAN!",
+          "visual": "katak"
+        },
+        {
+          "t": "0:03",
+          "teks": "6 FAKTA SERU KATAK",
+          "visual": "angka 6"
+        },
+        {
+          "t": "0:09",
+          "teks": "#1 MATA BANTU MENELAN",
+          "visual": "mata katak"
+        },
+        {
+          "t": "0:16",
+          "teks": "#2 LIDAH LENGKET",
+          "visual": "lidah"
+        },
+        {
+          "t": "0:22",
+          "teks": "LIDAH MELESAT!",
+          "visual": "serangga"
+        },
+        {
+          "t": "0:30",
+          "teks": "#3 NAPAS LEWAT KULIT",
+          "visual": "kulit"
+        },
+        {
+          "t": "0:41",
+          "teks": "#4 BERUDU BERINSANG",
+          "visual": "berudu"
+        },
+        {
+          "t": "0:50",
+          "teks": "METAMORFOSIS!",
+          "visual": "perubahan"
+        },
+        {
+          "t": "0:53",
+          "teks": "#5 KATAK PANAH",
+          "visual": "katak warna cerah"
+        },
+        {
+          "t": "1:02",
+          "teks": "#6 AYAH ANGKUT BERUDU",
+          "visual": "punggung"
+        },
+        {
+          "t": "1:24",
+          "teks": "KUIS!",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:33",
+          "teks": "SUBSCRIBE!",
+          "visual": "logo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Close-up of a green tree frog with big bulging eyes sitting on a wet leaf, soft morning light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A frog sitting on a lily pad by a pond with its eyes closed, sunlight on the water"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A frog with its long pink tongue flicking out toward a small flying insect, macro photo"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A smooth moist green frog partly in clear pond water, close-up with water droplets"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "Tiny tadpoles swimming in clear shallow pond water near water plants, macro photo"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A small green froglet with tiny legs sitting on a wet rock beside a pond"
+        },
+        {
+          "kalimat": 19,
+          "3d": "alam",
+          "prompt": "A bright blue poison dart frog on a green leaf in a tropical rainforest, macro photo"
+        },
+        {
+          "kalimat": 23,
+          "prompt": "A small colorful poison dart frog carrying tiny tadpoles on its back on a mossy branch, macro photo"
+        },
+        {
+          "kalimat": 30,
+          "prompt": "Parent and child looking at a frog in a garden pond together, warm light"
+        }
+      ],
+      "naskah_vo": [
+        "Katak menelan makanan pakai bola matanya!",
+        "Hari ini ada enam fakta seru tentang katak.",
+        "Fakta pertama, ya, soal mata tadi.",
+        "Saat katak menelan, matanya turun ke dalam mulut.",
+        "Mata itu membantu mendorong makanan ke tenggorokan.",
+        "Lucu sekali, kan?",
+        "Fakta kedua adalah lidahnya yang hebat.",
+        "Ujung lidah katak terlipat ke arah tenggorokan.",
+        "Saat ada serangga lewat, lidahnya melesat keluar.",
+        "Lidahnya lengket, jadi mangsa langsung menempel.",
+        "Semuanya terjadi dalam sekejap mata.",
+        "Fakta ketiga, katak bernapas lewat kulit.",
+        "Kulitnya licin dan lembap.",
+        "Saat berada di dalam air, katak hanya bernapas lewat kulit.",
+        "Karena itu, kulit katak harus selalu lembap.",
+        "Fakta keempat, katak muda bernama berudu.",
+        "Berudu bernapas dengan insang seperti ikan.",
+        "Setelah besar, katak dewasa memakai paru-paru dan kulit.",
+        "Perubahan bentuk ini disebut metamorfosis, dan sungguh ajaib!",
+        "Fakta kelima, ada katak panah beracun.",
+        "Racunnya berasal dari serangga yang mereka makan.",
+        "Warna cerahnya adalah tanda peringatan bagi pemangsa.",
+        "Tapi fakta keenam lebih manis lagi!",
+        "Beberapa katak panah membawa berudunya di punggung.",
+        "Mereka mengantar anaknya ke kolam kecil.",
+        "Mata, lidah, dan kulit katak bekerja sama dengan baik.",
+        "Setiap bagian tubuh katak punya tugas istimewa.",
+        "Dari berudu kecil, mereka tumbuh jadi pemburu serangga.",
+        "Wah, katak benar-benar hewan yang ajaib!",
+        "Hebat, kan?",
+        "Kuis! Bagian tubuh apa yang membantu katak menelan?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di awal video, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Katak menelan makanan pakai bola matanya!",
+        "Hari ini ada 6 fakta seru tentang katak.",
+        "Fakta pertama, ya, soal mata tadi.",
+        "Saat katak menelan, matanya turun ke dalam mulut.",
+        "Mata itu membantu mendorong makanan ke tenggorokan.",
+        "Lucu sekali, kan?",
+        "Fakta ke-2 adalah lidahnya yang hebat.",
+        "Ujung lidah katak terlipat ke arah tenggorokan.",
+        "Saat ada serangga lewat, lidahnya melesat keluar.",
+        "Lidahnya lengket, jadi mangsa langsung menempel.",
+        "Semuanya terjadi dalam sekejap mata.",
+        "Fakta ke-3, katak bernapas lewat kulit.",
+        "Kulitnya licin dan lembap.",
+        "Saat berada di dalam air, katak hanya bernapas lewat kulit.",
+        "Karena itu, kulit katak harus selalu lembap.",
+        "Fakta ke-4, katak muda bernama berudu.",
+        "Berudu bernapas dengan insang seperti ikan.",
+        "Setelah besar, katak dewasa memakai paru-paru dan kulit.",
+        "Perubahan bentuk ini disebut metamorfosis, dan sungguh ajaib!",
+        "Fakta ke-5, ada katak panah beracun.",
+        "Racunnya berasal dari serangga yang mereka makan.",
+        "Warna cerahnya adalah tanda peringatan bagi pemangsa.",
+        "Tapi fakta ke-6 lebih manis lagi!",
+        "Beberapa katak panah membawa berudunya di punggung.",
+        "Mereka mengantar anaknya ke kolam kecil.",
+        "Mata, lidah, dan kulit katak bekerja sama dengan baik.",
+        "Setiap bagian tubuh katak punya tugas istimewa.",
+        "Dari berudu kecil, mereka tumbuh jadi pemburu serangga.",
+        "Wah, katak benar-benar hewan yang ajaib!",
+        "Hebat, kan?",
+        "Kuis! Bagian tubuh apa yang membantu katak menelan?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di awal video, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "durasi_detik": 96,
+      "caption": "Kenapa katak berkedip saat menelan makanan? 6 fakta seru katak! 🐸",
+      "hashtags": [
+        "#faktaseru",
+        "#katak",
+        "#hewan"
+      ],
+      "sumber": [
+        {
+          "nama": "AMNH: Frog Eyes",
+          "url": "https://www.amnh.org/exhibitions/frogs-a-chorus-of-colors/a-frog-s-life/frog-eyes"
+        },
+        {
+          "nama": "Live Science: Freaky Frog Facts",
+          "url": "https://www.livescience.com/49406-freaky-frog-facts.html"
+        },
+        {
+          "nama": "Britannica: Frog and toad",
+          "url": "https://www.britannica.com/animal/Anura"
+        },
+        {
+          "nama": "Britannica Kids: Frog",
+          "url": "https://kids.britannica.com/kids/article/frog/353154"
+        },
+        {
+          "nama": "Britannica: Poison frog",
+          "url": "https://www.britannica.com/animal/poison-frog"
+        },
+        {
+          "nama": "San Diego Zoo: Poison Frog",
+          "url": "https://animals.sandiegozoo.org/animals/poison-frog"
+        },
+        {
+          "nama": "San Diego Zoo: Magical Metamorphosis",
+          "url": "https://blogs.sandiegozoo.org/zoonooz/magical-metamorphosis"
+        }
+      ],
+      "youtube": {
+        "judul": "🐸 Kenapa katak berkedip saat menelan makanan? #Shorts",
+        "deskripsi": "Katak punya mata, lidah, dan kulit yang luar biasa. Yuk kenali 6 fakta serunya!\n\nFakta serunya:\n1. Katak memakai bola matanya untuk membantu menelan.\n2. Lidahnya terlipat dan lengket, melesat saat ada mangsa.\n3. Katak bernapas lewat kulit yang lembap.\n4. Berudu bernapas dengan insang, katak dewasa dengan paru-paru dan kulit.\n5. Racun katak panah berasal dari serangga yang dimakannya.\n6. Sebagian katak panah membawa berudunya di punggung.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: AMNH, Live Science, Britannica, San Diego Zoo",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "katak",
+          "hewan",
+          "fakta katak",
+          "berudu",
+          "katak panah",
+          "belajar anak",
+          "fakta hewan"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Hewan",
+      "judul": "5 fakta seru kolibri: sayap secepat kilat, terbang mundur, tidur hemat energi",
+      "ringkasan": "Kolibri mengepakkan sayap puluhan kali per detik, bisa terbang mundur dan melayang, jantungnya berdetak ratusan kali per menit, bisa tidur hemat energi saat malam dingin, dan lidahnya menyedot nektar dengan cepat.",
+      "status_fakta": "resmi",
+      "hook_formula": "Angka + rasa penasaran",
+      "hook": {
+        "judul": "Burung mana yang bisa terbang mundur?",
+        "tiga_detik": "Ada burung yang sayapnya mengepak puluhan kali sedetik!",
+        "layar": "SAYAP SUPER CEPAT!",
+        "visual": "A tiny hummingbird hovering in front of a red flower with blurred wings, close-up"
+      },
+      "hook_layar": "SAYAP SUPER CEPAT!",
+      "skor_viral": 8,
+      "jam_posting": "19:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SAYAP SUPER CEPAT!",
+          "visual": "kolibri"
+        },
+        {
+          "t": "0:03",
+          "teks": "5 FAKTA SERU KOLIBRI",
+          "visual": "angka 5"
+        },
+        {
+          "t": "0:07",
+          "teks": "#1 SAYAP BERDENGUNG",
+          "visual": "sayap"
+        },
+        {
+          "t": "0:16",
+          "teks": "#2 BISA TERBANG MUNDUR",
+          "visual": "mundur"
+        },
+        {
+          "t": "0:22",
+          "teks": "MELAYANG DIAM!",
+          "visual": "melayang"
+        },
+        {
+          "t": "0:27",
+          "teks": "#3 JANTUNG KENCANG",
+          "visual": "jantung"
+        },
+        {
+          "t": "0:35",
+          "teks": "#4 TIDUR HEMAT ENERGI",
+          "visual": "malam"
+        },
+        {
+          "t": "0:47",
+          "teks": "#5 LIDAH PENANGKAP",
+          "visual": "lidah"
+        },
+        {
+          "t": "0:56",
+          "teks": "MINUM NEKTAR!",
+          "visual": "bunga"
+        },
+        {
+          "t": "1:22",
+          "teks": "KUIS!",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "1:31",
+          "teks": "SUBSCRIBE!",
+          "visual": "logo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A tiny hummingbird hovering in front of a red flower with wings blurred by motion, close-up, soft background"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "Hummingbird wings frozen in motion in bright sunlight, macro photo"
+        },
+        {
+          "kalimat": 5,
+          "3d": "alam",
+          "prompt": "A hummingbird flying backward away from a pink flower in a green garden, sharp photo"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A hummingbird hovering perfectly still in mid-air beside a flower, side view"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A small hummingbird perched on a thin branch, chest feathers shining green, macro photo"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "A hummingbird resting on a branch at night in cool blue moonlight, fluffed feathers"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A hummingbird with its tongue out sipping nectar from an orange flower, macro photo"
+        },
+        {
+          "kalimat": 20,
+          "3d": "alam",
+          "prompt": "A garden full of colorful flowers with sunlight, a hummingbird flying near"
+        },
+        {
+          "kalimat": 28,
+          "prompt": "A child and a parent watching a hummingbird at a flower garden, warm light"
+        }
+      ],
+      "naskah_vo": [
+        "Ada burung yang sayapnya mengepak puluhan kali sedetik!",
+        "Namanya burung kolibri, dan ini lima fakta serunya.",
+        "Fakta pertama, sayapnya sangat cepat.",
+        "Sayap kolibri bisa mengepak puluhan kali dalam satu detik.",
+        "Karena itu, sayapnya tampak buram dan berdengung.",
+        "Fakta kedua, kolibri bisa terbang mundur.",
+        "Burung lain tidak punya gigi mundur seperti ini.",
+        "Kolibri juga bisa melayang diam di udara.",
+        "Wah, seperti helikopter mini!",
+        "Fakta ketiga, jantungnya berdetak sangat kencang.",
+        "Saat terbang, jantungnya berdetak ratusan kali tiap menit.",
+        "Jantungmu jauh lebih santai, ya.",
+        "Tapi fakta keempat lebih unik lagi!",
+        "Saat malam sangat dingin, kolibri bisa tidur hemat energi.",
+        "Detak jantung dan napasnya melambat sekali.",
+        "Suhu tubuhnya juga turun, supaya tenaganya tidak habis.",
+        "Fakta kelima ada di lidahnya.",
+        "Lidah kolibri bekerja seperti sarung tangan penangkap bola.",
+        "Lidah itu menjilat nektar bunga berkali-kali tiap detik.",
+        "Dalam sehari, kolibri bisa minum nektar lebih berat dari tubuhnya.",
+        "Nektar adalah cairan manis di dalam bunga.",
+        "Karena itu, kolibri selalu sibuk mencari bunga.",
+        "Tubuh kolibri sangat kecil, tapi tenaganya luar biasa.",
+        "Sayap, jantung, dan lidahnya semuanya bekerja super cepat.",
+        "Itulah sebabnya kolibri begitu istimewa.",
+        "Pantas saja banyak orang kagum pada kolibri.",
+        "Wah, burung mungil yang penuh kejutan!",
+        "Hebat, kan?",
+        "Kuis! Burung apa yang bisa terbang mundur?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya sudah kamu dengar tadi, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Ada burung yang sayapnya mengepak puluhan kali sedetik!",
+        "Namanya burung kolibri, dan ini 5 fakta serunya.",
+        "Fakta pertama, sayapnya sangat cepat.",
+        "Sayap kolibri bisa mengepak puluhan kali dalam satu detik.",
+        "Karena itu, sayapnya tampak buram dan berdengung.",
+        "Fakta ke-2, kolibri bisa terbang mundur.",
+        "Burung lain tidak punya gigi mundur seperti ini.",
+        "Kolibri juga bisa melayang diam di udara.",
+        "Wah, seperti helikopter mini!",
+        "Fakta ke-3, jantungnya berdetak sangat kencang.",
+        "Saat terbang, jantungnya berdetak ratusan kali tiap menit.",
+        "Jantungmu jauh lebih santai, ya.",
+        "Tapi fakta ke-4 lebih unik lagi!",
+        "Saat malam sangat dingin, kolibri bisa tidur hemat energi.",
+        "Detak jantung dan napasnya melambat sekali.",
+        "Suhu tubuhnya juga turun, supaya tenaganya tidak habis.",
+        "Fakta ke-5 ada di lidahnya.",
+        "Lidah kolibri bekerja seperti sarung tangan penangkap bola.",
+        "Lidah itu menjilat nektar bunga berkali-kali tiap detik.",
+        "Dalam sehari, kolibri bisa minum nektar lebih berat dari tubuhnya.",
+        "Nektar adalah cairan manis di dalam bunga.",
+        "Karena itu, kolibri selalu sibuk mencari bunga.",
+        "Tubuh kolibri sangat kecil, tapi tenaganya luar biasa.",
+        "Sayap, jantung, dan lidahnya semuanya bekerja super cepat.",
+        "Itulah sebabnya kolibri begitu istimewa.",
+        "Pantas saja banyak orang kagum pada kolibri.",
+        "Wah, burung mungil yang penuh kejutan!",
+        "Hebat, kan?",
+        "Kuis! Burung apa yang bisa terbang mundur?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya sudah kamu dengar tadi, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "durasi_detik": 94,
+      "caption": "Burung mana yang bisa terbang mundur? 5 fakta seru kolibri! 🐦",
+      "hashtags": [
+        "#faktaseru",
+        "#kolibri",
+        "#hewan"
+      ],
+      "sumber": [
+        {
+          "nama": "Britannica: Hummingbird",
+          "url": "https://www.britannica.com/animal/hummingbird"
+        },
+        {
+          "nama": "National Geographic: Hummingbird secrets",
+          "url": "https://www.nationalgeographic.com/magazine/article/hummingbird-secrets-speed-worlds-smallest-bird"
+        },
+        {
+          "nama": "Audubon: Where do hummingbirds get all that energy?",
+          "url": "https://www.audubon.org/magazine/where-do-hummingbirds-get-all-energy"
+        },
+        {
+          "nama": "San Diego Zoo: Hummingbird",
+          "url": "https://animals.sandiegozoo.org/animals/hummingbird"
+        },
+        {
+          "nama": "Britannica Kids: Hummingbird",
+          "url": "https://kids.britannica.com/students/article/hummingbird/274986"
+        }
+      ],
+      "youtube": {
+        "judul": "🐦 Burung mana yang bisa terbang mundur? #Shorts",
+        "deskripsi": "Kolibri adalah burung mungil dengan kemampuan luar biasa. Yuk kenali 5 fakta serunya!\n\nFakta serunya:\n1. Sayapnya mengepak puluhan kali dalam satu detik.\n2. Kolibri bisa terbang mundur dan melayang.\n3. Jantungnya berdetak ratusan kali per menit saat terbang.\n4. Saat malam dingin, kolibri bisa tidur hemat energi.\n5. Lidahnya menjilat nektar dengan cepat.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Britannica, National Geographic, Audubon, San Diego Zoo",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "kolibri",
+          "burung",
+          "fakta kolibri",
+          "hewan",
+          "terbang mundur",
+          "belajar anak",
+          "fakta hewan"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}
