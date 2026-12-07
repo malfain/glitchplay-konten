@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Shift selesai",
-      "t": "2026-12-08T04:08:04+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-08T05:07:58+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,9 +71,9 @@
       "t": "2026-12-07T07:41:14+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset dalil Eps 8-10 selesai",
-      "t": "2026-12-08T04:08:04+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta katak & kolibri",
+      "t": "2026-12-08T05:07:58+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T05:07:58+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta katak & kolibri"
+    },
+    {
+      "t": "2026-12-08T05:07:58+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-08T04:27:02+07:00",
       "agen": "asisten",
@@ -426,18 +436,8 @@
       "t": "2026-12-07T06:05:47+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-07T05:24:21+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-07T05:18:14+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 6 fakta seru hiu: tulang rawan, ku"
     }
   ],
-  "updated_at": "2026-12-08T04:27:02+07:00",
+  "updated_at": "2026-12-08T05:07:58+07:00",
   "kesimpulan_t": "2026-12-08T04:08:04+07:00"
 }
