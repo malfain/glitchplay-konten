@@ -1,24 +1,25 @@
 {
   "run": {
     "date": "2026-12-08",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2026-12-08T06:05:51+07:00",
-    "finished_at": null
+    "finished_at": "2026-12-08T06:15:13+07:00"
   },
   "tasks": {
-    "antri": 10,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 10
   },
   "kesimpulan_bos": [
-    "[Anak] 2 konten: katak (16:00) & kolibri (19:00)",
-    "Semua fakta dicek di 2+ sumber tepercaya"
+    "5 reel + 5 postingan gambar siap: PoE 2 gratis 11 Des, Roblox Natal, Clash Royale S90, LoL 26.24, Battlefield 6 Frozen Aces.",
+    "Urutan posting: reel 08:00-21:00, gambar 07:00-20:30 sesuai jam_posting.",
+    "Catatan: IGN SEA tidak bisa diakses dari sesi cloud, 5 postingan gambar bersumber 4 situs lain (min. 2 per item). Tidak ada berita esports/streamer segar 48 jam yang lolos verifikasi 2 sumber, jadi semua segmen game."
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2026-12-08T06:15:13+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -41,9 +42,9 @@
       "t": "2026-12-08T06:15:08+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten terbit di Hasil",
+      "t": "2026-12-08T06:15:13+07:00"
     },
     "studio": {
       "status": "idle",
@@ -137,6 +138,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:15:13+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-12-08T06:15:13+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
+    {
+      "t": "2026-12-08T06:15:13+07:00",
+      "agen": "qc",
+      "pesan": "10 konten terbit di Hasil"
+    },
+    {
+      "t": "2026-12-08T06:15:13+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan & validasi JSON"
+    },
     {
       "t": "2026-12-08T06:15:10+07:00",
       "agen": "affiliate",
@@ -416,28 +437,8 @@
       "t": "2026-12-07T07:41:14+07:00",
       "agen": "gk_editor",
       "pesan": "07 Des: selesai"
-    },
-    {
-      "t": "2026-12-07T07:41:14+07:00",
-      "agen": "yt_editor",
-      "pesan": "07 Des: selesai"
-    },
-    {
-      "t": "2026-12-07T07:41:14+07:00",
-      "agen": "editor",
-      "pesan": "07 Des: selesai"
-    },
-    {
-      "t": "2026-12-07T06:23:51+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-07T06:23:43+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Primmie masuk Paper Rex, PatMen ke"
     }
   ],
-  "updated_at": "2026-12-08T06:15:10+07:00",
-  "kesimpulan_t": "2026-12-08T05:09:49+07:00"
+  "updated_at": "2026-12-08T06:15:13+07:00",
+  "kesimpulan_t": "2026-12-08T06:15:13+07:00"
 }
