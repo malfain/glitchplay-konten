@@ -47,9 +47,9 @@
       "t": "2026-12-08T06:15:13+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-08",
-      "t": "2026-12-08T06:17:00+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-08T06:28:10+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -138,6 +138,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:28:10+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-08T06:28:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Pokémon Pokopia dapat DLC Dazzling"
+    },
+    {
+      "t": "2026-12-08T06:27:57+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Stage Tour, game ritme gitar ala G"
+    },
+    {
+      "t": "2026-12-08T06:27:52+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Ancestors: The Humankind Odyssey d"
+    },
+    {
+      "t": "2026-12-08T06:27:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Game Pass: The Precinct 8 Desember"
+    },
+    {
+      "t": "2026-12-08T06:27:39+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Brawl Stars Brawlidays: Rey atau R"
+    },
+    {
+      "t": "2026-12-08T06:25:37+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Battlefield 6 Frozen Aces rilis 8 "
+    },
+    {
+      "t": "2026-12-08T06:23:37+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: League of Legends patch 26.24 jadi"
+    },
+    {
+      "t": "2026-12-08T06:21:14+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Clash Royale Season 90 bawa Barbar"
+    },
+    {
+      "t": "2026-12-08T06:19:11+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Event Natal Roblox 2026 serentak: "
+    },
+    {
+      "t": "2026-12-08T06:17:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Path of Exile 2 rilis 1.0 gratis 1"
+    },
     {
       "t": "2026-12-08T06:17:00+07:00",
       "agen": "studio",
@@ -382,63 +437,8 @@
       "t": "2026-12-07T12:23:22+07:00",
       "agen": "gk_animator",
       "pesan": "Render animasi 3D: How Do Penguins Stay Warm?"
-    },
-    {
-      "t": "2026-12-07T12:16:22+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Guess the Animal!"
-    },
-    {
-      "t": "2026-12-07T12:10:38+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Could We Live on Mars?"
-    },
-    {
-      "t": "2026-12-07T12:08:43+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "lolos 2026-12-08"
-    },
-    {
-      "t": "2026-12-07T12:08:43+07:00",
-      "agen": "gk_penulis",
-      "pesan": "3 cerita 2026-12-08"
-    },
-    {
-      "t": "2026-12-07T12:08:08+07:00",
-      "agen": "gk_penulis",
-      "pesan": "menulis 3 cerita 2026-12-08"
-    },
-    {
-      "t": "2026-12-07T07:53:48+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-07T07:48:54+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 6 fakta seru hiu: tulang rawan, ku"
-    },
-    {
-      "t": "2026-12-07T07:43:30+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 6 fakta seru Neptunus: angin terce"
-    },
-    {
-      "t": "2026-12-07T07:43:28+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-07"
-    },
-    {
-      "t": "2026-12-07T07:41:14+07:00",
-      "agen": "an_strategi",
-      "pesan": "07 Des: selesai"
-    },
-    {
-      "t": "2026-12-07T07:41:14+07:00",
-      "agen": "analis",
-      "pesan": "07 Des: selesai"
     }
   ],
-  "updated_at": "2026-12-08T06:17:00+07:00",
+  "updated_at": "2026-12-08T06:28:10+07:00",
   "kesimpulan_t": "2026-12-08T06:15:13+07:00"
 }
