@@ -51,9 +51,9 @@
       "t": "2026-12-08T06:05:51+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking skor viral, hook & jam posting",
-      "t": "2026-12-08T06:08:36+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-08T06:15:03+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -137,6 +137,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T06:15:03+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-12-08T06:08:36+07:00",
       "agen": "strategist",
@@ -431,13 +436,8 @@
       "t": "2026-12-07T06:18:45+07:00",
       "agen": "studio",
       "pesan": "Render video 4/10: Diablo IV bisa dimainkan gratis sa"
-    },
-    {
-      "t": "2026-12-07T06:16:15+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Kejuaraan dunia esports IESF digel"
     }
   ],
-  "updated_at": "2026-12-08T06:08:36+07:00",
+  "updated_at": "2026-12-08T06:15:03+07:00",
   "kesimpulan_t": "2026-12-08T05:09:49+07:00"
 }
