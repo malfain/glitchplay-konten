@@ -1,0 +1,375 @@
+{
+  "tanggal": "2026-12-08",
+  "items": [
+    {
+      "id": "live-on-mars",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Could We Live on Mars?",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Bubbles, I packed my bags! I want to live on Mars!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "narrator",
+          "teks": "Mars is the red planet. It is the fourth planet from the Sun."
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "bubbles",
+          "teks": "A day on Mars is called a sol. It is a little longer than our day."
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "A sol is about 24 hours and 40 minutes.",
+          "kartu": {
+            "besar": "24 h 40 min",
+            "kecil": "One day on Mars ⏰"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow! So I get 40 extra minutes to play every day!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "narrator",
+          "teks": "A year on Mars is much longer than a year on Earth. It takes about 687 Earth days.",
+          "kartu": {
+            "besar": "About 687",
+            "kecil": "Earth days in one Mars year 📅"
+          }
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "bubbles",
+          "teks": "Mars is far from the Sun, so it is very, very cold there."
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "The air on Mars is thin, and people could not breathe it. We would need a special suit."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "No beach, no pizza, and I need a space suit? Hmm...",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "But robots called rovers are exploring Mars right now. They take pictures and study the rocks."
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "glitchy",
+          "teks": "Earth is our home. Let's take good care of it!",
+          "ekspresi": "wow"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Could We Live on Mars? 🚀🔴 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy wants to move to Mars. Bubbles shares what life on the red planet would be like.\n\n⏰ A day on Mars is about 24 hours and 40 minutes\n📅 A year on Mars is about 687 Earth days\n🥶 Mars is far from the Sun, so it is very cold\n🤖 Robots called rovers explore Mars for us\n\nFind out next time! 👋\n#kids #learning #funfacts #space #mars #glitchplaykids",
+        "tags": [
+          "could we live on mars",
+          "mars for kids",
+          "space for kids",
+          "science for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/space-astronomy/how-long-day-on-mars"
+        },
+        {
+          "nama": "Sky at Night Magazine",
+          "url": "https://skyatnightmagazine.com/space-science/how-long-day-on-mars"
+        },
+        {
+          "nama": "Universe Today",
+          "url": "https://www.universetoday.com/articles/how-long-is-a-year-on-mars"
+        },
+        {
+          "nama": "NASA JPL",
+          "url": "https://www.jpl.nasa.gov/videos/mars-in-a-minute-how-long-is-a-year-on-mars/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; 'about' added to rounded numbers; 24 h 40 min matches card, line and description; 687 days consistent; no comment prompts"
+        ]
+      }
+    },
+    {
+      "id": "guess-narwhal",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, who is hiding inside today?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live in the cold Arctic sea, where there is lots of ice.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Cold, icy Arctic sea 🧊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Brr! That sounds chilly. Give us another clue!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I am a whale, and I sing and click under the water.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "A whale that clicks and sings 🎶"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A whale? Wait, one more clue, please!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! I have a super long spiral tooth that looks like a unicorn horn!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "A spiral unicorn tooth 🦄"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a narwhal!",
+          "hewan": "narwhal",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "The narwhal's long tusk is really a tooth! It can be 8 to 9 feet long.",
+          "hewan": "narwhal",
+          "kartu": {
+            "besar": "8–9 feet",
+            "kecil": "Length of a narwhal tusk 📏"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "The tusk is full of tiny nerve endings. It helps the narwhal feel the sea around it!",
+          "kartu": {
+            "besar": "Millions",
+            "kecil": "of tiny nerve endings in one tusk ✨"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "A unicorn tooth that can feel the ocean? That is so cool!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Narwhals live in the Arctic, where the water is very cold. Clean seas help them stay safe."
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Let's keep the ocean clean for narwhals!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🦄🐋 Who Has a Unicorn Tooth? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles give three clues. Can you guess the animal in the mystery box?\n\n🦄 A narwhal's tusk is a long spiral tooth\n📏 A tusk can be 8 to 9 feet long\n✨ The tusk has millions of tiny nerve endings\n🧊 Narwhals live in the cold Arctic sea\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #narwhal #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "narwhal",
+          "narwhal for kids",
+          "animals for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/story/2014/03/secrets-of-the-narwhal-tusk/"
+        },
+        {
+          "nama": "PBS NOVA",
+          "url": "https://www.pbs.org/wgbh/nova/article/narwhal-tusks-are-actually-nerve-rich-teeth"
+        },
+        {
+          "nama": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smithsonian-institution/does-narwhals-majestic-tusk-have-point-180964245/"
+        },
+        {
+          "nama": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/sense-and-sensitivity/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Clues simplified for ages 4-10; tusk length '8 to 9 feet' matches card and description; no comment prompts"
+        ]
+      }
+    },
+    {
+      "id": "penguin-warm",
+      "format": "musiman",
+      "seri": "Glitchy's Big Questions",
+      "judul": "How Do Penguins Stay Warm?",
+      "baris": [
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Brr! It is snowy and freezing! Bubbles, how do penguins stay warm?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "Emperor penguins live in Antarctica. It is one of the coldest places on Earth."
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "They wear thick, tight feathers, like a puffy winter coat."
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "But the best trick is a big penguin hug!",
+          "hewan": "penguin",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Penguins stand close together in a group called a huddle. It cuts their heat loss by about half.",
+          "kartu": {
+            "besar": "About half",
+            "kecil": "Heat loss saved in a huddle 🔥"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Wow! A giant warm hug made of penguins!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "The ones in the middle are warmest. So the penguins take turns moving to the middle!"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "Everyone gets a turn to be nice and cozy.",
+          "hewan": "penguin"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "That is so fair! Sharing is a great way to keep warm."
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Penguins need ice and cold seas to live. We can help by taking care of our planet."
+        },
+        {
+          "adegan": "kota",
+          "siapa": "glitchy",
+          "teks": "I will wear my warm hat and share a big hug today!",
+          "ekspresi": "wow"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "How Do Penguins Stay Warm in the Snow? 🐧❄️ | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy is freezing in the snow! Bubbles shows how penguins stay warm with a big group hug.\n\n🐧 Emperor penguins live in cold Antarctica\n🔥 A huddle cuts heat loss by about half\n🔄 Penguins take turns moving to the warm middle\n🧥 Thick feathers are like a winter coat\n\nFind out next time! 👋\n#kids #learning #funfacts #penguins #winter #glitchplaykids",
+        "tags": [
+          "how do penguins stay warm",
+          "penguins for kids",
+          "winter for kids",
+          "animals for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Live Science",
+          "url": "https://www.livescience.com/14425-penguins-physics-shuffle-huddles.html"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/110615-antarctica-emperor-penguins-huddle-vin-video"
+        },
+        {
+          "nama": "Australian Antarctic Division",
+          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+        },
+        {
+          "nama": "The Conversation",
+          "url": "https://theconversation.com/curious-kids-how-can-penguins-stay-warm-in-the-freezing-cold-waters-of-antarctica-116831"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Used 'about half' consistently in line, card and description; avoided disputed huddle temperatures; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
