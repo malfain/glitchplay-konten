@@ -1,0 +1,52 @@
+# Manual: (re)assemble a Kisah Nabi season into one long 16:9 video on the GitHub runner (tools/gabung_sirah.py),
+# so the Mac can be closed. The video goes to the release sirah-gabung-s<N>; the manifest is committed.
+name: Gabung season Kisah Nabi
+
+on:
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Nomor season"
+        required: true
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  gabung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Whisper model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: render-cache-${{ github.run_id }}
+          restore-keys: render-cache-
+      - name: Dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q certifi faster-whisper numpy
+      - name: Gabung
+        env:
+          GP_RELEASE: "1"
+          GH_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          git config user.name "GlitchPlay Studio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          .venv/bin/python tools/gabung_sirah.py --season "${{ inputs.season }}" --force
+          tools/publish.sh "video: gabung season ${{ inputs.season }} (tanpa sisipan subscribe/pembuka)"
