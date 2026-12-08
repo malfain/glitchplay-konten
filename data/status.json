@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Akhirat Eps 11-13 terbit",
-      "t": "2026-12-09T04:10:06+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas ke Divisi YouTube",
+      "t": "2026-12-09T05:08:16+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,9 +71,9 @@
       "t": "2026-12-08T07:41:52+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 dalil terverifikasi",
-      "t": "2026-12-09T04:08:22+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta bintang & kanguru",
+      "t": "2026-12-09T05:08:16+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-09T05:08:16+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta bintang & kanguru"
+    },
+    {
+      "t": "2026-12-09T05:08:16+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas ke Divisi YouTube"
+    },
     {
       "t": "2026-12-09T04:26:59+07:00",
       "agen": "asisten",
@@ -426,18 +436,8 @@
       "t": "2026-12-08T06:05:51+07:00",
       "agen": "bos",
       "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-08T06:05:51+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-08T05:23:24+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-09T04:26:59+07:00",
+  "updated_at": "2026-12-09T05:08:16+07:00",
   "kesimpulan_t": "2026-12-09T04:10:06+07:00"
 }
