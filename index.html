@@ -209,6 +209,13 @@
   .hq-zone span { height: 15px; padding: 0 5px; border-radius: 6px; background: #ecf5ff; color: #0b5cad; font-size: 9px; display: inline-flex; align-items: center; }
   .hq-zone span[hidden] { display: none; }
   .hq-zone.covered { visibility: hidden !important; }
+  .hq-zone[hidden] { display: none !important; }
+  /* desk-cluster team sign: bigger, dark, the team name of the people sitting below it */
+  .hq-zone.hq-desk-sign { background: #1d2b53; color: #fff; border-color: #1d2b53; font-size: 11px; padding: 3px 9px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.18); }
+  .hq-zone.hq-desk-sign::before { display: none; }
+  .hq-zone.hq-desk-sign b { font-weight: 700; }
+  .hq-labels.compact .hq-zone.hq-desk-sign { font-size: 9px; padding: 2px 6px; }
+  .hq-labels.tiny .hq-zone.hq-desk-sign { font-size: 7.5px; padding: 1px 5px; }
   /* small screens, zoomed out: agent labels shrink to emoji + colour dot so the floor stays visible */
   .hq-labels.compact .hq-label { padding: 2px 4px; gap: 3px; border-radius: 9px; }
   .hq-labels.compact .hq-label b { font-size: 9.5px; }
@@ -652,29 +659,29 @@
 <script>
 const AGENTS = {
   bos:        { nama: "Bos Glitch", peran: "CEO", emoji: "👑", tugas: "Membagi tugas ke tim, memantau jalannya shift, menulis Kesimpulan Bos." },
-  radar:      { nama: "Radar", peran: "Riset Berita", emoji: "📡", tugas: "Mencari kandidat berita 24–48 jam terakhir: game & esports/streamer viral untuk 5 reel (sumber biasa, bukan IGN), berita game dari IGN SEA untuk 5 postingan gambar." },
-  detektif:   { nama: "Detektif", peran: "Cek Fakta", emoji: "🔍", tugas: "Memastikan tiap fakta ada di minimal 2 situs berbeda, membuang yang lemah, dan mengecek topik tidak berulang (cek_topik)." },
-  strategist: { nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih 10 topik berbeda (5 reel + 5 gambar) yang lagi trending, menentukan hook 3 lapis, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
-  narator:    { nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
-  copywriter: { nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
-  affiliate:  { nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memilih produk dari 🛒 Katalog Affiliate-mu yang paling cocok untuk tiap konten IG; Studio memasangnya di semua konten (slide ke-2 carousel & kartu di akhir reel) dengan link affiliate-mu." },
-  editor:     { nama: "Editor IG", peran: "Cek & Jadwal Instagram", emoji: "📮", tugas: "Memeriksa setiap konten IG yang jadi (frame video, slide, caption, fakta, tidak dobel) lalu menjadwalkannya di Postdun; yang gagal diperbaiki otomatis." },
-  yt_riset:   { nama: "Riset YT", peran: "Riset & Cek Fakta YouTube", emoji: "🔭", tugas: "Memilih tema fakta anak dan episode kisah Nabi berikutnya, lalu memverifikasi setiap fakta dari sumber yang sahih." },
-  yt_naskah:  { nama: "Penulis Naskah YT", peran: "Naskah YouTube", emoji: "📝", tugas: "Menulis hook 3 lapis, naskah narator, storyboard, judul & deskripsi YouTube untuk fakta anak dan kisah Nabi ﷺ." },
-  yt_qc:      { nama: "QC YT", peran: "Editor YouTube", emoji: "🧐", tugas: "Mengecek aturan YouTube (Made for Kids, adab kisah Nabi ﷺ, panjang naskah), memvalidasi data, lalu menerbitkan ke menu Hasil." },
-  yt_editor:  { nama: "Editor YT", peran: "Cek & Jadwal YouTube", emoji: "📺", tugas: "Memeriksa video YouTube yang jadi (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, gambar cocok topik, tidak dobel di channel) lalu menjadwalkannya di Postdun." },
-  tt_kurator: { nama: "Kurator TikTok", peran: "Urutan Episode", emoji: "🎯", tugas: "Memilih video kisah Nabi berikutnya untuk TikTok @glitch_play0, menjaga urutan episode (mulai Eps 1) dan 6 tayangan per hari sampai menyusul YouTube. Sedang dijeda: TikTok belum mengizinkan posting publik lewat Postdun." },
-  tt_copy:    { nama: "Copywriter TikTok", peran: "Caption TikTok", emoji: "🎵", tugas: "Menulis caption TikTok: judul episode, ringkasan singkat, dan hashtag #kisahnabi #fyp." },
-  tt_editor:  { nama: "Editor TikTok", peran: "Cek & Jadwal TikTok", emoji: "📲", tugas: "Memeriksa video TikTok (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, tidak dobel) lalu menjadwalkannya di Postdun." },
-  analis:     { nama: "Analis Data", peran: "Analisa Sosmed", emoji: "📊", tugas: "Mengumpulkan angka performa YouTube tiap hari: subscriber & views setiap Short di channel Kisah Nabi dan fakta anak (data publik)." },
-  an_strategi:{ nama: "Strategist Performa", peran: "Rekomendasi Konten", emoji: "📈", tugas: "Membaca hasil Analis Data: video & topik YouTube mana yang paling banyak ditonton, lalu memberi rekomendasi ke Divisi YouTube dan melaporkannya di rapat pagi." },
-  gk_penulis: { nama: "Penulis Cerita", peran: "Cerita Glitchplay Kids", emoji: "📖", tugas: "Setiap hari menulis 1 cerita animasi bahasa Inggris (Short) dan tiap Senin 1 episode panjang 16:9 (tayang Sabtu) untuk Glitchplay Kids (What if…?, Guess the Animal, Normal vs Extreme/musiman) dari tema yang sedang ramai di luar negeri, dengan fakta yang dicek 2 sumber." },
-  gk_bahasa:  { nama: "Editor Bahasa Inggris", peran: "Cek Bahasa Inggris", emoji: "🔤", tugas: "Memeriksa semua teks bahasa Inggris (naskah, kartu, judul, deskripsi): tata bahasa & ejaan American English, kalimat natural untuk anak 4–10, tanpa ajakan berkomentar (Made for Kids)." },
-  gk_animator:{ nama: "Animator 3D", peran: "Render Animasi 3D", emoji: "🎨", tugas: "Menyuarakan cerita (Glitchy, Bubbles, Narrator) dan merender animasi 3D di server GitHub, tanpa kuota gambar AI." },
-  gk_editor:  { nama: "Editor Kids", peran: "Cek & Jadwal Glitchplay Kids", emoji: "🌍", tugas: "Memeriksa video animasi yang jadi (gambar, bahasa Inggris, aman untuk anak) lalu menjadwalkannya di channel YouTube Glitchplay Kids jam 06:00–08:00 WIB (sore hari di AS)." },
-  qc:         { nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
-  asisten:    { nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
-  studio:     { nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
+  radar:      { orang: "Raka", nama: "Radar", peran: "Riset Berita", emoji: "📡", tugas: "Mencari kandidat berita 24–48 jam terakhir: game & esports/streamer viral untuk 5 reel (sumber biasa, bukan IGN), berita game dari IGN SEA untuk 5 postingan gambar." },
+  detektif:   { orang: "Sinta", nama: "Detektif", peran: "Cek Fakta", emoji: "🔍", tugas: "Memastikan tiap fakta ada di minimal 2 situs berbeda, membuang yang lemah, dan mengecek topik tidak berulang (cek_topik)." },
+  strategist: { orang: "Dimas", nama: "Strategist", peran: "Content Strategist", emoji: "🚀", tugas: "Memilih 10 topik berbeda (5 reel + 5 gambar) yang lagi trending, menentukan hook 3 lapis, ending loop, dan jam posting terbaik supaya peluang FYP naik." },
+  narator:    { orang: "Nadia", nama: "Narator", peran: "Penulis Naskah", emoji: "🎙️", tugas: "Menulis hook, naskah VO untuk TTS, dan teks layar untuk 5 reel; memilih gambar asli (Steam/trailer/YouTube resmi) untuk 5 postingan gambar." },
+  copywriter: { orang: "Fajar", nama: "Copywriter", peran: "Caption", emoji: "✍️", tugas: "Menulis judul cover, caption yang bikin penasaran (postingan gambar: penjelasan isi berita 5–8 kalimat) + 3–5 hashtag." },
+  affiliate:  { orang: "Ayu", nama: "Shopee Affiliate", peran: "Kurator Produk", emoji: "🛒", tugas: "Memilih produk dari 🛒 Katalog Affiliate-mu yang paling cocok untuk tiap konten IG; Studio memasangnya di semua konten (slide ke-2 carousel & kartu di akhir reel) dengan link affiliate-mu." },
+  editor:     { orang: "Galih", nama: "Editor IG", peran: "Cek & Jadwal Instagram", emoji: "📮", tugas: "Memeriksa setiap konten IG yang jadi (frame video, slide, caption, fakta, tidak dobel) lalu menjadwalkannya di Postdun; yang gagal diperbaiki otomatis." },
+  yt_riset:   { orang: "Rina", nama: "Riset YT", peran: "Riset & Cek Fakta YouTube", emoji: "🔭", tugas: "Memilih tema fakta anak dan episode kisah Nabi berikutnya, lalu memverifikasi setiap fakta dari sumber yang sahih." },
+  yt_naskah:  { orang: "Yoga", nama: "Penulis Naskah YT", peran: "Naskah YouTube", emoji: "📝", tugas: "Menulis hook 3 lapis, naskah narator, storyboard, judul & deskripsi YouTube untuk fakta anak dan kisah Nabi ﷺ." },
+  yt_qc:      { orang: "Putri", nama: "QC YT", peran: "Editor YouTube", emoji: "🧐", tugas: "Mengecek aturan YouTube (Made for Kids, adab kisah Nabi ﷺ, panjang naskah), memvalidasi data, lalu menerbitkan ke menu Hasil." },
+  yt_editor:  { orang: "Arif", nama: "Editor YT", peran: "Cek & Jadwal YouTube", emoji: "📺", tugas: "Memeriksa video YouTube yang jadi (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, gambar cocok topik, tidak dobel di channel) lalu menjadwalkannya di Postdun." },
+  tt_kurator: { orang: "Maya", nama: "Kurator TikTok", peran: "Urutan Episode", emoji: "🎯", tugas: "Memilih video kisah Nabi berikutnya untuk TikTok @glitch_play0, menjaga urutan episode (mulai Eps 1) dan 6 tayangan per hari sampai menyusul YouTube. Sedang dijeda: TikTok belum mengizinkan posting publik lewat Postdun." },
+  tt_copy:    { orang: "Bima", nama: "Copywriter TikTok", peran: "Caption TikTok", emoji: "🎵", tugas: "Menulis caption TikTok: judul episode, ringkasan singkat, dan hashtag #kisahnabi #fyp." },
+  tt_editor:  { orang: "Laras", nama: "Editor TikTok", peran: "Cek & Jadwal TikTok", emoji: "📲", tugas: "Memeriksa video TikTok (Nabi ﷺ hanya berupa cahaya, tidak ada jubah putih, tidak dobel) lalu menjadwalkannya di Postdun." },
+  analis:     { orang: "Rizki", nama: "Analis Data", peran: "Analisa Sosmed", emoji: "📊", tugas: "Mengumpulkan angka performa YouTube tiap hari: subscriber & views setiap Short di channel Kisah Nabi dan fakta anak (data publik)." },
+  an_strategi:{ orang: "Dewi", nama: "Strategist Performa", peran: "Rekomendasi Konten", emoji: "📈", tugas: "Membaca hasil Analis Data: video & topik YouTube mana yang paling banyak ditonton, lalu memberi rekomendasi ke Divisi YouTube dan melaporkannya di rapat pagi." },
+  gk_penulis: { orang: "Citra", nama: "Penulis Cerita", peran: "Cerita Glitchplay Kids", emoji: "📖", tugas: "Setiap hari menulis 1 cerita animasi bahasa Inggris (Short) dan tiap Senin 1 episode panjang 16:9 (tayang Sabtu) untuk Glitchplay Kids (What if…?, Guess the Animal, Normal vs Extreme/musiman) dari tema yang sedang ramai di luar negeri, dengan fakta yang dicek 2 sumber." },
+  gk_bahasa:  { orang: "Andi", nama: "Editor Bahasa Inggris", peran: "Cek Bahasa Inggris", emoji: "🔤", tugas: "Memeriksa semua teks bahasa Inggris (naskah, kartu, judul, deskripsi): tata bahasa & ejaan American English, kalimat natural untuk anak 4–10, tanpa ajakan berkomentar (Made for Kids)." },
+  gk_animator:{ orang: "Hendra", nama: "Animator 3D", peran: "Render Animasi 3D", emoji: "🎨", tugas: "Menyuarakan cerita (Glitchy, Bubbles, Narrator) dan merender animasi 3D di server GitHub, tanpa kuota gambar AI." },
+  gk_editor:  { orang: "Tari", nama: "Editor Kids", peran: "Cek & Jadwal Glitchplay Kids", emoji: "🌍", tugas: "Memeriksa video animasi yang jadi (gambar, bahasa Inggris, aman untuk anak) lalu menjadwalkannya di channel YouTube Glitchplay Kids jam 06:00–08:00 WIB (sore hari di AS)." },
+  qc:         { orang: "Agus", nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
+  asisten:    { orang: "Wulan", nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
+  studio:     { orang: "Eko", nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
 };
 // 3 divisi (permintaan user, 1 Des 2026); Bos Glitch memimpin semuanya
 const DIVISI = [
@@ -1393,7 +1400,7 @@ function openTokenSheet(note = "") {
 function openAgent(id) {
   const a = AGENTS[id], s = agentState(id);
   const logs = (state.status.log || []).filter((l) => l.agen === id).slice(0, 8);
-  $("#sheetBody").innerHTML = `<div class="sheet-head"><div class="ava">${a.emoji}</div><div><div class="sheet-title">${esc(a.nama)}</div><div class="muted small">${esc(a.peran)} · <i class="dot ${dotClass(s.status)}" style="display:inline-block"></i> ${stLabel(s.status)}</div></div></div>
+  $("#sheetBody").innerHTML = `<div class="sheet-head"><div class="ava">${a.emoji}</div><div><div class="sheet-title">${esc(a.orang ? a.orang + " · " + a.nama : a.nama)}</div><div class="muted small">${esc(a.peran)} · <i class="dot ${dotClass(s.status)}" style="display:inline-block"></i> ${stLabel(s.status)}</div></div></div>
     <div class="card" style="margin-bottom:10px"><div class="small muted">Tugas</div><div>${esc(a.tugas)}</div></div>
     <div class="card" style="margin-bottom:10px"><div class="small muted">Sedang / terakhir</div><div>${esc(s.aktivitas)}</div><div class="small muted" style="margin-top:4px">${s.t ? ago(s.t) : ""}</div></div>
     <div class="small muted" style="margin:6px 0">Log terakhir</div>

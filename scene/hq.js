@@ -26,16 +26,17 @@ const DESK_DX = [-0.8, 0.8];
 const DESK_DX3 = [-1.6, 0, 1.6]; // three-desk cluster
 // divisions (user, 1–3 Des 2026): row A = Instagram (+ Analisa far east), row B west = YouTube, row B middle = TikTok,
 // row B east = Glitchplay Kids
+// `team`: the sign above each cluster (user, 8 Des 2026: people wear their own names, the job lives on the desk sign)
 const CLUSTERS = [
-  { x: -9.3, z: ROW_A, ids: ['radar', 'detektif'] },
-  { x: -3.1, z: ROW_A, ids: ['strategist', 'narator'] },
-  { x: 3.1, z: ROW_A, ids: ['copywriter', 'affiliate'] },
-  { x: 9.3, z: ROW_A, ids: ['qc', 'studio', 'editor'], dx: DESK_DX3 },
-  { x: -9.3, z: ROW_B, ids: ['yt_riset', 'yt_naskah', 'yt_qc'], dx: DESK_DX3 },
-  { x: -3.1, z: ROW_B, ids: ['asisten', 'yt_editor'] },
-  { x: 6.2, z: ROW_B, ids: ['tt_kurator', 'tt_copy', 'tt_editor'], dx: DESK_DX3 },
-  { x: 13.7, z: ROW_A, ids: ['analis', 'an_strategi'] },
-  { x: 12.35, z: ROW_B, ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], dx: [-2.4, -0.8, 0.8, 2.4] },
+  { x: -9.3, z: ROW_A, ids: ['radar', 'detektif'], team: '📸 IG · Riset & Cek Fakta' },
+  { x: -3.1, z: ROW_A, ids: ['strategist', 'narator'], team: '📸 IG · Strategi & Naskah' },
+  { x: 3.1, z: ROW_A, ids: ['copywriter', 'affiliate'], team: '📸 IG · Caption & Affiliate' },
+  { x: 9.3, z: ROW_A, ids: ['qc', 'studio', 'editor'], dx: DESK_DX3, team: '🎬 IG · Studio & Publikasi' },
+  { x: -9.3, z: ROW_B, ids: ['yt_riset', 'yt_naskah', 'yt_qc'], dx: DESK_DX3, team: '▶️ YouTube · Riset & Naskah' },
+  { x: -3.1, z: ROW_B, ids: ['asisten', 'yt_editor'], team: '🎞️ YouTube · Studio & Publikasi' },
+  { x: 6.2, z: ROW_B, ids: ['tt_kurator', 'tt_copy', 'tt_editor'], dx: DESK_DX3, team: '🎵 Divisi TikTok' },
+  { x: 13.7, z: ROW_A, ids: ['analis', 'an_strategi'], team: '📈 Divisi Analisa' },
+  { x: 12.35, z: ROW_B, ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], dx: [-2.4, -0.8, 0.8, 2.4], team: '🌍 Glitchplay Kids' },
 ];
 // [x, z] of each desk centre (monitor at -z, chair/seat at +z); the Bos works in the Ruang Owner
 const DESKS = { bos: [-12.4, 3.5] };
@@ -48,11 +49,11 @@ const SZ = 6; // south band (terrace / pantry / flex) starts here
 const CORE = { x0: -4.6, x1: 4.6, z0: -2.6, z1: 3.6 };
 
 const ZONES = [
-  { id: 'div_ig', name: '📸 Divisi Instagram', rect: [-12, 12, -11.6, -8.6], anchor: [0, 2.6, -11.7], count: true },
-  { id: 'div_yt', name: '▶️ Divisi YouTube', rect: [-12, -1.2, -8.0, -5.0], anchor: [-6.4, 2.4, -7.9], count: true },
-  { id: 'div_tt', name: '🎵 Divisi TikTok', rect: [3.4, 9.2, -8.0, -5.0], anchor: [6.2, 2.4, -7.9], count: true },
-  { id: 'div_an', name: '📈 Divisi Analisa', rect: [12.0, 15.6, -11.6, -8.6], anchor: [13.7, 2.4, -11.7], count: true },
-  { id: 'div_gk', name: '🌍 Glitchplay Kids', rect: [9.3, 15.6, -8.0, -5.0], anchor: [12.35, 2.4, -7.9], count: true },
+  { id: 'div_ig', name: '📸 Divisi Instagram', rect: [-12, 12, -11.6, -8.6], anchor: [0, 2.6, -11.7], count: true, hide: true },
+  { id: 'div_yt', name: '▶️ Divisi YouTube', rect: [-12, -1.2, -8.0, -5.0], anchor: [-6.4, 2.4, -7.9], count: true, hide: true },
+  { id: 'div_tt', name: '🎵 Divisi TikTok', rect: [3.4, 9.2, -8.0, -5.0], anchor: [6.2, 2.4, -7.9], count: true, hide: true },
+  { id: 'div_an', name: '📈 Divisi Analisa', rect: [12.0, 15.6, -11.6, -8.6], anchor: [13.7, 2.4, -11.7], count: true, hide: true },
+  { id: 'div_gk', name: '🌍 Glitchplay Kids', rect: [9.3, 15.6, -8.0, -5.0], anchor: [12.35, 2.4, -7.9], count: true, hide: true },
   { id: 'owner', name: 'Ruang Owner · Bos', rect: [X0, WX, 2.6, SZ], anchor: [-12.4, 2.7, 2.8] },
   { id: 'rapat14', name: 'Rapat besar', rect: [X0, WX, -4, -0.6], anchor: [-12.5, 2.5, -3.7] },
   { id: 'rapat8', name: 'Rapat 8 orang', rect: [X0, WX, -0.6, 2.6], anchor: [-12.5, 2.5, -0.4] },
@@ -822,8 +823,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     el.style.setProperty('--c', colors[id]);
     el.innerHTML = '<i></i><em></em><b></b><span>IDLE</span>';
     el.querySelector('em').textContent = agents[id].emoji;
-    el.querySelector('b').textContent = agents[id].nama;
-    el.setAttribute('aria-label', `${agents[id].nama}, ${agents[id].peran}`);
+    el.querySelector('b').textContent = agents[id].orang || agents[id].nama;
+    el.setAttribute('aria-label', `${agents[id].orang || agents[id].nama}, ${agents[id].nama} (${agents[id].peran})`);
     el.onclick = (e) => { e.stopPropagation(); onAgentClick?.(id); };
     labels.appendChild(el);
     ch.labelEl = el;
@@ -837,10 +838,16 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   renderer.shadowMap.needsUpdate = true;
 
   // zone labels (grey dot + name, live head-count pill); a tap zooms to the zone
-  const zoneLabels = ZONES.map((z) => {
+  // team signs above each desk cluster
+  const teamSigns = CLUSTERS.map((c) => {
+    const w = (c.dx || DESK_DX).length * 1.6;
+    return { id: `team_${c.x}_${c.z}`, name: c.team, team: true, rect: [c.x - w / 2, c.x + w / 2, c.z - 1.2, c.z + 1.6], anchor: [c.x, 2.15, c.z - 0.75] };
+  });
+  const zoneLabels = [...ZONES, ...teamSigns].map((z) => {
     const el = document.createElement('button');
     el.type = 'button';
-    el.className = 'hq-zone';
+    el.className = z.team ? 'hq-zone hq-desk-sign' : 'hq-zone';
+    if (z.hide) el.hidden = true;
     el.innerHTML = '<b></b><span hidden></span>';
     el.querySelector('b').textContent = z.name;
     const [x0, x1, z0, z1] = z.rect;
@@ -1274,7 +1281,14 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       if (r.width) placed.push(r);
     }
     const hit = (r) => placed.some((b) => r.left < b.right + 2 && r.right > b.left - 2 && r.top < b.bottom + 2 && r.bottom > b.top - 2);
+    // team signs above the desks always show (they name the people below); room labels give way to them
+    for (const z of zoneLabels.filter((q) => q.team)) {
+      z.el.classList.remove('covered');
+      const r = z.el.getBoundingClientRect();
+      if (r.width) placed.push(r);
+    }
     for (const z of zoneLabels) {
+      if (z.team) continue;
       z.el.classList.remove('covered');
       const r = z.el.getBoundingClientRect();
       if (!r.width) continue;
