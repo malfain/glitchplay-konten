@@ -6,9 +6,9 @@
     "finished_at": "2026-12-08T06:15:13+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Akhirat Eps 11-13 dibuat (keringat, tujuh golongan, syafaat agung)",
@@ -71,14 +71,14 @@
       "t": "2026-12-08T07:41:52+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Cari fakta bintang & kanguru",
-      "t": "2026-12-09T05:08:16+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 tema terverifikasi: bintang, kanguru",
+      "t": "2026-12-09T05:09:11+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 11-13 siap",
-      "t": "2026-12-09T04:08:29+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Tulis naskah bintang & kanguru",
+      "t": "2026-12-09T05:09:11+07:00"
     },
     "yt_qc": {
       "status": "selesai",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-09T05:09:11+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Tulis naskah bintang & kanguru"
+    },
+    {
+      "t": "2026-12-09T05:09:11+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 tema terverifikasi: bintang, kanguru"
+    },
     {
       "t": "2026-12-09T05:08:16+07:00",
       "agen": "yt_riset",
@@ -426,18 +436,8 @@
       "t": "2026-12-08T06:08:29+07:00",
       "agen": "radar",
       "pesan": "18 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-08T06:05:57+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-08T06:05:51+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
     }
   ],
-  "updated_at": "2026-12-09T05:08:16+07:00",
+  "updated_at": "2026-12-09T05:09:11+07:00",
   "kesimpulan_t": "2026-12-09T04:10:06+07:00"
 }
