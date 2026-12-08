@@ -1,0 +1,941 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Bigetron dan NAVI siap tempur di M8 World Championship",
+      "ringkasan": "Bigetron by Vitality (juara) dan NAVI (runner-up) MPL ID Season 18 mewakili Indonesia di M8. Wild Card mulai 17 Desember di Bangkok, keduanya langsung ke Swiss Stage di Istanbul awal Januari 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Dua wakil Indonesia M8 langsung lompat ke Istanbul",
+        "tiga_detik": "Wakil Indonesia di M delapan sudah siap!",
+        "layar": "LANGSUNG KE ISTANBUL!",
+        "visual": "Arena esports penuh fans, lampu biru dan pink"
+      },
+      "hook_layar": "LANGSUNG KE ISTANBUL!",
+      "judul_cover": "*BIGETRON DAN NAVI* LANGSUNG MELENGGANG KE *SWISS STAGE M8* ISTANBUL!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 34,
+      "naskah_vo": [
+        "Wakil Indonesia di M delapan sudah siap!",
+        "Bigetron dan NAVI lolos lewat MPL ID Season delapan belas.",
+        "Bigetron juara, NAVI jadi runner up.",
+        "Final MPL berakhir empat tiga sampai game ketujuh.",
+        "Sekarang fokus ke M delapan World Championship.",
+        "Wild Card dimulai tujuh belas Desember di Bangkok.",
+        "Kabar baiknya, dua tim Indonesia skip Wild Card.",
+        "Mereka langsung masuk Swiss Stage di Istanbul.",
+        "Swiss Stage mulai awal Januari dua ribu dua puluh tujuh.",
+        "Siapin begadang, soalnya Istanbul beda jam sama kita.",
+        "Tag temen satu squad yang dukung wakil Indonesia di M delapan!"
+      ],
+      "subtitle": [
+        "Wakil Indonesia di M8 sudah siap!",
+        "Bigetron dan NAVI lolos lewat MPL ID Season 18.",
+        "Bigetron juara, NAVI jadi runner-up.",
+        "Final MPL berakhir 4-3 sampai game ketujuh.",
+        "Sekarang fokus ke M8 World Championship.",
+        "Wild Card dimulai 17 Desember di Bangkok.",
+        "Kabar baiknya, dua tim Indonesia skip Wild Card.",
+        "Mereka langsung masuk Swiss Stage di Istanbul.",
+        "Swiss Stage mulai awal Januari 2027.",
+        "Siapin begadang, soalnya Istanbul beda jam sama kita.",
+        "Tag temen satu squad yang dukung wakil Indonesia di M8!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "WAKIL INDONESIA SIAP!",
+          "visual": "arena esports"
+        },
+        {
+          "t": "0:06",
+          "teks": "BTR JUARA, NAVI RUNNER-UP",
+          "visual": "dua tim"
+        },
+        {
+          "t": "0:13",
+          "teks": "WILD CARD 17 DESEMBER",
+          "visual": "peta Bangkok"
+        },
+        {
+          "t": "0:19",
+          "teks": "SKIP WILD CARD",
+          "visual": "tiket langsung"
+        },
+        {
+          "t": "0:25",
+          "teks": "SWISS STAGE ISTANBUL",
+          "visual": "kota Istanbul"
+        },
+        {
+          "t": "0:31",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A huge esports arena full of cheering fans, big screens, blue and pink stage lights, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "Two esports teams in matching jerseys celebrating on a stage with confetti, faces turned away, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A night skyline of Bangkok with glowing city lights, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "The Istanbul skyline at dusk with a mosque silhouette and a glowing esports stage in the foreground, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A gamer in a dark room late at night with a clock on the wall and a glowing phone, no text"
+        }
+      ],
+      "caption": "Dua wakil Indonesia M8 langsung lompat ke Istanbul! 🇮🇩 Bigetron by Vitality (juara) dan NAVI (runner-up) MPL ID Season 18 mewakili Indonesia di M8 World Championship Mobile Legends MLBB. Wild Card M8 digelar 17 sampai 20 Desember di Bangkok, tapi dua tim Indonesia nggak perlu lewat situ karena langsung masuk Swiss Stage di Istanbul pada awal Januari 2027. Final MPL ID S18 sendiri berakhir 4-3 buat Bigetron. Kamu dukung siapa di M8? Tag temen mabar kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#m8",
+        "#mlbb",
+        "#mobilelegends",
+        "#esportsindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Skor.id",
+          "url": "https://www.skor.id/posts/791774/resmi-ini-dua-wakil-indonesia-di-m8-world-championship-2026"
+        },
+        {
+          "nama": "Tribunnews",
+          "url": "https://www.tribunnews.com/e-sport/7909498/m8-world-championship-rincian-jadwal-format-venue-dan-total-hadiah"
+        },
+        {
+          "nama": "Semesta Game",
+          "url": "https://semestagame.com/jadwal-m8-world-championship/"
+        },
+        {
+          "nama": "Kontan",
+          "url": "https://lifestyle.kontan.co.id/news/bigetron-by-vitality-pertahankan-gelar-mpl-id-s18-bersiap-ke-m8-championship"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset wireless buat dengerin callout dan nonton M8 tanpa ribet kabel.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Arkheron dan Bonfire Studios tutup kurang dari dua minggu setelah early access",
+      "ringkasan": "Bonfire Studios (Rob Pardo, eks Blizzard) tutup. Server Arkheron mati 31 Desember 2026, semua pembelian direfund, game gratis sampai tutup dan semua kosmetik dibuka.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Arkheron mati 31 Desember, studionya ikut tutup",
+        "tiga_detik": "Game baru ini tutup sebelas hari setelah rilis!",
+        "layar": "SERVER MATI 31 DESEMBER",
+        "visual": "Layar game gelap dengan hitung mundur dan pintu menutup"
+      },
+      "hook_layar": "SERVER MATI 31 DESEMBER",
+      "judul_cover": "*ARKHERON TUTUP* PADAHAL BARU RILIS, STUDIONYA IKUT *GULUNG TIKAR*!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Game baru ini tutup sebelas hari setelah rilis!",
+        "Namanya Arkheron, buatan Bonfire Studios.",
+        "Bosnya Rob Pardo, mantan petinggi kreatif Blizzard.",
+        "Server Arkheron mati permanen tanggal tiga puluh satu Desember.",
+        "Alasannya, pemain dan pendapatan tidak cukup.",
+        "Studionya juga kehabisan dana dan ikut tutup.",
+        "Kabar baiknya, semua pembelian bakal direfund penuh.",
+        "Sampai tutup, game ini bisa dimainkan gratis.",
+        "Semua kosmetik juga dibuka gratis buat pemain.",
+        "Jujur, ini pelajaran mahal buat studio game.",
+        "Tag temen yang suka game baru, Arkheron cuma sampai Desember!"
+      ],
+      "subtitle": [
+        "Game baru ini tutup 11 hari setelah rilis!",
+        "Namanya Arkheron, buatan Bonfire Studios.",
+        "Bosnya Rob Pardo, mantan petinggi kreatif Blizzard.",
+        "Server Arkheron mati permanen tanggal 31 Desember.",
+        "Alasannya, pemain dan pendapatan tidak cukup.",
+        "Studionya juga kehabisan dana dan ikut tutup.",
+        "Kabar baiknya, semua pembelian bakal direfund penuh.",
+        "Sampai tutup, game ini bisa dimainkan gratis.",
+        "Semua kosmetik juga dibuka gratis buat pemain.",
+        "Jujur, ini pelajaran mahal buat studio game.",
+        "Tag temen yang suka game baru, Arkheron cuma sampai Desember!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TUTUP 11 HARI!",
+          "visual": "pintu menutup"
+        },
+        {
+          "t": "0:05",
+          "teks": "ARKHERON",
+          "visual": "game gelap"
+        },
+        {
+          "t": "0:11",
+          "teks": "SERVER MATI 31 DES",
+          "visual": "hitung mundur"
+        },
+        {
+          "t": "0:17",
+          "teks": "BONFIRE IKUT TUTUP",
+          "visual": "studio kosong"
+        },
+        {
+          "t": "0:23",
+          "teks": "REFUND PENUH",
+          "visual": "uang kembali"
+        },
+        {
+          "t": "0:29",
+          "teks": "GRATIS SAMPAI TUTUP",
+          "visual": "kosmetik terbuka"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Arkheron",
+          "prompt": "A dark empty game studio office at night with glowing monitors and a closing door, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Arkheron",
+          "prompt": "A server room with the lights going out one by one, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "An empty desk with a packed cardboard box in a quiet studio, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A hand receiving money back over a counter, warm light, no text"
+        },
+        {
+          "kalimat": 8,
+          "game": "Arkheron",
+          "prompt": "A glowing treasure chest opening with colorful armor and cosmetics floating out, no text"
+        }
+      ],
+      "caption": "Arkheron mati 31 Desember, studionya ikut tutup! 😮 Bonfire Studios yang dipimpin Rob Pardo (eks Chief Creative Officer Blizzard) mengumumkan studionya ditutup dan server Arkheron mati permanen 31 Desember 2026. Alasannya, jumlah pemain dan pendapatan nggak cukup buat menopang game maupun perusahaan. Bonfire menjanjikan refund penuh untuk semua pembelian, game gratis dimainkan sampai tutup, dan semua kosmetik dibuka gratis. Ada game early access yang kamu takut bakal bernasib sama? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#arkheron",
+        "#bonfirestudios",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is"
+        },
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29699/bonfire-studios-to-close-arkheron-shutting-down-dec-31"
+        },
+        {
+          "nama": "GamesBeat",
+          "url": "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main game PC early access dengan nyaman.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Minecraft 26.4 Deep Freeze rilis, ada gua es dan bahasa Jawa",
+      "ringkasan": "Update Deep Freeze (versi 26.4) rilis 8 Desember: biome Ice Caves, mob Frostbite, Brittle Ice, blok baru, disc Flurry, setelan Improved Fog, dan dukungan bahasa Jawa.",
+      "status_fakta": "resmi",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "Minecraft Deep Freeze: gua es, mob beku, bahasa Jawa",
+        "tiga_detik": "Minecraft baru dapat gua es yang bahaya!",
+        "layar": "GUA ES BARU, BAHAYA!",
+        "visual": "Gua es biru berkilau dengan zombie beku"
+      },
+      "hook_layar": "GUA ES BARU, BAHAYA!",
+      "judul_cover": "UPDATE *MINECRAFT DEEP FREEZE* RILIS, ADA *GUA ES* DAN BAHASA JAWA!",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Minecraft baru dapat gua es yang bahaya!",
+        "Update Deep Freeze, versi dua puluh enam koma empat, baru rilis.",
+        "Ada biome baru bernama Ice Caves.",
+        "Isinya mob Frostbite yang bisa bikin kamu membeku.",
+        "Hati-hati sama Brittle Ice, kelihatan aman tapi bisa retak.",
+        "Plus ada blok Packed Ice Bricks, Snow Bricks, dan Calcite.",
+        "Musik baru juga hadir, disc Flurry dari Hyper Potions.",
+        "Ada pengaturan Improved Fog buat kabut yang lebih bagus.",
+        "Dan bahasa Jawa sekarang resmi didukung, mantap!",
+        "Tag temen yang mau jelajahin gua es bareng kamu!"
+      ],
+      "subtitle": [
+        "Minecraft baru dapat gua es yang bahaya!",
+        "Update Deep Freeze, versi 26.4, baru rilis.",
+        "Ada biome baru bernama Ice Caves.",
+        "Isinya mob Frostbite yang bisa bikin kamu membeku.",
+        "Hati-hati sama Brittle Ice, kelihatan aman tapi bisa retak.",
+        "Plus ada blok Packed Ice Bricks, Snow Bricks, dan Calcite.",
+        "Musik baru juga hadir, disc Flurry dari Hyper Potions.",
+        "Ada pengaturan Improved Fog buat kabut yang lebih bagus.",
+        "Dan bahasa Jawa sekarang resmi didukung, mantap!",
+        "Tag temen yang mau jelajahin gua es bareng kamu!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GUA ES BARU!",
+          "visual": "gua es biru"
+        },
+        {
+          "t": "0:05",
+          "teks": "UPDATE 26.4",
+          "visual": "logo-less blok es"
+        },
+        {
+          "t": "0:10",
+          "teks": "MOB FROSTBITE",
+          "visual": "zombie beku"
+        },
+        {
+          "t": "0:16",
+          "teks": "BRITTLE ICE RETAK",
+          "visual": "lantai retak"
+        },
+        {
+          "t": "0:22",
+          "teks": "BLOK & MUSIK BARU",
+          "visual": "blok bata es"
+        },
+        {
+          "t": "0:28",
+          "teks": "BAHASA JAWA!",
+          "visual": "teks bahasa"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Minecraft",
+          "prompt": "A glowing blue ice cave made of blocky packed ice and white calcite with crystals, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Minecraft",
+          "prompt": "A blocky frozen zombie-like creature in an icy cave with blue mist, cinematic, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A cracked glass-like ice floor over a dark crevasse in a blue cave, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A vinyl record and headphones on a snowy wooden table, cozy winter light, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A friendly group of gamers laughing in front of a glowing monitor in a bedroom, no text"
+        }
+      ],
+      "caption": "Minecraft Deep Freeze: gua es, mob beku, bahasa Jawa! ❄️ Update Minecraft 26.4 Deep Freeze rilis 8 Desember dengan biome Ice Caves yang dihuni mob Frostbite, dan blok Brittle Ice yang bisa retak kalau kamu berdiri terlalu lama. Ada juga Packed Ice Bricks, Snow Bricks, set blok Calcite, disc musik Flurry dari Hyper Potions, serta setelan video Improved Fog. Versi Java juga menambah dukungan bahasa Jawa. Mau bangun base di gua es yang mana dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#minecraft",
+        "#deepfreeze",
+        "#gamingindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Minecraft.net",
+          "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/minecraft-26-4-deep-freeze-is-now-live-heres-whats-new/"
+        },
+        {
+          "nama": "Gaming Route",
+          "url": "https://gamingroute.com/minecraft-26-4-release-notes/"
+        },
+        {
+          "nama": "Minecraft Wiki",
+          "url": "https://minecraft.wiki/w/Java_Edition_26.4"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat bangun dan jelajah Minecraft di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Helldivers 2 Wings of Annihilation rilis gratis, robot serbu megacity",
+      "ringkasan": "Update gratis 8.0.0 Wings of Annihilation rilis 8 Desember: invasi Automaton di megacity, musuh baru, peta dirombak, Combat Belt. Warbond Dune dijadwalkan 15 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Helldivers 2: robot serbu megacity, Dune Warbond menyusul",
+        "tiga_detik": "Helldivers dua diserbu pasukan robot raksasa!",
+        "layar": "ROBOT SERBU MEGACITY!",
+        "visual": "Kota futuristik dikepung robot raksasa dengan ledakan"
+      },
+      "hook_layar": "ROBOT SERBU MEGACITY!",
+      "judul_cover": "UPDATE GRATIS *HELLDIVERS 2* BAWA ROBOT SERBU *MEGACITY*, DUNE MENYUSUL!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Helldivers dua diserbu pasukan robot raksasa!",
+        "Update gratis Wings of Annihilation baru rilis.",
+        "Automaton menyerang megacity Vernen Wells, Bekvam tiga, dan Marfark.",
+        "Ada musuh baru, Cyborg Hounds dan Siege Cruisers.",
+        "Peta megacity dirombak jadi lebih besar dan beragam.",
+        "Kamu juga dapat Combat Belt buat bawa granat.",
+        "Halaman Warbond ikut dirapihin jadi tiga kategori.",
+        "Dan Warbond Dune dijadwalkan tanggal lima belas Desember.",
+        "Isinya ada Lasgun dan pisau Crysknife, keren banget.",
+        "Tag squad Helldivers kamu buat basmi robot!"
+      ],
+      "subtitle": [
+        "Helldivers 2 diserbu pasukan robot raksasa!",
+        "Update gratis Wings of Annihilation baru rilis.",
+        "Automaton menyerang megacity Vernen Wells, Bekvam III, dan Marfark.",
+        "Ada musuh baru, Cyborg Hounds dan Siege Cruisers.",
+        "Peta megacity dirombak jadi lebih besar dan beragam.",
+        "Kamu juga dapat Combat Belt buat bawa granat.",
+        "Halaman Warbond ikut dirapihin jadi tiga kategori.",
+        "Dan Warbond Dune dijadwalkan 15 Desember.",
+        "Isinya ada Lasgun dan pisau Crysknife, keren banget.",
+        "Tag squad Helldivers kamu buat basmi robot!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ROBOT SERBU!",
+          "visual": "robot raksasa"
+        },
+        {
+          "t": "0:05",
+          "teks": "UPDATE GRATIS",
+          "visual": "tombol update"
+        },
+        {
+          "t": "0:11",
+          "teks": "MEGACITY DIROMBAK",
+          "visual": "kota futuristik"
+        },
+        {
+          "t": "0:17",
+          "teks": "COMBAT BELT",
+          "visual": "sabuk granat"
+        },
+        {
+          "t": "0:23",
+          "teks": "DUNE 15 DESEMBER",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Helldivers 2",
+          "prompt": "A futuristic megacity under attack by giant robots with explosions, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Helldivers 2",
+          "prompt": "Skyscrapers of a sci-fi city with glowing red lights and smoke, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Helldivers 2",
+          "trailer": true,
+          "prompt": "Fast robotic hounds charging through a dark ruined street, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Helldivers 2",
+          "prompt": "A soldier utility belt with grenades on a metal table, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A vast desert with giant sand dunes and a futuristic soldier in the distance, no text"
+        }
+      ],
+      "caption": "Helldivers 2: robot serbu megacity, Dune Warbond menyusul! 🤖 Update gratis 8.0.0 Wings of Annihilation rilis 8 Desember dan membawa invasi Automaton ke megacity Vernen Wells, Bekvam III, dan Marfark. Ada musuh baru seperti Cyborg Hounds dan Siege Cruisers, peta megacity yang dirombak lebih besar, plus Combat Belt yang menampung granat dan sample. Halaman Warbond juga dirapihin jadi kategori Unlockable, In Progress, dan Completed. Warbond kolaborasi Dune dijadwalkan 15 Desember. Kamu bakal mulai dari misi megacity yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#helldivers2",
+        "#helldivers",
+        "#gamingindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Pixels in Orbit",
+          "url": "https://pixelsinorbit.com/news/helldivers-2-wings-of-annihilation-update-automaton-armada"
+        },
+        {
+          "nama": "Game Beacon",
+          "url": "https://gamebeacon.co/helldivers-2-wings-of-annihilation-update/"
+        },
+        {
+          "nama": "Happy Gamer",
+          "url": "https://happygamer.com/helldivers-2-wings-of-annihilation-update-8-0-0-193644/"
+        },
+        {
+          "nama": "SteamDB",
+          "url": "https://steamdb.info/patchnotes/26926980/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat main Helldivers 2 di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Gameplay Until Dawn 2 tayang 11 Desember lewat siaran PlayStation",
+      "ringkasan": "Sony dan Firesprite menjadwalkan siaran gameplay Until Dawn 2 (PS5) pada 11 Desember pukul 19.00 PT di kanal YouTube PlayStation, sekitar 75 menit dengan obrolan bareng pemeran dan kru.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Gameplay Until Dawn 2 tayang 11 Desember, siap nonton?",
+        "tiga_detik": "Until Dawn dua akhirnya tampilkan gameplay!",
+        "layar": "GAMEPLAY 11 DESEMBER!",
+        "visual": "Rumah kayu gelap di tengah hutan bersalju malam hari"
+      },
+      "hook_layar": "GAMEPLAY 11 DESEMBER!",
+      "judul_cover": "*UNTIL DAWN 2* AKHIRNYA PAMER *GAMEPLAY* 11 DESEMBER, SIAP NONTON?",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Until Dawn dua akhirnya tampilkan gameplay!",
+        "Sony menjadwalkan siaran gameplay tanggal sebelas Desember.",
+        "Studionya Firesprite, khusus buat PS lima.",
+        "Siarannya di kanal YouTube resmi PlayStation.",
+        "Mulainya jam tujuh malam waktu Pasifik.",
+        "Di Indonesia, itu Sabtu pagi jam sepuluh.",
+        "Durasinya sekitar tujuh puluh lima menit.",
+        "Ada juga obrolan bareng pemeran dan kru.",
+        "Sony juga bikin acara nonton di Alamo Drafthouse.",
+        "Siapin lampu nyala, ini game horor!",
+        "Tag temen yang berani nonton gameplay Until Dawn dua!"
+      ],
+      "subtitle": [
+        "Until Dawn 2 akhirnya tampilkan gameplay!",
+        "Sony menjadwalkan siaran gameplay tanggal 11 Desember.",
+        "Studionya Firesprite, khusus buat PS5.",
+        "Siarannya di kanal YouTube resmi PlayStation.",
+        "Mulainya jam 7 malam waktu Pasifik.",
+        "Di Indonesia, itu Sabtu pagi jam 10.",
+        "Durasinya sekitar 75 menit.",
+        "Ada juga obrolan bareng pemeran dan kru.",
+        "Sony juga bikin acara nonton di Alamo Drafthouse.",
+        "Siapin lampu nyala, ini game horor!",
+        "Tag temen yang berani nonton gameplay Until Dawn 2!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GAMEPLAY PERDANA!",
+          "visual": "rumah kayu gelap"
+        },
+        {
+          "t": "0:05",
+          "teks": "11 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:11",
+          "teks": "YOUTUBE PLAYSTATION",
+          "visual": "tombol play"
+        },
+        {
+          "t": "0:17",
+          "teks": "SABTU PAGI WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:23",
+          "teks": "75 MENIT + Q&A",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG TEMEN BERANI",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A dark wooden cabin deep in a snowy forest at night with a single lit window, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar page with a circled date lying on a dark desk beside a game controller, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A big screen livestream setup with a play button glowing in a dark room, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A small cinema theater with an audience watching a glowing screen, faces turned away, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A gamer hiding behind a blanket in a dim room with a glowing TV, no text"
+        }
+      ],
+      "caption": "Gameplay Until Dawn 2 tayang 11 Desember, siap nonton? 😱 Sony dan studio Firesprite menjadwalkan siaran gameplay Until Dawn 2 untuk PS5 pada 11 Desember pukul 19.00 waktu Pasifik, atau Sabtu pagi sekitar jam 10 WIB. Siarannya lewat kanal YouTube resmi PlayStation dan berdurasi sekitar 75 menit dengan obrolan bareng pemeran dan kru. Sony juga menggelar acara nonton langsung di Alamo Drafthouse. Ini bakal jadi pertama kalinya kita lihat gameplay game horor sekuel ini. Kamu nonton sendirian atau bareng temen? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#untildawn2",
+        "#playstation",
+        "#ps5",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2s-ps5-gameplay-reveal-will-be-livestreamed-later-this-week"
+        },
+        {
+          "nama": "Game Rant",
+          "url": "https://gamerant.com/until-dawn-2-gameplay-reveal-december-11/"
+        },
+        {
+          "nama": "Dread Central",
+          "url": "https://www.dreadcentral.com/gaming/596130/until-dawn-2-alamo-drafthouse-event/"
+        },
+        {
+          "nama": "Bloody Disgusting",
+          "url": "https://bloody-disgusting.com/video-games/3974249/exclusive-until-dawn-2-gameplay-to-debut-at-alamo-drafthouse-next-month/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset wireless biar jeritan dan jump scare terasa lebih nyata.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Fable: cerita utama 15 sampai 20 jam, konten sampingan sama banyaknya",
+      "ringkasan": "Playground Games menyebut cerita utama Fable sekitar 15–20 jam dengan 15–20 jam lagi konten sampingan dan open world. Akun resmi Fable menegaskannya lagi pada 7 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FABLE* PUNYA CERITA UTAMA *15 SAMPAI 20 JAM*, BELUM TERMASUK SIDE QUEST!",
+      "hook_layar": "TAMAT 15-20 JAM!",
+      "skor_viral": 7,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Fable",
+          "n": 0,
+          "prompt": "A storybook fantasy village with a glowing path and rolling green hills at golden hour, no text"
+        },
+        "lingkaran": {
+          "trailer": "Fable",
+          "n": 0,
+          "prompt": "A hero silhouette holding a glowing sword in a fantasy forest, no text"
+        }
+      },
+      "caption": "Cerita utama Fable ternyata segini lama, siap-siap luangin waktu! ⚔️ Playground Games lewat Will Kennedy menyebut cerita utama Fable berdurasi sekitar 15 sampai 20 jam, tergantung gaya main kamu. Di luar itu masih ada kira-kira 15 sampai 20 jam lagi konten open world dan side quest. Akun resmi Fable menegaskan angka ini lagi pada 7 Desember sebagai jawaban atas pertanyaan fans. Sistem kehidupan di game ini disebut tanpa batas, jadi total waktu mainnya bisa jauh lebih panjang. Sebagai pembanding, Fable 2 dan Fable 3 punya cerita utama sekitar 13 sampai 14 jam. Jadi kali ini ceritanya lebih panjang dari seri lamanya. Kamu tipe yang tamatin cerita dulu atau puas-puasin side quest? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fable",
+        "#infogame",
+        "#xbox",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "TechRadar",
+          "url": "https://www.techradar.com/gaming/playground-games-says-fables-story-will-last-between-15-20-hours-or-double-that-with-other-open-world-content-and-the-life-systems-are-limitless"
+        },
+        {
+          "nama": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-long-is-the-new-fable-dev-clarifies-comments-about-length/"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/fable-developer-elaborates-on-how-long-itll-take-to-complete-the-game"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat tenggelam di cerita Fable yang panjang.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Onimusha: Way of the Sword tembus 2 juta kopi terjual",
+      "ringkasan": "Capcom mengumumkan Onimusha: Way of the Sword (rilis 4 September di PS5, Xbox Series X|S, Switch 2, dan PC) telah terjual lebih dari 2 juta kopi.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ONIMUSHA: WAY OF THE SWORD* TEMBUS *2 JUTA KOPI*, SERI LAMA BANGKIT LAGI!",
+      "hook_layar": "2 JUTA KOPI TERJUAL!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Onimusha: Way of the Sword",
+          "n": 0,
+          "prompt": "A samurai warrior with a glowing blade in a dark misty castle, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Onimusha: Way of the Sword",
+          "n": 0,
+          "prompt": "A demon silhouette and a glowing katana in a stormy night, no text"
+        }
+      },
+      "caption": "Onimusha balik lagi dan langsung laris! ⚔️ Capcom mengumumkan Onimusha: Way of the Sword sudah terjual lebih dari 2 juta kopi di seluruh dunia. Game ini rilis 4 September di PS5, Xbox Series X|S, Nintendo Switch 2, dan PC lewat Steam. Capcom menyebutnya judul baru pertama di seri Onimusha dalam lebih dari 20 tahun. Sebelumnya, hasil keuangan kuartal kedua Capcom mencatat 1,7 juta kopi terjual. Seluruh seri Onimusha sejak game pertama tahun 2001 kini tembus lebih dari 11 juta kopi. Angka ini jadi tanda kebangkitan seri lama yang sempat lama tertidur. Kamu udah main atau masih nunggu diskon? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#onimusha",
+        "#capcom",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Capcom IR",
+          "url": "https://www.capcom.co.jp/ir/english/news/html/e261208.html"
+        },
+        {
+          "nama": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21876-onimusha-way-sword-surpasses-2-million-units-sold"
+        },
+        {
+          "nama": "PlayStation Universe",
+          "url": "https://www.psu.com/news/onimusha-way-of-the-sword-has-sold-2-million-copies-worldwide/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main Onimusha versi PC di Steam.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Jurassic World Evolution 3 rilis Sanctuary Expansion, ada biome Indonesia",
+      "ringkasan": "Sanctuary Expansion untuk Jurassic World Evolution 3 rilis 8 Desember di PC, PS5, dan Xbox Series X|S seharga US$19,99, membawa kampanye baru, spesies laut seperti Helicoprion, dan biome Kenya, Suriname, serta Indonesia.",
+      "status_fakta": "resmi",
+      "judul_cover": "*JURASSIC WORLD EVOLUTION 3* RILIS DLC SANCTUARY, ADA *BIOME INDONESIA*!",
+      "hook_layar": "ADA BIOME INDONESIA!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Jurassic World Evolution 3",
+          "n": 0,
+          "prompt": "A lush tropical island sanctuary with dinosaurs near a jungle river, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Jurassic World Evolution 3",
+          "n": 2,
+          "prompt": "A giant prehistoric shark-like sea creature under blue water, no text"
+        }
+      },
+      "caption": "Jurassic World Evolution 3 punya DLC baru dengan biome Indonesia! 🦖 Sanctuary Expansion dari Frontier Developments rilis 8 Desember 2026 untuk PC, PS5, dan Xbox Series X|S seharga US$19,99, dan butuh game utamanya untuk dimainkan. DLC ini membawa kampanye standalone baru tentang misi menyelamatkan dinosaurus. Biomenya terinspirasi dari Kenya, Suriname, dan Indonesia. Spesiesnya termasuk Helicoprion yang dikenal dari gigi spiral bergerigi, Spinosaurus Mirabilis, Rugops, Sarcosuchus, dan satwa laut seperti Archelon. Ada juga update gratis untuk semua pemain bersamaan dengan DLC ini. Kamu bakal bangun sanctuary kayak gimana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#jurassicworldevolution3",
+        "#infogame",
+        "#gamingindonesia",
+        "#dlc"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/5354250/Jurassic_World_Evolution_3_Sanctuary_Expansion/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29708/jurassic-world-evolution-3-launches-sanctuary-expansion-with-a-dinosaur-rescue-campaign"
+        },
+        {
+          "nama": "IG News",
+          "url": "https://news.instant-gaming.com/en/articles/23263-jurassic-world-evolution-3-welcomes-the-sanctuary-expansion-dlc-on-december-8"
+        },
+        {
+          "nama": "Gaming Trend",
+          "url": "https://gamingtrend.com/news/jurassic-world-evolution-3-sanctuary-expansion-turns-park-managers-into-dinosaur-rescuers/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat bangun taman dinosaurus di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "PS Plus Extra dan Premium Desember: Dynasty Warriors Origins sudah pasti",
+      "ringkasan": "Dynasty Warriors: Origins dikonfirmasi masuk PS Plus Extra Desember 2026. Daftar lengkap Extra dan Premium dijadwalkan diumumkan 9 Desember, katalog diperkirakan live 15 Desember. Beberapa game keluar 15 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PS PLUS EXTRA* DESEMBER: *DYNASTY WARRIORS ORIGINS* PASTI MASUK!",
+      "hook_layar": "DAFTAR PS PLUS HARI INI!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Dynasty Warriors: Origins",
+          "n": 0,
+          "prompt": "A warrior general on a battlefield at dawn with banners, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Dynasty Warriors: Origins",
+          "n": 0,
+          "prompt": "A PlayStation controller glowing blue on a dark table, no text"
+        }
+      },
+      "caption": "Daftar PS Plus Extra dan Premium Desember bakal diumumkan! 🎮 Sony dijadwalkan membeberkan lineup lengkap pada 9 Desember. Satu judul sudah pasti, yaitu Dynasty Warriors: Origins di PS5, yang dikonfirmasi Sony untuk PS Plus Extra. Katalog Extra dan Premium bulan ini diperkirakan live pada 15 Desember. Ratchet & Clank PS2 disebut-sebut masuk Premium, tapi itu baru kabar dan belum resmi. Di tanggal yang sama, beberapa game seperti Granblue Fantasy: Relink dan Somerville dijadwalkan keluar dari katalog. Game gratis Essential bulan ini sendiri sudah live sejak 1 Desember. Kamu paling nunggu game apa di PS Plus? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#psplus",
+        "#playstation",
+        "#ps5",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Push Square",
+          "url": "https://pushsquare.com/news/2026/12/2-ps-plus-extra-premium-games-for-december-2026-already-confirmed"
+        },
+        {
+          "nama": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/11/16/games-leaving-ps-plus-extra-premium-december-2026"
+        },
+        {
+          "nama": "TalkEsport",
+          "url": "https://www.talkesport.com/news/gaming/ps-plus-extra-december-2026-first-game-confirmed/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset wireless buat main game PS Plus bareng teman.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Fire Emblem: Fortune's Weave dapat DLC Godly Aid dan update gratis 16 Desember",
+      "ringkasan": "Expansion Pass Wave 2 'Godly Aid' untuk Fire Emblem: Fortune's Weave rilis 16 Desember di Switch 2, menambah tiga dewa (Aurora, Smyrnos, Jurah) dan empat kostum, plus update gratis versi 1.2.0.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FIRE EMBLEM FORTUNE'S WEAVE* DAPAT DLC *GODLY AID* DAN UPDATE GRATIS!",
+      "hook_layar": "TIGA DEWA DATANG!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Fire Emblem: Fortune's Weave",
+          "n": 0,
+          "prompt": "Three glowing godlike figures above a fantasy temple, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Fire Emblem: Fortune's Weave",
+          "n": 0,
+          "prompt": "A Nintendo-style handheld console glowing in a dark room, no text"
+        }
+      },
+      "caption": "Pemain Fire Emblem: Fortune's Weave, ada kabar baru buat kamu! 🔥 Expansion Pass Wave 2 bertajuk Godly Aid dijadwalkan rilis 16 Desember 2026 di Nintendo Switch 2. DLC ini menambah tiga dewa yang bisa direkrut, yaitu Aurora, Smyrnos, dan Jurah, plus empat kostum spesial. Tiap dewa dibuka lewat rantai quest setelah kamu memulihkan kuilnya di Dagsion. Catatan penting, ketiga dewa itu tidak bisa naik level atau ganti kelas. Di hari yang sama ada update gratis versi 1.2.0 yang menambah Anna, aksesori kolaborasi Fire Emblem Shadows, dan opsi change look. DLC ini sudah termasuk di Expansion Pass seharga 34,99 dolar AS. Kamu bakal rekrut dewa yang mana duluan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fireemblem",
+        "#nintendoswitch2",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Crunchyroll News",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/8/fire-emblem-fortunes-weave-expansion-pass-wave-2-dlc-launch-date"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/fire-emblem-fortunes-weave-godly-aid-dlc-aurora-smyrnos-jurah-costumes/"
+        },
+        {
+          "nama": "Nintendo Soup",
+          "url": "https://nintendosoup.com/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-releases-december-16th-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bluetooth buat main Switch 2 di mana aja.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}
