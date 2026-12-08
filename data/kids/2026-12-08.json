@@ -479,10 +479,11 @@
         "made_for_kids": true
       },
       "postdun": {
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "adegan 3D lanskap tanpa kolibri tidak cocok dengan topik",
-        "t": "2026-12-08T07:41:44+07:00"
+        "post": "adf743c5-5c79-4dda-898d-6361f819d2ef",
+        "t": "2026-12-08T13:39:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T19:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/kids-02-5-fakta-seru-kolibri-sayap-secepat-kilat.mp4",
       "poster": "video/kids/2026-12-08/02-5-fakta-seru-kolibri-sayap-secepat-kilat.jpg",

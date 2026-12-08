@@ -579,10 +579,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "gambar koin mirip bitcoin tidak nyambung dengan berita LoL",
-        "t": "2026-12-08T07:41:44+07:00"
+        "post": "bd4bde79-23a2-4a45-b01d-66fd7029896f",
+        "t": "2026-12-08T13:39:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T22:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/glitch-04-league-of-legends-patch-26-24-jadi-patch.mp4",
       "poster": "video/2026-12-08/04-league-of-legends-patch-26-24-jadi-patch.jpg",

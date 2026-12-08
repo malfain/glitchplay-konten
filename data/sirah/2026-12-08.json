@@ -326,9 +326,10 @@
       "video_durasi": 94.0,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
-        "t": "2026-12-08T07:41:44+07:00"
+        "post": "b10133c0-6763-461a-b9c5-8a3dbbc3b459",
+        "t": "2026-12-08T13:39:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T15:00:00+07:00"
       }
     },
     {
@@ -646,9 +647,10 @@
       "video_durasi": 97.0,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
-        "t": "2026-12-08T07:41:44+07:00"
+        "post": "9ef99abe-4991-4f6d-9112-f9eaf5b99cc6",
+        "t": "2026-12-08T13:39:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T17:00:00+07:00"
       }
     },
     {
@@ -965,9 +967,10 @@
       "video_durasi": 92.9,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
-        "t": "2026-12-08T07:41:44+07:00"
+        "post": "6483a0b0-b2d1-4c42-b638-5bf2e9b262ba",
+        "t": "2026-12-08T13:39:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T20:00:00+07:00"
       }
     }
   ]
