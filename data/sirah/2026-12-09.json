@@ -1,0 +1,987 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "episode": 11,
+      "musim": 2,
+      "judul_episode": "Tenggelam dalam keringat sesuai amal",
+      "judul": "Akhirat Eps 11: Tenggelam dalam keringat sesuai amal",
+      "hook": {
+        "judul": "Keringat Sampai Mata Kaki, Sampai Mulut: Apa Sebabnya?",
+        "tiga_detik": "Ada orang yang keringatnya hanya sampai mata kaki.",
+        "layar": "KERINGAT SESUAI KADAR AMAL",
+        "visual": "Four silhouettes with water rising from ankle to neck level"
+      },
+      "judul_alternatif": [
+        "Siapa yang Keringatnya Hanya Sampai Mata Kaki?",
+        "Di Padang Mahsyar, Keringat Ditentukan oleh Ini",
+        "Sampai Mata Kaki atau Sampai Mulut: HR. Muslim 2864",
+        "Dua Orang, Satu Tempat, Keadaan Berbeda"
+      ],
+      "hook_alternatif": [
+        "Keringat itu sampai ke mulut, seakan mengekang.",
+        "Mata kaki, lutut, pinggang, atau mulut?",
+        "Dua orang berdiri berdampingan, keadaannya berbeda.",
+        "Hari itu, yang menentukan hanyalah amal."
+      ],
+      "hook_layar": "KERINGAT SESUAI KADAR AMAL",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: keringat sampai mata kaki",
+          "visual": "Siluet air setinggi mata kaki",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KERINGAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 10 dan hadits Al-Miqdad",
+          "visual": "Matahari, kitab",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "MATAHARI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Mata kaki, lutut, pinggang, mulut",
+          "visual": "Empat siluet dan air naik",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MULUT"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:40",
+          "narasi": "Sesuai kadar amal",
+          "visual": "Manusia, jam, renungan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:10",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 12",
+          "visual": "Tasbih, naungan",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "IKHLAS"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KERINGAT",
+        "MATAHARI",
+        "MULUT",
+        "AMAL",
+        "IKHLAS"
+      ],
+      "alasan_menarik": "Pertanyaan yang menggugah: dua orang di tempat yang sama bisa berbeda keadaan. Isi sepenuhnya dari satu hadits shahih dan tidak menentukan waktu kiamat.",
+      "catatan_verifikasi": "Dalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu (shahih, riwayat Muslim). Hadits yang sama dengan Eps 10, fokus bagian keringat. Dicocokkan di Sunnah.com (Shahih Muslim 2864), Muslim.or.id, Almanhaj, dan basis data hadits Tazkia. Redaksi terjemahan Indonesia sedikit berbeda antar situs ('dikekang' / 'tenggelam' / 'sampai mulut'); naskah memakai makna 'keringat mencapai mulut, seakan mengekang' sesuai lafaz Arab yalzimuhu al-'araq iljaman, dan isyarat tangan Nabi ke mulut disebut dalam hadits. Kalimat 'bayangkan dua orang berdampingan' adalah ilustrasi penulis dari lafaz hadits. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, amal kecil apa yang paling sering kita remehkan padahal berat nilainya?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Ada orang yang keringatnya hanya sampai mata kaki.",
+        "Ada pula yang keringatnya sampai ke mulut.",
+        "Di episode sebelumnya, kita belajar tentang matahari yang didekatkan sejauh satu mil.",
+        "Kini kita lihat apa yang terjadi pada manusia di hari itu.",
+        "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Shahih Muslim nomor dua ribu delapan ratus enam puluh empat.",
+        "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
+        "Manusia akan berada dalam keringat, sesuai kadar amal mereka.",
+        "Ada yang keringatnya hanya sampai kedua mata kakinya.",
+        "Ada yang sampai kedua lututnya.",
+        "Ada yang sampai pinggangnya.",
+        "Dan ada yang keringatnya mengekang mulutnya.",
+        "Lalu Rasulullah mengisyaratkan dengan tangan beliau ke arah mulut.",
+        "Bayangkan dua orang yang berdiri berdampingan di tempat yang sama.",
+        "Satu hanya sampai mata kaki, yang lain sampai mulut.",
+        "Perhatikan kata kuncinya: sesuai kadar amal mereka.",
+        "Hadits ini mengajarkan bahwa amal-lah yang menentukan keadaan seseorang di hari itu.",
+        "Karena itu, kita diajak memperbanyak amal baik sejak sekarang, selagi ada waktu.",
+        "Tapi, adakah yang terlindung dari panas dan keringat di hari itu?",
+        "Hikmahnya: di hari itu, kita tidak membawa apa-apa selain amal.",
+        "Amalan kecil hari ini: bantulah satu pekerjaan orang lain dengan ikhlas.",
+        "Lalu, siapa saja yang mendapat naungan di hari yang sangat panas itu?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tujuh golongan dalam naungan Allah."
+      ],
+      "subtitle": [
+        "Ada orang yang keringatnya hanya sampai mata kaki.",
+        "Ada pula yang keringatnya sampai ke mulut.",
+        "Di episode sebelumnya, kita belajar tentang matahari yang didekatkan sejauh satu mil.",
+        "Kini kita lihat apa yang terjadi pada manusia di hari itu.",
+        "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Shahih Muslim nomor 2864.",
+        "Beliau mendengar Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
+        "Manusia akan berada dalam keringat, sesuai kadar amal mereka.",
+        "Ada yang keringatnya hanya sampai kedua mata kakinya.",
+        "Ada yang sampai kedua lututnya.",
+        "Ada yang sampai pinggangnya.",
+        "Dan ada yang keringatnya mengekang mulutnya.",
+        "Lalu Rasulullah mengisyaratkan dengan tangan beliau ke arah mulut.",
+        "Bayangkan dua orang yang berdiri berdampingan di tempat yang sama.",
+        "Satu hanya sampai mata kaki, yang lain sampai mulut.",
+        "Perhatikan kata kuncinya: sesuai kadar amal mereka.",
+        "Hadits ini mengajarkan bahwa amal-lah yang menentukan keadaan seseorang di hari itu.",
+        "Karena itu, kita diajak memperbanyak amal baik sejak sekarang, selagi ada waktu.",
+        "Tapi, adakah yang terlindung dari panas dan keringat di hari itu?",
+        "Hikmahnya: di hari itu, kita tidak membawa apa-apa selain amal.",
+        "Amalan kecil hari ini: bantulah satu pekerjaan orang lain dengan ikhlas.",
+        "Lalu, siapa saja yang mendapat naungan di hari yang sangat panas itu?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tujuh golongan dalam naungan Allah."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Keringat sesuai amal",
+          "visual": "keringat"
+        },
+        {
+          "t": "0:18",
+          "teks": "HR. Muslim no. 2864",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:45",
+          "teks": "Mata kaki, lutut, pinggang, mulut",
+          "visual": "keringat"
+        },
+        {
+          "t": "1:25",
+          "teks": "Amalan kecil: bantu orang lain",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 2,
+          "3d": "matahari",
+          "prompt": "A huge sun very close above a crowd of silhouettes"
+        },
+        {
+          "kalimat": 3,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 8,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 10,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 11,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 12,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 14,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 15,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 16,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 18,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 21,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Keringat Sampai Mata Kaki, Sampai Mulut: Apa Sebabnya? | Menuju Akhirat Eps 11 #Shorts",
+        "deskripsi": "Al-Miqdad bin Al-Aswad radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang keadaan manusia pada hari kiamat: mereka berada dalam keringat sesuai kadar amalnya; ada yang sampai mata kaki, lutut, pinggang, dan ada yang keringatnya mencapai mulutnya. Amalan kecil hari ini: bantulah satu pekerjaan orang lain dengan ikhlas.\n\nEpisode sebelumnya: Matahari didekatkan sejauh satu mil. Episode berikutnya: Tujuh golongan dalam naungan Allah.\n\nDalil: HR. Muslim no. 2864 dari Al-Miqdad bin Al-Aswad radhiyallahu 'anhu (shahih).\nSumber: Sunnah.com, Muslim.or.id, Tazkia Hadits, Almanhaj.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "padang mahsyar",
+          "keringat di hari kiamat",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "muslim 2864"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Keringat di Padang Mahsyar sesuai amal, HR. Muslim 2864. Menuju Akhirat episode 11.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sahih Muslim 2864 - Sunnah.com",
+          "url": "https://sunnah.com/urn/268520"
+        },
+        {
+          "nama": "Padang Mahsyar: Inilah Peristiwa yang Terjadi Di Sana - Muslim.or.id",
+          "url": "https://muslim.or.id/7416-peristiwa-di-padang-mahsyar.html"
+        },
+        {
+          "nama": "Hadits Al Miqdad bin Al Aswad - Tazkia Hadits",
+          "url": "https://hadits.tazkia.ac.id/hadits/bab/8:1092"
+        },
+        {
+          "nama": "Mahsyar, Sebuah Penantian yang Panjang - Almanhaj",
+          "url": "https://almanhaj.or.id/59408-mahsyar-sebuah-penantian-yang-panjang.html"
+        }
+      ]
+    },
+    {
+      "episode": 12,
+      "musim": 2,
+      "judul_episode": "Tujuh golongan dalam naungan Allah",
+      "judul": "Akhirat Eps 12: Tujuh golongan dalam naungan Allah",
+      "hook": {
+        "judul": "Tujuh Golongan yang Dinaungi Allah di Hari Paling Panas",
+        "tiga_detik": "Di hari terpanas itu, ada orang yang berteduh.",
+        "layar": "TUJUH GOLONGAN DINAUNGI ALLAH",
+        "visual": "A group of glowing silhouettes under a soft canopy of light"
+      },
+      "judul_alternatif": [
+        "Siapa Saja yang Berteduh di Hari Tanpa Naungan?",
+        "Tujuh Orang yang Allah Naungi di Padang Mahsyar",
+        "Naungan Allah: HR. Bukhari 660 dan Muslim 1031",
+        "Apakah Kamu Termasuk Salah Satu dari Tujuh Ini?"
+      ],
+      "hook_alternatif": [
+        "Di hari tanpa naungan, tujuh golongan ini berteduh.",
+        "Hari itu panas sekali, tapi mereka dinaungi.",
+        "Tujuh golongan, dan tak satu pun karena hartanya.",
+        "Amal tersembunyi bisa menjadi naungan."
+      ],
+      "hook_layar": "TUJUH GOLONGAN DINAUNGI ALLAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: ada yang berteduh",
+          "visual": "Cahaya naungan",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BERTEDUH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 11 dan hadits Abu Hurairah",
+          "visual": "Kitab",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "NAUNGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:30",
+          "narasi": "Tujuh golongan satu per satu",
+          "visual": "Siluet manusia, tasbih",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TUJUH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:30-1:50",
+          "narasi": "Hikmah dan harapan",
+          "visual": "Renungan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "HARAPAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:50-2:15",
+          "narasi": "Amalan kecil, teaser Eps 13",
+          "visual": "Naungan, mahsyar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "DIAM-DIAM"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BERTEDUH",
+        "NAUNGAN",
+        "TUJUH",
+        "HARAPAN",
+        "DIAM-DIAM"
+      ],
+      "alasan_menarik": "Daftar yang jelas dan mudah diingat dari hadits muttafaq 'alaih; penonton bisa menilai diri dan mendapat satu amalan kecil. Tidak menghakimi siapa pun.",
+      "catatan_verifikasi": "Dalil: HR. Bukhari no. 660 dan Muslim no. 1031 dari Abu Hurairah radhiyallahu 'anhu (muttafaq 'alaih, shahih). Dicocokkan di HadithUnlocked (Bukhari 660), Semak Hadis (Muslim 1031 dan Bukhari 660), Suara Muhammadiyah, dan Sunnah.com. Sebagian situs mencantumkan nomor Bukhari lain untuk lafaz serupa (mis. 1423, 6479), naskah memakai nomor 660. Ada riwayat Muslim yang ragu antara Abu Sa'id/Abu Hurairah di sebagian jalur; naskah hanya menyebut Abu Hurairah sesuai Bukhari. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Dari tujuh golongan itu, mana yang paling ingin kamu mulai hari ini?",
+      "durasi_detik": 96,
+      "naskah_vo": [
+        "Di hari terpanas itu, ada orang yang berteduh.",
+        "Di episode sebelumnya, kita belajar tentang keringat yang mengikuti kadar amal.",
+        "Kini kita sampai pada mereka yang mendapat naungan dari Allah.",
+        "Abu Hurairah radhiyallahu 'anhu meriwayatkan hadits dari Nabi Muhammad shallallahu 'alaihi wa sallam.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor enam ratus enam puluh.",
+        "Juga dalam Shahih Muslim nomor seribu tiga puluh satu.",
+        "Ada tujuh golongan yang Allah naungi pada hari tidak ada naungan selain naungan-Nya.",
+        "Pertama, pemimpin yang adil.",
+        "Kedua, pemuda yang tumbuh dalam ibadah kepada Tuhannya.",
+        "Ketiga, orang yang hatinya terikat dengan masjid.",
+        "Keempat, dua orang yang saling mencintai karena Allah.",
+        "Mereka berkumpul karena Allah, dan berpisah pun karena Allah.",
+        "Kelima, laki-laki yang diajak oleh wanita berkedudukan dan cantik.",
+        "Ia menolak sambil berkata, aku takut kepada Allah.",
+        "Keenam, orang yang bersedekah dengan sembunyi-sembunyi.",
+        "Sampai tangan kirinya tidak tahu apa yang diberikan tangan kanannya.",
+        "Ketujuh, orang yang berdzikir kepada Allah dalam kesendirian, hingga air matanya mengalir.",
+        "Perhatikan, semuanya tentang menjaga diri dan hubungan dengan Allah.",
+        "Hadits ini bukan untuk menyombongkan diri, tetapi untuk menumbuhkan harapan.",
+        "Karena setiap kita bisa mulai dari salah satunya.",
+        "Hikmahnya: amal yang tersembunyi bisa menjadi naungan di hari yang paling panas.",
+        "Amalan kecil hari ini: bersedekahlah diam-diam, walau sedikit.",
+        "Lalu, ketika manusia menunggu terlalu lama, kepada siapa mereka meminta pertolongan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Syafaat agung di Padang Mahsyar."
+      ],
+      "subtitle": [
+        "Di hari terpanas itu, ada orang yang berteduh.",
+        "Di episode sebelumnya, kita belajar tentang keringat yang mengikuti kadar amal.",
+        "Kini kita sampai pada mereka yang mendapat naungan dari Allah.",
+        "Abu Hurairah radhiyallahu 'anhu meriwayatkan hadits dari Nabi Muhammad shallallahu 'alaihi wa sallam.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor 660.",
+        "Juga dalam Shahih Muslim nomor 1031.",
+        "Ada tujuh golongan yang Allah naungi pada hari tidak ada naungan selain naungan-Nya.",
+        "Pertama, pemimpin yang adil.",
+        "Kedua, pemuda yang tumbuh dalam ibadah kepada Tuhannya.",
+        "Ketiga, orang yang hatinya terikat dengan masjid.",
+        "Keempat, dua orang yang saling mencintai karena Allah.",
+        "Mereka berkumpul karena Allah, dan berpisah pun karena Allah.",
+        "Kelima, laki-laki yang diajak oleh wanita berkedudukan dan cantik.",
+        "Ia menolak sambil berkata, aku takut kepada Allah.",
+        "Keenam, orang yang bersedekah dengan sembunyi-sembunyi.",
+        "Sampai tangan kirinya tidak tahu apa yang diberikan tangan kanannya.",
+        "Ketujuh, orang yang berdzikir kepada Allah dalam kesendirian, hingga air matanya mengalir.",
+        "Perhatikan, semuanya tentang menjaga diri dan hubungan dengan Allah.",
+        "Hadits ini bukan untuk menyombongkan diri, tetapi untuk menumbuhkan harapan.",
+        "Karena setiap kita bisa mulai dari salah satunya.",
+        "Hikmahnya: amal yang tersembunyi bisa menjadi naungan di hari yang paling panas.",
+        "Amalan kecil hari ini: bersedekahlah diam-diam, walau sedikit.",
+        "Lalu, ketika manusia menunggu terlalu lama, kepada siapa mereka meminta pertolongan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Syafaat agung di Padang Mahsyar."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Tujuh golongan dinaungi Allah",
+          "visual": "naungan"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Bukhari no. 660, Muslim no. 1031",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:50",
+          "teks": "Pemimpin adil, pemuda ibadah, hati terikat masjid",
+          "visual": "manusia"
+        },
+        {
+          "t": "1:25",
+          "teks": "Amalan kecil: sedekah diam-diam",
+          "visual": "naungan"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 1,
+          "3d": "keringat",
+          "prompt": "Four silhouettes with water rising from ankle to neck level"
+        },
+        {
+          "kalimat": 2,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 7,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 8,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 9,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 10,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 14,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 16,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 22,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 23,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Tujuh Golongan yang Dinaungi Allah di Hari Paling Panas | Menuju Akhirat Eps 12 #Shorts",
+        "deskripsi": "Abu Hurairah radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang tujuh golongan yang Allah naungi pada hari tidak ada naungan selain naungan-Nya: pemimpin yang adil, pemuda yang tumbuh dalam ibadah, orang yang hatinya terikat dengan masjid, dua orang yang saling mencintai karena Allah, orang yang menolak ajakan maksiat karena takut kepada Allah, orang yang bersedekah sembunyi-sembunyi, dan orang yang berdzikir sendirian hingga air matanya mengalir. Amalan kecil hari ini: bersedekahlah diam-diam, walau sedikit.\n\nEpisode sebelumnya: Tenggelam dalam keringat sesuai amal. Episode berikutnya: Syafaat agung di Padang Mahsyar.\n\nDalil: HR. Bukhari no. 660 dan Muslim no. 1031 dari Abu Hurairah radhiyallahu 'anhu (muttafaq 'alaih).\nSumber: HadithUnlocked, Semak Hadis, Suara Muhammadiyah, Sunnah.com, NU Online.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "tujuh golongan",
+          "naungan Allah",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "bukhari 660"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tujuh golongan yang dinaungi Allah, HR. Bukhari 660 dan Muslim 1031. Menuju Akhirat episode 12.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sahih al-Bukhari 660 - HadithUnlocked",
+          "url": "https://hadithunlocked.com/bukhari:660"
+        },
+        {
+          "nama": "Naungan Arasy Bagi Tujuh Golongan - Semak Hadis",
+          "url": "https://semakhadis.com/naungan-arasy-bagi-tujuh-golongan"
+        },
+        {
+          "nama": "Hadits Tujuh Golongan dalam Naungan Allah - Suara Muhammadiyah",
+          "url": "https://web.suaramuhammadiyah.id/2022/04/05/hadits-tujuh-golongan-dalam-naungan-allah/"
+        },
+        {
+          "nama": "Sahih Muslim 1031 - Sunnah.com (Kitab Zakat)",
+          "url": "https://sunnah.com/urn/2058290"
+        },
+        {
+          "nama": "Naungan Allah dan Perlindungan-Nya - NU Online Jabar",
+          "url": "https://jabar.nu.or.id/hikmah/naungan-allah-dan-perlindungan-nya-H4O1J"
+        }
+      ]
+    },
+    {
+      "episode": 13,
+      "musim": 2,
+      "judul_episode": "Syafaat agung di Padang Mahsyar",
+      "judul": "Akhirat Eps 13: Syafaat agung di Padang Mahsyar",
+      "hook": {
+        "judul": "Mereka Mendatangi Para Nabi, Siapa yang Menolong?",
+        "tiga_detik": "Mereka mendatangi para nabi satu per satu, memohon pertolongan.",
+        "layar": "SIAPA YANG BERANI MEMINTAKAN SYAFAAT?",
+        "visual": "A vast plain crowded with silhouettes under a red sun"
+      },
+      "judul_alternatif": [
+        "Para Nabi Saling Mengarahkan, Hingga Sampai kepada Beliau",
+        "Syafaat Agung: Apa yang Terjadi di Padang Mahsyar?",
+        "Umatku, Umatku: HR. Bukhari 7510 & Muslim 193",
+        "Di Hari Terberat, Rasulullah Menyebut Umatnya"
+      ],
+      "hook_alternatif": [
+        "Mereka berkeliling mencari yang mau menolong.",
+        "Satu per satu menolak, hingga sampai kepada beliau.",
+        "Beliau sujud, lalu berkata: umatku.",
+        "Di hari terberat itu, yang diingat adalah umatnya."
+      ],
+      "hook_layar": "SIAPA YANG BERANI MEMINTAKAN SYAFAAT?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: mendatangi para nabi",
+          "visual": "Lautan manusia",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PERTOLONGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 12 dan hadits Anas",
+          "visual": "Kitab",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SYAFAAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:10",
+          "narasi": "Para nabi mengarahkan hingga ke Nabi Muhammad",
+          "visual": "Mahsyar, manusia",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BERDESAKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:10-1:40",
+          "narasi": "Izin, sujud, dan syafaat",
+          "visual": "Cahaya lembut, malam",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "UMATKU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-2:15",
+          "narasi": "Hikmah, shalawat, teaser Eps 14",
+          "visual": "Cahaya, catatan",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SHALAWAT"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PERTOLONGAN",
+        "SYAFAAT",
+        "BERDESAKAN",
+        "UMATKU",
+        "SHALAWAT"
+      ],
+      "alasan_menarik": "Kisah paling menyentuh tentang kasih sayang Rasulullah kepada umatnya, bersumber dari hadits muttafaq 'alaih; memberi harapan tanpa menjanjikan sesuatu di luar dalil.",
+      "catatan_verifikasi": "Dalil: HR. Bukhari no. 7510 dan Muslim no. 193 dari Anas bin Malik radhiyallahu 'anhu (muttafaq 'alaih, shahih). Dicocokkan di Sunnah.com, Hadits.id, IslamQA, dan Rumaysho. Hadits panjang dengan beberapa jalur dan urutan nabi yang berbeda antar riwayat; naskah hanya menyebut Nabi Adam dan Nabi Isa serta 'nabi-nabi berikutnya' dan tidak memerinci urutan lain. Ucapan 'umatku' mengikuti terjemahan Rumaysho/Hadits.id. Tidak membahas syarat atau jumlah orang yang dikeluarkan dari neraka. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Apa yang paling menyentuh hatimu dari ucapan 'umatku, umatku'?",
+      "durasi_detik": 99,
+      "naskah_vo": [
+        "Mereka mendatangi para nabi satu per satu, memohon pertolongan.",
+        "Di episode sebelumnya, kita belajar tentang tujuh golongan yang dinaungi Allah.",
+        "Kini kita sampai pada syafaat agung di Padang Mahsyar.",
+        "Anas bin Malik radhiyallahu 'anhu meriwayatkan sebuah hadits panjang.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor tujuh ribu lima ratus sepuluh.",
+        "Juga dalam Shahih Muslim nomor seratus sembilan puluh tiga.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia pada hari kiamat akan saling berdesakan.",
+        "Mereka mendatangi Nabi Adam, memohon agar beliau memintakan syafaat kepada Tuhannya.",
+        "Namun beliau menolak, dan mengarahkan mereka kepada nabi yang lain.",
+        "Mereka pun mendatangi nabi-nabi berikutnya, hingga sampai kepada Nabi Isa.",
+        "Nabi Isa pun mengarahkan mereka kepada Nabi Muhammad shallallahu 'alaihi wa sallam.",
+        "Lalu mereka datang kepada Rasulullah.",
+        "Beliau meminta izin kepada Tuhannya, dan izin itu diberikan.",
+        "Lalu beliau sujud, dan Allah mengilhamkan kepada beliau pujian-pujian untuk-Nya.",
+        "Kemudian dikatakan kepada beliau: angkatlah kepalamu, dan mintalah, niscaya engkau diberi.",
+        "Berilah syafaat, niscaya syafaatmu diterima.",
+        "Maka beliau berkata, wahai Tuhanku, umatku.",
+        "Perhatikan, di hari yang paling berat itu, Rasulullah menyebut umatnya.",
+        "Pesan hadits ini sungguh menenangkan hati.",
+        "Bahwa syafaat itu benar adanya, dengan izin Allah semata.",
+        "Hikmahnya: kita punya harapan besar, dan harapan itu kita jemput dengan iman dan amal.",
+        "Amalan kecil hari ini: perbanyak shalawat untuk Rasulullah.",
+        "Lalu, bagaimana catatan amal dibagikan kepada setiap manusia?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Catatan amal, diterima dengan tangan kanan atau kiri."
+      ],
+      "subtitle": [
+        "Mereka mendatangi para nabi satu per satu, memohon pertolongan.",
+        "Di episode sebelumnya, kita belajar tentang tujuh golongan yang dinaungi Allah.",
+        "Kini kita sampai pada syafaat agung di Padang Mahsyar.",
+        "Anas bin Malik radhiyallahu 'anhu meriwayatkan sebuah hadits panjang.",
+        "Hadits ini tercatat dalam Shahih Bukhari nomor 7510.",
+        "Juga dalam Shahih Muslim nomor 193.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, manusia pada hari kiamat akan saling berdesakan.",
+        "Mereka mendatangi Nabi Adam, memohon agar beliau memintakan syafaat kepada Tuhannya.",
+        "Namun beliau menolak, dan mengarahkan mereka kepada nabi yang lain.",
+        "Mereka pun mendatangi nabi-nabi berikutnya, hingga sampai kepada Nabi Isa.",
+        "Nabi Isa pun mengarahkan mereka kepada Nabi Muhammad shallallahu 'alaihi wa sallam.",
+        "Lalu mereka datang kepada Rasulullah.",
+        "Beliau meminta izin kepada Tuhannya, dan izin itu diberikan.",
+        "Lalu beliau sujud, dan Allah mengilhamkan kepada beliau pujian-pujian untuk-Nya.",
+        "Kemudian dikatakan kepada beliau: angkatlah kepalamu, dan mintalah, niscaya engkau diberi.",
+        "Berilah syafaat, niscaya syafaatmu diterima.",
+        "Maka beliau berkata, wahai Tuhanku, umatku.",
+        "Perhatikan, di hari yang paling berat itu, Rasulullah menyebut umatnya.",
+        "Pesan hadits ini sungguh menenangkan hati.",
+        "Bahwa syafaat itu benar adanya, dengan izin Allah semata.",
+        "Hikmahnya: kita punya harapan besar, dan harapan itu kita jemput dengan iman dan amal.",
+        "Amalan kecil hari ini: perbanyak shalawat untuk Rasulullah.",
+        "Lalu, bagaimana catatan amal dibagikan kepada setiap manusia?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Catatan amal, diterima dengan tangan kanan atau kiri."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Syafaat agung",
+          "visual": "mahsyar"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Bukhari no. 7510, Muslim no. 193",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:05",
+          "teks": "\"Wahai Tuhanku, umatku\"",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:30",
+          "teks": "Amalan kecil: perbanyak shalawat",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 1,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 2,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 8,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 9,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 10,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 11,
+          "3d": "malam",
+          "prompt": "A calm starry night with a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 12,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "malam",
+          "prompt": "A calm starry night with a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 14,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 16,
+          "3d": "malam",
+          "prompt": "A calm starry night with a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "malam",
+          "prompt": "A calm starry night with a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 18,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in reflection, drifting points of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "cahaya",
+          "prompt": "Soft green beams of light above a group of silhouettes"
+        },
+        {
+          "kalimat": 21,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in warm light"
+        },
+        {
+          "kalimat": 22,
+          "3d": "catatan",
+          "prompt": "Sheets of record pages floating in the air"
+        },
+        {
+          "kalimat": 23,
+          "3d": "catatan",
+          "prompt": "Sheets of record pages floating in the air"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Mereka Mendatangi Para Nabi, Siapa yang Menolong? | Menuju Akhirat Eps 13 #Shorts",
+        "deskripsi": "Anas bin Malik radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang syafaat pada hari kiamat: manusia mendatangi para nabi memohon syafaat, hingga akhirnya sampai kepada Nabi Muhammad ﷺ, yang sujud dan memohon untuk umatnya. Amalan kecil hari ini: perbanyak shalawat untuk Rasulullah.\n\nEpisode sebelumnya: Tujuh golongan dalam naungan Allah. Episode berikutnya: Catatan amal, diterima dengan tangan kanan atau kiri.\n\nDalil: HR. Bukhari no. 7510 dan Muslim no. 193 dari Anas bin Malik radhiyallahu 'anhu (muttafaq 'alaih).\nSumber: Sunnah.com, Hadits.id, IslamQA, Rumaysho.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "syafaat",
+          "padang mahsyar",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "bukhari 7510"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Syafaat agung Rasulullah ﷺ di Padang Mahsyar, HR. Bukhari 7510 dan Muslim 193. Menuju Akhirat episode 13.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sahih al-Bukhari 7510 - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:7510"
+        },
+        {
+          "nama": "Hadits Bukhari No. 7510 - Hadits.id",
+          "url": "https://www.hadits.id/hadits/bukhari/7510"
+        },
+        {
+          "nama": "Intercession on the Day of Judgement - IslamQA",
+          "url": "https://islamqa.info/en/answers/21672"
+        },
+        {
+          "nama": "Faedah Tauhid (8), Syafa'at dan Kemuliaan Nabi - Rumaysho",
+          "url": "https://rumaysho.com/10270-faedah-tauhid-8-syafaat-dan-kemuliaan-nabi.html"
+        }
+      ]
+    }
+  ]
+}
