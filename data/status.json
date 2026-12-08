@@ -26,9 +26,9 @@
       "t": "2026-12-09T06:08:52+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-09T06:05:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi fakta tiap kandidat",
+      "t": "2026-12-09T06:08:55+07:00"
     },
     "narator": {
       "status": "idle",
@@ -137,6 +137,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-09T06:08:55+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi fakta tiap kandidat"
+    },
     {
       "t": "2026-12-09T06:08:52+07:00",
       "agen": "radar",
@@ -431,13 +436,8 @@
       "t": "2026-12-08T06:15:13+07:00",
       "agen": "bos",
       "pesan": "Shift selesai"
-    },
-    {
-      "t": "2026-12-08T06:15:13+07:00",
-      "agen": "qc",
-      "pesan": "10 konten terbit di Hasil"
     }
   ],
-  "updated_at": "2026-12-09T06:08:52+07:00",
+  "updated_at": "2026-12-09T06:08:55+07:00",
   "kesimpulan_t": "2026-12-09T05:09:55+07:00"
 }
