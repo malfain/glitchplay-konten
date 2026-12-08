@@ -47,9 +47,9 @@
       "t": "2026-12-08T06:15:13+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-08",
-      "t": "2026-12-08T07:44:29+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-08T07:48:05+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -57,9 +57,9 @@
       "t": "2026-12-08T06:15:03+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render video 1/1: 5 fakta seru kolibri: sayap secepa",
-      "t": "2026-12-08T07:44:31+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-08T07:50:50+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T07:50:50+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-08T07:48:05+07:00",
+      "agen": "studio",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-08T07:44:33+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/1: League of Legends patch 26.24 jadi"
+    },
     {
       "t": "2026-12-08T07:44:31+07:00",
       "agen": "asisten",
@@ -422,23 +437,8 @@
       "t": "2026-12-08T04:08:04+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset dalil Eps 8-10 selesai"
-    },
-    {
-      "t": "2026-12-08T04:05:32+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset dalil Eps 8-10"
-    },
-    {
-      "t": "2026-12-08T04:05:32+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift S2: Akhirat Eps 8-10"
-    },
-    {
-      "t": "2026-12-07T13:49:35+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-08 jadi"
     }
   ],
-  "updated_at": "2026-12-08T07:44:31+07:00",
+  "updated_at": "2026-12-08T07:50:50+07:00",
   "kesimpulan_t": "2026-12-08T06:15:13+07:00"
 }
