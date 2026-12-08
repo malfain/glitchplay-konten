@@ -56,9 +56,9 @@
       "t": "2026-12-08T06:15:03+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-09",
-      "t": "2026-12-09T05:12:32+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-09T05:25:21+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -137,6 +137,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-09T05:25:21+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-09T05:19:28+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 6 fakta seru kanguru: bayi sekecil"
+    },
+    {
+      "t": "2026-12-09T05:12:34+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru bintang: berkelip kar"
+    },
     {
       "t": "2026-12-09T05:12:32+07:00",
       "agen": "asisten",
@@ -421,23 +436,8 @@
       "t": "2026-12-08T06:15:08+07:00",
       "agen": "copywriter",
       "pesan": "10 caption siap"
-    },
-    {
-      "t": "2026-12-08T06:15:08+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption 10 konten"
-    },
-    {
-      "t": "2026-12-08T06:15:06+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah reel siap"
-    },
-    {
-      "t": "2026-12-08T06:15:06+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah 5 reel"
     }
   ],
-  "updated_at": "2026-12-09T05:12:32+07:00",
+  "updated_at": "2026-12-09T05:25:21+07:00",
   "kesimpulan_t": "2026-12-09T05:09:55+07:00"
 }

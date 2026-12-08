@@ -261,7 +261,11 @@
           "sains anak"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-01-6-fakta-seru-bintang-berkelip-karena-uda.mp4",
+      "poster": "video/kids/2026-12-09/01-6-fakta-seru-bintang-berkelip-karena-uda.jpg",
+      "video_durasi": 96.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -501,7 +505,11 @@
           "bayi kanguru"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-02-6-fakta-seru-kanguru-bayi-sekecil-permen.mp4",
+      "poster": "video/kids/2026-12-09/02-6-fakta-seru-kanguru-bayi-sekecil-permen.jpg",
+      "video_durasi": 99.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
