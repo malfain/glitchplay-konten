@@ -324,7 +324,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-01-akhirat-eps-8-hari-kebangkitan-dari-kubu.mp4",
       "poster": "video/sirah/2026-12-08/01-akhirat-eps-8-hari-kebangkitan-dari-kubu.jpg",
       "video_durasi": 94.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
+        "t": "2026-12-08T07:41:44+07:00"
+      }
     },
     {
       "episode": 9,
@@ -639,7 +644,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-02-akhirat-eps-9-padang-mahsyar-tanpa-alas.mp4",
       "poster": "video/sirah/2026-12-08/02-akhirat-eps-9-padang-mahsyar-tanpa-alas.jpg",
       "video_durasi": 97.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
+        "t": "2026-12-08T07:41:44+07:00"
+      }
     },
     {
       "episode": 10,
@@ -953,7 +963,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/sirah-03-akhirat-eps-10-matahari-didekatkan-sejau.mp4",
       "poster": "video/sirah/2026-12-08/03-akhirat-eps-10-matahari-didekatkan-sejau.jpg",
       "video_durasi": 92.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "channel Glitchplay token_expired, perlu disambungkan ulang",
+        "t": "2026-12-08T07:41:44+07:00"
+      }
     }
   ]
 }

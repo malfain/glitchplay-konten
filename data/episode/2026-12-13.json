@@ -435,5 +435,11 @@
   },
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2026-12-13/glitchplay-kids-2026-12-13.mp4",
   "poster": "video/episode/2026-12-13.jpg",
-  "video_durasi": 289.7
+  "video_durasi": 289.7,
+  "postdun": {
+    "post": "f926fdb5-b79a-40a9-8065-bd5c72e917ae",
+    "t": "2026-12-08T07:41:44+07:00",
+    "status": "terjadwal",
+    "jam": "2026-12-13T21:00:00+07:00"
+  }
 }

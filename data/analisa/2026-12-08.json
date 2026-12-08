@@ -1,0 +1,77 @@
+{
+  "tanggal": "2026-12-08",
+  "t": "2026-12-08T07:41:44+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": 818,
+      "top": [
+        {
+          "judul": "Satu Tiupan Sangkakala, Semua yang Hidup Terdiam | Menuju Akhirat Eps 7",
+          "views": 843,
+          "naik": 267
+        },
+        {
+          "judul": "Sudah Tiada, Tapi Pahalanya Masih Mengalir | Menuju Akhirat Eps 6",
+          "views": 875,
+          "naik": 248
+        },
+        {
+          "judul": "Pertanyaan Pertama di Kubur: Apa Jawabanmu? | Menuju Akhirat Eps 5",
+          "views": 1300,
+          "naik": 100
+        }
+      ]
+    },
+    "kids": {
+      "subscriber": 176,
+      "naik_1hari": 0,
+      "views_1hari": 0,
+      "top": [
+        {
+          "judul": "Planet yang muat lebih dari 1.000 Bumi!",
+          "views": 1500,
+          "naik": 0
+        }
+      ]
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [
+        {
+          "judul": "Why Is Snow White? | Glitchy's Big Questions",
+          "views": 1,
+          "naik": 0
+        }
+      ],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Channel kisah Nabi menambah sekitar 818 views dalam satu hari; Akhirat Eps 7 dan Eps 6 paling banyak naik (267 dan 248 views), tepat setelah tayang.",
+    "Views per video kisah Nabi masih berada di kisaran 800–1.300; subscriber hari ini belum terbaca (kemarin 297).",
+    "GlitchPlayClips memiliki 176 subscriber dan tidak ada kenaikan views dalam sehari; video fakta anak terbaru masih satu digit views, sedangkan views besar berasal dari video lama bertopik gaming.",
+    "Glitchplay Kids baru memiliki 1 view pada satu dari sepuluh video; subscriber dan perbandingan format belum ada data."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan seperti pada Akhirat Eps 5 dan 7, dan pastikan koneksi channel Glitchplay tersambung agar jadwal tayang tidak terlewat."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pantau views fakta hewan terbaru beberapa hari lagi; jaga agar setiap gambar sesuai topik karena video yang gambarnya tidak cocok sudah kami render ulang."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Data views belum cukup untuk membandingkan format whatif, animal, dan versus; tunggu beberapa hari lagi."
+    }
+  ]
+}

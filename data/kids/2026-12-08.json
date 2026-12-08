@@ -246,7 +246,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/kids-01-6-fakta-seru-katak-menelan-pakai-mata-li.mp4",
       "poster": "video/kids/2026-12-08/01-6-fakta-seru-katak-menelan-pakai-mata-li.jpg",
       "video_durasi": 100.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "be8b938e-4da4-4aa8-9b96-a01d3a8f9779",
+        "t": "2026-12-08T07:41:44+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-08T16:00:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -331,7 +337,6 @@
         },
         {
           "kalimat": 5,
-          "3d": "alam",
           "prompt": "A hummingbird flying backward away from a pink flower in a green garden, sharp photo"
         },
         {
@@ -352,7 +357,6 @@
         },
         {
           "kalimat": 20,
-          "3d": "alam",
           "prompt": "A garden full of colorful flowers with sunlight, a hummingbird flying near"
         },
         {
@@ -474,10 +478,12 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-08/kids-02-5-fakta-seru-kolibri-sayap-secepat-kilat.mp4",
-      "poster": "video/kids/2026-12-08/02-5-fakta-seru-kolibri-sayap-secepat-kilat.jpg",
-      "video_durasi": 94.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "adegan 3D lanskap tanpa kolibri tidak cocok dengan topik",
+        "t": "2026-12-08T07:41:44+07:00"
+      }
     }
   ]
 }
