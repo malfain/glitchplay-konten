@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "kategori": "Luar Angkasa",
+      "judul": "6 fakta seru bintang: berkelip karena udara, Bima Sakti, warna dan panas",
+      "ringkasan": "Bintang berkelip karena udara Bumi, Bima Sakti berisi ratusan miliar bintang, warna bintang menunjukkan suhunya, Matahari adalah bintang, Proxima Centauri bintang terdekat berikutnya, dan Betelgeuse merah serta Rigel biru di rasi Orion.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Kenapa bintang berkelip? Ternyata bukan salah bintangnya",
+        "tiga_detik": "Bintang berkelip bukan karena bintangnya, tapi karena udara!",
+        "layar": "BINTANG BERKELIP KARENA UDARA!",
+        "visual": "Twinkling stars in a clear night sky above silhouetted hills, long exposure"
+      },
+      "hook_layar": "BINTANG BERKELIP KARENA UDARA!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "naskah_vo": [
+        "Bintang berkelip bukan karena bintangnya, tapi karena udara!",
+        "Hari ini ada enam fakta seru tentang bintang.",
+        "Fakta pertama, ya, soal berkelip tadi.",
+        "Cahaya bintang harus lewat udara Bumi yang bergerak terus.",
+        "Udara itu membuat cahayanya terlihat bergoyang.",
+        "Di luar angkasa, bintang tidak berkelip sama sekali!",
+        "Lucu sekali, kan?",
+        "Fakta kedua, bintang itu banyak sekali.",
+        "Galaksi kita bernama Bima Sakti.",
+        "Isinya ratusan miliar bintang!",
+        "Para ilmuwan sulit menghitungnya, karena kita berada di dalamnya.",
+        "Fakta ketiga, warna bintang menunjukkan panasnya.",
+        "Bintang biru sangat panas, lebih dari tiga puluh ribu derajat.",
+        "Bintang merah lebih dingin, hanya ribuan derajat.",
+        "Fakta keempat, Matahari kita juga sebuah bintang!",
+        "Warnanya kuning, di tengah antara biru dan merah.",
+        "Matahari terlihat besar karena letaknya dekat sekali.",
+        "Fakta kelima, ada bintang tetangga bernama Proxima Centauri.",
+        "Setelah Matahari, dialah bintang terdekat dari Bumi.",
+        "Jaraknya sekitar empat koma dua tahun cahaya.",
+        "Bintang ini terlalu redup untuk dilihat tanpa teleskop.",
+        "Tapi fakta keenam ada di rasi bintang Orion!",
+        "Betelgeuse berwarna merah, sedangkan Rigel berwarna biru keputihan.",
+        "Dua bintang itu berbeda warna karena suhunya berbeda.",
+        "Cari keduanya di langit malam yang cerah.",
+        "Ingat, bintang berkelip karena udara, bukan karena bintangnya!",
+        "Hebat, kan?",
+        "Kuis! Bintang warna apa yang paling panas?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta ketiga, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Bintang berkelip bukan karena bintangnya, tapi karena udara!",
+        "Hari ini ada 6 fakta seru tentang bintang.",
+        "Fakta pertama, ya, soal berkelip tadi.",
+        "Cahaya bintang harus lewat udara Bumi yang bergerak terus.",
+        "Udara itu membuat cahayanya terlihat bergoyang.",
+        "Di luar angkasa, bintang tidak berkelip sama sekali!",
+        "Lucu sekali, kan?",
+        "Fakta kedua, bintang itu banyak sekali.",
+        "Galaksi kita bernama Bima Sakti.",
+        "Isinya ratusan miliar bintang!",
+        "Para ilmuwan sulit menghitungnya, karena kita berada di dalamnya.",
+        "Fakta ketiga, warna bintang menunjukkan panasnya.",
+        "Bintang biru sangat panas, lebih dari 30.000 derajat.",
+        "Bintang merah lebih dingin, hanya ribuan derajat.",
+        "Fakta keempat, Matahari kita juga sebuah bintang!",
+        "Warnanya kuning, di tengah antara biru dan merah.",
+        "Matahari terlihat besar karena letaknya dekat sekali.",
+        "Fakta kelima, ada bintang tetangga bernama Proxima Centauri.",
+        "Setelah Matahari, dialah bintang terdekat dari Bumi.",
+        "Jaraknya sekitar 4,2 tahun cahaya.",
+        "Bintang ini terlalu redup untuk dilihat tanpa teleskop.",
+        "Tapi fakta keenam ada di rasi bintang Orion!",
+        "Betelgeuse berwarna merah, sedangkan Rigel berwarna biru keputihan.",
+        "Dua bintang itu berbeda warna karena suhunya berbeda.",
+        "Cari keduanya di langit malam yang cerah.",
+        "Ingat, bintang berkelip karena udara, bukan karena bintangnya!",
+        "Hebat, kan?",
+        "Kuis! Bintang warna apa yang paling panas?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta ketiga, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "luarangkasa",
+          "prompt": "Twinkling stars in a dark night sky above silhouetted hills"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A starry night sky seen through a thin layer of clouds above a quiet field"
+        },
+        {
+          "kalimat": 7,
+          "3d": "luarangkasa",
+          "prompt": "The Milky Way galaxy arching across a dark night sky full of stars"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A bright blue star and a red star side by side in deep space, astronomy illustration style photo"
+        },
+        {
+          "kalimat": 14,
+          "3d": "tatasurya",
+          "prompt": "The Sun glowing yellow in space with planets around it"
+        },
+        {
+          "kalimat": 17,
+          "3d": "luarangkasa",
+          "prompt": "A small red dwarf star glowing dimly in dark space"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "The Orion constellation with bright stars over a snowy mountain at night"
+        },
+        {
+          "kalimat": 24,
+          "prompt": "A child and a parent looking up at the night sky full of stars with a telescope, warm light"
+        },
+        {
+          "kalimat": 27,
+          "3d": "luarangkasa",
+          "prompt": "Colorful stars of many colors scattered in deep space"
+        }
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BINTANG BERKELIP KARENA UDARA!",
+          "visual": "visual"
+        },
+        {
+          "t": "0:03",
+          "teks": "6 FAKTA SERU BINTANG",
+          "visual": "visual"
+        },
+        {
+          "t": "0:09",
+          "teks": "#1 BERKELIP KARENA UDARA",
+          "visual": "visual"
+        },
+        {
+          "t": "0:20",
+          "teks": "DI ANGKASA TAK BERKELIP",
+          "visual": "visual"
+        },
+        {
+          "t": "0:25",
+          "teks": "#2 BIMA SAKTI: RATUSAN MILIAR",
+          "visual": "visual"
+        },
+        {
+          "t": "0:42",
+          "teks": "#3 WARNA = PANAS",
+          "visual": "visual"
+        },
+        {
+          "t": "0:50",
+          "teks": "BIRU PANAS, MERAH DINGIN",
+          "visual": "visual"
+        },
+        {
+          "t": "0:57",
+          "teks": "#4 MATAHARI JUGA BINTANG",
+          "visual": "visual"
+        },
+        {
+          "t": "1:08",
+          "teks": "#5 PROXIMA CENTAURI",
+          "visual": "visual"
+        },
+        {
+          "t": "1:20",
+          "teks": "4,2 TAHUN CAHAYA",
+          "visual": "visual"
+        },
+        {
+          "t": "1:28",
+          "teks": "#6 ORION: MERAH & BIRU",
+          "visual": "visual"
+        },
+        {
+          "t": "1:46",
+          "teks": "KUIS!",
+          "visual": "visual"
+        },
+        {
+          "t": "1:55",
+          "teks": "SUBSCRIBE!",
+          "visual": "visual"
+        }
+      ],
+      "durasi_detik": 93,
+      "caption": "Kenapa bintang berkelip? Ternyata bukan salah bintangnya! 6 fakta seru bintang ✨",
+      "hashtags": [
+        "#faktaseru",
+        "#bintang",
+        "#luarangkasa"
+      ],
+      "sumber": [
+        {
+          "nama": "NASA APOD: Why Stars Twinkle",
+          "url": "https://science.nasa.gov/image-article/apod-2000-july-25-why-stars-twinkle/"
+        },
+        {
+          "nama": "Space.com: Why do stars twinkle?",
+          "url": "https://www.space.com/why-do-stars-twinkle"
+        },
+        {
+          "nama": "NASA Science: Stars",
+          "url": "https://science.nasa.gov/universe/stars/"
+        },
+        {
+          "nama": "NASA Science: Our Milky Way Galaxy",
+          "url": "https://science.nasa.gov/universe/exoplanets/our-milky-way-galaxy-how-big-is-space/"
+        },
+        {
+          "nama": "NASA Imagine the Universe: Milky Way",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"
+        },
+        {
+          "nama": "NASA APOD: Star colors",
+          "url": "https://apod.nasa.gov/apod/ap961202.html"
+        },
+        {
+          "nama": "NASA Imagine the Universe: Ask an Astronomer",
+          "url": "https://imagine.gsfc.nasa.gov/ask_astro/stars.html"
+        },
+        {
+          "nama": "Britannica: Proxima Centauri",
+          "url": "https://www.britannica.com/science/Proxima-Centauri"
+        },
+        {
+          "nama": "EarthSky: Proxima Centauri",
+          "url": "https://earthsky.org/astronomy-essentials/proxima-centauri-our-suns-nearest-neighbor/"
+        },
+        {
+          "nama": "Wikipedia: Betelgeuse",
+          "url": "https://en.wikipedia.org/wiki/Betelgeuse"
+        },
+        {
+          "nama": "ScienceABC: Rigel",
+          "url": "https://www.scienceabc.com/nature/universe/what-is-rigel-and-why-is-it-so-bright"
+        }
+      ],
+      "youtube": {
+        "judul": "✨ Kenapa bintang berkelip? Ternyata bukan salah bintangnya #Shorts",
+        "deskripsi": "Yuk kenali 6 fakta seru ini bersama GlitchPlayClips!\n\nFakta serunya:\n1. Bintang berkelip karena udara Bumi yang bergerak.\n2. Bima Sakti berisi ratusan miliar bintang.\n3. Warna bintang menunjukkan seberapa panasnya.\n4. Matahari kita juga sebuah bintang.\n5. Proxima Centauri adalah bintang terdekat setelah Matahari.\n6. Betelgeuse berwarna merah dan Rigel biru keputihan di rasi Orion.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA, Space.com, Britannica, EarthSky",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "bintang",
+          "luar angkasa",
+          "fakta bintang",
+          "bima sakti",
+          "belajar anak",
+          "langit malam",
+          "sains anak"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Hewan",
+      "judul": "6 fakta seru kanguru: bayi sekecil permen jeli, lompat 8 meter, ekor kaki kelima",
+      "ringkasan": "Bayi kanguru (joey) lahir sekecil permen jeli dan merangkak sendiri ke kantong, tinggal beberapa bulan di sana, kanguru melompat cepat dan jauh, ekornya jadi kaki kelima, mereka sulit berjalan mundur, dan hidup dalam kelompok bernama mob.",
+      "status_fakta": "resmi",
+      "hook_formula": "Angka + rasa kagum",
+      "hook": {
+        "judul": "Bayi kanguru lahir sekecil permen jeli, kok bisa?",
+        "tiga_detik": "Bayi kanguru lahir sekecil permen jeli!",
+        "layar": "BAYI KANGURU SEKECIL PERMEN!",
+        "visual": "A mother kangaroo with a tiny joey peeking out of her pouch, soft light"
+      },
+      "hook_layar": "BAYI KANGURU SEKECIL PERMEN!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "naskah_vo": [
+        "Bayi kanguru lahir sekecil permen jeli!",
+        "Hari ini ada enam fakta seru tentang kanguru.",
+        "Fakta pertama, ya, soal bayi tadi.",
+        "Bayi kanguru bernama joey.",
+        "Saat lahir, panjangnya hanya sekitar dua sentimeter.",
+        "Beratnya kurang dari dua gram.",
+        "Fakta kedua, joey merangkak sendiri ke kantong ibunya.",
+        "Ia memanjat lewat bulu ibunya yang lebat.",
+        "Di dalam kantong, ia minum susu dan tumbuh besar.",
+        "Joey tinggal di kantong selama beberapa bulan.",
+        "Lama-lama, ia mulai mengintip keluar kantong.",
+        "Lucu sekali, kan?",
+        "Fakta ketiga, kanguru jago melompat.",
+        "Dalam jarak dekat, lajunya lebih dari lima puluh kilometer per jam.",
+        "Satu lompatan kanguru merah bisa sekitar delapan meter.",
+        "Itu lebih panjang dari satu mobil!",
+        "Fakta keempat, ekor kanguru sangat kuat.",
+        "Saat berjalan pelan, ekor ikut menopang tubuhnya.",
+        "Karena itu, ekornya disebut kaki kelima!",
+        "Fakta kelima, kanguru sulit berjalan mundur.",
+        "Kaki besar dan ekor yang berat menghalanginya.",
+        "Jadi, kanguru lebih suka bergerak maju ke depan.",
+        "Tapi fakta keenam lebih ramai lagi!",
+        "Kelompok kanguru disebut mob.",
+        "Satu mob biasanya berisi sepuluh kanguru atau lebih.",
+        "Mereka hidup berkelompok di padang rumput Australia.",
+        "Dari bayi mungil, kanguru tumbuh jadi pelompat hebat.",
+        "Kantong, kaki, dan ekornya bekerja sama dengan baik.",
+        "Ingat, bayi kanguru lahir sekecil permen jeli!",
+        "Hebat, kan?",
+        "Kuis! Apa nama bayi kanguru?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Bayi kanguru lahir sekecil permen jeli!",
+        "Hari ini ada 6 fakta seru tentang kanguru.",
+        "Fakta pertama, ya, soal bayi tadi.",
+        "Bayi kanguru bernama joey.",
+        "Saat lahir, panjangnya hanya sekitar 2 sentimeter.",
+        "Beratnya kurang dari 2 gram.",
+        "Fakta kedua, joey merangkak sendiri ke kantong ibunya.",
+        "Ia memanjat lewat bulu ibunya yang lebat.",
+        "Di dalam kantong, ia minum susu dan tumbuh besar.",
+        "Joey tinggal di kantong selama beberapa bulan.",
+        "Lama-lama, ia mulai mengintip keluar kantong.",
+        "Lucu sekali, kan?",
+        "Fakta ketiga, kanguru jago melompat.",
+        "Dalam jarak dekat, lajunya lebih dari 50 kilometer per jam.",
+        "Satu lompatan kanguru merah bisa sekitar 8 meter.",
+        "Itu lebih panjang dari satu mobil!",
+        "Fakta keempat, ekor kanguru sangat kuat.",
+        "Saat berjalan pelan, ekor ikut menopang tubuhnya.",
+        "Karena itu, ekornya disebut kaki kelima!",
+        "Fakta kelima, kanguru sulit berjalan mundur.",
+        "Kaki besar dan ekor yang berat menghalanginya.",
+        "Jadi, kanguru lebih suka bergerak maju ke depan.",
+        "Tapi fakta keenam lebih ramai lagi!",
+        "Kelompok kanguru disebut mob.",
+        "Satu mob biasanya berisi 10 kanguru atau lebih.",
+        "Mereka hidup berkelompok di padang rumput Australia.",
+        "Dari bayi mungil, kanguru tumbuh jadi pelompat hebat.",
+        "Kantong, kaki, dan ekornya bekerja sama dengan baik.",
+        "Ingat, bayi kanguru lahir sekecil permen jeli!",
+        "Hebat, kan?",
+        "Kuis! Apa nama bayi kanguru?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A mother kangaroo with a small joey peeking out of her pouch in a grassy field, soft light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A kangaroo joey with big ears resting in its mother's pouch, close-up"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A mother kangaroo resting on grass with her fur and pouch visible, warm morning light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "alam",
+          "prompt": "A joey peeking out of the pouch of a kangaroo on an Australian grassland"
+        },
+        {
+          "kalimat": 12,
+          "3d": "alam",
+          "prompt": "A red kangaroo hopping across a wide open grassland, golden light"
+        },
+        {
+          "kalimat": 16,
+          "prompt": "A kangaroo standing upright balancing on its thick tail in dry grass"
+        },
+        {
+          "kalimat": 19,
+          "prompt": "A kangaroo standing on big hind feet facing forward in an open field"
+        },
+        {
+          "kalimat": 22,
+          "3d": "alam",
+          "prompt": "A mob of kangaroos resting together on a grassy plain at sunset"
+        },
+        {
+          "kalimat": 27,
+          "prompt": "A parent and child looking at a kangaroo at a wildlife park, warm light"
+        }
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BAYI KANGURU SEKECIL PERMEN!",
+          "visual": "visual"
+        },
+        {
+          "t": "0:03",
+          "teks": "6 FAKTA SERU KANGURU",
+          "visual": "visual"
+        },
+        {
+          "t": "0:09",
+          "teks": "#1 BAYI SEKECIL PERMEN JELI",
+          "visual": "visual"
+        },
+        {
+          "t": "0:20",
+          "teks": "#2 MERANGKAK KE KANTONG",
+          "visual": "visual"
+        },
+        {
+          "t": "0:34",
+          "teks": "#3 JAGO MELOMPAT",
+          "visual": "visual"
+        },
+        {
+          "t": "0:42",
+          "teks": "LOMPAT SEKITAR 8 METER!",
+          "visual": "visual"
+        },
+        {
+          "t": "0:52",
+          "teks": "#4 EKOR = KAKI KELIMA",
+          "visual": "visual"
+        },
+        {
+          "t": "1:02",
+          "teks": "#5 SULIT MUNDUR",
+          "visual": "visual"
+        },
+        {
+          "t": "1:12",
+          "teks": "#6 KELOMPOK BERNAMA MOB",
+          "visual": "visual"
+        },
+        {
+          "t": "1:28",
+          "teks": "KUIS!",
+          "visual": "visual"
+        },
+        {
+          "t": "1:35",
+          "teks": "SUBSCRIBE!",
+          "visual": "visual"
+        }
+      ],
+      "durasi_detik": 95,
+      "caption": "Bayi kanguru lahir sekecil permen jeli, kok bisa? 6 fakta seru kanguru! 🦘",
+      "hashtags": [
+        "#faktaseru",
+        "#kanguru",
+        "#hewan"
+      ],
+      "sumber": [
+        {
+          "nama": "PBS Nature: Kangaroo Mob fact sheet",
+          "url": "https://www.pbs.org/wnet/nature/kangaroo-mob-kangaroo-fact-sheet/7444/"
+        },
+        {
+          "nama": "Tourism Australia: Kangaroo facts",
+          "url": "https://www.australia.com/en/things-to-do/wildlife/kangaroo-interesting-facts.html"
+        },
+        {
+          "nama": "Animal Facts for Kids: Kangaroos",
+          "url": "https://www.animalfactsforkids.com/animals/kangaroos"
+        },
+        {
+          "nama": "World Animal Rescue Network: 12 Kangaroo Facts",
+          "url": "https://worldanimalrescuenetwork.org/newsroom/kangaroo-12-amazing-facts/"
+        },
+        {
+          "nama": "Animal Fact Guide: Red Kangaroo",
+          "url": "https://animalfactguide.com/animal-facts/red-kangaroo/"
+        },
+        {
+          "nama": "Animal World For Kids: Kangaroos and going backwards",
+          "url": "https://www.animalworldforkids.com/did-you-know-kangaroos-cant-go-backwards/"
+        },
+        {
+          "nama": "WorldAtlas: Kangaroo",
+          "url": "https://www.worldatlas.com/animals/kangaroo.html"
+        }
+      ],
+      "youtube": {
+        "judul": "🦘 Bayi kanguru lahir sekecil permen jeli, kok bisa? #Shorts",
+        "deskripsi": "Yuk kenali 6 fakta seru ini bersama GlitchPlayClips!\n\nFakta serunya:\n1. Bayi kanguru lahir sekecil permen jeli.\n2. Joey merangkak sendiri ke kantong ibunya.\n3. Kanguru melompat cepat dan jauh.\n4. Ekornya ikut menopang tubuh, seperti kaki kelima.\n5. Kanguru sulit berjalan mundur.\n6. Kelompok kanguru disebut mob.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: PBS Nature, Tourism Australia, Animal Facts for Kids",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "kanguru",
+          "hewan",
+          "fakta kanguru",
+          "hewan australia",
+          "belajar anak",
+          "fakta hewan",
+          "bayi kanguru"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}
