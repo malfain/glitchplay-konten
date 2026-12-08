@@ -319,7 +319,11 @@
           "nama": "Mahsyar, Sebuah Penantian yang Panjang - Almanhaj",
           "url": "https://almanhaj.or.id/59408-mahsyar-sebuah-penantian-yang-panjang.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-01-akhirat-eps-11-tenggelam-dalam-keringat.mp4",
+      "poster": "video/sirah/2026-12-09/01-akhirat-eps-11-tenggelam-dalam-keringat.jpg",
+      "video_durasi": 87.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 12,
@@ -643,7 +647,11 @@
           "nama": "Naungan Allah dan Perlindungan-Nya - NU Online Jabar",
           "url": "https://jabar.nu.or.id/hikmah/naungan-allah-dan-perlindungan-nya-H4O1J"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-02-akhirat-eps-12-tujuh-golongan-dalam-naun.mp4",
+      "poster": "video/sirah/2026-12-09/02-akhirat-eps-12-tujuh-golongan-dalam-naun.jpg",
+      "video_durasi": 99.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 13,
@@ -981,7 +989,11 @@
           "nama": "Faedah Tauhid (8), Syafa'at dan Kemuliaan Nabi - Rumaysho",
           "url": "https://rumaysho.com/10270-faedah-tauhid-8-syafaat-dan-kemuliaan-nabi.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-03-akhirat-eps-13-syafaat-agung-di-padang-m.mp4",
+      "poster": "video/sirah/2026-12-09/03-akhirat-eps-13-syafaat-agung-di-padang-m.jpg",
+      "video_durasi": 101.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
