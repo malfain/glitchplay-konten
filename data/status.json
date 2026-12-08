@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-08",
-      "t": "2026-12-08T07:44:29+07:00"
+      "aktivitas": "Render video 1/1: 5 fakta seru kolibri: sayap secepa",
+      "t": "2026-12-08T07:44:31+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T07:44:31+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: 5 fakta seru kolibri: sayap secepa"
+    },
     {
       "t": "2026-12-08T07:44:29+07:00",
       "agen": "studio",
@@ -432,13 +437,8 @@
       "t": "2026-12-07T13:49:35+07:00",
       "agen": "gk_animator",
       "pesan": "1 animasi 2026-12-08 jadi"
-    },
-    {
-      "t": "2026-12-07T13:45:39+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Could We Live on Mars?"
     }
   ],
-  "updated_at": "2026-12-08T07:44:29+07:00",
+  "updated_at": "2026-12-08T07:44:31+07:00",
   "kesimpulan_t": "2026-12-08T06:15:13+07:00"
 }
