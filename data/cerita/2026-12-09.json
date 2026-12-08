@@ -143,7 +143,24 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; card text matches lines and description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-09/01-guess-arctic-fox.jpg",
+      "video_durasi": 75.98,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live in the snowy Arctic, where it is very cold.",
+        "Glitchy: Brr! I need a scarf. Give us another clue!",
+        "Bubbles: Clue 2! I have a fluffy tail and pointy ears, and I can hear tiny sounds under the snow.",
+        "Glitchy: Fluffy and listening! One more clue, please!",
+        "Bubbles: Clue 3! My coat is brown in summer, but in winter it turns white!",
+        "Narrator: It's an Arctic fox!",
+        "Narrator: The Arctic fox has a special coat. In winter it is white, so the fox blends in with the snow.",
+        "Bubbles: In summer the fox sheds its fur and grows a brown or gray coat. Now it blends in with the ground!",
+        "Narrator: The fox also has great hearing. It can hear lemmings, tiny animals, moving under the snow!",
+        "Glitchy: A coat that changes color? That is so cool!",
+        "Narrator: Arctic foxes need cold, snowy homes. Let's take care of our planet for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-09/kids-2026-12-09-01-guess-arctic-fox.mp4"
     }
   ]
 }
