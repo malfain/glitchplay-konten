@@ -1,0 +1,149 @@
+{
+  "tanggal": "2026-12-09",
+  "items": [
+    {
+      "id": "guess-arctic-fox",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, who is hiding inside today?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live in the snowy Arctic, where it is very cold.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Snowy, cold Arctic ❄️"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Brr! I need a scarf. Give us another clue!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I have a fluffy tail and pointy ears, and I can hear tiny sounds under the snow.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Fluffy tail, super ears 👂"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Fluffy and listening! One more clue, please!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! My coat is brown in summer, but in winter it turns white!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "White in winter, brown in summer 🎨"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an Arctic fox!",
+          "hewan": "rubahArktik",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "The Arctic fox has a special coat. In winter it is white, so the fox blends in with the snow.",
+          "hewan": "rubahArktik",
+          "kartu": {
+            "besar": "White",
+            "kecil": "coat in winter ❄️"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "In summer the fox sheds its fur and grows a brown or gray coat. Now it blends in with the ground!",
+          "kartu": {
+            "besar": "Brown",
+            "kecil": "or gray coat in summer 🌿"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "The fox also has great hearing. It can hear lemmings, tiny animals, moving under the snow!",
+          "kartu": {
+            "besar": "Super ears",
+            "kecil": "hear lemmings under the snow 👂"
+          }
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "A coat that changes color? That is so cool!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Arctic foxes need cold, snowy homes. Let's take care of our planet for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is hiding in the box next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! Can You Guess It? 🦊❄️ | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the animal from three clues?\n\n❄️ The Arctic fox has a white coat in winter\n🌿 In summer its coat is brown or gray\n👂 It can hear lemmings moving under the snow\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #arcticfox #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "arctic fox",
+          "animals for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Park Service",
+          "url": "https://www.nps.gov/kova/learn/nature/arctic-fox.htm"
+        },
+        {
+          "nama": "Britannica",
+          "url": "https://www.britannica.com/list/7-animals-that-turn-white-in-winter"
+        },
+        {
+          "nama": "San Diego Zoo",
+          "url": "https://animals.sandiegozoo.org/animal-glossary/seasonal-color-change"
+        },
+        {
+          "nama": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox"
+        },
+        {
+          "nama": "WWF UK",
+          "url": "https://www.wwf.org.uk/node/44871"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; card text matches lines and description; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
