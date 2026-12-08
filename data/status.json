@@ -47,9 +47,9 @@
       "t": "2026-12-08T06:15:13+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-08T06:28:10+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-08",
+      "t": "2026-12-08T07:44:29+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -57,9 +57,9 @@
       "t": "2026-12-08T06:15:03+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-08T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-08",
+      "t": "2026-12-08T07:44:29+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-08T07:44:29+07:00",
+      "agen": "studio",
+      "pesan": "Render 1 video untuk 2026-12-08"
+    },
+    {
+      "t": "2026-12-08T07:44:29+07:00",
+      "agen": "asisten",
+      "pesan": "Render 1 video untuk 2026-12-08"
+    },
     {
       "t": "2026-12-08T07:41:52+07:00",
       "agen": "an_strategi",
@@ -427,18 +437,8 @@
       "t": "2026-12-07T13:45:39+07:00",
       "agen": "gk_animator",
       "pesan": "Render animasi 3D: Could We Live on Mars?"
-    },
-    {
-      "t": "2026-12-07T13:45:38+07:00",
-      "agen": "asisten",
-      "pesan": "1/1 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-07T13:40:01+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/1: 6 fakta seru Neptunus: angin terce"
     }
   ],
-  "updated_at": "2026-12-08T07:41:52+07:00",
+  "updated_at": "2026-12-08T07:44:29+07:00",
   "kesimpulan_t": "2026-12-08T06:15:13+07:00"
 }
