@@ -120,7 +120,24 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; card text matches lines and description; no numbers used so none can conflict; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-10/01-moon-disappeared.jpg",
+      "video_durasi": 85.81,
+      "naskah_vo": [
+        "Glitchy: Bubbles, what if the Moon just disappeared? Poof! Gone!",
+        "Narrator: The Moon travels around Earth all the time. It is our closest neighbor in space.",
+        "Narrator: If it vanished, the first thing we would notice is the night sky. It would be much darker!",
+        "Glitchy: Oh no! I will need a bigger flashlight!",
+        "Bubbles: The Moon also pulls on the ocean. That pull makes the tides go up and down at the beach!",
+        "Bubbles: Without the Moon, the tides would be much smaller. The Sun would still make a little tide, but a weaker one.",
+        "Narrator: The Moon also helps Earth stay steady as it spins. Without it, Earth's tilt could slowly wobble over a very long time.",
+        "Narrator: That would slowly change our seasons. But it would not happen in one day. It would take a very long time.",
+        "Glitchy: Wow! The Moon does a lot of jobs, and we never even noticed!",
+        "Bubbles: Animals that go out at night use moonlight, too. Many creatures need that gentle glow!",
+        "Glitchy: Good thing the Moon is staying right where it is. Thank you, Moon!",
+        "Narrator: Look up tonight and say hello. The Moon is working hard for our planet!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-10/kids-2026-12-10-01-moon-disappeared.mp4"
     }
   ]
 }
