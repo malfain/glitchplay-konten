@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-09T06:12:26+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift: Akhirat Eps 14-16",
+      "t": "2026-12-10T04:05:40+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-09T06:05:44+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-09T06:05:44+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset dalil Eps 14-16",
+      "t": "2026-12-10T04:05:40+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T04:05:40+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset dalil Eps 14-16"
+    },
+    {
+      "t": "2026-12-10T04:05:40+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift: Akhirat Eps 14-16"
+    },
     {
       "t": "2026-12-09T18:46:10+07:00",
       "agen": "asisten",
@@ -427,18 +437,8 @@
       "t": "2026-12-09T04:08:29+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 11-13"
-    },
-    {
-      "t": "2026-12-09T04:08:29+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 11-13 siap"
-    },
-    {
-      "t": "2026-12-09T04:08:22+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Tulis naskah Akhirat Eps 11-13"
     }
   ],
-  "updated_at": "2026-12-09T18:46:10+07:00",
+  "updated_at": "2026-12-10T04:05:40+07:00",
   "kesimpulan_t": "2026-12-09T06:12:26+07:00"
 }
