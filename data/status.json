@@ -57,9 +57,9 @@
       "t": "2026-12-09T06:12:26+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "1/1 video jadi, siap di Hasil",
-      "t": "2026-12-09T18:46:10+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-10",
+      "t": "2026-12-10T04:10:04+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T04:10:04+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-10"
+    },
     {
       "t": "2026-12-10T04:08:37+07:00",
       "agen": "bos",
@@ -432,13 +437,8 @@
       "t": "2026-12-09T04:26:59+07:00",
       "agen": "asisten",
       "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-09T04:21:57+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Akhirat Eps 13: Syafaat agung di P"
     }
   ],
-  "updated_at": "2026-12-10T04:08:37+07:00",
+  "updated_at": "2026-12-10T04:10:04+07:00",
   "kesimpulan_t": "2026-12-09T06:12:26+07:00"
 }
