@@ -1,0 +1,126 @@
+{
+  "tanggal": "2026-12-10",
+  "items": [
+    {
+      "id": "moon-disappeared",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "What If the Moon Vanished?",
+      "baris": [
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Bubbles, what if the Moon just disappeared? Poof! Gone!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "The Moon travels around Earth all the time. It is our closest neighbor in space."
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "If it vanished, the first thing we would notice is the night sky. It would be much darker!",
+          "kartu": {
+            "besar": "Darker",
+            "kecil": "nights without moonlight 🌙"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Oh no! I will need a bigger flashlight!"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "The Moon also pulls on the ocean. That pull makes the tides go up and down at the beach!",
+          "kartu": {
+            "besar": "Tides",
+            "kecil": "the Moon pulls the ocean 🌊"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Without the Moon, the tides would be much smaller. The Sun would still make a little tide, but a weaker one."
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "The Moon also helps Earth stay steady as it spins. Without it, Earth's tilt could slowly wobble over a very long time.",
+          "kartu": {
+            "besar": "Steady",
+            "kecil": "the Moon helps Earth's tilt 🌍"
+          }
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "That would slowly change our seasons. But it would not happen in one day. It would take a very long time."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow! The Moon does a lot of jobs, and we never even noticed!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Animals that go out at night use moonlight, too. Many creatures need that gentle glow!"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Good thing the Moon is staying right where it is. Thank you, Moon!"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "narrator",
+          "teks": "Look up tonight and say hello. The Moon is working hard for our planet!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If the Moon Disappeared? 🌙 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles wonder what would happen if the Moon disappeared.\n\n🌙 Our nights would be much darker\n🌊 The ocean tides would be much smaller\n🌍 Earth's tilt could slowly wobble over a very long time\n\nFind out next time! 👋\n#kids #learning #funfacts #moon #space #glitchplaykids",
+        "tags": [
+          "what if the moon disappeared",
+          "moon for kids",
+          "space for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Space.com",
+          "url": "https://space.com/what-would-happen-if-the-moon-disappeared"
+        },
+        {
+          "nama": "Live Science",
+          "url": "https://www.livescience.com/55477-what-if-the-moon-disappeared.html"
+        },
+        {
+          "nama": "Astronomy.com",
+          "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; card text matches lines and description; no numbers used so none can conflict; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
