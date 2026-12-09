@@ -1,0 +1,939 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Dispatch rilis di HP, empat episode pertama gratis",
+      "ringkasan": "Dispatch dari AdHoc Studio rilis di iOS dan Android 9 Desember; empat episode pertama gratis, game penuh dibuka lewat pembelian sekali bayar US$19,99.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Dispatch rilis di HP, empat episode pertama gratis",
+        "tiga_detik": "Dispatch akhirnya bisa dimainin langsung di HP!",
+        "layar": "EMPAT EPISODE GRATIS!",
+        "visual": "Gameplay resmi Dispatch, layar HP vertikal"
+      },
+      "hook_layar": "EMPAT EPISODE GRATIS!",
+      "judul_cover": "*DISPATCH* AKHIRNYA RILIS DI HP, *EMPAT EPISODE* PERTAMA BISA DIMAINKAN GRATIS!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 36,
+      "naskah_vo": [
+        "Dispatch akhirnya bisa dimainin langsung di HP!",
+        "Game superhero kantoran buatan AdHoc Studio ini rilis sembilan Desember.",
+        "Tersedia di iOS dan Android.",
+        "Empat episode pertama bisa dimainin gratis.",
+        "Mau tamatin semuanya? Buka lewat pembelian sekali bayar.",
+        "Harganya sembilan belas koma sembilan puluh sembilan dolar.",
+        "Kontrolnya dibikin ulang buat layar sentuh dan main vertikal.",
+        "Google Play Games di PC juga kebagian hari yang sama.",
+        "Tapi di China dan Jepang, versi mobile ini belum dijual.",
+        "Rebahan sambil jadi bos pahlawan, nggak ada yang ngelarang!",
+        "Tag temen yang pengen main Dispatch bareng kamu!"
+      ],
+      "subtitle": [
+        "Dispatch akhirnya bisa dimainin langsung di HP!",
+        "Game superhero kantoran buatan AdHoc Studio ini rilis 9 Desember.",
+        "Tersedia di iOS dan Android.",
+        "4 episode pertama bisa dimainin gratis.",
+        "Mau tamatin semuanya? Buka lewat pembelian sekali bayar.",
+        "Harganya US$19,99.",
+        "Kontrolnya dibikin ulang buat layar sentuh dan main vertikal.",
+        "Google Play Games di PC juga kebagian hari yang sama.",
+        "Tapi di China dan Jepang, versi mobile ini belum dijual.",
+        "Rebahan sambil jadi bos pahlawan, nggak ada yang ngelarang!",
+        "Tag temen yang pengen main Dispatch bareng kamu!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DISPATCH DI HP!",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:07",
+          "teks": "RILIS 9 DESEMBER",
+          "visual": "iOS dan Android"
+        },
+        {
+          "t": "0:13",
+          "teks": "4 EPISODE GRATIS",
+          "visual": "episode"
+        },
+        {
+          "t": "0:20",
+          "teks": "SEKALI BAYAR US$19,99",
+          "visual": "harga"
+        },
+        {
+          "t": "0:27",
+          "teks": "KONTROL SENTUH",
+          "visual": "layar HP"
+        },
+        {
+          "t": "0:33",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Dispatch",
+          "prompt": "A person holding a smartphone in portrait mode playing a colorful superhero comedy game, faces turned away, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Dispatch",
+          "prompt": "A cartoon-style superhero office with desks and city skyline windows, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Dispatch",
+          "prompt": "A glowing phone screen showing a stack of episode cards, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A smartphone next to a small stack of coins on a desk, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Dispatch",
+          "prompt": "A finger tapping a touch screen with dialogue choice list, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A person relaxing on a bed with a phone, cozy room, faces turned away, no text"
+        }
+      ],
+      "caption": "Dispatch rilis di HP, empat episode pertama gratis! 📱 Game superhero kantoran dari AdHoc Studio ini hadir di iOS dan Android pada 9 Desember. Empat episode pertama bisa dimainkan gratis, lalu game penuh dibuka lewat pembelian sekali bayar US$19,99. Kontrolnya dibuat ulang buat layar sentuh dan main vertikal, dan di China dan Jepang versi mobile ini belum dijual. Kamu bakal lanjut sampai tamat? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#dispatch",
+        "#adhocstudio",
+        "#gamemobile",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/10/dispatch-coming-to-ios-android-on-december-9-deluxe-edition-commentary-and-storyboard-modes-update-now-available"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Dispatch-mobile-launch-release-date-price-and-free-episodes.1470715.0.html"
+        },
+        {
+          "nama": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/dispatch-coming-to-mobile-on-december-9th-with-first-four-episodes-free/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat dengerin dialog dan voice acting Dispatch lebih jelas."
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "KIC 2026 bawa hadiah satu juta dolar ke Jakarta",
+      "ringkasan": "KIC 2026 Honor of Kings digelar di Jakarta 26 Desember 2026 sampai 10 Januari 2027 dengan 16 tim dan total hadiah US$1 juta; Indonesia punya empat wakil.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "KIC 2026 bawa hadiah satu juta dolar ke Jakarta",
+        "tiga_detik": "Satu juta dolar diperebutkan di Jakarta!",
+        "layar": "SATU JUTA DOLAR DI JAKARTA!",
+        "visual": "Arena esports penuh fans, lampu biru dan pink"
+      },
+      "hook_layar": "SATU JUTA DOLAR DI JAKARTA!",
+      "judul_cover": "*KIC 2026* HONOR OF KINGS MENDARAT DI JAKARTA, EMPAT TIM INDONESIA IKUT!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 36,
+      "naskah_vo": [
+        "Satu juta dolar diperebutkan di Jakarta!",
+        "Turnamennya bernama KIC dua ribu dua puluh enam.",
+        "Ini turnamen internasional Honor of Kings.",
+        "Digelar di GBK Senayan, Jakarta.",
+        "Jadwalnya dua puluh enam Desember sampai sepuluh Januari.",
+        "Ada enam belas tim yang bertanding.",
+        "Indonesia kirim empat wakil lewat IKL Fall.",
+        "Mereka Dominator by Nemesis, Kagendra, Bigetron by Vitality, dan RRQ.",
+        "Dominator juara IKL setelah menang empat tiga lawan Kagendra.",
+        "Hadiahnya segede itu, pasti rame kayak kondangan!",
+        "Tag temen yang mau nonton di Jakarta!"
+      ],
+      "subtitle": [
+        "Satu juta dolar diperebutkan di Jakarta!",
+        "Turnamennya bernama KIC 2026.",
+        "Ini turnamen internasional Honor of Kings.",
+        "Digelar di GBK Senayan, Jakarta.",
+        "Jadwalnya 26 Desember sampai 10 Januari.",
+        "Ada 16 tim yang bertanding.",
+        "Indonesia kirim 4 wakil lewat IKL Fall.",
+        "Mereka Dominator by Nemesis, Kagendra, Bigetron by Vitality, dan RRQ.",
+        "Dominator juara IKL setelah menang 4-3 lawan Kagendra.",
+        "Hadiahnya segede itu, pasti rame kayak kondangan!",
+        "Tag temen yang mau nonton di Jakarta!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "HADIAH US$1 JUTA",
+          "visual": "trofi dan arena"
+        },
+        {
+          "t": "0:08",
+          "teks": "KIC 2026 DI JAKARTA",
+          "visual": "GBK Senayan"
+        },
+        {
+          "t": "0:14",
+          "teks": "26 DES - 10 JAN",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:20",
+          "teks": "16 TIM BERTANDING",
+          "visual": "bracket"
+        },
+        {
+          "t": "0:26",
+          "teks": "4 WAKIL INDONESIA",
+          "visual": "logo tim"
+        },
+        {
+          "t": "0:33",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Honor of Kings",
+          "prompt": "A huge esports arena full of cheering fans, big screens, blue and pink stage lights, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Honor of Kings",
+          "prompt": "A golden trophy on a stage with confetti and spotlights, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Jakarta skyline at dusk with a large stadium and glowing lights, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Sixteen esports players seated on a stage with gaming phones, faces turned away, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Honor of Kings",
+          "prompt": "Four teams in matching jerseys standing together on a stage, faces turned away, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A cheering crowd with light sticks in a stadium, blue and pink lights, no text"
+        }
+      ],
+      "caption": "KIC 2026 bawa hadiah satu juta dolar ke Jakarta! 🏆 KIC 2026 Honor of Kings digelar 26 Desember 2026 sampai 10 Januari 2027 di GBK Senayan dengan 16 tim dan total hadiah US$1 juta. Indonesia kirim empat wakil: Dominator by Nemesis, Kagendra, Bigetron by Vitality, dan RRQ. Tim mana yang kamu jagoin? Tulis di komentar dan tag temen yang mau nonton!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#honorofkings",
+        "#kic2026",
+        "#esportsindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Medcom",
+          "url": "https://www.medcom.id/teknologi/esports/8N0X5mrN-jadwal-kic-2026-di-gbk-jakarta-4-wakil-indonesia-siap-bersaing"
+        },
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/kic-2026-jadwal-format-total-hadiah-dan-cara-nonton-20084"
+        },
+        {
+          "nama": "Media Kompeten",
+          "url": "https://www.mediakompeten.co.id/kic-2026-turnamen-honor-kings-jakarta"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse nyaman buat marathon nonton dan main di PC atau laptop."
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Streamer",
+      "judul": "Empat raja streamer kumpul di Senayan City",
+      "ringkasan": "Velixir Parfums menggelar Poiema of Triumph 5 sampai 13 Desember di The Space, Senayan City, bareng MiawAug, DeanKT, Luthfi Halimawan, dan Windah Basudara; live shopping 12 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Empat raja streamer kumpul di Senayan City",
+        "tiga_detik": "Windah, MiawAug, dan DeanKT kumpul di mal!",
+        "layar": "STREAMER KUMPUL DI SENAYAN!",
+        "visual": "Ruang studio streamer dengan lampu neon dan kursi gaming"
+      },
+      "hook_layar": "STREAMER KUMPUL DI SENAYAN!",
+      "judul_cover": "*WINDAH DAN MIAWAUG* KUMPUL DI *SENAYAN CITY*, LIVE SHOPPING 12 DESEMBER!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 36,
+      "naskah_vo": [
+        "Windah, MiawAug, dan DeanKT kumpul di mal!",
+        "Ini acara Poiema of Triumph dari Velixir Parfums.",
+        "Lokasinya di The Space, Senayan City, Jakarta.",
+        "Digelar lima sampai tiga belas Desember.",
+        "Buka jam sepuluh pagi sampai sepuluh malam.",
+        "Selain tiga streamer itu, ada Luthfi Halimawan juga.",
+        "Mereka dijuluki Four Kings of Streaming.",
+        "Pengunjung bisa masuk empat studio bertema streamer.",
+        "Ada permainan interaktif dan sesi meet and greet.",
+        "Tanggal dua belas Desember, mereka live shopping jam dua belas siang.",
+        "Ini acara brand ya, jadi nikmatin keseruannya aja!",
+        "Tag temen yang mau kumpul bareng streamer favorit!"
+      ],
+      "subtitle": [
+        "Windah, MiawAug, dan DeanKT kumpul di mal!",
+        "Ini acara Poiema of Triumph dari Velixir Parfums.",
+        "Lokasinya di The Space, Senayan City, Jakarta.",
+        "Digelar 5 sampai 13 Desember.",
+        "Buka jam 10 pagi sampai 10 malam.",
+        "Selain tiga streamer itu, ada Luthfi Halimawan juga.",
+        "Mereka dijuluki Four Kings of Streaming.",
+        "Pengunjung bisa masuk 4 studio bertema streamer.",
+        "Ada permainan interaktif dan sesi meet and greet.",
+        "Tanggal 12 Desember, mereka live shopping jam 12 siang.",
+        "Ini acara brand ya, jadi nikmatin keseruannya aja!",
+        "Tag temen yang mau kumpul bareng streamer favorit!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "STREAMER KUMPUL!",
+          "visual": "studio streamer"
+        },
+        {
+          "t": "0:06",
+          "teks": "POIEMA OF TRIUMPH",
+          "visual": "acara mal"
+        },
+        {
+          "t": "0:12",
+          "teks": "SENAYAN CITY 5-13 DES",
+          "visual": "lokasi"
+        },
+        {
+          "t": "0:19",
+          "teks": "4 STUDIO TEMA STREAMER",
+          "visual": "studio"
+        },
+        {
+          "t": "0:27",
+          "teks": "LIVE SHOPPING 12 DES",
+          "visual": "jam 12 siang"
+        },
+        {
+          "t": "0:34",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A neon-lit streamer studio with a gaming chair, ring light and glowing monitors, no people, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A modern shopping mall atrium in Jakarta with warm lights and an event stage, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Four empty gaming chairs on a stage with colorful spotlights, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A themed gaming studio room with posters and RGB lights, no people, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A smartphone on a tripod with a ring light for a live stream, no text"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "A group of friends cheering at an event, faces turned away, no text"
+        }
+      ],
+      "caption": "Empat raja streamer kumpul di Senayan City! 👀 Velixir Parfums menggelar Poiema of Triumph di The Space, Senayan City, 5 sampai 13 Desember bareng MiawAug, DeanKT, Luthfi Halimawan, dan Windah Basudara. Ada empat studio bertema streamer, permainan interaktif, dan meet and greet, plus live shopping 12 Desember jam 12.00 sampai 13.00 WIB. Ini acara kolaborasi brand ya. Streamer mana yang pengen kamu temuin? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#streamerindonesia",
+        "#windahbasudara",
+        "#miawaug",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "IDN Times",
+          "url": "https://www.idntimes.com/men/grooming/poiema-of-triumph-kolaborasi-velixir-4-streamer-gaming-02-4rhw2-579l2j"
+        },
+        {
+          "nama": "Kumparan",
+          "url": "https://kumparan.com/kumparanhits/dari-layar-ke-dunia-nyata-velixir-parfums-dekatkan-streamer-dengan-penggemar-28jHSQBvkbG"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat nonton live streamer favorit dengan suara jernih."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Silver Palace rilis global 14 Desember di empat platform",
+      "ringkasan": "Silver Palace (free-to-play, Elementa dan Silver Studio) rilis global 14 Desember di PS5, PC, iOS, Android; pre-download dibuka 11 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Silver Palace rilis global 14 Desember di empat platform",
+        "tiga_detik": "Silver Palace siap rilis global empat belas Desember!",
+        "layar": "RILIS GLOBAL 14 DESEMBER!",
+        "visual": "Trailer resmi Silver Palace"
+      },
+      "hook_layar": "RILIS GLOBAL 14 DESEMBER!",
+      "judul_cover": "*SILVER PALACE* RILIS GLOBAL 14 DESEMBER, *PRE-DOWNLOAD* MULAI 11 DESEMBER!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 34,
+      "naskah_vo": [
+        "Silver Palace siap rilis global empat belas Desember!",
+        "Game ini gratis dimainkan alias free to play.",
+        "Platformnya PS lima, PC, iOS, dan Android.",
+        "Penerbitnya Elementa, pengembangnya Silver Studio.",
+        "Pre download dibuka sebelas Desember.",
+        "Jadi tiga hari sebelum rilis, kamu udah bisa unduh.",
+        "Jam rilisnya belum diumumin per delapan Desember.",
+        "Pre register juga ada hadiah milestone.",
+        "Ada karakter bintang empat baru dan dua puluh Simulation Shot.",
+        "Siapin storage HP, jangan sampai penuh foto mantan!",
+        "Tag temen yang mau main Silver Palace bareng!"
+      ],
+      "subtitle": [
+        "Silver Palace siap rilis global 14 Desember!",
+        "Game ini gratis dimainkan alias free to play.",
+        "Platformnya PS5, PC, iOS, dan Android.",
+        "Penerbitnya Elementa, pengembangnya Silver Studio.",
+        "Pre-download dibuka 11 Desember.",
+        "Jadi 3 hari sebelum rilis, kamu udah bisa unduh.",
+        "Jam rilisnya belum diumumin per 8 Desember.",
+        "Pre-register juga ada hadiah milestone.",
+        "Ada karakter bintang 4 baru dan 20 Simulation Shot.",
+        "Siapin storage HP, jangan sampai penuh foto mantan!",
+        "Tag temen yang mau main Silver Palace bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "RILIS GLOBAL 14 DES!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:06",
+          "teks": "GRATIS DIMAINKAN",
+          "visual": "free to play"
+        },
+        {
+          "t": "0:12",
+          "teks": "PS5, PC, iOS, ANDROID",
+          "visual": "platform"
+        },
+        {
+          "t": "0:19",
+          "teks": "PRE-DOWNLOAD 11 DES",
+          "visual": "unduh"
+        },
+        {
+          "t": "0:26",
+          "teks": "HADIAH PRE-REGISTER",
+          "visual": "hadiah"
+        },
+        {
+          "t": "0:33",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A fantasy palace with silver towers glowing under a moonlit sky, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A PS5 style console, a gaming PC and two smartphones arranged on a desk, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A download progress bar glowing on a phone screen, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A phone showing a gift box reward glowing, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A phone with a full storage warning style light on a desk, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Two friends looking at a phone together and smiling, faces turned away, no text"
+        }
+      ],
+      "caption": "Silver Palace rilis global 14 Desember di empat platform! ✨ Game free-to-play dari Elementa dan Silver Studio ini hadir di PS5, PC, iOS, dan Android. Pre-download dibuka 11 Desember, tiga hari sebelum rilis, dan jam rilis pastinya belum diumumkan per 8 Desember. Pre-register juga memberi hadiah milestone, termasuk karakter bintang 4 baru dan 20 Simulation Shot. Kamu bakal ikut main? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#silverpalace",
+        "#gamemobile",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/10/silver-palace-launches-december-14"
+        },
+        {
+          "nama": "Happy Gamer",
+          "url": "https://happygamer.com/silver-palace-global-launch-december-14-173036/"
+        },
+        {
+          "nama": "Gogacha Game",
+          "url": "https://gogachagame.com/silver-palace-global-launch-release-date/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse nyaman buat yang main Silver Palace lewat PC."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Wuthering Waves 4.0 konfirmasi Anna dan Lucielle",
+      "ringkasan": "Wuthering Waves 4.0 mengonfirmasi Anna (Fusion, Rectifier) dan Lucielle (Spectro, Pistols); livestream 11 Desember, rilis versi dijadwalkan 22 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Wuthering Waves 4.0 konfirmasi Anna dan Lucielle",
+        "tiga_detik": "Wuthering Waves empat nol, dua karakter baru dikonfirmasi!",
+        "layar": "ANNA DAN LUCIELLE DATANG!",
+        "visual": "Trailer resmi Wuthering Waves"
+      },
+      "hook_layar": "ANNA DAN LUCIELLE DATANG!",
+      "judul_cover": "*WUTHERING WAVES 4.0* KONFIRMASI *ANNA DAN LUCIELLE*, LIVESTREAM 11 DESEMBER!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 35,
+      "naskah_vo": [
+        "Wuthering Waves empat nol, dua karakter baru dikonfirmasi!",
+        "Livestream versi empat nol tayang sebelas Desember.",
+        "Jamnya delapan malam waktu Jepang.",
+        "Itu sekitar jam enam sore WIB.",
+        "Karakter pertama namanya Anna, bintang lima Fusion.",
+        "Senjatanya Rectifier.",
+        "Yang kedua Lucielle, bintang lima Spectro.",
+        "Dia pakai senjata Pistols.",
+        "Versi empat nol dijadwalkan rilis dua puluh dua Desember.",
+        "Urutan banner belum resmi, jadi tabungan jangan dikuras dulu!",
+        "Tag temen yang lagi nabung buat karakter baru!"
+      ],
+      "subtitle": [
+        "Wuthering Waves 4.0, dua karakter baru dikonfirmasi!",
+        "Livestream versi 4.0 tayang 11 Desember.",
+        "Jamnya 8 malam waktu Jepang.",
+        "Itu sekitar jam 6 sore WIB.",
+        "Karakter pertama namanya Anna, bintang 5 Fusion.",
+        "Senjatanya Rectifier.",
+        "Yang kedua Lucielle, bintang 5 Spectro.",
+        "Dia pakai senjata Pistols.",
+        "Versi 4.0 dijadwalkan rilis 22 Desember.",
+        "Urutan banner belum resmi, jadi tabungan jangan dikuras dulu!",
+        "Tag temen yang lagi nabung buat karakter baru!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ANNA DAN LUCIELLE!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:07",
+          "teks": "LIVESTREAM 11 DES",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:14",
+          "teks": "ANNA: FUSION",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:20",
+          "teks": "LUCIELLE: SPECTRO",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:27",
+          "teks": "RILIS 22 DES",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:33",
+          "teks": "BANNER BELUM RESMI",
+          "visual": "peringatan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Wuthering Waves",
+          "prompt": "A stylized anime-like action game heroine silhouette in a glowing futuristic city, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Wuthering Waves",
+          "prompt": "A livestream desk setup with a glowing monitor and a headset, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Wuthering Waves",
+          "prompt": "A glowing orange energy burst in a futuristic ruins scene, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Wuthering Waves",
+          "prompt": "A glowing teal energy burst in a futuristic ruins scene, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A calendar with a highlighted late December date next to a phone, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A small piggy bank glowing next to a gaming phone, no text"
+        }
+      ],
+      "caption": "Wuthering Waves 4.0 konfirmasi Anna dan Lucielle! ⚡ Anna adalah karakter bintang 5 Fusion dengan senjata Rectifier, dan Lucielle bintang 5 Spectro dengan senjata Pistols. Livestream versi 4.0 tayang 11 Desember pukul 20.00 waktu Jepang atau sekitar 18.00 WIB. Versi 4.0 dijadwalkan rilis 22 Desember, tapi urutan banner belum resmi. Jadi simpan dulu Astrite kamu. Kamu tim Anna atau Lucielle? Tulis di komentar Wuthering Waves WuWa!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#wutheringwaves",
+        "#wuwa",
+        "#infogame",
+        "#gamemobile"
+      ],
+      "sumber": [
+        {
+          "nama": "Game8",
+          "url": "https://game8.co/games/Wuthering-Waves/archives/645664"
+        },
+        {
+          "nama": "TimeSaver",
+          "url": "https://timesaver.gg/blog/wuthering-waves-livestream-codes"
+        },
+        {
+          "nama": "EnjoyGM",
+          "url": "https://www.enjoygm.com/blog/wuthering-waves/wuwa-upcoming-banners"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse nyaman buat main Wuthering Waves di PC."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Warframe Tau rilis 9 Desember, sistem bintang baru pertama dalam 13 tahun",
+      "ringkasan": "Ekspansi gratis Warframe: Tau meluncur 9 Desember di PC, konsol, dan mobile; trailernya tampil di The Game Awards 10 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*WARFRAME: TAU* RILIS GRATIS, SISTEM BINTANG BARU PERTAMA DALAM 13 TAHUN!",
+      "hook_layar": "TAU SUDAH MENDARAT!",
+      "skor_viral": 8,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Warframe",
+          "n": 0,
+          "prompt": "A sci-fi warrior silhouette standing before a glowing alien star system, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Warframe",
+          "n": 0,
+          "prompt": "A futuristic armored figure in a glowing space station, no text"
+        }
+      },
+      "caption": "Ekspansi Warframe yang ditunggu akhirnya mendarat! 🚀 Warframe: Tau dijadwalkan rilis 9 Desember 2026 dan gratis di PC, konsol, dan mobile. Digital Extremes menyebut Tau sebagai sistem bintang baru pertama dalam 13 tahun. Trailer Tau juga dikonfirmasi tampil di The Game Awards 10 Desember. Ada bonus buat penonton: nonton siaran 30 menit dengan akun Twitch yang terhubung bisa dapat Warframe Caliban gratis. Digital Extremes belum menyebut jam rilis pasti. Jadi kamu tipe yang langsung gas main atau nunggu patch pertama? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#warframe",
+        "#warframetau",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam News",
+          "url": "https://store.steampowered.com/news/app/230410/view/689775303935919548"
+        },
+        {
+          "nama": "Zero1",
+          "url": "https://zero1.gg/news/warframe-tau-launches-december-9-fornax-kullervo-prime-access"
+        },
+        {
+          "nama": "Stupiddope",
+          "url": "https://stupiddope.com/2026/12/warframe-tau-adds-the-1st-new-star-system-in-13-years-on-december-9/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat tenggelam di suasana antariksa Warframe."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "4:AM, puzzle platformer gelap ala INSIDE, rilis 10 Desember di PC",
+      "ringkasan": "4:AM dari Dark Zone Studios rilis di PC lewat Steam 10 Desember; puzzle platformer stealth dengan mekanik N.O.D.E. untuk menyalin benda; demo sudah tersedia.",
+      "status_fakta": "resmi",
+      "judul_cover": "*4:AM* PUZZLE PLATFORMER GELAP RILIS 10 DESEMBER, BISA COPY BENDA DI SEKITAR!",
+      "hook_layar": "BISA COPY-PASTE BENDA!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "4:AM",
+          "n": 0,
+          "prompt": "A dark cinematic side-scrolling scene of a small figure in a moody industrial corridor, no text"
+        },
+        "lingkaran": {
+          "game": "4:AM",
+          "n": 1,
+          "prompt": "A lone silhouette beside glowing machinery at night, no text"
+        }
+      },
+      "caption": "Puzzle platformer gelap ini bikin kamu bisa menyalin benda di sekitar! 🌑 4:AM dari Dark Zone Studios dijadwalkan rilis di PC lewat Steam pada 10 Desember 2026. Gamenya side-scrolling dengan gaya stealth puzzle platformer yang sinematik, sering dibandingkan dengan INSIDE dan Little Nightmares. Mekanik andalannya bernama N.O.D.E., yang memungkinkan pemain menyalin objek dari lingkungan lalu menaruhnya di tempat lain. Demo-nya sudah tersedia di Steam, jadi kamu bisa coba dulu sebelum beli. Sejauh ini belum ada platform lain yang diumumkan. Kamu suka puzzle platformer yang suasananya serem begini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#4am",
+        "#puzzleplatformer",
+        "#infogame",
+        "#gamepc"
+      ],
+      "sumber": [
+        {
+          "nama": "COGconnected",
+          "url": "https://cogconnected.com/2026/10/4am-unveils-release-date-for-its-dark-cinematic-puzzle-platformer/"
+        },
+        {
+          "nama": "Games Press",
+          "url": "https://www.gamespress.com/INSIDE-and-Little-Nightmares-style-puzzle-platformer-4AM-breaks-free-o"
+        },
+        {
+          "nama": "Gamer Social Club",
+          "url": "https://gamersocialclub.ca/2026/10/26/cinematic-puzzle-platformer-4am-gets-a-december-release-date/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat dapetin suasana gelap dan sunyi game puzzle ini."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Tomb Raider: Legacy of Atlantis dapat trailer baru malam ini, rilis 12 Februari 2027",
+      "ringkasan": "Amazon Game Studios mengonfirmasi trailer baru Tomb Raider: Legacy of Atlantis di The Game Awards 10 Desember (waktu AS); game rilis 12 Februari 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*TOMB RAIDER: LEGACY OF ATLANTIS* DAPAT TRAILER BARU DI *GAME AWARDS* 10 DESEMBER!",
+      "hook_layar": "TRAILER BARU DATANG!",
+      "skor_viral": 7,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Tomb Raider: Legacy of Atlantis",
+          "n": 0,
+          "prompt": "An adventurer silhouette in an ancient glowing temple with ruins, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Tomb Raider: Legacy of Atlantis",
+          "n": 0,
+          "prompt": "A woman explorer with twin pistols in an ancient cave, faces turned away, no text"
+        }
+      },
+      "caption": "Lara Croft bakal muncul lagi malam ini! 🗿 Trailer baru Tomb Raider: Legacy of Atlantis dikonfirmasi tampil di The Game Awards 2026, Kamis 10 Desember pukul 19.30 waktu Timur AS, atau Jumat 11 Desember pukul 07.30 WIB. Konfirmasi ini datang dari Amazon Game Studios. Game ini dijadwalkan rilis 12 Februari 2027 untuk Xbox Series X|S, PS5, Switch 2, dan PC. Legacy of Atlantis adalah versi baru dari Tomb Raider pertama tahun 1996. Isi trailernya belum diketahui, jadi sabar sampai tayang. Kamu paling berharap lihat apa dari remake ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#tombraider",
+        "#legacyofatlantis",
+        "#thegameawards",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Tomb Raider Chronicles",
+          "url": "https://www.tombraiderchronicles.com/headlines5922.html"
+        },
+        {
+          "nama": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23436-tomb-raider-legacy-of-atlantis-will-get-a-brand-new-trailer-during-the-game-awards-2026"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/the-game-awards-2026-confirmed-game-announcements/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat petualang PC yang suka jelajah dan puzzle."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Update 1.0.9 Assassin's Creed Black Flag Resynced rilis 8 Desember, isinya perbaikan bug",
+      "ringkasan": "Ubisoft merilis Title Update 1.0.9 untuk Black Flag Resynced pada 8 Desember; isinya hanya perbaikan bug tanpa konten baru.",
+      "status_fakta": "resmi",
+      "judul_cover": "*UPDATE 1.0.9 BLACK FLAG RESYNCED* RILIS, ISINYA BEBERES BUG TANPA KONTEN BARU!",
+      "hook_layar": "BUG DIBERESIN!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Assassin's Creed Black Flag Resynced",
+          "n": 0,
+          "prompt": "A pirate ship sailing a bright turquoise Caribbean sea at sunset, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Assassin's Creed Black Flag Resynced",
+          "n": 0,
+          "prompt": "A hooded pirate assassin on a ship deck, no text"
+        }
+      },
+      "caption": "Black Flag Resynced baru saja dirapiin lagi! 🏴‍☠️ Ubisoft merilis Title Update 1.0.9 pada 8 Desember 2026, dan isinya murni perbaikan bug tanpa konten baru. Beberapa yang dibereskan: Fast Travel yang membawa ke viewpoint salah di Havana dan Long Bay, Skip Time yang kadang terblokir, dan pengaturan level settlement yang ke-reset. Ada juga target yang menghilang di misi A Botched Escape dan rope dart yang melayang. Di New Game+, bug Buy & Equip untuk pet juga ikut diperbaiki. Ukuran unduhan sekitar 1,3 GB di Steam sampai 15,6 GB di Xbox Series X|S. Kamu kena bug yang mana selama main? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#assassinscreed",
+        "#blackflagresynced",
+        "#infogame",
+        "#ubisoft"
+      ],
+      "sumber": [
+        {
+          "nama": "DSOGaming",
+          "url": "https://www.dsogaming.com/patches/assassins-creed-black-flag-resynced-update-1-0-9-releases-today-full-patch-notes/"
+        },
+        {
+          "nama": "VULKK",
+          "url": "https://vulkk.com/2026/12/08/assassins-creed-black-flag-resynced-update-1-0-9-provides-bug-fixes-and-no-new-content/"
+        },
+        {
+          "nama": "PlayStation Universe",
+          "url": "https://www.psu.com/news/assassins-creed-black-flag-resynced-update-1-0-9-brings-huge-list-of-bug-fixes-read-the-full-patch-notes"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat dengerin ombak dan lagu pelaut di Black Flag."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Ink & Lore, roguelike buku cerita buatan satu developer, rilis 8 Desember",
+      "ringkasan": "Ink & Lore, roguelike bergaya buku bergambar karya developer solo Shintaro Higashi, rilis di Steam 8 Desember dengan menara 99 lantai.",
+      "status_fakta": "resmi",
+      "judul_cover": "*INK & LORE* ROGUELIKE BUKU CERITA RILIS DI STEAM, KARYA SATU DEVELOPER!",
+      "hook_layar": "PENSIL LAWAN 99 LANTAI!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Ink & Lore",
+          "n": 0,
+          "prompt": "A hand-drawn picture book scene of a pencil swordsman entering a dark abyss, no text"
+        },
+        "lingkaran": {
+          "game": "Ink & Lore",
+          "n": 1,
+          "prompt": "A sketchy ink drawing of a tiny knight with a pencil sword, no text"
+        }
+      },
+      "caption": "Roguelike bergaya buku gambar ini rilis tanpa banyak gembar-gembor! ✏️ Ink & Lore rilis di Steam pada 8 Desember 2026. Game ini dibuat developer solo Jepang Shintaro Higashi. Kamu main sebagai pendekar berpedang pensil yang masuk ke jurang 99 lantai. Menurut halaman publisher, seni dan terjemahan game ini dibuat dengan bantuan generative AI, jadi perlu kamu tahu sebelum beli. Harga belum kami temukan di sumber yang kami cek, jadi cek langsung di Steam. Kamu tertarik main roguelike gaya buku cerita? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#inkandlore",
+        "#roguelike",
+        "#infogame",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "Gamemeca",
+          "url": "https://www.gamemeca.com/en/view.php?gid=1783133"
+        },
+        {
+          "nama": "IndieGame.com",
+          "url": "https://indiegame.com/en/archives/38790"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/4819010"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse nyaman buat main roguelike santai di PC."
+        }
+      ]
+    }
+  ]
+}
