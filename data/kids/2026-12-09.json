@@ -262,7 +262,11 @@
         "status": "render ulang",
         "alasan": "gambar Saturnus & gunung tidak nyambung dgn topik bintang",
         "ulang": 1
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-01-6-fakta-seru-bintang-berkelip-karena-uda.mp4",
+      "poster": "video/kids/2026-12-09/01-6-fakta-seru-bintang-berkelip-karena-uda.jpg",
+      "video_durasi": 94.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",

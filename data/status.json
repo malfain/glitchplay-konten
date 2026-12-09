@@ -57,9 +57,9 @@
       "t": "2026-12-09T06:12:26+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-09",
-      "t": "2026-12-09T18:39:33+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-09T18:46:10+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-09T18:46:10+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-09T18:39:35+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: 6 fakta seru bintang: berkelip kar"
+    },
     {
       "t": "2026-12-09T18:39:33+07:00",
       "agen": "asisten",
@@ -427,18 +437,8 @@
       "t": "2026-12-09T04:08:22+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Tulis naskah Akhirat Eps 11-13"
-    },
-    {
-      "t": "2026-12-09T04:08:22+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] 3 dalil terverifikasi"
-    },
-    {
-      "t": "2026-12-09T04:05:36+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset dalil Eps 11-13"
     }
   ],
-  "updated_at": "2026-12-09T18:39:33+07:00",
+  "updated_at": "2026-12-09T18:46:10+07:00",
   "kesimpulan_t": "2026-12-09T06:12:26+07:00"
 }
