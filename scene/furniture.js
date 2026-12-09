@@ -127,6 +127,15 @@ const TEX = {
       }
     }
   }, { repeat: [4, 1] }),
+  // dark slab floor (design concept): #222226 with a faint 1.5 m grid
+  gridDark: canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#222226';
+    x.fillRect(0, 0, w, h);
+    noise(x, w, h, 900, 77, 0.025, 2);
+    x.fillStyle = 'rgba(255,255,255,0.055)';
+    x.fillRect(0, 0, w, 2);
+    x.fillRect(0, 0, 2, h);
+  }, { repeat: [1, 1] }),
   // light terrazzo (bright office floor): pale base, fine grey/beige chips, faint tile seams every 1.2 m
   terrazzo: canvasTex(512, 512, (x, w, h) => {
     x.fillStyle = '#eeebe6';
@@ -219,6 +228,19 @@ export const MAT = {
   ledAmber: new THREE.MeshBasicMaterial({ color: '#ffb020', toneMapped: false }),
   ledBlue: new THREE.MeshBasicMaterial({ color: '#7dd3fc', toneMapped: false }),
   tvScreen: new THREE.MeshBasicMaterial({ color: '#2b3a52', toneMapped: false }),
+  // ---- dark office (design concept "Kantor AI Agent"): grey desks, dark metal, glass + smoke partitions, neon accents
+  floorDark: std('#ffffff', 0.82, 0, { map: TEX.gridDark }),
+  slabDark: std('#18181b', 0.9),
+  deskTop: std('#ececef', 0.5),
+  deskSide: std('#bdbec4', 0.6),
+  mt: std('#3b3b41', 0.7),
+  mtTop: std('#4a4a52', 0.75),
+  mtSoft: std('#55555e', 0.92, 0, { map: TEX.fabric }),
+  wood: std('#9a7656', 0.55),
+  glassPane: std('#cfe0ff', 0.05, 0, { transparent: true, opacity: 0.1, depthWrite: false }),
+  glassEdge: new THREE.MeshBasicMaterial({ color: '#dfe8ff', transparent: true, opacity: 0.32, depthWrite: false }),
+  smoke: std('#1e283c', 0.1, 0, { transparent: true, opacity: 0.55, depthWrite: false }),
+  screenBlue: new THREE.MeshBasicMaterial({ color: '#1d5fd1', toneMapped: false }),
 };
 const BOOKS = ['#1f3a5f', '#e9e1cf', '#9c3d2e', '#2f5d4a', '#c9a227', '#3d3d3f', '#7a8a99', '#b9663f', '#5b4a6b'];
 // small coloured props share these two vertex-coloured materials (see paint) so they merge into one draw each
@@ -389,14 +411,14 @@ export class MonitorScreen {
     const h = SCREEN_H;
     if (mode === 'idle') {
       // screensaver: slow drifting accent blob + brand
-      ctx.fillStyle = '#161b27';
+      ctx.fillStyle = '#0f2350';
       ctx.fillRect(0, 0, w, h);
       const k = this.offset * 0.37 + this.seed;
       const bx = w * (0.5 + Math.sin(k) * 0.3);
       const by = h * (0.5 + Math.cos(k * 1.3) * 0.25);
       const g = ctx.createRadialGradient(bx, by, 2, bx, by, 46);
       g.addColorStop(0, this.accent);
-      g.addColorStop(1, 'rgba(22,27,39,0)');
+      g.addColorStop(1, 'rgba(15,35,80,0)');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
       ctx.fillStyle = 'rgba(255,255,255,0.75)';
@@ -423,8 +445,8 @@ export class MonitorScreen {
       ctx.fillText(`RENDER ${Math.round(p * 100)}%`, 10, 82);
     } else if (mode === 'off' || !mode) {
       const g = ctx.createLinearGradient(0, 0, w, h);
-      g.addColorStop(0, '#2a3040');
-      g.addColorStop(1, '#151923');
+      g.addColorStop(0, '#1d5fd1');
+      g.addColorStop(1, '#0d1f44');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, w, h);
       ctx.fillStyle = 'rgba(255,255,255,0.06)';
@@ -444,7 +466,7 @@ export class MonitorScreen {
       ctx.fillText('!', w / 2, h / 2 + 2);
     } else {
       const reviewing = mode === 'reviewing';
-      ctx.fillStyle = reviewing ? '#fff8e8' : '#f3f7ff';
+      ctx.fillStyle = reviewing ? '#2e2410' : '#0e2a66';
       ctx.fillRect(0, 0, w, h);
       ctx.fillStyle = reviewing ? '#f5c451' : this.accent;
       ctx.fillRect(0, 0, w, 10);
@@ -454,9 +476,9 @@ export class MonitorScreen {
         ctx.arc(7 + i * 8, 5, 2, 0, Math.PI * 2);
         ctx.fill();
       }
-      ctx.fillStyle = reviewing ? '#f7ebcf' : '#e2e9f7';
+      ctx.fillStyle = reviewing ? '#3a2d12' : '#0b2152';
       ctx.fillRect(0, 10, 26, h - 10);
-      const palette = ['#3b82f6', '#a855f7', '#10b981', '#f59e0b', this.accent, '#64748b'];
+      const palette = ['#7fb2ff', '#b794ff', '#34c47c', '#f5b041', this.accent, '#9aa6c4'];
       this.lines.forEach((line, i) => {
         let x = 34 + line.indent;
         const y = 17 + i * 9;
@@ -469,7 +491,7 @@ export class MonitorScreen {
       });
       ctx.globalAlpha = 1;
       if (this.offset % 2 === 0) {
-        ctx.fillStyle = '#111827';
+        ctx.fillStyle = '#ffffff';
         ctx.fillRect(34 + (this.offset * 7) % 90, 17 + 8 * 9, 2, 6);
       }
     }
@@ -607,7 +629,7 @@ export function makeDesk({ accent, bos = false, deco = 0, live = true }) {
   const W = bos ? 1.8 : 1.5;
   const D = bos ? 0.85 : 0.75;
   const H = 0.73;
-  g.add(box(W, 0.03, D, bos ? MAT.walnut : MAT.oak, 0, H - 0.015, 0));
+  g.add(box(W, 0.03, D, bos ? MAT.walnut : MAT.deskTop, 0, H - 0.015, 0));
   for (const sx of [-1, 1]) {
     const x = sx * (W / 2 - 0.08);
     g.add(box(0.04, H - 0.03, 0.04, MAT.metal, x, (H - 0.03) / 2, -D / 2 + 0.07));
@@ -618,7 +640,7 @@ export function makeDesk({ accent, bos = false, deco = 0, live = true }) {
   g.add(box(W - 0.2, 0.04, 0.03, MAT.metal, 0, H - 0.05, -D / 2 + 0.07));
   // drawer pedestal
   const px = W / 2 - 0.33;
-  g.add(box(0.4, 0.56, 0.5, bos ? MAT.walnut : MAT.white, px, 0.3, -0.08));
+  g.add(box(0.4, 0.56, 0.5, bos ? MAT.walnut : MAT.deskSide, px, 0.3, -0.08));
   for (const y of [0.22, 0.42]) g.add(box(0.38, 0.004, 0.004, MAT.dark, px, y, 0.172, false));
   for (const y of [0.33, 0.5]) g.add(box(0.12, 0.012, 0.015, MAT.alu, px, y, 0.18, false));
 
@@ -633,7 +655,7 @@ export function makeDesk({ accent, bos = false, deco = 0, live = true }) {
   mon.add(box(0.32, 0.2, 0.03, MAT.bezel, 0, 0.34, -0.04));
   // live desks get a canvas screen + glow; spare (hot) desks a dark static panel that merges with the room
   const screen = live ? new MonitorScreen(accent) : null;
-  const screenMesh = new THREE.Mesh((_screenGeo ||= new THREE.PlaneGeometry(0.61, 0.355)), live ? screen.material : MAT.screenOff);
+  const screenMesh = new THREE.Mesh((_screenGeo ||= new THREE.PlaneGeometry(0.61, 0.355)), live ? screen.material : MAT.screenBlue);
   screenMesh.position.set(0, 0.367, -0.0075);
   screenMesh.userData.keep = live;
   mon.add(screenMesh);
@@ -741,10 +763,10 @@ export function makeChair({ bos = false } = {}) {
 /** simple visitor / meeting chair: oak seat & back on black steel legs (person faces +z, back at -z) */
 export function makeSideChair() {
   const g = new THREE.Group();
-  g.add(rbox(0.44, 0.04, 0.42, 0.015, MAT.oak, 0, 0.45, 0));
+  g.add(rbox(0.44, 0.06, 0.42, 0.015, MAT.mt, 0, 0.45, 0));
   for (const [x, z] of [[-0.18, -0.17], [0.18, -0.17], [-0.18, 0.17], [0.18, 0.17]]) g.add(box(0.025, 0.44, 0.025, MAT.metal, x, 0.22, z));
   for (const x of [-0.18, 0.18]) g.add(box(0.022, 0.38, 0.022, MAT.metal, x, 0.66, -0.19));
-  g.add(rbox(0.42, 0.16, 0.025, 0.01, MAT.oak, 0, 0.78, -0.2));
+  g.add(rbox(0.42, 0.22, 0.03, 0.01, MAT.mt, 0, 0.76, -0.2));
   return g;
 }
 
@@ -798,7 +820,7 @@ function orient(dir, roll = 0) {
 
 function makePot(kind) {
   const g = new THREE.Group();
-  const spec = kind === 'monstera' ? [0.25, 0.2, 0.42, MAT.concrete] : kind === 'fiddle' ? [0.21, 0.17, 0.46, MAT.ceramic] : [0.17, 0.14, 0.34, MAT.terracotta];
+  const spec = kind === 'monstera' ? [0.25, 0.2, 0.42, MAT.mt] : kind === 'fiddle' ? [0.21, 0.17, 0.46, MAT.mt] : [0.17, 0.14, 0.34, MAT.mt];
   const [rt, rb, h, m] = spec;
   g.add(cyl(rt, rb, h, m, 0, h / 2, 0, 18));
   g.add(cyl(rt - 0.02, rt - 0.02, 0.02, MAT.soil, 0, h - 0.025, 0, 14, false));
@@ -1178,24 +1200,30 @@ export function makeDispenser() {
 }
 
 // ---------------------------------------------------------------- lounge
-/** modern 3-seater: fabric base, seat + back cushions, slim arms, throw pillows, black steel legs. Front +z. */
-export function makeSofa() {
+/** modern sofa (dark grey fabric like the design): base, seat + back cushions, slim arms, throw pillows, black legs.
+ * Long side along x, front +z. `len` 2.2 = 3-seater, ~1 = armchair. */
+export function makeSofa(len = 2.2) {
   const g = new THREE.Group();
-  const L = 2.2;
+  const L = len;
   const D = 0.92;
-  g.add(rbox(L, 0.22, D, 0.04, MAT.sofa, 0, 0.2, 0));
-  g.add(rbox(L, 0.52, 0.18, 0.05, MAT.sofa, 0, 0.55, -D / 2 + 0.09));
-  for (const sx of [-1, 1]) g.add(rbox(0.16, 0.34, D, 0.06, MAT.sofa, sx * (L / 2 - 0.08), 0.43, 0));
-  for (let i = -1; i <= 1; i++) {
-    g.add(rbox(0.62, 0.14, 0.68, 0.05, MAT.sofa, i * 0.63, 0.38, 0.08));
-    const back = rbox(0.62, 0.4, 0.17, 0.07, MAT.sofa, i * 0.63, 0.63, -0.26);
+  const n = Math.max(1, Math.round((L - 0.32) / 0.63));
+  const cw = (L - 0.32) / n;
+  g.add(rbox(L, 0.22, D, 0.04, MAT.mt, 0, 0.2, 0));
+  g.add(rbox(L, 0.52, 0.18, 0.05, MAT.mtTop, 0, 0.55, -D / 2 + 0.09));
+  for (const sx of [-1, 1]) g.add(rbox(0.16, 0.34, D, 0.06, MAT.mtTop, sx * (L / 2 - 0.08), 0.43, 0));
+  for (let i = 0; i < n; i++) {
+    const x = -L / 2 + 0.16 + cw * (i + 0.5);
+    g.add(rbox(cw - 0.01, 0.14, 0.68, 0.05, MAT.mtSoft, x, 0.38, 0.08));
+    const back = rbox(cw - 0.01, 0.4, 0.17, 0.07, MAT.mtSoft, x, 0.63, -0.26);
     back.rotation.x = -0.14;
     g.add(back);
   }
-  for (const [x, c] of [[-0.72, '#c58b3e'], [0.75, '#7d4b3a']]) {
-    const p = rbox(0.4, 0.38, 0.12, 0.06, std(c, 0.95, 0, { map: TEX.fabric }), x, 0.64, -0.13);
-    p.rotation.set(-0.3, x > 0 ? -0.2 : 0.2, x > 0 ? -0.1 : 0.1);
-    g.add(p);
+  if (n >= 2) {
+    for (const [x, c] of [[-(L / 2 - 0.38), '#3b8cff'], [L / 2 - 0.36, '#f5b041']]) {
+      const p = rbox(0.4, 0.38, 0.12, 0.06, std(c, 0.95, 0, { map: TEX.fabric }), x, 0.64, -0.13);
+      p.rotation.set(-0.3, x > 0 ? -0.2 : 0.2, x > 0 ? -0.1 : 0.1);
+      g.add(p);
+    }
   }
   for (const sx of [-1, 1]) for (const sz of [-1, 1]) g.add(cyl(0.016, 0.012, 0.09, MAT.metal, sx * (L / 2 - 0.1), 0.045, sz * (D / 2 - 0.1), 6));
   return g;
@@ -1204,7 +1232,7 @@ export function makeSofa() {
 /** oak coffee table (long side along x) with books, a vase and a tray */
 export function makeCoffeeTable() {
   const g = new THREE.Group();
-  g.add(rbox(1.05, 0.035, 0.56, 0.012, MAT.oak, 0, 0.4, 0));
+  g.add(rbox(1.05, 0.035, 0.56, 0.012, MAT.deskTop, 0, 0.4, 0));
   for (const sx of [-1, 1]) for (const sz of [-1, 1]) g.add(box(0.03, 0.385, 0.03, MAT.metal, sx * 0.47, 0.19, sz * 0.23));
   g.add(box(0.94, 0.02, 0.45, MAT.metal, 0, 0.12, 0));
   g.add(pbox(0.26, 0.035, 0.2, BOOKS[0], -0.28, 0.435, 0.05, false));
@@ -1336,7 +1364,7 @@ export function makeHeadphones(accent = '#1d1e21') {
 /** meeting table: oak top on a black steel frame with side chairs around (perSide per long side, optional end chairs) */
 export function makeMeetingTable(len, depth, perSide, { ends = true } = {}) {
   const g = new THREE.Group();
-  g.add(rbox(len, 0.04, depth, 0.012, MAT.oak, 0, 0.74, 0));
+  g.add(rbox(len, 0.04, depth, 0.012, MAT.deskTop, 0, 0.74, 0));
   for (const sx of [-1, 1]) {
     g.add(box(0.06, 0.72, depth - 0.2, MAT.metal, sx * (len / 2 - 0.25), 0.36, 0));
     g.add(box(0.12, 0.02, depth - 0.1, MAT.metal, sx * (len / 2 - 0.25), 0.01, 0));
@@ -1460,19 +1488,194 @@ export function makeLiftDoors(n, len) {
   return g;
 }
 
-/** 42U server rack: dark cabinet, perforated front, rows of blinking-look LEDs (front +z) */
-export function makeRack() {
-  const g = new THREE.Group();
-  g.add(box(0.6, 2.0, 1.0, MAT.dark, 0, 1.0, 0));
-  const front = plane(0.52, 1.85, MAT.chairMesh);
-  front.position.set(0, 1.0, 0.502);
-  g.add(front);
-  for (let r = 0; r < 9; r++) {
-    const y = 0.25 + r * 0.19;
-    g.add(box(0.5, 0.012, 0.01, MAT.alu, 0, y + 0.07, 0.51, false));
-    g.add(box(0.03, 0.02, 0.01, r % 3 === 2 ? MAT.ledAmber : MAT.ledGreen, -0.2, y, 0.512, false));
-    g.add(box(0.03, 0.02, 0.01, MAT.ledGreen, -0.15, y, 0.512, false));
+/** server rack (design): dark cabinet with glowing vertical LED stripes on the front (+z) and a thin status strip on top */
+const rackFace = new Map();
+export function makeRack(led = '#3b8cff') {
+  if (!rackFace.has(led)) {
+    rackFace.set(led, new THREE.MeshBasicMaterial({
+      toneMapped: false,
+      map: canvasTex(128, 256, (x, w, h) => {
+        x.fillStyle = '#202024';
+        x.fillRect(0, 0, w, h);
+        for (let y = 6; y < h; y += 12) { x.fillStyle = '#2b2b31'; x.fillRect(6, y, w - 12, 9); }
+        x.fillStyle = led;
+        for (let i = 0; i < 4; i++) x.fillRect(20 + i * 28, 8, 4, h - 16);
+        const R = rng(led.length * 13 + 5);
+        for (let y = 10; y < h - 8; y += 12) if (R() < 0.6) { x.fillStyle = R() < 0.25 ? '#f5b041' : '#34c47c'; x.fillRect(10, y + 2, 5, 4); }
+      }),
+    }));
   }
+  const g = new THREE.Group();
+  g.add(box(0.86, 2.3, 1.0, MAT.mt, 0, 1.15, 0));
+  const front = plane(0.8, 2.22, rackFace.get(led));
+  front.position.set(0, 1.15, 0.502);
+  g.add(front);
+  g.add(box(0.8, 0.02, 0.05, neonMat(led), 0, 2.31, 0.46, false));
+  return g;
+}
+
+/** flat MeshBasic neon material, cached per colour */
+const neonCache = new Map();
+export function neonMat(color, opacity = 1) {
+  const k = `${color}|${opacity}`;
+  if (!neonCache.has(k)) neonCache.set(k, new THREE.MeshBasicMaterial({ color, toneMapped: false, transparent: opacity < 1, opacity, depthWrite: opacity >= 1 }));
+  return neonCache.get(k);
+}
+
+/** soft additive glow on the floor (radial falloff), e.g. in front of the command-centre wall screen */
+const glowTex = canvasTex(128, 128, (x, w, h) => {
+  const g = x.createRadialGradient(w / 2, h / 2, 2, w / 2, h / 2, w / 2);
+  g.addColorStop(0, 'rgba(255,255,255,1)');
+  g.addColorStop(0.45, 'rgba(255,255,255,0.4)');
+  g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g;
+  x.fillRect(0, 0, w, h);
+});
+const glowCache = new Map();
+export function makeGlowPad(w, d, color = '#3b8cff', opacity = 0.35) {
+  const k = `${color}|${opacity}`;
+  if (!glowCache.has(k)) glowCache.set(k, new THREE.MeshBasicMaterial({ map: glowTex, color, transparent: true, opacity, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+  const m = plane(w, d, glowCache.get(k));
+  m.rotation.x = -Math.PI / 2;
+  m.position.y = 0.02;
+  m.renderOrder = 2;
+  const g = new THREE.Group();
+  g.add(m);
+  return g;
+}
+
+/** glowing hologram ring (lobby / meeting table): neon torus + faint disc, origin at its base */
+export function makeHoloRing(r = 0.6, color = '#3b8cff') {
+  const g = new THREE.Group();
+  const ring = mk(cg(`holo${r}`, () => new THREE.TorusGeometry(r, 0.035, 8, 48)), neonMat(color), 0, 0.06, 0, false);
+  ring.rotation.x = Math.PI / 2;
+  g.add(ring);
+  const ring2 = mk(cg(`holo2${r}`, () => new THREE.TorusGeometry(r * 0.62, 0.015, 6, 40)), neonMat(color, 0.7), 0, 0.3, 0, false);
+  ring2.rotation.x = Math.PI / 2;
+  g.add(ring2);
+  const disc = mk(cg(`holoD${r}`, () => new THREE.CircleGeometry(r, 40)), neonMat(color, 0.16), 0, 0.03, 0, false);
+  disc.rotation.x = -Math.PI / 2;
+  g.add(disc);
+  return g;
+}
+
+/** big wall screen, origin at the wall/bottom centre, facing +z. kind 'komando' = multi-panel dashboard, 'rapat' = gradient */
+export function makeWallScreen(w, h, kind = 'komando') {
+  const g = new THREE.Group();
+  g.add(box(w + 0.12, h + 0.12, 0.08, MAT.mt, 0, h / 2, 0.04));
+  const tex = canvasTex(1024, Math.round((1024 * h) / w), (x, cw, ch) => {
+    if (kind === 'rapat') {
+      const gr = x.createLinearGradient(0, 0, cw, ch);
+      gr.addColorStop(0, '#0d1f44');
+      gr.addColorStop(1, '#1d5fd1');
+      x.fillStyle = gr;
+      x.fillRect(0, 0, cw, ch);
+      x.fillStyle = 'rgba(255,255,255,0.92)';
+      x.font = '800 64px "Inter", "Helvetica Neue", Arial, sans-serif';
+      x.textBaseline = 'middle';
+      x.fillText('GlitchPlay HQ', 60, ch * 0.42);
+      x.font = '500 34px "Inter", "Helvetica Neue", Arial, sans-serif';
+      x.fillStyle = 'rgba(200,220,255,0.75)';
+      x.fillText('Rapat Pagi · semua divisi', 62, ch * 0.62);
+      x.fillStyle = 'rgba(59,140,255,0.9)';
+      x.fillRect(60, ch * 0.74, 180, 6);
+      return;
+    }
+    x.fillStyle = '#0d1f44';
+    x.fillRect(0, 0, cw, ch);
+    const pad = 22;
+    const gap = 16;
+    const bigW = (cw - pad * 2 - gap) * (2 / 3);
+    const rx = pad + bigW + gap;
+    const rw = cw - rx - pad;
+    // big panel: area chart
+    x.fillStyle = 'rgba(59,140,255,0.18)';
+    x.fillRect(pad, pad, bigW, ch - pad * 2);
+    x.fillStyle = 'rgba(59,140,255,0.55)';
+    const R = rng(9);
+    x.beginPath();
+    x.moveTo(pad, ch - pad);
+    for (let i = 0; i <= 24; i++) x.lineTo(pad + (bigW * i) / 24, ch - pad - (ch - pad * 2) * (0.25 + 0.35 * (i / 24) + R() * 0.12));
+    x.lineTo(pad + bigW, ch - pad);
+    x.fill();
+    x.strokeStyle = 'rgba(255,255,255,0.12)';
+    x.lineWidth = 2;
+    for (let i = 1; i < 4; i++) { x.beginPath(); x.moveTo(pad, pad + ((ch - pad * 2) * i) / 4); x.lineTo(pad + bigW, pad + ((ch - pad * 2) * i) / 4); x.stroke(); }
+    // three small panels
+    const ph = (ch - pad * 2 - gap * 2) / 3;
+    ['rgba(52,196,124,0.4)', 'rgba(245,176,65,0.4)', 'rgba(59,140,255,0.35)'].forEach((c, i) => {
+      const y = pad + i * (ph + gap);
+      x.fillStyle = c;
+      x.fillRect(rx, y, rw, ph);
+      x.fillStyle = 'rgba(255,255,255,0.55)';
+      for (let k = 0; k < 6; k++) x.fillRect(rx + 14 + k * ((rw - 28) / 6), y + ph - 14 - R() * (ph - 34), (rw - 28) / 6 - 8, 4);
+    });
+  });
+  const face = plane(w, h, new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
+  face.position.set(0, h / 2, 0.085);
+  g.add(face);
+  return g;
+}
+
+/** counter (reception / canteen bar): grey body, light top, optional neon accent stripe on the front (+z). Long side x. */
+export function makeCounter(len, { depth = 0.7, h = 1.05, stripe = null } = {}) {
+  const g = new THREE.Group();
+  g.add(box(len, h - 0.04, depth, MAT.deskSide, 0, (h - 0.04) / 2, 0));
+  g.add(box(len + 0.04, 0.04, depth + 0.04, MAT.deskTop, 0, h - 0.02, 0));
+  if (stripe) g.add(box(len + 0.006, 0.07, 0.012, neonMat(stripe), 0, h * 0.6, depth / 2 + 0.006, false));
+  return g;
+}
+
+/** canteen bar: counter with coffee machine, cups, fruit bowl and a water dispenser on top (front +z) */
+export function makeCanteenCounter(len) {
+  const g = makeCounter(len, { depth: 0.8, h: 1.0 });
+  const top = 1.0;
+  g.add(rbox(0.36, 0.4, 0.36, 0.02, MAT.steel, -len / 2 + 0.5, top + 0.2, -0.1));
+  g.add(box(0.28, 0.1, 0.02, MAT.dark, -len / 2 + 0.5, top + 0.3, 0.085, false));
+  for (let i = 0; i < 4; i++) g.add(pcyl(0.04, 0.036, 0.095, i % 2 ? '#f3f1ec' : '#3b8cff', -len / 2 + 1.0 + i * 0.14, top + 0.05, 0.15, 12));
+  g.add(cyl(0.14, 0.08, 0.07, MAT.ceramic, 0, top + 0.035, 0, 16));
+  for (const [dx, dz] of [[-0.04, 0], [0.04, 0.02], [0, -0.04]]) g.add(sphere(0.04, MAT.orange, dx, top + 0.085, dz, 10));
+  g.add(cyl(0.13, 0.13, 0.36, MAT.water, len / 2 - 0.5, top + 0.2, -0.1, 16, false));
+  g.add(rbox(0.3, 0.06, 0.3, 0.02, MAT.plasticWhite, len / 2 - 0.5, top + 0.03, -0.1));
+  for (let i = 0; i < 3; i++) g.add(box(0.32, 0.02, 0.24, MAT.wood, len / 2 - 1.3 - i * 0.45, top + 0.01, 0.05, false));
+  return g;
+}
+
+/** small square wooden canteen table with two stools on the ±x sides */
+export function makeCafeTable() {
+  const g = new THREE.Group();
+  g.add(box(0.9, 0.04, 0.9, MAT.wood, 0, 0.74, 0));
+  g.add(cyl(0.04, 0.04, 0.72, MAT.metal, 0, 0.37, 0, 8));
+  g.add(cyl(0.24, 0.26, 0.025, MAT.metal, 0, 0.0125, 0, 18));
+  g.add(cyl(0.04, 0.036, 0.1, MAT.ceramic, 0.18, 0.81, -0.12, 12, false));
+  for (const sx of [-1, 1]) {
+    g.add(cyl(0.19, 0.19, 0.05, MAT.wood, sx * 0.78, 0.46, 0, 18));
+    g.add(cyl(0.022, 0.022, 0.44, MAT.metal, sx * 0.78, 0.22, 0, 6));
+    g.add(cyl(0.16, 0.17, 0.015, MAT.metal, sx * 0.78, 0.008, 0, 14, false));
+  }
+  return g;
+}
+
+/** washbasin counter (long side x, front +z): light top, two white basins, steel taps */
+export function makeSinkCounter(len = 2.2, n = 2) {
+  const g = new THREE.Group();
+  g.add(box(len, 0.12, 0.55, MAT.deskTop, 0, 0.84, 0));
+  g.add(box(len, 0.7, 0.04, MAT.mt, 0, 0.42, -0.25));
+  for (let i = 0; i < n; i++) {
+    const x = -len / 2 + (len / n) * (i + 0.5);
+    g.add(box(0.42, 0.01, 0.32, MAT.ceramic, x, 0.905, 0.02, false));
+    g.add(box(0.36, 0.006, 0.26, MAT.sinkIn, x, 0.909, 0.02, false));
+    g.add(cyl(0.012, 0.015, 0.22, MAT.steel, x, 1.0, -0.17, 8));
+  }
+  return g;
+}
+
+/** white toilet bowl + tank (front +z) */
+export function makeToilet() {
+  const g = new THREE.Group();
+  g.add(rbox(0.38, 0.42, 0.55, 0.08, MAT.ceramic, 0, 0.21, 0.05));
+  g.add(rbox(0.4, 0.4, 0.18, 0.03, MAT.ceramic, 0, 0.6, -0.24));
+  g.add(box(0.36, 0.02, 0.46, MAT.plasticWhite, 0, 0.43, 0.08, false));
   return g;
 }
 

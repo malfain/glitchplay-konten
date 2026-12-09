@@ -549,7 +549,7 @@ export class Character {
   placeInitial() {
     if (this.busy) {
       this.group.position.copy(this.desk.seatWorld);
-      this.heading = Math.PI;
+      this.heading = this.desk.heading ?? Math.PI;
       this.sit = 1;
     } else {
       this.group.position.copy(this.randomSpot());

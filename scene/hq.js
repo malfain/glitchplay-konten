@@ -1,76 +1,81 @@
-// GlitchPlay HQ: an isometric cut-away of a whole office floor in the style of "Kantor AI" (north = -z):
-// open workspace with desk clusters (north), glass meeting rooms + Ruang Owner (west), dark lift core with waiting benches
-// (centre), phone booths, Rapat 4 orang + Ruang server (east), Teras hijau, Pantry & lounge and Meja fleksibel (south).
-// Furniture comes from furniture.js (PBR materials, procedural textures, merged into a few draw calls), people from
-// agents.js. A walk grid keeps everyone in the aisles; each agent's status from data/status.json maps to choreography
-// (sit & type at the own desk, relax on the sofas / benches, coffee at the pantry, phone in a booth …).
+// GlitchPlay HQ: an isometric cut-away of one dark office floor, after the design concept "Kantor AI Agent" (north = -z,
+// the back corner of the view is the north-west corner). Near-black slab with a faint grid, glass outer walls on the two
+// back sides, glass / smoke / dark-metal partitions and tinted, outlined room rugs with numbered labels:
+//   back band (west):   02 Ruang Rapat (25 seats, morning meeting) · 03 Ruang CEO (Bos) · 04 Ruang Server
+//   middle band:        05 Divisi Instagram · 06 Divisi YouTube · 07 Divisi TikTok · 08 Glitchplay Kids
+//   front band (east):  01 Pusat Komando (Divisi Analisa) · 09 Kantin · 10 Toilet · 11 Lobby & Resepsionis (lift) · 12 Ruang Tamu
+// Furniture comes from furniture.js (merged into a few draw calls), people from agents.js. A walk grid keeps everyone in
+// the aisles and doors; each agent's status from data/status.json maps to choreography (sit & type at the own desk,
+// relax on the sofas, coffee in the canteen, wait for the lift …).
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import * as F from './furniture.js';
 import { Character, REDUCED_MOTION, createBlobShadows } from './agents.js';
 
 // floor: x from the west facade (X0) to the open east edge, z from the north facade (Z0) to the open south edge
-const X0 = -16;
-const X1 = 16;
-const Z0 = -13.5;
-const Z1 = 12.5;
-const H = 2.7;
+const X0 = -15;
+const X1 = 15;
+const Z0 = -15;
+const Z1 = 15;
+const H = 3.2; // outer glass walls
+const HP = 1.9; // glass partitions
+const HS = 2.4; // smoke glass (server room)
+const HM = 1.5; // dark metal (toilet): kept low so the cut-away shows the stalls and basins
+
+// bands (west → east) and the room cuts inside them
+const XA = -6.0; // east wall of the back band (rapat / CEO / server)
+const XB0 = -3.8; // division rooms between XB0 and XB1
+const XB1 = 4.45;
+const XC = 6.35; // west wall of the front band (komando / kantin / toilet / lobby / tamu)
+const ZA = [-2.4, -10.7]; // rapat | CEO | server
+const ZB = [14.6, 4.4, -2.6, -8.2, -14.6]; // Instagram | YouTube | TikTok | Glitchplay Kids
+const ZC = [9.0, 3.15, -0.75, -9.1]; // komando | kantin | toilet | lobby | tamu
 
 const CAM_DIR = new THREE.Vector3(1, 1.05, 1).normalize();
-const SUN_POS = new THREE.Vector3(-14, 24, 12);
+const SUN_POS = new THREE.Vector3(-12, 26, 10);
 
-// open-workspace clusters: two desks wide, back to back. Agents sit in the south row (monitor north, chair south).
-const ROW_A = -10.2;
-const ROW_B = -6.4;
-const DESK_DX = [-0.8, 0.8];
-const DESK_DX3 = [-1.6, 0, 1.6]; // three-desk cluster
-// divisions (user, 1–3 Des 2026): row A = Instagram (+ Analisa far east), row B west = YouTube, row B middle = TikTok,
-// row B east = Glitchplay Kids
-// `team`: the sign above each cluster (user, 8 Des 2026: people wear their own names, the job lives on the desk sign)
+// division desks face west (-x): monitor at the back, chair on +x, two rows per room like the design
+const R1 = -2.1;
+const R2 = 1.5;
+const DESK_RY = Math.PI / 2; // desk rotation: its front (chair side) points +x
+// `team`: the sign above each desk group (user, 8 Des 2026: people wear their own names, the job lives on the desk sign)
 const CLUSTERS = [
-  { x: -9.3, z: ROW_A, ids: ['radar', 'detektif'], team: '📸 IG · Riset & Cek Fakta' },
-  { x: -3.1, z: ROW_A, ids: ['strategist', 'narator'], team: '📸 IG · Strategi & Naskah' },
-  { x: 3.1, z: ROW_A, ids: ['copywriter', 'affiliate'], team: '📸 IG · Caption & Affiliate' },
-  { x: 9.3, z: ROW_A, ids: ['qc', 'studio', 'editor'], dx: DESK_DX3, team: '🎬 IG · Studio & Publikasi' },
-  { x: -9.3, z: ROW_B, ids: ['yt_riset', 'yt_naskah', 'yt_qc'], dx: DESK_DX3, team: '▶️ YouTube · Riset & Naskah' },
-  { x: -3.1, z: ROW_B, ids: ['asisten', 'yt_editor'], team: '🎞️ YouTube · Studio & Publikasi' },
-  { x: 6.2, z: ROW_B, ids: ['tt_kurator', 'tt_copy', 'tt_editor'], dx: DESK_DX3, team: '🎵 Divisi TikTok' },
-  { x: 13.7, z: ROW_A, ids: ['analis', 'an_strategi'], team: '📈 Divisi Analisa' },
-  { x: 12.35, z: ROW_B, ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], dx: [-2.4, -0.8, 0.8, 2.4], team: '🌍 Glitchplay Kids' },
+  { ids: ['radar', 'detektif'], at: [[R1, 13.1], [R1, 11.5]], team: '📸 IG · Riset & Cek Fakta' },
+  { ids: ['strategist', 'narator'], at: [[R1, 9.1], [R1, 7.5]], team: '📸 IG · Strategi & Naskah' },
+  { ids: ['copywriter', 'affiliate'], at: [[R2, 13.1], [R2, 11.5]], team: '📸 IG · Caption & Affiliate' },
+  { ids: ['qc', 'studio', 'editor'], at: [[R2, 9.1], [R2, 7.5], [R2, 5.9]], team: '🎬 IG · Studio & Publikasi' },
+  { ids: ['yt_riset', 'yt_naskah', 'yt_qc'], at: [[R1, 2.5], [R1, 0.9], [R1, -0.7]], team: '▶️ YouTube · Riset & Naskah' },
+  { ids: ['asisten', 'yt_editor'], at: [[R2, 1.7], [R2, 0.1]], team: '🎞️ YouTube · Studio & Publikasi' },
+  { ids: ['tt_kurator', 'tt_copy', 'tt_editor'], at: [[R1, -4.6], [R1, -6.2], [R2, -4.6]], team: '🎵 Divisi TikTok' },
+  { ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], at: [[R1, -10.6], [R1, -12.2], [R2, -10.6], [R2, -12.2]], team: '🌍 Glitchplay Kids' },
+  { ids: ['analis', 'an_strategi'], at: [[9.4, 12.9], [9.4, 11.4]], team: '📈 Divisi Analisa' }, // Pusat Komando
 ];
-// [x, z] of each desk centre (monitor at -z, chair/seat at +z); the Bos works in the Ruang Owner
-const DESKS = { bos: [-12.4, 3.5] };
-for (const c of CLUSTERS) c.ids.forEach((id, i) => { DESKS[id] = [c.x + (c.dx || DESK_DX)[i], c.z + 0.4]; });
+// [x, z, ry] of each desk centre; ry = desk rotation (chair side = +z rotated by ry). The Bos sits in the Ruang CEO
+// facing the room (back to the window).
+const DESKS = { bos: [-10.9, -5.6, -Math.PI / 2] };
+for (const c of CLUSTERS) c.ids.forEach((id, i) => { DESKS[id] = [c.at[i][0], c.at[i][1], c.ry ?? DESK_RY]; });
 
-// wall lines of the rooms
-const WX = -9; // east wall of the west rooms
-const EX = 9; // west wall of the east rooms
-const SZ = 6; // south band (terrace / pantry / flex) starts here
-const CORE = { x0: -4.6, x1: 4.6, z0: -2.6, z1: 3.6 };
-
+// numbered rooms (dark pill labels like the design); rect = [x0, x1, z0, z1] for head counts / tap-to-zoom
 const ZONES = [
-  { id: 'div_ig', name: '📸 Divisi Instagram', rect: [-12, 12, -11.6, -8.6], anchor: [0, 2.6, -11.7], count: true, hide: true },
-  { id: 'div_yt', name: '▶️ Divisi YouTube', rect: [-12, -1.2, -8.0, -5.0], anchor: [-6.4, 2.4, -7.9], count: true, hide: true },
-  { id: 'div_tt', name: '🎵 Divisi TikTok', rect: [3.4, 9.2, -8.0, -5.0], anchor: [6.2, 2.4, -7.9], count: true, hide: true },
-  { id: 'div_an', name: '📈 Divisi Analisa', rect: [12.0, 15.6, -11.6, -8.6], anchor: [13.7, 2.4, -11.7], count: true, hide: true },
-  { id: 'div_gk', name: '🌍 Glitchplay Kids', rect: [9.3, 15.6, -8.0, -5.0], anchor: [12.35, 2.4, -7.9], count: true, hide: true },
-  { id: 'owner', name: 'Ruang Owner · Bos', rect: [X0, WX, 2.6, SZ], anchor: [-12.4, 2.7, 2.8] },
-  { id: 'rapat14', name: 'Rapat besar', rect: [X0, WX, -4, -0.6], anchor: [-12.5, 2.5, -3.7] },
-  { id: 'rapat8', name: 'Rapat 8 orang', rect: [X0, WX, -0.6, 2.6], anchor: [-12.5, 2.5, -0.4] },
-  { id: 'lobby', name: 'Lobi lift', rect: [-1.6, 1.6, -2.6, 0.6], anchor: [0, 2.1, -1.2], count: true },
-  { id: 'booth', name: 'Phone booth', rect: [EX, X1, -4, -0.8], anchor: [12.5, 2.6, -3.3], count: true },
-  { id: 'rapat4', name: 'Rapat 4 orang', rect: [EX, 12.6, 0.4, SZ], anchor: [10.8, 2.5, 0.7], count: true },
-  { id: 'server', name: 'Ruang server', rect: [12.6, X1, 0.4, SZ], anchor: [14.3, 2.5, 0.7] },
-  { id: 'teras', name: 'Teras hijau', rect: [X0, -5, SZ, Z1], anchor: [-10.6, 2.3, 8.6], count: true },
-  { id: 'pantry', name: 'Pantry & lounge', rect: [-5, EX, SZ, Z1], anchor: [1.6, 2.5, 7.6], count: true },
-  { id: 'flex', name: 'Meja fleksibel', rect: [EX, X1, SZ, Z1], anchor: [12.5, 1.9, 7.4], count: true },
+  { id: 'komando', n: '01', name: 'Pusat Komando', c: '#3b8cff', rect: [XC, X1, ZC[0], Z1], anchor: [13.2, 0.1, 12.2], count: true },
+  { id: 'rapat', n: '02', name: 'Ruang Rapat', c: '#3b8cff', rect: [X0, XA, ZA[0], Z1], anchor: [-14.4, 3.0, 6.6], count: true },
+  { id: 'ceo', n: '03', name: 'Ruang CEO', c: '#f5b041', rect: [X0, XA, ZA[1], ZA[0]], anchor: [-13.6, 2.4, -8.6], count: true },
+  { id: 'server', n: '04', name: 'Ruang Server', c: '#3b8cff', rect: [X0, XA, Z0, ZA[1]], anchor: [-11.0, 3.0, -13.6] },
+  { id: 'div_ig', n: '05', name: 'Divisi Instagram', c: '#3b8cff', rect: [XB0, XB1, ZB[1], ZB[0]], anchor: [XB1 - 0.45, 0.05, 9.5], count: true },
+  { id: 'div_yt', n: '06', name: 'Divisi YouTube', c: '#8b5cf6', rect: [XB0, XB1, ZB[2], ZB[1]], anchor: [XB1 - 0.45, 0.05, 0.9], count: true },
+  { id: 'div_tt', n: '07', name: 'Divisi TikTok', c: '#14b8a6', rect: [XB0, XB1, ZB[3], ZB[2]], anchor: [XB1 - 0.45, 0.05, -5.4], count: true },
+  { id: 'div_gk', n: '08', name: 'Glitchplay Kids', c: '#f97316', rect: [XB0, XB1, ZB[4], ZB[3]], anchor: [XB1 - 0.45, 0.05, -11.4], count: true },
+  { id: 'kantin', n: '09', name: 'Kantin', c: '#34c47c', rect: [XC, X1, ZC[1], ZC[0]], anchor: [10.4, 0.9, 5.2], count: true },
+  { id: 'toilet', n: '10', name: 'Toilet', c: '#a1a1aa', rect: [XC, X1, ZC[2], ZC[1]], anchor: [12.6, 2.6, 1.2] },
+  { id: 'lobby', n: '11', name: 'Lobby & Resepsionis', c: '#3b8cff', rect: [XC, X1, ZC[3], ZC[2]], anchor: [11.3, 1.5, -5.6], count: true },
+  { id: 'tamu', n: '12', name: 'Ruang Tamu', c: '#f5b041', rect: [XC, X1, Z0, ZC[3]], anchor: [11.0, 1.7, -12.9], count: true },
 ];
-const LOUNGE = { minX: -3.5, maxX: 3.5, minZ: 7.6, maxZ: 8.4 }; // first-load idle area (placeInitial)
+const LOUNGE = { minX: 10.2, maxX: 12.8, minZ: -7.6, maxZ: -3.8 }; // first-load idle area (placeInitial): the lobby
 
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 6; // floor-plan version: snapshots from an older plan are ignored
+const SNAP_VER = 7; // floor-plan version: snapshots from an older plan are ignored (v7 = dark "Kantor AI Agent" plan)
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -248,7 +253,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   renderer.shadowMap.autoUpdate = false;
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.toneMappingExposure = 1.0;
-  renderer.setClearColor(0x000000, 0);
+  renderer.setClearColor(0x000000, 0); // the dark dotted backdrop is CSS (.hq3d)
   host.appendChild(renderer.domElement);
 
   const labels = document.createElement('div');
@@ -260,7 +265,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   const roomEnv = new RoomEnvironment();
   scene.environment = pmrem.fromScene(roomEnv, 0.04).texture;
   roomEnv.dispose?.();
-  scene.environmentIntensity = 0.55;
+  scene.environmentIntensity = 0.42;
   pmrem.dispose();
 
   const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 300);
@@ -269,9 +274,9 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   camera.lookAt(target);
   camera.updateMatrixWorld();
 
-  // bright daylight: white sky fill + one soft sun from the north-west (the only shadow-casting light)
-  scene.add(new THREE.HemisphereLight('#ffffff', '#d6c8b6', 1.15));
-  const sun = new THREE.DirectionalLight('#fff3e3', 2.2);
+  // night office: cool sky fill + one soft key light (the only shadow-casting light); the neon is unlit (MeshBasic)
+  scene.add(new THREE.HemisphereLight('#e4eaff', '#2a2a31', 1.3));
+  const sun = new THREE.DirectionalLight('#ffffff', 1.55);
   sun.position.copy(target).add(SUN_POS);
   sun.target.position.copy(target);
   sun.castShadow = true;
@@ -280,7 +285,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   sun.shadow.bias = -0.0005;
   sun.shadow.normalBias = 0.03;
   sun.shadow.radius = 4;
-  sun.shadow.intensity = 0.7;
+  sun.shadow.intensity = 0.55;
   scene.add(sun, sun.target);
   const sunDir = new THREE.Vector3(-SUN_POS.x, 0, -SUN_POS.z).normalize();
 
@@ -298,443 +303,255 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     return obj;
   };
   const block = (x0, z0, x1, z1) => obstacles.push([Math.min(x0, x1), Math.min(z0, z1), Math.max(x0, x1), Math.max(z0, z1)]);
-  const mat = (c, r = 0.85) => F.accentMat(c, r);
-  /** flat tinted floor zone with a thin outline */
-  function zone(x0, x1, z0, z1, color, edge = null, y = 0.004) {
-    if (edge) {
-      const e = F.box(x1 - x0, 0.004, z1 - z0, F.zoneMat(edge), (x0 + x1) / 2, y, (z0 + z1) / 2, false);
-      e.castShadow = false;
-      room.add(e);
-    }
-    const inset = edge ? 0.06 : 0;
-    const f = F.box(x1 - x0 - inset * 2, 0.004, z1 - z0 - inset * 2, F.zoneMat(color), (x0 + x1) / 2, y + 0.002, (z0 + z1) / 2, false);
-    f.castShadow = false;
-    room.add(f);
+
+  // ---- tinted room rugs with a thin outline (rounded rects, one vertex-coloured material → one draw call)
+  const rugMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.92, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1 });
+  const FLOOR_C = new THREE.Color('#222226');
+  const mixC = (c, a) => FLOOR_C.clone().lerp(new THREE.Color(c), a);
+  function rrPath(p, x0, y0, x1, y1, r) {
+    p.moveTo(x0 + r, y0);
+    p.lineTo(x1 - r, y0);
+    p.quadraticCurveTo(x1, y0, x1, y0 + r);
+    p.lineTo(x1, y1 - r);
+    p.quadraticCurveTo(x1, y1, x1 - r, y1);
+    p.lineTo(x0 + r, y1);
+    p.quadraticCurveTo(x0, y1, x0, y1 - r);
+    p.lineTo(x0, y0 + r);
+    p.quadraticCurveTo(x0, y0, x0 + r, y0);
   }
-  /** glass partition (thin black frame, frosted band) between two points on an axis; registers a nav wall */
-  function wall(x1, z1, x2, z2, h = 2.3) {
+  function flat(shape, color, y) {
+    const g = new THREE.ShapeGeometry(shape, 8);
+    g.rotateX(-Math.PI / 2); // shape (x, y) → world (x, -z)
+    const n = g.attributes.position.count;
+    const a = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) { a[i * 3] = color.r; a[i * 3 + 1] = color.g; a[i * 3 + 2] = color.b; }
+    g.setAttribute('color', new THREE.BufferAttribute(a, 3));
+    const m = new THREE.Mesh(g, rugMat);
+    m.position.y = y;
+    m.receiveShadow = true;
+    room.add(m);
+  }
+  /** rounded rug [x0..x1] × [z0..z1] in `color`: faint fill + brighter 5 cm outline */
+  function rug(x0, x1, z0, z1, color, fill = 0.085, r = 0.3, w = 0.05) {
+    const o = new THREE.Shape();
+    rrPath(o, x0, -z1, x1, -z0, r);
+    const hole = new THREE.Path();
+    rrPath(hole, x0 + w, -z1 + w, x1 - w, -z0 - w, r - w);
+    o.holes.push(hole);
+    flat(o, mixC(color, 0.38), 0.008);
+    const i = new THREE.Shape();
+    rrPath(i, x0 + w, -z1 + w, x1 - w, -z0 - w, r - w);
+    flat(i, mixC(color, fill), 0.006);
+  }
+  function roundRug(x, z, r, color, fill = 0.12, w = 0.05) {
+    const o = new THREE.Shape();
+    o.absarc(x, -z, r, 0, Math.PI * 2, false);
+    const hole = new THREE.Path();
+    hole.absarc(x, -z, r - w, 0, Math.PI * 2, true);
+    o.holes.push(hole);
+    flat(o, mixC(color, 0.45), 0.012);
+    const i = new THREE.Shape();
+    i.absarc(x, -z, r - w, 0, Math.PI * 2, false);
+    flat(i, mixC(color, fill), 0.01);
+  }
+
+  // ---- walls: glass (translucent white-blue, light frame), smoke glass, dark metal; registers nav walls
+  function panel(x1, z1, x2, z2, kind = 'glass', h = HP, nav = true) {
     const alongX = Math.abs(x2 - x1) > Math.abs(z2 - z1);
     const len = alongX ? Math.abs(x2 - x1) : Math.abs(z2 - z1);
     if (len < 0.05) return;
-    put(F.makeGlassPartition(len, h), (x1 + x2) / 2, (z1 + z2) / 2, alongX ? Math.PI / 2 : 0);
+    const cx = (x1 + x2) / 2;
+    const cz = (z1 + z2) / 2;
+    const T = kind === 'metal' ? 0.08 : 0.03;
+    const dims = (t) => (alongX ? [len, t] : [t, len]);
+    const [w, d] = dims(T);
+    const pane = kind === 'metal' ? F.MAT.mt : kind === 'smoke' ? F.MAT.smoke : F.MAT.glassPane;
+    room.add(F.box(w, h, d, pane, cx, h / 2, cz, kind === 'metal'));
+    const edge = kind === 'metal' ? F.MAT.mtTop : F.MAT.glassEdge;
+    const [ew, ed] = dims(T + 0.03);
+    room.add(F.box(ew, 0.035, ed, edge, cx, h, cz, false));
+    if (kind !== 'metal') {
+      room.add(F.box(ew, 0.03, ed, edge, cx, 0.015, cz, false));
+      const n = Math.max(1, Math.round(len / 3.4));
+      for (let i = 0; i <= n; i++) {
+        const t = i / n;
+        const px = alongX ? Math.min(x1, x2) + len * t : cx;
+        const pz = alongX ? cz : Math.min(z1, z2) + len * t;
+        room.add(F.box(0.04, h, 0.04, edge, px, h / 2, pz, false));
+      }
+    }
+    if (!nav) return;
     if (alongX) block(x1, z1 - 0.05, x2, z2 + 0.05);
     else block(x1 - 0.05, z1, x2 + 0.05, z2);
   }
-  /** wall along one axis with door gaps [[a, b], …] (coordinates along that axis) */
-  function wallWithDoors(fixed, from, to, doors, alongX) {
+  /** wall along one axis with door gaps [[a, b], …] (coordinates along that axis, ascending) */
+  function wallWithDoors(fixed, from, to, doors, alongX, kind = 'glass', h = HP) {
     let a = from;
     for (const [d0, d1] of [...doors, [to, to]]) {
-      if (d0 - a > 0.05) alongX ? wall(a, fixed, d0, fixed) : wall(fixed, a, fixed, d0);
+      if (d0 - a > 0.05) alongX ? panel(a, fixed, d0, fixed, kind, h) : panel(fixed, a, fixed, d0, kind, h);
       a = d1;
     }
   }
 
-  // slab, terrazzo floor, facades
-  F.MAT.terrazzo.map.repeat.set((X1 - X0) / 1.2, (Z1 - Z0) / 1.2);
+  // ---- slab, dark grid floor, glass facades on the two back sides
   const W = X1 - X0;
   const D = Z1 - Z0;
   const CX = (X0 + X1) / 2;
   const CZ = (Z0 + Z1) / 2;
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(W, D), F.MAT.terrazzo);
+  F.MAT.floorDark.map.repeat.set(W / 1.5, D / 1.5);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(W, D), F.MAT.floorDark);
   floor.rotation.x = -Math.PI / 2;
   floor.position.set(CX, 0, CZ);
   floor.receiveShadow = true;
   room.add(floor);
-  room.add(F.box(W + 0.5, 0.36, D + 0.5, mat('#d3cdc4', 0.9), CX - 0.05, -0.181, CZ - 0.05, false));
-  {
-    const sill = mat('#f4f3f0', 0.6);
-    const glassH = H - 0.55;
-    // north + west: white sill, floor-to-ceiling glass with slim black mullions and a top beam
-    room.add(F.box(W + 0.3, 0.55, 0.2, sill, CX - 0.15, 0.275, Z0 - 0.1));
-    room.add(F.box(0.2, 0.55, D, sill, X0 - 0.1, 0.275, CZ));
-    room.add(F.box(W, glassH, 0.012, F.MAT.glass, CX, 0.55 + glassH / 2, Z0 - 0.1, false));
-    room.add(F.box(0.012, glassH, D, F.MAT.glass, X0 - 0.1, 0.55 + glassH / 2, CZ, false));
-    room.add(F.box(W + 0.3, 0.12, 0.22, F.MAT.metal, CX - 0.15, H, Z0 - 0.1, false));
-    room.add(F.box(0.22, 0.12, D, F.MAT.metal, X0 - 0.1, H, CZ, false));
-    for (let x = X0; x <= X1 + 0.01; x += 1.6) room.add(F.box(0.05, H, 0.07, F.MAT.metal, x, H / 2, Z0 - 0.1));
-    for (let z = Z0 + 1.6; z <= Z1 + 0.01; z += 1.6) room.add(F.box(0.07, H, 0.05, F.MAT.metal, X0 - 0.1, H / 2, z));
-    // solid feature wall behind the middle clusters: sign, prints, clock, bookshelf, water dispenser
-    room.add(F.box(6.6, H, 0.2, F.MAT.wall, 0, H / 2, Z0 - 0.1));
-    room.add(F.box(6.6, 0.012, 0.2, F.MAT.cap, 0, H + 0.006, Z0 - 0.1, false));
-    // low dark curb on the open south + east edges
-    room.add(F.box(W + 0.3, 0.12, 0.12, F.MAT.cap, CX - 0.15, 0.06, Z1 + 0.06, false));
-    room.add(F.box(0.12, 0.12, D + 0.2, F.MAT.cap, X1 + 0.06, 0.06, CZ - 0.1, false));
-  }
-  put(F.makeBookshelf(1.6, 1.95, 0.34), -2.15, Z0);
-  block(-2.95, Z0, -1.35, Z0 + 0.34);
-  put(F.makeSign('#38d6ff'), -0.3, Z0, 0, null, 2.25);
-  put(F.makeFrame(0.62, 0.84, 'abstract'), -0.85, Z0, 0, null, 1.45);
-  put(F.makeFrame(0.62, 0.84, 'game'), -0.05, Z0, 0, null, 1.45);
-  put(F.makeFrame(0.5, 0.66, 'landscape', F.MAT.oak), 0.72, Z0, 0, null, 1.55);
-  put(F.makeDispenser(), 1.4, Z0);
-  block(1.24, Z0, 1.56, Z0 + 0.34);
-  const clock = put(F.makeClock(), 2.45, Z0, 0, null, 2.1);
-  put(F.makePlant('fiddle', 1, 2), 2.85, Z0 + 0.4, 0, [0.5, 0.5]);
+  room.add(F.box(W, 0.5, D, F.MAT.slabDark, CX, -0.251, CZ, false));
+  panel(X0 - 0.02, Z0, X0 - 0.02, Z1, 'glass', H, false);
+  panel(X0, Z0 - 0.02, X1, Z0 - 0.02, 'glass', H, false);
 
-  // ---------------------------------------------------------------- open workspace (north)
-  zone(X0, X1, Z0, -4, '#e3ecf5', '#c3d8ec');
-  const tint = (c) => '#' + new THREE.Color(c).lerp(new THREE.Color('#ffffff'), 0.8).getHexString();
-  /** two-wide back-to-back cluster; returns the south-row desks */
-  function cluster(cx, cz, accents, live, dxs = DESK_DX) {
-    const out = [];
-    dxs.forEach((dx, i) => {
-      if (accents[i]) zone(cx + dx - 0.8, cx + dx + 0.8, cz - 1.55, cz + 1.55, tint(accents[i]), null, 0.012);
-      const n = F.makeDesk({ accent: accents[i] || '#8a94a6', deco: i + 3, live: false });
-      put(n.group, cx + dx, cz - 0.4, Math.PI);
-      const s = F.makeDesk({ accent: accents[i] || '#8a94a6', deco: i, live });
-      put(s.group, cx + dx, cz + 0.4);
-      out.push(s);
-      // chairs (desk tops are blocked as one rect below)
-      block(cx + dx - 0.28, cz - 0.4 - s.seat.z - 0.28, cx + dx + 0.28, cz - 0.4 - s.seat.z + 0.28);
-      block(cx + dx - 0.28, cz + 0.4 + s.seat.z - 0.28, cx + dx + 0.28, cz + 0.4 + s.seat.z + 0.28);
-    });
-    const half = Math.max(...dxs.map(Math.abs)) + 0.75;
-    block(cx - half, cz - 0.78, cx + half, cz + 0.78);
-    return out;
-  }
+  // ---- room rugs (design colours)
+  rug(X0 + 0.2, XA - 0.2, ZA[0] + 0.2, Z1 - 0.3, '#a1a1aa', 0.07); // 02 rapat
+  rug(X0 + 0.2, XA - 0.2, ZA[1] + 0.2, ZA[0] - 0.2, '#f5b041'); // 03 CEO
+  rug(X0 + 0.2, XA - 0.2, Z0 + 0.3, ZA[1] - 0.2, '#3b8cff', 0.12); // 04 server
+  ['#3b8cff', '#8b5cf6', '#14b8a6', '#f97316'].forEach((c, i) => rug(XB0 + 0.2, XB1 - 0.2, ZB[i + 1] + 0.15, ZB[i] - 0.15, c)); // 05–08
+  rug(XC + 0.2, X1 - 0.3, ZC[0] + 0.2, Z1 - 0.3, '#3b8cff'); // 01 komando
+  rug(XC + 0.2, X1 - 0.3, ZC[1] + 0.2, ZC[0] - 0.2, '#34c47c'); // 09 kantin
+  rug(XC + 0.2, X1 - 0.3, ZC[2] + 0.2, ZC[1] - 0.2, '#a1a1aa', 0.05); // 10 toilet
+  rug(XC + 0.2, X1 - 0.3, ZC[3] + 0.2, ZC[2] - 0.2, '#3b8cff', 0.065); // 11 lobby
+  rug(XC + 0.2, X1 - 0.3, Z0 + 0.3, ZC[3] - 0.2, '#f5b041', 0.06); // 12 tamu
+
+  // ---- partitions + doors
+  // back band: east wall (glass, smoke at the server room) + room dividers
+  wallWithDoors(XA, ZA[0], Z1 - 0.4, [[-1.9, -0.6], [6.0, 7.5]], false); // rapat: two doors
+  wallWithDoors(XA, ZA[1], ZA[0], [[-6.75, -5.25]], false); // CEO
+  wallWithDoors(XA, Z0, ZA[1], [[-13.1, -12.0]], false, 'smoke', HS); // server
+  panel(X0, ZA[0], XA, ZA[0]);
+  panel(X0, ZA[1], XA, ZA[1], 'smoke', HS);
+  // division rooms: glass on both sides with a door into each room, glass dividers between the rooms
+  const DOORS_B = [[-13.0, -11.6], [-7.0, -5.6], [-0.2, 1.2], [8.4, 9.8]];
+  wallWithDoors(XB0, ZB[4], ZB[0], DOORS_B, false);
+  wallWithDoors(XB1, ZB[4], ZB[0], [[-12.0, -10.6], [-7.6, -6.2], [2.6, 4.0], [10.0, 11.4]], false);
+  for (const z of ZB.slice(1, -1)) panel(XB0, z, XB1, z);
+  // front band: west wall (doors), dividers (glass / dark metal around the toilet)
+  wallWithDoors(XC, ZC[0], Z1 - 0.4, [[9.5, 10.9]], false); // komando (wall screen on the rest)
+  wallWithDoors(XC, ZC[1], ZC[0], [[5.6, 7.1]], false); // kantin
+  wallWithDoors(XC, ZC[2], ZC[1], [[0.56, 1.9]], false, 'metal', HM); // toilet
+  panel(XC, -9.1, XC, -5.9, 'metal', 2.6); // lift wall (lobby is open to the corridor from -5.9 to -0.75)
+  wallWithDoors(XC, Z0 + 0.4, ZC[3], [[-12.4, -10.9]], false); // tamu
+  panel(XC, ZC[0], X1 - 0.3, ZC[0]);
+  panel(XC, ZC[1], X1 - 0.3, ZC[1], 'metal', HM);
+  panel(XC, ZC[2], X1 - 0.3, ZC[2], 'metal', HM);
+  wallWithDoors(ZC[3], XC, X1 - 0.3, [[11.6, 13.1]], true); // lobby ↔ tamu
+
+  // ---------------------------------------------------------------- desks (light grey tops, blue monitors)
   const desks = {};
-  const deskObj = (d, x, z) => ({ screen: d.screen, glow: d.glow, seatWorld: new THREE.Vector3(x, 0, z + d.seat.z), heading: Math.PI, owner: null, w: d.size[0], d: d.size[1] });
-  for (const c of CLUSTERS) {
-    const made = cluster(c.x, c.z, c.ids.map((id) => colors[id]), true, c.dx || DESK_DX);
-    c.ids.forEach((id, i) => { desks[id] = deskObj(made[i], ...DESKS[id]); });
+  /** desk at (x, z) turned by ry (front/chair side = (sin ry, cos ry)); blocks the top + chair for the walk grid */
+  function workDesk(x, z, ry, opts) {
+    const d = F.makeDesk(opts);
+    put(d.group, x, z, ry);
+    const fx = Math.round(Math.sin(ry) * 1e6) / 1e6;
+    const fz = Math.round(Math.cos(ry) * 1e6) / 1e6;
+    const side = Math.abs(fx) > 0.5;
+    const hw = (side ? d.size[1] : d.size[0]) / 2;
+    const hd = (side ? d.size[0] : d.size[1]) / 2;
+    block(x - hw, z - hd, x + hw, z + hd);
+    const sx = x + fx * d.seat.z;
+    const sz = z + fz * d.seat.z;
+    block(sx - 0.28, sz - 0.28, sx + 0.28, sz + 0.28);
+    const heading = Math.atan2(-fx, -fz); // the person looks at the monitor
+    return { screen: d.screen, glow: d.glow, seatWorld: new THREE.Vector3(sx, 0, sz), heading, owner: null, w: d.size[0], d: d.size[1], x, z, ry, fx, fz };
   }
-  // spare desks (row B) + huddle corner between them
-  const flexSeats = [];
-  put(F.makeHighTable(), 1.6, -6.1, 0, [0.84, 0.84]);
-  put(F.makePlant('monstera', 1.0, 4), -5.4, -6.6, 0, [0.8, 0.8]);
-  put(F.makePlant('snake', 1, 3), -15.2, -12.8, 0, [0.4, 0.4]);
-  put(F.makePlant('fiddle', 1.05, 5), 15.3, -12.8, 0, [0.5, 0.5]);
-  put(F.makePlant('snake', 1, 7), -7.0, -13.05, 0, [0.4, 0.4]);
-  put(F.makePlant('snake', 1, 8), 7.0, -13.05, 0, [0.4, 0.4]);
-
-  // ---------------------------------------------------------------- west: Rapat besar, Rapat 8 orang, Ruang Owner
-  zone(X0, WX, -4, SZ, '#f6f6f5', '#d8d8d6');
-  wall(X0, -4, WX, -4);
-  wall(X0, -0.6, WX, -0.6);
-  wall(X0, 2.6, WX, 2.6);
-  wall(X0, SZ, WX, SZ);
-  wallWithDoors(WX, -4, SZ, [[-2.1, -0.95], [1.3, 2.45], [4.55, 5.75]], false);
-  // long table: 10 chairs a side + the head by the TV = 21 seats, so the whole team sits in the morning meeting
-  put(F.makeMeetingTable(5.4, 1.05, 12, { ends: 'head' }), -12.45, -2.3);
-  block(-12.45 - 2.75, -2.3 - 0.6, -12.45 + 2.75, -2.3 + 0.6); // table top only: the chairs are seats, the aisles stay walkable
-  put(F.makeTV(), X0 + 0.02, -2.3, Math.PI / 2);
-  put(F.makeMeetingTable(2.3, 1.0, 3), -12.6, 1.0);
-  block(-12.6 - 1.8, 1.0 - 1.15, -12.6 + 1.8, 1.0 + 1.15);
-  put(F.makeTV(), X0 + 0.02, 1.0, Math.PI / 2);
-  put(F.makePlant('snake', 0.95, 11), -9.5, -3.55, 0, [0.4, 0.4]);
-  put(F.makePlant('snake', 0.95, 12), -9.5, 0.0, 0, [0.4, 0.4]);
-  // Ruang Owner: walnut CEO desk facing the whiteboard, small sofa + coffee table, rug, plants
-  put(F.makeRug(4.4, 2.6, { base: '#8f9196', border: '#5c5f64', seed: 2 }), -12.3, 4.2, 0, null, 0.012);
-  put(F.makeWhiteboard(colors.bos), -12.4, 2.66, 0, null, 1.5);
-  put(F.makeSofa(), -15.35, 4.3, Math.PI / 2, [2.2, 0.92]);
-  put(F.makeCoffeeTable(), -14.3, 4.3, Math.PI / 2, [1.05, 0.56]);
-  put(F.makePlant('fiddle', 1, 9), -9.55, 3.1, 0, [0.5, 0.5]);
-  put(F.makePlant('monstera', 0.9, 10), -15.4, 2.95, 0, [0.7, 0.7]);
-  {
-    const d = F.makeDesk({ accent: colors.bos, bos: true, deco: 0 });
-    const [x, z] = DESKS.bos;
-    put(d.group, x, z);
-    block(x - d.size[0] / 2, z - d.size[1] / 2, x + d.size[0] / 2, z + d.size[1] / 2);
-    block(x - 0.28, z + d.seat.z - 0.28, x + 0.28, z + d.seat.z + 0.28);
-    desks.bos = deskObj(d, x, z);
+  for (const [id, [x, z, ry]] of Object.entries(DESKS)) {
+    desks[id] = workDesk(x, z, ry, id === 'bos' ? { accent: colors.bos, bos: true, deco: 0 } : { accent: colors[id] || '#8a94a6', deco: Object.keys(DESKS).indexOf(id) % 6, live: true });
   }
+  // spare desk (static blue screen) in the TikTok room
+  workDesk(R2, -6.2, DESK_RY, { accent: '#14b8a6', deco: 4, live: false });
 
-  // ---------------------------------------------------------------- core: lifts, lobby, stairs, toilets (dark)
-  {
-    const { x0, x1, z0, z1 } = CORE;
-    zone(x0, x1, z0, z1, '#454545', null, 0.004);
-    const cw = (x1 - x0) / 3;
-    const ch = (z1 - z0) / 2;
-    const cellMat = mat('#2a2a2b', 0.85);
-    const cells = [['lift', 0, 0, 1.6], ['lobby', 1, 0, 0], ['lift', 2, 0, 1.6], ['stairs', 0, 1, 1.25], ['wc', 1, 1, 1.45], ['stairs', 2, 1, 1.25]];
-    for (const [kind, col, row, h] of cells) {
-      const cx = x0 + cw * (col + 0.5);
-      const cz = z0 + ch * (row + 0.5);
-      if (!h) {
-        zone(cx - cw / 2 + 0.15, cx + cw / 2 - 0.15, cz - ch / 2 + 0.1, cz + ch / 2 - 0.1, '#5a5a5a', null, 0.009);
-        continue;
-      }
-      room.add(F.box(cw - 0.15, h, ch - 0.15, cellMat, cx, h / 2, cz));
-      block(cx - (cw - 0.15) / 2, cz - (ch - 0.15) / 2, cx + (cw - 0.15) / 2, cz + (ch - 0.15) / 2);
-      if (kind === 'stairs') for (let s = 0; s < 6; s++) room.add(F.box(cw - 0.7, 0.03, 0.14, mat('#58585a'), cx, h + 0.015, cz - ch / 2 + 0.6 + s * 0.38, false));
-      if (kind === 'wc') room.add(F.box(cw - 0.6, 0.02, ch - 0.6, mat('#3a3a3c'), cx, h + 0.01, cz, false));
-    }
-    // lift doors facing the lobby (cut-away height)
-    const d1 = put(F.makeLiftDoors(3, ch - 0.5), x0 + cw - 0.075, z0 + ch / 2, Math.PI / 2);
-    d1.scale.y = 0.72;
-    const d2 = put(F.makeLiftDoors(3, ch - 0.5), x0 + cw * 2 + 0.075, z0 + ch / 2, -Math.PI / 2);
-    d2.scale.y = 0.72;
-    for (const [x, z] of [[x0 - 0.3, z0 - 0.3], [x1 + 0.3, z0 - 0.3], [x0 - 0.3, z1 + 0.3], [x1 + 0.3, z1 + 0.3]]) {
-      room.add(F.box(0.45, H, 0.45, F.MAT.concrete, x, H / 2, z));
-      block(x - 0.225, z - 0.225, x + 0.225, z + 0.225);
-    }
-    // dark waiting benches either side of the core
-    put(F.makeLoungeBench(2.4), x0 - 0.8, 0.5, Math.PI / 2, [2.4, 0.62]);
-    put(F.makeLoungeBench(2.4), x1 + 0.8, 0.5, Math.PI / 2, [2.4, 0.62]);
-    put(F.makePlant('monstera', 0.95, 13), x0 - 0.85, 2.6, 0, [0.75, 0.75]);
-    put(F.makePlant('monstera', 0.95, 14), x1 + 0.85, 2.6, 0, [0.75, 0.75]);
+  // ---------------------------------------------------------------- 02 Ruang Rapat (long table for everyone)
+  // 12 chairs a side + the head = 25 seats, so the whole team (24 staff + Bos) sits in the morning meeting
+  const MEET = { x: -10.3, z: 6.6, len: 9.6, depth: 1.2, perSide: 12 };
+  put(F.makeMeetingTable(MEET.len, MEET.depth, MEET.perSide, { ends: 'head' }), MEET.x, MEET.z, Math.PI / 2);
+  block(MEET.x - MEET.depth / 2, MEET.z - MEET.len / 2, MEET.x + MEET.depth / 2, MEET.z + MEET.len / 2); // table top only
+  put(F.makeHoloRing(0.42), MEET.x, MEET.z, 0, null, 0.76);
+  put(F.makeWallScreen(4.4, 1.7, 'rapat'), X0 + 0.02, MEET.z, Math.PI / 2, null, 0.85);
+  put(F.makeGlowPad(3.2, 5.2, '#3b8cff', 0.18), X0 + 1.5, MEET.z);
+  put(F.makePlant('snake', 0.95, 11), XA - 0.5, 14.1, 0, [0.4, 0.4]);
+  put(F.makePlant('fiddle', 1, 12), X0 + 0.55, ZA[0] + 0.6, 0, [0.5, 0.5]);
+  put(F.makePlant('snake', 0.95, 13), X0 + 0.5, 14.1, 0, [0.4, 0.4]);
+
+  // ---------------------------------------------------------------- 03 Ruang CEO (Bos): wooden desk, dark sofa, plant
+  put(F.makeSofa(2.2), -9.3, ZA[1] + 0.85, 0, [2.2, 0.92]);
+  put(F.makeCoffeeTable(), -9.3, ZA[1] + 2.05, 0, [1.05, 0.56]);
+  put(F.makePlant('fiddle', 1.05, 9), XA - 0.55, ZA[0] - 0.55, 0, [0.5, 0.5]);
+  put(F.makePlant('monstera', 0.9, 10), X0 + 0.6, ZA[1] + 0.65, 0, [0.7, 0.7]);
+
+  // ---------------------------------------------------------------- 04 Ruang Server: racks with LED stripes
+  ['#3b8cff', '#3b8cff', '#34c47c', '#3b8cff', '#3b8cff', '#34c47c'].forEach((c, i) => put(F.makeRack(c), -13.95 + i * 0.95, -13.85));
+  block(-14.45, -14.4, -8.6, -13.3);
+  put(F.makeGlowPad(6.4, 2.0, '#3b8cff', 0.22), -11.6, -12.6);
+
+  // ---------------------------------------------------------------- 05–08 division rooms: plants in the spare corners
+  put(F.makePlant('monstera', 0.95, 14), R1, 5.9, 0, [0.75, 0.75]);
+  put(F.makePlant('snake', 1, 15), XB0 + 0.45, ZB[4] + 0.5, 0, [0.4, 0.4]);
+  put(F.makePlant('fiddle', 1, 16), XB1 - 0.5, ZB[4] + 0.5, 0, [0.5, 0.5]);
+  put(F.makePlant('snake', 1, 17), XB1 - 0.5, -7.7, 0, [0.4, 0.4]);
+  put(F.makePlant('snake', 1, 18), XB0 + 0.45, 3.9, 0, [0.4, 0.4]);
+  // corridors: plants at the ends
+  for (const [x, z, k] of [[(XA + XB0) / 2, Z1 - 0.6, 'monstera'], [(XA + XB0) / 2, Z0 + 0.6, 'snake'], [(XB1 + XC) / 2, Z0 + 0.6, 'fiddle']]) put(F.makePlant(k, 0.9, Math.round(x * 7 + z)), x, z, 0, [0.5, 0.5]);
+
+  // ---------------------------------------------------------------- 01 Pusat Komando (Divisi Analisa): big glowing wall screen
+  put(F.makeWallScreen(3.4, 1.8, 'komando'), XC + 0.05, 12.75, Math.PI / 2, null, 0.55);
+  room.add(F.box(0.12, 2.6, 3.7, F.MAT.mt, XC + 0.02, 1.3, 12.75)); // dark backing panel
+  block(XC, 10.9, XC + 0.25, Z1 - 0.4);
+  put(F.makeGlowPad(3.0, 4.4, '#3b8cff', 0.3), XC + 1.4, 12.75);
+  put(F.makePlant('snake', 1, 19), X1 - 0.6, Z1 - 0.6, 0, [0.4, 0.4]);
+
+  // ---------------------------------------------------------------- 09 Kantin: bar counter + small wooden tables
+  put(F.makeCanteenCounter(6.2), 10.3, ZC[0] - 0.75, Math.PI, [6.2, 0.84]);
+  const CAFE = [[8.65, 6.1], [12.05, 6.1], [8.65, 4.25], [12.05, 4.25]];
+  for (const [x, z] of CAFE) {
+    put(F.makeCafeTable(), x, z);
+    block(x - 0.47, z - 0.47, x + 0.47, z + 0.47);
+  }
+  const clock = put(F.makeClock(), 10.3, ZC[1] + 0.05, 0, null, 1.18);
+
+  // ---------------------------------------------------------------- 10 Toilet: basins, three stalls behind dark metal
+  put(F.makeSinkCounter(1.2, 2), XC + 0.33, 2.52, Math.PI / 2, [1.2, 0.6]); // basins on the west wall, facing the camera
+  for (const z of [1.84, 0.56]) panel(10.9, z, X1 - 0.3, z, 'metal', HM);
+  for (const z of [2.5, 1.2, -0.1]) {
+    put(F.makeToilet(), X1 - 0.75, z, -Math.PI / 2);
+    block(X1 - 1.15, z - 0.25, X1 - 0.3, z + 0.25);
   }
 
-  // ---------------------------------------------------------------- east: phone booths, Rapat 4 orang, Ruang server
-  zone(EX, X1, -4, -0.8, '#f7f7f6', '#dcdcda');
-  const BOOTH_X = [9.95, 11.65, 13.35, 15.05];
-  const BOOTH_Z = -2.4;
-  for (const x of BOOTH_X) {
-    put(F.makeBooth(), x, BOOTH_Z);
-    block(x - 0.78, BOOTH_Z - 0.8, x + 0.78, BOOTH_Z - 0.7); // back
-    block(x - 0.8, BOOTH_Z - 0.8, x - 0.7, BOOTH_Z + 0.78); // sides
-    block(x + 0.7, BOOTH_Z - 0.8, x + 0.8, BOOTH_Z + 0.78);
-  }
-  zone(EX, 12.6, 0.4, SZ, '#f6f6f5', '#d8d8d6');
-  zone(12.6, X1, 0.4, SZ, '#ececed', '#d0d0d2');
-  wall(EX, 0.4, X1, 0.4);
-  wall(12.6, 0.4, 12.6, SZ);
-  wallWithDoors(EX, 0.4, SZ, [[2.5, 3.7]], false);
-  wallWithDoors(SZ, EX, X1, [[13.0, 14.2]], true);
-  put(F.makeRoundTable(0.6, 4), 10.8, 3.3);
-  block(10.8 - 0.62, 3.3 - 0.62, 10.8 + 0.62, 3.3 + 0.62);
-  put(F.makeTV(), 10.8, 0.47);
-  put(F.makePlant('snake', 0.95, 15), 12.15, 5.55, 0, [0.4, 0.4]);
-  const RACK_X = [13.25, 13.9, 14.55, 15.2];
-  for (const x of RACK_X) put(F.makeRack(), x, 1.05);
-  block(12.95, 0.55, 15.5, 1.55);
-  room.add(F.box(0.7, 1.9, 0.8, F.MAT.white, 15.5, 0.95, 4.9));
-  block(15.15, 4.5, 15.85, 5.3);
+  // ---------------------------------------------------------------- 11 Lobby & Resepsionis: counter, glowing rug, lift
+  put(F.makeCounter(3.4, { depth: 0.8, stripe: '#3b8cff' }), 8.95, -3.45, Math.PI / 2, [3.4, 0.8]);
+  put(F.makeCounter(1.3, { depth: 0.8, stripe: '#3b8cff' }), 9.95, -1.9, Math.PI, [1.3, 0.8]);
+  roundRug(11.3, -5.7, 1.8, '#3b8cff');
+  put(F.makeHoloRing(0.6), 11.3, -5.7);
+  const lift = put(F.makeLiftDoors(2, 2.6), XC + 0.05, -7.5, Math.PI / 2);
+  lift.scale.y = 1.1;
+  put(F.makeSofa(2.2), 14.0, -3.4, -Math.PI / 2, [2.2, 0.92]);
+  put(F.makeSofa(1.0), 14.0, -7.5, -Math.PI / 2, [1.0, 0.92]);
+  put(F.makePlant('monstera', 0.9, 20), 7.05, -1.4, 0, [0.6, 0.6]);
+  put(F.makePlant('fiddle', 1, 21), 14.1, -8.55, 0, [0.5, 0.5]);
 
-  // ---------------------------------------------------------------- south-west: Teras hijau
-  zone(X0, -5, SZ, Z1, '#d9ebdb', '#a9d3ae');
-  const TREES = [[-14.9, 7.3, 1.0], [-11.0, 7.2, 0.85], [-6.2, 7.3, 0.9], [-15.0, 11.5, 0.95], [-10.7, 11.7, 1.0], [-6.3, 11.6, 0.85], [-8.4, 7.2, 0.7]];
-  TREES.forEach(([x, z, s], i) => put(F.makeTree(s, i + 1), x, z, 0, [s, s]));
-  const BENCHES = [[-12.8, 9.6], [-8.4, 9.9]];
-  for (const [x, z] of BENCHES) put(F.makeBench(2.2), x, z, 0, [2.2, 0.5]);
-  put(F.makePlant('snake', 1, 16), -5.5, 12.1, 0, [0.4, 0.4]);
-
-  // ---------------------------------------------------------------- south: Pantry & lounge
-  zone(-5, EX, SZ, Z1, '#fbecd6', '#f2cf98');
-  put(F.makeSlatScreen(7.2, 2.0), -0.4, SZ + 0.15);
-  put(F.makeKitchenette(4.2), -0.4, SZ + 0.3);
-  put(F.makeDispenser(), -3.0, SZ + 0.3);
-  put(F.makeFridge(), 2.25, SZ + 0.3);
-  block(-4.0, SZ + 0.05, 3.2, SZ + 0.25);
-  block(-2.5, SZ + 0.25, 1.7, SZ + 0.95);
-  block(-3.16, SZ + 0.25, -2.84, SZ + 0.6);
-  block(1.9, SZ + 0.25, 2.6, SZ + 0.98);
-  const TABLES = [[-2.6, 9.4], [1.0, 9.8]];
-  for (const [x, z] of TABLES) {
-    put(F.makeRoundTable(0.6, 4), x, z);
-    block(x - 0.62, z - 0.62, x + 0.62, z + 0.62);
-  }
-  put(F.makeHighTable(), -4.1, 11.5, 0, [0.84, 0.84]);
-  put(F.makeRug(3.4, 4.4, { base: '#d8d0c1', border: '#7b6a58', seed: 9 }), 5.7, 9.75, 0, null, 0.012);
-  put(F.makeSofa(), 5.7, 8.1, 0, [2.2, 0.92]);
-  put(F.makeSofa(), 5.7, 11.4, Math.PI, [2.2, 0.92]);
-  put(F.makeCoffeeTable(), 5.7, 9.75, 0, [1.05, 0.56]);
-  put(F.makeBeanbag(), 8.15, 9.8, 0, [0.9, 0.9]);
-  put(F.makeFloorLamp(), 3.95, 8.0, 0, [0.3, 0.3]);
-  put(F.makePlant('monstera', 1.05, 17), 8.35, 7.0, 0, [0.8, 0.8]);
-  put(F.makePlant('fiddle', 1.0, 18), -1.0, 12.0, 0, [0.5, 0.5]);
-  put(F.makePlant('snake', 1, 19), 3.4, 12.05, 0, [0.4, 0.4]);
-
-  // ---------------------------------------------------------------- south-east: Meja fleksibel (hot desks)
-  zone(EX, X1, SZ, Z1, '#e3ecf5', '#c3d8ec');
-  for (const [i, x] of [10.3, 12.5, 14.7].entries()) {
-    const d = F.makeDesk({ accent: '#8a94a6', deco: i + 5, live: false });
-    put(d.group, x, 8.3);
-    block(x - d.size[0] / 2, 8.3 - d.size[1] / 2, x + d.size[0] / 2, 8.3 + d.size[1] / 2);
-    block(x - 0.28, 8.3 + d.seat.z - 0.28, x + 0.28, 8.3 + d.seat.z + 0.28);
-    flexSeats.push([x, 8.3 + d.seat.z]);
-  }
-  put(F.makePlant('monstera', 1.0, 20), 15.35, 11.9, 0, [0.8, 0.8]);
-  put(F.makePlant('fiddle', 1.0, 21), 9.6, 12.0, 0, [0.5, 0.5]);
-  put(F.makePlant('snake', 1, 22), 15.5, 6.6, 0, [0.4, 0.4]);
-
-  const traffic = []; // cars driving on the road (animated in frame(), not merged)
-  const walkers = []; // people strolling in the garden / around the building (animated in frame())
-  function placeWalker(w) {
-    const sg = w.segs.find((q) => w.d >= q.at && w.d < q.at + q.l) || w.segs[0];
-    const k = (w.d - sg.at) / sg.l;
-    w.g.position.set(sg.a[0] + (sg.b[0] - sg.a[0]) * k, -0.03, sg.a[1] + (sg.b[1] - sg.a[1]) * k);
-    w.g.rotation.y = Math.atan2(sg.b[0] - sg.a[0], sg.b[1] - sg.a[1]);
-  }
-  // ---------------------------------------------------------------- outside: garden (taman) + parking lot (parkiran)
-  // Pure scenery around the building (merged with the room, no nav/obstacles: nobody walks outside).
-  {
-    const ext = new THREE.Group();
-    const m = (c, r = 0.9) => F.accentMat(c, r);
-    const flat = (w, d, mt, x, z, y = -0.03) => { const b = F.box(w, 0.02, d, mt, x, y, z, false); b.receiveShadow = true; ext.add(b); return b; };
-    const GZ = Z0 - 9; // garden path behind the building
-    const R = (() => { let t = 1234567; return () => ((t = (t * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff); })();
-    const GRASS = m('#9ccc65', 1), GRASS2 = m('#8bc34a', 1), PATH = m('#e7dfd0', 0.95), CURB = m('#c9c4ba', 0.9);
-    const ASPH = m('#4b5058', 0.95), LINE = m('#f5f5f0', 0.7), YEL = m('#f2c14e', 0.7);
-    // big lawn + sidewalk ring around the building
-    flat(150, 150, GRASS, 0, 0, -0.06);
-    flat(X1 - X0 + 5, Z1 - Z0 + 5, PATH, (X0 + X1) / 2, (Z0 + Z1) / 2, -0.045);
-    // ---- parking lot in front (south, +z) and the road along the east (+x)
-    const PZ0 = Z1 + 4.5, PZ1 = Z1 + 22, PX0 = X0 - 2, PX1 = X1 + 4;
-    flat(PX1 - PX0 + 0.6, PZ1 - PZ0 + 0.6, CURB, (PX0 + PX1) / 2, (PZ0 + PZ1) / 2, -0.04);
-    flat(PX1 - PX0, PZ1 - PZ0, ASPH, (PX0 + PX1) / 2, (PZ0 + PZ1) / 2, -0.035);
-    flat(5, 4.6, PATH, 0, Z1 + 2.3, -0.04); // walkway from the entrance to the lot
-    const RX = X1 + 9; // road
-    flat(8, 150, ASPH, RX, 0, -0.035);
-    for (let z = -70; z < 70; z += 5) flat(0.18, 2.4, LINE, RX, z, -0.024);
-    flat(PX1 - RX + 4, 6, ASPH, (PX1 + RX) / 2, (PZ0 + PZ1) / 2, -0.034); // driveway lot → road
-    flat(2.2, 150, PATH, RX - 5.2, 0, -0.04); // pavement beside the road
-    const CAR_COLS = ['#e53935', '#1e88e5', '#fafafa', '#212121', '#9e9e9e', '#fbc02d', '#43a047', '#5e35b1', '#ff7043', '#90a4ae'];
-    const glass = m('#1c2733', 0.15), tyre = m('#141414', 0.9), lamp = m('#fff3c4', 0.4), tail = m('#c62828', 0.5);
-    function car(x, z, ry, col, parent = ext) {
-      const g = new THREE.Group();
-      const body = m(col, 0.35);
-      g.add(F.rbox(1.8, 0.62, 4.2, 0.18, body, 0, 0.55, 0));
-      g.add(F.rbox(1.6, 0.55, 2.3, 0.2, body, 0, 1.08, -0.2));
-      g.add(F.box(1.62, 0.42, 2.0, glass, 0, 1.1, -0.2, false));
-      for (const [wx, wz] of [[-0.86, 1.3], [0.86, 1.3], [-0.86, -1.3], [0.86, -1.3]]) {
-        const w = F.cyl(0.36, 0.36, 0.26, tyre, wx, 0.36, wz, 14);
-        w.rotation.z = Math.PI / 2;
-        g.add(w);
-      }
-      g.add(F.box(1.5, 0.12, 0.04, lamp, 0, 0.66, 2.1, false));
-      g.add(F.box(1.5, 0.12, 0.04, tail, 0, 0.66, -2.1, false));
-      g.position.set(x, -0.03, z);
-      g.rotation.y = ry;
-      parent.add(g);
-      return g;
-    }
-    // moving traffic: two lanes, opposite directions, spaced out, different speeds
-    const lanes = [{ x: RX + 1.9, dir: 1 }, { x: RX - 1.9, dir: -1 }];
-    let n = 0;
-    for (const ln of lanes) {
-      for (let i = 0; i < 3; i++) {
-        const g = car(ln.x, -60 + i * 40 + R() * 12, ln.dir > 0 ? 0 : Math.PI, CAR_COLS[(n * 3 + 1) % CAR_COLS.length], scene);
-        g.traverse((o) => { if (o.isMesh) o.castShadow = false; });
-        traffic.push({ g, dir: ln.dir, speed: 7 + R() * 5 });
-        n++;
-      }
-    }
-    // ---- pedestrians: light, human-proportioned figures that walk closed routes (legs/arms swing)
-    const SKINS = ['#f1c9a5', '#e0ac85', '#c68863', '#a0694a', '#7b4b32'];
-    const TOPS = ['#e53935', '#1e88e5', '#43a047', '#fdd835', '#8e24aa', '#fb8c00', '#ffffff', '#263238', '#00897b', '#f06292'];
-    const BOTTOMS = ['#263238', '#37474f', '#5d4037', '#1a237e', '#795548', '#9e9e9e'];
-    const HAIRS = ['#1b1b1b', '#3e2723', '#5d4037', '#8d6e63', '#212121'];
-    const limb = (w, h, d, mt) => { const g = new THREE.Group(); const b = F.box(w, h, d, mt, 0, -h / 2, 0); b.castShadow = false; g.add(b); return g; };
-    function person(seed) {
-      const g = new THREE.Group();
-      const skin = m(SKINS[seed % SKINS.length], 0.8), top = m(TOPS[(seed * 3) % TOPS.length], 0.85);
-      const bottom = m(BOTTOMS[(seed * 5) % BOTTOMS.length], 0.9), hair = m(HAIRS[(seed * 7) % HAIRS.length], 0.9), shoe = m('#222', 0.8);
-      const hijab = seed % 4 === 1;
-      const legL = limb(0.15, 0.82, 0.17, bottom), legR = limb(0.15, 0.82, 0.17, bottom);
-      legL.position.set(-0.1, 0.86, 0); legR.position.set(0.1, 0.86, 0);
-      for (const l of [legL, legR]) { const sh = F.box(0.16, 0.08, 0.26, shoe, 0, -0.84, 0.04); sh.castShadow = false; l.add(sh); }
-      const torso = F.rbox(0.44, 0.62, 0.26, 0.08, top, 0, 1.17, 0); torso.castShadow = false;
-      const armL = limb(0.11, 0.62, 0.12, top), armR = limb(0.11, 0.62, 0.12, top);
-      armL.position.set(-0.28, 1.45, 0); armR.position.set(0.28, 1.45, 0);
-      for (const a of [armL, armR]) { const hnd = F.box(0.1, 0.1, 0.1, skin, 0, -0.66, 0); hnd.castShadow = false; a.add(hnd); }
-      const head = new THREE.Mesh(new THREE.SphereGeometry(0.13, 14, 10), hijab ? m(TOPS[(seed + 4) % TOPS.length], 0.9) : skin);
-      head.position.y = 1.64;
-      g.add(legL, legR, torso, armL, armR, head);
-      if (hijab) { const veil = F.rbox(0.34, 0.24, 0.3, 0.1, head.material, 0, 1.5, -0.01); veil.castShadow = false; g.add(veil); const face = F.box(0.16, 0.14, 0.02, skin, 0, 1.63, 0.12, false); g.add(face); }
-      else { const cap = new THREE.Mesh(new THREE.SphereGeometry(0.135, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), hair); cap.position.y = 1.65; g.add(cap); }
-      scene.add(g);
-      return { g, legL, legR, armL, armR };
-    }
-    // routes: closed polylines on paths (world x,z)
-    const ring = (cx, cz, r, n = 24) => Array.from({ length: n }, (_, i) => [cx + Math.cos((i / n) * Math.PI * 2) * r, cz + Math.sin((i / n) * Math.PI * 2) * r]);
-    const SW = 1.25; // sidewalk ring around the building
-    const routes = [
-      [[-22, GZ], [18, GZ]], // along the garden path (there and back)
-      [[18, GZ + 0.5], [-22, GZ + 0.5]],
-      ring(-12, GZ - 6, 5.6), // around the pond
-      [[X0 - SW, Z0 - SW], [X1 + SW, Z0 - SW], [X1 + SW, Z1 + SW], [X0 - SW, Z1 + SW]], // around the building
-      [[-2, GZ], [-2, Z0 - SW], [X1 + SW, Z0 - SW], [X1 + SW, GZ + 3], [-2, GZ + 0.6]],
-      ring(-12, GZ - 6, 6.2).reverse(),
-    ];
-    routes.forEach((pts, i) => {
-      const segs = [];
-      let len = 0;
-      for (let j = 0; j < pts.length; j++) {
-        const a = pts[j], b = pts[(j + 1) % pts.length];
-        const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
-        segs.push({ a, b, l, at: len });
-        len += l;
-      }
-      const jog = i === 3;
-      walkers.push({ ...person(i * 2 + 3), segs, len, d: R() * len, speed: jog ? 2.6 : 1.0 + R() * 0.35, jog, phase: R() * 6 });
-      if (i < 3) walkers.push({ ...person(i * 2 + 4), segs, len, d: R() * len, speed: 1.05 + R() * 0.3, jog: false, phase: R() * 6 });
-    });
-    for (const w of walkers) placeWalker(w);
-    // two rows of stalls facing a central aisle, white lines, some parked cars
-    const STALL = 2.7;
-    const rows = [{ z0: PZ0 + 0.4, face: 0 }, { z0: PZ1 - 5.6, face: Math.PI }];
-    let k = 0;
-    for (const row of rows) {
-      for (let x = PX0 + 1.2; x + STALL <= PX1 - 0.4; x += STALL) {
-        flat(0.12, 5.2, LINE, x, row.z0 + 2.6, -0.024);
-        const cx = x + STALL / 2;
-        if (R() < 0.68) car(cx + (R() - 0.5) * 0.2, row.z0 + 2.6, row.face + (R() - 0.5) * 0.06, CAR_COLS[k++ % CAR_COLS.length]);
-      }
-    }
-    for (let x = PX0 + 1; x < PX1 - 1; x += 3) flat(1.2, 0.16, YEL, x, (PZ0 + PZ1) / 2, -0.024); // aisle arrows/markings
-    // hedges + lamp posts around the lot
-    const hedge = m('#558b2f', 1);
-    for (let x = PX0; x <= PX1; x += 2.4) { const h = F.rbox(2.2, 0.7, 0.8, 0.3, hedge, x, 0.32, PZ1 + 0.9); ext.add(h); }
-    const post = m('#3a3d42', 0.5), bulb = m('#fff7d6', 0.3);
-    function lampPost(x, z) { ext.add(F.cyl(0.07, 0.09, 3.6, post, x, 1.8, z, 8)); ext.add(F.box(0.9, 0.08, 0.22, post, x + 0.35, 3.6, z)); ext.add(F.box(0.5, 0.05, 0.16, bulb, x + 0.55, 3.55, z, false)); }
-    for (let x = PX0 + 2; x < PX1; x += 9) lampPost(x, (PZ0 + PZ1) / 2);
-    // ---- garden (taman): behind (north) and beside (west) the building
-    const trunk = m('#6d4c41', 0.9), leafA = m('#4caf50', 1), leafB = m('#66bb6a', 1), leafC = m('#2e7d32', 1);
-    const blob = new THREE.IcosahedronGeometry(1, 1);
-    function tree(x, z, s = 1) {
-      const g = new THREE.Group();
-      g.add(F.cyl(0.14 * s, 0.2 * s, 1.6 * s, trunk, 0, 0.8 * s, 0, 8));
-      const n = 3 + Math.floor(R() * 2);
-      for (let i = 0; i < n; i++) {
-        const mm = new THREE.Mesh(blob, [leafA, leafB, leafC][i % 3]);
-        mm.position.set((R() - 0.5) * 0.9 * s, (1.9 + R() * 0.8) * s, (R() - 0.5) * 0.9 * s);
-        mm.scale.setScalar((0.7 + R() * 0.45) * s);
-        mm.castShadow = true;
-        g.add(mm);
-      }
-      g.position.set(x, -0.03, z);
-      ext.add(g);
-    }
-    const inFree = (x, z) => !(x > X0 - 3.5 && x < X1 + 3.5 && z > Z0 - 3.5 && z < Z1 + 3.5) && !(x > PX0 - 2 && x < PX1 + 2 && z > PZ0 - 2 && z < PZ1 + 2.5) && Math.abs(x - RX) > 6.5;
-    // lush garden north + west, scattered trees elsewhere
-    for (let i = 0; i < 240; i++) {
-      const x = -60 + R() * 120, z = -60 + R() * 120;
-      if (!inFree(x, z)) continue;
-      const garden = z < Z0 || x < X0;
-      if (!garden && R() < 0.6) continue;
-      tree(x, z, 0.8 + R() * 0.7);
-    }
-    // winding garden path with a pond, benches and flower beds behind the building
-    flat(40, 2.2, PATH, -2, GZ, -0.04);
-    flat(2.2, 9, PATH, -2, Z0 - 4.5, -0.04);
-    const pond = new THREE.Mesh(new THREE.CircleGeometry(4.2, 40), m('#4fc3f7', 0.1));
-    pond.rotation.x = -Math.PI / 2; pond.position.set(-12, -0.02, GZ - 6); ext.add(pond);
-    const rim = new THREE.Mesh(new THREE.RingGeometry(4.2, 4.8, 40), CURB);
-    rim.rotation.x = -Math.PI / 2; rim.position.set(-12, -0.025, GZ - 6); ext.add(rim);
-    for (const bx of [-16, 6, 12]) { const b = F.makeBench(2.2); b.position.set(bx, -0.03, GZ - 1.6); ext.add(b); }
-    const flowers = ['#e91e63', '#ffca28', '#ab47bc', '#ff7043', '#ffffff'];
-    for (let f = 0; f < 6; f++) {
-      const fx = -18 + f * 7, fz = GZ + 2.6;
-      flat(4.4, 1.6, m('#795548', 1), fx, fz, -0.035);
-      for (let j = 0; j < 14; j++) {
-        const fl = F.box(0.22, 0.22, 0.22, m(flowers[(f + j) % flowers.length], 0.8), fx - 2 + R() * 4, 0.12, fz - 0.6 + R() * 1.2, false);
-        ext.add(fl);
-      }
-    }
-    for (let x = -18; x <= 14; x += 8) lampPost(x, GZ + 1.6);
-    flat(18, 14, GRASS2, -40, 0, -0.05); // a lighter lawn patch west
-    room.add(ext);
-  }
+  // ---------------------------------------------------------------- 12 Ruang Tamu: L-sofa, coffee table, armchair
+  put(F.makeSofa(3.6), 8.0, -12.25, Math.PI / 2, [3.6, 0.92]);
+  put(F.makeSofa(2.2), 10.4, -10.7, Math.PI, [2.2, 0.92]);
+  put(F.makeCoffeeTable(), 11.1, -12.9, 0, [1.05, 0.56]);
+  put(F.makeSofa(1.0), 13.4, -13.3, -Math.PI / 2, [1.0, 0.92]);
+  put(F.makePlant('monstera', 0.95, 22), 13.9, -9.9, 0, [0.7, 0.7]);
+  put(F.makePlant('snake', 1, 23), 7.0, -14.3, 0, [0.4, 0.4]);
 
   const baked = F.mergeStatic(room);
   scene.add(baked);
 
   // invisible pick boxes so a tap on a desk opens its agent
   const pickMat = new THREE.MeshBasicMaterial({ visible: false });
-  for (const [id, [x, z]] of Object.entries(DESKS)) {
-    const pick = new THREE.Mesh(new THREE.BoxGeometry(desks[id].w, 1.4, desks[id].d + 0.9), pickMat);
-    pick.position.set(x, 0.7, z + 0.35);
+  for (const id of Object.keys(DESKS)) {
+    const k = desks[id];
+    const pick = new THREE.Mesh(new THREE.BoxGeometry(k.w, 1.4, k.d + 0.9), pickMat);
+    pick.position.set(k.x + k.fx * 0.35, 0.7, k.z + k.fz * 0.35);
+    pick.rotation.y = k.ry;
     pick.userData.agentId = id;
     scene.add(pick);
   }
@@ -752,58 +569,53 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     SEATS.push({ x, z, h, label, poses });
   }
   for (const id of Object.keys(desks)) {
-    const p = desks[id].seatWorld;
-    nav.addSeat(p.x, p.z, p.x, p.z + 0.7);
+    const k = desks[id];
+    const p = k.seatWorld;
+    nav.addSeat(p.x, p.z, p.x + k.fx * 0.7, p.z + k.fz * 0.7);
   }
-  for (const dx of [-0.63, 0, 0.63]) {
-    seat(5.7 + dx, 8.22, 0, 'Santai di lounge', ['idleSeat', 'phone', 'drink', 'talk']);
-    seat(5.7 + dx, 11.28, Math.PI, 'Santai di lounge', ['idleSeat', 'phone', 'drink', 'talk']);
-  }
-  for (const [tx, tz] of TABLES) {
-    for (let i = 0; i < 4; i++) {
-      const a = (i / 4) * Math.PI * 2 + Math.PI / 4;
-      const x = tx + Math.cos(a) * 1.02;
-      const z = tz + Math.sin(a) * 1.02;
-      seat(x, z, faceTo(x, z, tx, tz), 'Ngopi di pantry', ['drink', 'talk', 'listen', 'phone'], false, 0.6);
+  /** seats along a sofa at (x, z) turned by ry (front = (sin ry, cos ry)), `n` places over `span` metres */
+  function sofaSeats(x, z, ry, n, span, label, poses) {
+    const fx = Math.sin(ry);
+    const fz = Math.cos(ry);
+    for (let i = 0; i < n; i++) {
+      const o = n === 1 ? 0 : -span / 2 + (span * i) / (n - 1);
+      seat(x + fx * 0.12 + fz * o, z + fz * 0.12 - fx * o, ry, label, poses);
     }
   }
-  for (let i = 0; i < 4; i++) {
-    const a = (i / 4) * Math.PI * 2 + Math.PI / 4;
-    const x = 10.8 + Math.cos(a) * 1.02;
-    const z = 3.3 + Math.sin(a) * 1.02;
-    seat(x, z, faceTo(x, z, 10.8, 3.3), 'Rapat 4 orang', ['talk', 'listen'], false, 0.6);
+  const SOFA_POSES = ['idleSeat', 'phone', 'drink', 'talk'];
+  sofaSeats(14.0, -3.4, -Math.PI / 2, 3, 1.26, 'Duduk di lobby', ['phone', 'idleSeat', 'drink']);
+  sofaSeats(14.0, -7.5, -Math.PI / 2, 1, 0, 'Duduk di lobby', ['phone', 'idleSeat']);
+  sofaSeats(8.0, -12.25, Math.PI / 2, 5, 2.64, 'Santai di ruang tamu', SOFA_POSES);
+  sofaSeats(10.4, -10.7, Math.PI, 3, 1.26, 'Santai di ruang tamu', SOFA_POSES);
+  sofaSeats(13.4, -13.3, -Math.PI / 2, 1, 0, 'Santai di ruang tamu', SOFA_POSES);
+  for (const [tx, tz] of CAFE) {
+    for (const sx of [-1, 1]) {
+      const x = tx + sx * 0.78;
+      seat(x, tz, faceTo(x, tz, tx, tz), 'Makan di kantin', ['drink', 'talk', 'listen', 'phone'], false, 0.6);
+    }
   }
-  for (const [x, z] of BENCHES) for (const dx of [-0.5, 0.5]) seat(x + dx, z + 0.05, 0, 'Santai di teras hijau', ['idleSeat', 'phone', 'drink']);
-  for (const dz of [-0.1, 1.1]) {
-    seat(CORE.x0 - 0.85, 0.5 + dz - 0.5, -Math.PI / 2, 'Duduk di lobi', ['phone', 'idleSeat']);
-    seat(CORE.x1 + 0.85, 0.5 + dz - 0.5, Math.PI / 2, 'Duduk di lobi', ['phone', 'idleSeat']);
-  }
-  for (const x of BOOTH_X) seat(x, BOOTH_Z - 0.05, Math.PI, 'Telepon di phone booth', ['phone'], false, 0.85);
-  for (const [x, z] of flexSeats) seat(x, z, Math.PI, 'Di meja fleksibel', ['idleSeat', 'phone', 'drink'], false, 0.7);
 
   // places to stand while idle; heading = direction the person faces
   const SPOTS = [
-    { x: 0.85, z: 7.55, face: Math.PI, poses: ['drink'], label: 'Ngopi di pantry' },
-    { x: -1.6, z: 7.55, face: Math.PI, poses: ['drink', 'talk'], label: 'Ngopi di pantry' },
-    { x: -3.0, z: 7.3, face: Math.PI, poses: ['drink'], label: 'Ambil minum' },
-    { x: 2.25, z: 7.65, face: Math.PI, poses: ['drink', 'phone'], label: 'Ambil camilan' },
-    { x: -4.85, z: 11.5, to: [-4.1, 11.5], poses: ['talk', 'listen', 'drink'], label: 'Ngobrol di pantry' },
-    { x: -3.35, z: 11.5, to: [-4.1, 11.5], poses: ['talk', 'listen', 'drink'], label: 'Ngobrol di pantry' },
-    { x: -4.1, z: 10.75, to: [-4.1, 11.5], poses: ['talk', 'listen'], label: 'Ngobrol di pantry' },
-    { x: 0.85, z: -6.1, to: [1.6, -6.1], poses: ['talk', 'listen', 'drink'], label: 'Diskusi santai' },
-    { x: 2.35, z: -6.1, to: [1.6, -6.1], poses: ['talk', 'listen'], label: 'Diskusi santai' },
-    { x: -2.4, z: -5.85, face: Math.PI, poses: ['talk', 'listen'], label: 'Corat-coret ide' },
-    { x: -6.2, z: -12.6, face: Math.PI, poses: ['stretch', 'phone'], label: 'Lihat pemandangan' },
-    { x: 6.2, z: -12.5, face: Math.PI, poses: ['stretch', 'phone'], label: 'Lihat pemandangan' },
-    { x: 1.4, z: -12.75, face: Math.PI, poses: ['drink'], label: 'Ambil minum' },
-    { x: -0.55, z: -1.2, face: -Math.PI / 2, poses: ['phone', 'stand'], label: 'Nunggu lift' },
-    { x: 0.55, z: -0.4, face: Math.PI / 2, poses: ['phone', 'stand'], label: 'Nunggu lift' },
-    { x: 14.2, z: 2.4, face: Math.PI, poses: ['phone', 'stand'], label: 'Cek ruang server' },
-    { x: -10.3, z: 8.8, to: [-9.5, 8.8], poses: ['talk', 'listen', 'drink'], label: 'Ngobrol di teras' },
-    { x: -9.5, z: 8.8, to: [-10.3, 8.8], poses: ['talk', 'listen', 'drink'], label: 'Ngobrol di teras' },
-    { x: -14.6, z: 9.6, face: -Math.PI / 2, poses: ['stretch', 'phone'], label: 'Peregangan di teras' },
-    { x: -13.2, z: 11.9, face: 0, poses: ['stretch', 'phone', 'drink'], label: 'Santai di teras hijau' },
-    { x: 8.0, z: 11.9, face: 0, poses: ['phone', 'stretch'], label: 'Santai di lounge' },
+    { x: 8.2, z: 7.25, face: 0, poses: ['drink'], label: 'Ngopi di kantin' },
+    { x: 10.3, z: 7.25, face: 0, poses: ['drink', 'talk'], label: 'Ambil camilan' },
+    { x: 12.6, z: 7.25, face: 0, poses: ['drink', 'phone'], label: 'Ambil minum' },
+    { x: 7.35, z: 2.85, face: -Math.PI / 2, poses: ['stand'], label: 'Cuci tangan' },
+    { x: 7.35, z: 2.2, face: -Math.PI / 2, poses: ['stand', 'phone'], label: 'Cuci tangan' },
+    { x: 7.4, z: -6.9, face: -Math.PI / 2, poses: ['phone', 'stand'], label: 'Nunggu lift' },
+    { x: 7.5, z: -8.1, face: -Math.PI / 2, poses: ['phone', 'stand'], label: 'Nunggu lift' },
+    { x: 10.2, z: -3.3, face: -Math.PI / 2, poses: ['talk', 'listen'], label: 'Ngobrol di resepsionis' },
+    { x: 7.6, z: -3.4, face: Math.PI / 2, poses: ['stand', 'phone'], label: 'Jaga resepsionis' },
+    { x: 11.3, z: -4.5, to: [11.3, -5.7], poses: ['talk', 'listen', 'drink'], label: 'Ngobrol di lobby' },
+    { x: 12.4, z: -6.3, to: [11.3, -5.7], poses: ['talk', 'listen'], label: 'Ngobrol di lobby' },
+    { x: 7.9, z: 12.0, face: -Math.PI / 2, poses: ['stand', 'phone'], label: 'Pantau layar komando' },
+    { x: -4.9, z: 9.6, to: [-4.9, 8.6], poses: ['talk', 'listen', 'drink'], label: 'Diskusi santai' },
+    { x: -4.9, z: 8.6, to: [-4.9, 9.6], poses: ['talk', 'listen'], label: 'Diskusi santai' },
+    { x: 5.4, z: -9.0, to: [5.4, -10.0], poses: ['talk', 'listen', 'drink'], label: 'Diskusi santai' },
+    { x: 5.4, z: -10.0, to: [5.4, -9.0], poses: ['talk', 'listen'], label: 'Diskusi santai' },
+    { x: -10.4, z: -12.4, face: Math.PI, poses: ['phone', 'stand'], label: 'Cek ruang server' },
+    { x: -14.1, z: 13.2, face: -Math.PI / 2, poses: ['stretch', 'phone'], label: 'Peregangan' },
+    { x: 10.8, z: -14.0, face: 0, poses: ['phone', 'stretch'], label: 'Santai di ruang tamu' },
   ].filter((s) => nav.isFree(s.x, s.z));
 
   // ---------------------------------------------------------------- characters, labels, bubbles
@@ -840,16 +652,24 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   // zone labels (grey dot + name, live head-count pill); a tap zooms to the zone
   // team signs above each desk cluster
   const teamSigns = CLUSTERS.map((c) => {
-    const w = (c.dx || DESK_DX).length * 1.6;
-    return { id: `team_${c.x}_${c.z}`, name: c.team, team: true, rect: [c.x - w / 2, c.x + w / 2, c.z - 1.2, c.z + 1.6], anchor: [c.x, 2.15, c.z - 0.75] };
+    const xs = c.at.map((p) => p[0]);
+    const zs = c.at.map((p) => p[1]);
+    const mx = xs.reduce((a, b) => a + b, 0) / xs.length;
+    const mz = zs.reduce((a, b) => a + b, 0) / zs.length;
+    const ry = c.ry ?? DESK_RY; // the sign floats over the monitors (the back of the desks)
+    return { id: `team_${mx}_${mz}`, name: c.team, team: true, rect: [Math.min(...xs) - 1.2, Math.max(...xs) + 1.6, Math.min(...zs) - 1, Math.max(...zs) + 1],
+             anchor: [mx - Math.sin(ry) * 0.55, 2.05, mz - Math.cos(ry) * 0.55] };
   });
   const zoneLabels = [...ZONES, ...teamSigns].map((z) => {
     const el = document.createElement('button');
     el.type = 'button';
     el.className = z.team ? 'hq-zone hq-desk-sign' : 'hq-zone';
-    if (z.hide) el.hidden = true;
-    el.innerHTML = '<b></b><span hidden></span>';
+    el.innerHTML = z.team ? '<b></b><span hidden></span>' : '<i></i><b></b><span hidden></span>';
     el.querySelector('b').textContent = z.name;
+    if (!z.team) { // numbered room label: coloured number disc like the design
+      el.querySelector('i').textContent = z.n;
+      el.style.setProperty('--acc', z.c);
+    }
     const [x0, x1, z0, z1] = z.rect;
     el.onclick = (e) => { e.stopPropagation(); focusOn(new THREE.Vector3((x0 + x1) / 2, 0.5, (z0 + z1) / 2), 2.6); };
     labels.appendChild(el);
@@ -966,10 +786,73 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     // idle: re-claim the seat / spot they were using, hold the pose a little longer, then wander as usual
     for (const s of [...SEATS, ...SPOTS]) if (!s.by && Math.hypot(s.x - s0.x, s.z - s0.z) < 0.45) { s.by = id; break; }
     ch.onPlanDone = (c) => { if ((want[id]?.status || 'idle') === 'idle') wander(c); };
+    // whoever was walking keeps walking right away; the others hold their pose only briefly and at different
+    // moments (user, 9 Des 2026: everyone froze for 4–10 s on opening the app, then all moved at once)
+    if (!s0.pose || s0.pose === 'walk') {
+      ch.setProp(s0.prop);
+      wander(ch);
+      return true;
+    }
     ch.setPlan('wander', [
       { type: 'do', fn: (c) => c.setProp(s0.prop) },
-      { type: 'pose', name: s0.pose && s0.pose !== 'walk' ? s0.pose : (s0.sit > 0.5 ? 'idleSeat' : 'stand'), dur: 4 + Math.random() * 6 },
+      { type: 'pose', name: s0.pose, dur: 0.3 + Math.random() * 2.2 },
     ], s0.label || (s0.sit > 0.5 ? 'Santai di lounge' : 'Santai'));
+    return true;
+  }
+
+  /** first apply without a saved snapshot (first visit, or away > 30 min): drop everyone straight into the middle of
+   *  their own activity across the floor instead of a crowd in the lobby that all starts walking at once
+   *  (user, 9 Des 2026: "kek ada aktivitas sendiri2, biar kek real") */
+  const fresh = new Set(Object.keys(chars).filter((id) => !snap?.[id]));
+  function scatter(id, key, st, w) {
+    if (!fresh.delete(id)) return false;
+    const ch = chars[id];
+    if (key !== 'wander') { // already at the desk, mid-task
+      ch.group.position.copy(ch.desk.seatWorld);
+      ch.heading = ch.desk.heading ?? Math.PI;
+      ch.group.rotation.y = ch.heading;
+      ch.sit = 1;
+      ch.onPlanDone = null;
+      ch.setPlan(key, [{ type: 'pose', name: st === 'kerja' ? 'type' : st === 'error' ? 'frustrated' : 'idleSeat' }], w.aktivitas || '');
+      return true;
+    }
+    ch.onPlanDone = (c) => { if ((want[id]?.status || 'idle') === 'idle') wander(c); };
+    const r = Math.random();
+    const freeSeats = SEATS.filter((q) => !q.by);
+    const freeSpots = SPOTS.filter((q) => !q.by);
+    if (r < 0.25 || (!freeSeats.length && !freeSpots.length)) { // somewhere along the way, already walking
+      const q = rand(SPOTS);
+      ch.group.position.copy(nav.snap(q.x + (Math.random() - 0.5) * 1.6, q.z + (Math.random() - 0.5) * 1.6));
+      wander(ch);
+      return true;
+    }
+    const hold = 1 + Math.random() * 9; // each one is at a different point of what they are doing
+    if (r < 0.65 && freeSeats.length) {
+      const q = rand(freeSeats);
+      q.by = id;
+      const pose = rand(q.poses);
+      ch.group.position.set(q.x, 0, q.z);
+      ch.heading = q.h;
+      ch.group.rotation.y = q.h;
+      ch.sit = 1;
+      ch.setPlan('wander', [
+        { type: 'do', fn: (c) => c.setProp(propFor(pose)) },
+        { type: 'pose', name: pose === 'drink' ? 'idleSeat' : pose, dur: hold },
+      ], q.label);
+      return true;
+    }
+    const q = rand(freeSpots.length ? freeSpots : SPOTS);
+    q.by = id;
+    const to = nav.snap(q.x + (Math.random() - 0.5) * 0.2, q.z + (Math.random() - 0.5) * 0.2);
+    const face = q.to ? Math.atan2(q.to[0] - to.x, q.to[1] - to.z) : q.face ?? Math.random() * Math.PI * 2;
+    const pose = rand(q.poses);
+    ch.group.position.copy(to);
+    ch.heading = face;
+    ch.group.rotation.y = face;
+    ch.setPlan('wander', [
+      { type: 'do', fn: (c) => c.setProp(propFor(pose)) },
+      { type: 'pose', name: pose, dur: hold, face },
+    ], q.label);
     return true;
   }
 
@@ -982,6 +865,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     const key = st === 'kerja' || st === 'error' ? 'desk' : st === 'selesai' ? 'desk-done' : 'wander';
     if (ch.planKey === key && ch.plan) return;
     if (resume(id)) return;
+    if (scatter(id, key, st, w)) return;
     if (key === 'wander') {
       ch.onPlanDone = (c) => { if ((want[id]?.status || 'idle') === 'idle') wander(c); };
       wander(ch);
@@ -993,27 +877,28 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     }
   }
 
-  // ---------------------------------------------------------------- rapat pagi (morning meeting in the Rapat besar room)
-  // Everyone walks into the big meeting room and sits: 21 chairs around the long table (Bos at the head by the TV).
+  // ---------------------------------------------------------------- rapat pagi (morning meeting in 02 Ruang Rapat)
+  // Everyone walks into the meeting room and sits: 25 chairs around the long table (Bos at the head, screen-left end).
   // Then each speaker of the minutes talks in turn (speech bubble + talking pose), and afterwards
   // everybody goes back to what data/status.json says they are doing.
-  const MEET = { x: -12.45, z: -2.3, len: 5.4, depth: 1.05, perSide: 12 };
+  // the table runs along z (MEET is set up with the room): head chair at the +z end, 12 chairs on each long side
   const MEET_SEATS = [];
   {
-    const zc = MEET.depth / 2 + 0.36;
-    MEET_SEATS.push({ x: MEET.x - MEET.len / 2 - 0.4, z: MEET.z, ax: MEET.x - MEET.len / 2 - 0.4, az: MEET.z - 0.75 }); // head (TV end)
+    const xc = MEET.depth / 2 + 0.36;
+    const step = MEET.len / MEET.perSide;
+    const zh = MEET.z + MEET.len / 2 + 0.4;
+    MEET_SEATS.push({ x: MEET.x, z: zh, ax: MEET.x, az: zh + 0.7 }); // head
     for (let i = 0; i < MEET.perSide; i++) {
-      const x = MEET.x - MEET.len / 2 + (MEET.len / MEET.perSide) * (i + 0.5);
-      MEET_SEATS.push({ x, z: MEET.z - zc, ax: x, az: MEET.z - zc - 0.35 });
-      MEET_SEATS.push({ x, z: MEET.z + zc, ax: x, az: MEET.z + zc + 0.35 });
+      const z = MEET.z + MEET.len / 2 - step * (i + 0.5);
+      MEET_SEATS.push({ x: MEET.x - xc, z, ax: MEET.x - xc - 0.35, az: z });
+      MEET_SEATS.push({ x: MEET.x + xc, z, ax: MEET.x + xc + 0.35, az: z });
     }
-    for (const m of MEET_SEATS) { // ends face along the table, sides across it
-      m.h = faceTo(m.x, m.z, Math.abs(m.z - MEET.z) < 0.01 ? MEET.x : m.x, MEET.z);
+    for (const m of MEET_SEATS) { // the head faces along the table, the sides across it
+      m.h = Math.abs(m.x - MEET.x) < 0.01 ? faceTo(m.x, m.z, MEET.x, MEET.z) : faceTo(m.x, m.z, MEET.x, m.z);
       nav.addSeat(m.x, m.z, m.ax, m.az);
     }
   }
-  const MEET_STAND = [];
-  for (const z of [-3.3, -1.5]) MEET_STAND.push([-9.3, z]); // overflow only (more agents than the 19 chairs)
+  const MEET_STAND = [[XA - 0.9, 13.4], [XA - 0.9, 12.4]]; // overflow only (more agents than the 25 chairs)
   const MEET_ORDER = ['bos', 'editor', 'yt_editor', 'tt_kurator', 'strategist', 'yt_riset', 'tt_editor', 'qc', 'yt_qc', 'studio',
     'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy', 'analis', 'an_strategi', 'gk_editor', 'gk_penulis', 'gk_bahasa', 'gk_animator'];
   const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator', div_an: 'analis', div_gk: 'gk_editor' };
@@ -1043,7 +928,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
           { type: 'pose', name: 'listen', dur: 999, face }], 'Rapat pagi');
       }
     });
-    focusOn(new THREE.Vector3(MEET.x, 0.5, MEET.z), 2.4);
+    focusOn(new THREE.Vector3(MEET.x, 0.5, MEET.z), 2.0);
     // the minutes start once everyone has sat down (or after 40 s of animation); timing runs on animation time, so a
     // hidden/minimised app pauses the meeting instead of letting the talk run ahead of the walk-in
     let t = 1.2;
@@ -1115,7 +1000,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     const p = new THREE.Vector3();
     for (const x of [X0 - 0.3, X1 + 0.15]) {
       for (const z of [Z0 - 0.3, Z1 + 0.15]) {
-        for (const y of [-0.36, x < X1 || z < Z1 ? H + 0.1 : 0.2]) {
+        for (const y of [-0.5, x < X1 || z < Z1 ? H + 0.1 : 0.2]) {
           p.set(x, y, z).applyMatrix4(camera.matrixWorldInverse);
           fit.minX = Math.min(fit.minX, p.x);
           fit.maxX = Math.max(fit.maxX, p.x);
@@ -1302,23 +1187,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     last = now;
     const t = now / 1000;
     meetingTick(dt);
-    if (!REDUCED_MOTION.matches) {
-      F.SWAY_U.value = t;
-      for (const w of walkers) { // people stroll their routes; legs and arms swing with the step
-        w.d = (w.d + w.speed * dt) % w.len;
-        placeWalker(w);
-        const sw = Math.sin(t * (w.jog ? 9 : 6) + w.phase) * (w.jog ? 0.7 : 0.45);
-        w.legL.rotation.x = sw; w.legR.rotation.x = -sw;
-        w.armL.rotation.x = -sw * 0.8; w.armR.rotation.x = sw * 0.8;
-        w.g.position.y = -0.03 + Math.abs(Math.cos(t * (w.jog ? 9 : 6) + w.phase)) * (w.jog ? 0.06 : 0.025);
-      }
-      for (const c of traffic) { // cars loop along the road
-        let z = c.g.position.z + c.dir * c.speed * dt;
-        if (z > 75) z -= 150;
-        if (z < -75) z += 150;
-        c.g.position.z = z;
-      }
-    }
+    if (!REDUCED_MOTION.matches) F.SWAY_U.value = t;
     if (anim) {
       const k0 = Math.min(1, (now - anim.t0) / anim.dur);
       const k = k0 < 0.5 ? 4 * k0 ** 3 : 1 - (-2 * k0 + 2) ** 3 / 2;
