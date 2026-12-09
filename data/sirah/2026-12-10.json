@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "episode": 14,
+      "musim": 2,
+      "judul_episode": "Catatan amal: diterima dengan tangan kanan atau kiri",
+      "judul": "Akhirat Eps 14: Catatan amal: diterima dengan tangan kanan atau kiri",
+      "hook": {
+        "judul": "Kitabnya Diberikan di Tangan Kanan atau Kiri?",
+        "tiga_detik": "Ada yang berseru gembira, bacalah kitabku ini!",
+        "layar": "TANGAN KANAN ATAU TANGAN KIRI?",
+        "visual": "A vast plain crowded with silhouettes under a red sun"
+      },
+      "judul_alternatif": [
+        "Catatan Amal: Dua Keadaan di Hari Perhitungan",
+        "Ambillah, Bacalah Kitabku! QS. Al-Haqqah 19-26",
+        "Tangan Kanan atau Tangan Kiri? Ini Kata Al-Qur'an",
+        "Saat Catatan Amal Dibagikan, Apa yang Terjadi?"
+      ],
+      "hook_alternatif": [
+        "Satu menerima dengan gembira, satu lagi berharap tak menerimanya.",
+        "Di hari itu, catatan amal dibagikan kepada setiap manusia.",
+        "Ambillah, bacalah kitabku ini!",
+        "Dua orang, dua keadaan yang sangat berbeda."
+      ],
+      "hook_layar": "TANGAN KANAN ATAU TANGAN KIRI?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: seruan gembira",
+          "visual": "Adegan pembuka",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KANAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 13 dan pengantar QS. Al-Haqqah",
+          "visual": "Kitab, kalimat sambung",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "KIRI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Orang yang menerima kitab di tangan kanan",
+          "visual": "Adegan inti",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KITABKU"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Orang yang menerima kitab di tangan kiri",
+          "visual": "Adegan lanjutan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DIRIDAI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 15",
+          "visual": "Renungan, hikmah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "BERSIAP"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KANAN",
+        "KIRI",
+        "KITABKU",
+        "DIRIDAI",
+        "BERSIAP"
+      ],
+      "alasan_menarik": "Menghadirkan dua keadaan yang kontras langsung dari ayat Al-Qur'an, dengan nada harap dan takut yang seimbang.",
+      "catatan_verifikasi": "Dalil: QS. Al-Haqqah: 19-21 dan 25-26 (terjemah Kemenag; teks akan diambil otomatis dari database). Dicocokkan di Bimas Islam Kemenag dan Quranweb. Ayat 22-24 dan 27-37 tidak dikutip. Naskah tidak memerinci amal apa yang membuat seseorang menerima di kanan atau kiri. Kalimat 'keyakinan itu membuatnya bersiap' adalah refleksi penulis, bukan terjemah ayat. Amalan kecil adalah saran penulis.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Satu kebiasaan baik apa yang ingin kamu mulai hari ini untuk catatan amalmu?",
+      "durasi_detik": 91,
+      "naskah_vo": [
+        "Ada yang berseru gembira, bacalah kitabku ini!",
+        "Di episode sebelumnya, kita belajar tentang syafaat agung di Padang Mahsyar.",
+        "Kini tibalah saat catatan amal dibagikan kepada setiap manusia.",
+        "Kisahnya Allah ceritakan dalam Al-Qur'an, surah Al-Haqqah.",
+        "Yaitu ayat sembilan belas sampai dua puluh enam.",
+        "Allah berfirman tentang orang yang kitabnya diberikan di tangan kanannya.",
+        "Dia berkata, ambillah, bacalah kitabku ini.",
+        "Dia yakin bahwa suatu saat dia akan menerima perhitungan atas dirinya.",
+        "Maka dia berada dalam kehidupan yang diridai.",
+        "Tapi bagaimana dengan orang lain di hari itu?",
+        "Allah juga menyebut orang yang kitabnya diberikan di tangan kirinya.",
+        "Dia berkata, alangkah baiknya jika kitabku ini tidak diberikan kepadaku.",
+        "Dan dia tidak mengetahui bagaimana perhitungannya.",
+        "Perhatikan, dua keadaan ini sangat berbeda.",
+        "Yang pertama gembira, karena dia yakin akan adanya perhitungan.",
+        "Keyakinan itu membuatnya bersiap sejak di dunia.",
+        "Ayat ini bukan untuk menakut-nakuti, tapi untuk mengingatkan kita dengan lembut dan penuh harapan.",
+        "Selagi hari ini masih ada, kita masih diberi kesempatan memperbaiki diri.",
+        "Karena itu, jangan tunda untuk berbuat baik, sekecil apa pun kebaikan itu.",
+        "Hikmahnya: yakin akan hari perhitungan membuat kita lebih berhati-hati dalam melangkah.",
+        "Amalan kecil hari ini: bacalah satu ayat Al-Qur'an sebelum tidur.",
+        "Lalu, apa saja yang akan ditanyakan kepada kita di hari perhitungan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hisab, lima pertanyaan sebelum kaki bergeser."
+      ],
+      "subtitle": [
+        "Ada yang berseru gembira, bacalah kitabku ini!",
+        "Di episode sebelumnya, kita belajar tentang syafaat agung di Padang Mahsyar.",
+        "Kini tibalah saat catatan amal dibagikan kepada setiap manusia.",
+        "Kisahnya Allah ceritakan dalam Al-Qur'an, surah Al-Haqqah.",
+        "Yaitu ayat 19 sampai 26.",
+        "Allah berfirman tentang orang yang kitabnya diberikan di tangan kanannya.",
+        "Dia berkata, ambillah, bacalah kitabku ini.",
+        "Dia yakin bahwa suatu saat dia akan menerima perhitungan atas dirinya.",
+        "Maka dia berada dalam kehidupan yang diridai.",
+        "Tapi bagaimana dengan orang lain di hari itu?",
+        "Allah juga menyebut orang yang kitabnya diberikan di tangan kirinya.",
+        "Dia berkata, alangkah baiknya jika kitabku ini tidak diberikan kepadaku.",
+        "Dan dia tidak mengetahui bagaimana perhitungannya.",
+        "Perhatikan, dua keadaan ini sangat berbeda.",
+        "Yang pertama gembira, karena dia yakin akan adanya perhitungan.",
+        "Keyakinan itu membuatnya bersiap sejak di dunia.",
+        "Ayat ini bukan untuk menakut-nakuti, tapi untuk mengingatkan kita dengan lembut dan penuh harapan.",
+        "Selagi hari ini masih ada, kita masih diberi kesempatan memperbaiki diri.",
+        "Karena itu, jangan tunda untuk berbuat baik, sekecil apa pun kebaikan itu.",
+        "Hikmahnya: yakin akan hari perhitungan membuat kita lebih berhati-hati dalam melangkah.",
+        "Amalan kecil hari ini: bacalah satu ayat Al-Qur'an sebelum tidur.",
+        "Lalu, apa saja yang akan ditanyakan kepada kita di hari perhitungan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hisab, lima pertanyaan sebelum kaki bergeser."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Catatan amal",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:25",
+          "teks": "QS. Al-Haqqah: 19-21",
+          "visual": "quran"
+        },
+        {
+          "t": "0:55",
+          "teks": "QS. Al-Haqqah: 25-26",
+          "visual": "quran"
+        },
+        {
+          "t": "1:30",
+          "teks": "Amalan kecil: baca satu ayat sebelum tidur",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 8,
+          "surah": 69,
+          "ayat": [
+            19,
+            20,
+            21
+          ],
+          "rujukan": "QS. Al-Haqqah: 19-21"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 12,
+          "surah": 69,
+          "ayat": [
+            25,
+            26
+          ],
+          "rujukan": "QS. Al-Haqqah: 25-26"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 1,
+          "3d": "cahaya",
+          "prompt": "Beams of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 2,
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
+        },
+        {
+          "kalimat": 6,
+          "3d": "cahaya",
+          "prompt": "Beams of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 7,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 8,
+          "3d": "naungan",
+          "prompt": "A group of glowing silhouettes under a soft canopy of light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 10,
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
+        },
+        {
+          "kalimat": 11,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 14,
+          "3d": "cahaya",
+          "prompt": "Beams of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 15,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 16,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 17,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 22,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Kitabnya Diberikan di Tangan Kanan atau Kiri? | Menuju Akhirat Eps 14 #Shorts",
+        "deskripsi": "Allah menggambarkan dua keadaan manusia saat catatan amal dibagikan: yang menerima di tangan kanan dengan gembira, dan yang menerima di tangan kiri dengan penyesalan (QS. Al-Haqqah: 19-26). Amalan kecil hari ini: bacalah satu ayat Al-Qur'an sebelum tidur.\n\nEpisode sebelumnya: Syafaat agung di Padang Mahsyar. Episode berikutnya: Hisab, lima pertanyaan sebelum kaki bergeser.\n\nDalil: QS. Al-Haqqah: 19-21 dan 25-26.\nSumber: Bimas Islam Kemenag, Quranweb.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "catatan amal",
+          "al haqqah",
+          "hari kiamat",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "tafsir"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Catatan amal di tangan kanan atau kiri, QS. Al-Haqqah 19-26. Menuju Akhirat episode 14.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS. Al-Haqqah: 19-26 - Bimas Islam Kemenag",
+          "url": "https://bimasislam.kemenag.go.id/al-quran/al-haqqah"
+        },
+        {
+          "nama": "QS. Al-Haqqah ayat 19 - Quranweb",
+          "url": "https://quranweb.id/69/19/"
+        },
+        {
+          "nama": "Surat Al-Haqqah - SINDOnews Kalam",
+          "url": "https://kalam.sindonews.com/surah/69/al-haqqah"
+        }
+      ]
+    },
+    {
+      "episode": 15,
+      "musim": 2,
+      "judul_episode": "Hisab: lima pertanyaan sebelum kaki bergeser",
+      "judul": "Akhirat Eps 15: Hisab: lima pertanyaan sebelum kaki bergeser",
+      "hook": {
+        "judul": "Kaki Tak Bergeser Sebelum Menjawab Pertanyaan Ini",
+        "tiga_detik": "Kedua kaki kita tak bergeser sebelum ditanya.",
+        "layar": "KAKI TAK BERGESER SEBELUM MENJAWAB",
+        "visual": "A vast plain crowded with silhouettes under a red sun"
+      },
+      "judul_alternatif": [
+        "Empat Hal yang Ditanya Sebelum Kaki Beranjak",
+        "Umur, Ilmu, Harta, Tubuh: Ini Pertanyaannya",
+        "HR. Tirmidzi 2417: Pertanyaan di Hari Hisab",
+        "Apa yang Akan Ditanya di Hari Perhitungan?"
+      ],
+      "hook_alternatif": [
+        "Ada pertanyaan yang harus dijawab sebelum kita beranjak.",
+        "Umur, ilmu, harta, dan tubuh: semuanya akan ditanya.",
+        "Di hari perhitungan, kaki kita tertahan oleh pertanyaan.",
+        "Empat perkara yang akan ditanyakan kepada setiap hamba."
+      ],
+      "hook_layar": "KAKI TAK BERGESER SEBELUM MENJAWAB",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: kaki tak bergeser",
+          "visual": "Adegan pembuka",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KAKI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 14 dan sanad hadits",
+          "visual": "Kitab, kalimat sambung",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "UMUR"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Hadits Abu Barzah dan empat perkara",
+          "visual": "Adegan inti",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ILMU"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Lima pertanyaan, titipan",
+          "visual": "Adegan lanjutan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "HARTA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, sedekah, teaser Eps 16",
+          "visual": "Renungan, hikmah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "TUBUH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KAKI",
+        "UMUR",
+        "ILMU",
+        "HARTA",
+        "TUBUH"
+      ],
+      "alasan_menarik": "Pertanyaan yang sangat personal (umur, ilmu, harta, tubuh) membuat penonton bercermin tanpa digurui.",
+      "catatan_verifikasi": "Dalil: HR. At-Tirmidzi no. 2417 dari Abu Barzah al-Aslami radhiyallahu 'anhu; At-Tirmidzi menilai hasan shahih, Al-Albani menilai shahih (Shahih Sunan At-Tirmidzi no. 1970). Dicocokkan di Almanhaj, Rumaysho, dan Hadithprophet. Hadits menyebut empat perkara; judul seri 'lima pertanyaan' dihitung karena harta ditanya dua hal (asal dan penggunaannya), dan naskah menjelaskannya. Sebagian terjemahan menulis 'kedua telapak kaki'. Kalimat hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "12:30",
+      "komentar_pin": "Dari empat pertanyaan itu, mana yang paling ingin kamu persiapkan jawabannya?",
+      "durasi_detik": 91,
+      "naskah_vo": [
+        "Kedua kaki kita tak bergeser sebelum ditanya.",
+        "Di episode sebelumnya, kita belajar tentang catatan amal di tangan kanan dan kiri.",
+        "Kini kita masuk ke hisab, yaitu perhitungan amal.",
+        "Abu Barzah al-Aslami radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Sunan At-Tirmidzi nomor dua ribu empat ratus tujuh belas.",
+        "At-Tirmidzi menilainya hasan shahih.",
+        "Syaikh Al-Albani juga menilainya shahih.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, kedua kaki seorang hamba tidak akan bergeser pada hari kiamat,",
+        "sampai dia ditanya tentang empat perkara.",
+        "Pertama, tentang umurnya, untuk apa dia habiskan.",
+        "Kedua, tentang ilmunya, bagaimana dia amalkan.",
+        "Ketiga, tentang hartanya, dari mana dia peroleh dan ke mana dia belanjakan.",
+        "Keempat, tentang tubuhnya, untuk apa dia gunakan.",
+        "Jadi empat perkara ini terbagi menjadi lima pertanyaan, karena harta ditanya dari mana dan ke mana.",
+        "Yang menarik, semuanya tentang hal yang kita miliki hari ini.",
+        "Umur, ilmu, harta, dan tubuh, semuanya adalah titipan.",
+        "Dan tidak ada yang luput dari pertanyaan.",
+        "Perhatikan, hadits ini tidak menakutkan, tapi mengajak kita bersiap.",
+        "Hikmahnya: setiap hari yang kita jalani adalah bagian dari jawaban kita nanti.",
+        "Amalan kecil hari ini: sedekahkan sedikit hartamu, dan niatkan karena Allah.",
+        "Lalu, apa dua kalimat yang ringan di lisan tapi berat di timbangan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Mizan, dua kalimat ringan yang berat di timbangan."
+      ],
+      "subtitle": [
+        "Kedua kaki kita tak bergeser sebelum ditanya.",
+        "Di episode sebelumnya, kita belajar tentang catatan amal di tangan kanan dan kiri.",
+        "Kini kita masuk ke hisab, yaitu perhitungan amal.",
+        "Abu Barzah al-Aslami radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Sunan At-Tirmidzi nomor 2417.",
+        "At-Tirmidzi menilainya hasan shahih.",
+        "Syaikh Al-Albani juga menilainya shahih.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, kedua kaki seorang hamba tidak akan bergeser pada hari kiamat,",
+        "sampai dia ditanya tentang empat perkara.",
+        "Pertama, tentang umurnya, untuk apa dia habiskan.",
+        "Kedua, tentang ilmunya, bagaimana dia amalkan.",
+        "Ketiga, tentang hartanya, dari mana dia peroleh dan ke mana dia belanjakan.",
+        "Keempat, tentang tubuhnya, untuk apa dia gunakan.",
+        "Jadi empat perkara ini terbagi menjadi lima pertanyaan, karena harta ditanya dari mana dan ke mana.",
+        "Yang menarik, semuanya tentang hal yang kita miliki hari ini.",
+        "Umur, ilmu, harta, dan tubuh, semuanya adalah titipan.",
+        "Dan tidak ada yang luput dari pertanyaan.",
+        "Perhatikan, hadits ini tidak menakutkan, tapi mengajak kita bersiap.",
+        "Hikmahnya: setiap hari yang kita jalani adalah bagian dari jawaban kita nanti.",
+        "Amalan kecil hari ini: sedekahkan sedikit hartamu, dan niatkan karena Allah.",
+        "Lalu, apa dua kalimat yang ringan di lisan tapi berat di timbangan?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Mizan, dua kalimat ringan yang berat di timbangan."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Hisab",
+          "visual": "mahsyar"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Tirmidzi no. 2417",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:50",
+          "teks": "Umur · Ilmu · Harta · Tubuh",
+          "visual": "jam"
+        },
+        {
+          "t": "1:35",
+          "teks": "Amalan kecil: sedekah karena Allah",
+          "visual": "wadah"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 1,
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
+        },
+        {
+          "kalimat": 2,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 7,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 8,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 9,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 11,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 12,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer mat near a window"
+        },
+        {
+          "kalimat": 13,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 14,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an elderly man with a cane, a mother and child, a young man"
+        },
+        {
+          "kalimat": 15,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 16,
+          "3d": "mahsyar",
+          "prompt": "A vast plain crowded with silhouettes under a red sun"
+        },
+        {
+          "kalimat": 17,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 19,
+          "3d": "wadah",
+          "prompt": "A water vessel with gentle ripples and falling drops"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 21,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Kaki Tak Bergeser Sebelum Menjawab Pertanyaan Ini | Menuju Akhirat Eps 15 #Shorts",
+        "deskripsi": "Abu Barzah al-Aslami radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda: kedua kaki seorang hamba tidak akan bergeser pada hari kiamat sampai ia ditanya tentang umurnya, ilmunya, hartanya (dari mana dan ke mana), dan tubuhnya. Amalan kecil hari ini: sedekahkan sedikit hartamu karena Allah.\n\nEpisode sebelumnya: Catatan amal, diterima dengan tangan kanan atau kiri. Episode berikutnya: Mizan, dua kalimat ringan yang berat di timbangan.\n\nDalil: HR. At-Tirmidzi no. 2417 (hasan shahih menurut At-Tirmidzi; shahih menurut Al-Albani).\nSumber: Almanhaj, Rumaysho, Hadithprophet.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "hisab",
+          "hari kiamat",
+          "tirmidzi 2417",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "abu barzah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Empat perkara yang ditanyakan sebelum kaki bergeser, HR. Tirmidzi 2417. Menuju Akhirat episode 15.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Pertanyaan Kepada Manusia Pada Hari Kiamat - Almanhaj",
+          "url": "https://almanhaj.or.id/96332-pertanyaan-kepada-manusia-pada-hari-kiamat.html"
+        },
+        {
+          "nama": "Waktu Muda yang Sia-Sia - Rumaysho",
+          "url": "https://rumaysho.com/12200-waktu-muda-yang-sia-sia.html"
+        },
+        {
+          "nama": "Jami At-Tirmidzi: The feet of the slave of Allah shall not move - Hadithprophet",
+          "url": "https://hadithprophet.com/Hadith-english-60619.html"
+        }
+      ]
+    },
+    {
+      "episode": 16,
+      "musim": 2,
+      "judul_episode": "Mizan: dua kalimat ringan yang berat di timbangan",
+      "judul": "Akhirat Eps 16: Mizan: dua kalimat ringan yang berat di timbangan",
+      "hook": {
+        "judul": "Dua Kalimat Ringan yang Berat di Timbangan",
+        "tiga_detik": "Dua kalimat ringan diucapkan, tapi berat di timbangan.",
+        "layar": "RINGAN DI LISAN, BERAT DI TIMBANGAN",
+        "visual": "Prayer beads slowly rotating in soft light"
+      },
+      "judul_alternatif": [
+        "Ringan di Lisan, Berat di Timbangan: Dua Kalimat Ini",
+        "HR. Muslim 2694: Dua Kalimat yang Dicintai Ar-Rahman",
+        "Dzikir Singkat yang Berat di Mizan",
+        "Dua Kalimat yang Cuma Beberapa Detik"
+      ],
+      "hook_alternatif": [
+        "Hanya beberapa detik, tapi beratnya di timbangan.",
+        "Ada dua kalimat yang dicintai Ar-Rahman.",
+        "Mudah diucapkan, namun besar nilainya.",
+        "Di hari penimbangan, dua kalimat ini disebut Rasulullah."
+      ],
+      "hook_layar": "RINGAN DI LISAN, BERAT DI TIMBANGAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: dua kalimat",
+          "visual": "Adegan pembuka",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "RINGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 15 dan sanad hadits",
+          "visual": "Kitab, kalimat sambung",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BERAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Dua kalimat dan artinya",
+          "visual": "Adegan inti",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TIMBANGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Makna ringan dan berat",
+          "visual": "Adegan lanjutan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AR-RAHMAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, amalan kecil, teaser Eps 17",
+          "visual": "Renungan, hikmah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SUBHANALLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "RINGAN",
+        "BERAT",
+        "TIMBANGAN",
+        "AR-RAHMAN",
+        "SUBHANALLAH"
+      ],
+      "alasan_menarik": "Menawarkan amalan yang sangat mudah dan konkret dari hadits shahih, sehingga penonton merasa mampu memulainya.",
+      "catatan_verifikasi": "Dalil: HR. Muslim no. 2694 dari Abu Hurairah radhiyallahu 'anhu (shahih); hadits juga diriwayatkan Al-Bukhari (muttafaq 'alaih). Nomor Muslim 2694 konsisten di Assabile, Muslim.or.id, dan Rumaysho; nomor Bukhari berbeda antar edisi (mis. 6406, 6682, 7563) sehingga nomor Bukhari tidak disebut di naskah. Penjelasan ringan/berat mengacu pada Rumaysho. Hikmah dan amalan kecil adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Dzikir singkat apa yang paling sering kamu ucapkan dalam sehari?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Dua kalimat ringan diucapkan, tapi berat di timbangan.",
+        "Di episode sebelumnya, kita belajar tentang pertanyaan-pertanyaan di hari hisab.",
+        "Kini kita sampai pada mizan, yaitu timbangan amal.",
+        "Abu Hurairah radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Shahih Muslim nomor dua ribu enam ratus sembilan puluh empat.",
+        "Imam Bukhari juga meriwayatkannya dalam kitab Shahihnya.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, ada dua kalimat.",
+        "Ringan di lisan, berat di timbangan, dan dicintai oleh Ar-Rahman.",
+        "Ar-Rahman artinya Yang Maha Pengasih.",
+        "Dua kalimat itu adalah Subhanallahi wa bihamdihi.",
+        "Dan Subhanallahil 'azhim.",
+        "Artinya, Maha Suci Allah dan segala puji bagi-Nya, Maha Suci Allah Yang Maha Agung.",
+        "Hanya beberapa detik untuk mengucapkannya.",
+        "Tapi Rasulullah mengabarkan bahwa keduanya berat di timbangan.",
+        "Perhatikan, ringan di lisan bukan berarti ringan nilainya.",
+        "Para ulama menjelaskan, kata ringan itu mendorong kita agar rajin berdzikir.",
+        "Sedangkan kata berat menunjukkan besarnya pahala.",
+        "Bayangkan, amal sekecil ini ikut menjadi bagian dari timbangan kita.",
+        "Karena itu, jangan meremehkan amalan yang tampak sederhana.",
+        "Dzikir ini mudah diucapkan di rumah, di jalan, atau di tempat kerja.",
+        "Hikmahnya: amal besar tidak selalu sulit, yang penting kita mau memulainya.",
+        "Amalan kecil hari ini: ucapkan dua kalimat itu di sela kesibukanmu.",
+        "Lalu, apa yang paling berat di timbangan seorang hamba?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Yang paling berat di timbangan, akhlak yang baik."
+      ],
+      "subtitle": [
+        "Dua kalimat ringan diucapkan, tapi berat di timbangan.",
+        "Di episode sebelumnya, kita belajar tentang pertanyaan-pertanyaan di hari hisab.",
+        "Kini kita sampai pada mizan, yaitu timbangan amal.",
+        "Abu Hurairah radhiyallahu 'anhu meriwayatkan sebuah hadits.",
+        "Hadits ini tercatat dalam Shahih Muslim nomor 2694.",
+        "Imam Bukhari juga meriwayatkannya dalam kitab Shahihnya.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, ada dua kalimat.",
+        "Ringan di lisan, berat di timbangan, dan dicintai oleh Ar-Rahman.",
+        "Ar-Rahman artinya Yang Maha Pengasih.",
+        "Dua kalimat itu adalah Subhanallahi wa bihamdihi.",
+        "Dan Subhanallahil 'azhim.",
+        "Artinya, Maha Suci Allah dan segala puji bagi-Nya, Maha Suci Allah Yang Maha Agung.",
+        "Hanya beberapa detik untuk mengucapkannya.",
+        "Tapi Rasulullah mengabarkan bahwa keduanya berat di timbangan.",
+        "Perhatikan, ringan di lisan bukan berarti ringan nilainya.",
+        "Para ulama menjelaskan, kata ringan itu mendorong kita agar rajin berdzikir.",
+        "Sedangkan kata berat menunjukkan besarnya pahala.",
+        "Bayangkan, amal sekecil ini ikut menjadi bagian dari timbangan kita.",
+        "Karena itu, jangan meremehkan amalan yang tampak sederhana.",
+        "Dzikir ini mudah diucapkan di rumah, di jalan, atau di tempat kerja.",
+        "Hikmahnya: amal besar tidak selalu sulit, yang penting kita mau memulainya.",
+        "Amalan kecil hari ini: ucapkan dua kalimat itu di sela kesibukanmu.",
+        "Lalu, apa yang paling berat di timbangan seorang hamba?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Yang paling berat di timbangan, akhlak yang baik."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Mizan",
+          "visual": "mizan"
+        },
+        {
+          "t": "0:20",
+          "teks": "HR. Muslim no. 2694",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:50",
+          "teks": "Subhanallahi wa bihamdihi, Subhanallahil 'azhim",
+          "visual": "tasbih"
+        },
+        {
+          "t": "1:35",
+          "teks": "Amalan kecil: dua kalimat ini hari ini",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 1,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 2,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 9,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 11,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "jam",
+          "prompt": "An hourglass with sand flowing steadily"
+        },
+        {
+          "kalimat": 13,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 14,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 15,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer mat near a window"
+        },
+        {
+          "kalimat": 17,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 22,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        },
+        {
+          "kalimat": 23,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dua Kalimat Ringan yang Berat di Timbangan | Menuju Akhirat Eps 16 #Shorts",
+        "deskripsi": "Abu Hurairah radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang dua kalimat yang ringan di lisan, berat di timbangan, dan dicintai Ar-Rahman: Subhanallahi wa bihamdihi, Subhanallahil 'azhim. Amalan kecil hari ini: ucapkan dua kalimat itu di sela kesibukanmu.\n\nEpisode sebelumnya: Hisab, lima pertanyaan sebelum kaki bergeser. Episode berikutnya: Yang paling berat di timbangan, akhlak yang baik.\n\nDalil: HR. Muslim no. 2694 (shahih); juga diriwayatkan Al-Bukhari.\nSumber: Assabile, Muslim.or.id, Rumaysho, Hadits.id.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "mizan",
+          "dzikir",
+          "muslim 2694",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat",
+          "subhanallah"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dua kalimat ringan di lisan, berat di timbangan, HR. Muslim 2694. Menuju Akhirat episode 16.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Sahih Muslim 2694 - Assabile",
+          "url": "https://www.assabile.com/hadith/muslim/2694"
+        },
+        {
+          "nama": "Ringan di Lisan Berat di Timbangan - Muslim.or.id",
+          "url": "https://muslim.or.id/534-ringan-di-lisan-berat-di-timbangan.html"
+        },
+        {
+          "nama": "Ringan di Lisan, Berat di Timbangan - Rumaysho",
+          "url": "https://rumaysho.com/1394-ringan-di-lisan-berat-di-timbangan.html"
+        },
+        {
+          "nama": "Dua kalimat ringan, berat timbangan - Hadits.id",
+          "url": "https://www.hadits.id/kumpulan/dua-kalimat-yang-ringan-dilisan-berat-dalam-timbangan"
+        }
+      ]
+    }
+  ]
+}
