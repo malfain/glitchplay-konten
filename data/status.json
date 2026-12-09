@@ -56,9 +56,9 @@
       "t": "2026-12-09T06:12:26+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-10T04:29:15+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-10",
+      "t": "2026-12-10T05:11:54+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -137,6 +137,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T05:11:54+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-10"
+    },
     {
       "t": "2026-12-10T05:09:58+07:00",
       "agen": "bos",
@@ -431,13 +436,8 @@
       "t": "2026-12-09T06:05:44+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-09T05:25:21+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-10T05:09:58+07:00",
+  "updated_at": "2026-12-10T05:11:54+07:00",
   "kesimpulan_t": "2026-12-10T05:09:58+07:00"
 }
