@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 24,
     "jalan": 0,
     "kelar": 0
   },
@@ -21,14 +21,14 @@
       "t": "2026-12-10T06:05:53+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-10T06:05:53+07:00"
+      "status": "selesai",
+      "aktivitas": "24 kandidat ditemukan",
+      "t": "2026-12-10T06:07:25+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T06:05:53+07:00"
+      "status": "kerja",
+      "aktivitas": "Cek fakta 2 sumber per kandidat",
+      "t": "2026-12-10T06:07:25+07:00"
     },
     "narator": {
       "status": "idle",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T06:07:25+07:00",
+      "agen": "detektif",
+      "pesan": "Cek fakta 2 sumber per kandidat"
+    },
+    {
+      "t": "2026-12-10T06:07:25+07:00",
+      "agen": "radar",
+      "pesan": "24 kandidat ditemukan"
+    },
     {
       "t": "2026-12-10T06:05:53+07:00",
       "agen": "radar",
@@ -426,18 +436,8 @@
       "t": "2026-12-09T06:12:26+07:00",
       "agen": "narator",
       "pesan": "Tulis naskah semua item"
-    },
-    {
-      "t": "2026-12-09T06:12:26+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-09T06:08:57+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral dan hook"
     }
   ],
-  "updated_at": "2026-12-10T06:05:53+07:00",
+  "updated_at": "2026-12-10T06:07:25+07:00",
   "kesimpulan_t": "2026-12-10T05:09:58+07:00"
 }
