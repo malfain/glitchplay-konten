@@ -258,7 +258,11 @@
           "sains anak"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-01-6-fakta-seru-terumbu-karang-hewan-hidup.mp4",
+      "poster": "video/kids/2026-12-10/01-6-fakta-seru-terumbu-karang-hewan-hidup.jpg",
+      "video_durasi": 106.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Luar Angkasa",
@@ -513,7 +517,11 @@
           "sains anak"
         ],
         "made_for_kids": true
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-02-6-fakta-seru-uranus-berbaring-miring-set.mp4",
+      "poster": "video/kids/2026-12-10/02-6-fakta-seru-uranus-berbaring-miring-set.jpg",
+      "video_durasi": 97.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }

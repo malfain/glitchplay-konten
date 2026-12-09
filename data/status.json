@@ -56,9 +56,9 @@
       "t": "2026-12-09T06:12:26+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-10",
-      "t": "2026-12-10T05:11:54+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-10T05:29:26+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -137,6 +137,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T05:29:26+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-10T05:22:01+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 6 fakta seru Uranus: berbaring mir"
+    },
+    {
+      "t": "2026-12-10T05:11:56+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru terumbu karang: hewan"
+    },
     {
       "t": "2026-12-10T05:11:54+07:00",
       "agen": "asisten",
@@ -421,23 +436,8 @@
       "t": "2026-12-09T06:08:52+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-09T06:05:44+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-09T06:05:44+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-09T06:05:44+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
     }
   ],
-  "updated_at": "2026-12-10T05:11:54+07:00",
+  "updated_at": "2026-12-10T05:29:26+07:00",
   "kesimpulan_t": "2026-12-10T05:09:58+07:00"
 }
