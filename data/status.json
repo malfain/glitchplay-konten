@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 24,
+    "antri": 10,
     "jalan": 0,
     "kelar": 0
   },
@@ -26,9 +26,9 @@
       "t": "2026-12-10T06:07:25+07:00"
     },
     "detektif": {
-      "status": "kerja",
-      "aktivitas": "Cek fakta 2 sumber per kandidat",
-      "t": "2026-12-10T06:07:25+07:00"
+      "status": "selesai",
+      "aktivitas": "10 lolos, 14 dibuang",
+      "t": "2026-12-10T06:07:28+07:00"
     },
     "narator": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-10T06:05:53+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T06:05:53+07:00"
+      "status": "kerja",
+      "aktivitas": "Ranking skor viral, susun hook",
+      "t": "2026-12-10T06:07:28+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -137,6 +137,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T06:07:28+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking skor viral, susun hook"
+    },
+    {
+      "t": "2026-12-10T06:07:28+07:00",
+      "agen": "detektif",
+      "pesan": "10 lolos, 14 dibuang"
+    },
     {
       "t": "2026-12-10T06:07:25+07:00",
       "agen": "detektif",
@@ -426,18 +436,8 @@
       "t": "2026-12-09T06:12:26+07:00",
       "agen": "copywriter",
       "pesan": "Tulis caption"
-    },
-    {
-      "t": "2026-12-09T06:12:26+07:00",
-      "agen": "narator",
-      "pesan": "Naskah 5 reel siap"
-    },
-    {
-      "t": "2026-12-09T06:12:26+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah semua item"
     }
   ],
-  "updated_at": "2026-12-10T06:07:25+07:00",
+  "updated_at": "2026-12-10T06:07:28+07:00",
   "kesimpulan_t": "2026-12-10T05:09:58+07:00"
 }
