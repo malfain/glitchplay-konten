@@ -323,7 +323,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-01-akhirat-eps-11-tenggelam-dalam-keringat.mp4",
       "poster": "video/sirah/2026-12-09/01-akhirat-eps-11-tenggelam-dalam-keringat.jpg",
       "video_durasi": 87.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "59903ed4-4fed-4883-b6cc-a75e574aead0",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T09:00:00+07:00"
+      }
     },
     {
       "episode": 12,
@@ -651,7 +657,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-02-akhirat-eps-12-tujuh-golongan-dalam-naun.mp4",
       "poster": "video/sirah/2026-12-09/02-akhirat-eps-12-tujuh-golongan-dalam-naun.jpg",
       "video_durasi": 99.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "dd20ecc8-74f9-4418-a011-e92e35270da6",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T12:30:00+07:00"
+      }
     },
     {
       "episode": 13,
@@ -993,7 +1005,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/sirah-03-akhirat-eps-13-syafaat-agung-di-padang-m.mp4",
       "poster": "video/sirah/2026-12-09/03-akhirat-eps-13-syafaat-agung-di-padang-m.jpg",
       "video_durasi": 101.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "977def1f-34a7-4179-a6d3-6d2dd7b20fb6",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T18:30:00+07:00"
+      }
     }
   ]
 }

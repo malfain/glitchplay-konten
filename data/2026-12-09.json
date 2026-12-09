@@ -136,7 +136,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/glitch-01-bigetron-dan-navi-siap-tempur-di-m8-worl.mp4",
       "poster": "video/2026-12-09/01-bigetron-dan-navi-siap-tempur-di-m8-worl.jpg",
       "video_durasi": 32.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "90ef8bbc-0ea3-414e-ac0a-5c3b61a8f240",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -275,7 +281,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/glitch-02-arkheron-dan-bonfire-studios-tutup-kuran.mp4",
       "poster": "video/2026-12-09/02-arkheron-dan-bonfire-studios-tutup-kuran.jpg",
       "video_durasi": 33.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "82ce39a1-c447-4c52-b9ab-dd91158e21da",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -411,7 +423,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/glitch-03-minecraft-26-4-deep-freeze-rilis-ada-gua.mp4",
       "poster": "video/2026-12-09/03-minecraft-26-4-deep-freeze-rilis-ada-gua.jpg",
       "video_durasi": 33.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1d060c3b-346e-40c3-bc6e-571ef114f1d0",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T22:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -550,7 +568,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/glitch-04-helldivers-2-wings-of-annihilation-rilis.mp4",
       "poster": "video/2026-12-09/04-helldivers-2-wings-of-annihilation-rilis.jpg",
       "video_durasi": 32.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ec6f3f5c-b78f-4ec8-a4ee-10065f65fd3b",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -686,7 +710,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/glitch-05-gameplay-until-dawn-2-tayang-11-desember.mp4",
       "poster": "video/2026-12-09/05-gameplay-until-dawn-2-tayang-11-desember.jpg",
       "video_durasi": 27.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "666044d5-4050-4d8a-9df8-ee3337f55f2f",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T16:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -745,7 +775,13 @@
       "foto_slides": [
         "video/2026-12-09/06-fable-cerita-utama-15-sampai-20-jam-kont.jpg",
         "video/2026-12-09/06-fable-cerita-utama-15-sampai-20-jam-kont-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "8590c199-bc7f-431a-a313-b99c92d1927b",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T11:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -804,7 +840,13 @@
       "foto_slides": [
         "video/2026-12-09/07-onimusha-way-of-the-sword-tembus-2-juta.jpg",
         "video/2026-12-09/07-onimusha-way-of-the-sword-tembus-2-juta-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d7b52916-6f98-41fe-8cf4-96f08b506f41",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -867,7 +909,13 @@
       "foto_slides": [
         "video/2026-12-09/08-jurassic-world-evolution-3-rilis-sanctua.jpg",
         "video/2026-12-09/08-jurassic-world-evolution-3-rilis-sanctua-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7e54866e-8d61-4bdb-8e82-536155cfa195",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -926,7 +974,13 @@
       "foto_slides": [
         "video/2026-12-09/09-ps-plus-extra-dan-premium-desember-dynas.jpg",
         "video/2026-12-09/09-ps-plus-extra-dan-premium-desember-dynas-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "740d1ccb-ecf9-41d7-b0bd-4961c8152b69",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -985,7 +1039,13 @@
       "foto_slides": [
         "video/2026-12-09/10-fire-emblem-fortune-s-weave-dapat-dlc-go.jpg",
         "video/2026-12-09/10-fire-emblem-fortune-s-weave-dapat-dlc-go-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "46a85a6a-85cf-41ec-ab63-2b5ffa35191c",
+        "t": "2026-12-09T07:41:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T20:30:00+07:00"
+      }
     }
   ]
 }
