@@ -10,7 +10,7 @@
         "judul": "Kitabnya Diberikan di Tangan Kanan atau Kiri?",
         "tiga_detik": "Ada yang berseru gembira, bacalah kitabku ini!",
         "layar": "TANGAN KANAN ATAU TANGAN KIRI?",
-        "visual": "A vast plain crowded with silhouettes under a red sun"
+        "visual": "Pages of record sheets floating gently in the air"
       },
       "judul_alternatif": [
         "Catatan Amal: Dua Keadaan di Hari Perhitungan",
@@ -198,8 +198,8 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "mahsyar",
-          "prompt": "A vast plain crowded with silhouettes under a red sun"
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
         },
         {
           "kalimat": 1,
@@ -223,8 +223,8 @@
         },
         {
           "kalimat": 6,
-          "3d": "cahaya",
-          "prompt": "Beams of soft green light above silhouettes of believers"
+          "3d": "catatan",
+          "prompt": "Pages of record sheets floating gently in the air"
         },
         {
           "kalimat": 7,
@@ -283,8 +283,8 @@
         },
         {
           "kalimat": 20,
-          "3d": "tasbih",
-          "prompt": "Prayer beads slowly rotating in soft light"
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
         },
         {
           "kalimat": 21,
@@ -888,8 +888,8 @@
         },
         {
           "kalimat": 15,
-          "3d": "sujud",
-          "prompt": "A silhouette in prostration on a prayer mat near a window"
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
         },
         {
           "kalimat": 17,
@@ -898,8 +898,8 @@
         },
         {
           "kalimat": 19,
-          "3d": "renungan",
-          "prompt": "A single silhouette in quiet reflection with floating specks of light"
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
         },
         {
           "kalimat": 21,
