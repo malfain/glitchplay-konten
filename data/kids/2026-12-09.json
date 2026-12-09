@@ -85,7 +85,6 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "luarangkasa",
           "prompt": "Twinkling stars in a dark night sky above silhouetted hills"
         },
         {
@@ -94,7 +93,6 @@
         },
         {
           "kalimat": 7,
-          "3d": "luarangkasa",
           "prompt": "The Milky Way galaxy arching across a dark night sky full of stars"
         },
         {
@@ -108,12 +106,11 @@
         },
         {
           "kalimat": 17,
-          "3d": "luarangkasa",
           "prompt": "A small red dwarf star glowing dimly in dark space"
         },
         {
           "kalimat": 21,
-          "prompt": "The Orion constellation with bright stars over a snowy mountain at night"
+          "prompt": "The Orion constellation with bright stars in a clear dark night sky full of stars, deep blue space"
         },
         {
           "kalimat": 24,
@@ -121,7 +118,6 @@
         },
         {
           "kalimat": 27,
-          "3d": "luarangkasa",
           "prompt": "Colorful stars of many colors scattered in deep space"
         }
       ],
@@ -262,10 +258,11 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-01-6-fakta-seru-bintang-berkelip-karena-uda.mp4",
-      "poster": "video/kids/2026-12-09/01-6-fakta-seru-bintang-berkelip-karena-uda.jpg",
-      "video_durasi": 96.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "gambar Saturnus & gunung tidak nyambung dgn topik bintang",
+        "ulang": 1
+      }
     },
     {
       "kategori": "Hewan",
@@ -509,7 +506,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-02-6-fakta-seru-kanguru-bayi-sekecil-permen.mp4",
       "poster": "video/kids/2026-12-09/02-6-fakta-seru-kanguru-bayi-sekecil-permen.jpg",
       "video_durasi": 99.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "29ff9578-2703-45ea-b77e-45f5113dbb63",
+        "t": "2026-12-09T18:38:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-09T20:00:00+07:00"
+      }
     }
   ]
 }
