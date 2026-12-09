@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "kategori": "Hewan Laut",
+      "judul": "6 fakta seru terumbu karang: hewan hidup, ganggang, 25% makhluk laut, pesta telur",
+      "ringkasan": "Karang adalah hewan kecil bernama polip, hidup bersama ganggang, membangun terumbu yang tumbuh pelan, menampung sekitar seperempat makhluk laut, Great Barrier Reef terlihat dari luar angkasa, dan karang bertelur serentak setelah bulan purnama.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Karang itu batu? Salah, ternyata ia hewan hidup",
+        "tiga_detik": "Terumbu karang ternyata hewan, bukan batu atau tumbuhan!",
+        "layar": "KARANG ITU HEWAN!",
+        "visual": "A colorful coral reef with small fish in clear blue tropical water, sunlight rays"
+      },
+      "hook_layar": "KARANG ITU HEWAN!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 101,
+      "naskah_vo": [
+        "Terumbu karang ternyata hewan, bukan batu atau tumbuhan!",
+        "Hari ini ada enam fakta seru tentang terumbu karang.",
+        "Fakta pertama, karang itu hewan hidup.",
+        "Hewan kecilnya bernama polip.",
+        "Polip masih saudara ubur-ubur dan anemon laut.",
+        "Tubuhnya lunak, dengan lingkaran tentakel mungil.",
+        "Ribuan polip bersatu membentuk satu karang besar!",
+        "Fakta kedua, karang punya teman kecil di dalam tubuhnya.",
+        "Temannya ganggang mungil yang membuat makanan dari sinar matahari.",
+        "Sebagian makanan itu diberikan kepada polip.",
+        "Ganggang juga memberi warna cantik pada karang.",
+        "Saling membantu, keren, kan?",
+        "Fakta ketiga, karang membangun rumah dari kerangka.",
+        "Polip baru tumbuh di atas kerangka polip yang lama.",
+        "Pelan-pelan, terumbu pun menjadi makin besar.",
+        "Secara keseluruhan, terumbu besar tumbuh sekitar satu sampai dua sentimeter setahun.",
+        "Tapi fakta keempat lebih menakjubkan lagi!",
+        "Terumbu karang menutupi kurang dari satu persen dasar laut.",
+        "Namun, sekitar seperempat makhluk laut tinggal di sana!",
+        "Itulah sebabnya terumbu disebut rumah ramai di bawah laut.",
+        "Fakta kelima, terumbu terbesar di dunia ada di Australia.",
+        "Namanya Great Barrier Reef, panjangnya sekitar dua ribu tiga ratus kilometer.",
+        "Terumbu sebesar itu bahkan terlihat dari luar angkasa!",
+        "Fakta keenam, karang punya pesta bertelur serentak.",
+        "Setelah bulan purnama, karang melepaskan telur dan sel bibit bersama-sama.",
+        "Lautnya seperti penuh butiran mungil warna-warni!",
+        "Hebat, kan?",
+        "Ingat, terumbu karang itu hewan hidup, bukan batu!",
+        "Kuis! Hewan kecil penyusun karang bernama apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Terumbu karang ternyata hewan, bukan batu atau tumbuhan!",
+        "Hari ini ada 6 fakta seru tentang terumbu karang.",
+        "Fakta pertama, karang itu hewan hidup.",
+        "Hewan kecilnya bernama polip.",
+        "Polip masih saudara ubur-ubur dan anemon laut.",
+        "Tubuhnya lunak, dengan lingkaran tentakel mungil.",
+        "Ribuan polip bersatu membentuk satu karang besar!",
+        "Fakta kedua, karang punya teman kecil di dalam tubuhnya.",
+        "Temannya ganggang mungil yang membuat makanan dari sinar matahari.",
+        "Sebagian makanan itu diberikan kepada polip.",
+        "Ganggang juga memberi warna cantik pada karang.",
+        "Saling membantu, keren, kan?",
+        "Fakta ketiga, karang membangun rumah dari kerangka.",
+        "Polip baru tumbuh di atas kerangka polip yang lama.",
+        "Pelan-pelan, terumbu pun menjadi makin besar.",
+        "Secara keseluruhan, terumbu besar tumbuh sekitar 1 sampai 2 sentimeter setahun.",
+        "Tapi fakta keempat lebih menakjubkan lagi!",
+        "Terumbu karang menutupi kurang dari 1 persen dasar laut.",
+        "Namun, sekitar seperempat makhluk laut tinggal di sana!",
+        "Itulah sebabnya terumbu disebut rumah ramai di bawah laut.",
+        "Fakta kelima, terumbu terbesar di dunia ada di Australia.",
+        "Namanya Great Barrier Reef, panjangnya sekitar 2.300 kilometer.",
+        "Terumbu sebesar itu bahkan terlihat dari luar angkasa!",
+        "Fakta keenam, karang punya pesta bertelur serentak.",
+        "Setelah bulan purnama, karang melepaskan telur dan sel bibit bersama-sama.",
+        "Lautnya seperti penuh butiran mungil warna-warni!",
+        "Hebat, kan?",
+        "Ingat, terumbu karang itu hewan hidup, bukan batu!",
+        "Kuis! Hewan kecil penyusun karang bernama apa?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A colorful coral reef with small fish in clear blue tropical water, sunlight rays"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Macro photo of tiny coral polyps with soft tentacles, bright colors"
+        },
+        {
+          "kalimat": 7,
+          "3d": "laut",
+          "prompt": "Colorful coral reef with fish and seaweed underwater"
+        },
+        {
+          "kalimat": 12,
+          "3d": "laut",
+          "prompt": "Hard coral growing slowly on an underwater reef with fish swimming around"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "A wide coral reef formation underwater, soft light, many corals"
+        },
+        {
+          "kalimat": 17,
+          "3d": "laut",
+          "prompt": "Many kinds of colorful fish swimming around a coral reef underwater"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Aerial view of a turquoise tropical coral reef with white sand, from above"
+        },
+        {
+          "kalimat": 22,
+          "3d": "bumi",
+          "prompt": "Planet Earth seen from space with blue oceans"
+        },
+        {
+          "kalimat": 23,
+          "3d": "laut",
+          "prompt": "Underwater reef at night with tiny colorful particles floating in the water"
+        }
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "KARANG ITU HEWAN!",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:03",
+          "teks": "6 FAKTA SERU KARANG",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:07",
+          "teks": "#1 KARANG = HEWAN",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:12",
+          "teks": "SAUDARA UBUR-UBUR",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:20",
+          "teks": "#2 TEMAN: GANGGANG",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:35",
+          "teks": "#3 RUMAH DARI KERANGKA",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:45",
+          "teks": "TUMBUH 1-2 CM/TAHUN",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:49",
+          "teks": "#4 KURANG DARI 1% DASAR LAUT",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "0:56",
+          "teks": "RUMAH 1/4 MAKHLUK LAUT",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:03",
+          "teks": "#5 GREAT BARRIER REEF",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:12",
+          "teks": "TERLIHAT DARI ANGKASA",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:15",
+          "teks": "#6 PESTA TELUR",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:26",
+          "teks": "KARANG = HEWAN HIDUP",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:29",
+          "teks": "KUIS: NAMA HEWAN KARANG?",
+          "visual": "terumbu karang"
+        },
+        {
+          "t": "1:39",
+          "teks": "SUBSCRIBE!",
+          "visual": "terumbu karang"
+        }
+      ],
+      "caption": "Karang itu batu? Salah, ternyata ia hewan hidup! 6 fakta seru terumbu karang 🪸",
+      "hashtags": [
+        "#faktaseru",
+        "#terumbukarang",
+        "#lautan"
+      ],
+      "sumber": [
+        {
+          "nama": "NOAA Fisheries: Corals",
+          "url": "https://www.fisheries.noaa.gov/video/corals-exploration-restoration-and-protection"
+        },
+        {
+          "nama": "UNEP: Coral reefs",
+          "url": "https://www.unep.org/topics/ocean-seas-and-coasts/blue-ecosystems/coral-reefs"
+        },
+        {
+          "nama": "ESA: Great Barrier Reef",
+          "url": "https://www.esa.int/Applications/Observing_the_Earth/Earth_from_Space_the_Great_Barrier_Reef"
+        },
+        {
+          "nama": "Britannica: Great Barrier Reef",
+          "url": "https://www.britannica.com/place/Great-Barrier-Reef"
+        },
+        {
+          "nama": "Learning Mole: Coral reefs",
+          "url": "https://learningmole.com/coral-reefs-facts-for-kids/"
+        },
+        {
+          "nama": "Ducksters: Coral Reef Biome",
+          "url": "https://www.ducksters.com/science/ecosystems/coral_reef_biome.php"
+        },
+        {
+          "nama": "Atlas Obscura: Coral spawning",
+          "url": "https://www.atlasobscura.com/articles/wild-life-excerpt-coral"
+        }
+      ],
+      "youtube": {
+        "judul": "🪸 Karang itu batu? Salah, ternyata ia hewan hidup #Shorts",
+        "deskripsi": "Yuk kenali 6 fakta seru terumbu karang bersama GlitchPlayClips!\n\nFakta serunya:\n1. Karang itu hewan kecil bernama polip, saudara ubur-ubur.\n2. Polip berteman dengan ganggang mungil di dalam tubuhnya.\n3. Terumbu tumbuh dari kerangka polip yang lama.\n4. Terumbu menutupi kurang dari 1% dasar laut, tapi jadi rumah sekitar seperempat makhluk laut.\n5. Great Barrier Reef di Australia panjangnya sekitar 2.300 km dan terlihat dari luar angkasa.\n6. Karang bertelur serentak setelah bulan purnama.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NOAA, UNEP, ESA, Britannica",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "terumbu karang",
+          "karang",
+          "fakta laut",
+          "hewan laut",
+          "polip",
+          "great barrier reef",
+          "belajar anak",
+          "sains anak"
+        ],
+        "made_for_kids": true
+      }
+    },
+    {
+      "kategori": "Luar Angkasa",
+      "judul": "6 fakta seru Uranus: berbaring miring, setahun 84 tahun, biru-hijau, 13 cincin",
+      "ringkasan": "Uranus berputar miring hampir rebah ke samping, setahunnya sekitar 84 tahun Bumi, berwarna biru kehijauan karena metana, sangat dingin, punya 13 cincin redup, dan baru dikunjungi Voyager 2 tahun 1986.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras + rasa penasaran",
+      "hook": {
+        "judul": "Planet apa yang berputar sambil berbaring?",
+        "tiga_detik": "Ada planet yang berputar sambil berbaring miring!",
+        "layar": "PLANET BERBARING MIRING!",
+        "visual": "A pale blue-green planet tilted on its side with faint rings in dark space"
+      },
+      "hook_layar": "PLANET BERBARING MIRING!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 97,
+      "naskah_vo": [
+        "Ada planet yang berputar sambil berbaring miring!",
+        "Namanya Uranus, dan ada enam fakta serunya.",
+        "Fakta pertama, Uranus miring sekali, hampir rebah ke samping.",
+        "Planet lain tegak, tapi Uranus menggelinding seperti bola.",
+        "Satu hari di Uranus sekitar tujuh belas jam.",
+        "Lebih cepat dari satu hari di Bumi, lho!",
+        "Fakta kedua, satu tahun di Uranus sangat panjang.",
+        "Uranus butuh delapan puluh empat tahun untuk mengelilingi Matahari.",
+        "Wah, ulang tahun pertama di sana lama sekali!",
+        "Fakta ketiga, Uranus berwarna biru kehijauan.",
+        "Warna itu datang dari gas metana di udaranya.",
+        "Gas metana menyerap cahaya merah, jadi yang terlihat biru-hijau.",
+        "Fakta keempat, Uranus dingin sekali!",
+        "Udaranya sekitar minus seratus sembilan puluh lima derajat Celsius.",
+        "Air biasa pasti langsung membeku di sana.",
+        "Fakta kelima, Uranus punya cincin juga!",
+        "Ada tiga belas cincin yang redup.",
+        "Cincin itu berdiri hampir tegak, karena planetnya miring.",
+        "Cincin itu sangat redup, jadi sulit dilihat.",
+        "Tapi fakta keenam lebih seru lagi!",
+        "Baru satu pesawat luar angkasa yang pernah mengunjungi Uranus.",
+        "Namanya Voyager dua, lewat pada tahun seribu sembilan ratus delapan puluh enam.",
+        "Sejak itu, belum ada pesawat lain yang datang.",
+        "Masih banyak rahasia Uranus yang menunggu dipecahkan!",
+        "Mungkin kamu yang akan memecahkannya kelak!",
+        "Hebat, kan?",
+        "Ingat, Uranus berputar sambil berbaring miring!",
+        "Kuis! Planet apa yang berputar sambil berbaring?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "subtitle": [
+        "Ada planet yang berputar sambil berbaring miring!",
+        "Namanya Uranus, dan ada 6 fakta serunya.",
+        "Fakta pertama, Uranus miring sekali, hampir rebah ke samping.",
+        "Planet lain tegak, tapi Uranus menggelinding seperti bola.",
+        "Satu hari di Uranus sekitar 17 jam.",
+        "Lebih cepat dari satu hari di Bumi, lho!",
+        "Fakta kedua, satu tahun di Uranus sangat panjang.",
+        "Uranus butuh 84 tahun untuk mengelilingi Matahari.",
+        "Wah, ulang tahun pertama di sana lama sekali!",
+        "Fakta ketiga, Uranus berwarna biru kehijauan.",
+        "Warna itu datang dari gas metana di udaranya.",
+        "Gas metana menyerap cahaya merah, jadi yang terlihat biru-hijau.",
+        "Fakta keempat, Uranus dingin sekali!",
+        "Udaranya sekitar minus 195 derajat Celsius.",
+        "Air biasa pasti langsung membeku di sana.",
+        "Fakta kelima, Uranus punya cincin juga!",
+        "Ada 13 cincin yang redup.",
+        "Cincin itu berdiri hampir tegak, karena planetnya miring.",
+        "Cincin itu sangat redup, jadi sulit dilihat.",
+        "Tapi fakta keenam lebih seru lagi!",
+        "Baru satu pesawat luar angkasa yang pernah mengunjungi Uranus.",
+        "Namanya Voyager 2, lewat pada tahun 1986.",
+        "Sejak itu, belum ada pesawat lain yang datang.",
+        "Masih banyak rahasia Uranus yang menunggu dipecahkan!",
+        "Mungkin kamu yang akan memecahkannya kelak!",
+        "Hebat, kan?",
+        "Ingat, Uranus berputar sambil berbaring miring!",
+        "Kuis! Planet apa yang berputar sambil berbaring?",
+        "Jawab dalam hati, atau tanyakan pada ayah dan ibu!",
+        "Jawabannya ada di fakta pertama, lho.",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A pale blue-green planet tilted on its side with faint rings in dark space"
+        },
+        {
+          "kalimat": 3,
+          "3d": "luarangkasa",
+          "prompt": "A ringed planet with a moon orbiting in space"
+        },
+        {
+          "kalimat": 7,
+          "3d": "tatasurya",
+          "prompt": "The Sun and planets orbiting in the solar system"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A blue-green ice giant planet glowing softly in space"
+        },
+        {
+          "kalimat": 12,
+          "prompt": "A frozen icy landscape with blue ice under a dark starry sky"
+        },
+        {
+          "kalimat": 15,
+          "3d": "luarangkasa",
+          "prompt": "A planet with thin faint rings and moons in space"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "A small space probe with antenna flying through dark space near a planet"
+        },
+        {
+          "kalimat": 23,
+          "3d": "tatasurya",
+          "prompt": "The solar system with planets orbiting the Sun"
+        },
+        {
+          "kalimat": 27,
+          "prompt": "A child and a parent looking up at the night sky full of stars with a telescope, warm light"
+        }
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PLANET BERBARING MIRING!",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:03",
+          "teks": "6 FAKTA SERU URANUS",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:06",
+          "teks": "#1 MIRING, HAMPIR REBAH",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:13",
+          "teks": "1 HARI = ±17 JAM",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:20",
+          "teks": "#2 SETAHUN = 84 TAHUN",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:31",
+          "teks": "#3 BIRU-HIJAU",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:33",
+          "teks": "GARA-GARA GAS METANA",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:41",
+          "teks": "#4 DINGIN: -195°C",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "0:50",
+          "teks": "#5 13 CINCIN",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:01",
+          "teks": "#6 BARU 1 PESAWAT",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:08",
+          "teks": "VOYAGER 2, TAHUN 1986",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:19",
+          "teks": "RAHASIA MENUNGGU",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:23",
+          "teks": "URANUS BERBARING MIRING",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:25",
+          "teks": "KUIS: PLANET BERBARING?",
+          "visual": "planet Uranus"
+        },
+        {
+          "t": "1:35",
+          "teks": "SUBSCRIBE!",
+          "visual": "planet Uranus"
+        }
+      ],
+      "caption": "Ada planet yang berbaring miring! 6 fakta seru Uranus 🪐",
+      "hashtags": [
+        "#faktaseru",
+        "#uranus",
+        "#luarangkasa"
+      ],
+      "sumber": [
+        {
+          "nama": "NASA Science: Uranus Facts",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        },
+        {
+          "nama": "NASA JPL: Uranus",
+          "url": "https://www2.jpl.nasa.gov/solar_system/planets/uranus_index.html"
+        },
+        {
+          "nama": "NASA Goddard: Uranus",
+          "url": "https://science.gsfc.nasa.gov/690/Uranus.html"
+        },
+        {
+          "nama": "Live Science: Uranus",
+          "url": "https://www.livescience.com/what-is-uranus"
+        },
+        {
+          "nama": "Sky at Night: Uranus facts",
+          "url": "https://www.skyatnightmagazine.com/astrophotography/planets/uranus"
+        },
+        {
+          "nama": "EarthSky: Voyager 2 meets Uranus",
+          "url": "https://earthsky.org/space/voyager-2-meets-uranus-jan-24-1986/"
+        },
+        {
+          "nama": "Space.com: Voyager 2 at Uranus",
+          "url": "https://www.space.com/31761-nasa-voyager-2-uranus-30-years.html"
+        }
+      ],
+      "youtube": {
+        "judul": "🪐 Planet apa yang berputar sambil berbaring? #Shorts",
+        "deskripsi": "Yuk kenali 6 fakta seru Uranus bersama GlitchPlayClips!\n\nFakta serunya:\n1. Uranus miring sekali, hampir rebah ke samping.\n2. Satu tahun di Uranus sekitar 84 tahun Bumi.\n3. Warna biru-hijaunya datang dari gas metana.\n4. Suhu rata-rata udaranya sekitar minus 195 derajat Celsius.\n5. Uranus punya 13 cincin yang redup.\n6. Baru Voyager 2 yang pernah mengunjunginya, tahun 1986.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA, Live Science, Space.com, EarthSky",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "uranus",
+          "planet",
+          "luar angkasa",
+          "tata surya",
+          "fakta planet",
+          "belajar anak",
+          "sains anak"
+        ],
+        "made_for_kids": true
+      }
+    }
+  ]
+}
