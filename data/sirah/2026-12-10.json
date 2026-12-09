@@ -335,7 +335,11 @@
           "nama": "Surat Al-Haqqah - SINDOnews Kalam",
           "url": "https://kalam.sindonews.com/surah/69/al-haqqah"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-01-akhirat-eps-14-catatan-amal-diterima-den.mp4",
+      "poster": "video/sirah/2026-12-10/01-akhirat-eps-14-catatan-amal-diterima-den.jpg",
+      "video_durasi": 92.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 15,
@@ -648,7 +652,11 @@
           "nama": "Jami At-Tirmidzi: The feet of the slave of Allah shall not move - Hadithprophet",
           "url": "https://hadithprophet.com/Hadith-english-60619.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-02-akhirat-eps-15-hisab-lima-pertanyaan-seb.mp4",
+      "poster": "video/sirah/2026-12-10/02-akhirat-eps-15-hisab-lima-pertanyaan-seb.jpg",
+      "video_durasi": 88.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 16,
@@ -959,7 +967,11 @@
           "nama": "Dua kalimat ringan, berat timbangan - Hadits.id",
           "url": "https://www.hadits.id/kumpulan/dua-kalimat-yang-ringan-dilisan-berat-dalam-timbangan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-03-akhirat-eps-16-mizan-dua-kalimat-ringan.mp4",
+      "poster": "video/sirah/2026-12-10/03-akhirat-eps-16-mizan-dua-kalimat-ringan.jpg",
+      "video_durasi": 93.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }

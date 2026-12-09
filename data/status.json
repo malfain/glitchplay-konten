@@ -57,9 +57,9 @@
       "t": "2026-12-09T06:12:26+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 3 video untuk 2026-12-10",
-      "t": "2026-12-10T04:10:04+07:00"
+      "status": "selesai",
+      "aktivitas": "3/3 video jadi, siap di Hasil",
+      "t": "2026-12-10T04:29:15+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -138,6 +138,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T04:29:15+07:00",
+      "agen": "asisten",
+      "pesan": "3/3 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-10T04:22:53+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 3/3: Akhirat Eps 16: Mizan: dua kalimat"
+    },
+    {
+      "t": "2026-12-10T04:16:49+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/3: Akhirat Eps 15: Hisab: lima pertan"
+    },
+    {
+      "t": "2026-12-10T04:10:06+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/3: Akhirat Eps 14: Catatan amal: dite"
+    },
     {
       "t": "2026-12-10T04:10:04+07:00",
       "agen": "asisten",
@@ -417,28 +437,8 @@
       "t": "2026-12-09T05:09:11+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] Tulis naskah bintang & kanguru"
-    },
-    {
-      "t": "2026-12-09T05:09:11+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 tema terverifikasi: bintang, kanguru"
-    },
-    {
-      "t": "2026-12-09T05:08:16+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] Cari fakta bintang & kanguru"
-    },
-    {
-      "t": "2026-12-09T05:08:16+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas ke Divisi YouTube"
-    },
-    {
-      "t": "2026-12-09T04:26:59+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-10T04:10:04+07:00",
+  "updated_at": "2026-12-10T04:29:15+07:00",
   "kesimpulan_t": "2026-12-09T06:12:26+07:00"
 }
