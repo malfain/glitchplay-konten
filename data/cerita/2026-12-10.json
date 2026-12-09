@@ -137,7 +137,13 @@
         "Glitchy: Good thing the Moon is staying right where it is. Thank you, Moon!",
         "Narrator: Look up tonight and say hello. The Moon is working hard for our planet!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-10/kids-2026-12-10-01-moon-disappeared.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-10/kids-2026-12-10-01-moon-disappeared.mp4",
+      "postdun": {
+        "post": "72925089-91df-4a08-b3e9-9e2e0544a452",
+        "t": "2026-12-09T13:37:18+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T07:00:00+07:00"
+      }
     }
   ]
 }
