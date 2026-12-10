@@ -1799,7 +1799,7 @@ const Bell: React.FC<{ size: number; ring: number }> = ({ size, ring }) => (
     <path d="M12 2a1.5 1.5 0 0 0-1.5 1.5v.6A6.5 6.5 0 0 0 5.5 10.5V15l-2 2.5v1h17v-1l-2-2.5v-4.5a6.5 6.5 0 0 0-5-6.4v-.6A1.5 1.5 0 0 0 12 2zm-2.2 17.5a2.3 2.3 0 0 0 4.4 0z" fill="currentColor" />
   </svg>
 );
-const EndCard: React.FC<{ P: Horor3DProps; t: number; tall: boolean }> = ({ P, t, tall }) => {
+export const EndCard: React.FC<{ P: Horor3DProps; t: number; tall: boolean }> = ({ P, t, tall }) => {
   const lt = t - P.beats.endStart;
   const parts = P.ending.big.split(/\*(.+?)\*/);
   const channel = P.ending.channel || "Glitchplay Mistis";

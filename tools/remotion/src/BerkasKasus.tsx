@@ -1,0 +1,926 @@
+import { Audio } from "@remotion/media";
+import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
+import { loadFont as loadElite } from "@remotion/google-fonts/SpecialElite";
+import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
+import { useThree } from "@react-three/fiber";
+import { ThreeCanvas } from "@remotion/three";
+import { useEffect, useMemo, useState } from "react";
+import { AbsoluteFill, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import * as THREE from "three";
+import { z } from "zod";
+import { EndCard, type Horor3DProps } from "./Horor3D";
+import { clamp, ease } from "./OceanStory";
+
+// Glitchplay Mistis — "Berkas Kasus" (user, 10 Des 2026): a mystical case told as an investigation file, 9:16, 2–3 min.
+// Illustrated 2.5D: the places are small isometric dioramas (orthographic camera, matte toon shading, warm practical
+// lights, real shadows, fog, slow drift and push-ins); the evidence lives on one big 3D corkboard (paper cards with a
+// little curl and soft shadows, pins, tape, red string as real geometry) that the camera glides across, so the board
+// fills up from panel to panel. Typewriter cards, rubber stamps, captions and the brand mark are 2D on top.
+// Own design language: Mistis red (#e0262b), Special Elite (typewriter) + Oswald (titles), a cream paper, a small
+// "GLITCHPLAY MISTIS · BERKAS KASUS" tab. Driven by tools/berkas_kasus.py (Whisper word timings).
+const { fontFamily: ELITE } = loadElite("normal", { weights: ["400"], subsets: ["latin"] });
+const { fontFamily: OSWALD } = loadOswald("normal", { weights: ["500", "700"], subsets: ["latin"] });
+const { fontFamily: INTER } = loadInter("normal", { weights: ["700", "900"], subsets: ["latin"] });
+
+const RED = "#e0262b";
+const PAPER = "#ece3cf";
+const INK = "#1d1a16";
+const PI = Math.PI;
+const NEVER = 1e6;
+type V3 = [number, number, number];
+
+const word = z.object({ w: z.string(), s: z.number(), e: z.number() });
+const item = z.object({ n: z.number().optional(), ikon: z.string(), label: z.string(), kata: z.string().optional(), t: z.number().optional() });
+export const berkasSchema = z.object({
+  audio: z.string().nullable(),
+  total: z.number(),
+  title: z.string(),
+  seri: z.string(),
+  nomor: z.number(),
+  dasar: z.enum(["fiksi", "legenda"]),
+  sumber: z.array(z.object({ nama: z.string(), url: z.string() })),
+  panels: z.array(z.object({ id: z.string(), start: z.number(), end: z.number(), lines: z.array(z.number()), k: z.number() })),
+  lines: z.array(z.object({
+    text: z.string(), start: z.number(), end: z.number(), panel: z.string(), words: z.array(word),
+    kartu: z.object({ teks: z.string(), t: z.number(), sub: z.string() }).optional(),
+    stempel: z.object({ teks: z.string(), t: z.number() }).optional(),
+    nums: z.array(z.object({ n: z.number(), t: z.number() })).optional(),
+    bisik: z.boolean().optional(),
+    saksi: z.object({ nama: z.string(), umur: z.string(), peran: z.string() }).optional(),
+    catatan: z.array(z.string()).optional(),
+    bukti: z.array(item).optional(),
+    teori: z.object({ label: z.string(), ikon: z.string(), catatan: z.string() }).optional(),
+    langkah: z.array(item).optional(),
+    label: z.string().optional(),
+  })),
+  beats: z.object({ cards: z.array(z.number()), stamps: z.array(z.number()), nums: z.array(z.any()), glitches: z.array(z.object({ t: z.number(), d: z.number() })),
+    pins: z.array(z.number()), cut: z.number(), endStart: z.number(), fileCard: z.number() }),
+  ending: z.object({ big: z.string(), sub: z.string(), channel: z.string().optional(), handle: z.string().optional(), tagline: z.string().optional(), cta: z.enum(["follow", "subscribe"]).optional() }),
+  at: z.number().optional(),
+  cover: z.boolean().optional(),
+});
+export type BerkasProps = z.infer<typeof berkasSchema>;
+type Line = BerkasProps["lines"][number];
+
+const c01 = (x: number) => Math.max(0, Math.min(1, x));
+const after = (t: number, at: number, dur = 0.8) => (at >= NEVER ? 0 : interpolate(t, [at, at + dur], [0, 1], ease));
+const pop = (t: number, at: number) => (t < at ? 0 : interpolate(t, [at, at + 0.18, at + 0.3], [0, 1.08, 1], clamp));
+const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
+const mixV = (a: V3, b: V3, k: number): V3 => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
+// first time a word matching re is spoken in these lines (after `from`)
+const wordAt = (P: BerkasProps, idx: number[], re: RegExp, from = 0) => {
+  for (const i of idx) for (const w of P.lines[i].words) if (w.s >= from && re.test(w.w.toLowerCase().replace(/[^a-z0-9]/g, ""))) return w.s;
+  return NEVER;
+};
+
+// fonts must be in before any canvas texture draws text
+const useFontsReady = () => {
+  const [ok, setOk] = useState(false);
+  const [h] = useState(() => delayRender("berkas fonts"));
+  useEffect(() => {
+    Promise.all([`40px "${ELITE}"`, `700 40px "${OSWALD}"`].map((f) => document.fonts.load(f))).then(() => { setOk(true); continueRender(h); });
+  }, [h]);
+  return ok;
+};
+
+// ---------------------------------------------------------------- materials (matte toon)
+let GRAD: THREE.DataTexture | null = null;
+const grad = () => {
+  if (!GRAD) {
+    GRAD = new THREE.DataTexture(new Uint8Array([70, 140, 205, 255]), 4, 1, THREE.RedFormat);
+    GRAD.minFilter = GRAD.magFilter = THREE.NearestFilter;
+    GRAD.needsUpdate = true;
+  }
+  return GRAD;
+};
+const T: React.FC<{ c: string; e?: string; ei?: number; o?: number; map?: THREE.Texture; side?: THREE.Side }> = ({ c, e, ei = 0, o, map, side }) => (
+  <meshToonMaterial color={c} gradientMap={grad()} emissive={e ?? "#000"} emissiveIntensity={ei} transparent={o !== undefined} opacity={o ?? 1} map={map} side={side} />
+);
+const Bx: React.FC<{ p: V3; s: V3; c: string; rot?: V3; e?: string; ei?: number; cast?: boolean; o?: number }> = ({ p, s, c, rot, e, ei, cast = true, o }) => (
+  <mesh position={p} rotation={rot} castShadow={cast} receiveShadow><boxGeometry args={s} /><T c={c} e={e} ei={ei} o={o} /></mesh>
+);
+const Cyl: React.FC<{ p: V3; r: number; h: number; c: string; rot?: V3; r2?: number; seg?: number; e?: string; ei?: number }> = ({ p, r, h, c, rot, r2, seg = 16, e, ei }) => (
+  <mesh position={p} rotation={rot} castShadow receiveShadow><cylinderGeometry args={[r2 ?? r, r, h, seg]} /><T c={c} e={e} ei={ei} /></mesh>
+);
+// a square pyramid roof (4-sided cone turned 45°): half-width w, height h, base at y
+const Roof: React.FC<{ p: V3; w: number; h: number; c: string; sx?: number }> = ({ p, w, h, c, sx = 1 }) => (
+  <mesh position={[p[0], p[1] + h / 2, p[2]]} rotation={[0, PI / 4, 0]} scale={[sx, 1, 1]} castShadow receiveShadow><coneGeometry args={[w * Math.SQRT2, h, 4, 1]} /><T c={c} /></mesh>
+);
+const Glow: React.FC<{ p: V3; s: V3; c: string; o?: number; rot?: V3 }> = ({ p, s, c, o = 1, rot }) => (
+  <mesh position={p} rotation={rot}><boxGeometry args={s} /><meshBasicMaterial color={c} transparent={o < 1} opacity={o} toneMapped={false} /></mesh>
+);
+
+const useCanvasTex = (key: string, draw: (g: CanvasRenderingContext2D, w: number, h: number) => void, w = 512, h = 512) =>
+  useMemo(() => {
+    const cv = document.createElement("canvas");
+    cv.width = w;
+    cv.height = h;
+    draw(cv.getContext("2d") as CanvasRenderingContext2D, w, h);
+    const tx = new THREE.CanvasTexture(cv);
+    tx.colorSpace = THREE.SRGBColorSpace;
+    tx.anisotropy = 8;
+    return tx;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key, w, h]);
+
+// ---------------------------------------------------------------- the diorama camera (orthographic, isometric, slow drift)
+const IsoCam: React.FC<{ target: V3; zoom: number; az?: number; el?: number; t: number }> = ({ target, zoom, az = PI / 4, el = 0.62, t }) => {
+  const { camera, size } = useThree();
+  const a = az + Math.sin(t * 0.11) * 0.035;
+  const d = 40;
+  camera.position.set(target[0] + Math.sin(a) * Math.cos(el) * d, target[1] + Math.sin(el) * d, target[2] + Math.cos(a) * Math.cos(el) * d);
+  camera.lookAt(target[0], target[1], target[2]);
+  const cam = camera as THREE.OrthographicCamera;
+  const z = zoom * (size.width / 1080);
+  if (cam.zoom !== z) {
+    cam.zoom = z;
+    cam.updateProjectionMatrix();
+  }
+  return null;
+};
+
+// ---------------------------------------------------------------- set pieces
+const Tree: React.FC<{ p: V3; s?: number; c?: string }> = ({ p, s = 1, c = "#1b2a22" }) => (
+  <group position={p} scale={s}>
+    <Cyl p={[0, 0.7, 0]} r={0.12} r2={0.08} h={1.4} c="#2c2219" />
+    {[[0, 1.7, 0, 0.75], [0.35, 1.45, 0.2, 0.55], [-0.3, 1.5, -0.2, 0.55], [0.05, 2.15, 0.05, 0.5]].map(([x, y, zz, r], i) => (
+      <mesh key={i} position={[x, y, zz]} castShadow receiveShadow><icosahedronGeometry args={[r, 0]} /><T c={c} /></mesh>
+    ))}
+  </group>
+);
+const Palm: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
+  <group position={p} scale={s}>
+    {Array.from({ length: 6 }).map((_, i) => <Cyl key={i} p={[i * 0.04, 0.3 + i * 0.55, 0]} r={0.09} r2={0.08} h={0.58} c="#3a2e22" rot={[0, 0, -0.06]} />)}
+    {Array.from({ length: 7 }).map((_, i) => (
+      <group key={i} position={[0.26, 3.4, 0]} rotation={[0, (i / 7) * PI * 2, 0]}>
+        <mesh position={[0.6, -0.15, 0]} rotation={[0, 0, -0.45]} castShadow><boxGeometry args={[1.3, 0.03, 0.28]} /><T c="#1e2c1f" /></mesh>
+      </group>
+    ))}
+  </group>
+);
+const Lamp: React.FC<{ p: V3; i?: number; c?: string }> = ({ p, i = 1, c = "#ffb15e" }) => (
+  <group position={p}>
+    <Cyl p={[0, 1.4, 0]} r={0.05} h={2.8} c="#1c1c1e" />
+    <Bx p={[0.25, 2.8, 0]} s={[0.55, 0.05, 0.05]} c="#1c1c1e" />
+    <Glow p={[0.48, 2.7, 0]} s={[0.12, 0.08, 0.12]} c={i > 0.1 ? "#ffd9a0" : "#333"} />
+    <pointLight position={[0.48, 2.55, 0]} color={c} intensity={9 * i} distance={7} decay={1.6} />
+  </group>
+);
+const Fence: React.FC<{ from: V3; to: V3; h?: number; c?: string }> = ({ from, to, h = 0.7, c = "#4a3a2a" }) => {
+  const n = Math.max(2, Math.round(Math.hypot(to[0] - from[0], to[2] - from[2]) / 0.35));
+  const ang = Math.atan2(to[0] - from[0], to[2] - from[2]);
+  const len = Math.hypot(to[0] - from[0], to[2] - from[2]);
+  const mid = mixV(from, to, 0.5);
+  return (
+    <group>
+      {Array.from({ length: n + 1 }).map((_, i) => <Bx key={i} p={[...mixV(from, to, i / n).slice(0, 1), h / 2, mixV(from, to, i / n)[2]] as V3} s={[0.07, h, 0.07]} c={c} />)}
+      <Bx p={[mid[0], h * 0.75, mid[2]]} s={[0.04, 0.05, len]} rot={[0, ang, 0]} c={c} />
+      <Bx p={[mid[0], h * 0.35, mid[2]]} s={[0.04, 0.05, len]} rot={[0, ang, 0]} c={c} />
+    </group>
+  );
+};
+// an island chunk of ground: grass top, earth sides (the diorama "slab")
+const Slab: React.FC<{ w: number; d: number; h?: number; top?: string; side?: string; y?: number }> = ({ w, d, h = 1.2, top = "#26302a", side = "#2a2018", y = 0 }) => (
+  <group>
+    <Bx p={[0, y - h / 2 - 0.05, 0]} s={[w, h, d]} c={side} />
+    <Bx p={[0, y - 0.03, 0]} s={[w + 0.02, 0.08, d + 0.02]} c={top} />
+  </group>
+);
+
+// sound rings: the gamelan playing on its own (pale rings spreading over the floor)
+const Rings: React.FC<{ p: V3; t: number; on: number; c?: string }> = ({ p, t, on, c = "#f3dfb0" }) => (
+  <group position={p}>
+    {[0, 1, 2].map((i) => {
+      const k = ((t * 0.45 + i / 3) % 1);
+      return (
+        <mesh key={i} rotation={[-PI / 2, 0, 0]} scale={0.4 + k * 3.2}>
+          <ringGeometry args={[0.95, 1.0, 64]} /><meshBasicMaterial color={c} transparent opacity={on * (1 - k) * 0.75} toneMapped={false} depthWrite={false} />
+        </mesh>
+      );
+    })}
+  </group>
+);
+
+// gamelan: gong on its carved stand, two saron, bonang, kendang. ghost = pale see-through outline version
+const Gamelan: React.FC<{ ghost?: number; gone?: number }> = ({ ghost, gone = 0 }) => {
+  const m = (c: string) => (ghost !== undefined ? <meshBasicMaterial color="#cfe0ff" transparent opacity={ghost * 0.55} toneMapped={false} depthWrite={false} /> : <T c={c} />);
+  const bronze = "#b08740", wood = "#6a2a1d", gold = "#a5833f";
+  const B2: React.FC<{ p: V3; s: V3; c: string }> = ({ p, s, c }) => <mesh position={p} castShadow={ghost === undefined} receiveShadow><boxGeometry args={s} />{m(c)}</mesh>;
+  return (
+    <group position={[0, -gone * 6, 0]} visible={gone < 0.99}>
+      {/* gong stand */}
+      {[-0.95, 0.95].map((x) => <B2 key={x} p={[x, 0.75, -1.5]} s={[0.14, 1.5, 0.14]} c={wood} />)}
+      <B2 p={[0, 1.55, -1.5]} s={[2.3, 0.18, 0.16]} c={wood} />
+      <B2 p={[0, 1.7, -1.5]} s={[1.5, 0.1, 0.12]} c={gold} />
+      <mesh position={[0, 0.95, -1.5]} rotation={[PI / 2, 0, 0]} castShadow={ghost === undefined}><cylinderGeometry args={[0.55, 0.55, 0.09, 32]} />{m(bronze)}</mesh>
+      <mesh position={[0, 0.95, -1.43]}><sphereGeometry args={[0.13, 16, 12]} />{m("#c99a4a")}</mesh>
+      {/* saron x2 */}
+      {[-1.25, 1.25].map((x) => (
+        <group key={x} position={[x, 0, 0.2]}>
+          <B2 p={[0, 0.22, 0]} s={[1.2, 0.36, 0.5]} c={wood} />
+          {Array.from({ length: 7 }).map((_, i) => <B2 key={i} p={[-0.48 + i * 0.16, 0.43, 0]} s={[0.12, 0.04, 0.42]} c={bronze} />)}
+        </group>
+      ))}
+      {/* bonang */}
+      <group position={[0, 0, 1.25]}>
+        <B2 p={[0, 0.25, 0]} s={[1.9, 0.12, 0.7]} c={wood} />
+        {[-0.18, 0.18].map((zz) => Array.from({ length: 5 }).map((_, i) => (
+          <mesh key={`${zz}${i}`} position={[-0.72 + i * 0.36, 0.38, zz]}><sphereGeometry args={[0.11, 12, 8, 0, PI * 2, 0, PI / 2]} />{m(bronze)}</mesh>
+        )))}
+      </group>
+      <mesh position={[1.95, 0.25, 1.1]} rotation={[0, 0, PI / 2]} castShadow={ghost === undefined}><cylinderGeometry args={[0.18, 0.22, 0.75, 16]} />{m("#7a5232")}</mesh>
+    </group>
+  );
+};
+
+// the joglo pendopo on its stone platform, inside a low fence with a padlocked gate
+type PendopoMode = "malam" | "pagi" | "kosong" | "potong";
+const Pendopo: React.FC<{ t: number; mode: PendopoMode; lamp?: number; ring?: number; ghost?: number; fallen?: number; gone?: number; children?: React.ReactNode }> = ({ t, mode, lamp = 0, ring = 0, ghost, fallen = 0, gone = 0, children }) => {
+  const wood = "#5a3e2a", stone = mode === "pagi" ? "#8a857a" : "#5d5a54", roof = "#3b302c";
+  const ph = mode === "potong" ? 1.1 : 0.7;
+  return (
+    <group>
+      {/* platform: in the cutaway its front is open and shows the hollow underneath */}
+      {mode === "potong" ? (
+        <>
+          <Bx p={[0, ph / 2, -3.3]} s={[7, ph, 0.4]} c={stone} />
+          <Bx p={[-3.3, ph / 2, 0]} s={[0.4, ph, 7]} c={stone} />
+          <Bx p={[3.3, ph / 2, 0]} s={[0.4, ph, 7]} c={stone} />
+          <Bx p={[0, 0.02, 0]} s={[6.4, 0.04, 6.4]} c="#1d1a17" />
+          <Bx p={[0, ph - 0.03, -0.5]} s={[6.6, 0.06, 5.6]} c="#5b4330" />
+        </>
+      ) : <Bx p={[0, ph / 2, 0]} s={[7, ph, 7]} c={stone} />}
+      <Bx p={[0, ph + 0.02, 0]} s={[6.6, 0.05, 6.6]} c="#5b4330" cast={false} o={mode === "potong" ? 0 : undefined} />
+      {[0, 1].map((i) => <Bx key={i} p={[0, (ph / 3) * (i + 0.5), 3.75 + (1 - i) * 0.35]} s={[2.0, ph / 3 * (i + 1), 0.4]} c={stone} />)}
+      {/* pillars: 12 outer, 4 tall inner (soko guru) */}
+      {[-3, -1, 1, 3].flatMap((x) => [-3, 3].map((zz) => <Bx key={`a${x}${zz}`} p={[x, ph + 1.3, zz]} s={[0.2, 2.6, 0.2]} c={wood} />))}
+      {[-1, 1].flatMap((zz) => [-3, 3].map((x) => <Bx key={`b${x}${zz}`} p={[x, ph + 1.3, zz]} s={[0.2, 2.6, 0.2]} c={wood} />))}
+      {[-1, 1].flatMap((x) => [-1, 1].map((zz) => <Bx key={`c${x}${zz}`} p={[x, ph + 1.8, zz]} s={[0.24, 3.6, 0.24]} c={wood} />))}
+      {/* roof: wide lower tier, steep upper tier (joglo), carved ridge */}
+      <Bx p={[0, ph + 2.62, 0]} s={[6.7, 0.1, 6.7]} c="#3a2a1e" />
+      <Roof p={[0, ph + 2.65, 0]} w={4.3} h={1.15} c={roof} />
+      <Roof p={[0, ph + 3.1, 0]} w={2.0} h={2.1} c={roof} sx={1.25} />
+      <Bx p={[0, ph + 5.25, 0]} s={[1.2, 0.08, 0.08]} c="#2a201a" />
+      {/* the gamelan, a little oil lamp, the fallen guard */}
+      <group position={[0, ph + 0.05, 0]}>
+        {mode !== "kosong" ? <Gamelan gone={gone} /> : null}
+        {ghost ? <Gamelan ghost={ghost} /> : null}
+        {lamp > 0 ? (
+          <group position={[2.4, 0, -2.4]}>
+            <Cyl p={[0, 0.12, 0]} r={0.08} r2={0.05} h={0.24} c="#6b4b22" />
+            <Glow p={[0, 0.3, 0]} s={[0.05, 0.1, 0.05]} c="#ffcf7a" o={lamp} />
+            <pointLight position={[0, 0.5, 0]} color="#ff9e45" intensity={16 * lamp * (0.9 + 0.1 * Math.sin(t * 11))} distance={9} decay={1.5} castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.002} />
+          </group>
+        ) : null}
+        {fallen > 0 ? (
+          <group position={[0.55, 0.12, 0.55]} rotation={[0, 0.7, 0]}>
+            <mesh rotation={[0, 0, PI / 2]} castShadow><capsuleGeometry args={[0.17, 0.95, 6, 12]} /><T c="#5b5146" /></mesh>
+            <mesh position={[0.78, 0.02, 0]} castShadow><sphereGeometry args={[0.15, 16, 12]} /><T c="#a47d5c" /></mesh>
+            <Bx p={[-0.75, 0, 0.12]} s={[0.35, 0.08, 0.14]} c="#2a2a2a" />
+            <mesh rotation={[-PI / 2, 0, 0]} position={[0.1, -0.1, 0]}><ringGeometry args={[1.05, 1.13, 64]} /><meshBasicMaterial color={RED} transparent opacity={fallen * (0.65 + 0.35 * Math.sin(t * 5))} toneMapped={false} /></mesh>
+          </group>
+        ) : null}
+        <Rings p={[0, 0.12, 0]} t={t} on={ring} />
+        {children}
+      </group>
+    </group>
+  );
+};
+
+// the whole pendopo diorama: slab, fence + padlocked gate, path, trees, street lamp, moon/sun light
+const PendopoDiorama: React.FC<{ t: number; mode: PendopoMode; lamp?: number; ring?: number; ghost?: number; fallen?: number; lock?: number; gone?: number; street?: number; children?: React.ReactNode }> = ({ t, mode, lamp, ring, ghost, fallen, lock = 0, gone, street = 1, children }) => {
+  const day = mode === "pagi";
+  return (
+    <>
+      <hemisphereLight args={[day ? "#cfd8e4" : "#6a80c4", day ? "#4a4438" : "#1c1a24", day ? 1.5 : 1.6]} />
+      <directionalLight position={[8, 6, 10]} color={day ? "#ffffff" : "#6f83c4"} intensity={day ? 0.4 : 0.9} />
+      <directionalLight position={day ? [-10, 16, 8] : [-9, 14, 5]} color={day ? "#fff1dc" : "#a9bcff"} intensity={day ? 2.4 : 2.6} castShadow shadow-mapSize={[2048, 2048]}
+        shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-bias={-0.0006} shadow-radius={3} />
+      <Slab w={16} d={16} top={day ? "#4f5a45" : "#1f2822"} side={day ? "#4a3a2a" : "#241b14"} />
+      {/* stone path from the gate to the edge */}
+      {Array.from({ length: 6 }).map((_, i) => <Bx key={i} p={[(random(`sp${i}`) - 0.5) * 0.3, 0.03, 4.9 + i * 0.55]} s={[0.9, 0.05, 0.42]} c={day ? "#9a948a" : "#3b3934"} cast={false} />)}
+      <Pendopo t={t} mode={mode} lamp={lamp} ring={ring} ghost={ghost} fallen={fallen} gone={gone}>{children}</Pendopo>
+      {/* low fence round the platform, a gate with a padlock in front */}
+      <Fence from={[-4.6, 0, -4.6]} to={[4.6, 0, -4.6]} />
+      <Fence from={[-4.6, 0, -4.6]} to={[-4.6, 0, 4.6]} />
+      <Fence from={[4.6, 0, -4.6]} to={[4.6, 0, 4.6]} />
+      <Fence from={[-4.6, 0, 4.6]} to={[-0.9, 0, 4.6]} />
+      <Fence from={[0.9, 0, 4.6]} to={[4.6, 0, 4.6]} />
+      {[-0.45, 0.45].map((x) => <Bx key={x} p={[x, 0.45, 4.6]} s={[0.86, 0.9, 0.06]} c="#5a4430" />)}
+      <group position={[0, 0.55, 4.66]}>
+        <Bx p={[0, 0, 0]} s={[0.16, 0.18, 0.06]} c="#8a7a50" />
+        <mesh position={[0, 0.12, 0]}><torusGeometry args={[0.06, 0.015, 8, 16, PI]} /><T c="#9a9a9a" /></mesh>
+        {lock > 0 ? <mesh position={[0, 0, 0.05]}><ringGeometry args={[0.3, 0.34, 48]} /><meshBasicMaterial color={RED} transparent opacity={lock} toneMapped={false} /></mesh> : null}
+      </group>
+      <Tree p={[-6.2, 0, -5.8]} s={1.5} />
+      <Tree p={[6.0, 0, -6.2]} s={1.25} />
+      <Tree p={[-6.3, 0, 5.6]} s={1.1} />
+      <Palm p={[6.3, 0, -2.0]} s={1.1} />
+      <Lamp p={[2.0, 0, 6.6]} i={day ? 0 : street} />
+      {day ? null : <Stars />}
+    </>
+  );
+};
+const Stars: React.FC = () => (
+  <>{Array.from({ length: 60 }).map((_, i) => <Glow key={i} p={[-30 + random(`sx${i}`) * 60, 18 + random(`sy${i}`) * 14, -30 + random(`sz${i}`) * 10]} s={[0.06, 0.06, 0.06]} c="#c9d4ff" o={0.4 + random(`so${i}`) * 0.5} />)}</>
+);
+
+// a village house: plaster walls, a pyramid tile roof, lit windows (warm light spills on the ground)
+const House: React.FC<{ p: V3; rot?: number; lit?: number; s?: number; wall?: string }> = ({ p, rot = 0, lit = 1, s = 1, wall = "#5d554b" }) => (
+  <group position={p} rotation={[0, rot, 0]} scale={s}>
+    <Bx p={[0, 0.65, 0]} s={[1.8, 1.3, 1.4]} c={wall} />
+    <Roof p={[0, 1.3, 0]} w={1.15} h={0.95} c="#3d2722" sx={1.28} />
+    <Bx p={[0, 0.45, 0.71]} s={[0.36, 0.8, 0.02]} c="#2a1d14" />
+    {[-0.55, 0.55].map((x) => <Glow key={x} p={[x, 0.75, 0.71]} s={[0.3, 0.3, 0.02]} c={lit > 0.05 ? "#ffc773" : "#1b1d22"} o={0.35 + 0.65 * lit} />)}
+    {lit > 0.05 ? <pointLight position={[0, 0.8, 1.2]} color="#ff9e4a" intensity={2.2 * lit} distance={3.4} decay={1.6} /> : null}
+  </group>
+);
+
+// ---------------------------------------------------------------- diorama scenes
+type SceneArgs = { t: number; lt: number; d: number; P: BerkasProps; idx: number[]; k: number };
+
+const HookPendopo: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const second = P.lines[idx[1] ?? idx[0]]?.start ?? NEVER;
+  const fall = after(t, second + 0.4, 1.0);
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  return (
+    <>
+      <IsoCam t={t} target={mixV([0, 1.9, 0.6], [0.4, 1.3, 0.7], fall)} zoom={lerp(92, 122, push)} el={0.36} />
+      <PendopoDiorama t={t} mode="malam" lamp={0.8} ring={1 - fall * 0.7} fallen={fall} />
+    </>
+  );
+};
+const PagiDitemukan: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const lockAt = wordAt(P, idx, /gembok|tergembok/);
+  const lock = after(t, lockAt, 0.5);
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  return (
+    <>
+      <IsoCam t={t} target={mixV([0.3, 1.4, 1.2], [0, 0.7, 3.6], lock)} zoom={lerp(100, 132, push)} el={0.42} />
+      <PendopoDiorama t={t} mode="pagi" fallen={1} lock={lock} />
+    </>
+  );
+};
+const PendopoKosong: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const whisper = P.lines.find((l, i) => idx.includes(i) && l.bisik)?.start ?? NEVER;
+  const g = after(t, whisper - 0.2, 1.2);
+  const flick = g > 0 ? (random(`gk${Math.floor(t * 14)}`) > 0.35 ? 1 : 0.2) : 0;
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  return (
+    <>
+      <IsoCam t={t} target={[0, 1.6, 0.4]} zoom={lerp(92, 135, push)} az={PI / 4 + 0.08} el={0.34} />
+      <PendopoDiorama t={t} mode="kosong" ring={0.6 + 0.4 * g} ghost={g * flick} street={0.7} />
+    </>
+  );
+};
+
+const DesaMalam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const hear = wordAt(P, idx, /mendengar|suara/);
+  const wake = after(t, hear, 1.2);
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const houses: [V3, number, number][] = [[[-4.5, 0, 3.5], 0.2, 1], [[-1.8, 0, 4.4], -0.1, 0], [[2.2, 0, 3.8], 0.3, 1], [[-4.2, 0.7, 0.2], 0.1, 0],
+    [[-0.6, 0.7, 0.8], -0.2, 1], [[3.6, 0.7, 0.4], 0.15, 0], [[-2.5, 1.4, -3.0], 0.05, 0], [[1.4, 1.4, -2.6], -0.25, 1]];
+  return (
+    <>
+      <IsoCam t={t} target={mixV([0, 1.2, 0.5], [1.5, 2.0, -3.5], wake * 0.6)} zoom={lerp(72, 88, push)} />
+      <hemisphereLight args={["#5d72b0", "#16141c", 1.2]} />
+      <directionalLight position={[8, 6, 10]} color="#6f83c4" intensity={0.8} />
+      <directionalLight position={[-9, 14, 4]} color="#a9bcff" intensity={2.4} castShadow shadow-mapSize={[2048, 2048]}
+        shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} shadow-bias={-0.0006} />
+      {/* terraces climbing the slope, mountains behind */}
+      <Slab w={14} d={16} top="#1e2a22" />
+      <Bx p={[0, 0.35, -2.0]} s={[14, 0.7, 12]} c="#212d24" />
+      <Bx p={[0, 1.05, -5.0]} s={[14, 0.7, 6]} c="#24301f" />
+      <Bx p={[0, 1.75, -7.0]} s={[14, 0.7, 2]} c="#263324" />
+      {[[-8, -16, 9], [2, -18, 12], [11, -15, 8]].map(([x, zz, h], i) => (
+        <mesh key={i} position={[x, h / 2 - 1, zz]}><coneGeometry args={[h * 0.9, h, 5]} /><T c={["#151b2b", "#121828", "#171e2f"][i]} /></mesh>
+      ))}
+      {/* a winding path up to the pendopo */}
+      {Array.from({ length: 14 }).map((_, i) => <Bx key={i} p={[Math.sin(i * 0.6) * 1.2 + 0.5, 0.03 + (i > 4 ? 0.7 : 0) + (i > 9 ? 0.7 : 0), 6 - i * 0.95]} s={[1.0, 0.05, 0.9]} c="#3a352d" cast={false} />)}
+      {houses.map(([p, r, lit], i) => <House key={i} p={p} rot={r} lit={Math.max(lit, i % 3 === 1 ? wake : 0)} s={0.95} />)}
+      <Palm p={[4.8, 0, 5.4]} s={0.9} />
+      <Palm p={[-6, 0.7, -1.8]} s={0.9} />
+      <Tree p={[5.8, 0.7, -2.6]} s={1.0} />
+      <Tree p={[-5.8, 0, 6.0]} s={0.9} />
+      <Lamp p={[1.6, 0, 5.6]} i={0.8} />
+      {/* the old pendopo at the end of the village, far up the slope */}
+      <group position={[3.6, 2.1, -6.8]} scale={0.32}>
+        <Pendopo t={t} mode="malam" lamp={0.3} ring={wake} />
+      </group>
+      <pointLight position={[3.6, 3.2, -6.8]} color="#ffd08a" intensity={2 * wake} distance={5} decay={1.4} />
+      <Stars />
+    </>
+  );
+};
+
+// the reconstruction: the pendopo cut open (speaker + recorder under the stage, a cable to the shed), the shed with an
+// old generator leaking smoke into the pendopo, numbered red evidence markers on each spoken step; then the real
+// bronze lifted out to a pick-up by the road, a "TIRUAN" tag on the copies
+const Marker: React.FC<{ p: V3; n: number; on: number }> = ({ p, n, on }) => {
+  const tex = useCanvasTex(`mk${n}`, (g, W, H) => {
+    g.fillStyle = RED; g.fillRect(0, 0, W, H);
+    g.fillStyle = "#fff"; g.font = `700 ${H * 0.72}px "${OSWALD}"`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(String(n), W / 2, H * 0.55);
+  }, 128, 128);
+  if (on <= 0) return null;
+  return (
+    <group position={p} scale={on}>
+      {[-1, 1].map((s) => (
+        <mesh key={s} position={[0, 0.22, s * 0.09]} rotation={[s * 0.38, 0, 0]} castShadow><planeGeometry args={[0.36, 0.46]} /><meshToonMaterial map={tex} gradientMap={grad()} side={THREE.DoubleSide} /></mesh>
+      ))}
+      <pointLight position={[0, 0.6, 0.4]} color="#ff4a3a" intensity={0.9} distance={1.6} decay={1.5} />
+    </group>
+  );
+};
+const Rekonstruksi: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const steps = idx.flatMap((i) => P.lines[i].langkah ?? []);
+  const at = (n: number) => steps.find((s) => s.n === n)?.t ?? NEVER;
+  const smoke = after(t, at(4), 2.0);
+  const lift = after(t, at(6) - 0.2, 2.6);
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const focus: V3 = t >= at(5) ? [1.5, 1.2, 4.5] : t >= at(3) ? [3.2, 1.0, -3.6] : [-0.6, 0.6, 2.4];
+  const camT = useMemo(() => ({ from: [0, 1.4, 0.5] as V3 }), []);
+  const k = interpolate(lt, [0, 1.5], [0, 1], ease);
+  const cable = useMemo(() => new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(-0.9, 0.15, 2.4), new THREE.Vector3(1.5, 0.05, 1.0), new THREE.Vector3(4.2, 0.05, -1.5), new THREE.Vector3(5.2, 0.15, -3.2)]), 40, 0.035, 6), []);
+  const smokePath = (u: number): V3 => [lerp(5.4, 0.6, u), 1.3 + Math.sin(u * PI) * 0.8, lerp(-3.4, -0.2, u)];
+  const posOf: Record<string, V3> = { speaker: [-1.4, 0.05, 2.6], rekaman: [-0.4, 0.05, 2.9], genset: [4.2, 0.05, -2.2], asap: [2.4, 0.05, -1.2], tiruan: [-1.6, 1.2, 1.6], truk: [3.6, 0.05, 6.2] };
+  return (
+    <>
+      <IsoCam t={t} target={mixV(camT.from, focus, k)} zoom={lerp(84, 104, push)} az={PI / 4 - 0.12} el={0.45} />
+      <PendopoDiorama t={t} mode="potong" lamp={0.5} gone={lift}>
+        {/* the copies left behind get a red tag */}
+        {t >= at(5) ? <Glow p={[-1.25, 0.7, 0.2]} s={[0.42, 0.18, 0.02]} c={RED} /> : null}
+      </PendopoDiorama>
+      {/* under the stage: speaker + tape recorder */}
+      <group position={[-1.4, 0.05, 2.4]}>
+        <Bx p={[0, 0.35, 0]} s={[0.6, 0.7, 0.5]} c="#16161a" />
+        {[0.15, -0.12].map((y, i) => <mesh key={i} position={[0, 0.35 + y, 0.26]}><circleGeometry args={[i ? 0.17 : 0.1, 24]} /><T c="#2c2c33" /></mesh>)}
+      </group>
+      <group position={[-0.4, 0.05, 2.8]}>
+        <Bx p={[0, 0.12, 0]} s={[0.7, 0.24, 0.42]} c="#3b3a36" />
+        {[-0.16, 0.16].map((x) => <mesh key={x} position={[x, 0.25, 0]} rotation={[-PI / 2, 0, 0]}><circleGeometry args={[0.1, 20]} /><T c="#cfc9b8" /></mesh>)}
+      </group>
+      <mesh geometry={cable} castShadow><T c="#111" /></mesh>
+      {/* the shed (open front) with the generator and a jerrycan */}
+      <group position={[5.0, 0, -3.0]}>
+        <Bx p={[0, 0.9, -1.0]} s={[2.6, 1.8, 0.12]} c="#4a4238" />
+        <Bx p={[-1.25, 0.9, 0]} s={[0.12, 1.8, 2.1]} c="#4a4238" />
+        <Bx p={[0, 1.85, 0]} s={[2.8, 0.1, 2.3]} c="#3a2620" rot={[0.12, 0, 0]} />
+        <Bx p={[0, 0.3, -0.2]} s={[1.0, 0.6, 0.62]} c="#7a6a3a" />
+        <Bx p={[0, 0.66, -0.2]} s={[0.7, 0.14, 0.4]} c="#3c3a34" />
+        <Cyl p={[0.4, 0.9, -0.3]} r={0.05} h={0.5} c="#2a2a2a" />
+        <Bx p={[-0.8, 0.25, 0.4]} s={[0.36, 0.5, 0.22]} c="#a5291f" />
+      </group>
+      {Array.from({ length: 16 }).map((_, i) => {
+        const u = ((t * 0.12 + i / 16) % 1);
+        const p = smokePath(u);
+        return smoke > 0 ? <mesh key={i} position={p} scale={0.25 + u * 0.6}><sphereGeometry args={[1, 10, 8]} /><meshBasicMaterial color="#9aa0a8" transparent opacity={smoke * 0.18 * Math.sin(u * PI)} depthWrite={false} /></mesh> : null;
+      })}
+      {/* the pick-up by the road; the gamelan goes up into it */}
+      <group position={[3.2, 0, 7.0]} rotation={[0, -0.3, 0]}>
+        <Bx p={[0, 0.45, 0]} s={[2.6, 0.45, 1.2]} c="#2c3238" />
+        <Bx p={[-0.75, 0.9, 0]} s={[1.0, 0.5, 1.1]} c="#2c3238" />
+        <Glow p={[-1.28, 0.9, 0]} s={[0.02, 0.32, 0.9]} c="#1a2a3a" />
+        {[-0.85, 0.85].map((x) => [-0.6, 0.6].map((zz) => <Cyl key={`${x}${zz}`} p={[x, 0.22, zz]} r={0.22} h={0.16} c="#111" rot={[PI / 2, 0, 0]} />))}
+        {lift > 0.3 ? <Bx p={[0.5, 0.8, 0]} s={[1.2, 0.25, 0.9]} c="#b08740" /> : null}
+      </group>
+      {steps.map((s) => <Marker key={s.n} p={posOf[s.ikon] ?? [0, 0, 0]} n={s.n ?? 0} on={pop(t, s.t ?? NEVER)} />)}
+    </>
+  );
+};
+
+// ---------------------------------------------------------------- the corkboard (perspective, the camera glides)
+type CardSpec = { key: string; p: V3; w: number; h: number; rot: number; t: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; tape?: boolean; pin?: string; stamp?: { teks: string; t: number } };
+const paper = (g: CanvasRenderingContext2D, W: number, H: number, tint = PAPER, seed = "p") => {
+  g.fillStyle = tint; g.fillRect(0, 0, W, H);
+  for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${random(`${seed}c${i}`) > 0.5 ? "120,95,60" : "255,250,235"},${0.03 + random(`${seed}a${i}`) * 0.05})`; g.fillRect(random(`${seed}x${i}`) * W, random(`${seed}y${i}`) * H, 1 + random(`${seed}w${i}`) * 3, 1 + random(`${seed}h${i}`) * 3); }
+  const gr = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.3, W / 2, H / 2, Math.max(W, H) * 0.75);
+  gr.addColorStop(0, "rgba(0,0,0,0)"); gr.addColorStop(1, "rgba(90,60,25,0.22)");
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+};
+const type = (g: CanvasRenderingContext2D, s: string, x: number, y: number, size: number, c = INK, align: CanvasTextAlign = "left", font = ELITE, weight = "") => {
+  g.fillStyle = c; g.font = `${weight} ${size}px "${font}"`; g.textAlign = align; g.textBaseline = "alphabetic"; g.fillText(s, x, y);
+};
+const wrap = (g: CanvasRenderingContext2D, s: string, x: number, y: number, maxW: number, size: number, lh: number, c = INK, align: CanvasTextAlign = "center") => {
+  g.font = `${size}px "${ELITE}"`;
+  const words = s.split(" ");
+  let line = "", yy = y;
+  for (const w of words) {
+    const test = line ? `${line} ${w}` : w;
+    if (g.measureText(test).width > maxW && line) { type(g, line, x, yy, size, c, align); line = w; yy += lh; } else line = test;
+  }
+  if (line) type(g, line, x, yy, size, c, align);
+};
+// small ink drawings for evidence / theory cards
+const icon = (g: CanvasRenderingContext2D, kind: string, cx: number, cy: number, s: number) => {
+  g.save(); g.translate(cx, cy); g.strokeStyle = INK; g.fillStyle = INK; g.lineWidth = s * 0.05; g.lineCap = "round"; g.lineJoin = "round";
+  const foot = (x: number, y: number, a: number) => { g.save(); g.translate(x, y); g.rotate(a); g.beginPath(); g.ellipse(0, 0, s * 0.08, s * 0.15, 0, 0, PI * 2); g.fill(); g.beginPath(); g.ellipse(0, s * 0.22, s * 0.06, s * 0.07, 0, 0, PI * 2); g.fill(); g.restore(); };
+  if (kind === "jejak") {
+    for (let i = 0; i < 4; i++) foot(-s * 0.32 + i * s * 0.2, s * 0.25 - i * s * 0.13 + (i % 2) * s * 0.08, 0.9);
+    g.strokeStyle = RED; g.beginPath(); g.moveTo(-s * 0.1, -s * 0.3); g.lineTo(s * 0.4, -s * 0.3); g.lineTo(s * 0.3, -s * 0.4); g.moveTo(s * 0.4, -s * 0.3); g.lineTo(s * 0.3, -s * 0.2); g.stroke();
+  } else if (kind === "kabel") {
+    g.beginPath(); for (let i = 0; i < 4; i++) g.ellipse(-s * 0.05, 0, s * (0.15 + i * 0.07), s * (0.09 + i * 0.045), 0.2, 0, PI * 2); g.stroke();
+    g.beginPath(); g.moveTo(s * 0.25, s * 0.05); g.bezierCurveTo(s * 0.4, s * 0.2, s * 0.2, s * 0.35, s * 0.45, s * 0.4); g.stroke();
+  } else if (kind === "jeriken") {
+    g.beginPath(); g.roundRect(-s * 0.22, -s * 0.15, s * 0.4, s * 0.5, s * 0.04); g.stroke();
+    g.beginPath(); g.roundRect(-s * 0.12, -s * 0.28, s * 0.18, s * 0.1, s * 0.03); g.stroke();
+    g.strokeStyle = RED; for (let i = 0; i < 3; i++) { g.beginPath(); const x = s * 0.28 + i * s * 0.08; g.moveTo(x, s * 0.1); g.bezierCurveTo(x + s * 0.05, 0, x - s * 0.05, -s * 0.1, x, -s * 0.22); g.stroke(); }
+  } else if (kind === "lab") {
+    g.strokeRect(-s * 0.32, -s * 0.38, s * 0.64, s * 0.76);
+    for (let i = 0; i < 4; i++) g.fillRect(-s * 0.24, -s * 0.26 + i * s * 0.09, s * (0.3 + random(`lb${i}`) * 0.18), s * 0.025);
+    const bars = [0.12, 0.16, 0.13, 0.36];
+    bars.forEach((b, i) => { g.fillStyle = i === 3 ? RED : INK; g.fillRect(-s * 0.22 + i * s * 0.12, s * 0.3 - s * b, s * 0.08, s * b); });
+  } else if (kind === "hantu") {
+    g.beginPath(); g.moveTo(-s * 0.25, s * 0.35); g.lineTo(-s * 0.25, -s * 0.05); g.arc(0, -s * 0.05, s * 0.25, PI, 0); g.lineTo(s * 0.25, s * 0.35);
+    for (let i = 0; i < 4; i++) g.lineTo(s * 0.25 - (i + 0.5) * s * 0.125, s * (i % 2 ? 0.35 : 0.25)); g.closePath(); g.stroke();
+    g.beginPath(); g.arc(-s * 0.09, -s * 0.05, s * 0.04, 0, PI * 2); g.arc(s * 0.09, -s * 0.05, s * 0.04, 0, PI * 2); g.fill();
+  } else if (kind === "gembok") {
+    g.beginPath(); g.roundRect(-s * 0.24, -s * 0.02, s * 0.48, s * 0.38, s * 0.05); g.stroke();
+    g.beginPath(); g.arc(0, -s * 0.02, s * 0.15, PI, 0); g.stroke();
+    g.beginPath(); g.arc(0, s * 0.14, s * 0.04, 0, PI * 2); g.fill();
+  } else if (kind === "mata") {
+    g.beginPath(); g.moveTo(-s * 0.38, 0); g.quadraticCurveTo(0, -s * 0.3, s * 0.38, 0); g.quadraticCurveTo(0, s * 0.3, -s * 0.38, 0); g.stroke();
+    g.beginPath(); g.arc(0, 0, s * 0.11, 0, PI * 2); g.fill();
+    g.strokeStyle = RED; g.beginPath(); g.arc(0, 0, s * 0.46, 0, PI * 2); g.stroke();
+  } else if (kind === "kunci") {
+    g.beginPath(); g.arc(-s * 0.18, 0, s * 0.12, 0, PI * 2); g.stroke();
+    g.beginPath(); g.moveTo(-s * 0.06, 0); g.lineTo(s * 0.34, 0); g.moveTo(s * 0.22, 0); g.lineTo(s * 0.22, s * 0.1); g.moveTo(s * 0.3, 0); g.lineTo(s * 0.3, s * 0.08); g.stroke();
+  } else if (kind === "siluet") {
+    const gr = g.createLinearGradient(0, -s * 0.5, 0, s * 0.5); gr.addColorStop(0, "#3a3e46"); gr.addColorStop(1, "#15171b");
+    g.fillStyle = gr; g.fillRect(-s * 0.5, -s * 0.5, s, s);
+    g.fillStyle = "#07080a"; g.beginPath(); g.arc(0, -s * 0.08, s * 0.2, 0, PI * 2); g.fill();
+    g.beginPath(); g.ellipse(0, s * 0.5, s * 0.38, s * 0.3, 0, PI, 0); g.fill();
+    g.fillStyle = "#101114"; g.fillRect(-s * 0.21, -s * 0.31, s * 0.42, s * 0.09);
+  }
+  g.restore();
+};
+const stampTex = (g: CanvasRenderingContext2D, W: number, H: number, s: string) => {
+  g.clearRect(0, 0, W, H);
+  g.strokeStyle = RED; g.fillStyle = RED; g.lineWidth = H * 0.07;
+  g.strokeRect(H * 0.08, H * 0.1, W - H * 0.16, H * 0.8);
+  g.font = `700 ${H * 0.52}px "${OSWALD}"`; g.textAlign = "center"; g.textBaseline = "middle";
+  g.fillText(s, W / 2, H * 0.53, W * 0.86);
+  g.globalCompositeOperation = "destination-out";
+  for (let i = 0; i < 260; i++) { g.globalAlpha = 0.3 + random(`st${s}${i}`) * 0.7; g.fillRect(random(`sx${s}${i}`) * W, random(`sy${s}${i}`) * H, 2 + random(`sw${s}${i}`) * 6, 1 + random(`sh${s}${i}`) * 3); }
+  g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+};
+
+const Card: React.FC<{ c: CardSpec; t: number }> = ({ c, t }) => {
+  const W = 512, H = Math.round(512 * (c.h / c.w));
+  const tex = useCanvasTex(c.key, c.draw, W, H);
+  const geo = useMemo(() => {
+    const g = new THREE.PlaneGeometry(c.w, c.h, 10, 10);
+    const pos = g.attributes.position;
+    for (let i = 0; i < pos.count; i++) { const x = pos.getX(i) / c.w, y = pos.getY(i) / c.h; pos.setZ(i, 0.05 * (x * x + 0.4 * y * y) + 0.012 * Math.sin(x * 7 + y * 3)); }
+    g.computeVertexNormals();
+    return g;
+  }, [c.w, c.h]);
+  const stex = useCanvasTex(`stamp${c.stamp?.teks}`, (g, w, h) => stampTex(g, w, h, c.stamp?.teks ?? ""), 512, 180);
+  if (t < c.t) return null;
+  const a = interpolate(t, [c.t, c.t + 0.35], [0, 1], ease);
+  const sp = c.stamp ? (t < c.stamp.t ? 0 : interpolate(t, [c.stamp.t, c.stamp.t + 0.12], [1.6, 1], clamp)) : 0;
+  return (
+    <group position={[c.p[0], c.p[1], c.p[2] + (1 - a) * 0.8]} rotation={[0, 0, c.rot]}>
+      <mesh geometry={geo} castShadow receiveShadow><meshLambertMaterial map={tex} side={THREE.DoubleSide} transparent opacity={a} /></mesh>
+      {c.pin ? (
+        <group position={[0, c.h / 2 - 0.18, 0.06]}>
+          <mesh position={[0, 0, 0.09]} castShadow><sphereGeometry args={[0.085, 16, 12]} /><meshStandardMaterial color={c.pin} roughness={0.35} metalness={0.1} /></mesh>
+          <mesh position={[0, 0, 0.03]} rotation={[PI / 2, 0, 0]}><cylinderGeometry args={[0.012, 0.012, 0.12, 6]} /><meshStandardMaterial color="#bbb" metalness={0.8} roughness={0.3} /></mesh>
+        </group>
+      ) : null}
+      {c.tape ? [-1, 1].map((s) => (
+        <mesh key={s} position={[s * c.w * 0.42, c.h / 2 - 0.05, 0.075]} rotation={[0, 0, s * 0.6]}><planeGeometry args={[0.55, 0.18]} /><meshLambertMaterial color="#e6d9a8" transparent opacity={0.72} /></mesh>
+      )) : null}
+      {sp > 0 ? <mesh position={[0, -c.h * 0.08, 0.09]} rotation={[0, 0, -0.18]} scale={sp}><planeGeometry args={[c.w * 0.95, c.w * 0.95 * (180 / 512)]} /><meshBasicMaterial map={stex} transparent opacity={0.92} depthWrite={false} /></mesh> : null}
+    </group>
+  );
+};
+
+const Thread: React.FC<{ a: V3; b: V3; t: number; at: number }> = ({ a, b, t, at }) => {
+  const geo = useMemo(() => {
+    const m = mixV(a, b, 0.5);
+    const sag = Math.hypot(b[0] - a[0], b[1] - a[1]) * 0.06;
+    return new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(new THREE.Vector3(...a), new THREE.Vector3(m[0], m[1] - sag, m[2] + 0.04), new THREE.Vector3(...b)), 24, 0.018, 6);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [a.join(), b.join()]);
+  const k = interpolate(t, [at, at + 0.6], [0, 1], clamp);
+  if (k <= 0) return null;
+  geo.setDrawRange(0, Math.floor(geo.index ? geo.index.count * k : 0));
+  return <mesh geometry={geo} castShadow><meshStandardMaterial color="#c4161c" roughness={0.6} /></mesh>;
+};
+
+// everything on the board, laid out once from the props; each item appears at its own time
+const boardLayout = (P: BerkasProps) => {
+  const cards: CardSpec[] = [];
+  const threads: { a: V3; b: V3; at: number }[] = [];
+  const cardT = (i: number) => P.lines[i].kartu?.t ?? P.lines[i].start;
+  const sub = `${P.seri.toUpperCase()} #${String(P.nomor).padStart(2, "0")}`;
+  // title (top)
+  const tl = P.lines.findIndex((l) => l.panel === "judul_berkas");
+  if (tl >= 0) cards.push({ key: "judul", p: [0, 10.4, 0.05], w: 6.0, h: 3.2, rot: -0.02, t: cardT(tl) + 3.0, tape: true, draw: (g, W, H) => {
+    paper(g, W, H, "#d9c08a", "jd"); g.fillStyle = "#c7ab72"; g.fillRect(0, 0, W, H * 0.16);
+    type(g, sub, W * 0.06, H * 0.12, H * 0.08, "#3a2a14");
+    type(g, P.title.toUpperCase(), W / 2, H * 0.55, H * 0.16, INK, "center", OSWALD, "700");
+    type(g, "RAHASIA · JANGAN DIBUKA", W / 2, H * 0.78, H * 0.07, RED, "center");
+  } });
+  // saksi (upper)
+  P.lines.forEach((l, i) => {
+    if (l.saksi) {
+      const s = l.saksi;
+      cards.push({ key: "saksi", p: [-1.5, 5.9, 0.06], w: 3.0, h: 3.7, rot: 0.04, t: l.start + 0.2, pin: RED, draw: (g, W, H) => {
+        g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, W, H);
+        g.save(); g.translate(W / 2, H * 0.4); icon(g, "siluet", 0, 0, W * 0.84); g.restore();
+        type(g, s.nama, W / 2, H * 0.86, H * 0.075, INK, "center", OSWALD, "700");
+        type(g, `${s.umur} · ${s.peran}`, W / 2, H * 0.94, H * 0.04, "#444", "center");
+      } });
+    }
+    (l.catatan ?? []).forEach((c, j) => {
+      const n = cards.filter((x) => x.key.startsWith("cat")).length;
+      const p: V3 = [[2.2, 7.3, 0.07], [2.4, 4.9, 0.07], [-4.0, 7.6, 0.07], [-4.2, 4.3, 0.07]][n % 4] as V3;
+      cards.push({ key: `cat${n}`, p, w: 2.3, h: 1.4, rot: [0.06, -0.05, -0.08, 0.05][n % 4], t: l.start + 0.6 + j * 1.2, pin: n % 2 ? "#e8c23a" : RED, draw: (g, W, H) => {
+        paper(g, W, H, n % 2 ? "#efe29a" : PAPER, `ct${n}`); wrap(g, c, W / 2, H * 0.42, W * 0.86, H * 0.17, H * 0.2);
+      } });
+      threads.push({ a: [-1.5, 7.55, 0.2], b: [p[0], p[1] + 0.52, 0.2], at: l.start + 0.9 + j * 1.2 });
+    });
+    // bukti (middle): a 2 x 2 grid of evidence cards
+    (l.bukti ?? []).forEach((b) => {
+      const n = (b.n ?? 1) - 1;
+      const p: V3 = [n % 2 ? 1.75 : -1.75, (n < 2 ? 1.5 : -1.6), 0.06];
+      cards.push({ key: `bukti${b.n}`, p, w: 3.1, h: 2.7, rot: [-0.04, 0.05, 0.03, -0.06][n % 4], t: b.t ?? l.start, pin: RED, draw: (g, W, H) => {
+        paper(g, W, H, PAPER, `bk${n}`);
+        g.fillStyle = RED; g.beginPath(); g.arc(W * 0.1, H * 0.12, H * 0.07, 0, PI * 2); g.fill();
+        type(g, String(b.n), W * 0.1, H * 0.15, H * 0.09, "#fff", "center", OSWALD, "700");
+        icon(g, b.ikon, W / 2, H * 0.45, H * 0.55);
+        type(g, b.label, W / 2, H * 0.9, H * 0.065, INK, "center");
+      } });
+    });
+    // teori (lower): three cards, stamped GUGUR one by one, the third circled and tied to the evidence
+    if (l.teori) {
+      const n = P.lines.slice(0, i + 1).filter((x) => x.teori).length - 1;
+      const p: V3 = [[-2.0, -6.0, 0.06], [2.0, -6.4, 0.06], [0, -9.4, 0.06]][n] as V3;
+      const stampLine = P.lines.slice(i + 1).find((x) => x.panel === "teori" && (x.stempel || x.teori));
+      const st = stampLine?.stempel ? { teks: stampLine.stempel.teks, t: stampLine.stempel.t } : undefined;
+      const th = l.teori;
+      cards.push({ key: `teori${n}`, p, w: 3.4, h: 2.6, rot: [0.05, -0.04, 0.02][n], t: cardT(i) + 0.9, tape: n === 2, pin: n === 2 ? undefined : "#e8c23a", stamp: st, draw: (g, W, H) => {
+        paper(g, W, H, PAPER, `te${n}`);
+        type(g, `TEORI ${n + 1}`, W * 0.07, H * 0.17, H * 0.1, RED, "left", OSWALD, "700");
+        icon(g, th.ikon, W * 0.78, H * 0.36, H * 0.42);
+        wrap(g, th.label, W * 0.36, H * 0.42, W * 0.62, H * 0.095, H * 0.12, INK, "center");
+        wrap(g, `— ${th.catatan}`, W / 2, H * 0.82, W * 0.86, H * 0.065, H * 0.08, "#4a4036", "center");
+      } });
+      if (n === 2) [[-1.75, 1.5], [1.75, 1.5], [-1.75, -1.6], [1.75, -1.6]].forEach(([x, y], j) => threads.push({ a: [0, -8.3, 0.2], b: [x, y + 1.15, 0.2], at: cardT(i) + 1.8 + j * 0.35 }));
+    }
+    if (l.panel === "kesimpulan") {
+      cards.push({ key: "kesimpulan", p: [0, -13.6, 0.07], w: 5.4, h: 3.4, rot: -0.01, t: l.start, tape: true, stamp: l.stempel, draw: (g, W, H) => {
+        paper(g, W, H, PAPER, "ks");
+        type(g, "KESIMPULAN", W / 2, H * 0.2, H * 0.13, INK, "center", OSWALD, "700");
+        g.fillStyle = INK; g.fillRect(W * 0.1, H * 0.25, W * 0.8, 3);
+        wrap(g, l.label ?? "", W / 2, H * 0.45, W * 0.8, H * 0.1, H * 0.12);
+      } });
+      cards.push({ key: "pelaku", p: [-3.6, -12.2, 0.06], w: 2.0, h: 2.5, rot: 0.08, t: l.start + 0.5, pin: RED, draw: (g, W, H) => {
+        g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, W, H); g.save(); g.translate(W / 2, H * 0.42); icon(g, "siluet", 0, 0, W * 0.84); g.restore();
+        type(g, "PELAKU", W / 2, H * 0.92, H * 0.08, RED, "center", OSWALD, "700");
+      } });
+    }
+  });
+  return { cards, threads };
+};
+
+// where the camera looks on the board in each panel (it glides between them)
+const BOARD_FOCUS: Record<string, [V3, number]> = { judul_berkas: [[0, 9.4, 0], 19], papan_saksi: [[-0.3, 5.6, 0], 20], papan_bukti: [[0, -0.1, 0], 20], teori: [[0, -7.9, 0], 21], kesimpulan: [[-0.6, -13.0, 0], 19] };
+const BoardCam: React.FC<{ P: BerkasProps; t: number; panelId: string; pStart: number; d: number; idx: number[] }> = ({ P, t, panelId, pStart, d, idx }) => {
+  const { camera } = useThree();
+  const [f, dist] = BOARD_FOCUS[panelId] ?? [[0, 0, 0], 18];
+  // inside a panel: follow what was pinned last (the newest card) a little
+  let focus: V3 = f;
+  if (panelId === "papan_bukti") {
+    const ns = idx.flatMap((i) => P.lines[i].nums ?? []).filter((x) => x.t <= t);
+    const n = ns.length ? ns[ns.length - 1].n - 1 : -1;
+    if (n >= 0) focus = mixV(f, [n % 2 ? 1.75 : -1.75, n < 2 ? 1.5 : -1.6, 0], 0.55);
+  }
+  if (panelId === "teori") {
+    const ts = idx.filter((i) => P.lines[i].teori && (P.lines[i].kartu?.t ?? 0) <= t).length - 1;
+    if (ts >= 0) focus = mixV(f, ([[-2.0, -6.0, 0], [2.0, -6.4, 0], [0, -9.0, 0]] as V3[])[ts], 0.6);
+  }
+  const prevPanel = P.panels.filter((p) => p.end <= pStart + 0.01 && BOARD_FOCUS[p.id]).pop();
+  const from = prevPanel && pStart - prevPanel.end < 3 ? BOARD_FOCUS[prevPanel.id][0] : mixV(f, [f[0], f[1] + 2, 0], 1);
+  const glide = interpolate(t - pStart, [0, 1.4], [0, 1], ease);
+  const look = mixV(from, focus, glide);
+  const push = interpolate(t - pStart, [0, d], [0, 1], ease);
+  const dd = dist * (1.08 - 0.1 * push);
+  const sx = Math.sin(t * 0.21) * 0.35, sy = Math.sin(t * 0.17 + 1) * 0.2;
+  camera.position.set(look[0] + 2.2 + sx, look[1] - 1.2 + sy, dd);
+  camera.lookAt(look[0] + sx * 0.3, look[1], 0);
+  return null;
+};
+const Board: React.FC<{ P: BerkasProps; t: number; panelId: string; pStart: number; d: number; idx: number[] }> = ({ P, t, panelId, pStart, d, idx }) => {
+  const { cards, threads } = useMemo(() => boardLayout(P), [P]);
+  const cork = useCanvasTex("cork", (g, W, H) => {
+    g.fillStyle = "#7a5a3c"; g.fillRect(0, 0, W, H);
+    for (let i = 0; i < 26000; i++) { const v = random(`ck${i}`); g.fillStyle = v > 0.6 ? "rgba(160,120,80,.5)" : v > 0.3 ? "rgba(70,48,30,.5)" : "rgba(110,80,52,.6)"; g.fillRect(random(`cx${i}`) * W, random(`cy${i}`) * H, 1 + random(`cw${i}`) * 4, 1 + random(`chh${i}`) * 3); }
+  }, 1024, 1024);
+  useMemo(() => { cork.wrapS = cork.wrapT = THREE.RepeatWrapping; cork.repeat.set(2, 4); }, [cork]);
+  return (
+    <>
+      <color attach="background" args={["#0c0b0a"]} />
+      <BoardCam P={P} t={t} panelId={panelId} pStart={pStart} d={d} idx={idx} />
+      <ambientLight intensity={0.35} color="#f0dcc0" />
+      <spotLight position={[-6, 10, 14]} angle={0.75} penumbra={0.9} intensity={420} distance={60} decay={1.7} color="#ffe2b8" target-position={[0, 0, 0]}
+        castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-radius={6} />
+      <pointLight position={[6, -8, 8]} intensity={30} distance={30} color="#9fb3ff" />
+      <mesh receiveShadow><planeGeometry args={[13, 32]} /><meshLambertMaterial map={cork} /></mesh>
+      {[[0, 16.2, 13.6, 0.5], [0, -16.2, 13.6, 0.5]].map(([x, y, w, h], i) => <mesh key={i} position={[x, y, 0.1]} castShadow><boxGeometry args={[w, h, 0.3]} /><meshLambertMaterial color="#3a2416" /></mesh>)}
+      {[-6.6, 6.6].map((x) => <mesh key={x} position={[x, 0, 0.1]} castShadow><boxGeometry args={[0.5, 32.9, 0.3]} /><meshLambertMaterial color="#3a2416" /></mesh>)}
+      {cards.map((c) => <Card key={c.key} c={c} t={t} />)}
+      {threads.map((th, i) => <Thread key={i} a={th.a} b={th.b} t={t} at={th.at} />)}
+      <Magnifier P={P} t={t} />
+    </>
+  );
+};
+// a brass magnifier that hovers over the evidence card being talked about (1, then the lab result)
+const Magnifier: React.FC<{ P: BerkasProps; t: number }> = ({ P, t }) => {
+  const nums = P.lines.flatMap((l) => (l.panel === "papan_bukti" ? l.nums ?? [] : []));
+  const cur = nums.filter((x) => x.t <= t).pop();
+  if (!cur || (cur.n !== 1 && cur.n !== 4)) return null;
+  const end = P.panels.find((p) => p.id === "papan_bukti" && p.start <= cur.t && cur.t < p.end)?.end ?? NEVER;
+  if (t > end) return null;
+  const a = interpolate(t, [cur.t + 0.4, cur.t + 1.2], [0, 1], ease);
+  const n = cur.n - 1;
+  const p: V3 = [(n % 2 ? 1.75 : -1.75) + 0.35, (n < 2 ? 1.5 : -1.6) - 0.2, 0.9 + (1 - a) * 2];
+  return (
+    <group position={p} rotation={[0.15, -0.2, -0.5]}>
+      <mesh castShadow><torusGeometry args={[0.75, 0.07, 12, 48]} /><meshStandardMaterial color="#b08a3c" metalness={0.8} roughness={0.3} /></mesh>
+      <mesh><circleGeometry args={[0.72, 48]} /><meshPhysicalMaterial color="#dfefff" transparent opacity={0.16} roughness={0} /></mesh>
+      <mesh position={[0, -1.25, 0]} castShadow><cylinderGeometry args={[0.08, 0.1, 1.1, 12]} /><meshStandardMaterial color="#2a1a10" roughness={0.6} /></mesh>
+    </group>
+  );
+};
+
+// ---------------------------------------------------------------- 2D overlays
+const BrandTab: React.FC<{ P: BerkasProps }> = ({ P }) => (
+  <div style={{ position: "absolute", left: 56, top: 150, display: "flex", alignItems: "center", gap: 14, padding: "10px 18px 10px 12px", background: "rgba(10,9,8,.55)", borderLeft: `6px solid ${RED}` }}>
+    <div style={{ width: 44, height: 44, borderRadius: 999, background: RED, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: OSWALD, fontWeight: 700, fontSize: 28 }}>M</div>
+    <div style={{ fontFamily: ELITE, color: "#e9dfca", fontSize: 30, letterSpacing: 3, lineHeight: 1.15 }}>GLITCHPLAY MISTIS<br /><span style={{ color: "#b9aa92", fontSize: 23 }}>{P.seri.toUpperCase()} #{String(P.nomor).padStart(2, "0")}</span></div>
+  </div>
+);
+// the typewritten card: a strip of paper slides in, the text types on, a thin red rule + small spaced caption
+const TypeCard: React.FC<{ k: NonNullable<Line["kartu"]>; t: number; big: boolean; sub: string }> = ({ k, t, big, sub }) => {
+  const lt = t - k.t;
+  if (lt < 0 || lt > 3.4) return null;
+  const n = Math.floor(c01((lt - 0.15) / (0.055 * k.teks.length)) * k.teks.length);
+  const o = interpolate(lt, [0, 0.15, 2.9, 3.4], [0, 1, 1, 0], clamp);
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: o }}>
+      <div style={{ position: "absolute", top: big ? 640 : 540, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", transform: `translateY(${(1 - c01(lt / 0.25)) * 30}px) rotate(-1.2deg)` }}>
+        <div style={{ background: PAPER, padding: big ? "34px 54px 28px" : "22px 40px 18px", boxShadow: "0 18px 40px rgba(0,0,0,.65)", minWidth: big ? 760 : 520, textAlign: "center",
+          backgroundImage: "repeating-linear-gradient(0deg, rgba(120,90,50,.05) 0 2px, transparent 2px 5px)" }}>
+          <div style={{ fontFamily: big ? OSWALD : ELITE, fontWeight: big ? 700 : 400, fontSize: big ? 112 : 64, color: INK, letterSpacing: big ? 4 : 2, lineHeight: 1 }}>
+            {k.teks.slice(0, n)}<span style={{ opacity: Math.floor(lt * 3) % 2 ? 0 : 1, color: RED }}>{n < k.teks.length ? "▌" : ""}</span>
+          </div>
+          <div style={{ height: 4, background: RED, margin: big ? "20px auto 14px" : "12px auto 10px", width: `${c01((lt - 0.6) / 0.5) * 100}%` }} />
+          <div style={{ fontFamily: ELITE, fontSize: big ? 30 : 24, letterSpacing: 9, color: "#5a4c3a", opacity: c01((lt - 0.8) / 0.4) }}>{sub}</div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+// the stamp lands on the card in 3D; on screen only a short red flash (the thump is in the mix)
+const StampHit: React.FC<{ s: NonNullable<Line["stempel"]>; t: number }> = ({ s, t }) => {
+  const lt = t - s.t;
+  const o = lt < 0 ? 0 : interpolate(lt, [0, 0.05, 0.45], [0, 0.4, 0], clamp);
+  return <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(224,38,43,0) 30%, rgba(224,38,43,.9) 100%)", opacity: o }} />;
+};
+const chunks = (ws: { w: string; s: number; e: number }[], max = 4) => {
+  const out: (typeof ws)[] = [];
+  let cur: typeof ws = [];
+  for (const w of ws) { cur.push(w); if (cur.length >= max || (/[.,?!…]$/.test(w.w) && cur.length >= 2)) { out.push(cur); cur = []; } }
+  if (cur.length) out.push(cur);
+  return out;
+};
+// captions: centred low, one short phrase at a time, the spoken word in Mistis red
+const Captions: React.FC<{ P: BerkasProps; t: number }> = ({ P, t }) => {
+  const li = P.lines.findIndex((l, i) => t >= l.start - 0.05 && t < Math.min(l.end + 0.4, P.lines[i + 1]?.start ?? NEVER));
+  if (li < 0) return null;
+  const cs = chunks(P.lines[li].words);
+  let ci = 0;
+  cs.forEach((c, i) => { if (t >= c[0].s - 0.05) ci = i; });
+  const c = cs[ci];
+  const whisper = !!P.lines[li].bisik;
+  return (
+    <div style={{ position: "absolute", left: 80, right: 80, bottom: 470, textAlign: "center", fontFamily: INTER, fontWeight: 900, fontSize: 62, lineHeight: 1.15 }}>
+      {c.map((w, i) => {
+        const on = t >= w.s - 0.02 && t < Math.max(w.e, (c[i + 1]?.s ?? w.e) - 0.02);
+        return <span key={i} style={{ color: on ? RED : whisper ? "#d8d0c4" : "#fff", WebkitTextStroke: "10px #000", paintOrder: "stroke", textShadow: "0 6px 20px rgba(0,0,0,.9)", opacity: t >= w.s ? 1 : 0.5 }}>{w.w}{i < c.length - 1 ? " " : ""}</span>;
+      })}
+    </div>
+  );
+};
+// the closing index card: fiction → "Berkas ditutup · Cerita fiksi"; legend → SUMBER (the real sources)
+const FileCard: React.FC<{ P: BerkasProps; t: number }> = ({ P, t }) => {
+  const lt = t - P.beats.fileCard;
+  const o = interpolate(lt, [0, 0.3], [0, 1], clamp);
+  const legenda = P.dasar === "legenda";
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 45%, #1b1512, #070605 75%)", alignItems: "center", justifyContent: "center", opacity: o }}>
+      <div style={{ width: 860, background: PAPER, padding: "60px 64px", boxShadow: "0 30px 60px rgba(0,0,0,.7)", transform: `rotate(-1.5deg) translateY(${(1 - o) * 40}px)`,
+        backgroundImage: "repeating-linear-gradient(0deg, transparent 0 58px, rgba(70,110,170,.25) 58px 60px)", borderTop: `10px solid ${RED}` }}>
+        <div style={{ fontFamily: ELITE, fontSize: 30, letterSpacing: 8, color: "#6a5a44" }}>{P.seri.toUpperCase()} #{String(P.nomor).padStart(2, "0")}</div>
+        <div style={{ fontFamily: OSWALD, fontWeight: 700, fontSize: 92, color: INK, letterSpacing: 3, marginTop: 16 }}>{legenda ? "SUMBER" : "BERKAS DITUTUP"}</div>
+        {legenda ? (
+          <div style={{ marginTop: 20 }}>{P.sumber.slice(0, 6).map((s, i) => <div key={i} style={{ fontFamily: ELITE, fontSize: 28, color: INK, lineHeight: 1.5 }}>• {s.nama}<br /><span style={{ fontSize: 20, color: "#6a5a44" }}>{s.url.replace(/^https?:\/\//, "").slice(0, 60)}</span></div>)}
+            <div style={{ fontFamily: ELITE, fontSize: 24, color: RED, marginTop: 18 }}>Legenda rakyat, diceritakan ulang · bukan fakta yang terbukti</div></div>
+        ) : (
+          <div style={{ fontFamily: ELITE, fontSize: 40, color: "#4a3f33", marginTop: 26 }}>{P.title}<br /><span style={{ color: RED }}>· Cerita fiksi ·</span></div>
+        )}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- composition
+const DIORAMA: Record<string, React.FC<SceneArgs>> = { hook_pendopo: HookPendopo, desa_malam: DesaMalam, pagi_ditemukan: PagiDitemukan, rekonstruksi: Rekonstruksi, pendopo_kosong: PendopoKosong };
+
+export const BerkasKasus: React.FC<BerkasProps> = (P) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const fonts = useFontsReady();
+  const t = P.at ?? frame / fps;
+  const B = P.beats;
+  const sc = P.panels.find((p) => p.start <= t && t < p.end) ?? (t < B.cut ? P.panels[P.panels.length - 1] : undefined);
+  const black = t >= B.cut && t < B.endStart;
+  const outro = t >= B.endStart && t < B.fileCard;
+  const idx = sc?.lines ?? [];
+  const lt = sc ? t - sc.start : 0;
+  const d = sc ? Math.max(0.5, sc.end - sc.start) : 1;
+  const Dio = sc ? DIORAMA[sc.id] : undefined;
+  const isBoard = sc && BOARD_FOCUS[sc.id];
+  const g = B.glitches.find((x) => t >= x.t && t < x.t + x.d);
+  const gs = Math.floor(t * 30);
+  const fade = interpolate(lt, [0, 0.35], [0, 1], clamp);
+  const k = sc ? P.lines.find((l, i) => idx.includes(i) && l.kartu && t >= l.kartu.t && t < l.kartu.t + 3.4)?.kartu : undefined;
+  const st = P.lines.find((l) => l.stempel && t >= l.stempel.t && t < l.stempel.t + 2.2)?.stempel;
+  const sub = `${P.seri.toUpperCase()} #${String(P.nomor).padStart(2, "0")} · ${P.title.toUpperCase()}`;
+  const endP = { beats: { endStart: B.endStart }, ending: P.ending, mode: "short" } as unknown as Horor3DProps;
+  return (
+    <AbsoluteFill style={{ background: "#070605" }}>
+      {fonts && sc && !black && !outro && t < B.cut ? (
+        <AbsoluteFill style={{ opacity: P.at !== undefined ? 1 : fade, filter: g ? "url(#bkrgb)" : undefined, transform: g ? `translateX(${(random(`gx${gs}`) - 0.5) * 30}px)` : undefined }}>
+          {isBoard ? (
+            <ThreeCanvas key="board" width={width} height={height} shadows camera={{ fov: 30, near: 0.1, far: 120, position: [0, 0, 20] }} gl={{ antialias: true }}>
+              <Board P={P} t={t} panelId={sc.id} pStart={sc.start} d={d} idx={idx} />
+            </ThreeCanvas>
+          ) : Dio ? (
+            <AbsoluteFill style={{ background: sc.id === "pagi_ditemukan" ? "radial-gradient(circle at 50% 40%, #a9b4bf, #5d6873 80%)" : "radial-gradient(circle at 50% 38%, #1d2540 0%, #0c0f1a 55%, #050608 100%)" }}>
+            <ThreeCanvas key="dio" orthographic width={width} height={height} shadows camera={{ zoom: 60, near: 0.1, far: 200, position: [20, 20, 20] }} gl={{ antialias: true }}
+              onCreated={({ gl }) => { gl.toneMappingExposure = sc.id === "pagi_ditemukan" ? 1.1 : 1.7; }}>
+              <Dio t={t} lt={lt} d={d} P={P} idx={idx} k={sc.k} />
+            </ThreeCanvas>
+            </AbsoluteFill>
+          ) : null}
+        </AbsoluteFill>
+      ) : null}
+      <svg width="0" height="0" style={{ position: "absolute" }}>
+        <filter id="bkrgb">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r" />
+          <feOffset in="r" dx={12} dy={0} result="r2" />
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" result="gb" />
+          <feOffset in="gb" dx={-8} dy={0} result="gb2" />
+          <feBlend in="r2" in2="gb2" mode="screen" />
+        </filter>
+        <filter id="grunge"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n" /><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.6" result="m" /><feComposite in="SourceGraphic" in2="m" operator="in" /></filter>
+        <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed={frame % 7} /><feColorMatrix type="saturate" values="0" /></filter>
+      </svg>
+      {/* paper grain + vignette over everything (the illustrated look) */}
+      <AbsoluteFill style={{ filter: "url(#paper)", opacity: 0.07, mixBlendMode: "overlay" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 48%, rgba(0,0,0,.78) 100%)" }} />
+      {g ? Array.from({ length: 4 }).map((_, i) => (
+        <div key={i} style={{ position: "absolute", left: 0, right: 0, top: `${random(`gy${gs}${i}`) * 100}%`, height: 6 + random(`gh${gs}${i}`) * 30, background: i % 2 ? "rgba(224,38,43,.25)" : "rgba(120,200,255,.15)", mixBlendMode: "screen" }} />
+      )) : null}
+      {!P.cover && sc && t < B.cut ? <BrandTab P={P} /> : null}
+      {!P.cover && k ? <TypeCard k={k} t={t} big={sc?.id === "judul_berkas"} sub={k.sub || sub} /> : null}
+      {!P.cover && st ? <StampHit s={st} t={t} /> : null}
+      {!P.cover && t < B.cut ? <Captions P={P} t={t} /> : null}
+      {!P.cover && outro ? <EndCard P={endP} t={t} tall={height > width} /> : null}
+      {!P.cover && t >= B.fileCard ? <FileCard P={P} t={t} /> : null}
+      {P.cover ? <CoverText P={P} /> : null}
+      {P.audio && P.at === undefined ? <Audio src={staticFile(P.audio)} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+// cover for the app (and a thumbnail): a frame of the board + the case title
+const CoverText: React.FC<{ P: BerkasProps }> = ({ P }) => (
+  <AbsoluteFill>
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0) 62%, rgba(0,0,0,.8) 100%)" }} />
+    <BrandTab P={P} />
+    <div style={{ position: "absolute", left: 60, right: 60, top: 300, textAlign: "center" }}>
+      <div style={{ fontFamily: OSWALD, fontWeight: 700, fontSize: 150, lineHeight: 0.98, color: "#fff", letterSpacing: 2, textShadow: "0 8px 0 #000" }}>{P.title.toUpperCase()}</div>
+      <div style={{ display: "inline-block", marginTop: 30, padding: "10px 26px", border: `8px solid ${RED}`, color: RED, fontFamily: OSWALD, fontWeight: 700, fontSize: 64, letterSpacing: 6, transform: "rotate(-6deg)", background: "rgba(0,0,0,.35)" }}>
+        {P.seri.toUpperCase()} #{String(P.nomor).padStart(2, "0")}
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+export const BerkasCover: React.FC<BerkasProps> = (P) => {
+  const at = P.at ?? (P.panels.find((p) => p.id === "hook_pendopo") ? (P.panels[0].start + P.panels[0].end) / 2 : 1);
+  return <BerkasKasus {...P} at={at} cover />;
+};

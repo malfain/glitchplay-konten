@@ -10,6 +10,7 @@ import { DemoReel, demoReelSchema, demoTotal } from "./DemoReel";
 import { Cerita3D, cerita3DSchema, ChannelBanner, ChannelBannerMix, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 import { Horor3D, horor3DSchema, HororThumb, type Horor3DProps } from "./Horor3D";
+import { BerkasCover, BerkasKasus, berkasSchema, type BerkasProps } from "./BerkasKasus";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -40,6 +41,15 @@ const hororDefault: Horor3DProps = {
   lines: [{ text: "Tiga bulan lalu, aku pindah.", start: 2, end: 3.6, words: [{ w: "Tiga", s: 2, e: 2.3 }, { w: "bulan", s: 2.3, e: 2.6 }, { w: "lalu,", s: 2.6, e: 2.9 }, { w: "aku", s: 2.9, e: 3.1 }, { w: "pindah.", s: 3.1, e: 3.6 }] }],
   beats: { flicks: [], knocks: [], bangs: [], glitches: [], swings: [], walk: null, glimpses: [], run: null, pound: [], padam: 0, kunci: 0, matiin: 0, whisper: 5, cut: 6, endStart: 6 },
   ending: { big: "Kamu berani tidur *malam ini?*", sub: "Glitchplay Mistis", channel: "Glitchplay Mistis", handle: "", tagline: "Cerita baru setiap minggu" },
+};
+
+const berkasDefault: BerkasProps = {
+  audio: null, total: 8, title: "Gamelan Malam Jumat", seri: "Berkas Kasus", nomor: 1, dasar: "fiksi", sumber: [],
+  panels: [{ id: "hook_pendopo", start: 0, end: 4, lines: [0], k: 0 }, { id: "papan_bukti", start: 4, end: 6, lines: [1], k: 0 }],
+  lines: [{ text: "Gamelan berbunyi sendiri.", start: 0.4, end: 2, panel: "hook_pendopo", words: [{ w: "Gamelan", s: 0.4, e: 1 }, { w: "berbunyi", s: 1, e: 1.5 }, { w: "sendiri.", s: 1.5, e: 2 }] },
+    { text: "Satu.", start: 4.2, end: 4.6, panel: "papan_bukti", words: [{ w: "Satu.", s: 4.2, e: 4.6 }], nums: [{ n: 1, t: 4.2 }], bukti: [{ n: 1, ikon: "jejak", label: "JEJAK KAKI", t: 4.2 }] }],
+  beats: { cards: [], stamps: [], nums: [], glitches: [], pins: [], cut: 6, endStart: 6.5, fileCard: 7 },
+  ending: { big: "Menurutmu... *siapa?*", sub: "Glitchplay Mistis", channel: "Glitchplay Mistis" },
 };
 
 export const RemotionRoot: React.FC = () => {
@@ -175,6 +185,10 @@ export const RemotionRoot: React.FC = () => {
     {/* hook thumbnail for the long story (YouTube 1280x720) and the Short's cover (1080x1920): tools/horor_3d.py --thumb */}
     <Still id="HororThumb" component={HororThumb} width={1280} height={720} schema={horor3DSchema} defaultProps={hororDefault} />
     <Still id="HororCover" component={HororThumb} width={1080} height={1920} schema={horor3DSchema} defaultProps={hororDefault} />
+    {/* Glitchplay Mistis "Berkas Kasus" (tools/berkas_kasus.py): 9:16 investigation file + its cover */}
+    <Composition id="BerkasKasus" component={BerkasKasus} durationInFrames={240} fps={30} width={1080} height={1920} schema={berkasSchema}
+      calculateMetadata={({ props }: { props: BerkasProps }) => ({ durationInFrames: Math.max(30, Math.ceil(props.total * 30)) })} defaultProps={berkasDefault} />
+    <Still id="BerkasCover" component={BerkasCover} width={1080} height={1920} schema={berkasSchema} defaultProps={berkasDefault} />
     <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
     <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />

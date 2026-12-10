@@ -167,6 +167,49 @@ di baris itu (beat jatuh di awal kata itu; `"akhir": true` = di akhir kata). Tan
 
 Cerita panjang: pakai 6–12 beat tersebar; Short: 3–5 beat (minimal `ketuk`/`muncul`/`langkah` salah satu + `bisik` di akhir).
 
+## Berkas Kasus (format investigasi, 9:16, ±2–3 menit)
+
+Seri **"Berkas Kasus"** (user, 10 Des 2026): kisah mistis yang dibongkar seperti berkas penyelidikan — asal-usul,
+saksi, bukti bernomor, teori yang satu per satu **GUGUR**, rekonstruksi, **KESIMPULAN**, lalu akhir yang tetap
+menggantung. Gaya ilustrasi 2.5D (diorama isometrik + papan gabus 3D), komposisi `BerkasKasus`, pipeline
+`tools/berkas_kasus.py` (1 request Gemini per kasus, suara di-cache seperti Short).
+
+**Aturan dasar (WAJIB): cari LEGENDA dulu.** Penulis lebih dulu mencari (WebSearch) legenda/mitos mistis Indonesia yang
+NYATA untuk "diselidiki" (cerita rakyat, mitos tempat, legenda urban yang tercatat). **Fiksi hanya kalau tidak ada legenda
+yang cocok.** Isi `"dasar"`:
+- `"legenda"`: legendanya cerita rakyat sungguhan; setiap klaim (asal-usul, versi cerita, "kesaksian" dari catatan cerita
+  rakyat) harus ada di sumber yang BENAR-BENAR muncul di hasil WebSearch, dicatat di `"sumber": [{"nama", "url"}]` (2–6).
+  Struktur tetap: asal-usul → kisah/"saksi" dari catatan folklor → teori (mistis vs. logis/ilmiah) → kesimpulan → akhir
+  terbuka yang seram. Kartu penutup = halaman **SUMBER** (otomatis). **Tanpa korban kejahatan nyata dan tanpa orang
+  pribadi** (tidak ada nama korban/pelaku sungguhan). Deskripsi menyebut "kisah legenda yang diceritakan ulang, bukan
+  fakta yang terbukti".
+- `"fiksi"`: semua nama, desa, dan kejadian karangan; "tim penyelidik" (bukan instansi/polisi nyata). Kartu penutup =
+  "Berkas ditutup · Cerita fiksi" (satu-satunya tempat kata "fiksi" di layar). Deskripsi menyebut "cerita fiksi".
+
+**File** `data/horor/kasus-<nn>-<slug>.json` (contoh: `data/horor/kasus-01-gamelan.json`):
+```json
+{"jenis": "kasus", "seri": "Berkas Kasus", "nomor": 2, "dasar": "legenda", "judul": "…",
+ "sumber": [{"nama": "…", "url": "https://…"}],
+ "suara": {"voice": "Enceladus", "style": "Narator dokumenter misteri: tenang, rendah, serius, jeda sebelum fakta penting."},
+ "baris": [{"panel": "papan_bukti", "kartu": "BUKTI", "teks": "… Satu. …", "bukti": [{"n": 1, "ikon": "jejak", "label": "JEJAK KAKI → KELUAR"}]}],
+ "akhir": {"big": "Menurutmu... *siapa?*", "channel": "Glitchplay Mistis", "tagline": "Berkas kasus berikutnya segera dibuka", "sub": "Glitchplay Mistis"},
+ "youtube": {"judul": "… 🔎 Berkas Kasus #02 | Misteri Mistis", "deskripsi": "…", "made_for_kids": false},
+ "tiktok": {"caption": "…"}}
+```
+- 18–24 baris, **270–340 kata**. Tiap baris punya `panel`: `hook_pendopo` (diorama malam + gelombang bunyi; baris ke-2 =
+  penemuan), `judul_berkas` (kartu judul besar), `desa_malam` (desa di lereng), `papan_saksi` (`saksi`: {nama, umur,
+  peran} + `catatan`: [..]), `pagi_ditemukan` (diorama pagi, gembok disorot), `papan_bukti` (bukti muncul saat angka
+  "Satu/Dua/…" diucapkan; `bukti`: [{n, ikon, label}]), `teori` (`teori`: {label, ikon, catatan} di baris ber-`kartu`
+  "TEORI n"; baris berikut `"stempel": "GUGUR"`), `rekonstruksi` (penanda merah bernomor muncul di kata `langkah[].kata`),
+  `kesimpulan` (`"stempel": "KASUS DITUTUP"`, `label`), `pendopo_kosong` (diorama kosong; baris terakhir `"bisik": true`).
+- Ikon kartu: `jejak`, `kabel`, `jeriken`, `lab`, `hantu`, `gembok`, `mata`, `kunci`, `siluet`. Ikon rekonstruksi:
+  `speaker`, `rekaman`, `genset`, `asap`, `tiruan`, `truk`. Diorama saat ini bertema pendopo/desa Jawa; latar lain
+  (makam, sumur tua, hutan, rumah) perlu dibuatkan dulu oleh Studio — tanyakan di Rapat sebelum menulis.
+- `kartu` = teks kartu ketik (judul/tanggal), `kartu_sub` opsional; `stempel` hanya "GUGUR" / "KASUS DITUTUP".
+- Perintah: `GP_HOROR_FAKE_VOICE=1 .venv/bin/python tools/berkas_kasus.py <file> --stills` (cek tanpa Gemini) →
+  suara 1 request: `.venv/bin/python tools/berkas_kasus.py <file> --no-render` → render:
+  `GP_HOROR_NO_TTS=1 .venv/bin/python tools/berkas_kasus.py <file>` (MP4 YouTube + salinan TikTok + cover).
+
 ## Thumbnail & cover (`mh_thumb`)
 
 Setelah video jadi (job render membuat versi pertama otomatis), periksa `video/horor/<nama file>.png` dan perbaiki kalau
