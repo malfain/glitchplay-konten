@@ -1,0 +1,959 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "episode": 17,
+   "musim": 2,
+   "judul_episode": "Yang paling berat di timbangan: akhlak yang baik",
+   "judul": "Akhirat Eps 17: Yang paling berat di timbangan: akhlak yang baik",
+   "hook": {
+    "judul": "Amalan Paling Berat di Timbangan Mukmin",
+    "tiga_detik": "Satu amalan disebut paling berat di timbangan.",
+    "layar": "AMALAN PALING BERAT DI MIZAN",
+    "visual": "A golden balance scale swinging gently"
+   },
+   "judul_alternatif": [
+    "Bukan Harta: Ini yang Paling Berat di Timbangan",
+    "HR. Abu Dawud 4799: Yang Terberat di Mizan",
+    "Amal Sederhana yang Memberatkan Timbangan",
+    "Satu Hal yang Tidak Kita Sangka Paling Berat"
+   ],
+   "hook_alternatif": [
+    "Ternyata bukan harta yang paling berat di mizan.",
+    "Rasulullah menyebut satu hal paling berat di timbangan.",
+    "Kita sering lupa pada amal yang satu ini.",
+    "Hadits ini mengubah cara kita menilai amal."
+   ],
+   "hook_layar": "AMALAN PALING BERAT DI MIZAN",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook",
+     "visual": "Adegan pembuka",
+     "ganti_scene": "hard cut",
+     "subtitle_besar": [
+      "BERAT"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:25",
+     "narasi": "Sambungan episode lalu dan sanad dalil",
+     "visual": "Kitab, adegan dalil",
+     "ganti_scene": "dissolve",
+     "subtitle_besar": [
+      "AKHLAK"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:25-1:00",
+     "narasi": "Isi dalil dan maknanya",
+     "visual": "Adegan inti",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "TIMBANGAN"
+     ],
+     "sfx": "-",
+     "musik": "musik menggantung",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:00-1:30",
+     "narasi": "Penjelasan ulama dan open loop",
+     "visual": "Adegan lanjutan",
+     "ganti_scene": "cross-dissolve",
+     "subtitle_besar": [
+      "MUKMIN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:30-end",
+     "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+     "visual": "Renungan",
+     "ganti_scene": "fade-out",
+     "subtitle_besar": [
+      "LISAN"
+     ],
+     "sfx": "-",
+     "musik": "musik harapan",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "BERAT",
+    "AKHLAK",
+    "TIMBANGAN",
+    "MUKMIN",
+    "LISAN"
+   ],
+   "alasan_menarik": "Mengajak penonton merasa bahwa kebaikan sehari-hari (akhlak) sangat bernilai, lewat hadits shahih yang singkat dan mudah diingat.",
+   "catatan_verifikasi": "Dalil: HR. Abu Dawud no. 4799 (shahih, Al-Albani) dan HR. Tirmidzi no. 2002 dari Abu Darda radhiyallahu 'anhu (Tirmidzi: hasan shahih; Al-Albani: shahih). Klausul 'Allah membenci orang yang keji dan kotor' hanya ada di riwayat Tirmidzi. Ulama mengingatkan hadits ini tidak berarti akhlak lebih utama daripada tauhid (Himayah Foundation). Hikmah dan amalan kecil adalah refleksi penulis.",
+   "skor_viral": 8,
+   "jam_posting": "04:45",
+   "komentar_pin": "Akhlak baik apa yang paling ingin kamu rawat mulai hari ini?",
+   "durasi_detik": 94,
+   "naskah_vo": [
+    "Satu amalan disebut paling berat di timbangan.",
+    "Di episode sebelumnya, kita belajar dua kalimat dzikir yang berat di mizan.",
+    "Hari ini kita bertemu hadits tentang amalan yang paling memberatkan timbangan.",
+    "Hadits ini diriwayatkan dari Abu Darda radhiyallahu 'anhu.",
+    "Tercatat dalam Sunan Abu Dawud nomor empat ribu tujuh ratus sembilan puluh sembilan.",
+    "Juga dalam Jami' At-Tirmidzi nomor dua ribu dua, dan dinilai shahih.",
+    "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang hari kiamat.",
+    "Tidak ada sesuatu yang lebih berat di timbangan seorang mukmin daripada akhlak yang baik.",
+    "Akhlak, artinya budi pekerti, cara kita bersikap dan bertutur kata.",
+    "Sikap lembut kepada orang tua, tetangga, dan teman termasuk akhlak yang baik.",
+    "Tapi hadits ini belum selesai, ada satu peringatan lagi.",
+    "Dalam riwayat Tirmidzi, beliau melanjutkan sabdanya.",
+    "Sesungguhnya Allah membenci orang yang berkata keji dan kotor.",
+    "Artinya, lisan yang dijaga ikut membuat timbangan kita berat.",
+    "Para ulama mengingatkan, akhlak yang baik tidak menggantikan tauhid dan ibadah.",
+    "Ia melengkapi iman, dan menghiasi ibadah kita.",
+    "Mungkin kita merasa amal kita sedikit dan kecil.",
+    "Namun senyum, kata yang baik, dan kejujuran bisa kita lakukan hari ini.",
+    "Hikmahnya: yang berat di timbangan tidak selalu yang tampak besar.",
+    "Amalan kecil hari ini: ucapkan satu kata yang baik kepada orang di rumahmu.",
+    "Setelah timbangan, ada telaga yang dijanjikan untuk Rasulullah dan umatnya.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Telaga Al-Kautsar."
+   ],
+   "subtitle": [
+    "Satu amalan disebut paling berat di timbangan.",
+    "Di episode sebelumnya, kita belajar dua kalimat dzikir yang berat di mizan.",
+    "Hari ini kita bertemu hadits tentang amalan yang paling memberatkan timbangan.",
+    "Hadits ini diriwayatkan dari Abu Darda radhiyallahu 'anhu.",
+    "Tercatat dalam Sunan Abu Dawud nomor 4799.",
+    "Juga dalam Jami' At-Tirmidzi nomor 2002, dan dinilai shahih.",
+    "Nabi Muhammad ﷺ bersabda tentang hari kiamat.",
+    "Tidak ada sesuatu yang lebih berat di timbangan seorang mukmin daripada akhlak yang baik.",
+    "Akhlak, artinya budi pekerti, cara kita bersikap dan bertutur kata.",
+    "Sikap lembut kepada orang tua, tetangga, dan teman termasuk akhlak yang baik.",
+    "Tapi hadits ini belum selesai, ada satu peringatan lagi.",
+    "Dalam riwayat Tirmidzi, beliau melanjutkan sabdanya.",
+    "Sesungguhnya Allah membenci orang yang berkata keji dan kotor.",
+    "Artinya, lisan yang dijaga ikut membuat timbangan kita berat.",
+    "Para ulama mengingatkan, akhlak yang baik tidak menggantikan tauhid dan ibadah.",
+    "Ia melengkapi iman, dan menghiasi ibadah kita.",
+    "Mungkin kita merasa amal kita sedikit dan kecil.",
+    "Namun senyum, kata yang baik, dan kejujuran bisa kita lakukan hari ini.",
+    "Hikmahnya: yang berat di timbangan tidak selalu yang tampak besar.",
+    "Amalan kecil hari ini: ucapkan satu kata yang baik kepada orang di rumahmu.",
+    "Setelah timbangan, ada telaga yang dijanjikan untuk Rasulullah dan umatnya.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Telaga Al-Kautsar."
+   ],
+   "teks_layar": [
+    {
+     "t": "0:00",
+     "teks": "Mizan",
+     "visual": "mizan"
+    },
+    {
+     "t": "0:12",
+     "teks": "HR. Abu Dawud no. 4799",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:21",
+     "teks": "HR. Tirmidzi no. 2002",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:30",
+     "teks": "Akhlak yang baik",
+     "visual": "mizan"
+    },
+    {
+     "t": "0:52",
+     "teks": "Menjaga lisan",
+     "visual": "renungan"
+    },
+    {
+     "t": "1:20",
+     "teks": "Amalan kecil: satu kata baik",
+     "visual": "renungan"
+    }
+   ],
+   "ayat_layar": [],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 1,
+     "3d": "tasbih",
+     "prompt": "Prayer beads slowly rotating in soft light"
+    },
+    {
+     "kalimat": 2,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 3,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 5,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 6,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 7,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 8,
+     "3d": "manusia",
+     "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+    },
+    {
+     "kalimat": 10,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 12,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 14,
+     "3d": "sujud",
+     "prompt": "A silhouette in prostration on a prayer rug near a window"
+    },
+    {
+     "kalimat": 16,
+     "3d": "jam",
+     "prompt": "An hourglass with sand flowing steadily"
+    },
+    {
+     "kalimat": 17,
+     "3d": "manusia",
+     "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+    },
+    {
+     "kalimat": 18,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 19,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 20,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Amalan Paling Berat di Timbangan Mukmin | Menuju Akhirat Eps 17 #Shorts",
+    "deskripsi": "Abu Darda radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam bersabda bahwa tidak ada yang lebih berat di timbangan seorang mukmin daripada akhlak yang baik. Amalan kecil hari ini: ucapkan satu kata yang baik kepada orang di rumahmu.\n\nEpisode sebelumnya: Mizan, dua kalimat ringan yang berat di timbangan. Episode berikutnya: Telaga Al-Kautsar.\n\nDalil: HR. Abu Dawud no. 4799 (shahih, Al-Albani); HR. Tirmidzi no. 2002 (hasan shahih), dari Abu Darda radhiyallahu 'anhu.\nSumber: Sunan Abu Dawud no. 4799 (shahih, Al-Albani) - Sunnah.com, Hadits Tirmidzi no. 2002 - Hadits.id, Akhlak Mulia Memberatkan Timbangan - Rumaysho, Akhlak Baik Menjadi Paling Berat Dalam Timbangan, Bagaimana Dengan Tauhid? - Himayah Foundation.",
+    "tags": [
+     "hari akhir",
+     "akhirat",
+     "mizan",
+     "akhlak",
+     "abu dawud 4799",
+     "tirmidzi 2002",
+     "pengingat",
+     "shorts",
+     "islami",
+     "menuju akhirat"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Akhlak yang baik adalah yang paling berat di timbangan mukmin, HR. Abu Dawud 4799. Menuju Akhirat episode 17.",
+   "hashtags": [
+    "#hariakhir",
+    "#akhirat",
+    "#pengingat",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Sunan Abu Dawud no. 4799 (shahih, Al-Albani) - Sunnah.com",
+     "url": "https://sunnah.com/abudawud:4799"
+    },
+    {
+     "nama": "Hadits Tirmidzi no. 2002 - Hadits.id",
+     "url": "https://www.hadits.id/hadits/tirmidzi/2002"
+    },
+    {
+     "nama": "Akhlak Mulia Memberatkan Timbangan - Rumaysho",
+     "url": "https://rumaysho.com/22320-akhlak-mulia-memberatkan-timbangan.html"
+    },
+    {
+     "nama": "Akhlak Baik Menjadi Paling Berat Dalam Timbangan, Bagaimana Dengan Tauhid? - Himayah Foundation",
+     "url": "https://himayahfoundation.com/2021/12/akhlak-baik-menjadi-paling-berat-dalam-timbangan-bagaimana-dengan-tauhid/"
+    }
+   ]
+  },
+  {
+   "episode": 18,
+   "musim": 2,
+   "judul_episode": "Telaga Al-Kautsar",
+   "judul": "Akhirat Eps 18: Telaga Al-Kautsar",
+   "hook": {
+    "judul": "Telaga yang Dijanjikan untuk Rasulullah ﷺ",
+    "tiga_detik": "Satu sungai di surga dijanjikan untuk Rasulullah.",
+    "layar": "TELAGA YANG DIJANJIKAN ALLAH",
+    "visual": "A blue pond under a starry night sky"
+   },
+   "judul_alternatif": [
+    "Al-Kautsar: Nikmat yang Banyak untuk Rasulullah ﷺ",
+    "HR. Muslim 400: Bejananya Sebanyak Bintang",
+    "Sungai di Surga dan Telaga Rasulullah ﷺ",
+    "Apa Sebenarnya Al-Kautsar Itu?"
+   ],
+   "hook_alternatif": [
+    "Bejana-bejananya sebanyak bintang di langit.",
+    "Allah menyebut nikmat yang banyak untuk Rasul-Nya.",
+    "Apa sebenarnya Al-Kautsar itu?",
+    "Ada telaga tempat umat Nabi datang di hari kiamat."
+   ],
+   "hook_layar": "TELAGA YANG DIJANJIKAN ALLAH",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook",
+     "visual": "Adegan pembuka",
+     "ganti_scene": "hard cut",
+     "subtitle_besar": [
+      "AL-KAUTSAR"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:25",
+     "narasi": "Sambungan episode lalu dan sanad dalil",
+     "visual": "Kitab, adegan dalil",
+     "ganti_scene": "dissolve",
+     "subtitle_besar": [
+      "TELAGA"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:25-1:00",
+     "narasi": "Isi dalil dan maknanya",
+     "visual": "Adegan inti",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "SUNGAI"
+     ],
+     "sfx": "-",
+     "musik": "musik menggantung",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:00-1:30",
+     "narasi": "Penjelasan ulama dan open loop",
+     "visual": "Adegan lanjutan",
+     "ganti_scene": "cross-dissolve",
+     "subtitle_besar": [
+      "BINTANG"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:30-end",
+     "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+     "visual": "Renungan",
+     "ganti_scene": "fade-out",
+     "subtitle_besar": [
+      "NIKMAT"
+     ],
+     "sfx": "-",
+     "musik": "musik harapan",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "AL-KAUTSAR",
+    "TELAGA",
+    "SUNGAI",
+    "BINTANG",
+    "NIKMAT"
+   ],
+   "alasan_menarik": "Menjawab rasa penasaran tentang arti Al-Kautsar langsung dari ayat dan hadits shahih, dengan gambaran bejana sebanyak bintang yang mudah dibayangkan.",
+   "catatan_verifikasi": "Dalil: QS. Al-Kautsar: 1 (terjemah Kemenag) dan HR. Muslim no. 400 dari Anas bin Malik radhiyallahu 'anhu (shahih). Ulama menjelaskan Al-Kautsar sebagai sungai di surga dan kebaikan yang banyak; sungai itu menjadi sumber air telaga Nabi (lihat riwayat Muslim no. 2300 dari Abu Dzar, tidak dikutip di naskah). Redaksi hadits dikutip ringkas dari terjemahan situs rujukan; nomor Muslim konsisten di beberapa situs Indonesia, namun halaman sunnah.com tidak dapat dibuka dari lingkungan ini. Hikmah dan amalan kecil adalah refleksi penulis.",
+   "skor_viral": 8,
+   "jam_posting": "12:30",
+   "komentar_pin": "Apa yang paling kamu rindukan dari telaga Rasulullah?",
+   "durasi_detik": 91,
+   "naskah_vo": [
+    "Satu sungai di surga dijanjikan untuk Rasulullah.",
+    "Di episode sebelumnya, kita belajar bahwa akhlak yang baik berat di timbangan.",
+    "Kini kita sampai pada Al-Kautsar, nikmat yang banyak untuk Rasulullah.",
+    "Allah berfirman dalam surah Al-Kautsar ayat satu.",
+    "Sesungguhnya Kami telah memberimu nikmat yang banyak.",
+    "Kata Al-Kautsar berasal dari kata yang artinya banyak.",
+    "Jadi, ayat ini berbicara tentang nikmat yang sangat banyak.",
+    "Nikmat itu diberikan kepada Rasulullah, dan umatnya ikut berharap kebaikannya.",
+    "Apa sebenarnya Al-Kautsar itu? Rasulullah sendiri yang menjelaskannya.",
+    "Anas bin Malik radhiyallahu 'anhu menceritakan sebuah hadits.",
+    "Hadits ini tercatat dalam Shahih Muslim nomor empat ratus.",
+    "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, Al-Kautsar adalah sungai yang dijanjikan Tuhanku.",
+    "Di dalamnya ada kebaikan yang banyak.",
+    "Beliau juga menyebutnya telaga, tempat umatnya datang pada hari kiamat.",
+    "Bejana-bejananya sebanyak bintang di langit.",
+    "Bejana artinya wadah untuk minum, dan jumlahnya sangat banyak.",
+    "Sebagian ulama menjelaskan, sungai di surga itu menjadi sumber air telaga beliau.",
+    "Bayangkan hari yang panjang itu, lalu ada telaga yang menyambut umat beliau.",
+    "Sebentar, bagaimana kita berharap bisa datang ke telaga itu?",
+    "Hikmahnya: cinta kepada Rasulullah ditunjukkan dengan mengikuti ajarannya.",
+    "Amalan kecil hari ini: bacalah shalawat untuk beliau dengan hati yang hadir.",
+    "Namun semua manusia akan sampai pada sebuah jembatan yang harus dilewati.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Shirath, jembatan di atas neraka."
+   ],
+   "subtitle": [
+    "Satu sungai di surga dijanjikan untuk Rasulullah.",
+    "Di episode sebelumnya, kita belajar bahwa akhlak yang baik berat di timbangan.",
+    "Kini kita sampai pada Al-Kautsar, nikmat yang banyak untuk Rasulullah.",
+    "Allah berfirman dalam surah Al-Kautsar ayat 1.",
+    "Sesungguhnya Kami telah memberimu nikmat yang banyak.",
+    "Kata Al-Kautsar berasal dari kata yang artinya banyak.",
+    "Jadi, ayat ini berbicara tentang nikmat yang sangat banyak.",
+    "Nikmat itu diberikan kepada Rasulullah, dan umatnya ikut berharap kebaikannya.",
+    "Apa sebenarnya Al-Kautsar itu? Rasulullah sendiri yang menjelaskannya.",
+    "Anas bin Malik radhiyallahu 'anhu menceritakan sebuah hadits.",
+    "Hadits ini tercatat dalam Shahih Muslim nomor 400.",
+    "Nabi Muhammad ﷺ bersabda, Al-Kautsar adalah sungai yang dijanjikan Tuhanku.",
+    "Di dalamnya ada kebaikan yang banyak.",
+    "Beliau juga menyebutnya telaga, tempat umatnya datang pada hari kiamat.",
+    "Bejana-bejananya sebanyak bintang di langit.",
+    "Bejana artinya wadah untuk minum, dan jumlahnya sangat banyak.",
+    "Sebagian ulama menjelaskan, sungai di surga itu menjadi sumber air telaga beliau.",
+    "Bayangkan hari yang panjang itu, lalu ada telaga yang menyambut umat beliau.",
+    "Sebentar, bagaimana kita berharap bisa datang ke telaga itu?",
+    "Hikmahnya: cinta kepada Rasulullah ditunjukkan dengan mengikuti ajarannya.",
+    "Amalan kecil hari ini: bacalah shalawat untuk beliau dengan hati yang hadir.",
+    "Namun semua manusia akan sampai pada sebuah jembatan yang harus dilewati.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Shirath, jembatan di atas neraka."
+   ],
+   "teks_layar": [
+    {
+     "t": "0:00",
+     "teks": "Al-Kautsar",
+     "visual": "telaga"
+    },
+    {
+     "t": "0:36",
+     "teks": "HR. Muslim no. 400",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:55",
+     "teks": "Bejananya sebanyak bintang",
+     "visual": "telaga"
+    },
+    {
+     "t": "1:16",
+     "teks": "Amalan kecil: shalawat",
+     "visual": "tasbih"
+    }
+   ],
+   "ayat_layar": [
+    {
+     "kalimat": 3,
+     "surah": 108,
+     "ayat": 1,
+     "sampai_kalimat": 4,
+     "rujukan": "QS. Al-Kautsar: 1"
+    }
+   ],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 1,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 2,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 3,
+     "3d": "quran",
+     "prompt": "An open mushaf on a wooden stand glowing softly"
+    },
+    {
+     "kalimat": 5,
+     "3d": "quran",
+     "prompt": "An open mushaf on a wooden stand glowing softly"
+    },
+    {
+     "kalimat": 6,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 7,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 8,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 9,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 11,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 12,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 14,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 16,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 17,
+     "3d": "mahsyar",
+     "prompt": "A vast crowd on a wide plain under a red sun"
+    },
+    {
+     "kalimat": 18,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 19,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 20,
+     "3d": "tasbih",
+     "prompt": "Prayer beads slowly rotating in soft light"
+    },
+    {
+     "kalimat": 21,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Telaga yang Dijanjikan untuk Rasulullah ﷺ | Menuju Akhirat Eps 18 #Shorts",
+    "deskripsi": "Allah menyebut nikmat yang banyak untuk Rasul-Nya dalam QS. Al-Kautsar. Anas radhiyallahu 'anhu meriwayatkan bahwa Nabi Muhammad shallallahu 'alaihi wa sallam menjelaskan Al-Kautsar sebagai sungai yang dijanjikan Tuhannya, dan telaga tempat umatnya datang pada hari kiamat. Amalan kecil hari ini: bacalah shalawat untuk beliau.\n\nEpisode sebelumnya: Yang paling berat di timbangan, akhlak yang baik. Episode berikutnya: Shirath, jembatan di atas neraka.\n\nDalil: QS. Al-Kautsar: 1; HR. Muslim no. 400 (shahih), dari Anas bin Malik radhiyallahu 'anhu.\nSumber: QS. Al-Kautsar - Pusaka Kemenag, Hadits: Telaga Al-Kautsar di Surga - Suara Muhammadiyah, Telaga Al-Kautsar - Hadits.id (HR. Muslim no. 400), Mereka yang Terhalang Minum dari Telaga Al Kautsar - Rumaysho, Tafsir Al-Kauthar - Kuran.com.",
+    "tags": [
+     "hari akhir",
+     "akhirat",
+     "al kautsar",
+     "telaga rasulullah",
+     "muslim 400",
+     "pengingat",
+     "shorts",
+     "islami",
+     "menuju akhirat",
+     "surga"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Telaga Al-Kautsar, nikmat yang banyak untuk Rasulullah, QS. Al-Kautsar: 1 dan HR. Muslim 400. Menuju Akhirat episode 18.",
+   "hashtags": [
+    "#hariakhir",
+    "#akhirat",
+    "#pengingat",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "QS. Al-Kautsar - Pusaka Kemenag",
+     "url": "https://pusaka-v3.kemenag.go.id/quran/al-kautsar"
+    },
+    {
+     "nama": "Hadits: Telaga Al-Kautsar di Surga - Suara Muhammadiyah",
+     "url": "https://web.suaramuhammadiyah.id/2021/03/17/hadits-telaga-al-kautsar-di-surga/"
+    },
+    {
+     "nama": "Telaga Al-Kautsar - Hadits.id (HR. Muslim no. 400)",
+     "url": "https://www.hadits.id/kumpulan/telaga-al-kautsar"
+    },
+    {
+     "nama": "Mereka yang Terhalang Minum dari Telaga Al Kautsar - Rumaysho",
+     "url": "https://rumaysho.com/13161-mereka-yang-terhalang-minum-dari-telaga-al-kautsar.html"
+    },
+    {
+     "nama": "Tafsir Al-Kauthar - Kuran.com",
+     "url": "https://www.kuran.com/en/tefsir/english/al-kauthar-a-river-in-paradise"
+    }
+   ]
+  },
+  {
+   "episode": 19,
+   "musim": 2,
+   "judul_episode": "Shirath: jembatan di atas neraka",
+   "judul": "Akhirat Eps 19: Shirath: jembatan di atas neraka",
+   "hook": {
+    "judul": "Jembatan di Atas Jahannam yang Dilewati Semua",
+    "tiga_detik": "Semua manusia akan melewati jembatan di atas Jahannam.",
+    "layar": "JEMBATAN DI ATAS NERAKA",
+    "visual": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+   },
+   "judul_alternatif": [
+    "Shirath: Jembatan yang Wajib Dilewati Semua Manusia",
+    "HR. Bukhari 7439: Licin dan Berkait",
+    "Secepat Kedipan Mata atau Tergores?",
+    "Apa yang Terjadi di Atas Shirath?"
+   ],
+   "hook_alternatif": [
+    "Ada yang secepat kedipan mata melewatinya.",
+    "Licin, berkait, dan berada di atas Jahannam.",
+    "Tidak semua melewatinya dengan cara yang sama.",
+    "Rasulullah menggambarkan jembatan itu dengan jelas."
+   ],
+   "hook_layar": "JEMBATAN DI ATAS NERAKA",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook",
+     "visual": "Adegan pembuka",
+     "ganti_scene": "hard cut",
+     "subtitle_besar": [
+      "SHIRATH"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:25",
+     "narasi": "Sambungan episode lalu dan sanad dalil",
+     "visual": "Kitab, adegan dalil",
+     "ganti_scene": "dissolve",
+     "subtitle_besar": [
+      "JEMBATAN"
+     ],
+     "sfx": "-",
+     "musik": "musik tenang",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:25-1:00",
+     "narasi": "Isi dalil dan maknanya",
+     "visual": "Adegan inti",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "LICIN"
+     ],
+     "sfx": "-",
+     "musik": "musik menggantung",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:00-1:30",
+     "narasi": "Penjelasan ulama dan open loop",
+     "visual": "Adegan lanjutan",
+     "ganti_scene": "cross-dissolve",
+     "subtitle_besar": [
+      "KEDIPAN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:30-end",
+     "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+     "visual": "Renungan",
+     "ganti_scene": "fade-out",
+     "subtitle_besar": [
+      "SELAMAT"
+     ],
+     "sfx": "-",
+     "musik": "musik harapan",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "SHIRATH",
+    "JEMBATAN",
+    "LICIN",
+    "KEDIPAN",
+    "SELAMAT"
+   ],
+   "alasan_menarik": "Menggambarkan shirath secara tenang dari hadits shahih sehingga penonton merasakan urgensi bekal amal tanpa ditakut-takuti berlebihan.",
+   "catatan_verifikasi": "Dalil: HR. Bukhari no. 7439 dan HR. Muslim no. 183 dari Abu Sa'id Al-Khudri radhiyallahu 'anhu (muttafaq 'alaih). Nomor Bukhari dapat berbeda antar edisi; sumber Indonesia menyebut 7439 (Muslim juga disebut 183 dan 302), halaman sunnah.com tidak dapat dibuka dari lingkungan ini. Redaksi kecepatan melintas bervariasi antar terjemahan (kedipan mata, kilat, angin, kuda pilihan). Kalimat 'lebih tipis dari rambut dan lebih tajam dari pedang' sengaja TIDAK dipakai karena bukan sabda Nabi yang tegas. Hikmah dan amalan kecil adalah refleksi penulis.",
+   "skor_viral": 8,
+   "jam_posting": "18:30",
+   "komentar_pin": "Bekal apa yang ingin kamu perbanyak mulai hari ini?",
+   "durasi_detik": 93,
+   "naskah_vo": [
+    "Semua manusia akan melewati jembatan di atas Jahannam.",
+    "Di episode sebelumnya, kita belajar tentang telaga Al-Kautsar.",
+    "Kini kita sampai pada shirath, artinya jembatan atau titian.",
+    "Abu Sa'id Al-Khudri radhiyallahu 'anhu menceritakan hadits tentangnya.",
+    "Hadits ini diriwayatkan Imam Bukhari nomor tujuh ribu empat ratus tiga puluh sembilan.",
+    "Juga oleh Imam Muslim nomor seratus delapan puluh tiga.",
+    "Dalam riwayat itu, Nabi Muhammad shallallahu 'alaihi wa sallam menggambarkan jembatan tersebut.",
+    "Shirath itu nyata, dan kita mengimaninya sebagaimana disampaikan Rasulullah.",
+    "Jembatan itu dipasang di atas Jahannam.",
+    "Licin, tempat kaki mudah tergelincir.",
+    "Di atasnya ada kait-kait dan besi pengait.",
+    "Bentuknya seperti duri pohon sa'dan, kata beliau.",
+    "Lalu orang-orang beriman melintasinya.",
+    "Ada yang secepat kedipan mata.",
+    "Ada yang seperti kilat, ada yang seperti angin, ada yang seperti kuda pilihan.",
+    "Tapi lalu apa yang terjadi pada mereka yang lebih lambat?",
+    "Ada yang selamat tanpa luka.",
+    "Ada yang tergores, lalu dilepaskan.",
+    "Dan ada yang terjatuh ke dalam Jahannam, kita berlindung kepada Allah.",
+    "Para ulama menjelaskan, keadaan setiap orang di sana sesuai amalnya.",
+    "Karena itu, kita selalu memohon keselamatan kepada Allah.",
+    "Hikmahnya: amal baik yang kita rawat sekarang adalah bekal di jalan itu.",
+    "Amalan kecil hari ini: perbanyak istighfar dan lakukan satu kebaikan tanpa menunda.",
+    "Cahaya seperti apa yang menyertai orang beriman di hari itu?",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Cahaya orang beriman di hari itu."
+   ],
+   "subtitle": [
+    "Semua manusia akan melewati jembatan di atas Jahannam.",
+    "Di episode sebelumnya, kita belajar tentang telaga Al-Kautsar.",
+    "Kini kita sampai pada shirath, artinya jembatan atau titian.",
+    "Abu Sa'id Al-Khudri radhiyallahu 'anhu menceritakan hadits tentangnya.",
+    "Hadits ini diriwayatkan Imam Bukhari nomor 7439.",
+    "Juga oleh Imam Muslim nomor 183.",
+    "Dalam riwayat itu, Nabi Muhammad ﷺ menggambarkan jembatan tersebut.",
+    "Shirath itu nyata, dan kita mengimaninya sebagaimana disampaikan Rasulullah.",
+    "Jembatan itu dipasang di atas Jahannam.",
+    "Licin, tempat kaki mudah tergelincir.",
+    "Di atasnya ada kait-kait dan besi pengait.",
+    "Bentuknya seperti duri pohon sa'dan, kata beliau.",
+    "Lalu orang-orang beriman melintasinya.",
+    "Ada yang secepat kedipan mata.",
+    "Ada yang seperti kilat, ada yang seperti angin, ada yang seperti kuda pilihan.",
+    "Tapi lalu apa yang terjadi pada mereka yang lebih lambat?",
+    "Ada yang selamat tanpa luka.",
+    "Ada yang tergores, lalu dilepaskan.",
+    "Dan ada yang terjatuh ke dalam Jahannam, kita berlindung kepada Allah.",
+    "Para ulama menjelaskan, keadaan setiap orang di sana sesuai amalnya.",
+    "Karena itu, kita selalu memohon keselamatan kepada Allah.",
+    "Hikmahnya: amal baik yang kita rawat sekarang adalah bekal di jalan itu.",
+    "Amalan kecil hari ini: perbanyak istighfar dan lakukan satu kebaikan tanpa menunda.",
+    "Cahaya seperti apa yang menyertai orang beriman di hari itu?",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Cahaya orang beriman di hari itu."
+   ],
+   "teks_layar": [
+    {
+     "t": "0:00",
+     "teks": "Shirath",
+     "visual": "shirath"
+    },
+    {
+     "t": "0:14",
+     "teks": "HR. Bukhari no. 7439",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:19",
+     "teks": "HR. Muslim no. 183",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:45",
+     "teks": "Secepat kedipan mata",
+     "visual": "cahaya"
+    },
+    {
+     "t": "1:18",
+     "teks": "Amalan kecil: istighfar",
+     "visual": "tasbih"
+    }
+   ],
+   "ayat_layar": [],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    },
+    {
+     "kalimat": 1,
+     "3d": "telaga",
+     "prompt": "A blue pond under a starry night sky"
+    },
+    {
+     "kalimat": 2,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    },
+    {
+     "kalimat": 3,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 5,
+     "3d": "kitab",
+     "prompt": "A stack of hadith books beside a small oil lamp"
+    },
+    {
+     "kalimat": 6,
+     "3d": "madinah",
+     "prompt": "Ancient Madinah at night with a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 7,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 8,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    },
+    {
+     "kalimat": 10,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    },
+    {
+     "kalimat": 12,
+     "3d": "cahaya",
+     "prompt": "Green beams of light above a gathering of believers"
+    },
+    {
+     "kalimat": 14,
+     "3d": "cahaya",
+     "prompt": "Green beams of light above a gathering of believers"
+    },
+    {
+     "kalimat": 15,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 16,
+     "3d": "shirath",
+     "prompt": "A thin bridge above a red glow with silhouettes crossing at different speeds"
+    },
+    {
+     "kalimat": 18,
+     "3d": "renungan",
+     "prompt": "A single silhouette reflecting with floating specks of light"
+    },
+    {
+     "kalimat": 19,
+     "3d": "mizan",
+     "prompt": "A golden balance scale swinging gently"
+    },
+    {
+     "kalimat": 20,
+     "3d": "sujud",
+     "prompt": "A silhouette in prostration on a prayer rug near a window"
+    },
+    {
+     "kalimat": 21,
+     "3d": "manusia",
+     "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+    },
+    {
+     "kalimat": 22,
+     "3d": "tasbih",
+     "prompt": "Prayer beads slowly rotating in soft light"
+    },
+    {
+     "kalimat": 23,
+     "3d": "cahaya",
+     "prompt": "Green beams of light above a gathering of believers"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Jembatan di Atas Jahannam yang Dilewati Semua | Menuju Akhirat Eps 19 #Shorts",
+    "deskripsi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu meriwayatkan gambaran shirath dari Nabi Muhammad shallallahu 'alaihi wa sallam: jembatan di atas Jahannam yang licin dan berkait, dilewati orang beriman dengan kecepatan berbeda sesuai amal. Amalan kecil hari ini: perbanyak istighfar dan lakukan satu kebaikan tanpa menunda.\n\nEpisode sebelumnya: Telaga Al-Kautsar. Episode berikutnya: Cahaya orang beriman di hari itu.\n\nDalil: HR. Bukhari no. 7439 dan HR. Muslim no. 183 (muttafaq 'alaih), dari Abu Sa'id Al-Khudri radhiyallahu 'anhu.\nSumber: Mengimani Shirath, Jembatan di Atas Neraka (HR. Bukhari 7439, Muslim 183) - Almanhaj, Shirath (Jembatan) - Almanhaj, Beriman kepada Ash-Shirath (Bag. 3) - Muslimah.or.id, Gambaran Jembatan Shirath di Atas Neraka Menurut Hadits - Detik Hikmah.",
+    "tags": [
+     "hari akhir",
+     "akhirat",
+     "shirath",
+     "jembatan neraka",
+     "bukhari 7439",
+     "muslim 183",
+     "pengingat",
+     "shorts",
+     "islami",
+     "menuju akhirat"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Shirath, jembatan di atas Jahannam, HR. Bukhari 7439 dan Muslim 183. Menuju Akhirat episode 19.",
+   "hashtags": [
+    "#hariakhir",
+    "#akhirat",
+    "#pengingat",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Mengimani Shirath, Jembatan di Atas Neraka (HR. Bukhari 7439, Muslim 183) - Almanhaj",
+     "url": "https://almanhaj.or.id/10712-mengimani-shirath-jembatan-di-atas-neraka.html"
+    },
+    {
+     "nama": "Shirath (Jembatan) - Almanhaj",
+     "url": "https://almanhaj.or.id/96299-shirath-jembatan.html"
+    },
+    {
+     "nama": "Beriman kepada Ash-Shirath (Bag. 3) - Muslimah.or.id",
+     "url": "https://muslimah.or.id/7833-beriman-kepada-ash-shirath-3.html"
+    },
+    {
+     "nama": "Gambaran Jembatan Shirath di Atas Neraka Menurut Hadits - Detik Hikmah",
+     "url": "https://www.detik.com/hikmah/doa-dan-hadits/d-7742352/gambaran-jembatan-shirath-di-atas-neraka-menurut-hadits"
+    }
+   ]
+  }
+ ]
+}
