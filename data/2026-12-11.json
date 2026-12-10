@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Steam Winter Sale 2026 mulai 17 Desember, berlangsung sampai 4 Januari",
+      "ringkasan": "Steam Winter Sale 2026 berlangsung 17 Desember 2026 sampai 4 Januari 2027 (pukul 10 pagi waktu Pasifik). Voting Steam Awards ikut dibuka selama sale.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Steam Winter Sale 2026 mulai 17 Desember, ini tanggal tutupnya",
+        "tiga_detik": "Siapin dompet, sale terbesar akhir tahun datang!",
+        "layar": "SALE STEAM 17 DESEMBER!",
+        "visual": "Tampilan toko Steam bertema musim dingin"
+      },
+      "hook_layar": "SALE STEAM 17 DESEMBER!",
+      "judul_cover": "*STEAM WINTER SALE* 2026 MULAI 17 DESEMBER, WISHLIST LO WAJIB SIAP-SIAP!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Siapin dompet, sale terbesar akhir tahun datang!",
+        "Steam Winter Sale dua ribu dua puluh enam resmi dijadwalkan.",
+        "Mulainya tanggal tujuh belas Desember.",
+        "Selesainya tanggal empat Januari.",
+        "Jamnya sepuluh pagi waktu Pasifik, jadi di Indonesia sudah lewat tengah malam.",
+        "Voting Steam Awards ikut dibuka selama sale berjalan.",
+        "Ada kategori baru buat ulang tahun kesepuluh.",
+        "Jadi, mulai sekarang rapihin wishlist kamu!",
+        "Cemilan aman, saldo yang nggak aman!",
+        "Tag temen yang wishlist-nya sudah numpuk, siapin sale Steam bareng!"
+      ],
+      "subtitle": [
+        "Siapin dompet, sale terbesar akhir tahun datang!",
+        "Steam Winter Sale 2026 resmi dijadwalkan.",
+        "Mulainya tanggal 17 Desember.",
+        "Selesainya tanggal 4 Januari.",
+        "Jamnya 10 pagi waktu Pasifik, jadi di Indonesia sudah lewat tengah malam.",
+        "Voting Steam Awards ikut dibuka selama sale berjalan.",
+        "Ada kategori baru buat ulang tahun kesepuluh.",
+        "Jadi, mulai sekarang rapihin wishlist kamu!",
+        "Cemilan aman, saldo yang nggak aman!",
+        "Tag temen yang wishlist-nya sudah numpuk, siapin sale Steam bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SALE STEAM DATANG!",
+          "visual": "toko Steam"
+        },
+        {
+          "t": "0:06",
+          "teks": "MULAI 17 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:12",
+          "teks": "SELESAI 4 JANUARI",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:18",
+          "teks": "10 PAGI WAKTU PASIFIK",
+          "visual": "jam"
+        },
+        {
+          "t": "0:24",
+          "teks": "STEAM AWARDS IKUT BUKA",
+          "visual": "trofi"
+        },
+        {
+          "t": "0:30",
+          "teks": "RAPIHIN WISHLIST!",
+          "visual": "wishlist"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A gamer at a desk with a glowing PC and a winter-themed holiday decoration, back turned, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A calendar on a wall with a date circled in red, cozy room, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A wall clock showing midnight in a dark gaming room lit by monitor glow, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A golden trophy on a desk beside a gaming keyboard, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A person scrolling a long list on a laptop screen, hands only, warm lamp light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends sitting side by side at gaming PCs, faces turned away, no text"
+        }
+      ],
+      "caption": "Steam Winter Sale 2026 mulai 17 Desember, ini tanggal tutupnya! ❄️ Berdasarkan dokumentasi Steamworks, Winter Sale berlangsung 17 Desember 2026 sampai 4 Januari 2027, mulai pukul 10 pagi waktu Pasifik. Artinya di Indonesia sale baru kebuka dini hari. Voting Steam Awards ke-10 juga dibuka selama sale, sampai 2 Januari. Dari sekarang waktunya rapihin wishlist biar nggak kalap pas diskonnya muncul. Game apa yang paling kamu tunggu diskonnya? Tulis di komentar dan tag temen mabar kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#steam",
+        "#steamwintersale",
+        "#gamepc"
+      ],
+      "sumber": [
+        {
+          "nama": "Steamworks Documentation",
+          "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+        },
+        {
+          "nama": "Critical Hit",
+          "url": "https://www.criticalhit.net/gaming/steam-winter-sale-2026-starts-december-17-as-baldurs-gate-3-heads-into-its-fourth-holiday-season/"
+        },
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/gaming-news/steam-winter-sale-2026-is-getting-closer-get-ready-for-valves-annual-christmas-sale/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless buat nemenin sesi gaming PC setelah borong game diskon."
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "MPL ID S18 jadi turnamen terpopuler kedua November dengan 2,5 juta penonton puncak",
+      "ringkasan": "Esports Charts mencatat MPL Indonesia Season 18 peringkat kedua turnamen terpopuler November 2026 dengan peak 2.533.485 penonton, di bawah Worlds LoL 2026 (4.021.557). Grand final jadi pertandingan paling banyak ditonton di musim itu.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "MPL ID S18 ditonton 2,5 juta orang, kalah cuma dari Worlds LoL",
+        "tiga_detik": "Dua koma lima juta orang nonton MPL bareng!",
+        "layar": "MPL ID TEMBUS 2,5 JUTA!",
+        "visual": "Grafik penonton dan arena MPL"
+      },
+      "hook_layar": "MPL ID TEMBUS 2,5 JUTA!",
+      "judul_cover": "*MPL ID S18* DITONTON 2,5 JUTA ORANG, CUMA KALAH DARI *WORLDS LOL*!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Dua koma lima juta orang nonton MPL bareng!",
+        "Data Esports Charts untuk November dua ribu dua puluh enam sudah keluar.",
+        "MPL Indonesia musim delapan belas ada di peringkat kedua.",
+        "Puncak penontonnya dua juta lima ratus ribu lebih.",
+        "Di atasnya cuma Worlds League of Legends.",
+        "Worlds itu puncaknya sekitar empat juta penonton.",
+        "Esports Charts bilang tiga dari lima turnamen teratas adalah mobile.",
+        "Grand final MPL jadi laga paling ramai di musim itu.",
+        "Rame banget, kayak konser gratis!",
+        "Tag temen yang ikut teriak pas nonton MPL!"
+      ],
+      "subtitle": [
+        "2,5 juta orang nonton MPL bareng!",
+        "Data Esports Charts untuk November 2026 sudah keluar.",
+        "MPL Indonesia musim 18 ada di peringkat kedua.",
+        "Puncak penontonnya 2,5 juta lebih.",
+        "Di atasnya cuma Worlds League of Legends.",
+        "Worlds itu puncaknya sekitar 4 juta penonton.",
+        "Esports Charts bilang 3 dari 5 turnamen teratas adalah mobile.",
+        "Grand final MPL jadi laga paling ramai di musim itu.",
+        "Rame banget, kayak konser gratis!",
+        "Tag temen yang ikut teriak pas nonton MPL!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MPL ID: 2,5 JUTA!",
+          "visual": "arena"
+        },
+        {
+          "t": "0:06",
+          "teks": "PERINGKAT KE-2 NOVEMBER",
+          "visual": "peringkat"
+        },
+        {
+          "t": "0:12",
+          "teks": "WORLDS LOL: 4 JUTA",
+          "visual": "grafik"
+        },
+        {
+          "t": "0:18",
+          "teks": "3 DARI 5 = MOBILE",
+          "visual": "ikon"
+        },
+        {
+          "t": "0:24",
+          "teks": "GRAND FINAL TERAMAI",
+          "visual": "fans"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A huge esports arena full of cheering fans with blue and pink stage lights, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A phone showing a live stream with a rising viewer graph, hands only, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A glowing bar chart on a dark screen, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Many people holding smartphones watching a live match, no faces, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A grand final stage with a big trophy under spotlights, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends cheering together in front of a TV in a cozy room, faces turned away, no text"
+        }
+      ],
+      "caption": "MPL ID S18 ditonton 2,5 juta orang, kalah cuma dari Worlds LoL! 📺 Menurut laporan Esports Charts, MPL Indonesia Season 18 jadi turnamen terpopuler kedua di November 2026 dengan puncak penonton 2.533.485. Posisi pertama dipegang Worlds League of Legends 2026 dengan puncak 4.021.557. Mobile esports juga mengambil tiga dari lima posisi teratas. Grand final MPL jadi pertandingan paling banyak ditonton di musim itu. Kamu ikut nonton grand final MPL ID S18 nggak? Tag temen yang teriak paling kenceng! 🔥\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mpl",
+        "#mlbb",
+        "#mobilelegends",
+        "#esportsindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports Charts",
+          "url": "https://escharts.com/news/top-esports-tournaments-november-2026"
+        },
+        {
+          "nama": "NAVI",
+          "url": "https://navi.gg/en/publications/mlbb-mpl-season-18-final-most-watched"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset biar teriakan caster dan sorak fans MPL kedengeran jelas."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Epic Games bagi Skull and Bones Deluxe Edition gratis sampai 17 Desember",
+      "ringkasan": "Game gratis misteri pertama liburan Epic Games Store adalah Skull and Bones Deluxe Edition dari Ubisoft, gratis diklaim sampai 17 Desember 2026. Bocoran yang menyebut The Witcher 3 ternyata salah.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Game bajak laut Ubisoft ini gratis di Epic, tapi cuma seminggu",
+        "tiga_detik": "Game bajak laut Ubisoft ini gratis di Epic!",
+        "layar": "GRATIS SAMPAI 17 DESEMBER!",
+        "visual": "Trailer resmi Skull and Bones"
+      },
+      "hook_layar": "GRATIS SAMPAI 17 DESEMBER!",
+      "judul_cover": "*SKULL AND BONES* DELUXE GRATIS DI EPIC, KLAIM SEBELUM *17 DESEMBER*!",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Game bajak laut Ubisoft ini gratis di Epic!",
+        "Epic Games Store buka game misteri pertama musim liburan.",
+        "Isinya Skull and Bones Deluxe Edition.",
+        "Harga normalnya tiga puluh sembilan koma sembilan puluh sembilan dolar.",
+        "Klaim gratisnya sampai tanggal tujuh belas Desember.",
+        "Sekali klaim, game-nya jadi milik kamu selamanya.",
+        "Sebelumnya ada bocoran yang bilang gamenya The Witcher tiga.",
+        "Ternyata bocoran itu meleset!",
+        "Layar siap, bajak laut siap berlayar!",
+        "Tag temen yang mau jadi bajak laut bareng!"
+      ],
+      "subtitle": [
+        "Game bajak laut Ubisoft ini gratis di Epic!",
+        "Epic Games Store buka game misteri pertama musim liburan.",
+        "Isinya Skull and Bones Deluxe Edition.",
+        "Harga normalnya US$39,99.",
+        "Klaim gratisnya sampai tanggal 17 Desember.",
+        "Sekali klaim, game-nya jadi milik kamu selamanya.",
+        "Sebelumnya ada bocoran yang bilang gamenya The Witcher 3.",
+        "Ternyata bocoran itu meleset!",
+        "Layar siap, bajak laut siap berlayar!",
+        "Tag temen yang mau jadi bajak laut bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SKULL AND BONES GRATIS!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:06",
+          "teks": "EPIC GAMES STORE",
+          "visual": "toko Epic"
+        },
+        {
+          "t": "0:12",
+          "teks": "NORMAL US$39,99",
+          "visual": "harga"
+        },
+        {
+          "t": "0:17",
+          "teks": "KLAIM S/D 17 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:22",
+          "teks": "BOCORAN WITCHER 3 SALAH",
+          "visual": "coret"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Skull and Bones",
+          "prompt": "A pirate ship sailing across stormy ocean waves at sunset, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Skull and Bones",
+          "prompt": "A glowing PC monitor showing a gift box icon in a dark room, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Skull and Bones",
+          "prompt": "A treasure chest full of gold coins on a wooden table, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A calendar on a wall with a date circled, cozy gaming room, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Skull and Bones",
+          "prompt": "A mysterious wrapped present on a desk next to a keyboard, no text"
+        },
+        {
+          "kalimat": 8,
+          "game": "Skull and Bones",
+          "prompt": "A pirate ship flag waving on a mast against a golden sky, no text"
+        }
+      ],
+      "caption": "Game bajak laut Ubisoft ini gratis di Epic, tapi cuma seminggu! 🏴‍☠️ Epic Games Store membuka game misteri pertama musim liburan 2026, yaitu Skull and Bones Deluxe Edition. Harga normalnya US$39,99. Game ini bisa diklaim gratis sampai 17 Desember 2026, dan kalau sudah diklaim tetap jadi milik kamu. Sebelumnya sempat ada bocoran yang menyebut The Witcher 3, ternyata meleset. Jangan lupa klaim sebelum waktunya habis ya. Kamu bakal klaim juga? Tag temen yang suka game bajak laut! 🎮\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#epicgames",
+        "#skullandbones",
+        "#gamegratis"
+      ],
+      "sumber": [
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Epic-Games-Store-reveals-first-mystery-free-game-of-the-holiday-season-and-it-s-an-open-world-pirate-RPG.1474295.0.html"
+        },
+        {
+          "nama": "Game Rant",
+          "url": "https://gamerant.com/free-pc-games-skull-bones-december-17-2026/"
+        },
+        {
+          "nama": "Digital Citizen",
+          "url": "https://www.digitalcitizen.life/epic-games-store-holiday-mystery-game-december-10-2026-holiday-sale/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless nyaman buat main game bajak laut di PC atau laptop."
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "FFCM Asia 2027 diperkenalkan, Indonesia dapat dua tiket ke panggung Asia",
+      "ringkasan": "FFCM Asia 2027 mempertemukan 16 tim dari delapan negara; tiap negara dapat dua slot, termasuk Indonesia (satu lewat fan vote). Detail hadiah dan jadwal belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Free Fire punya turnamen Asia baru, Indonesia dapat dua tiket",
+        "tiga_detik": "Free Fire dapat panggung Asia, Indonesia kebagian dua tiket!",
+        "layar": "INDONESIA DAPAT 2 TIKET!",
+        "visual": "Grafik peta Asia Tenggara dan logo Free Fire"
+      },
+      "hook_layar": "INDONESIA DAPAT 2 TIKET!",
+      "judul_cover": "*FFCM ASIA 2027* RESMI DIPERKENALKAN, INDONESIA KANTONGI *DUA TIKET* KE PANGGUNG ASIA!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Free Fire dapat panggung Asia, Indonesia kebagian dua tiket!",
+        "Namanya FFCM Asia dua ribu dua puluh tujuh.",
+        "Turnamen ini mempertemukan enam belas tim dari delapan negara.",
+        "Tiap negara dapat jatah dua tim.",
+        "Indonesia juga bawa dua wakil.",
+        "Salah satunya ditentukan lewat pilihan penggemar.",
+        "Jadi suara kamu bisa menentukan!",
+        "Delapan negaranya termasuk Thailand, Vietnam, dan India.",
+        "Hadiah dan jadwal lengkap belum diumumkan.",
+        "Tag temen squad Free Fire yang pantas jadi wakil Indonesia!"
+      ],
+      "subtitle": [
+        "Free Fire dapat panggung Asia, Indonesia kebagian dua tiket!",
+        "Namanya FFCM Asia 2027.",
+        "Turnamen ini mempertemukan 16 tim dari 8 negara.",
+        "Tiap negara dapat jatah dua tim.",
+        "Indonesia juga bawa dua wakil.",
+        "Salah satunya ditentukan lewat pilihan penggemar.",
+        "Jadi suara kamu bisa menentukan!",
+        "Delapan negaranya termasuk Thailand, Vietnam, dan India.",
+        "Hadiah dan jadwal lengkap belum diumumkan.",
+        "Tag temen squad Free Fire yang pantas jadi wakil Indonesia!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FFCM ASIA 2027",
+          "visual": "logo"
+        },
+        {
+          "t": "0:06",
+          "teks": "16 TIM, 8 NEGARA",
+          "visual": "peta"
+        },
+        {
+          "t": "0:12",
+          "teks": "2 TIKET UNTUK INDONESIA",
+          "visual": "bendera"
+        },
+        {
+          "t": "0:18",
+          "teks": "SATU LEWAT FAN VOTE",
+          "visual": "voting"
+        },
+        {
+          "t": "0:24",
+          "teks": "HADIAH BELUM DIUMUMKAN",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "ajakan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Free Fire",
+          "prompt": "A futuristic esports stage with a Southeast Asia map glowing on a giant screen, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Free Fire",
+          "prompt": "Sixteen glowing team podiums in a big arena, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A mobile gamer silhouette holding a phone in front of arena lights, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Free Fire",
+          "prompt": "A phone screen showing a voting interface with hearts, hands only, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A world map with eight glowing countries in Asia, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Free Fire",
+          "prompt": "A squad of gamers high-fiving in a gaming room, faces turned away, no text"
+        }
+      ],
+      "caption": "Free Fire punya turnamen Asia baru, Indonesia dapat dua tiket! 🔥 FFCM Asia 2027 resmi diperkenalkan dan mempertemukan 16 tim dari delapan negara. Tiap negara dapat jatah dua tim, termasuk Indonesia. Salah satu wakil Indonesia akan ditentukan lewat pilihan penggemar, jadi suara kamu penting. Negara pesertanya meliputi Thailand, Vietnam, Indonesia, Malaysia, India, Bangladesh, Pakistan, dan Nepal. Turnamen ini jadi kelanjutan Free Fire Clash Masters SEA. Detail hadiah dan jadwal lengkap belum diumumkan. Tim mana yang kamu jagokan jadi wakil Indonesia? Tag temen squad kamu! 🎮\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#freefire",
+        "#ffcm",
+        "#esportsindonesia",
+        "#garena"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/ffcm-asia-2027-resmi-diperkenalkan-indonesia-dapat-dua-tiket-ke-panggung-asia-20154"
+        },
+        {
+          "nama": "Liquipedia",
+          "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Asia/2027/Spring"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat latihan aim di emulator atau game PC."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Twin Peaks: The Game resmi diumumkan, tapi belum ada tanggal rilis",
+      "ringkasan": "Observer Interactive dan PM Studios mengumumkan Twin Peaks: The Game di Day of the Devs pada 9 Desember 2026: game detektif isometrik dengan unsur survival horror untuk PC, PS5, Xbox Series X|S, dan Switch 2, didukung estate David Lynch dan Mark Frost. Belum ada tanggal rilis.",
+      "status_fakta": "resmi",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "Game resmi Twin Peaks akhirnya ada, Cooper terjebak di Black Lodge",
+        "tiga_detik": "Twin Peaks resmi punya game sendiri!",
+        "layar": "TWIN PEAKS JADI GAME!",
+        "visual": "Trailer pengumuman Twin Peaks: The Game"
+      },
+      "hook_layar": "TWIN PEAKS JADI GAME!",
+      "judul_cover": "GAME RESMI *TWIN PEAKS* AKHIRNYA ADA, COOPER TERJEBAK DI *BLACK LODGE*!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Twin Peaks resmi punya game sendiri!",
+        "Observer Interactive dan PM Studios mengumumkannya di Day of the Devs.",
+        "Judulnya Twin Peaks: The Game.",
+        "Gayanya detektif isometrik dengan unsur survival horror.",
+        "Ceritanya di antara musim dua dan tiga.",
+        "Agen Cooper terjebak di Black Lodge.",
+        "Visualnya ala game tiga puluh dua bit era Resident Evil.",
+        "Estate David Lynch dan Mark Frost ikut menyetujui.",
+        "Main di PC, PS5, Xbox Series, dan Switch dua.",
+        "Tanggal rilis belum ada, kopi hitam siapin dulu!",
+        "Tag temen penggemar Twin Peaks yang butuh tahu ini!"
+      ],
+      "subtitle": [
+        "Twin Peaks resmi punya game sendiri!",
+        "Observer Interactive dan PM Studios mengumumkannya di Day of the Devs.",
+        "Judulnya Twin Peaks: The Game.",
+        "Gayanya detektif isometrik dengan unsur survival horror.",
+        "Ceritanya di antara musim 2 dan 3.",
+        "Agen Cooper terjebak di Black Lodge.",
+        "Visualnya ala game 32-bit era Resident Evil.",
+        "Estate David Lynch dan Mark Frost ikut menyetujui.",
+        "Main di PC, PS5, Xbox Series, dan Switch 2.",
+        "Tanggal rilis belum ada, kopi hitam siapin dulu!",
+        "Tag temen penggemar Twin Peaks yang butuh tahu ini!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TWIN PEAKS: THE GAME",
+          "visual": "logo"
+        },
+        {
+          "t": "0:06",
+          "teks": "DETEKTIF + SURVIVAL HORROR",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:13",
+          "teks": "COOPER DI BLACK LODGE",
+          "visual": "adegan"
+        },
+        {
+          "t": "0:19",
+          "teks": "VISUAL 32-BIT",
+          "visual": "gaya retro"
+        },
+        {
+          "t": "0:25",
+          "teks": "PC, PS5, XBOX, SWITCH 2",
+          "visual": "platform"
+        },
+        {
+          "t": "0:30",
+          "teks": "BELUM ADA TANGGAL RILIS",
+          "visual": "tanda tanya"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A dark empty diner at night with red velvet curtains glowing, cinematic, no people, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A stage with a small indie game booth and soft spotlight, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "An isometric room of a retro detective office with moody lighting, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A red-curtained room with a black and white zigzag floor, no people, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A weathered folder and an old typewriter on a wooden desk, warm lamp light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A cup of black coffee on a wooden table next to a retro game console, no text"
+        }
+      ],
+      "caption": "Game resmi Twin Peaks akhirnya ada, Cooper terjebak di Black Lodge! ☕ Observer Interactive dan PM Studios mengumumkan Twin Peaks: The Game di Day of the Devs pada 9 Desember 2026. Game ini berupa detektif isometrik dengan unsur survival horror, berlatar di antara musim 2 dan 3 dengan Agen Cooper terjebak di Black Lodge. Visualnya terinspirasi game 32-bit era Resident Evil dan Dino Crisis. Proyek ini disebut mendapat persetujuan estate David Lynch dan Mark Frost. Platformnya PC, PS5, Xbox Series X|S, dan Switch 2, tapi belum ada tanggal rilis. Kamu fans Twin Peaks juga? Tag temen yang harus tahu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#twinpeaks",
+        "#infogame",
+        "#gamehorror",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+        },
+        {
+          "nama": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate"
+        },
+        {
+          "nama": "Deadline",
+          "url": "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset biar suasana misterius game detektif ini makin kerasa."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Chums, game co-op memancing lawan kaiju untuk 8 pemain, diumumkan untuk Q1 2027",
+      "ringkasan": "Outerloop Games (Thirsty Suitors) mengumumkan Chums di Day of the Devs 9 Desember 2026: game co-op memancing bertema horor untuk hingga delapan pemain di Steam, target Q1 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*CHUMS* GAME CO-OP MANCING LAWAN IKAN MUTAN DAN *KAIJU* UNTUK 8 PEMAIN!",
+      "hook_layar": "MANCING LAWAN KAIJU!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "CHUMS",
+          "n": 0,
+          "prompt": "A small fishing boat on a stormy sea with a giant shadowy sea monster rising behind, no text"
+        },
+        "lingkaran": {
+          "game": "CHUMS",
+          "n": 1,
+          "prompt": "Fishing rods and a lantern on a boat deck at night, no text"
+        }
+      },
+      "caption": "Mancing bareng temen sambil dikejar kaiju? Chums jawabannya! 🎣 Outerloop Games, studio di balik Thirsty Suitors dan Dosa Divas, mengumumkan Chums di Day of the Devs pada 9 Desember 2026. Ini game co-op memancing bertema horor untuk hingga delapan pemain dengan proximity chat. Dari atas perahu, kamu dan tim melawan ikan mutan dan kaiju raksasa, sambil menghindari pusaran air dan ranjau laut. Ada mode dua menit dan mode bebas. Targetnya rilis di PC lewat Steam pada kuartal pertama 2027, dan platform konsol belum diumumkan. Ini juga game multiplayer pertama dari studio tersebut. Siapa yang bakal kamu ajak mancing? Tag di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#chums",
+        "#infogame",
+        "#gamecoop",
+        "#gamehorror"
+      ],
+      "sumber": [
+        {
+          "nama": "MonsterVine",
+          "url": "https://monstervine.com/2026/12/chums-co-op-fishing-game-steam/"
+        },
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/09/co-op-fishing-game-chums-announced-for-steam/"
+        },
+        {
+          "nama": "Games Press",
+          "url": "https://www.gamespress.com/en-US/CHUMS-FROM-OUTERLOOP-GAMES-THIRSTY-SUITORS-DOSA-DIVAS-REVEALED-AT-DAY-"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat proximity chat bareng teman pas main co-op."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Petualangan puzzle Demi and the Fractured Dream rilis 11 Februari 2027",
+      "ringkasan": "Demi and the Fractured Dream (Yarn Owl Studios, Annapurna Interactive) rilis 11 Februari 2027 di PC, PS5, Xbox Series X|S, Switch, dan Switch 2; trailer baru tayang di Day of the Devs 9 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DEMI AND THE FRACTURED DREAM* PUNYA TANGGAL RILIS, *11 FEBRUARI 2027*!",
+      "hook_layar": "DEMO GRATIS SUDAH ADA!",
+      "skor_viral": 5,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Demi and the Fractured Dream",
+          "n": 0,
+          "prompt": "A dreamy platforming landscape with floating islands and glowing creatures, no text"
+        },
+        "lingkaran": {
+          "game": "Demi and the Fractured Dream",
+          "n": 1,
+          "prompt": "A small adventurer facing a giant legendary beast, no text"
+        }
+      },
+      "caption": "Game petualangan puzzle platformer ini akhirnya punya tanggal rilis! 🌙 Demi and the Fractured Dream dijadwalkan rilis 11 Februari 2027, diumumkan lewat trailer baru di Day of the Devs 9 Desember 2026. Game ini digarap Yarn Owl Studios dan diterbitkan Annapurna Interactive. Platformnya PC, PS5, Xbox Series X|S, Switch, dan Switch 2, dan di PC tersedia lewat Steam, Epic Games Store, serta Xbox. Halaman Steam-nya juga menyediakan demo gratis, jadi kamu bisa coba dulu. Trailernya menunjukkan puzzle, platforming, dan duel lawan tiga makhluk legendaris. Masuk wishlist kamu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#demi",
+        "#infogame",
+        "#indiegame",
+        "#puzzleplatformer"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam News",
+          "url": "https://store.steampowered.com/news/app/1725710/view/714545736599997851"
+        },
+        {
+          "nama": "MonsterVine",
+          "url": "https://monstervine.com/2026/12/demi-and-the-fractured-dream-release-date/"
+        },
+        {
+          "nama": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/demi-and-the-fractured-dream-release-date-new-trailer/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset buat menikmati musik dan atmosfer game petualangan ini."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Pony Island 2: Panda Circus tampilkan gameplay baru, rilis 27 April 2027",
+      "ringkasan": "Pony Island 2: Panda Circus dari Daniel Mullins menampilkan preview gameplay baru di Day of the Devs 9 Desember 2026; rilis 27 April 2027 di Steam (Windows).",
+      "status_fakta": "resmi",
+      "judul_cover": "*PONY ISLAND 2: PANDA CIRCUS* PAMER GAMEPLAY BARU, RILIS *27 APRIL 2027*!",
+      "hook_layar": "SEKUEL GAME HOROR PUZZLE!",
+      "skor_viral": 5,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Pony Island 2: Panda Circus",
+          "n": 0,
+          "prompt": "A creepy retro arcade cabinet in a dark circus tent, no text"
+        },
+        "lingkaran": {
+          "game": "Pony Island 2: Panda Circus",
+          "n": 1,
+          "prompt": "A red circus curtain and a glowing carnival lamp, no text"
+        }
+      },
+      "caption": "Sekuel game puzzle horor yang nyeleneh ini akhirnya pamer gameplay baru! 🎪 Pony Island 2: Panda Circus dari Daniel Mullins menampilkan preview gameplay terbaru di Day of the Devs pada 9 Desember 2026. Game ini dijadwalkan rilis 27 April 2027 lewat Steam, khusus Windows. Posisinya adalah sekuel langsung Pony Island tahun 2016 sekaligus penerus spiritual Inscryption. Trailernya mengonfirmasi sebagian pengisi suara, termasuk SungWon Cho sebagai dewa kematian Tiongkok bernama King Yan. Harganya belum diumumkan. Kamu pernah main Pony Island atau Inscryption? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ponyisland2",
+        "#infogame",
+        "#indiegame",
+        "#gamepc"
+      ],
+      "sumber": [
+        {
+          "nama": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/09/pony-island-2-panda-circus-new-gameplay-preview/"
+        },
+        {
+          "nama": "GamesBeat",
+          "url": "https://gamesbeat.com/pony-island-2-panda-circus-launches-on-april-27-2027/"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/2017940/Pony_Island_2_Panda_Circus/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse buat main game puzzle PC dengan nyaman."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Remake Star Wars: KOTOR bocor di Microsoft Store, katanya langsung masuk Game Pass",
+      "ringkasan": "Halaman Microsoft Store untuk remake Star Wars: Knights of the Old Republic bocor sebelum The Game Awards 10 Desember, memuat trailer dan label Game Pass; belum ada konfirmasi resmi.",
+      "status_fakta": "rumor",
+      "judul_cover": "REMAKE *STAR WARS: KOTOR* BOCOR DI MICROSOFT STORE, KATANYA MASUK *GAME PASS*!",
+      "hook_layar": "BOCOR, BELUM RESMI!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "STAR WARS: Knights of the Old Republic",
+          "n": 0,
+          "prompt": "A cinematic sci-fi scene of a lone hooded traveler with a glowing blade on a desert planet, no text"
+        },
+        "lingkaran": {
+          "game": "STAR WARS: Knights of the Old Republic",
+          "n": 1,
+          "prompt": "A glowing futuristic starship in deep space, no text"
+        }
+      },
+      "caption": "Remake KOTOR bocor di Microsoft Store, katanya langsung masuk Game Pass! 👀 Halaman Microsoft Store untuk remake Star Wars: Knights of the Old Republic muncul pada 10 Desember 2026, beberapa jam sebelum The Game Awards, lalu dihapus. Bocoran itu memuat trailer, screenshot, dan label Xbox Game Pass. Daftar platformnya disebut Xbox Series X|S, PC, dan Xbox Cloud Gaming, tanpa PlayStation. Halamannya menyebut Saber Interactive bekerja bareng Lucasfilm Games untuk membangun ulang game dari nol. Tidak ada tanggal rilis yang tertulis. Microsoft dan Saber belum berkomentar, jadi semua ini masih rumor. Kamu rela main KOTOR versi baru? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#kotor",
+        "#starwars",
+        "#gamepass",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/"
+        },
+        {
+          "nama": "Neowin",
+          "url": "https://www.neowin.net/news/microsoft-store-leaks-star-wars-kotor-remake-trailer-and-game-pass-drop/"
+        },
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/star-wars-knights-of-the-old-republic-remake-xbox-game-pass"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless buat main RPG di PC atau laptop."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Midnight Horde rilis early access 15 Februari 2027, demo sudah tersedia",
+      "ringkasan": "Midnight Horde dari Carry Castle akan rilis early access di Steam 15 Februari 2027; trailer tanggal rilis tampil di Day of the Devs 9 Desember 2026 dan demo sudah ada.",
+      "status_fakta": "resmi",
+      "judul_cover": "*MIDNIGHT HORDE* RILIS EARLY ACCESS *15 FEBRUARI 2027*, DEMO SUDAH BISA DICOBA!",
+      "hook_layar": "PARKOUR LAWAN GEROMBOLAN!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Midnight Horde",
+          "n": 0,
+          "prompt": "A gothic castle tower at night under a full moon with a swarm of silhouettes below, no text"
+        },
+        "lingkaran": {
+          "game": "Midnight Horde",
+          "n": 1,
+          "prompt": "A lone climber leaping between castle rooftops at midnight, no text"
+        }
+      },
+      "caption": "Game parkour gotik lawan gerombolan ini punya tanggal early access! 🏰 Midnight Horde dari Carry Castle akan rilis early access di Steam pada 15 Februari 2027. Trailer tanggal rilisnya tampil di Day of the Devs pada 9 Desember 2026. Gamenya memadukan parkour bergaya gotik dengan survival melawan gerombolan musuh sambil memanjat kastil. Demo-nya sudah tersedia, jadi kamu bisa coba sebelum membeli. Karena statusnya early access, isi game masih bisa berubah sampai versi penuh. Tertarik memanjat kastil bareng? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#midnighthorde",
+        "#infogame",
+        "#indiegame",
+        "#gamepc"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027"
+        },
+        {
+          "nama": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/heres-everything-shown-at-day-of-the-devs-the-game-awards-digital-showcase-2026/"
+        },
+        {
+          "nama": "Save Point Gaming",
+          "url": "https://savepointgaming.co/games/midnight-horde-release-2027/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset biar suara gerombolan musuh makin menegangkan."
+        }
+      ]
+    }
+  ]
+}
