@@ -137,9 +137,9 @@
       "t": "2026-12-10T06:05:53+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T07:43:44+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 2026-12-11 selesai",
+      "t": "2026-12-10T10:09:05+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,12 +147,47 @@
       "t": "2026-12-10T07:43:44+07:00"
     },
     "mh_editor": {
+      "status": "selesai",
+      "aktivitas": "Naskah lolos cek",
+      "t": "2026-12-10T10:09:05+07:00"
+    },
+    "mh_riset": {
+      "status": "selesai",
+      "aktivitas": "4 ide riset",
+      "t": "2026-12-10T10:09:02+07:00"
+    },
+    "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T07:43:44+07:00"
+      "t": "2026-12-10T10:09:02+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T10:09:05+07:00",
+      "agen": "mh_editor",
+      "pesan": "Naskah lolos cek"
+    },
+    {
+      "t": "2026-12-10T10:09:05+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 2026-12-11 selesai"
+    },
+    {
+      "t": "2026-12-10T10:09:02+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Menulis Short besok"
+    },
+    {
+      "t": "2026-12-10T10:09:02+07:00",
+      "agen": "mh_riset",
+      "pesan": "4 ide riset"
+    },
+    {
+      "t": "2026-12-10T10:09:02+07:00",
+      "agen": "mh_riset",
+      "pesan": "Mencari tema horor ramai"
+    },
     {
       "t": "2026-12-10T07:53:08+07:00",
       "agen": "asisten",
@@ -427,33 +462,8 @@
       "t": "2026-12-10T04:08:37+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 14-16 lolos"
-    },
-    {
-      "t": "2026-12-10T04:08:09+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Terbitkan Akhirat Eps 14-16"
-    },
-    {
-      "t": "2026-12-10T04:07:58+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Sirah] QC Eps 14-16"
-    },
-    {
-      "t": "2026-12-10T04:07:58+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 14-16 selesai"
-    },
-    {
-      "t": "2026-12-10T04:07:58+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset dalil Eps 14-16 selesai"
-    },
-    {
-      "t": "2026-12-10T04:05:40+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset dalil Eps 14-16"
     }
   ],
-  "updated_at": "2026-12-10T07:53:08+07:00",
+  "updated_at": "2026-12-10T10:09:05+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }

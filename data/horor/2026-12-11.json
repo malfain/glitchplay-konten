@@ -1,0 +1,118 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-11",
+  "judul": "Teh Malam Jumat di Rumah Nenek",
+  "hook": "TEH *UNTUK SIAPA?*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara Nenek tenang dan lembut. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "jalan_desa",
+      "teks": "Kalau malam Jumat Nenek menaruh segelas teh di ruang tamu, jangan pernah tanya buat siapa."
+    },
+    {
+      "adegan": "jalan_desa",
+      "teks": "Aku pulang kampung seminggu, tidur di rumah tua peninggalan Kakek. Hujan terus turun dari sore.",
+      "param": {
+        "hujan": true
+      }
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Jam sepuluh Nenek menyeduh teh manis. Satu gelas saja. Ditaruh di meja, di depan kursi kayu yang kosong.",
+      "param": {
+        "jam": [
+          22,
+          0
+        ],
+        "hujan": true
+      }
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Lalu Nenek mematikan semua lampu. Katanya, masuk kamar, kunci pintu, dan jangan mengintip.",
+      "beat": "padam"
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Aku nurut. Tapi aku penasaran. Jadi kubuka pintu sedikit saja.",
+      "beat": "kunci"
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Dari celah itu aku dengar kursi kayu digeser pelan. Lalu suara orang menyeruput teh.",
+      "beat": "kedip"
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Paginya gelas itu kosong. Dasarnya masih hangat."
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Kutanya Nenek, apa itu buat Kakek? Nenek menggeleng. Kakek sudah tenang sejak lama."
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Malam berikutnya aku duduk menemani Nenek, ditemani lampu minyak. Kursi kayu itu masih kosong.",
+      "param": {
+        "jam": [
+          22,
+          55
+        ]
+      }
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Aku akhirnya bertanya. Terus tehnya buat siapa, Nek?"
+    },
+    {
+      "adegan": "rumah_tua",
+      "teks": "Nenek menoleh pelan ke arahku. Buat yang dari tadi duduk di sebelahmu, Cu.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "sebelahmu",
+          "detik": 0.75
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu *berani* tanya nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Teh untuk Siapa? Teh Malam Jumat di Rumah Nenek 😨 #shorts #horor",
+    "deskripsi": "Segelas teh selalu ditaruh di depan kursi kosong setiap malam Jumat. Satu pertanyaan, satu jawaban yang tidak ingin kamu dengar.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #malamjumat #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "malam jumat",
+      "rumah nenek",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Tiap malam Jumat Nenek menaruh segelas teh di kursi kosong. Jangan tanya buat siapa. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani tanya nggak?\n\n#ceritahoror #horor #ceritaseram #malamjumat #rumahnenek #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "Sekar: fiksi orisinal, latar desa/rumah tua, tanpa gore/SARA/nama nyata, tidak mengaku kisah nyata.",
+      "Adegan & beat semua ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT <100 huruf.",
+      "Twist (tamu tak terlihat duduk di sebelah narator) berbeda dari Short 10 Des (suara Ibu di kos); tema rumah tua/desa sesuai giliran.",
+      "Hantu hanya sekilas (muncul di kata terakhir); narator tanpa close-up wajah.",
+      "140 kata, 11 baris"
+    ]
+  }
+}
