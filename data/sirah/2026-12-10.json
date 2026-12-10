@@ -339,7 +339,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-01-akhirat-eps-14-catatan-amal-diterima-den.mp4",
       "poster": "video/sirah/2026-12-10/01-akhirat-eps-14-catatan-amal-diterima-den.jpg",
       "video_durasi": 92.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "a1585c9a-468f-422b-8c09-c9abe784ac7c",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T09:00:00+07:00"
+      }
     },
     {
       "episode": 15,
@@ -656,7 +662,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-02-akhirat-eps-15-hisab-lima-pertanyaan-seb.mp4",
       "poster": "video/sirah/2026-12-10/02-akhirat-eps-15-hisab-lima-pertanyaan-seb.jpg",
       "video_durasi": 88.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "977e0ab8-f6ec-4b77-9388-b94bd6df4c69",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T12:30:00+07:00"
+      }
     },
     {
       "episode": 16,
@@ -971,7 +983,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/sirah-03-akhirat-eps-16-mizan-dua-kalimat-ringan.mp4",
       "poster": "video/sirah/2026-12-10/03-akhirat-eps-16-mizan-dua-kalimat-ringan.jpg",
       "video_durasi": 93.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ebe0bad7-3d20-4479-af8d-550f7e8e5af7",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T18:30:00+07:00"
+      }
     }
   ]
 }

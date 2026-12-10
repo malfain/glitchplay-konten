@@ -353,8 +353,7 @@
         },
         {
           "kalimat": 3,
-          "3d": "luarangkasa",
-          "prompt": "A ringed planet with a moon orbiting in space"
+          "prompt": "A pale cyan-blue Uranus planet tilted on its side with thin faint vertical rings, soft smooth haze, dark starry space, no continents"
         },
         {
           "kalimat": 7,
@@ -363,7 +362,7 @@
         },
         {
           "kalimat": 9,
-          "prompt": "A blue-green ice giant planet glowing softly in space"
+          "prompt": "A smooth pale cyan-green Uranus planet with soft haze and no land or continents, glowing softly in dark space"
         },
         {
           "kalimat": 12,
@@ -371,8 +370,7 @@
         },
         {
           "kalimat": 15,
-          "3d": "luarangkasa",
-          "prompt": "A planet with thin faint rings and moons in space"
+          "prompt": "Uranus, a pale cyan planet seen with thin faint rings standing almost upright, small moons nearby, dark starry space"
         },
         {
           "kalimat": 20,
@@ -518,10 +516,11 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-02-6-fakta-seru-uranus-berbaring-miring-set.mp4",
-      "poster": "video/kids/2026-12-10/02-6-fakta-seru-uranus-berbaring-miring-set.jpg",
-      "video_durasi": 97.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "planet bercincin oranye/bumi tidak cocok dgn Uranus",
+        "ulang": 1
+      }
     }
   ]
 }

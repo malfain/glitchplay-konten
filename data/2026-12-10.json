@@ -104,7 +104,7 @@
         },
         {
           "kalimat": 9,
-          "prompt": "A person relaxing on a bed with a phone, cozy room, faces turned away, no text"
+          "prompt": "A cozy pillow and blanket on a sofa next to a smartphone lying on a table showing a game, warm lamp light, no people, no text"
         }
       ],
       "caption": "Dispatch rilis di HP, empat episode pertama gratis! 📱 Game superhero kantoran dari AdHoc Studio ini hadir di iOS dan Android pada 9 Desember. Empat episode pertama bisa dimainkan gratis, lalu game penuh dibuka lewat pembelian sekali bayar US$19,99. Kontrolnya dibuat ulang buat layar sentuh dan main vertikal, dan di China dan Jepang versi mobile ini belum dijual. Kamu bakal lanjut sampai tamat? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -136,10 +136,11 @@
           "alasan": "Headset buat dengerin dialog dan voice acting Dispatch lebih jelas."
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-01-dispatch-rilis-di-hp-empat-episode-perta.mp4",
-      "poster": "video/2026-12-10/01-dispatch-rilis-di-hp-empat-episode-perta.jpg",
-      "video_durasi": 33.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "adegan terakhir: perempuan AI di kasur, tidak pantas/tidak nyambung",
+        "ulang": 1
+      }
     },
     {
       "segmen": "esports",
@@ -278,7 +279,11 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-02-kic-2026-bawa-hadiah-satu-juta-dolar-ke.mp4",
       "poster": "video/2026-12-10/02-kic-2026-bawa-hadiah-satu-juta-dolar-ke.jpg",
       "video_durasi": 32.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "status": "dobel",
+        "alasan": "KIC 2026 sudah tayang di IG 4 Des (reel 0a55c9af)"
+      }
     },
     {
       "segmen": "esports",
@@ -412,7 +417,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-03-empat-raja-streamer-kumpul-di-senayan-ci.mp4",
       "poster": "video/2026-12-10/03-empat-raja-streamer-kumpul-di-senayan-ci.jpg",
       "video_durasi": 35.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "76956cd6-5a4f-4408-ba6e-c08f10cde412",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -548,7 +559,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-04-silver-palace-rilis-global-14-desember-d.mp4",
       "poster": "video/2026-12-10/04-silver-palace-rilis-global-14-desember-d.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a61c3593-844b-49ad-b66a-5a41d5fb3cf8",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T22:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -688,7 +705,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-05-wuthering-waves-4-0-konfirmasi-anna-dan.mp4",
       "poster": "video/2026-12-10/05-wuthering-waves-4-0-konfirmasi-anna-dan.jpg",
       "video_durasi": 28.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d0594eba-e018-4d16-a5d3-8fdcd3683104",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -713,7 +736,7 @@
           "prompt": "A futuristic armored figure in a glowing space station, no text"
         }
       },
-      "caption": "Ekspansi Warframe yang ditunggu akhirnya mendarat! 🚀 Warframe: Tau dijadwalkan rilis 9 Desember 2026 dan gratis di PC, konsol, dan mobile. Digital Extremes menyebut Tau sebagai sistem bintang baru pertama dalam 13 tahun. Trailer Tau juga dikonfirmasi tampil di The Game Awards 10 Desember. Ada bonus buat penonton: nonton siaran 30 menit dengan akun Twitch yang terhubung bisa dapat Warframe Caliban gratis. Digital Extremes belum menyebut jam rilis pasti. Jadi kamu tipe yang langsung gas main atau nunggu patch pertama? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Ekspansi Warframe yang ditunggu akhirnya mendarat! 🚀 Warframe: Tau resmi rilis 9 Desember 2026 dan gratis di PC, konsol, dan mobile. Digital Extremes menyebut Tau sebagai sistem bintang baru pertama dalam 13 tahun. Trailer Tau juga dikonfirmasi tampil di The Game Awards 10 Desember. Ada bonus buat penonton: nonton siaran 30 menit dengan akun Twitch yang terhubung bisa dapat Warframe Caliban gratis. Digital Extremes belum menyebut jam rilis pasti. Jadi kamu tipe yang langsung gas main atau nunggu patch pertama? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#warframe",
         "#warframetau",
@@ -747,7 +770,13 @@
       "foto_slides": [
         "video/2026-12-10/06-warframe-tau-rilis-9-desember-sistem-bin.jpg",
         "video/2026-12-10/06-warframe-tau-rilis-9-desember-sistem-bin-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "f8dc5eb8-7cfc-422a-a4b6-dbe784b10787",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T11:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -806,7 +835,13 @@
       "foto_slides": [
         "video/2026-12-10/07-4-am-puzzle-platformer-gelap-ala-inside.jpg",
         "video/2026-12-10/07-4-am-puzzle-platformer-gelap-ala-inside-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "326cae61-fa79-4c3b-8bc8-17762f509af9",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -831,7 +866,7 @@
           "prompt": "A woman explorer with twin pistols in an ancient cave, faces turned away, no text"
         }
       },
-      "caption": "Lara Croft bakal muncul lagi malam ini! 🗿 Trailer baru Tomb Raider: Legacy of Atlantis dikonfirmasi tampil di The Game Awards 2026, Kamis 10 Desember pukul 19.30 waktu Timur AS, atau Jumat 11 Desember pukul 07.30 WIB. Konfirmasi ini datang dari Amazon Game Studios. Game ini dijadwalkan rilis 12 Februari 2027 untuk Xbox Series X|S, PS5, Switch 2, dan PC. Legacy of Atlantis adalah versi baru dari Tomb Raider pertama tahun 1996. Isi trailernya belum diketahui, jadi sabar sampai tayang. Kamu paling berharap lihat apa dari remake ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Lara Croft bakal muncul lagi di The Game Awards! 🗿 Trailer baru Tomb Raider: Legacy of Atlantis dikonfirmasi tampil di The Game Awards 2026, Kamis 10 Desember pukul 19.30 waktu Timur AS, atau Jumat 11 Desember pukul 07.30 WIB. Konfirmasi ini datang dari Amazon Game Studios. Game ini dijadwalkan rilis 12 Februari 2027 untuk Xbox Series X|S, PS5, Switch 2, dan PC. Legacy of Atlantis adalah versi baru dari Tomb Raider pertama tahun 1996. Isi trailernya belum diketahui, jadi sabar sampai tayang. Kamu paling berharap lihat apa dari remake ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#tombraider",
         "#legacyofatlantis",
@@ -865,7 +900,13 @@
       "foto_slides": [
         "video/2026-12-10/08-tomb-raider-legacy-of-atlantis-dapat-tra.jpg",
         "video/2026-12-10/08-tomb-raider-legacy-of-atlantis-dapat-tra-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d49147b0-93d3-440f-ac68-9f7fae383e46",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -924,7 +965,13 @@
       "foto_slides": [
         "video/2026-12-10/09-update-1-0-9-assassin-s-creed-black-flag.jpg",
         "video/2026-12-10/09-update-1-0-9-assassin-s-creed-black-flag-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "73b9545b-0b20-4821-abe5-42eea025b7b7",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -983,7 +1030,13 @@
       "foto_slides": [
         "video/2026-12-10/10-ink-lore-roguelike-buku-cerita-buatan-sa.jpg",
         "video/2026-12-10/10-ink-lore-roguelike-buku-cerita-buatan-sa-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "1aa38a75-5879-4038-8b49-adbd1c8dcb58",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T20:30:00+07:00"
+      }
     }
   ]
 }

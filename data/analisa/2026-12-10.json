@@ -1,0 +1,49 @@
+{
+  "tanggal": "2026-12-10",
+  "t": "2026-12-10T07:41:50+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 318,
+      "naik_1hari": 14,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": 176,
+      "naik_1hari": 0,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Channel Glitchplay (kisah Nabi) naik dari 304 menjadi 318 subscriber (+14) dalam sehari, kenaikan terbesar sejak analisa dimulai; angka views per video hari ini belum terbaca dari sumber data, sehingga top video belum ada data.",
+    "Pada riwayat 9 Des, Short kisah Nabi dengan views tertinggi adalah judul momen dramatis atau pertanyaan (Dilempari batu lalu mendoakan, Pertanyaan pertama di kubur: apa jawabanmu?, Senin pagi menyingkap tirai).",
+    "GlitchPlayClips (fakta anak) stagnan di 176 subscriber; channel sudah tersambung kembali di Postdun, video kanguru 9 Des terbit dan kolibri 8 Des dijadwalkan ulang hari ini.",
+    "Glitchplay Kids punya 13 video, tetapi hanya 1 view tercatat pada riwayat 9 Des dan belum ada data subscriber, sehingga format whatif, animal, dan versus belum dapat dibandingkan."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan atau momen dramatis; cek kembali setelah angka views per video tersedia."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Lanjutkan satu sampai dua video per hari sekarang channel tersambung, dengan topik hewan dan antariksa yang tema gambarnya mudah dicocokkan."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Belum ada data views; pertahankan satu Short per hari pukul 07:00 WIB dan tinjau format setelah beberapa video mengumpulkan views."
+    }
+  ]
+}

@@ -259,8 +259,10 @@
         "made_for_kids": true
       },
       "postdun": {
-        "status": "render ulang",
-        "alasan": "gambar Saturnus & gunung tidak nyambung dgn topik bintang",
+        "post": "ba0ef5a6-425d-463e-a912-1c3d01824b4f",
+        "t": "2026-12-10T07:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T19:30:00+07:00",
         "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-09/kids-01-6-fakta-seru-bintang-berkelip-karena-uda.mp4",
