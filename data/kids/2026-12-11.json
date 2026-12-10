@@ -260,7 +260,11 @@
           "teks": "SUBSCRIBE!",
           "visual": "Pluto"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-01-6-fakta-seru-pluto-lebih-kecil-dari-bula.mp4",
+      "poster": "video/kids/2026-12-11/01-6-fakta-seru-pluto-lebih-kecil-dari-bula.jpg",
+      "video_durasi": 107.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan Darat",
@@ -510,7 +514,11 @@
           "teks": "SUBSCRIBE!",
           "visual": "burung hantu"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-02-6-fakta-seru-burung-hantu-mata-terkunci.mp4",
+      "poster": "video/kids/2026-12-11/02-6-fakta-seru-burung-hantu-mata-terkunci.jpg",
+      "video_durasi": 98.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
