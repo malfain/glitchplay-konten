@@ -1,0 +1,149 @@
+{
+  "tanggal": "2026-12-11",
+  "items": [
+    {
+      "id": "guess-crab",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, who is hiding inside today?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live by the sea. I like sandy beaches and tide pools.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Lives by the sea 🏖️"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A beach friend! Give us another clue!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I have ten legs, and two of them are pinchy claws.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Ten legs and two claws 🦀"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Ten legs? Wow! One more clue, please!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! I do not walk forward. I scoot to the side!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "Walks sideways ↔️"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a crab!",
+          "hewan": "kepiting",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "A crab! Hey, Bubbles, that is you! You are a crab too!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "That's right! Crabs have ten legs. Two are claws, and the others help us walk.",
+          "kartu": {
+            "besar": "10",
+            "kecil": "legs on a crab 🦀"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "narrator",
+          "teks": "Why sideways? A crab's legs bend out to the side. A crab can scoot fast in either direction!",
+          "kartu": {
+            "besar": "Sideways",
+            "kecil": "legs bend to the side ↔️"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "A crab's hard shell does not grow. So when I get bigger, I shed my old shell and grow a new one!",
+          "kartu": {
+            "besar": "New shell",
+            "kecil": "crabs shed their old shell 🐚"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "A brand new shell! That is like getting new shoes!"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "narrator",
+          "teks": "Crabs live on beaches and in the sea. Let's keep our beaches clean for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is hiding in the box next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! Can You Guess It? 🦀🏖️ | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the animal from three clues?\n\n🦀 A crab has 10 legs, and two of them are claws\n↔️ Crabs walk sideways because their legs bend out to the side\n🐚 A crab sheds its old shell to grow a new one\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #crab #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "crab",
+          "animals for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Britannica",
+          "url": "https://www.britannica.com/animal/Why-Do-Crabs-Walk-Sideways"
+        },
+        {
+          "nama": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/05/260501052844.htm"
+        },
+        {
+          "nama": "Wikipedia (Brachyura)",
+          "url": "https://en.wikipedia.org/wiki/Brachyura"
+        },
+        {
+          "nama": "Study.com",
+          "url": "https://study.com/academy/lesson/crab-facts-lesson-for-kids.html"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; '10' on card matches 'ten legs' in lines and description; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
