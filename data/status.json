@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Buka shift YouTube: Akhirat Eps 17-19",
-      "t": "2026-12-11T04:05:35+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Akhirat Eps 17-19 terbit",
+      "t": "2026-12-11T04:09:31+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -77,14 +77,14 @@
       "t": "2026-12-11T04:08:25+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Naskah Eps 17-19 selesai, serahkan ke QC",
-      "t": "2026-12-11T04:08:25+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Naskah Eps 17-19 selesai",
+      "t": "2026-12-11T04:09:31+07:00"
     },
     "yt_qc": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] QC Eps 17-19",
-      "t": "2026-12-11T04:08:25+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] QC Eps 17-19 lulus",
+      "t": "2026-12-11T04:09:31+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T04:09:31+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Akhirat Eps 17-19 terbit"
+    },
+    {
+      "t": "2026-12-11T04:09:31+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Eps 17-19 selesai"
+    },
+    {
+      "t": "2026-12-11T04:09:31+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Eps 17-19 lulus"
+    },
     {
       "t": "2026-12-11T04:08:25+07:00",
       "agen": "yt_qc",
@@ -447,23 +462,8 @@
       "t": "2026-12-10T06:05:53+07:00",
       "agen": "radar",
       "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-10T06:05:53+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-10T06:05:53+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-10T05:29:26+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-11T04:08:25+07:00",
+  "updated_at": "2026-12-11T04:09:31+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }
