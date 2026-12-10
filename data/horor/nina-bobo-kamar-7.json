@@ -209,9 +209,11 @@
   "thumb": "video/horor/nina-bobo-kamar-7.png",
   "postdun": {
     "post": "3529c811-e9ce-4540-853c-0df59642ffa0",
-    "status": "terjadwal",
+    "status": "tayang",
     "jam": "2026-12-10T20:00:00+07:00",
-    "channel": "YouTube Glitchplay Mistis"
+    "channel": "YouTube Glitchplay Mistis",
+    "url": "https://www.youtube.com/watch?v=c8WIbp_9RmM",
+    "terbit": "2026-12-10T20:01:09+07:00"
   },
   "cek": {
     "status": "lolos",

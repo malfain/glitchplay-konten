@@ -1,6 +1,32 @@
 {
   "videos": [
     {
+      "id": "kasus-01-gamelan",
+      "file": "data/horor/kasus-01-gamelan.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-11",
+      "judul": "Gamelan Malam Jumat",
+      "durasi": 175.7,
+      "youtube": {
+        "judul": "Gamelan yang Berbunyi Sendiri Tiap Malam Jumat 🔎 Berkas Kasus #01 | Misteri Mistis",
+        "made_for_kids": false,
+        "deskripsi": "Tiga bulan, setiap malam Jumat, gamelan di pendopo kosong berbunyi sendiri. Sampai suatu pagi penjaganya ditemukan pingsan di tengah gamelan itu. Berkas Kasus #01 membuka bukti, saksi, dan teori satu per satu.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSuara gamelan:\nGong: Digitópia, Casa da Música (CDM Gamelan Sample Library)\nGamelan: RTB45 (Freesound), CC BY 4.0\n\n#ceritahoror #misteri #berkaskasus #gamelan #glitchplaymistis",
+        "channel": "Glitchplay Mistis"
+      },
+      "tiktok": {
+        "caption": "Gamelan di pendopo kosong berbunyi sendiri tiap malam Jumat. Penjaganya ditemukan pingsan. 🔎 Berkas Kasus #01\n\nCerita fiksi, bukan kisah nyata.\n\nSuara gamelan:\nGong: Digitópia, Casa da Música (CDM Gamelan Sample Library)\nGamelan: RTB45 (Freesound), CC BY 4.0\n\n#ceritahoror #misteri #berkaskasus #gamelan #fyp"
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-01-gamelan/mistis-kasus-01-gamelan-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-01-gamelan/mistis-kasus-01-gamelan-tiktok.mp4",
+      "thumb": "video/horor/kasus-01-gamelan.png",
+      "postdun": {
+        "post": "6cbbd48c-6c16-4135-9d91-88f13ec03c2d",
+        "status": "terjadwal",
+        "jam": "2026-12-11T21:00:00+07:00",
+        "channel": "YouTube Glitchplay Mistis (Shorts)"
+      }
+    },
+    {
       "id": "2026-12-11",
       "file": "data/horor/2026-12-11.json",
       "jenis": "short",
@@ -54,9 +80,11 @@
       "thumb": "video/horor/nina-bobo-kamar-7.png",
       "postdun": {
         "post": "3529c811-e9ce-4540-853c-0df59642ffa0",
-        "status": "terjadwal",
+        "status": "tayang",
         "jam": "2026-12-10T20:00:00+07:00",
-        "channel": "YouTube Glitchplay Mistis"
+        "channel": "YouTube Glitchplay Mistis",
+        "url": "https://www.youtube.com/watch?v=c8WIbp_9RmM",
+        "terbit": "2026-12-10T20:01:09+07:00"
       }
     },
     {

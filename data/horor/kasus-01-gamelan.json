@@ -1,0 +1,239 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 1,
+  "judul": "Gamelan Malam Jumat",
+  "catatan": "Contoh pertama seri detektif mistis (user, 10 Des 2026, terinspirasi gaya 'berkas kasus' tapi desain sendiri). FIKSI: semua nama, desa, dan kejadian karangan. Tidak ada nama instansi/polisi nyata; 'tim penyelidik' saja.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian seram, tempo sedang, jeda dramatis sebelum fakta penting. Seperti pembawa acara investigasi kriminal."
+  },
+  "baris": [
+    {
+      "panel": "hook_pendopo",
+      "teks": "Selama tiga bulan, setiap malam Jumat, gamelan di pendopo kosong ini berbunyi sendiri."
+    },
+    {
+      "panel": "hook_pendopo",
+      "teks": "Lalu suatu pagi, penjaganya ditemukan pingsan... tepat di tengah gamelan itu."
+    },
+    {
+      "panel": "judul_berkas",
+      "kartu": "BERKAS KASUS #01",
+      "teks": "Berkas kasus nomor satu. Gamelan malam Jumat."
+    },
+    {
+      "panel": "desa_malam",
+      "kartu": "MALAM JUMAT PERTAMA",
+      "teks": "Sebuah desa kecil di lereng gunung. Pendopo tua di ujung desa sudah tidak dipakai sejak lima belas tahun lalu."
+    },
+    {
+      "panel": "desa_malam",
+      "teks": "Tapi malam itu, warga mendengar suara gong dan saron. Pelan. Dari arah pendopo."
+    },
+    {
+      "panel": "papan_saksi",
+      "kartu": "SAKSI",
+      "teks": "Pak Rusdi, enam puluh satu tahun, penjaga pendopo. Dia bersumpah pintunya digembok, dan kuncinya cuma dia yang pegang.",
+      "saksi": {
+        "nama": "PAK RUSDI",
+        "umur": "61 TAHUN",
+        "peran": "PENJAGA PENDOPO"
+      },
+      "catatan": [
+        "GEMBOK: 1 KUNCI",
+        "kunci dipegang sendiri"
+      ]
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Minggu demi minggu, suaranya makin jelas. Warga mulai menyebutnya penunggu pendopo.",
+      "catatan": [
+        "MINGGU 1 → 12: makin jelas",
+        "\"PENUNGGU PENDOPO\"?"
+      ]
+    },
+    {
+      "panel": "pagi_ditemukan",
+      "kartu": "HARI KE-84",
+      "teks": "Sampai pagi hari ke delapan puluh empat. Pak Rusdi ditemukan tak sadarkan diri di tengah gamelan. Pintu masih tergembok dari luar."
+    },
+    {
+      "panel": "papan_bukti",
+      "kartu": "BUKTI",
+      "teks": "Tim penyelidik mulai mengumpulkan bukti. Satu. Jejak kaki di lantai berdebu, semuanya mengarah keluar. Tidak ada yang masuk.",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "jejak",
+          "label": "JEJAK KAKI → KELUAR"
+        }
+      ]
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Dua. Kabel tua tersembunyi di bawah panggung. Tiga. Bau bensin di gudang belakang.",
+      "bukti": [
+        {
+          "n": 2,
+          "ikon": "kabel",
+          "label": "KABEL DI BAWAH PANGGUNG"
+        },
+        {
+          "n": 3,
+          "ikon": "jeriken",
+          "label": "BAU BENSIN DI GUDANG"
+        }
+      ]
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Empat. Dokter puskesmas menemukan kadar asap beracun yang tinggi di darah Pak Rusdi.",
+      "bukti": [
+        {
+          "n": 4,
+          "ikon": "lab",
+          "label": "ASAP BERACUN DI DARAH"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 1",
+      "teks": "Teori pertama: penunggu pendopo. Tapi rekaman warga menunjukkan bunyinya berulang persis setiap tujuh menit. Terlalu rapi untuk makhluk gaib.",
+      "teori": {
+        "label": "PENUNGGU PENDOPO",
+        "ikon": "hantu",
+        "catatan": "berulang tiap 7 menit"
+      }
+    },
+    {
+      "panel": "teori",
+      "stempel": "GUGUR",
+      "teks": "Teori pertama gugur."
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 2",
+      "teks": "Teori kedua: kenakalan anak muda. Tapi gembok tidak pernah rusak, dan tidak ada jejak yang masuk.",
+      "teori": {
+        "label": "KENAKALAN ANAK MUDA",
+        "ikon": "gembok",
+        "catatan": "gembok utuh, tak ada jejak masuk"
+      }
+    },
+    {
+      "panel": "teori",
+      "stempel": "GUGUR",
+      "teks": "Teori kedua juga gugur."
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 3",
+      "teks": "Teori ketiga: ada yang ingin warga menjauh dari pendopo. Dan teori ini... cocok dengan semua bukti.",
+      "teori": {
+        "label": "ADA YANG INGIN WARGA MENJAUH",
+        "ikon": "mata",
+        "catatan": "cocok dengan semua bukti"
+      }
+    },
+    {
+      "panel": "rekonstruksi",
+      "kartu": "REKONSTRUKSI",
+      "teks": "Di bawah panggung, tim menemukan pengeras suara dan pemutar rekaman. Di gudang, sebuah genset tua. Asapnya merembes ke dalam pendopo, dan itulah yang membuat Pak Rusdi pingsan.",
+      "langkah": [
+        {
+          "n": 1,
+          "ikon": "speaker",
+          "label": "PENGERAS SUARA",
+          "kata": "pengeras"
+        },
+        {
+          "n": 2,
+          "ikon": "rekaman",
+          "label": "PEMUTAR REKAMAN",
+          "kata": "pemutar"
+        },
+        {
+          "n": 3,
+          "ikon": "genset",
+          "label": "GENSET TUA",
+          "kata": "genset"
+        },
+        {
+          "n": 4,
+          "ikon": "asap",
+          "label": "ASAP MASUK",
+          "kata": "asapnya"
+        }
+      ]
+    },
+    {
+      "panel": "rekonstruksi",
+      "teks": "Gamelan aslinya sudah lama diganti tiruan. Gong tua dan saron perunggu dijual diam-diam ke penadah barang antik, satu per satu, setiap malam Jumat.",
+      "langkah": [
+        {
+          "n": 5,
+          "ikon": "tiruan",
+          "label": "GAMELAN TIRUAN",
+          "kata": "tiruan"
+        },
+        {
+          "n": 6,
+          "ikon": "truk",
+          "label": "DIJUAL DIAM-DIAM",
+          "kata": "dijual"
+        }
+      ]
+    },
+    {
+      "panel": "kesimpulan",
+      "stempel": "KASUS DITUTUP",
+      "teks": "Pelakunya tertangkap. Pengeras suara dan genset diangkut. Kasus ditutup.",
+      "label": "PELAKU TERTANGKAP"
+    },
+    {
+      "panel": "pendopo_kosong",
+      "teks": "Tapi malam Jumat berikutnya, warga kembali mendengar gamelan dari pendopo itu."
+    },
+    {
+      "panel": "pendopo_kosong",
+      "bisik": true,
+      "teks": "Padahal pendopo itu sudah kosong. Tidak ada satu pun gamelan di dalamnya."
+    }
+  ],
+  "akhir": {
+    "big": "Menurutmu... *siapa yang main?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Gamelan yang Berbunyi Sendiri Tiap Malam Jumat 🔎 Berkas Kasus #01 | Misteri Mistis",
+    "made_for_kids": false,
+    "deskripsi": "Tiga bulan, setiap malam Jumat, gamelan di pendopo kosong berbunyi sendiri. Sampai suatu pagi penjaganya ditemukan pingsan di tengah gamelan itu. Berkas Kasus #01 membuka bukti, saksi, dan teori satu per satu.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSuara gamelan:\nGong: Digitópia, Casa da Música (CDM Gamelan Sample Library)\nGamelan: RTB45 (Freesound), CC BY 4.0\n\n#ceritahoror #misteri #berkaskasus #gamelan #glitchplaymistis",
+    "channel": "Glitchplay Mistis"
+  },
+  "dasar": "fiksi",
+  "tiktok": {
+    "caption": "Gamelan di pendopo kosong berbunyi sendiri tiap malam Jumat. Penjaganya ditemukan pingsan. 🔎 Berkas Kasus #01\n\nCerita fiksi, bukan kisah nyata.\n\nSuara gamelan:\nGong: Digitópia, Casa da Música (CDM Gamelan Sample Library)\nGamelan: RTB45 (Freesound), CC BY 4.0\n\n#ceritahoror #misteri #berkaskasus #gamelan #fyp"
+  },
+  "tanggal": "2026-12-11",
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-01-gamelan/mistis-kasus-01-gamelan-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-01-gamelan/mistis-kasus-01-gamelan-tiktok.mp4",
+  "video_durasi": 175.7,
+  "thumb": "video/horor/kasus-01-gamelan.png",
+  "postdun": {
+    "post": "6cbbd48c-6c16-4135-9d91-88f13ec03c2d",
+    "status": "terjadwal",
+    "jam": "2026-12-11T21:00:00+07:00",
+    "channel": "YouTube Glitchplay Mistis (Shorts)"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "user",
+    "catatan": [
+      "Video final dicek user di chat lalu disetujui dijadwalkan 11 Des 21:00 WIB."
+    ]
+  }
+}
