@@ -143,7 +143,25 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; '10' on card matches 'ten legs' in lines and description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-11/01-guess-crab.jpg",
+      "video_durasi": 84.12,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live by the sea. I like sandy beaches and tide pools.",
+        "Glitchy: A beach friend! Give us another clue!",
+        "Bubbles: Clue 2! I have ten legs, and two of them are pinchy claws.",
+        "Glitchy: Ten legs? Wow! One more clue, please!",
+        "Bubbles: Clue 3! I do not walk forward. I scoot to the side!",
+        "Narrator: It's a crab!",
+        "Glitchy: A crab! Hey, Bubbles, that is you! You are a crab too!",
+        "Bubbles: That's right! Crabs have ten legs. Two are claws, and the others help us walk.",
+        "Narrator: Why sideways? A crab's legs bend out to the side. A crab can scoot fast in either direction!",
+        "Bubbles: A crab's hard shell does not grow. So when I get bigger, I shed my old shell and grow a new one!",
+        "Glitchy: A brand new shell! That is like getting new shoes!",
+        "Narrator: Crabs live on beaches and in the sea. Let's keep our beaches clean for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-11/kids-2026-12-11-01-guess-crab.mp4"
     }
   ]
 }
