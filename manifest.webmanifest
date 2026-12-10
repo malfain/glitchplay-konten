@@ -1,5 +1,5 @@
 {
-  "name": "Glitchplay",
+  "name": "GlitchPlay Studio",
   "short_name": "Glitchplay",
   "description": "Kantor multi-agent GlitchPlayClips: video Instagram & YouTube Shorts siap posting setiap hari.",
   "id": "/glitchplay-konten/",
@@ -11,8 +11,21 @@
   "theme_color": "#070a12",
   "lang": "id",
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

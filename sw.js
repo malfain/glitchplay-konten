@@ -1,4 +1,4 @@
-// GlitchPlay HQ service worker: app shell works offline, data is always fetched fresh, videos stream from the network.
+// GlitchPlay Studio service worker: app shell works offline, data is always fetched fresh, videos stream from the network.
 const SHELL = "gphq-shell-v2";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "assets/icons/icon-192.png", "assets/icons/icon-512.png",
   "scene/hq.js", "scene/agents.js", "scene/furniture.js"];
