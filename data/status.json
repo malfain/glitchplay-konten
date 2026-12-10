@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-10T06:14:33+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift YouTube: Akhirat Eps 17-19",
+      "t": "2026-12-11T04:05:35+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-10T06:05:53+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T06:05:53+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset dalil Eps 17 akhlak, Eps 18 Al-Kautsar, Eps 19 shirath",
+      "t": "2026-12-11T04:05:35+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T04:05:35+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset dalil Eps 17 akhlak, Eps 18 Al-Kautsar, Eps 19 shirath"
+    },
+    {
+      "t": "2026-12-11T04:05:35+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift YouTube: Akhirat Eps 17-19"
+    },
     {
       "t": "2026-12-10T18:48:41+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-10T05:11:54+07:00",
       "agen": "asisten",
       "pesan": "Render 2 video untuk 2026-12-10"
-    },
-    {
-      "t": "2026-12-10T05:09:58+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
-    },
-    {
-      "t": "2026-12-10T05:09:58+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten anak terbit"
     }
   ],
-  "updated_at": "2026-12-10T18:48:41+07:00",
+  "updated_at": "2026-12-11T04:05:35+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }
