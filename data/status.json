@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 28,
+    "antri": 10,
     "jalan": 0,
     "kelar": 0
   },
@@ -25,9 +25,9 @@
       "t": "2026-12-11T06:08:20+07:00"
     },
     "detektif": {
-      "status": "kerja",
-      "aktivitas": "Verifikasi 2 sumber tiap kandidat",
-      "t": "2026-12-11T06:08:20+07:00"
+      "status": "selesai",
+      "aktivitas": "10 lolos, 18 dibuang",
+      "t": "2026-12-11T06:08:22+07:00"
     },
     "narator": {
       "status": "idle",
@@ -50,9 +50,9 @@
       "t": "2026-12-11T06:05:48+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "Ranking & hook 10 topik",
+      "t": "2026-12-11T06:08:22+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -161,6 +161,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T06:08:22+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking & hook 10 topik"
+    },
+    {
+      "t": "2026-12-11T06:08:22+07:00",
+      "agen": "detektif",
+      "pesan": "10 lolos, 18 dibuang"
+    },
     {
       "t": "2026-12-11T06:08:20+07:00",
       "agen": "detektif",
@@ -450,18 +460,8 @@
       "t": "2026-12-10T06:26:57+07:00",
       "agen": "studio",
       "pesan": "Render video 8/10: Tomb Raider: Legacy of Atlantis da"
-    },
-    {
-      "t": "2026-12-10T06:26:53+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: 4:AM, puzzle platformer gelap ala "
-    },
-    {
-      "t": "2026-12-10T06:26:41+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Warframe Tau rilis 9 Desember, sis"
     }
   ],
-  "updated_at": "2026-12-11T06:08:20+07:00",
+  "updated_at": "2026-12-11T06:08:22+07:00",
   "kesimpulan_t": "2026-12-11T05:10:16+07:00"
 }
