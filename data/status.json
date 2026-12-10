@@ -47,9 +47,9 @@
       "t": "2026-12-10T06:14:33+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-10T06:27:27+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-10",
+      "t": "2026-12-10T07:43:44+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -57,9 +57,9 @@
       "t": "2026-12-10T06:14:29+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T06:05:53+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-10",
+      "t": "2026-12-10T07:43:44+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -135,9 +135,34 @@
       "status": "idle",
       "aktivitas": "Menunggu tugas",
       "t": "2026-12-10T06:05:53+07:00"
+    },
+    "mh_penulis": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-10T07:43:44+07:00"
+    },
+    "mh_studio": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-10T07:43:44+07:00"
+    },
+    "mh_editor": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-10T07:43:44+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T07:43:44+07:00",
+      "agen": "asisten",
+      "pesan": "Render 1 video untuk 2026-12-10"
+    },
+    {
+      "t": "2026-12-10T07:43:44+07:00",
+      "agen": "studio",
+      "pesan": "Render 1 video untuk 2026-12-10"
+    },
     {
       "t": "2026-12-10T06:27:27+07:00",
       "agen": "studio",
@@ -427,18 +452,8 @@
       "t": "2026-12-09T18:39:33+07:00",
       "agen": "asisten",
       "pesan": "Render 1 video untuk 2026-12-09"
-    },
-    {
-      "t": "2026-12-09T12:17:24+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-10 jadi"
-    },
-    {
-      "t": "2026-12-09T12:10:25+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: What If the Moon Vanished?"
     }
   ],
-  "updated_at": "2026-12-10T06:27:27+07:00",
+  "updated_at": "2026-12-10T07:43:44+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }
