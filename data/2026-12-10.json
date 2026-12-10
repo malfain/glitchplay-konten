@@ -138,13 +138,10 @@
       ],
       "postdun": {
         "status": "render ulang",
-        "alasan": "adegan terakhir: perempuan AI di kasur, tidak pantas/tidak nyambung",
-        "ulang": 1
-      },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/glitch-01-dispatch-rilis-di-hp-empat-episode-perta.mp4",
-      "poster": "video/2026-12-10/01-dispatch-rilis-di-hp-empat-episode-perta.jpg",
-      "video_durasi": 31.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+        "alasan": "gambar api/lava tidak nyambung (kalimat 7-8); render ulang ke-2",
+        "ulang": 2,
+        "t": "2026-12-10T18:50:00+07:00"
+      }
     },
     {
       "segmen": "esports",

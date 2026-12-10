@@ -259,10 +259,12 @@
         ],
         "made_for_kids": true
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-01-6-fakta-seru-terumbu-karang-hewan-hidup.mp4",
-      "poster": "video/kids/2026-12-10/01-6-fakta-seru-terumbu-karang-hewan-hidup.jpg",
-      "video_durasi": 106.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "gambar tengah video (ikan kartun) tidak cocok topik karang",
+        "ulang": 1,
+        "t": "2026-12-10T18:50:00+07:00"
+      }
     },
     {
       "kategori": "Luar Angkasa",
@@ -517,9 +519,10 @@
         "made_for_kids": true
       },
       "postdun": {
-        "status": "render ulang",
-        "alasan": "planet bercincin oranye/bumi tidak cocok dgn Uranus",
-        "ulang": 1
+        "post": "78038a6b-584e-451f-9ff6-ea6b6f1256ea",
+        "t": "2026-12-10T18:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-10T21:00:00+07:00"
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-02-6-fakta-seru-uranus-berbaring-miring-set.mp4",
       "poster": "video/kids/2026-12-10/02-6-fakta-seru-uranus-berbaring-miring-set.jpg",
