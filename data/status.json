@@ -47,9 +47,9 @@
       "t": "2026-12-11T06:11:13+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-11",
-      "t": "2026-12-11T06:12:58+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-11T06:23:47+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T06:23:47+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-11T06:23:41+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Midnight Horde rilis early access "
+    },
+    {
+      "t": "2026-12-11T06:23:35+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Remake Star Wars: KOTOR bocor di M"
+    },
+    {
+      "t": "2026-12-11T06:23:29+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Pony Island 2: Panda Circus tampil"
+    },
+    {
+      "t": "2026-12-11T06:23:23+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Petualangan puzzle Demi and the Fr"
+    },
+    {
+      "t": "2026-12-11T06:23:16+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Chums, game co-op memancing lawan "
+    },
+    {
+      "t": "2026-12-11T06:21:09+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Twin Peaks: The Game resmi diumumk"
+    },
+    {
+      "t": "2026-12-11T06:19:05+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: FFCM Asia 2027 diperkenalkan, Indo"
+    },
+    {
+      "t": "2026-12-11T06:17:13+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Epic Games bagi Skull and Bones De"
+    },
+    {
+      "t": "2026-12-11T06:15:03+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: MPL ID S18 jadi turnamen terpopule"
+    },
+    {
+      "t": "2026-12-11T06:13:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Steam Winter Sale 2026 mulai 17 De"
+    },
     {
       "t": "2026-12-11T06:12:58+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-10T12:10:10+07:00",
       "agen": "gk_animator",
       "pesan": "Render animasi 3D: Guess the Animal!"
-    },
-    {
-      "t": "2026-12-10T12:08:28+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "lolos"
-    },
-    {
-      "t": "2026-12-10T12:08:28+07:00",
-      "agen": "gk_penulis",
-      "pesan": "2026-12-11 crab"
-    },
-    {
-      "t": "2026-12-10T12:08:28+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Guess the Animal: crab"
-    },
-    {
-      "t": "2026-12-10T10:45:25+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Teh Malam Jumat di Rumah Nenek"
-    },
-    {
-      "t": "2026-12-10T10:11:18+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Teh Malam Jumat di Rumah Nenek"
-    },
-    {
-      "t": "2026-12-10T10:09:05+07:00",
-      "agen": "mh_editor",
-      "pesan": "Naskah lolos cek"
-    },
-    {
-      "t": "2026-12-10T10:09:05+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 2026-12-11 selesai"
-    },
-    {
-      "t": "2026-12-10T10:09:02+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Menulis Short besok"
-    },
-    {
-      "t": "2026-12-10T10:09:02+07:00",
-      "agen": "mh_riset",
-      "pesan": "4 ide riset"
-    },
-    {
-      "t": "2026-12-10T10:09:02+07:00",
-      "agen": "mh_riset",
-      "pesan": "Mencari tema horor ramai"
-    },
-    {
-      "t": "2026-12-10T07:53:08+07:00",
-      "agen": "asisten",
-      "pesan": "1/1 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-11T06:12:58+07:00",
+  "updated_at": "2026-12-11T06:23:47+07:00",
   "kesimpulan_t": "2026-12-11T06:11:13+07:00"
 }
