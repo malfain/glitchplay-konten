@@ -142,9 +142,9 @@
       "t": "2026-12-10T10:09:05+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-10T07:43:44+07:00"
+      "status": "selesai",
+      "aktivitas": "Short jadi: Teh Malam Jumat di Rumah Nenek",
+      "t": "2026-12-10T10:45:25+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T10:45:25+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Teh Malam Jumat di Rumah Nenek"
+    },
+    {
+      "t": "2026-12-10T10:11:18+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Teh Malam Jumat di Rumah Nenek"
+    },
     {
       "t": "2026-12-10T10:09:05+07:00",
       "agen": "mh_editor",
@@ -452,18 +462,8 @@
       "t": "2026-12-10T04:10:04+07:00",
       "agen": "asisten",
       "pesan": "Render 3 video untuk 2026-12-10"
-    },
-    {
-      "t": "2026-12-10T04:08:37+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Akhirat Eps 14-16 terbit"
-    },
-    {
-      "t": "2026-12-10T04:08:37+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Sirah] QC Eps 14-16 lolos"
     }
   ],
-  "updated_at": "2026-12-10T10:09:05+07:00",
+  "updated_at": "2026-12-10T10:45:25+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }
