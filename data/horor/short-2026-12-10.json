@@ -73,9 +73,11 @@
   "thumb": "video/horor/short-2026-12-10.png",
   "postdun": {
     "post": "ddef1a84-57a0-434f-be4f-8fe39c6e77f7",
-    "status": "terjadwal",
+    "status": "tayang",
     "jam": "2026-12-10T18:00:00+07:00",
-    "channel": "YouTube Glitchplay Mistis (Shorts)"
+    "channel": "YouTube Glitchplay Mistis (Shorts)",
+    "url": "https://www.youtube.com/shorts/qASbZM1BXTc",
+    "terbit": "2026-12-10T18:00:23+07:00"
   },
   "cek": {
     "status": "lolos",

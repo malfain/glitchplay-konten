@@ -1045,7 +1045,8 @@ async function renderMistis() {
     const el = document.createElement("article");
     el.className = "item";
     const pd = v.postdun || {};
-    const st = pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
+    const st = pd.status === "tayang" ? `<a class="t2" style="color:var(--green)" href="${esc(pd.url || "#")}" target="_blank" rel="noopener">▶️ Sudah tayang di YouTube ${esc(fmtTime(pd.jam))} WIB ✓</a>`
+      : pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
       : pd.status ? `<span class="t2 rumor">⚠️ ${esc(pd.status)}${pd.alasan ? ": " + esc(pd.alasan.slice(0, 40)) : ""}</span>` : v.video ? '<span class="t2">📤 Siap dijadwalkan</span>' : '<span class="t2">🎬 Sedang dirender</span>';
     const tk = v.tiktok?.status === "diunggah" ? '<span class="t2" style="color:var(--green)">🎵 TikTok diunggah ✓</span>' : "";
     el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Mistis</span><span class="t2">${v.jenis === "panjang" ? "🎞️ Cerita panjang 16:9" : "📱 Short 9:16"}</span>${st}${tk}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul)}</h4><p class="muted small">${esc(v.tanggal ? fmtDate(v.tanggal) : "")} · cerita fiksi</p></div>`;
