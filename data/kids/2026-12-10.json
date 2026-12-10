@@ -520,7 +520,11 @@
         "status": "render ulang",
         "alasan": "planet bercincin oranye/bumi tidak cocok dgn Uranus",
         "ulang": 1
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-02-6-fakta-seru-uranus-berbaring-miring-set.mp4",
+      "poster": "video/kids/2026-12-10/02-6-fakta-seru-uranus-berbaring-miring-set.jpg",
+      "video_durasi": 98.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }

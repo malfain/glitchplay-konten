@@ -47,9 +47,9 @@
       "t": "2026-12-10T06:14:33+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render video 1/1: Dispatch rilis di HP, empat episod",
-      "t": "2026-12-10T07:43:46+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-10T07:46:52+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -57,9 +57,9 @@
       "t": "2026-12-10T06:14:29+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-10",
-      "t": "2026-12-10T07:43:44+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-10T07:53:08+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -153,6 +153,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-10T07:53:08+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-10T07:46:52+07:00",
+      "agen": "studio",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-10T07:43:48+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: 6 fakta seru Uranus: berbaring mir"
+    },
     {
       "t": "2026-12-10T07:43:46+07:00",
       "agen": "studio",
@@ -437,23 +452,8 @@
       "t": "2026-12-10T04:05:40+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset dalil Eps 14-16"
-    },
-    {
-      "t": "2026-12-10T04:05:40+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift: Akhirat Eps 14-16"
-    },
-    {
-      "t": "2026-12-09T18:46:10+07:00",
-      "agen": "asisten",
-      "pesan": "1/1 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-09T18:39:35+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/1: 6 fakta seru bintang: berkelip kar"
     }
   ],
-  "updated_at": "2026-12-10T07:43:46+07:00",
+  "updated_at": "2026-12-10T07:53:08+07:00",
   "kesimpulan_t": "2026-12-10T06:14:33+07:00"
 }
