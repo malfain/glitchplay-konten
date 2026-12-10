@@ -149,6 +149,21 @@ def build(story, slug):
             n = bk.get("n")
             bk["t"] = next((x["t"] for x in ol.get("nums", []) if x["n"] == n), ol["start"])
     whisper = next((ol["start"] for ol in out_lines if ol.get("bisik")), None)
+    # sound beats tied to words: the fall (gong), the padlock (chain), people stepping out (gravel), motors
+    word_t = lambda panel, pat: next((w["s"] for ol in out_lines if ol["panel"] == panel for w in ol["words"] if re.match(pat, H.norm(w["w"]))), None)
+    hook = [ol for ol in out_lines if ol["panel"] == "hook_pendopo"]
+    B["gong_fall"] = hook[1]["start"] + 0.4 if len(hook) > 1 else None
+    B["chain"] = [x for x in [word_t("pagi_ditemukan", r"tergembok|gembok")] if x]
+    B["gravel"] = [x for x in [word_t("desa_malam", r"mendengar"), next((p["start"] + 0.3 for p in panels if p["id"] == "pagi_ditemukan"), None)] if x]
+    rek = [p for p in panels if p["id"] == "rekonstruksi"]
+    steps = [st for ol in out_lines for st in ol.get("langkah", [])]
+    gen = next((st["t"] for st in steps if st.get("ikon") == "genset"), None)
+    truk = next((st["t"] for st in steps if st.get("ikon") == "truk"), None)
+    B["motors"] = []
+    if rek and gen:
+        B["motors"].append((gen, rek[-1]["end"], GENSET, 6.0, 26.0, 0.09))
+    if rek and truk:
+        B["motors"].append((truk - 0.3, rek[-1]["end"] + 0.5, TRUCK, 3.0, 30.0, 0.12))
     amb = ambience(total, panels, out_lines, B, whisper, cut, end0, fin)
     pub = H.REMOTION / "public" / "_render"
     pub.mkdir(parents=True, exist_ok=True)
@@ -157,7 +172,7 @@ def build(story, slug):
     H.mix(pcm, amb, audio)
     props = {"audio": f"_render/{audio.name}", "total": total, "title": story["judul"], "seri": story.get("seri", "Berkas Kasus"),
              "nomor": story.get("nomor", 1), "dasar": story.get("dasar", "fiksi"), "sumber": story.get("sumber", []),
-             "panels": panels, "lines": out_lines, "beats": {**B, "cut": cut, "endStart": end0, "fileCard": fin},
+             "panels": panels, "lines": out_lines, "beats": {**{k: v for k, v in B.items() if k in ("cards", "stamps", "nums", "glitches", "pins")}, "cut": cut, "endStart": end0, "fileCard": fin},
              "ending": dict(story["akhir"])}
     pf = H.CACHE / f"{slug}{'-fake' if fake else ''}.props.json"
     pf.write_text(json.dumps(props, ensure_ascii=False, indent=1))
@@ -167,70 +182,133 @@ def build(story, slug):
     return props, pf
 
 
+GONG = "gamelan/gong_GAf_casa_da_musica.ogg"            # Digitópia, Casa da Música (CDM Gamelan Sample Library)
+KRATON = "gamelan/gamelan_angka_1_kraton_ngayogyakarta.ogg"  # RTB45 (Freesound), CC BY 4.0
+TYPE_KEYS = "1065.mp3"     # BigSoundBank CC0: typewriter
+TYPE_BELL = "2844.mp3"     # typewriter bell
+PAPER = "0785.mp3"         # paper handling
+GENSET = "0115.mp3"        # 1 kW generator (start / run / stop)
+TRUCK = "1145.mp3"         # diesel truck engine
+NIGHT = "1470.mp3"         # nocturnal insects
+CHAIN = "0615.mp3"         # small chain
+GRAVEL = "3202.mp3"        # footsteps on gravel
+
+
+def onsets(name, thr=0.25, gap=0.06):
+    x = H.sfx(name)
+    e = np.abs(x)
+    k = int(0.004 * SR)
+    e = np.convolve(e, np.ones(k) / k, "same")
+    e /= max(1e-6, e.max())
+    out, last = [], -1.0
+    for i in np.where((e[1:] > thr) & (e[:-1] <= thr))[0]:
+        t = i / SR
+        if t - last > gap:
+            out.append(t)
+            last = t
+    return out
+
+
+def seg(name, a, b, fade=0.08):
+    """a stretch of a real recording with short fades (no other processing)"""
+    x = H.sfx(name)[int(a * SR): int(b * SR)].copy()
+    f = min(len(x) // 2, int(fade * SR))
+    if f > 0:
+        x[:f] *= np.linspace(0, 1, f, dtype=np.float32)
+        x[-f:] *= np.linspace(1, 0, f, dtype=np.float32)
+    return x
+
+
+def loop_span(name, n, a=0.0, b=None):
+    """a real recording (or a part of it) tiled with crossfades to n samples"""
+    x = H.sfx(name)
+    x = x[int(a * SR): int(b * SR) if b else len(x)]
+    return H.loop_bed(x, n)
+
+
 def ambience(total, panels, lines, B, whisper, cut, end0, fin):
-    """a low investigative bed (drone + filtered room tone), a faint gamelan-like tone in the pendopo panels, typewriter
-    clacks while a card types on, paper/pin taps, a stamp thump, the whisper's silence"""
+    """every object sound is a real recording (user, 10 Des 2026): typewriter keys + bell on the cards, paper when a
+    card lands, a real tap for pins, a heavy wood hit + paper for stamps, the Kraton gamelan faint and far in the pendopo
+    scenes with a real gong on key beats, generator + truck under the reconstruction, a chain on the padlock, night
+    insects (and rain) outside, gravel steps when people step out. Only a very low drone underneath is synthesized."""
     H.RNG = np.random.default_rng(17)
     n = int(total * SR)
     t = np.arange(n, dtype=np.float32) / SR
     amb = np.zeros(n, np.float32)
-    bed = np.sin(2 * np.pi * 49 * t) + 0.5 * np.sin(2 * np.pi * 73.5 * t) + 0.25 * np.sin(2 * np.pi * 98.2 * t)
-    bed = bed * (0.65 + 0.35 * np.sin(2 * np.pi * 0.05 * t)) + H.lp(H.noise(n), 0.006) * 4
-    amb += 0.03 * bed * (1 - H.mask(n, [(end0, total, 1.0)], 0.6))
-    # pendopo panels: a soft bronze tone (struck-metal partials, slow decay) every few seconds, far away
-    pend = [p for p in panels if p["id"] in ("hook_pendopo", "desa_malam", "pendopo_kosong")]
-    for p in pend:
-        x = p["start"] + 0.6
-        j = 0
-        while x < p["end"] - 0.5:
-            ln = int(4.0 * SR)
-            tt = np.arange(ln) / SR
-            f = [196.0, 220.0, 261.6, 293.7, 233.1][j % 5]
-            gong = (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(2 * np.pi * f * 2.76 * tt) * np.exp(-tt * 3) + 0.3 * np.sin(2 * np.pi * f * 5.4 * tt) * np.exp(-tt * 6)) * np.exp(-tt * 0.9)
-            gong *= np.minimum(1, tt / 0.004)
-            H.place(amb, H.reverb(gong.astype(np.float32), 0.6, 1.4), x, 0.016 if p["id"] != "pendopo_kosong" else 0.024)
-            x += 2.6 + (j % 3) * 0.7
-            j += 1
-    # rain-less night air outside: the recorded rain, very low and dark, under the village
-    rain = H.lp(H.loop_bed(H.sfx("1293.wav"), n), 0.12)
-    amb += 0.05 * rain * H.mask(n, [(p["start"], p["end"], 1.0) for p in panels if p["id"] in ("desa_malam",)])
-    # typewriter: short filtered clicks (made from the real knock recording's attack) while a card types on
-    knock = H.sfx("0015.wav")
-    click = H.cut(knock, H.KNOCK_ONSETS[0], 0.05, fade=0.02)
-    click = click - H.lp(click, 0.2)
-    click = click / max(1e-6, np.abs(click).max())
+    sp = lambda ids, g=1.0: [(p["start"], p["end"], g) for p in panels if p["id"] in ids]
+    night_ids = ("hook_pendopo", "desa_malam", "pendopo_kosong", "rekonstruksi")
+    # a very low drone (not an object sound), quieter than before
+    bed = np.sin(2 * np.pi * 49 * t) + 0.5 * np.sin(2 * np.pi * 73.5 * t)
+    amb += 0.018 * bed * (0.65 + 0.35 * np.sin(2 * np.pi * 0.05 * t)) * (1 - H.mask(n, [(end0, total, 1.0)], 0.6))
+    # night: real insects outside (and a little real rain under the village); faint behind the board
+    insects = loop_span(NIGHT, n)
+    amb += 0.09 * insects * H.mask(n, sp(night_ids) + sp(("papan_saksi", "papan_bukti", "teori", "kesimpulan", "judul_berkas"), 0.25), 1.0)
+    rain = H.loop_bed(H.sfx("1293.wav"), n)
+    amb += 0.05 * rain * H.mask(n, sp(("desa_malam",)), 1.0)
+    # the gamelan: the real Kraton ensemble, far away (quiet, the voice stays clear) in the pendopo scenes
+    kraton = loop_span(KRATON, n, 2.0)
+    amb += 0.07 * kraton * H.mask(n, sp(("hook_pendopo",)) + sp(("desa_malam",), 0.6) + sp(("pendopo_kosong",), 0.9), 1.5)
+    gong = seg(GONG, 0.0, 9.0, fade=1.5)
+    for at, g in [(0.25, 0.32), (B.get("gong_fall"), 0.28), (cut + 0.05, 0.42)]:
+        if at:
+            H.place(amb, gong, at, g)
+    # typewriter: one real key per character while a card types on, the real bell at the end
+    keys_t = onsets(TYPE_KEYS)
+    keys = [seg(TYPE_KEYS, o - 0.01, o + 0.16, fade=0.03) for o in keys_t]
+    bell = seg(TYPE_BELL, 0.0, 1.2, fade=0.2)
     rng = np.random.default_rng(3)
+    j = 0
     for l in lines:
         if l.get("kartu"):
             t0 = l["kartu"]["t"] + 0.15
             for c in range(len(l["kartu"]["teks"])):
-                H.place(amb, click, t0 + c * 0.055 + rng.uniform(-0.01, 0.01), 0.09 + rng.uniform(0, 0.04))
-            ding = np.sin(2 * np.pi * 2093 * np.arange(int(0.5 * SR)) / SR) * np.exp(-np.arange(int(0.5 * SR)) / (0.12 * SR))
-            H.place(amb, ding.astype(np.float32), t0 + len(l["kartu"]["teks"]) * 0.055 + 0.05, 0.03)
-    # pins / paper: a soft tap (knock recording, low-passed) when something is pinned to the board
-    tap = H.lp(H.cut(knock, H.KNOCK_ONSETS[1], 0.18), 0.2)
-    for x in B["pins"]:
-        H.place(amb, tap, x - 0.02, 0.22)
-    # stamp: heavy wood hit (OpenGameArt CC0) + a low thump
+                if l["kartu"]["teks"][c] != " ":
+                    H.place(amb, keys[j % len(keys)], t0 + c * 0.055, 0.32 + rng.uniform(0, 0.08))
+                    j += 1
+            H.place(amb, bell, t0 + len(l["kartu"]["teks"]) * 0.055 + 0.05, 0.22)
+    for c in range(14):   # the closing card types on too
+        H.place(amb, keys[(j + c) % len(keys)], fin + 0.3 + c * 0.06, 0.28)
+    # paper: a real rustle when a card lands on the board; pins: a real light tap
+    pap = [o for o in onsets(PAPER) if o < 20]
+    papers = [seg(PAPER, o - 0.05, o + 0.45, fade=0.06) for o in pap]
+    tap = seg("0374.wav", 0.0, 0.12, fade=0.03)
+    for k, x in enumerate(B["pins"]):
+        H.place(amb, papers[k % len(papers)], x - 0.08, 0.35)
+        H.place(amb, tap, x, 0.25)
+    for l in lines:
+        if l.get("kartu"):
+            H.place(amb, papers[(int(l["kartu"]["t"] * 10)) % len(papers)], l["kartu"]["t"], 0.3)
+    # stamps: a heavy wood hit (OpenGameArt CC0) layered with paper
     hit = H.sfx("oga/wood_hit_08.ogg")
     for x in B["stamps"]:
-        H.place(amb, H.reverb(hit, 0.25, 0.4), x - 0.01, 0.8)
-        H.place(amb, H.sub_hit(0.9), x, 0.35)
-    # whisper: everything quiet, then the cut
+        H.place(amb, hit, x - 0.01, 0.85)
+        H.place(amb, papers[0], x, 0.3)
+    # the reconstruction: the generator runs from its step, the truck from "dijual"
+    for x0, x1, name, a, b, g in B.get("motors", []):
+        ln = int((x1 - x0) * SR)
+        if ln > SR:
+            body = H.loop_bed(H.sfx(name)[int(a * SR): int(b * SR)], ln)
+            env = np.minimum(1, np.arange(ln) / (0.8 * SR)) * np.minimum(1, (ln - np.arange(ln)) / (0.8 * SR))
+            H.place(amb, (body * env).astype(np.float32), x0, g)
+    # the padlock and chain on "tergembok"; gravel steps when people step out
+    for x in B.get("chain", []):
+        H.place(amb, seg(CHAIN, 0.1, 1.8, fade=0.1), x - 0.05, 0.4)
+    gs = onsets(GRAVEL, 0.3, 0.2)
+    for x in B.get("gravel", []):
+        for k in range(4):
+            o = gs[(k + int(x)) % len(gs)]
+            H.place(amb, seg(GRAVEL, o - 0.02, o + 0.35, fade=0.05), x + k * 0.55, 0.22)
+    # whisper: the room goes quiet
     if whisper is not None:
         q0, q1 = int((whisper - 0.3) * SR), int(end0 * SR)
         quiet = np.ones(n, np.float32)
         r = int(0.4 * SR)
-        quiet[max(0, q0 - r):q0] = np.linspace(1, 0.25, q0 - max(0, q0 - r))
-        quiet[q0:q1] = 0.25
+        quiet[max(0, q0 - r):q0] = np.linspace(1, 0.3, q0 - max(0, q0 - r))
+        quiet[q0:q1] = 0.3
         amb *= quiet
-    H.place(amb, H.sub_hit(), cut, 0.7)
-    ln = int(0.05 * SR)
-    tick = H.lp(H.noise(ln), 0.35) * H.env_ar(ln, 0.0005, 0.004)
-    H.place(amb, tick, end0 + H.CLICK_AT, 0.35)
-    H.place(amb, H.lp(tick, 0.2), end0 + H.CLICK_AT + 0.07, 0.22)
-    for c in range(12):   # the closing card types on too
-        H.place(amb, click, fin + 0.3 + c * 0.06, 0.08)
+        H.place(amb, gong, cut + 0.05, 0.38)   # the gong rings once more in the black
+    # the outro button click: one real typewriter key
+    H.place(amb, keys[0], end0 + H.CLICK_AT, 0.3)
     return amb
 
 

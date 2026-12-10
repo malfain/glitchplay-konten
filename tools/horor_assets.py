@@ -172,37 +172,42 @@ def anims():
 
 
 def rusdi():
-    """Berkas Kasus characters from the same Rocketbox man (m024): Pak Rusdi, 61 (grey hair, older weathered skin, a
-    faded brown work shirt) and the culprit (a dark jacket, mostly seen as a silhouette)"""
+    """Berkas Kasus characters: Pak Rusdi, 61 = Rocketbox Male_Adult_03 (m004, the oldest face: grey hair, lines),
+    skin warmed to a Javanese tan, a faded work shirt; the culprit = m024 in a dark jacket (mostly a silhouette)"""
     (OUT / "tex").mkdir(parents=True, exist_ok=True)
-    folder, p = AVATARS["m024"]
-    body = tga(RB / folder / f"{p}_body_color.tga")[..., :3]
-    head = tga(RB / folder / f"{p}_head_color.tga")[..., :3]
-    hair = tga(RB / folder / f"{p}_opacity_color.tga")
-    h, s, v = hsv(body)
-    red = blur_mask((((h < 14) | (h > 335)) & (s > 0.42) & (v > 0.12)).astype(np.float32), 1.5)
-    save(recolor(body, red, (0.36, 0.29, 0.21), 0.9), "rusdi_body.jpg")      # faded brown shirt
-    save(recolor(body, red, (0.10, 0.10, 0.11), 0.9), "pelaku_body.jpg")     # dark jacket
-    # older face: a little less saturated and darker, deeper creases (local contrast)
-    lum = head @ np.array([0.299, 0.587, 0.114], np.float32)
-    hh, hs, hv = hsv(head)
-    skin = blur_mask(((hh > 5) & (hh < 45) & (hs > 0.18) & (hv > 0.25)).astype(np.float32), 2)[..., None]
-    from PIL import ImageFilter
-    blur = np.asarray(Image.fromarray((lum * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6))).astype(np.float32) / 255
-    crease = np.clip((lum - blur) * 1.6, -0.2, 0.2)[..., None]
-    old = np.clip((head * 0.82 + lum[..., None] * 0.18) * 0.9 + crease, 0, 1)
-    # grey hair / eyebrows: the dark, low-saturation parts of the head texture outside the skin
-    rows = (np.arange(head.shape[0])[:, None] < head.shape[0] * 0.62) * np.ones(head.shape[:2], bool)
-    dark = blur_mask(((hv < 0.3) & rows).astype(np.float32), 1.5)[..., None] * (1 - skin)
-    grey = np.clip(0.45 + lum[..., None] * 0.9, 0, 1) * np.array([0.78, 0.77, 0.75])
-    save(old * (1 - dark) + grey * dark, "rusdi_head.jpg")
-    hl = hair[..., :3] @ np.array([0.299, 0.587, 0.114], np.float32)
-    save(np.clip(0.42 + hl[..., None] * 1.2, 0, 1) * np.array([0.8, 0.79, 0.77]), "rusdi_hair.jpg")
-    print("[assets] Pak Rusdi + pelaku")
+    folder = "Male_Adult_03"
+    body = tga(RB / folder / "m004_body_color.tga")[..., :3]
+    head = tga(RB / folder / "m004_head_color.tga")[..., :3]
+    hair = tga(RB / folder / "m004_opacity_color.tga")
+
+    def tan(img, sat=0.15):
+        h, s_, v = hsv(img)
+        skin = blur_mask(((h > 2) & (h < 40) & (s_ > sat) & (v > 0.25)).astype(np.float32), 2)[..., None]
+        lum = (img @ np.array([0.299, 0.587, 0.114], np.float32))[..., None]
+        ref = np.percentile(lum[skin[..., 0] > 0.5], 60) if (skin > 0.5).any() else 0.6
+        warm = np.clip(lum / max(ref, 1e-3), 0, 1.6) * np.array([0.62, 0.43, 0.30])
+        return img * (1 - skin) + warm * skin
+
+    save(tan(head), "rusdi_head.jpg")
+    hb, sb, vb = hsv(body)
+    cloth = blur_mask((~((hb > 2) & (hb < 40) & (sb > 0.15) & (vb > 0.25))).astype(np.float32), 1.5)
+    save(recolor(tan(body), cloth, (0.33, 0.27, 0.19), 0.9), "rusdi_body.jpg")      # an old brown jacket, faded
+    save(hair[..., :3] * 0.7, "rusdi_hair.jpg")
+    save(np.repeat(hair[..., 3:4], 3, -1), "rusdi_hair_a.jpg", q=92)
+    shutil.copy(RB / folder / f"{folder}.fbx", OUT / "m004.fbx")
+    m = tga(RB / "Male_Adult_10" / "m024_body_color.tga")[..., :3]
+    h, s_, v = hsv(m)
+    red = blur_mask((((h < 14) | (h > 335)) & (s_ > 0.42) & (v > 0.12)).astype(np.float32), 1.5)
+    save(recolor(m, red, (0.10, 0.10, 0.11), 0.9), "pelaku_body.jpg")     # the culprit's dark jacket
+    print("[assets] Pak Rusdi (Male_Adult_03) + pelaku")
 
 
 SFX_USED = ["0015.wav", "0179.wav", "0373.wav", "0374.wav", "0881.wav", "1094.wav", "1293.wav", "1319.wav", "2119.wav", "2143.wav",
-            "oga/wood_hit_07.ogg", "oga/wood_hit_08.ogg", "oga/wood_hit_09.ogg", "oga/wood_slam_03.ogg", "oga/lock_open_01.ogg"]
+            "oga/wood_hit_07.ogg", "oga/wood_hit_08.ogg", "oga/wood_hit_09.ogg", "oga/wood_slam_03.ogg", "oga/lock_open_01.ogg",
+            # Berkas Kasus (BigSoundBank CC0; gamelan from Wikimedia Commons: gong = Artistic License 2.0, Digitópia / Casa
+            # da Música CDM Gamelan Sample Library; ensemble = CC BY 4.0, RTB45 — credit both in the description)
+            "1065.mp3", "2844.mp3", "0785.mp3", "0115.mp3", "1145.mp3", "1470.mp3", "0615.mp3", "3202.mp3",
+            "gamelan/gong_GAf_casa_da_musica.ogg", "gamelan/gamelan_angka_1_kraton_ngayogyakarta.ogg"]
 PACK = "horor-assets.tar.gz"
 REPO = "malfain/glitchplay-konten"
 
