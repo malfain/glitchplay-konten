@@ -6,10 +6,34 @@ hujan, derit). TikTok belum ada akunnya; video & caption TikTok disiapkan di apl
 
 ## Divisi Mistis (status lewat `python3 tools/status.py agent <id> ...`)
 
-- `mh_penulis` (Laila, Penulis Cerita Horor): menulis 1 Short per hari + 1 cerita panjang per minggu.
+Alur kerja tiap hari: **riset → penulis → studio → thumbnail → editor**.
+- `mh_riset` (Intan, Pencari Cerita Horor): tiap pagi SEBELUM penulis, brief ide `data/horor/riset-<tanggal>.json`.
+- `mh_penulis` (Laila, Penulis Cerita Horor): menulis 1 Short per hari + 1 cerita panjang per minggu dari brief itu.
 - `mh_studio` (Reza, Studio 3D Horor): suara + render + cek adegan, suara, teks layar (job render, `tools/horor_3d.py`).
+- `mh_thumb` (Bagas, Desainer Thumbnail): thumbnail cerita panjang + cover Short (bagian "Thumbnail & cover").
 - `mh_editor` (Sekar, Editor & Publikasi Mistis): cek aturan di bawah SEBELUM terbit (isi `cek`), lalu Kurir
   menjadwalkan ke YouTube (bagian "Glitchplay Mistis" di `POSTDUN.md`).
+
+## Riset tren horor (`mh_riset`, tiap pagi sebelum penulis)
+
+Kalau `data/horor/riset-<hari ini WIB>.json` belum ada: cari dengan **WebSearch** tema horor yang sedang ramai di
+Indonesia: film horor yang baru/sedang tayang, topik horor viral di TikTok/X, legenda urban lokal, momen musiman (malam
+Jumat Kliwon, bulan Suro, musim hujan, libur sekolah, dll.). **Hanya hasil pencarian asli**: setiap ide wajib punya
+minimal 1 URL yang benar-benar muncul di hasil WebSearch (jangan menebak alamat). Brief = **inspirasi tema saja**: tidak
+pernah menyalin plot film, isi utas, atau cerita orang; penulis membuat cerita orisinal sendiri.
+
+```json
+{"tanggal": "2026-12-11", "t": "<TZ=Asia/Jakarta date -Iseconds>", "oleh": "mh_riset",
+ "ide": [{"tema": "suara ketukan tengah malam di kos",
+          "kenapa_ramai": "1 kalimat: apa yang sedang ramai dan di mana",
+          "sudut_hook": "JANGAN DIBUKA — pintu diketuk tiga kali tapi tidak ada orang",
+          "latar": ["pintu_kamar", "lorong", "kamar_gelap"],
+          "cocok_untuk": "short|panjang",
+          "sumber": [{"nama": "Judul halaman / situs", "url": "https://..."}]}],
+ "catatan": "opsional: tema yang sebaiknya dihindari minggu ini (sudah dipakai / terlalu mirip film tertentu)"}
+```
+3–5 `ide`; `latar` hanya id dari tabel adegan di bawah. Terbitkan: `tools/publish.sh "mistis: riset <tanggal>"`.
+Penulis memilih 1 ide (atau idenya sendiri kalau brief kosong) dan mencatat `"dari_riset": <nomor ide>` di file cerita.
 
 ## Aturan cerita (WAJIB, semua video)
 
@@ -142,6 +166,17 @@ di baris itu (beat jatuh di awal kata itu; `"akhir": true` = di akhir kata). Tan
 | `potong` | potong keras ke hitam + dentuman setelah baris ini (lalu epilog/outro) | – |
 
 Cerita panjang: pakai 6–12 beat tersebar; Short: 3–5 beat (minimal `ketuk`/`muncul`/`langkah` salah satu + `bisik` di akhir).
+
+## Thumbnail & cover (`mh_thumb`)
+
+Setelah video jadi (job render membuat versi pertama otomatis), periksa `video/horor/<nama file>.png` dan perbaiki kalau
+kurang kuat: ubah blok `thumb` di file cerita lalu buat ulang di Mac: `GP_HOROR_NO_TTS=1 .venv/bin/python
+tools/horor_3d.py data/horor/<file>.json --thumb` (cerita panjang 1280x720 untuk YouTube; Short = cover 1080x1920), lalu
+`tools/publish.sh "mistis: thumbnail <file>"` → user men-download-nya di aplikasi (tombol "Download thumbnail").
+Aturan: **satu frasa hook pendek** (2–5 kata) huruf Anton putih dengan kata kunci merah (`*…*`); **frame paling seram dan
+paling jelas** (mata hantu yang menyala atau sosoknya sekilas; pilih `detik`), lingkaran merah (`mata: [x, y]`) bila
+membantu; **tag kutipan kuning** (`kutipan`, 2–4 kata bisikan); harus **terbaca di ukuran kecil** (cek gambar diperkecil
+ke lebar ±320 px); **jangan membocorkan twist** di luar sekadar penasaran.
 
 ## Editor & Publikasi Mistis (`mh_editor`, wajib sebelum terbit)
 

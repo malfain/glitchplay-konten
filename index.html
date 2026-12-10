@@ -688,8 +688,10 @@ const AGENTS = {
   gk_bahasa:  { orang: "Andi", nama: "Editor Bahasa Inggris", peran: "Cek Bahasa Inggris", emoji: "🔤", tugas: "Memeriksa semua teks bahasa Inggris (naskah, kartu, judul, deskripsi): tata bahasa & ejaan American English, kalimat natural untuk anak 4–10, tanpa ajakan berkomentar (Made for Kids)." },
   gk_animator:{ orang: "Hendra", nama: "Animator 3D", peran: "Render Animasi 3D", emoji: "🎨", tugas: "Menyuarakan cerita (Glitchy, Bubbles, Narrator) dan merender animasi 3D di server GitHub, tanpa kuota gambar AI." },
   gk_editor:  { orang: "Tari", nama: "Editor Kids", peran: "Cek & Jadwal Glitchplay Kids", emoji: "🌍", tugas: "Memeriksa video animasi yang jadi (gambar, bahasa Inggris, aman untuk anak) lalu menjadwalkannya di channel YouTube Glitchplay Kids jam 06:00–08:00 WIB (sore hari di AS)." },
+  mh_riset:   { orang: "Intan", nama: "Pencari Cerita Horor", peran: "Riset Tren Horor", emoji: "🔎", tugas: "Setiap pagi sebelum Penulis: mencari tema horor yang sedang ramai di Indonesia (film horor baru, topik viral TikTok/X, legenda urban lokal, musim seperti Suro atau Jumat Kliwon) dari hasil pencarian asli dengan URL sumber, lalu menulis brief ide singkat (tema, sudut hook, latar dari daftar adegan, sumber). Hanya inspirasi: tidak pernah menyalin plot atau utas." },
   mh_penulis: { orang: "Laila", nama: "Penulis Cerita Horor", peran: "Cerita Glitchplay Mistis", emoji: "🕯️", tugas: "Setiap hari menulis 1 Short horor (60–90 detik) dan tiap Senin 1 cerita panjang 5–6 menit (tayang Kamis malam Jumat): cerita fiksi orisinal berlatar Indonesia dengan hook kuat di 2 detik pertama dan twist di akhir." },
   mh_studio:  { orang: "Reza", nama: "Studio 3D Horor", peran: "Render Glitchplay Mistis", emoji: "🎥", tugas: "Menyuarakan cerita (1 request Gemini per Short, 2 per cerita panjang), merender adegan 3D realistis, lalu mengecek adegan, suara asli (ketukan, langkah, hujan), dan teks layar." },
+  mh_thumb:   { orang: "Bagas", nama: "Desainer Thumbnail", peran: "Pembuat Thumbnail Mistis", emoji: "🖼️", tugas: "Membuat thumbnail hook untuk setiap cerita panjang dan cover untuk setiap Short (tools/horor_3d.py --thumb): satu frasa hook pendek huruf Anton putih-merah, frame paling seram (mata hantu / sosok sekilas) dengan lingkaran atau panah merah bila perlu, tag kutipan kuning, tetap terbaca di ukuran kecil, tanpa membocorkan twist. Hasilnya bisa di-download user di aplikasi." },
   mh_editor:  { orang: "Sekar", nama: "Editor & Publikasi Mistis", peran: "Cek & Jadwal Glitchplay Mistis", emoji: "🌙", tugas: "Memeriksa aturan (fiksi, tanpa gore, tanpa klaim kisah nyata, tidak menyinggung agama) lalu menjadwalkan ke YouTube Glitchplay Mistis; video & caption TikTok disiapkan untuk diunggah manual oleh user." },
   qc:         { orang: "Agus", nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { orang: "Wulan", nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
@@ -702,7 +704,7 @@ const DIVISI = [
   { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
   { id: "gk", nama: "🌍 Divisi Glitchplay Kids", sub: "YouTube @glitchplaykids · animasi 3D (EN)", ids: ["gk_penulis", "gk_bahasa", "gk_animator", "gk_editor"] },
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
-  { id: "mh", nama: "🕯️ Divisi Mistis", sub: "YouTube @glitchplaymistis · horor fiksi 3D", ids: ["mh_penulis", "mh_studio", "mh_editor"] },
+  { id: "mh", nama: "🕯️ Divisi Mistis", sub: "YouTube @glitchplaymistis · horor fiksi 3D", ids: ["mh_riset", "mh_penulis", "mh_studio", "mh_thumb", "mh_editor"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
 
@@ -820,7 +822,7 @@ async function ensureHQ() {
   const host = $("#hq3d");
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
     yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0",
-    mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48" };
+    mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48", mh_riset: "#f59e0b", mh_thumb: "#facc15" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });

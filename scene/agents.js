@@ -94,6 +94,8 @@ const CAST = {
   // Divisi Mistis
   mh_penulis: { sex: 'f', skin: 'fair', hair: 'long', hairC: '#120d0b', glasses: true, top: 'cardigan', topC: 'accent', inner: '#1d1d1f', bottom: 'skirt', bottomC: '#1f1f24', shoes: '#1d1d1f', scale: 0.94 },
   mh_studio: { sex: 'm', skin: 'brown', hair: 'curly', headphones: true, top: 'hoodie', topC: 'accent', bottom: 'cargo', bottomC: '#2b2d33', shoes: '#1c1c1e', scale: 1.0 },
+  mh_riset: { sex: 'f', skin: 'light', hair: 'bun', hairC: '#1b1512', glasses: true, top: 'blouse', topC: 'accent', bottom: 'trousers', bottomC: '#26282d', shoes: '#1d1d1f', scale: 0.93 },
+  mh_thumb: { sex: 'm', skin: 'tan', hair: 'side', cap: '#1d1d22', top: 'tee', topC: 'accent', bottom: 'jeans', bottomC: '#2f3d52', shoes: '#ecebe7', scale: 0.99 },
   mh_editor: { sex: 'f', skin: 'tan', hair: 'hijab', hijabC: '#2a1418', top: 'tunic', topC: 'accent', bottom: 'trousers', bottomC: '#26282d', shoes: '#1d1d1f', scale: 0.94 },
   analis: { sex: 'm', skin: 'light', hair: 'short', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 0.98 },
   an_strategi: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#1b1512', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.94 },

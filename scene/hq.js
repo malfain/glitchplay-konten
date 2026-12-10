@@ -51,7 +51,9 @@ const CLUSTERS = [
   { ids: ['tt_kurator', 'tt_copy', 'tt_editor'], at: [[R1, -4.6], [R1, -6.2], [R2, -4.6]], team: '🎵 Divisi TikTok' },
   { ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], at: [[R1, -10.6], [R1, -12.2], [R2, -10.6], [R2, -12.2]], team: '🌍 Glitchplay Kids' },
   { ids: ['analis', 'an_strategi'], at: [[9.4, 12.9], [9.4, 11.4]], team: '📈 Divisi Analisa' }, // Pusat Komando
-  { ids: ['mh_penulis', 'mh_studio', 'mh_editor'], at: [[-10.0, -14.0], [-10.0, -12.4], [-7.9, -14.0]], team: '🕯️ Divisi Mistis' }, // 13
+  // 13: two rows facing the north glass (chairs towards the camera side), 3 + 2 desks; the free east corner keeps the
+  // way in from the corridor door open
+  { ids: ['mh_riset', 'mh_penulis', 'mh_studio', 'mh_thumb', 'mh_editor'], at: [[-10.0, -14.4], [-8.4, -14.4], [-6.8, -14.4], [-10.0, -12.5], [-8.4, -12.5]], ry: 0, team: '🕯️ Divisi Mistis' },
 ];
 // [x, z, ry] of each desk centre; ry = desk rotation (chair side = +z rotated by ry). The Bos sits in the Ruang CEO
 // facing the room (back to the window).
@@ -79,7 +81,7 @@ const LOUNGE = { minX: 10.2, maxX: 12.8, minZ: -7.6, maxZ: -3.8 }; // first-load
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 8; // floor-plan version: snapshots from an older plan are ignored (v8 = + 13 Divisi Mistis)
+const SNAP_VER = 9; // floor-plan version: snapshots from an older plan are ignored (v9 = 13 Divisi Mistis with 5 desks)
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -430,8 +432,8 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   wallWithDoors(XA, ZA[1], ZA[0], [[-6.75, -5.25]], false); // CEO
   wallWithDoors(XA, Z0, ZA[1], [[-13.1, -12.0]], false, 'smoke', HS); // server
   panel(X0, ZA[0], XA, ZA[0]);
-  panel(X0, ZA[1], XA, ZA[1], 'smoke', HS);
-  wallWithDoors(XM, Z0 + 0.3, ZA[1], [[-13.25, -12.35]], false, 'smoke', HS); // server | mistis (door into the rack aisle)
+  wallWithDoors(ZA[1], X0, XA, [[-12.3, -11.45]], true, 'smoke', HS); // CEO | server + mistis (the server room's door)
+  panel(XM, Z0 + 0.3, XM, ZA[1], 'smoke', HS); // server | mistis
   // division rooms: glass on both sides with a door into each room, glass dividers between the rooms
   const DOORS_B = [[-13.0, -11.6], [-7.0, -5.6], [-0.2, 1.2], [8.4, 9.8]];
   wallWithDoors(XB0, ZB[4], ZB[0], DOORS_B, false);
@@ -473,7 +475,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   workDesk(R2, -6.2, DESK_RY, { accent: '#14b8a6', deco: 4, live: false });
 
   // ---------------------------------------------------------------- 02 Ruang Rapat (long table for everyone)
-  // 14 chairs a side + the head = 29 seats, so the whole team (27 staff + Bos) sits in the morning meeting
+  // 14 chairs a side + the head = 29 seats, so the whole team (28 staff + Bos) sits in the morning meeting
   const MEET = { x: -10.3, z: 6.6, len: 11.2, depth: 1.2, perSide: 14 };
   put(F.makeMeetingTable(MEET.len, MEET.depth, MEET.perSide, { ends: 'head' }), MEET.x, MEET.z, Math.PI / 2);
   block(MEET.x - MEET.depth / 2, MEET.z - MEET.len / 2, MEET.x + MEET.depth / 2, MEET.z + MEET.len / 2); // table top only
@@ -491,16 +493,16 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   put(F.makePlant('monstera', 0.9, 10), X0 + 0.6, ZA[1] + 0.65, 0, [0.7, 0.7]);
 
   // ---------------------------------------------------------------- 04 Ruang Server: racks with LED stripes
-  // two rows of three racks with a hot aisle between them (the east half of the old room is now 13 Divisi Mistis)
+  // two rows of racks (3 + 2) with a hot aisle between them (the east half of the old room is now 13 Divisi Mistis)
   ['#3b8cff', '#34c47c', '#3b8cff'].forEach((c, i) => put(F.makeRack(c), -13.95 + i * 0.95, -13.85));
-  ['#3b8cff', '#3b8cff', '#34c47c'].forEach((c, i) => put(F.makeRack(c), -13.95 + i * 0.95, -11.75, Math.PI));
+  ['#3b8cff', '#34c47c'].forEach((c, i) => put(F.makeRack(c), -13.95 + i * 0.95, -11.75, Math.PI));
   block(-14.45, -14.4, -11.55, -13.3);
-  block(-14.45, -12.3, -11.55, -11.2);
+  block(-14.45, -12.3, -12.5, -11.2);
   put(F.makeGlowPad(3.2, 1.0, '#3b8cff', 0.22), -13.0, -12.8);
 
   // ---------------------------------------------------------------- 13 Divisi Mistis: dim red glow, a tall plant in the corner
   put(F.makeGlowPad(4.2, 3.4, '#e11d48', 0.16), (XM + XA) / 2, (Z0 + ZA[1]) / 2);
-  put(F.makePlant('snake', 1, 24), XA - 0.5, Z0 + 0.5, 0, [0.4, 0.4]);
+  put(F.makePlant('snake', 1, 24), XA - 0.45, ZA[1] - 0.45, 0, [0.4, 0.4]);
 
   // ---------------------------------------------------------------- 05–08 division rooms: plants in the spare corners
   put(F.makePlant('monstera', 0.95, 14), R1, 5.9, 0, [0.75, 0.75]);
@@ -626,7 +628,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     { x: -4.9, z: 8.6, to: [-4.9, 9.6], poses: ['talk', 'listen'], label: 'Diskusi santai' },
     { x: 5.4, z: -9.0, to: [5.4, -10.0], poses: ['talk', 'listen', 'drink'], label: 'Diskusi santai' },
     { x: 5.4, z: -10.0, to: [5.4, -9.0], poses: ['talk', 'listen'], label: 'Diskusi santai' },
-    { x: -12.4, z: -12.8, face: Math.PI, poses: ['phone', 'stand'], label: 'Cek ruang server' },
+    { x: -11.9, z: -12.8, face: Math.PI, poses: ['phone', 'stand'], label: 'Cek ruang server' },
     { x: -14.1, z: 13.2, face: -Math.PI / 2, poses: ['stretch', 'phone'], label: 'Peregangan' },
     { x: 10.8, z: -14.0, face: 0, poses: ['phone', 'stretch'], label: 'Santai di ruang tamu' },
   ].filter((s) => nav.isFree(s.x, s.z));
