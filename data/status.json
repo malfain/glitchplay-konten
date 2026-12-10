@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 28,
     "jalan": 0,
     "kelar": 0
   },
@@ -20,14 +20,14 @@
       "t": "2026-12-11T06:05:48+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "28 kandidat ditemukan",
+      "t": "2026-12-11T06:08:20+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi 2 sumber tiap kandidat",
+      "t": "2026-12-11T06:08:20+07:00"
     },
     "narator": {
       "status": "idle",
@@ -161,6 +161,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T06:08:20+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi 2 sumber tiap kandidat"
+    },
+    {
+      "t": "2026-12-11T06:08:20+07:00",
+      "agen": "radar",
+      "pesan": "28 kandidat ditemukan"
+    },
     {
       "t": "2026-12-11T06:05:48+07:00",
       "agen": "radar",
@@ -450,18 +460,8 @@
       "t": "2026-12-10T06:26:41+07:00",
       "agen": "studio",
       "pesan": "Render video 6/10: Warframe Tau rilis 9 Desember, sis"
-    },
-    {
-      "t": "2026-12-10T06:24:55+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Wuthering Waves 4.0 konfirmasi Ann"
-    },
-    {
-      "t": "2026-12-10T06:22:52+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Silver Palace rilis global 14 Dese"
     }
   ],
-  "updated_at": "2026-12-11T06:05:48+07:00",
+  "updated_at": "2026-12-11T06:08:20+07:00",
   "kesimpulan_t": "2026-12-11T05:10:16+07:00"
 }
