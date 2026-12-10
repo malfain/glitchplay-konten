@@ -7,8 +7,9 @@ kendala, jadwal, atau hasil konten. Pertanyaan masuk sebagai file `data/rapat/ta
 {"id": "20261202-081530-ab12", "t": "2026-12-02T08:15:30+07:00", "ke": "bos", "tanya": "ada kendala hari ini?"}
 ```
 
-`ke` = siapa yang ditanya: `bos` (Bos Glitch, CEO, menjawab untuk semua divisi), `div_ig` / `div_yt` / `div_tt`
-(divisi Instagram / YouTube / TikTok, dijawab kepala divisinya), atau id agen (`radar`, `editor`, `yt_editor`,
+`ke` = siapa yang ditanya: `bos` (Bos Glitch, CEO, menjawab untuk semua divisi), `div_ig` / `div_yt` / `div_tt` / `div_gk` / `div_an` / `div_mh`
+(divisi Instagram / YouTube / TikTok / Glitchplay Kids / Analisa / Mistis, dijawab kepala divisinya; Divisi Mistis:
+`mh_editor`, data di `data/horor/` dan `ROUTINE_MISTIS.md`), atau id agen (`radar`, `editor`, `yt_editor`,
 `tt_kurator`, dst., lihat `AGENTS` di `index.html`).
 
 ## Tugasmu

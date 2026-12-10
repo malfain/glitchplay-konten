@@ -1,0 +1,66 @@
+{
+  "judul": "Jangan Jawab Kalau Dipanggil Jam 3 Pagi",
+  "format": "short",
+  "catatan": "Short horor pertama Glitchplay Mistis (user, 10 Des 2026). Cerita fiksi original. Twist: suara 'Ibu' di balik pintu, padahal Ibu asli menelepon dari kampung.",
+  "hook": "JANGAN DIJAWAB",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang (ini video pendek), jeda dramatis singkat. Suara 'Ibu' di balik pintu diucapkan lembut tapi janggal dan dingin. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Kalau jam tiga pagi ada yang manggil namamu dari luar pintu... jangan dijawab."
+    },
+    {
+      "adegan": "kamar",
+      "teks": "Malam itu aku sendirian di kos. Hujan deras. Jam tiga lewat sedikit."
+    },
+    {
+      "adegan": "pintu_kamar",
+      "beat": "ketuk",
+      "teks": "Ada yang mengetuk. Tiga kali. Lalu suara yang sangat kukenal. Nak... ini Ibu. Bukain pintunya."
+    },
+    {
+      "adegan": "kamar",
+      "teks": "Aku hampir bangun. Suaranya persis Ibu. Cara dia manggil namaku juga sama."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "beat": "hp_getar",
+      "teks": "Tapi tiba-tiba HP-ku bergetar. Ibu nelpon. Dari kampung."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Nak, kamu belum tidur? Ibu mimpi buruk. Perasaan Ibu nggak enak."
+    },
+    {
+      "adegan": "pintu_kamar",
+      "beat": "kaki_bawah_pintu",
+      "teks": "Di luar, ketukannya berhenti. Bayangan kaki itu masih di bawah pintu. Lalu dia berbisik, lebih dekat."
+    },
+    {
+      "adegan": "pintu_kamar",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "sini",
+          "detik": 0.75
+        }
+      ],
+      "teks": "Kok nggak dibuka, Nak? Ibu kan... sudah di sini."
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *jawab* nggak?",
+    "channel": "Glitchplay Mistis",
+    "handle": "",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Jawab Kalau Dipanggil Jam 3 Pagi 😨 #shorts #horor",
+    "jadwal": "2026-12-10T18:00:00+07:00"
+  }
+}

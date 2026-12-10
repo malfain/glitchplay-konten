@@ -1,0 +1,30 @@
+{
+  "videos": [
+    {
+      "id": "nina-bobo-kamar-7",
+      "file": "data/horor/nina-bobo-kamar-7.json",
+      "jenis": "panjang",
+      "tanggal": "2026-12-10",
+      "judul": "Nina Bobo dari Kamar 7",
+      "durasi": 365.6,
+      "tayang": "2026-12-10T20:00:00+07:00",
+      "youtube": {
+        "judul": "JANGAN Lihat Bawah Kasur Jam 2 Pagi 😱 Nina Bobo dari Kamar 7 | Cerita Horor Kos Angker",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis"
+      },
+      "tiktok": {
+        "caption": "Kos murah, Rp300 ribu sebulan sudah termasuk listrik. Tapi tiap jam 2 pagi ada yang nyanyi Nina Bobo dari kamar 7... padahal kamar itu kosong dua tahun. 😱\n\nCerita fiksi, bukan kisah nyata. Berani dengar sampai habis?\n\n#ceritahoror #horor #kosangker #ninabobo #ceritaseram #fiksi #fyp"
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-nina-bobo-kamar-7-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-nina-bobo-kamar-7-tiktok.mp4",
+      "thumb": "video/horor/nina-bobo-kamar-7.png",
+      "postdun": {
+        "post": "3529c811-e9ce-4540-853c-0df59642ffa0",
+        "status": "terjadwal",
+        "jam": "2026-12-10T20:00:00+07:00",
+        "channel": "YouTube Glitchplay Mistis"
+      }
+    }
+  ]
+}

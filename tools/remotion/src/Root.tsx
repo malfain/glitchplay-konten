@@ -9,6 +9,7 @@ import { Mesin3D, mesin3DSchema } from "./Mesin3D";
 import { DemoReel, demoReelSchema, demoTotal } from "./DemoReel";
 import { Cerita3D, cerita3DSchema, ChannelBanner, ChannelBannerMix, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
+import { Horor3D, horor3DSchema, HororThumb, type Horor3DProps } from "./Horor3D";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -26,6 +27,20 @@ const storyMetadata: CalculateMetadataFunction<OceanStoryProps> = ({ props }) =>
 const ceritaMetadata: CalculateMetadataFunction<Cerita3DProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
 });
+
+const hororMetadata: CalculateMetadataFunction<Horor3DProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+// Glitchplay Horor (tools/horor_3d.py): one story, two sizes from the same props and audio
+const hororDefault: Horor3DProps = {
+  audio: null, grain: null, total: 8, title: "Nina Bobo dari Kamar 7",
+  parts: [{ nama: "Pindahan", start: 2 }],
+  scenes: [{ id: "kos_luar", start: 0, end: 4, lines: [0], k: 0, part: 0 }, { id: "kamar", start: 4, end: 6, lines: [], k: 0, part: 0 }],
+  lines: [{ text: "Tiga bulan lalu, aku pindah.", start: 2, end: 3.6, words: [{ w: "Tiga", s: 2, e: 2.3 }, { w: "bulan", s: 2.3, e: 2.6 }, { w: "lalu,", s: 2.6, e: 2.9 }, { w: "aku", s: 2.9, e: 3.1 }, { w: "pindah.", s: 3.1, e: 3.6 }] }],
+  beats: { flicks: [], knocks: [], bangs: [], glitches: [], swings: [], walk: null, glimpses: [], run: null, pound: [], padam: 0, kunci: 0, matiin: 0, whisper: 5, cut: 6, endStart: 6 },
+  ending: { big: "Kamu berani tidur *malam ini?*", sub: "Glitchplay Mistis", channel: "Glitchplay Mistis", handle: "", tagline: "Cerita baru setiap minggu" },
+};
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -153,6 +168,13 @@ export const RemotionRoot: React.FC = () => {
       calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil(demoTotal(props.shots, props.outroDur) * 30) })}
       defaultProps={{ music: null, shots: [], outro: { big: "GlitchPlay HQ", pill: "Komen AI", sub: "" } }}
     />
+    <Composition id="Horor3DWide" component={Horor3D} durationInFrames={240} fps={30} width={1920} height={1080}
+      schema={horor3DSchema} calculateMetadata={hororMetadata} defaultProps={hororDefault} />
+    <Composition id="Horor3D" component={Horor3D} durationInFrames={240} fps={30} width={1080} height={1920}
+      schema={horor3DSchema} calculateMetadata={hororMetadata} defaultProps={hororDefault} />
+    {/* hook thumbnail for the long story (YouTube 1280x720) and the Short's cover (1080x1920): tools/horor_3d.py --thumb */}
+    <Still id="HororThumb" component={HororThumb} width={1280} height={720} schema={horor3DSchema} defaultProps={hororDefault} />
+    <Still id="HororCover" component={HororThumb} width={1080} height={1920} schema={horor3DSchema} defaultProps={hororDefault} />
     <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
     <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />

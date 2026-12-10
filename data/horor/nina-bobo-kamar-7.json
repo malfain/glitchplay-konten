@@ -1,0 +1,223 @@
+{
+  "judul": "Nina Bobo dari Kamar 7",
+  "format": "16:9",
+  "catatan": "Cerita fiksi original, versi panjang ±5 menit (user, 9 Des 2026). Tema mengikuti tren horor lagu anak (film Pok Ame-Ame, video Nina Bobo viral) tanpa menyalin plot siapa pun. Lirik Nina Bobo = lagu rakyat.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, seperti orang menceritakan pengalamannya di malam hari. Suara pelan setengah berbisik, tegang, tempo lambat, jeda dramatis di titik-titik. Lirik 'Nina bobo' dinyanyikan lirih dan menyeramkan. Bisikan hantu ('Nak... sudah bobo?', 'Kok belum bobo?') dibisikkan sangat pelan."
+  },
+  "bagian": [
+    {
+      "nama": "Pindahan",
+      "baris": [
+        {
+          "adegan": "kos_luar",
+          "teks": "Tiga bulan lalu, aku pindah ke kos paling murah di ujung gang. Cuma tiga ratus ribu sebulan, sudah termasuk listrik. Harusnya aku curiga dari situ."
+        },
+        {
+          "adegan": "kos_luar",
+          "teks": "Bangunannya tua, dua lantai, catnya mengelupas. Pintunya bernomor satu sampai delapan. Yang dihuni cuma tiga kamar."
+        },
+        {
+          "adegan": "ibukos",
+          "teks": "Ibu kosnya ramah. Dia kasih kunci kamar enam, lalu bilang satu hal yang aneh. Kalau malam dengar apa-apa, jangan dibuka pintunya ya, Nak."
+        },
+        {
+          "adegan": "teras",
+          "teks": "Penghuni lain cuma dua. Mas Bayu, karyawan pabrik yang kerja shift malam. Dan Sari, mahasiswi yang jarang keluar kamar."
+        },
+        {
+          "adegan": "teras",
+          "teks": "Waktu aku tanya soal kamar tujuh, persis di sebelah kamarku, Mas Bayu cuma senyum tipis. Udah, nggak usah dipikirin, katanya."
+        }
+      ]
+    },
+    {
+      "nama": "Malam pertama",
+      "baris": [
+        {
+          "adegan": "kamar",
+          "teks": "Malam pertama, jam dua lewat, aku kebangun. Kamar sunyi. Cuma suara kipas angin."
+        },
+        {
+          "adegan": "dinding",
+          "teks": "Lalu ada suara perempuan... nyanyi pelan dari balik dinding."
+        },
+        {
+          "adegan": "dinding",
+          "teks": "Nina bobo... oh nina bobo... kalau tidak bobo, digigit nyamuk..."
+        },
+        {
+          "adegan": "kamar",
+          "teks": "Aku pikir itu tetangga yang lagi nidurin bayinya. Aku tutup telinga pakai bantal, terus tidur lagi."
+        },
+        {
+          "adegan": "ibukos",
+          "teks": "Paginya aku bilang ke ibu kos. Bu, bayi di kamar tujuh rewel banget ya semalam."
+        },
+        {
+          "adegan": "ibukos",
+          "teks": "Ibu kos diam lama. Sapunya berhenti. Mukanya pucat."
+        },
+        {
+          "adegan": "pintu7",
+          "teks": "Kamar tujuh itu kosong, Nak. Sudah dua tahun. Dikunci dari luar. Kuncinya saya yang pegang."
+        }
+      ]
+    },
+    {
+      "nama": "Makin dekat",
+      "baris": [
+        {
+          "adegan": "kamar",
+          "teks": "Aku coba berpikir logis. Mungkin suara dari rumah sebelah. Mungkin radio. Mungkin aku cuma mimpi."
+        },
+        {
+          "adegan": "lorong",
+          "teks": "Tapi malam kedua, lagunya datang lagi. Jam dua tepat. Dan kali ini, lampu lorong ikut berkedip setiap baitnya selesai."
+        },
+        {
+          "adegan": "pintu7",
+          "teks": "Malam ketiga, aku nemu bunga melati di depan pintu kamar tujuh. Masih segar. Padahal nggak ada yang naruh."
+        },
+        {
+          "adegan": "dapur",
+          "teks": "Paginya, di dapur bersama, aku cerita ke Sari. Dia lagi bikin teh. Tangannya gemetar."
+        },
+        {
+          "adegan": "dapur",
+          "teks": "Kamu juga dengar? bisiknya. Aku kira cuma aku. Aku udah dengar sejak setahun lalu. Makanya aku nggak pernah keluar kamar malam-malam."
+        }
+      ]
+    },
+    {
+      "nama": "Penghuni kamar tujuh",
+      "baris": [
+        {
+          "adegan": "teras_malam",
+          "teks": "Malam itu Mas Bayu libur. Kami bertiga duduk di teras. Akhirnya dia mau cerita."
+        },
+        {
+          "adegan": "kenangan",
+          "teks": "Dua tahun lalu, kamar tujuh dihuni seorang ibu muda. Suaminya merantau dan nggak pernah kembali. Dia tinggal sendiri, sama bayinya."
+        },
+        {
+          "adegan": "kenangan",
+          "teks": "Setiap malam dia menyanyikan Nina Bobo. Suaranya merdu. Semua penghuni sampai hafal."
+        },
+        {
+          "adegan": "buaian",
+          "teks": "Sampai suatu malam, bayinya demam tinggi. Hujan deras. Nggak ada yang dengar dia minta tolong."
+        },
+        {
+          "adegan": "buaian",
+          "teks": "Paginya, kamar itu sunyi. Ibu muda itu duduk di samping buaian, masih bernyanyi pelan. Tapi buaiannya... sudah kosong."
+        },
+        {
+          "adegan": "pintu7",
+          "teks": "Beberapa hari kemudian, dia juga hilang. Nggak ada yang tahu ke mana. Sejak itu kamar tujuh dikunci."
+        },
+        {
+          "adegan": "teras_malam",
+          "teks": "Kata orang, dia masih nyari bayinya, kata Mas Bayu pelan. Dia nyanyi... buat siapa pun yang belum tidur."
+        }
+      ]
+    },
+    {
+      "nama": "Malam keempat",
+      "baris": [
+        {
+          "adegan": "kamar",
+          "teks": "Malam keempat, aku sengaja begadang. Semua lampu kunyalakan. Jam dua kurang lima menit."
+        },
+        {
+          "adegan": "lorong",
+          "teks": "Jam dua tepat, semua lampu lorong padam bersamaan. Lalu lagunya mulai. Tapi kali ini bukan dari balik dinding. Dari lorong."
+        },
+        {
+          "adegan": "lorong",
+          "teks": "Pelan. Mendekat. Suara langkah kaki tanpa alas... berhenti tepat di depan pintuku."
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Ada yang mengetuk. Tiga kali. Lalu suara perempuan itu berbisik. Nak... sudah bobo?"
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Aku ingat pesan ibu kos. Jangan dibuka pintunya. Aku diam. Napas kutahan."
+        },
+        {
+          "adegan": "jendela7",
+          "teks": "Ketukannya berhenti. Lewat celah gorden, aku lihat jendela kamar tujuh menyala. Ada bayangan perempuan. Rambutnya panjang. Dia lagi mengayun sesuatu."
+        },
+        {
+          "adegan": "buaian",
+          "teks": "Buaian kayu itu bergoyang sendiri. Pelan... pelan... padahal di dalamnya nggak ada apa-apa."
+        },
+        {
+          "adegan": "lorong_lari",
+          "teks": "Aku nggak tahan. Aku lari ke kamar Mas Bayu, gedor pintunya. Nggak ada jawaban. Baru aku ingat... malam itu dia masuk shift."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Aku balik ke kamar, kunci pintu, matiin lampu, sembunyi di balik selimut. Hening. Lagunya berhenti."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Aku tarik napas lega... sampai aku sadar, suara itu sekarang bukan dari lorong. Bukan juga dari balik dinding."
+        },
+        {
+          "adegan": "bawah_kasur",
+          "teks": "Tapi dari bawah kasurku. Kok belum bobo?"
+        }
+      ]
+    },
+    {
+      "nama": "Penutup",
+      "baris": [
+        {
+          "adegan": "kos_pagi",
+          "teks": "Besok paginya, aku pindah. Sampai sekarang aku nggak pernah cerita apa yang kulihat malam itu."
+        },
+        {
+          "adegan": "kos_pagi",
+          "teks": "Kamar enam katanya sudah disewakan lagi. Tiga ratus ribu sebulan, sudah termasuk listrik. Kalau kamu nemu iklannya... jangan diambil."
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu berani tidur *malam ini?*",
+    "channel": "Glitchplay Mistis",
+    "handle": "",
+    "tagline": "Cerita baru setiap minggu",
+    "sub": "Glitchplay Mistis"
+  },
+  "tanggal": "2026-12-10",
+  "tayang": "2026-12-10T20:00:00+07:00",
+  "video_durasi": 365.6,
+  "youtube": {
+    "judul": "JANGAN Lihat Bawah Kasur Jam 2 Pagi 😱 Nina Bobo dari Kamar 7 | Cerita Horor Kos Angker",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis"
+  },
+  "tiktok": {
+    "caption": "Kos murah, Rp300 ribu sebulan sudah termasuk listrik. Tapi tiap jam 2 pagi ada yang nyanyi Nina Bobo dari kamar 7... padahal kamar itu kosong dua tahun. 😱\n\nCerita fiksi, bukan kisah nyata. Berani dengar sampai habis?\n\n#ceritahoror #horor #kosangker #ninabobo #ceritaseram #fiksi #fyp"
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-nina-bobo-kamar-7-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-nina-bobo-kamar-7-tiktok.mp4",
+  "thumb": "video/horor/nina-bobo-kamar-7.png",
+  "postdun": {
+    "post": "3529c811-e9ce-4540-853c-0df59642ffa0",
+    "status": "terjadwal",
+    "jam": "2026-12-10T20:00:00+07:00",
+    "channel": "YouTube Glitchplay Mistis"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "user",
+    "catatan": [
+      "Dibuat & dicek manual (video pertama)."
+    ]
+  }
+}

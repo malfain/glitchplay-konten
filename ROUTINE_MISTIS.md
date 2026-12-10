@@ -1,0 +1,161 @@
+# Glitchplay Mistis (YouTube @glitchplaymistis, bahasa Indonesia)
+
+Channel horor fiksi 3D realistis (user, 10 Des 2026). Semua video dibuat dari kode: adegan 3D (avatar Rocketbox,
+props Poly Haven), suara narator **Gemini TTS** (jatah dijaga ketat), efek suara **rekaman asli** (ketukan, langkah,
+hujan, derit). TikTok belum ada akunnya; video & caption TikTok disiapkan di aplikasi dan **diunggah manual oleh user**.
+
+## Divisi Mistis (status lewat `python3 tools/status.py agent <id> ...`)
+
+- `mh_penulis` (Laila, Penulis Cerita Horor): menulis 1 Short per hari + 1 cerita panjang per minggu.
+- `mh_studio` (Reza, Studio 3D Horor): suara + render + cek adegan, suara, teks layar (job render, `tools/horor_3d.py`).
+- `mh_editor` (Sekar, Editor & Publikasi Mistis): cek aturan di bawah SEBELUM terbit (isi `cek`), lalu Kurir
+  menjadwalkan ke YouTube (bagian "Glitchplay Mistis" di `POSTDUN.md`).
+
+## Aturan cerita (WAJIB, semua video)
+
+- **Fiksi orisinal**. Latar Indonesia: kos, rumah tua, desa, sekolah malam, rumah sakit, jalan desa, kamar mandi, dll.
+  Boleh terinspirasi tema yang sedang ramai, tapi **jangan menyalin plot film, creepypasta, atau utas viral**.
+- **Tanpa gore** (tanpa darah, luka, mayat yang diperlihatkan), **tanpa mengejek agama** (tidak ada ustaz/doa/ayat
+  yang dibuat lucu atau kalah), tanpa SARA, tanpa nama orang/tempat nyata yang bisa dikenali.
+- **Jangan pernah mengaku "kisah nyata"** ("based on true story", "pengalaman pribadi admin", dll.). Deskripsi YouTube &
+  caption TikTok WAJIB menyebut **"cerita fiksi"**. Di layar TIDAK ada label "Cerita Fiksi" dan TIDAK ada kartu "Bagian n".
+- **Hantu**: gaya kuntilanak (gaun putih panjang, rambut hitam panjang menutupi wajah). Ia hanya **sekilas** muncul
+  (beat `muncul`, `kejut`, `langkah` di lorong), tidak pernah berjalan santai seperti orang biasa.
+- **Narator** ("aku") selalu terlihat dari belakang / dalam gelap; jangan menulis adegan close-up wajah.
+- Made for Kids = **tidak**. Ajakan di akhir otomatis: "SUBSCRIBE 🔔" (YouTube) / "+ FOLLOW" (salinan TikTok) + nama channel.
+
+## Tugas harian: 1 Short untuk BESOK (tayang 19:00 WIB)
+
+Tanggal besok (WIB): `TZ=Asia/Jakarta date -d tomorrow +%F`. Tulis **`data/horor/<besok>.json`** (jenis `short`). Kalau
+file itu sudah ada, jangan buat lagi. Terbitkan: `tools/publish.sh "mistis: short <besok>"`.
+
+- **Panjang 60–90 detik**: 9–14 baris, **140–200 kata** total. Kalimat pendek, bahasa lisan santai ("aku", "nggak").
+- **Hook 2 detik pertama**: `hook` = 2–3 kata kapital yang langsung bikin takut/penasaran ("JANGAN DIJAWAB",
+  "SIAPA DI BAWAH?"). Tandai kata merah dengan `*bintang*` (tanpa bintang: separuh terakhir merah). Baris pertama =
+  kalimat hook yang diucapkan (aturan/larangan/pertanyaan), bukan perkenalan.
+- **Twist di baris terakhir**, diberi beat `bisik` (bisikan → glitch → potong ke hitam → outro). Boleh tambah `muncul`
+  di kata terakhir supaya twist-nya terlihat (contoh `data/horor/short-2026-12-10.json`).
+- 1 Short = **1 request Gemini** (seluruh naskah sekali jalan). Jangan menulis ulang naskah setelah suara dibuat:
+  suara lama tetap dipakai, Gemini TIDAK diminta lagi.
+- Tema bergiliran supaya tidak semua di kos: kos → rumah tua/desa → sekolah malam → rumah sakit → kamar mandi/rumah →
+  ulang. Cek `judul` semua `data/horor/*.json`: tema/twist yang sama tidak boleh diulang dalam 30 hari.
+
+## Tugas mingguan: 1 cerita panjang (tayang KAMIS 21:00 WIB, malam Jumat)
+
+Ditulis hari **Senin** (setelah Short harian): **`data/horor/episode-<tanggal Kamis>.json`** (jenis `panjang`). Kalau
+sudah ada, jangan tulis lagi. Cerita **BARU dari nol dengan plot sendiri** — BUKAN gabungan/kompilasi Short atau video lain.
+
+- **5–6 menit**: 5–7 `bagian`, 35–50 baris, **750–950 kata**. Struktur: pembuka & latar → kejadian aneh pertama →
+  makin dekat → latar belakang/legenda (boleh `kenangan`) → malam puncak (beat paling banyak) → twist → penutup singkat.
+- Tepat **2 request Gemini**: tandai `"pisah": true` di bagian tempat suara dipotong (kira-kira di tengah, sebelum malam puncak).
+- Render: 16:9 untuk YouTube + 9:16 untuk TikTok dari audio yang sama (otomatis).
+- `thumb` wajib (thumbnail 1280x720 dibuat otomatis; user memasangnya manual di YouTube): `teks` = hook kapital 3–5 kata
+  dengan kata merah dalam `*…*` (mis. `"JANGAN LIHAT *BAWAH KASUR!*"`), `kutipan` = bisikan hantu 2–4 kata
+  (tag kuning), opsional `detik` (detik video untuk gambarnya; default saat bisikan) dan `mata: [x, y]` (posisi mata
+  hantu sebagai pecahan lebar/tinggi gambar → lingkaran merah).
+
+## Format file
+
+```json
+{"jenis": "short", "versi": 2, "tanggal": "2026-12-11", "judul": "Jangan Jawab Kalau Dipanggil Jam 3 Pagi",
+ "hook": "JANGAN *DIJAWAB*",
+ "suara": {"voice": "Enceladus", "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan."},
+ "baris": [{"adegan": "kamar_gelap", "param": {"jam": [3, 7]}, "teks": "...", "beat": ["ketuk", {"jenis": "muncul", "kata": "sini"}]}],
+ "akhir": {"big": "Kamu bakal *jawab* nggak?", "channel": "Glitchplay Mistis", "tagline": "Cerita baru setiap hari", "sub": "Glitchplay Mistis"},
+ "youtube": {"judul": "… 😨 #shorts #horor", "deskripsi": "…", "tags": ["cerita horor", "…"], "made_for_kids": false},
+ "tiktok": {"caption": "…"},
+ "cek": {"status": "lolos", "oleh": "mh_editor", "catatan": ["…"]}}
+```
+Cerita panjang: `"jenis": "panjang"`, `"tanggal"` = Kamis, `"tayang": "<Kamis>T21:00:00+07:00"`, `bagian` ganti `baris`:
+`"bagian": [{"nama": "Pindahan", "baris": [...]}, {"nama": "Malam keempat", "pisah": true, "baris": [...]}]`, plus `thumb`,
+`akhir.tagline` = "Cerita baru setiap Kamis malam".
+
+- `youtube.judul` maks 100 huruf, pola hook + emoji + judul (Short diakhiri `#shorts #horor`).
+- `youtube.deskripsi`: 2–3 kalimat pengantar tanpa membocorkan twist + baris **"Cerita fiksi. Kesamaan nama, tempat, dan
+  kejadian hanyalah kebetulan."** + ajakan subscribe + 4–6 hashtag (#ceritahoror #horor #ceritaseram …).
+- `tiktok.caption` (maks 2200): 1–2 kalimat hook + "Cerita fiksi, bukan kisah nyata." + 5–7 hashtag (#ceritahoror #fyp …).
+- `suara.voice` selalu `Enceladus`; `style` menjelaskan nada (setengah berbisik, tempo, cara membaca suara hantu).
+
+## Adegan yang tersedia (`adegan`) dan `param`
+
+Adegan berganti TEPAT saat barisnya mulai. Baris berurutan dengan adegan sama = satu adegan (kamera terus bergerak).
+Ganti adegan tiap 1–3 baris. Adegan yang sama muncul lagi = sudut kamera berbeda.
+
+| adegan | isi | param (opsional) |
+|---|---|---|
+| `kos_malam` | kos 2 lantai tampak luar, malam, hujan, jendela kamar 7 menyala | – |
+| `kos_siang` | kos tampak luar, pagi/siang | `papan`: "DISEWAKAN\|KAMAR 6\|Rp300rb/bln" (papan muncul di beat `papan`) |
+| `teras_siang` | teras kos siang, dua tetangga duduk | – |
+| `teras_malam` | teras kos malam, bohlam, 3 orang duduk, hujan | – |
+| `ibu_kos` | ibu kos dengan sapu lidi di teras (siang) | – |
+| `kamar` | kamar narator: kasur besi, kipas, jam dinding, narator tidur membelakangi kamera | `mode`: `tidur`/`begadang` (duduk di tepi kasur, lampu nyala); `jam`: [jam, menit] (otomatis dari teks "jam tiga") |
+| `kamar_gelap` | kamar narator gelap, narator meringkuk di balik selimut, HP di meja | `lampu`: true (lampu masih nyala sampai beat `lampu_mati`) |
+| `bawah_kasur` | kamera turun ke kolong kasur: rambut, mata menyala, tangan menjulur | – (beat `mata`, `tangan`, `bisik`) |
+| `dinding` | dinding retak dengan cahaya oranye di baliknya | – |
+| `pintu` | pintu kamar orang lain dari lorong (nomor, gembok, bunga melati) | `nomor`: "7"; `gembok`: true; `bunga`: true |
+| `pintu_kamar` | dari DALAM kamar: pintu, cahaya lorong di celah bawah, bayangan dua kaki | `kaki`: `ketuk` (muncul saat ketukan/beat kaki, default) |
+| `lorong` | lorong kos lantai 2, lampu neon, pintu bernomor | `nomor_ujung`: "7" (pintu ujung bergembok) |
+| `lorong_lari` | narator berlari di lorong lalu menggedor pintu | – (beat `gedor`) |
+| `jendela` | dari balik gorden: jendela di seberang menyala, siluet perempuan | `ayun`: true (ia mengayun buaian kain) |
+| `buaian` | buaian kayu di kamar kosong, bergoyang sendiri | `kenangan`: true (kilas balik hangat sepia) |
+| `kenangan` | kilas balik: ibu muda di samping buaian (sepia) | – |
+| `dapur` | dapur bersama siang, tetangga memegang gelas teh | – (beat `gemetar`) |
+| `rumah_tua` | ruang tamu rumah tua: dipan ukir, lampu minyak, potret pudar, jam dinding, pintu gelap | `jam`, `hujan` |
+| `jalan_desa` | jalan desa malam, pohon beringin besar, pagar bambu; narator berjalan menjauh | `jalan`: false (narator tidak tampak), `hujan` |
+| `kamar_mandi` | kamar mandi: bak mandi + gayung, keran menetes, cermin, bohlam | – |
+| `lorong_sekolah` | lorong sekolah malam: cat krem-hijau, pintu kelas, jendela ke halaman, papan pengumuman | `papan_ujung`, `nomor_ujung` |
+| `lorong_rs` | lorong rumah sakit: hijau pucat, pegangan dinding, ranjang dorong kosong | `papan_ujung`: "KAMAR JENAZAH" |
+| `hitam` | layar hitam (jarang perlu; `potong` membuatnya otomatis) | – |
+
+`hujan`: true/false per adegan (otomatis true kalau kata "hujan" ada di naskah). Semua adegan malam punya dengung rendah.
+
+## Beat (`beat` di baris)
+
+`"beat": "ketuk"` atau daftar `["ketuk", {"jenis": "muncul", "kata": "sini", "detik": 0.8}]`. `kata` = kata yang diucapkan
+di baris itu (beat jatuh di awal kata itu; `"akhir": true` = di akhir kata). Tanpa `kata`, dipakai kata kunci bawaan
+(kolom kanan) atau awal baris. Pipeline menambah jeda di naskah supaya kejadian di layar sempat terlihat/terdengar.
+
+| beat | yang terjadi | kata bawaan |
+|---|---|---|
+| `ketuk` | 3 ketukan pintu asli (`"kali": n`), pintu bergetar | "kali", "mengetuk" (akhir kata) |
+| `gedor` | gedoran keras (di `lorong_lari`: narator lari dulu) | "gedor" |
+| `langkah` | langkah kaki telanjang pelan sampai `sampai` (default "berhenti"); di lorong: lampu mati, hantu terlihat sekilas makin dekat | "langkah", "pelan" |
+| `muncul` | hantu terlihat sekilas di sudut adegan (`detik`, default 0.6) + lampu tersendat | "muncul", "sosok", "bayangan" |
+| `kejut` | jump-scare: glitch + dentuman rendah + hantu dekat | "muncul", "wajah" |
+| `kaki_bawah_pintu` | bayangan dua kaki di celah bawah pintu, kamera turun ke lantai | "bayangan", "kaki" |
+| `hp_getar` | HP di meja bergetar & menyala, tangan narator meraihnya | "bergetar", "nelpon", "hp" |
+| `kedip` | lampu berkedip dari kata itu sampai adegan selesai | "berkedip" |
+| `padam` | semua lampu padam | "padam", "mati" |
+| `lampu_mati` | narator mematikan lampu kamar (klik saklar) | "matiin" |
+| `kunci` | bunyi kunci pintu diputar | "kunci" |
+| `kaget` | narator terbangun kaget (adegan `kamar`) | "kebangun", "bangun" |
+| `tutup_telinga` | narator menutup telinga dengan bantal (`kamar`) | "tutup" |
+| `bayangan` / `nyala` | siluet muncul / jendela menyala (adegan `jendela`) | "bayangan" / "menyala" |
+| `ayun` | buaian mulai bergoyang (derit tali asli) | "bergoyang" |
+| `tangis` | tangisan bayi sangat samar di kejauhan | "tangis", "bayi" |
+| `jantung` | detak jantung makin cepat sampai bisikan | awal baris |
+| `mata` / `tangan` | mata menyala / tangan menjulur (adegan `bawah_kasur`) | "mata" / "tangan" |
+| `gembok` | kamera mendekat ke gembok (adegan `pintu`) | "dikunci" |
+| `gemetar` | tangan tetangga gemetar (adegan `dapur`) | "tangan" |
+| `jeda` | jeda ekstra `detik` setelah kata | akhir baris |
+| `bisik` | bisikan: suasana senyap, glitch; di baris terakhir = twist → potong ke hitam → outro | awal baris |
+| `potong` | potong keras ke hitam + dentuman setelah baris ini (lalu epilog/outro) | – |
+
+Cerita panjang: pakai 6–12 beat tersebar; Short: 3–5 beat (minimal `ketuk`/`muncul`/`langkah` salah satu + `bisik` di akhir).
+
+## Editor & Publikasi Mistis (`mh_editor`, wajib sebelum terbit)
+
+Periksa naskah terhadap SEMUA aturan cerita di atas, plus: tiap `adegan`/`beat` ada di tabel, `hook` ≤ 3 kata, jumlah kata
+sesuai, `youtube.deskripsi` & `tiktok.caption` menyebut "cerita fiksi", tidak ada kata "kisah nyata", judul ≤ 100 huruf.
+Perbaiki langsung, lalu isi `"cek": {"status": "lolos", "oleh": "mh_editor", "catatan": [...]}`. **Tanpa `cek.status =
+"lolos"` cerita tidak dirender** (tidak ada request Gemini sama sekali).
+
+## Render (otomatis, di GitHub — Mac tidak perlu menyala)
+
+Workflow `.github/workflows/render-mistis.yml` (jalan saat file cerita di-push + tiap jam menit ke-40) merender Short
+kemarin/hari ini/besok dan semua `episode-*.json` yang lolos cek dan belum punya `video`. Short ±35–50 menit; cerita
+panjang ±3 jam (16:9 dan 9:16 di dua runner bersamaan). Hasil: MP4 di GitHub Release `horor-<nama file>` (YouTube +
+salinan TikTok "+ FOLLOW"), thumbnail/cover di `video/horor/<nama file>.png`, field `video`/`video_tiktok`/`thumb`/
+`video_durasi` di file cerita, dan `data/horor/index.json` (tab Hasil → Glitchplay Mistis; bangun ulang dengan
+`python3 tools/horor_index.py`). Tulis cerita paling lambat ±4 jam sebelum jam tayang (cerita panjang: Senin).
+Cek tata letak tanpa Gemini: `GP_HOROR_FAKE_VOICE=1 .venv/bin/python tools/horor_3d.py <file> --stills` (suara bisu).

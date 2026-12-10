@@ -339,6 +339,10 @@
   .chtabs button.on[data-ch="glitch"] svg { color: #ff6ab0; }
   .chtabs button.on[data-ch="kids"] svg { color: #ff3b30; }
   .chtabs button.on[data-ch="sirah"] svg { color: #ffd60a; }
+  .chtabs button.on[data-ch="mistis"] svg { color: #ff453a; }
+  .chtabs button[data-ch="mistis"] { grid-column: 1 / -1; }
+  .thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+  .thumb.tall { aspect-ratio: 9 / 16; max-height: 70vh; object-fit: contain; }
   .chtabs small { font-weight: 400; font-size: 11px; line-height: 13px; letter-spacing: 0.006em; color: var(--muted); }
   .chtabs button.on small { color: rgba(255, 255, 255, 0.75); }
   .platform { font: 600 12px/1 var(--font); letter-spacing: 0; height: 22px; display: inline-flex; align-items: center; padding: 0 9px; border-radius: 999px; color: #fff; }
@@ -618,6 +622,7 @@
       <button data-ch="kids" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>GlitchPlayClips · fakta anak</small></button>
       <button data-ch="cerita" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Kids</b><small>animasi 3D · English</small></button>
       <button data-ch="sirah" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>Glitchplay · kisah Nabi ﷺ</small></button>
+      <button data-ch="mistis" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Mistis</b><small>horor fiksi 3D · YouTube + TikTok</small></button>
     </div>
     <div class="hasil-head"><select id="day" aria-label="Pilih tanggal"></select><button class="tokbtn delall" id="delAll" type="button" hidden>🗑️ Hapus semua</button><button class="tokbtn" id="katBtn" type="button">🛒 Katalog</button><button class="tokbtn" id="tokBtn" type="button">⚙️ Token</button></div>
     <div id="list"><div class="empty">Memuat…</div></div>
@@ -683,6 +688,9 @@ const AGENTS = {
   gk_bahasa:  { orang: "Andi", nama: "Editor Bahasa Inggris", peran: "Cek Bahasa Inggris", emoji: "🔤", tugas: "Memeriksa semua teks bahasa Inggris (naskah, kartu, judul, deskripsi): tata bahasa & ejaan American English, kalimat natural untuk anak 4–10, tanpa ajakan berkomentar (Made for Kids)." },
   gk_animator:{ orang: "Hendra", nama: "Animator 3D", peran: "Render Animasi 3D", emoji: "🎨", tugas: "Menyuarakan cerita (Glitchy, Bubbles, Narrator) dan merender animasi 3D di server GitHub, tanpa kuota gambar AI." },
   gk_editor:  { orang: "Tari", nama: "Editor Kids", peran: "Cek & Jadwal Glitchplay Kids", emoji: "🌍", tugas: "Memeriksa video animasi yang jadi (gambar, bahasa Inggris, aman untuk anak) lalu menjadwalkannya di channel YouTube Glitchplay Kids jam 06:00–08:00 WIB (sore hari di AS)." },
+  mh_penulis: { orang: "Laila", nama: "Penulis Cerita Horor", peran: "Cerita Glitchplay Mistis", emoji: "🕯️", tugas: "Setiap hari menulis 1 Short horor (60–90 detik) dan tiap Senin 1 cerita panjang 5–6 menit (tayang Kamis malam Jumat): cerita fiksi orisinal berlatar Indonesia dengan hook kuat di 2 detik pertama dan twist di akhir." },
+  mh_studio:  { orang: "Reza", nama: "Studio 3D Horor", peran: "Render Glitchplay Mistis", emoji: "🎥", tugas: "Menyuarakan cerita (1 request Gemini per Short, 2 per cerita panjang), merender adegan 3D realistis, lalu mengecek adegan, suara asli (ketukan, langkah, hujan), dan teks layar." },
+  mh_editor:  { orang: "Sekar", nama: "Editor & Publikasi Mistis", peran: "Cek & Jadwal Glitchplay Mistis", emoji: "🌙", tugas: "Memeriksa aturan (fiksi, tanpa gore, tanpa klaim kisah nyata, tidak menyinggung agama) lalu menjadwalkan ke YouTube Glitchplay Mistis; video & caption TikTok disiapkan untuk diunggah manual oleh user." },
   qc:         { orang: "Agus", nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { orang: "Wulan", nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { orang: "Eko", nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
@@ -694,6 +702,7 @@ const DIVISI = [
   { id: "tt", nama: "🎵 Divisi TikTok", sub: "@glitch_play0", ids: ["tt_kurator", "tt_copy", "tt_editor"] },
   { id: "gk", nama: "🌍 Divisi Glitchplay Kids", sub: "YouTube @glitchplaykids · animasi 3D (EN)", ids: ["gk_penulis", "gk_bahasa", "gk_animator", "gk_editor"] },
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
+  { id: "mh", nama: "🕯️ Divisi Mistis", sub: "YouTube @glitchplaymistis · horor fiksi 3D", ids: ["mh_penulis", "mh_studio", "mh_editor"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
 
@@ -721,7 +730,7 @@ async function getJSON(path) {
   return r.json();
 }
 
-const CHDIR = { glitch: "data", kids: "data/kids", sirah: "data/sirah", cerita: "data/cerita" };
+const CHDIR = { glitch: "data", kids: "data/kids", sirah: "data/sirah", cerita: "data/cerita", mistis: "data/horor" };
 let savedCh = "glitch";
 try { savedCh = localStorage.getItem("gp-ch") || "glitch"; } catch {}
 const state = { status: null, days: [], kidsDays: [], sirahDays: [], ceritaDays: [], dayCache: {}, ch: CHDIR[savedCh] ? savedCh : "glitch" };
@@ -810,7 +819,8 @@ async function ensureHQ() {
   if (hq || hqLoading) return hqLoading;
   const host = $("#hq3d");
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
-    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0" };
+    yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0",
+    mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -985,6 +995,7 @@ async function renderHasil(date) {
   const ch = state.ch;
   if (ch === "glitch" && !katalog) await loadKatalog(); // product photos + the user's own affiliate links
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });
+  if (ch === "mistis") return renderMistis();
   $("#hasilSub").textContent = ch === "cerita"
     ? "Channel Glitchplay Kids: animasi 3D bahasa Inggris untuk anak (What if, Guess the Animal, Normal vs Extreme), sudah dicek Editor Bahasa Inggris."
     : ch === "kids"
@@ -1013,6 +1024,49 @@ async function renderHasil(date) {
     el.querySelector(".del").onclick = () => confirmDelete(it, { ch, date: sel.value }, el);
     list.appendChild(el);
   });
+}
+
+/* ---------- Glitchplay Mistis (data/horor/index.json: one entry per video, newest first) ---------- */
+async function renderMistis() {
+  $("#hasilSub").textContent = "Channel Glitchplay Mistis: horor fiksi 3D. YouTube dijadwalkan Postdun; TikTok & thumbnail diunggah manual (download di sini).";
+  const sel = $("#day"), list = $("#list");
+  $("#delAll").hidden = true;
+  let idx = null;
+  try { idx = await getJSON("data/horor/index.json"); } catch {}
+  const vids = (idx?.videos || []).slice();
+  if (state.ch !== "mistis") return;
+  $("#hasilChip").textContent = vids.length + " video";
+  sel.innerHTML = '<option value="">Semua video</option>';
+  list.innerHTML = vids.length ? "" : '<div class="empty">Belum ada video Glitchplay Mistis.</div>';
+  const dlIco = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+  for (const v of vids) {
+    const el = document.createElement("article");
+    el.className = "item";
+    const pd = v.postdun || {};
+    const st = pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
+      : pd.status ? `<span class="t2 rumor">⚠️ ${esc(pd.status)}${pd.alasan ? ": " + esc(pd.alasan.slice(0, 40)) : ""}</span>` : v.video ? '<span class="t2">📤 Siap dijadwalkan</span>' : '<span class="t2">🎬 Sedang dirender</span>';
+    const tk = v.tiktok?.status === "diunggah" ? '<span class="t2" style="color:var(--green)">🎵 TikTok diunggah ✓</span>' : "";
+    el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Mistis</span><span class="t2">${v.jenis === "panjang" ? "🎞️ Cerita panjang 16:9" : "📱 Short 9:16"}</span>${st}${tk}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul)}</h4><p class="muted small">${esc(v.tanggal ? fmtDate(v.tanggal) : "")} · cerita fiksi</p></div>`;
+    const box = document.createElement("div");
+    const thumbName = v.thumb ? v.thumb.split("/").pop() : "";
+    box.innerHTML = (v.thumb ? `<img class="thumb${v.jenis === "panjang" ? "" : " tall"}" src="${esc(v.thumb)}" alt="Thumbnail ${esc(v.judul)}" loading="lazy">` : '<div class="novid">🖼️ Thumbnail sedang dibuat.</div>') +
+      `<div class="vid-bar" style="flex-wrap:wrap">${v.thumb ? `<a class="dl" href="${esc(v.thumb)}" download="${esc(thumbName)}">${dlIco}Download thumbnail</a>` : ""}` +
+      `${v.video ? `<a class="dl" href="${esc(v.video)}" download>${dlIco}${v.jenis === "panjang" ? "Video YouTube (16:9)" : "Video YouTube Short"}</a>` : ""}` +
+      `${v.video_tiktok ? `<a class="dl" href="${esc(v.video_tiktok)}" download>${dlIco}Download video TikTok (9:16)</a>` : ""}</div>`;
+    el.appendChild(box);
+    const m = document.createElement("div");
+    m.className = "mfk";
+    m.innerHTML = (v.jenis === "panjang" ? "🖼️ Thumbnail <b>dipasang manual</b> di YouTube Studio (Postdun tidak mengunggah thumbnail).<br>" : "") +
+      "👤 Made for Kids: <b>Tidak</b>. 🎵 TikTok <b>diunggah manual</b>: download video 9:16 lalu salin caption TikTok di bawah.";
+    el.appendChild(m);
+    const y = v.youtube || {};
+    if (y.judul) el.appendChild(section("▶️ Judul YouTube", y.judul.length + "/100", `<pre>${esc(y.judul)}</pre>`, y.judul, true));
+    if (y.deskripsi) el.appendChild(section("📝 Deskripsi YouTube", "", `<pre>${esc(y.deskripsi)}</pre>`, y.deskripsi));
+    if ((y.tags || []).length) el.appendChild(section("🏷️ Tags YouTube", y.tags.length + " tag", `<pre>${esc(y.tags.join(", "))}</pre>`, y.tags.join(", ")));
+    const cap = v.tiktok?.caption;
+    if (cap) el.appendChild(section("🎵 Caption TikTok", cap.length + "/2200", `<pre>${esc(cap)}</pre>`, cap, true));
+    list.appendChild(el);
+  }
 }
 
 /* ---------- log ---------- */
@@ -1509,7 +1563,7 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
 }));
 /* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
    that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
-const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"],
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"], ["div_mh", "🕯️ Divisi Mistis"],
   ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
 const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
 const rapat = { items: [], poll: null };
@@ -1594,7 +1648,7 @@ $("#rapatForm").onsubmit = async (e) => {
 };
 
 /* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
-const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor" }[id] || id);
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor", div_mh: "mh_editor" }[id] || id);
 const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
 let pagi = null;
 async function loadPagi() {

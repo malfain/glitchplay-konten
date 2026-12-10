@@ -91,6 +91,10 @@ const CAST = {
   gk_bahasa: { sex: 'm', skin: 'fair', hair: 'side', top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 0.99 },
   gk_animator: { sex: 'm', skin: 'tan', hair: 'short', top: 'hoodie', topC: 'accent', bottom: 'jeans', bottomC: '#34465f', shoes: '#f0efea', scale: 1.0 },
   gk_editor: { sex: 'f', skin: 'tan', hair: 'hijab', hijabC: '#5b3a6b', top: 'blouse', topC: 'accent', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.94 },
+  // Divisi Mistis
+  mh_penulis: { sex: 'f', skin: 'fair', hair: 'long', hairC: '#120d0b', glasses: true, top: 'cardigan', topC: 'accent', inner: '#1d1d1f', bottom: 'skirt', bottomC: '#1f1f24', shoes: '#1d1d1f', scale: 0.94 },
+  mh_studio: { sex: 'm', skin: 'brown', hair: 'curly', headphones: true, top: 'hoodie', topC: 'accent', bottom: 'cargo', bottomC: '#2b2d33', shoes: '#1c1c1e', scale: 1.0 },
+  mh_editor: { sex: 'f', skin: 'tan', hair: 'hijab', hijabC: '#2a1418', top: 'tunic', topC: 'accent', bottom: 'trousers', bottomC: '#26282d', shoes: '#1d1d1f', scale: 0.94 },
   analis: { sex: 'm', skin: 'light', hair: 'short', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 0.98 },
   an_strategi: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#1b1512', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.94 },
   tt_editor: { sex: 'f', skin: 'fair', hair: 'hijab', hijabC: '#2a3a4a', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },

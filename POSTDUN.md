@@ -202,6 +202,8 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
    3. `div_yt`: kisah Nabi (episode + jam) dan fakta anak (topik + jam), yang dirender ulang.
    4. `div_tt`: status antrean TikTok (episode yang terjadwal, atau masih dijeda dan alasannya).
    4a. `div_gk` (dibacakan Editor Kids): animasi Glitchplay Kids hari ini (1 per hari: judul + jam), yang dirender ulang.
+   4c. `div_mh` (dibacakan Editor & Publikasi Mistis): Short Glitchplay Mistis hari ini (judul + 19:00), cerita panjang
+       minggu ini (judul + Kamis 21:00, thumbnail sudah dipasang user atau belum), video TikTok yang menunggu diunggah user.
    4b. `div_an` (dibacakan Analis Data): angka YouTube kemarin (subscriber naik/turun, video terlaris kedua channel)
        + 1 rekomendasi dari Strategist Performa.
    5. (opsional) agen lain yang punya catatan penting, mis. `affiliate` (produk katalog tanpa foto) atau `studio`.
@@ -241,6 +243,47 @@ animasi 3D bahasa Inggris untuk anak. Data: `data/cerita/<tanggal>.json` (`items
   `scheduled_at` = `tayang` (Sabtu 21:00 WIB; kalau sudah lewat, jadwalkan 1 jam dari sekarang dan catat di ringkasan).
 - Episode panjang TIDAK dihitung dalam batas 1 Short per hari.
 - Catat `postdun` di file episode.
+
+## Glitchplay Mistis (user, 10 Des 2026; aturan cerita di ROUTINE_MISTIS.md)
+
+Channel YouTube **Glitchplay Mistis** `d2960f68-2153-45c3-b8fe-e1b033be1d60` (@glitchplaymistis, nama tampil
+"Glitchplay Mistis ID"): horor **fiksi** 3D berbahasa Indonesia. Editor: `mh_editor` (Editor & Publikasi Mistis).
+**TikTok diunggah MANUAL oleh user** (akunnya belum ada): Kurir TIDAK pernah membuat post TikTok untuk Mistis; video 9:16
+(`video_tiktok`) dan `tiktok.caption` cukup tersedia di aplikasi (tab Hasil → Glitchplay Mistis). **Thumbnail juga
+dipasang manual oleh user** dari aplikasi (tombol "Download thumbnail"): Postdun tidak mengunggah thumbnail.
+
+Data: Short harian `data/horor/<tanggal>.json`, cerita panjang `data/horor/episode-<tanggal Kamis>.json`; daftar untuk
+aplikasi `data/horor/index.json` (`videos`, satu entri per video, `id` = nama file tanpa `.json`).
+- Ambil file yang `video`-nya URL `https://…`, `cek.status` = `"lolos"`, dan belum punya `postdun` (Short: tanggal hari
+  ini dan besok; cerita panjang: semua).
+- **Cek** (lihat ±6 frame Short / ±10 frame cerita panjang di seluruh durasi): layar tidak hitam/rusak (kecuali hitam
+  sesaat setelah twist), teks tidak keluar layar, tidak ada gore, hantu hanya sekilas, tidak ada label "Cerita Fiksi" /
+  "Bagian n" di layar, outro "SUBSCRIBE" + nama channel ada; `youtube.deskripsi` menyebut **"cerita fiksi"** dan tidak ada
+  klaim "kisah nyata"; judul ≤ 100 huruf. Teks salah → perbaiki di data. Video rusak → hapus `video`/`video_tiktok`/`thumb`/
+  `video_durasi` (dirender ulang dari suara cache, tanpa Gemini), `postdun.status = "render ulang"` (maks 2×, lalu
+  `perlu dicek` + lapor Rapat).
+- Tidak dobel: judul yang sama tidak boleh sudah ada di `list-posts` channel ini (semua status).
+- **Short** → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `video_durasi` × 1000),
+  `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` = `youtube.deskripsi`,
+  `options: {title: youtube.judul, privacy: "public", made_for_kids: false}`, tags `["glitchplay mistis", "short"]`.
+  **Jam tayang 19:00 WIB** pada `tanggal` file (maks 1 Short Mistis per hari; kalau 19:00 sudah lewat < 20 menit lagi,
+  pakai 20:30 hari itu; kalau hari itu sudah ada Short Mistis, hari berikutnya 19:00).
+- **Cerita panjang** → `upload-media` (`width: 1920`, `height: 1080`), `create-post` `action: "schedule"`,
+  **`content_type: "youtube_video"`**, sama seperti Short, tags `["glitchplay mistis", "cerita panjang"]`,
+  `scheduled_at` = `tayang` (**Kamis 21:00 WIB**, malam Jumat; kalau sudah lewat, 1 jam dari sekarang + catat di ringkasan).
+  Tidak dihitung dalam batas 1 Short per hari. Ingatkan user (ringkasan/Rapat) untuk memasang thumbnail dari aplikasi.
+- **Templat `youtube.deskripsi`** (ditulis Penulis, dicek Editor):
+  ```
+  <2–3 kalimat pengantar yang bikin penasaran, tanpa membocorkan twist>
+
+  Cerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.
+  🔔 Subscribe Glitchplay Mistis: Short horor setiap hari 19:00 WIB, cerita panjang setiap Kamis malam 21:00 WIB.
+
+  #ceritahoror #horor #ceritaseram #<tema> #glitchplaymistis
+  ```
+- Catat `postdun` (format sama seperti channel lain) di file cerita **dan** di entri yang sama di `data/horor/index.json`
+  (supaya aplikasi menampilkan "YouTube terjadwal"). Kalau user sudah mengunggah ke TikTok dan memberi tahu, isi
+  `tiktok.status = "diunggah"` di kedua tempat.
 
 ## Video gabungan Season Kisah Nabi (user, 3 Des 2026)
 
@@ -295,5 +338,5 @@ yang bisa langsung dipakai Divisi YouTube, mis. "fakta hewan laut paling banyak 
 Bahasa kantor. Divisi YouTube membaca `rekomendasi` terbaru saat memilih topik (lihat ROUTINE_KIDS.md, ROUTINE_SIRAH.md).
 
 Di data item yang boleh diubah: `postdun`/`postdun_tiktok`, dan untuk perbaikan otomatis `caption`, `hashtags`,
-`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), `data/analisa/<tanggal>.json` (Divisi Analisa), `data/sirah/ulang-s*.json` (field `cek`/`ulang`/prompt + hapus field render), `data/cerita/<tanggal>.json` (field `postdun`, perbaikan teks youtube/baris, hapus field render) dan `data/sirah/gabung-s*.json` (field `postdun`, atau dikosongkan untuk dirakit ulang)
+`prompt` adegan, serta menghapus field hasil render. Jangan ubah file lain selain `data/<tanggal>.json`, `data/sirah/<tanggal>.json`, `data/kids/<tanggal>.json`, `data/sirah/ulang-*.json` (render ulang khusus TikTok, boleh dibuat baru), file baru di `data/rapat/pesan/` (laporan kendala, langkah 7), `data/rapat/pagi/<tanggal>.json` (rapat pagi, langkah 8), `data/analisa/<tanggal>.json` (Divisi Analisa), `data/sirah/ulang-s*.json` (field `cek`/`ulang`/prompt + hapus field render), `data/cerita/<tanggal>.json` (field `postdun`, perbaikan teks youtube/baris, hapus field render), `data/horor/*.json` + `data/horor/index.json` (field `postdun`/`tiktok.status`, perbaikan teks youtube/tiktok, hapus field render) dan `data/sirah/gabung-s*.json` (field `postdun`, atau dikosongkan untuk dirakit ulang)
 (dan status agen `editor` lewat `tools/status.py`).
