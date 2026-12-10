@@ -118,5 +118,11 @@
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-11/mistis-2026-12-11-youtube.mp4",
   "thumb": "video/horor/2026-12-11.png",
   "video_durasi": 96.84,
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-11/mistis-2026-12-11-tiktok.mp4"
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-11/mistis-2026-12-11-tiktok.mp4",
+  "postdun": {
+    "post": "0c6adc0b-3401-4cf4-9b66-451ad03d23b3",
+    "t": "2026-12-10T13:40:00+07:00",
+    "status": "terjadwal",
+    "jam": "2026-12-11T19:00:00+07:00"
+  }
 }

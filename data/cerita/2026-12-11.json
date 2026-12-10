@@ -161,7 +161,13 @@
         "Glitchy: A brand new shell! That is like getting new shoes!",
         "Narrator: Crabs live on beaches and in the sea. Let's keep our beaches clean for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-11/kids-2026-12-11-01-guess-crab.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-11/kids-2026-12-11-01-guess-crab.mp4",
+      "postdun": {
+        "post": "478b8907-cec4-42f5-8ac0-e214ace8b798",
+        "t": "2026-12-10T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T07:00:00+07:00"
+      }
     }
   ]
 }
