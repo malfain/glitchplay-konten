@@ -25,6 +25,32 @@
         "jam": "2026-12-10T20:00:00+07:00",
         "channel": "YouTube Glitchplay Mistis"
       }
+    },
+    {
+      "id": "short-2026-12-10",
+      "file": "data/horor/short-2026-12-10.json",
+      "jenis": "short",
+      "tanggal": "2026-12-10",
+      "judul": "Jangan Jawab Kalau Dipanggil Jam 3 Pagi",
+      "durasi": 67.7,
+      "youtube": {
+        "judul": "Jangan Jawab Kalau Dipanggil Jam 3 Pagi 😨 #shorts #horor",
+        "jadwal": "2026-12-10T18:00:00+07:00",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis"
+      },
+      "tiktok": {
+        "caption": "Kalau jam 3 pagi ada yang manggil namamu dari balik pintu... jangan dijawab. 😨 Suaranya persis Ibu. Tapi Ibu lagi nelpon dari kampung.\n\nCerita fiksi, bukan kisah nyata. Kamu bakal jawab nggak?\n\n#ceritahoror #horor #ceritaseram #kosangker #jam3pagi #fiksi #fyp"
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-short-2026-12-10-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-10/mistis-short-2026-12-10-tiktok.mp4",
+      "thumb": "video/horor/short-2026-12-10.png",
+      "postdun": {
+        "post": "ddef1a84-57a0-434f-be4f-8fe39c6e77f7",
+        "status": "terjadwal",
+        "jam": "2026-12-10T18:00:00+07:00",
+        "channel": "YouTube Glitchplay Mistis (Shorts)"
+      }
     }
   ]
 }
