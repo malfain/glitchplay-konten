@@ -20,6 +20,9 @@ export const ROLES = {
   ibu: { fbx: "f011", body: "ibu_body", head: "ibu_head", hair: "f011_hair", hairA: "f011_hair_a" },
   hantu: { fbx: "f008", body: "hantu_body", head: "hantu_head", hair: "hantu_hair", hairA: "f008_hair_a" },
   ibumuda: { fbx: "f008", body: "ibu_muda_body", head: "ibu_muda_head", hair: "f008_hair", hairA: "f008_hair_a" },
+  // Berkas Kasus: Pak Rusdi (61, the pendopo's guard: grey hair, older face) and the culprit
+  rusdi: { fbx: "m024", body: "rusdi_body", head: "rusdi_head", hair: "rusdi_hair", hairA: "m024_hair_a" },
+  pelaku: { fbx: "m024", body: "pelaku_body", head: "m024_head", hair: "m024_hair", hairA: "m024_hair_a" },
 } as const;
 export type Role = keyof typeof ROLES;
 

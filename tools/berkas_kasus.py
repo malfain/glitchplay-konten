@@ -234,6 +234,15 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     return amb
 
 
+def portraits(force=False):
+    """the witness / culprit photos on the board: real Rocketbox renders (BerkasPortrait), made once"""
+    for who in ("rusdi", "pelaku"):
+        out = H.REMOTION / "public" / "_render" / f"kasus-{who}.png"
+        if force or not out.exists():
+            H.remotion(["still", "BerkasPortrait", str(out), f"--props={json.dumps({'who': who})}", "--image-format=png", "--log=error"], H.CACHE / "still.log", timeout=300, stall=240)
+            print(f"[kasus] foto {who}: {out}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("story")
@@ -241,12 +250,14 @@ def main():
     ap.add_argument("--stills", action="store_true")
     ap.add_argument("--frames", help="seconds for --stills (default: the middle of every panel + key moments)")
     ap.add_argument("--out")
+    ap.add_argument("--foto", action="store_true", help="render the board portraits again")
     a = ap.parse_args()
     story = json.loads(Path(a.story).read_text(encoding="utf-8"))
     slug = Path(a.story).stem
     props, pf = build(story, slug)
     if a.no_render:
         return 0
+    portraits(a.foto)
     if a.stills:
         sdir = H.CACHE / f"stills-{slug}"
         sdir.mkdir(exist_ok=True)

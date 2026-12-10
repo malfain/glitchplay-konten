@@ -9,6 +9,7 @@ import { AbsoluteFill, continueRender, delayRender, interpolate, random, staticF
 import * as THREE from "three";
 import { z } from "zod";
 import { EndCard, type Horor3DProps } from "./Horor3D";
+import { Avatar, useHororAssets, type PoseApi } from "./HororAssets";
 import { clamp, ease } from "./OceanStory";
 
 // Glitchplay Mistis — "Berkas Kasus" (user, 10 Des 2026): a mystical case told as an investigation file, 9:16, 2–3 min.
@@ -122,6 +123,22 @@ const useCanvasTex = (key: string, draw: (g: CanvasRenderingContext2D, w: number
     return tx;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, w, h]);
+
+// a rendered portrait (public/_render/kasus-<who>.png, made by tools/berkas_kasus.py from the BerkasPortrait still)
+const imgCache = new Map<string, THREE.Texture>();
+const PHOTOS = ["_render/kasus-rusdi.png", "_render/kasus-pelaku.png"];
+// loaded once, outside the 3D canvas, before the scene renders (the board cards read them from the cache)
+const usePhotos = () => {
+  const [ok, setOk] = useState(PHOTOS.every((p) => imgCache.has(p)));
+  const [h] = useState(() => (ok ? null : delayRender("berkas photos")));
+  useEffect(() => {
+    if (ok) return;
+    const loader = new THREE.TextureLoader();
+    Promise.all(PHOTOS.map((p) => loader.loadAsync(staticFile(p)).then((t) => { t.colorSpace = THREE.SRGBColorSpace; imgCache.set(p, t); }).catch(() => undefined)))
+      .then(() => { setOk(true); if (h !== null) continueRender(h); });
+  }, [ok, h]);
+  return ok;
+};
 
 // ---------------------------------------------------------------- the diorama camera (orthographic, isometric, slow drift)
 const IsoCam: React.FC<{ target: V3; zoom: number; az?: number; el?: number; t: number }> = ({ target, zoom, az = PI / 4, el = 0.62, t }) => {
@@ -273,11 +290,10 @@ const Pendopo: React.FC<{ t: number; mode: PendopoMode; lamp?: number; ring?: nu
           </group>
         ) : null}
         {fallen > 0 ? (
-          <group position={[0.55, 0.12, 0.55]} rotation={[0, 0.7, 0]}>
-            <mesh rotation={[0, 0, PI / 2]} castShadow><capsuleGeometry args={[0.17, 0.95, 6, 12]} /><T c="#5b5146" /></mesh>
-            <mesh position={[0.78, 0.02, 0]} castShadow><sphereGeometry args={[0.15, 16, 12]} /><T c="#a47d5c" /></mesh>
-            <Bx p={[-0.75, 0, 0.12]} s={[0.35, 0.08, 0.14]} c="#2a2a2a" />
-            <mesh rotation={[-PI / 2, 0, 0]} position={[0.1, -0.1, 0]}><ringGeometry args={[1.05, 1.13, 64]} /><meshBasicMaterial color={RED} transparent opacity={fallen * (0.65 + 0.35 * Math.sin(t * 5))} toneMapped={false} /></mesh>
+          <group position={[1.0, 0, 2.35]} rotation={[0, -0.35, 0]}>
+            <RusdiFallen p={[0, 0, 0]} yaw={0} />
+            <Bx p={[1.0, 0.04, 0.35]} s={[0.3, 0.08, 0.13]} c="#2a2a2a" />
+            <mesh rotation={[-PI / 2, 0, 0]} position={[-0.7, 0.03, 0]}><ringGeometry args={[1.05, 1.12, 64]} /><meshBasicMaterial color={RED} transparent opacity={fallen * (0.65 + 0.35 * Math.sin(t * 5))} toneMapped={false} /></mesh>
           </group>
         ) : null}
         <Rings p={[0, 0.12, 0]} t={t} on={ring} />
@@ -325,6 +341,40 @@ const Stars: React.FC = () => (
   <>{Array.from({ length: 60 }).map((_, i) => <Glow key={i} p={[-30 + random(`sx${i}`) * 60, 18 + random(`sy${i}`) * 14, -30 + random(`sz${i}`) * 10]} s={[0.06, 0.06, 0.06]} c="#c9d4ff" o={0.4 + random(`so${i}`) * 0.5} />)}</>
 );
 
+// ---------------------------------------------------------------- people (Rocketbox avatars + real mocap, matte so they sit
+// in the illustrated light; nobody is ever framed close in the dioramas)
+const MATTE = { rough: 1 };
+// Pak Rusdi, 61: a little stooped, hands loose at his sides, head bowed slightly forward
+const stoop = (api: PoseApi) => {
+  api.twist("Bip01_Spine1", 0, 0, -0.12);
+  api.twist("Bip01_Neck", 0, 0, -0.18);
+};
+const Rusdi: React.FC<{ t: number; p: V3; yaw: number; clip?: "m_idle_neutral_01" | "m_idle_look_around_01" | "m_idle_nervous_03" }> = ({ t, p, yaw, clip = "m_idle_look_around_01" }) => (
+  <Avatar role="rusdi" clip={clip} time={t * 0.8} position={p} rotation={[0, yaw, 0]} pose={stoop} look={MATTE} />
+);
+// fallen unconscious on his side between the instruments: body along x (head at −x), face −z, knees and arms loose
+const FALLEN = (() => {
+  const e = new THREE.Euler().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, -1, 0), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 0, -1)));
+  return [e.x, e.y, e.z] as V3;
+})();
+const fallenPose = (api: PoseApi) => {
+  api.aim("Bip01_Spine2", "Bip01_Neck", [-1, -0.05, -0.08]);
+  api.aim("Bip01_Neck", "Bip01_Head", [-1, -0.15, -0.2]);
+  for (const s of ["L", "R"]) {
+    api.aim(`Bip01_${s}_Thigh`, `Bip01_${s}_Calf`, [0.8, s === "R" ? 0.05 : -0.02, -0.55]);
+    api.aim(`Bip01_${s}_Calf`, `Bip01_${s}_Foot`, [0.85, 0, 0.45]);
+  }
+  api.aim("Bip01_L_UpperArm", "Bip01_L_Forearm", [-0.2, -0.15, -1]);
+  api.aim("Bip01_L_Forearm", "Bip01_L_Hand", [-0.9, -0.1, -0.3]);
+  api.aim("Bip01_R_UpperArm", "Bip01_R_Forearm", [0.25, -0.2, -0.95]);
+  api.aim("Bip01_R_Forearm", "Bip01_R_Hand", [0.4, -0.3, -0.85]);
+};
+const RusdiFallen: React.FC<{ p: V3; yaw: number }> = ({ p, yaw }) => (
+  <group position={p} rotation={[0, yaw, 0]}>
+    <Avatar role="rusdi" clip="m_idle_neutral_01" time={1} loop={false} position={[0, 0.2, 0]} rotation={FALLEN} pose={fallenPose} look={MATTE} />
+  </group>
+);
+
 // a village house: plaster walls, a pyramid tile roof, lit windows (warm light spills on the ground)
 const House: React.FC<{ p: V3; rot?: number; lit?: number; s?: number; wall?: string }> = ({ p, rot = 0, lit = 1, s = 1, wall = "#5d554b" }) => (
   <group position={p} rotation={[0, rot, 0]} scale={s}>
@@ -347,6 +397,7 @@ const HookPendopo: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
     <>
       <IsoCam t={t} target={mixV([0, 1.9, 0.6], [0.4, 1.3, 0.7], fall)} zoom={lerp(92, 122, push)} el={0.36} />
       <PendopoDiorama t={t} mode="malam" lamp={0.8} ring={1 - fall * 0.7} fallen={fall} />
+      {fall < 0.5 ? <Rusdi t={t} p={[0.25, 0, 5.4]} yaw={PI + 0.2} /> : null}
     </>
   );
 };
@@ -358,6 +409,8 @@ const PagiDitemukan: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
     <>
       <IsoCam t={t} target={mixV([0.3, 1.4, 1.2], [0, 0.7, 3.6], lock)} zoom={lerp(100, 132, push)} el={0.42} />
       <PendopoDiorama t={t} mode="pagi" fallen={1} lock={lock} />
+      <Avatar role="bayu" clip="m_idle_nervous_03" time={t} position={[-1.3, 0, 5.5]} rotation={[0, PI - 0.25, 0]} look={MATTE} />
+      <Avatar role="sari" clip="f_idle_look_around_01" time={t + 2} position={[1.35, 0, 5.6]} rotation={[0, PI + 0.35, 0]} look={MATTE} />
     </>
   );
 };
@@ -398,6 +451,8 @@ const DesaMalam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
       {/* a winding path up to the pendopo */}
       {Array.from({ length: 14 }).map((_, i) => <Bx key={i} p={[Math.sin(i * 0.6) * 1.2 + 0.5, 0.03 + (i > 4 ? 0.7 : 0) + (i > 9 ? 0.7 : 0), 6 - i * 0.95]} s={[1.0, 0.05, 0.9]} c="#3a352d" cast={false} />)}
       {houses.map(([p, r, lit], i) => <House key={i} p={p} rot={r} lit={Math.max(lit, i % 3 === 1 ? wake : 0)} s={0.95} />)}
+      {wake > 0.05 ? <Avatar role="bayu" clip="m_idle_look_around_01" time={t} position={[2.4, 0, 4.75]} rotation={[0, PI + 0.5, 0]} look={MATTE} /> : null}
+      {wake > 0.05 ? <Avatar role="sari" clip="f_idle_nervous_03" time={t + 1} position={[-0.3, 0.7, 1.7]} rotation={[0, PI + 0.3, 0]} look={MATTE} /> : null}
       <Palm p={[4.8, 0, 5.4]} s={0.9} />
       <Palm p={[-6, 0.7, -1.8]} s={0.9} />
       <Tree p={[5.8, 0.7, -2.6]} s={1.0} />
@@ -483,13 +538,15 @@ const Rekonstruksi: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
         {[-0.85, 0.85].map((x) => [-0.6, 0.6].map((zz) => <Cyl key={`${x}${zz}`} p={[x, 0.22, zz]} r={0.22} h={0.16} c="#111" rot={[PI / 2, 0, 0]} />))}
         {lift > 0.3 ? <Bx p={[0.5, 0.8, 0]} s={[1.2, 0.25, 0.9]} c="#b08740" /> : null}
       </group>
+      {t >= at(6) - 0.5 ? <Avatar role="pelaku" clip="m_idle_nervous_03" time={t} position={[1.7, 0, 6.6]} rotation={[0, 0.9, 0]} look={{ rough: 1, tint: "#8a8f9c" }} /> : null}
       {steps.map((s) => <Marker key={s.n} p={posOf[s.ikon] ?? [0, 0, 0]} n={s.n ?? 0} on={pop(t, s.t ?? NEVER)} />)}
     </>
   );
 };
 
 // ---------------------------------------------------------------- the corkboard (perspective, the camera glides)
-type CardSpec = { key: string; p: V3; w: number; h: number; rot: number; t: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; tape?: boolean; pin?: string; stamp?: { teks: string; t: number } };
+type CardSpec = { key: string; p: V3; w: number; h: number; rot: number; t: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; tape?: boolean; pin?: string; stamp?: { teks: string; t: number };
+  photo?: { src: string; cy: number; s: number } };
 const paper = (g: CanvasRenderingContext2D, W: number, H: number, tint = PAPER, seed = "p") => {
   g.fillStyle = tint; g.fillRect(0, 0, W, H);
   for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${random(`${seed}c${i}`) > 0.5 ? "120,95,60" : "255,250,235"},${0.03 + random(`${seed}a${i}`) * 0.05})`; g.fillRect(random(`${seed}x${i}`) * W, random(`${seed}y${i}`) * H, 1 + random(`${seed}w${i}`) * 3, 1 + random(`${seed}h${i}`) * 3); }
@@ -574,13 +631,15 @@ const Card: React.FC<{ c: CardSpec; t: number }> = ({ c, t }) => {
     g.computeVertexNormals();
     return g;
   }, [c.w, c.h]);
+  const ptex = c.photo ? imgCache.get(c.photo.src) : undefined;
   const stex = useCanvasTex(`stamp${c.stamp?.teks}`, (g, w, h) => stampTex(g, w, h, c.stamp?.teks ?? ""), 512, 180);
   if (t < c.t) return null;
   const a = interpolate(t, [c.t, c.t + 0.35], [0, 1], ease);
   const sp = c.stamp ? (t < c.stamp.t ? 0 : interpolate(t, [c.stamp.t, c.stamp.t + 0.12], [1.6, 1], clamp)) : 0;
   return (
     <group position={[c.p[0], c.p[1], c.p[2] + (1 - a) * 0.8]} rotation={[0, 0, c.rot]}>
-      <mesh geometry={geo} castShadow receiveShadow><meshLambertMaterial map={tex} side={THREE.DoubleSide} transparent opacity={a} /></mesh>
+      <mesh geometry={geo} castShadow receiveShadow><meshLambertMaterial map={tex} side={THREE.DoubleSide} transparent={a < 1} opacity={a} /></mesh>
+      {c.photo && ptex ? <mesh position={[0, c.photo.cy, 0.062]}><planeGeometry args={[c.photo.s, c.photo.s]} /><meshLambertMaterial map={ptex} transparent={a < 1} opacity={a} polygonOffset polygonOffsetFactor={-2} /></mesh> : null}
       {c.pin ? (
         <group position={[0, c.h / 2 - 0.18, 0.06]}>
           <mesh position={[0, 0, 0.09]} castShadow><sphereGeometry args={[0.085, 16, 12]} /><meshStandardMaterial color={c.pin} roughness={0.35} metalness={0.1} /></mesh>
@@ -626,7 +685,7 @@ const boardLayout = (P: BerkasProps) => {
   P.lines.forEach((l, i) => {
     if (l.saksi) {
       const s = l.saksi;
-      cards.push({ key: "saksi", p: [-1.5, 5.9, 0.06], w: 3.0, h: 3.7, rot: 0.04, t: l.start + 0.2, pin: RED, draw: (g, W, H) => {
+      cards.push({ key: "saksi", p: [-1.5, 5.9, 0.06], w: 3.0, h: 3.7, rot: 0.04, t: l.start + 0.2, pin: RED, photo: { src: "_render/kasus-rusdi.png", cy: 0.37, s: 2.52 }, draw: (g, W, H) => {
         g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, W, H);
         g.save(); g.translate(W / 2, H * 0.4); icon(g, "siluet", 0, 0, W * 0.84); g.restore();
         type(g, s.nama, W / 2, H * 0.86, H * 0.075, INK, "center", OSWALD, "700");
@@ -676,7 +735,7 @@ const boardLayout = (P: BerkasProps) => {
         g.fillStyle = INK; g.fillRect(W * 0.1, H * 0.25, W * 0.8, 3);
         wrap(g, l.label ?? "", W / 2, H * 0.45, W * 0.8, H * 0.1, H * 0.12);
       } });
-      cards.push({ key: "pelaku", p: [-3.6, -12.2, 0.06], w: 2.0, h: 2.5, rot: 0.08, t: l.start + 0.5, pin: RED, draw: (g, W, H) => {
+      cards.push({ key: "pelaku", p: [-2.6, -11.2, 0.1], w: 2.0, h: 2.5, rot: 0.08, t: l.start + 0.5, pin: RED, photo: { src: "_render/kasus-pelaku.png", cy: 0.2, s: 1.68 }, draw: (g, W, H) => {
         g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, W, H); g.save(); g.translate(W / 2, H * 0.42); icon(g, "siluet", 0, 0, W * 0.84); g.restore();
         type(g, "PELAKU", W / 2, H * 0.92, H * 0.08, RED, "center", OSWALD, "700");
       } });
@@ -843,6 +902,8 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const fonts = useFontsReady();
+  const ready = useHororAssets();
+  const photos = usePhotos();
   const t = P.at ?? frame / fps;
   const B = P.beats;
   const sc = P.panels.find((p) => p.start <= t && t < p.end) ?? (t < B.cut ? P.panels[P.panels.length - 1] : undefined);
@@ -862,7 +923,7 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const endP = { beats: { endStart: B.endStart }, ending: P.ending, mode: "short" } as unknown as Horor3DProps;
   return (
     <AbsoluteFill style={{ background: "#070605" }}>
-      {fonts && sc && !black && !outro && t < B.cut ? (
+      {fonts && ready && photos && sc && !black && !outro && t < B.cut ? (
         <AbsoluteFill style={{ opacity: P.at !== undefined ? 1 : fade, filter: g ? "url(#bkrgb)" : undefined, transform: g ? `translateX(${(random(`gx${gs}`) - 0.5) * 30}px)` : undefined }}>
           {isBoard ? (
             <ThreeCanvas key="board" width={width} height={height} shadows camera={{ fov: 30, near: 0.1, far: 120, position: [0, 0, 20] }} gl={{ antialias: true }}>
@@ -923,4 +984,40 @@ const CoverText: React.FC<{ P: BerkasProps }> = ({ P }) => (
 export const BerkasCover: React.FC<BerkasProps> = (P) => {
   const at = P.at ?? (P.panels.find((p) => p.id === "hook_pendopo") ? (P.panels[0].start + P.panels[0].end) / 2 : 1);
   return <BerkasKasus {...P} at={at} cover />;
+};
+
+// the photo on the witness card (who="rusdi": side light, face half in shadow) and the culprit's card (who="pelaku":
+// a black silhouette in front of a height chart), rendered as stills for the board
+export const portraitSchema = z.object({ who: z.enum(["rusdi", "pelaku"]) });
+const PortraitCam: React.FC = () => {
+  const { camera } = useThree();
+  camera.position.set(0.45, 1.66, 1.45);
+  camera.lookAt(0.0, 1.55, 0);
+  return null;
+};
+export const BerkasPortrait: React.FC<z.infer<typeof portraitSchema>> = ({ who }) => {
+  const ready = useHororAssets();
+  const { width, height } = useVideoConfig();
+  const sil = who === "pelaku";
+  return (
+    <AbsoluteFill style={{ background: sil ? "#9a9890" : "radial-gradient(circle at 70% 35%, #3a3630, #0e0d0c 70%)" }}>
+      {sil ? Array.from({ length: 9 }).map((_, i) => (
+        <div key={i} style={{ position: "absolute", left: 0, right: 0, top: `${8 + i * 11}%`, height: 3, background: "rgba(30,30,30,.45)" }}>
+          <span style={{ position: "absolute", left: 10, top: -26, fontFamily: ELITE, fontSize: 22, color: "#2a2a2a" }}>{190 - i * 10}</span>
+        </div>
+      )) : null}
+      {ready ? (
+        <ThreeCanvas width={width} height={height} camera={{ fov: 30, near: 0.05, far: 20 }} gl={{ antialias: true, alpha: true }}>
+          <PortraitCam />
+          <ambientLight intensity={sil ? 0.2 : 0.12} color="#9fb0d0" />
+          {/* an oil lamp low to one side: half the face in shadow, a cold rim from behind */}
+          <directionalLight position={[-1.6, 1.5, -0.6]} color="#ffb26a" intensity={sil ? 0 : 2.8} />
+          <directionalLight position={[1.0, 2.2, -1.6]} color="#8fa6ee" intensity={sil ? 0 : 2.2} />
+          <Avatar role={sil ? "pelaku" : "rusdi"} clip="m_idle_neutral_01" time={1.2} loop={false} position={[0, 0, 0]} rotation={[0, sil ? 0 : -0.95, 0]}
+            pose={sil ? undefined : stoop} look={sil ? { silhouette: true } : { rough: 0.95 }} />
+        </ThreeCanvas>
+      ) : null}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%)" }} />
+    </AbsoluteFill>
+  );
 };

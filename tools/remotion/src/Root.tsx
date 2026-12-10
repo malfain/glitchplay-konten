@@ -10,7 +10,7 @@ import { DemoReel, demoReelSchema, demoTotal } from "./DemoReel";
 import { Cerita3D, cerita3DSchema, ChannelBanner, ChannelBannerMix, type Cerita3DProps } from "./Cerita3D";
 import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type OceanStoryProps } from "./OceanStory";
 import { Horor3D, horor3DSchema, HororThumb, type Horor3DProps } from "./Horor3D";
-import { BerkasCover, BerkasKasus, berkasSchema, type BerkasProps } from "./BerkasKasus";
+import { BerkasCover, BerkasKasus, BerkasPortrait, berkasSchema, portraitSchema, type BerkasProps } from "./BerkasKasus";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -188,6 +188,7 @@ export const RemotionRoot: React.FC = () => {
     {/* Glitchplay Mistis "Berkas Kasus" (tools/berkas_kasus.py): 9:16 investigation file + its cover */}
     <Composition id="BerkasKasus" component={BerkasKasus} durationInFrames={240} fps={30} width={1080} height={1920} schema={berkasSchema}
       calculateMetadata={({ props }: { props: BerkasProps }) => ({ durationInFrames: Math.max(30, Math.ceil(props.total * 30)) })} defaultProps={berkasDefault} />
+    <Still id="BerkasPortrait" component={BerkasPortrait} width={600} height={600} schema={portraitSchema} defaultProps={{ who: "rusdi" as const }} />
     <Still id="BerkasCover" component={BerkasCover} width={1080} height={1920} schema={berkasSchema} defaultProps={berkasDefault} />
     <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
