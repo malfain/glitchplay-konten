@@ -235,7 +235,11 @@
           "teks": "SUBSCRIBE YA!",
           "visual": "salju"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/kids-01-6-fakta-seru-salju-bening-tapi-tampak-pu.mp4",
+      "poster": "video/kids/2026-12-12/01-6-fakta-seru-salju-bening-tapi-tampak-pu.jpg",
+      "video_durasi": 99.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -469,7 +473,11 @@
           "teks": "SUBSCRIBE YA!",
           "visual": "orangutan"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/kids-02-6-fakta-seru-orangutan-manusia-hutan-len.mp4",
+      "poster": "video/kids/2026-12-12/02-6-fakta-seru-orangutan-manusia-hutan-len.jpg",
+      "video_durasi": 102.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
