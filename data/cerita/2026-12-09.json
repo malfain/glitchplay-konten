@@ -163,10 +163,9 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-09/kids-2026-12-09-01-guess-arctic-fox.mp4",
       "postdun": {
         "post": "b33166d1-5751-4ffa-9cb9-dbdf1bdb3ba6",
-        "t": "2026-12-08T13:39:00+07:00",
-        "status": "gagal",
-        "jam": "2026-12-11T07:00:00+07:00",
-        "alasan": "YouTube Glitchplay Kids token_expired, perlu disambungkan ulang"
+        "t": "2026-12-11T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T07:00:00+07:00"
       }
     }
   ]

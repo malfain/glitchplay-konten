@@ -160,9 +160,10 @@
       ],
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-12/kids-2026-12-12-01-why-we-yawn.mp4",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "channel Glitchplay Kids belum tersambung ulang di Postdun",
-        "t": "2026-12-11T13:40:00+07:00"
+        "post": "e7b8afd9-fd88-4beb-b151-36244857ff21",
+        "t": "2026-12-11T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T07:00:00+07:00"
       }
     }
   ]
