@@ -6,19 +6,19 @@
     "finished_at": "2026-12-11T06:11:13+07:00"
   },
   "tasks": {
-    "antri": 2,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 2
   },
   "kesimpulan_bos": [
-    "selesai",
-    "Season 2 tamat"
+    "[Anak] 2 konten: salju & orangutan",
+    "Posting: salju 15:30, orangutan 18:45"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, tema salju & orangutan",
-      "t": "2026-12-12T05:08:12+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-12T05:10:01+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,19 +71,19 @@
       "t": "2026-12-11T06:05:48+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Cari fakta salju dan orangutan",
-      "t": "2026-12-12T05:08:12+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 tema, 12 fakta terverifikasi",
+      "t": "2026-12-12T05:09:18+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 naskah selesai",
+      "t": "2026-12-12T05:10:01+07:00"
     },
     "yt_qc": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] QC Eps 20-22 lulus",
-      "t": "2026-12-12T04:07:58+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 konten lolos QC",
+      "t": "2026-12-12T05:10:01+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -162,6 +162,31 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T05:10:01+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-12T05:10:01+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten lolos QC"
+    },
+    {
+      "t": "2026-12-12T05:10:01+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] 2 naskah selesai"
+    },
+    {
+      "t": "2026-12-12T05:09:18+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Tulis naskah salju & orangutan"
+    },
+    {
+      "t": "2026-12-12T05:09:18+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 tema, 12 fakta terverifikasi"
+    },
     {
       "t": "2026-12-12T05:08:12+07:00",
       "agen": "yt_riset",
@@ -436,33 +461,8 @@
       "t": "2026-12-11T05:18:55+07:00",
       "agen": "asisten",
       "pesan": "Render video 2/2: 6 fakta seru burung hantu: mata te"
-    },
-    {
-      "t": "2026-12-11T05:12:24+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 6 fakta seru Pluto: lebih kecil da"
-    },
-    {
-      "t": "2026-12-11T05:12:22+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-11"
-    },
-    {
-      "t": "2026-12-11T05:10:16+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
-    },
-    {
-      "t": "2026-12-11T05:10:16+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten terbit"
-    },
-    {
-      "t": "2026-12-11T05:10:16+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] Cek aturan & validasi JSON"
     }
   ],
-  "updated_at": "2026-12-12T05:08:12+07:00",
-  "kesimpulan_t": "2026-12-12T04:08:12+07:00"
+  "updated_at": "2026-12-12T05:10:01+07:00",
+  "kesimpulan_t": "2026-12-12T05:10:01+07:00"
 }
