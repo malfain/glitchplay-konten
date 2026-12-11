@@ -56,9 +56,9 @@
       "t": "2026-12-11T06:11:13+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-12T04:28:39+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-12",
+      "t": "2026-12-12T05:12:19+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T05:12:19+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-12"
+    },
     {
       "t": "2026-12-12T05:10:01+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-11T05:25:35+07:00",
       "agen": "asisten",
       "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-11T05:18:55+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 6 fakta seru burung hantu: mata te"
     }
   ],
-  "updated_at": "2026-12-12T05:10:01+07:00",
+  "updated_at": "2026-12-12T05:12:19+07:00",
   "kesimpulan_t": "2026-12-12T05:10:01+07:00"
 }
