@@ -47,9 +47,9 @@
       "t": "2026-12-12T06:10:11+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-12",
+      "t": "2026-12-12T06:12:14+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T06:12:14+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-12"
+    },
     {
       "t": "2026-12-12T06:10:11+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-11T06:19:05+07:00",
       "agen": "studio",
       "pesan": "Render video 4/10: FFCM Asia 2027 diperkenalkan, Indo"
-    },
-    {
-      "t": "2026-12-11T06:17:13+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Epic Games bagi Skull and Bones De"
     }
   ],
-  "updated_at": "2026-12-12T06:10:11+07:00",
+  "updated_at": "2026-12-12T06:12:14+07:00",
   "kesimpulan_t": "2026-12-12T06:10:11+07:00"
 }
