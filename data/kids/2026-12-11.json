@@ -264,7 +264,11 @@
         "alasan": "gambar planet bercincin (mirip Saturnus) tidak cocok topik Pluto",
         "ulang": 1,
         "t": "2026-12-11T07:42:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-01-6-fakta-seru-pluto-lebih-kecil-dari-bula.mp4",
+      "poster": "video/kids/2026-12-11/01-6-fakta-seru-pluto-lebih-kecil-dari-bula.jpg",
+      "video_durasi": 99.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan Darat",
