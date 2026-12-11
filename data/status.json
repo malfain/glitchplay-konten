@@ -56,9 +56,9 @@
       "t": "2026-12-11T06:11:13+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "1/1 video jadi, siap di Hasil",
-      "t": "2026-12-11T13:40:38+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-12",
+      "t": "2026-12-12T04:09:47+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T04:09:47+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-12"
+    },
     {
       "t": "2026-12-12T04:07:58+07:00",
       "agen": "yt_qc",
@@ -456,13 +461,8 @@
       "t": "2026-12-11T04:27:26+07:00",
       "agen": "asisten",
       "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-11T04:22:00+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Akhirat Eps 19: Shirath: jembatan "
     }
   ],
-  "updated_at": "2026-12-12T04:08:12+07:00",
+  "updated_at": "2026-12-12T04:09:47+07:00",
   "kesimpulan_t": "2026-12-12T04:08:12+07:00"
 }
