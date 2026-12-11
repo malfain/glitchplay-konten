@@ -57,9 +57,9 @@
       "t": "2026-12-11T06:11:13+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-11",
-      "t": "2026-12-11T13:35:04+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-11T13:40:38+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T13:40:38+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-11T13:35:06+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: 6 fakta seru Pluto: lebih kecil da"
+    },
     {
       "t": "2026-12-11T13:35:04+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-11T04:10:47+07:00",
       "agen": "asisten",
       "pesan": "Render 3 video untuk 2026-12-11"
-    },
-    {
-      "t": "2026-12-11T04:09:31+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Akhirat Eps 17-19 terbit"
-    },
-    {
-      "t": "2026-12-11T04:09:31+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 17-19 selesai"
     }
   ],
-  "updated_at": "2026-12-11T13:35:04+07:00",
+  "updated_at": "2026-12-11T13:40:38+07:00",
   "kesimpulan_t": "2026-12-11T06:11:13+07:00"
 }
