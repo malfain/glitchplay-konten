@@ -256,10 +256,11 @@
         "made_for_kids": true
       },
       "postdun": {
-        "status": "render ulang",
-        "alasan": "gambar ikan kartun 3D masih tidak cocok topik karang; semua adegan karang dibuat gambar AI",
-        "ulang": 2,
-        "t": "2026-12-11T07:42:00+07:00"
+        "post": "89d1030a-0536-4357-baf1-e78094cf288d",
+        "t": "2026-12-11T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T19:30:00+07:00",
+        "ulang": 2
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-01-6-fakta-seru-terumbu-karang-hewan-hidup.mp4",
       "poster": "video/kids/2026-12-10/01-6-fakta-seru-terumbu-karang-hewan-hidup.jpg",

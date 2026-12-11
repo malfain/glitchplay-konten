@@ -140,7 +140,7 @@
       "adegan": [
         {
           "kalimat": 0,
-          "prompt": "A small icy dwarf planet Pluto in dark space with the Sun a tiny bright star far away"
+          "prompt": "A small gray-brown icy dwarf world with a white heart-shaped patch floating in dark space, the Sun a tiny bright star far away, no rings, no stripes"
         },
         {
           "kalimat": 2,
@@ -166,7 +166,7 @@
         },
         {
           "kalimat": 15,
-          "prompt": "A tiny icy dwarf planet Pluto, pale tan and cream with a small heart shape, far away in dark space with a faint tiny Sun, no rings"
+          "prompt": "A small round rocky icy dwarf world with a smooth gray-brown surface, craters and one big white heart-shaped patch, tiny and far away in dark starry space, matte surface with no stripes or bands"
         },
         {
           "kalimat": 18,
@@ -261,14 +261,10 @@
       ],
       "postdun": {
         "status": "render ulang",
-        "alasan": "gambar planet bercincin (mirip Saturnus) tidak cocok topik Pluto",
-        "ulang": 1,
-        "t": "2026-12-11T07:42:00+07:00"
-      },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-01-6-fakta-seru-pluto-lebih-kecil-dari-bula.mp4",
-      "poster": "video/kids/2026-12-11/01-6-fakta-seru-pluto-lebih-kecil-dari-bula.jpg",
-      "video_durasi": 99.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+        "alasan": "planet bergaris mirip Jupiter di adegan Pluto; prompt ditulis ulang",
+        "ulang": 2,
+        "t": "2026-12-11T13:40:00+07:00"
+      }
     },
     {
       "kategori": "Hewan Darat",

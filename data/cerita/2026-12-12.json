@@ -158,7 +158,12 @@
         "Glitchy: Now I know why! Yawning is not rude. It is just my body being a superhero!",
         "Narrator: So if you see a friend yawning, be kind. Maybe they just need a cozy nap!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-12/kids-2026-12-12-01-why-we-yawn.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-12/kids-2026-12-12-01-why-we-yawn.mp4",
+      "postdun": {
+        "status": "menunggu",
+        "alasan": "channel Glitchplay Kids belum tersambung ulang di Postdun",
+        "t": "2026-12-11T13:40:00+07:00"
+      }
     }
   ]
 }
