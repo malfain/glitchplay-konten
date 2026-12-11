@@ -21,9 +21,9 @@
       "t": "2026-12-12T06:05:50+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-12T06:05:59+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T06:05:59+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-12T06:05:50+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-11T06:08:22+07:00",
       "agen": "detektif",
       "pesan": "10 lolos, 18 dibuang"
-    },
-    {
-      "t": "2026-12-11T06:08:20+07:00",
-      "agen": "detektif",
-      "pesan": "Verifikasi 2 sumber tiap kandidat"
     }
   ],
-  "updated_at": "2026-12-12T06:05:50+07:00",
+  "updated_at": "2026-12-12T06:05:59+07:00",
   "kesimpulan_t": "2026-12-12T05:10:01+07:00"
 }
