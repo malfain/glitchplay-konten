@@ -310,7 +310,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/sirah-01-akhirat-eps-17-yang-paling-berat-di-timb.mp4",
       "poster": "video/sirah/2026-12-11/01-akhirat-eps-17-yang-paling-berat-di-timb.jpg",
       "video_durasi": 86.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "dfd560ec-a5c9-4693-abba-6aa06297412f",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T09:00:00+07:00"
+      }
     },
     {
       "episode": 18,
@@ -638,7 +644,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/sirah-02-akhirat-eps-18-telaga-al-kautsar.mp4",
       "poster": "video/sirah/2026-12-11/02-akhirat-eps-18-telaga-al-kautsar.jpg",
       "video_durasi": 96.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "721a7ba0-7571-40c7-9b99-0f12d68a8e14",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T12:30:00+07:00"
+      }
     },
     {
       "episode": 19,
@@ -965,7 +977,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/sirah-03-akhirat-eps-19-shirath-jembatan-di-atas.mp4",
       "poster": "video/sirah/2026-12-11/03-akhirat-eps-19-shirath-jembatan-di-atas.jpg",
       "video_durasi": 90.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "4b902d95-cec2-4e21-9e80-23adc18ddc0a",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T18:30:00+07:00"
+      }
     }
   ]
 }

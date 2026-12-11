@@ -96,12 +96,10 @@
         },
         {
           "kalimat": 7,
-          "3d": "laut",
           "prompt": "Colorful coral reef with fish and seaweed underwater"
         },
         {
           "kalimat": 12,
-          "3d": "laut",
           "prompt": "Hard coral growing slowly on an underwater reef with fish swimming around"
         },
         {
@@ -110,7 +108,6 @@
         },
         {
           "kalimat": 17,
-          "3d": "laut",
           "prompt": "Many kinds of colorful fish swimming around a coral reef underwater"
         },
         {
@@ -124,7 +121,6 @@
         },
         {
           "kalimat": 23,
-          "3d": "laut",
           "prompt": "Underwater reef at night with tiny colorful particles floating in the water"
         }
       ],
@@ -261,14 +257,10 @@
       },
       "postdun": {
         "status": "render ulang",
-        "alasan": "gambar tengah video (ikan kartun) tidak cocok topik karang",
-        "ulang": 1,
-        "t": "2026-12-10T18:50:00+07:00"
-      },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-10/kids-01-6-fakta-seru-terumbu-karang-hewan-hidup.mp4",
-      "poster": "video/kids/2026-12-10/01-6-fakta-seru-terumbu-karang-hewan-hidup.jpg",
-      "video_durasi": 104.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+        "alasan": "gambar ikan kartun 3D masih tidak cocok topik karang; semua adegan karang dibuat gambar AI",
+        "ulang": 2,
+        "t": "2026-12-11T07:42:00+07:00"
+      }
     },
     {
       "kategori": "Luar Angkasa",

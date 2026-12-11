@@ -166,13 +166,11 @@
         },
         {
           "kalimat": 15,
-          "3d": "luarangkasa",
-          "prompt": "Far away dwarf planet orbiting slowly in deep space with moons"
+          "prompt": "A tiny icy dwarf planet Pluto, pale tan and cream with a small heart shape, far away in dark space with a faint tiny Sun, no rings"
         },
         {
           "kalimat": 18,
-          "3d": "luarangkasa",
-          "prompt": "Pluto and its large moon Charon floating close together in space"
+          "prompt": "Pluto and its large moon Charon floating close together in space, two small round icy worlds, no rings"
         },
         {
           "kalimat": 24,
@@ -261,10 +259,12 @@
           "visual": "Pluto"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-01-6-fakta-seru-pluto-lebih-kecil-dari-bula.mp4",
-      "poster": "video/kids/2026-12-11/01-6-fakta-seru-pluto-lebih-kecil-dari-bula.jpg",
-      "video_durasi": 107.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "gambar planet bercincin (mirip Saturnus) tidak cocok topik Pluto",
+        "ulang": 1,
+        "t": "2026-12-11T07:42:00+07:00"
+      }
     },
     {
       "kategori": "Hewan Darat",
@@ -518,7 +518,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-02-6-fakta-seru-burung-hantu-mata-terkunci.mp4",
       "poster": "video/kids/2026-12-11/02-6-fakta-seru-burung-hantu-mata-terkunci.jpg",
       "video_durasi": 98.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "7df74b37-dce2-42d1-bb75-3348c18b9e99",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T16:00:00+07:00"
+      }
     }
   ]
 }

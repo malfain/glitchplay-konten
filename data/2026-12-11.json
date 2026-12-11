@@ -133,7 +133,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/glitch-01-steam-winter-sale-2026-mulai-17-desember.mp4",
       "poster": "video/2026-12-11/01-steam-winter-sale-2026-mulai-17-desember.jpg",
       "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "fe7fa39c-f659-4d82-a219-a4cd01ec776e",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T12:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -266,7 +272,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/glitch-02-mpl-id-s18-jadi-turnamen-terpopuler-kedu.mp4",
       "poster": "video/2026-12-11/02-mpl-id-s18-jadi-turnamen-terpopuler-kedu.jpg",
       "video_durasi": 30.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "7f9662ac-6c93-49ee-abeb-585f1f395d52",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -405,7 +417,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/glitch-03-epic-games-bagi-skull-and-bones-deluxe-e.mp4",
       "poster": "video/2026-12-11/03-epic-games-bagi-skull-and-bones-deluxe-e.jpg",
       "video_durasi": 26.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2edca095-c7f1-4ead-8aa8-e4e6ec402dbf",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T22:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -539,7 +557,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/glitch-04-ffcm-asia-2027-diperkenalkan-indonesia-d.mp4",
       "poster": "video/2026-12-11/04-ffcm-asia-2027-diperkenalkan-indonesia-d.jpg",
       "video_durasi": 29.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "18b6f506-3d1d-417e-9d1f-6588987bb6f1",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -675,7 +699,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/glitch-05-twin-peaks-the-game-resmi-diumumkan-tapi.mp4",
       "poster": "video/2026-12-11/05-twin-peaks-the-game-resmi-diumumkan-tapi.jpg",
       "video_durasi": 32.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "fcfeb1c4-64bc-4afe-a1b7-4bdbcf5d107b",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T11:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -734,7 +764,13 @@
       "foto_slides": [
         "video/2026-12-11/06-chums-game-co-op-memancing-lawan-kaiju-u.jpg",
         "video/2026-12-11/06-chums-game-co-op-memancing-lawan-kaiju-u-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "fd6097bd-9afd-45da-bffe-55370fd88ae6",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -793,7 +829,13 @@
       "foto_slides": [
         "video/2026-12-11/07-petualangan-puzzle-demi-and-the-fracture.jpg",
         "video/2026-12-11/07-petualangan-puzzle-demi-and-the-fracture-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "f08b19b6-eeae-4c23-b8b7-b5907c9e4e6b",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -852,7 +894,13 @@
       "foto_slides": [
         "video/2026-12-11/08-pony-island-2-panda-circus-tampilkan-gam.jpg",
         "video/2026-12-11/08-pony-island-2-panda-circus-tampilkan-gam-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "2ade80d3-6bf3-4cab-9516-ee4f60230e9f",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -911,7 +959,13 @@
       "foto_slides": [
         "video/2026-12-11/09-remake-star-wars-kotor-bocor-di-microsof.jpg",
         "video/2026-12-11/09-remake-star-wars-kotor-bocor-di-microsof-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "077b74af-1504-412d-9990-c5933d2051bf",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -970,7 +1024,13 @@
       "foto_slides": [
         "video/2026-12-11/10-midnight-horde-rilis-early-access-15-feb.jpg",
         "video/2026-12-11/10-midnight-horde-rilis-early-access-15-feb-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "478ea1c3-f1ea-4309-bc31-03e782453f45",
+        "t": "2026-12-11T07:42:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-11T20:30:00+07:00"
+      }
     }
   ]
 }
