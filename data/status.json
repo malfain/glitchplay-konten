@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-10",
-      "t": "2026-12-11T07:44:32+07:00"
+      "aktivitas": "Render 1 video untuk 2026-12-11",
+      "t": "2026-12-11T07:52:36+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-11T07:52:36+07:00",
+      "agen": "asisten",
+      "pesan": "Render 1 video untuk 2026-12-11"
+    },
+    {
+      "t": "2026-12-11T07:52:36+07:00",
+      "agen": "asisten",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-11T07:44:34+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/1: 6 fakta seru terumbu karang: hewan"
+    },
     {
       "t": "2026-12-11T07:44:32+07:00",
       "agen": "asisten",
@@ -447,23 +462,8 @@
       "t": "2026-12-10T18:39:57+07:00",
       "agen": "studio",
       "pesan": "Render video 1/1: Dispatch rilis di HP, empat episod"
-    },
-    {
-      "t": "2026-12-10T18:39:56+07:00",
-      "agen": "asisten",
-      "pesan": "Render 1 video untuk 2026-12-10"
-    },
-    {
-      "t": "2026-12-10T18:39:56+07:00",
-      "agen": "studio",
-      "pesan": "Render 1 video untuk 2026-12-10"
-    },
-    {
-      "t": "2026-12-10T12:17:50+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-11 jadi"
     }
   ],
-  "updated_at": "2026-12-11T07:44:32+07:00",
+  "updated_at": "2026-12-11T07:52:36+07:00",
   "kesimpulan_t": "2026-12-11T06:11:13+07:00"
 }
