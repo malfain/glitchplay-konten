@@ -1,0 +1,147 @@
+{
+  "tanggal": "2026-12-12",
+  "items": [
+    {
+      "id": "why-we-yawn",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Why Do We Yawn?",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Aaaah-hoooo! Oops, I just yawned! Bubbles, why do we yawn?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Great question! Scientists have some ideas. One idea is that a yawn helps cool down our brain.",
+          "kartu": {
+            "besar": "Cool brain",
+            "kecil": "a yawn may cool the brain ❄️🧠"
+          }
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "When you yawn, you breathe in a big gulp of cool air. Scientists think this may help keep your brain fresh."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Like a tiny fan for my head! That is so cool!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "We often yawn when we feel sleepy. Our body might be asking for a rest.",
+          "kartu": {
+            "besar": "Sleepy",
+            "kecil": "we yawn when we need rest 😴"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "narrator",
+          "teks": "Yawns can also be contagious. That means when one friend yawns, another friend may yawn too!",
+          "kartu": {
+            "besar": "Contagious",
+            "kecil": "yawns can spread! 😮"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Dogs and chimpanzees can catch yawns too. Even animals yawn together!",
+          "kartu": {
+            "besar": "Dogs + chimps",
+            "kecil": "they catch yawns too 🐶🐵"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Uh-oh. Everyone, don't yawn! Aaaah... hooo! I couldn't stop!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "Here is a surprise. Babies yawn before they are even born! Doctors can see it on special scans.",
+          "kartu": {
+            "besar": "Before birth",
+            "kecil": "babies yawn in the womb 👶"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "So a yawn is a very normal thing. It is part of being human!"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Now I know why! Yawning is not rude. It is just my body being a superhero!"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "So if you see a friend yawning, be kind. Maybe they just need a cozy nap!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Why Do We Yawn? 🥱😴 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy yawns and asks Bubbles a big question: why do we yawn? Let's find out together!\n\n🧠 Scientists think a yawn may help cool our brain\n😮 Yawns can be contagious, even for dogs and chimpanzees\n👶 Babies yawn before they are born\n\nFind out next time! 👋\n#kids #learning #funfacts #science #yawn #glitchplaykids",
+        "tags": [
+          "why do we yawn",
+          "yawning for kids",
+          "science for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/science/article/111115-yawning-mystery-brains-sinuses-health-science"
+        },
+        {
+          "nama": "Frontiers for Young Minds",
+          "url": "https://kids.frontiersin.org/article/10.3389/frym.2017.00052"
+        },
+        {
+          "nama": "National Geographic (contagious yawns)",
+          "url": "https://www.nationalgeographic.com/animals/article/many-mammals-are-contagious-yawners-this-might-be-why?loggedin=true"
+        },
+        {
+          "nama": "Scientific American",
+          "url": "https://www.scientificamerican.com/blog/thoughtful-animal/contagious-yawning-evidence-of-empathy/"
+        },
+        {
+          "nama": "NPR",
+          "url": "https://www.npr.org/sections/health-shots/2012/11/21/165664636/when-fetuses-yawn-in-the-womb"
+        },
+        {
+          "nama": "Live Science",
+          "url": "https://www.livescience.com/24980-fetuses-yawn-womb.html"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; shortened 'Uh-oh' line; hedged brain-cooling claim ('scientists think', 'may'); card text matches lines and description; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
