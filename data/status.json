@@ -6,9 +6,9 @@
     "finished_at": "2026-12-11T06:11:13+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "selesai",
@@ -17,8 +17,8 @@
   "agents": {
     "bos": {
       "status": "kerja",
-      "aktivitas": "[Sirah] Season 2 tamat: Eps 20-22 siap",
-      "t": "2026-12-12T04:07:58+07:00"
+      "aktivitas": "[Anak] Buka shift anak, tema salju & orangutan",
+      "t": "2026-12-12T05:08:12+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,9 +71,9 @@
       "t": "2026-12-11T06:05:48+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta salju dan orangutan",
+      "t": "2026-12-12T05:08:12+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T05:08:12+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta salju dan orangutan"
+    },
+    {
+      "t": "2026-12-12T05:08:12+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, tema salju & orangutan"
+    },
     {
       "t": "2026-12-12T04:28:39+07:00",
       "agen": "asisten",
@@ -451,18 +461,8 @@
       "t": "2026-12-11T05:10:16+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] Cek aturan & validasi JSON"
-    },
-    {
-      "t": "2026-12-11T05:10:16+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah siap"
-    },
-    {
-      "t": "2026-12-11T05:09:21+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] Tulis naskah Pluto & burung hantu"
     }
   ],
-  "updated_at": "2026-12-12T04:28:39+07:00",
+  "updated_at": "2026-12-12T05:08:12+07:00",
   "kesimpulan_t": "2026-12-12T04:08:12+07:00"
 }
