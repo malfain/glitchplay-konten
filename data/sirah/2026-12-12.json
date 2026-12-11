@@ -329,7 +329,11 @@
           "nama": "Surat Al-Hadid ayat 12 - Quranku",
           "url": "https://quranku.id/al-hadid/ayat-12/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-01-akhirat-eps-20-cahaya-orang-beriman-di-h.mp4",
+      "poster": "video/sirah/2026-12-12/01-akhirat-eps-20-cahaya-orang-beriman-di-h.jpg",
+      "video_durasi": 104.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 21,
@@ -650,7 +654,11 @@
           "nama": "Hadits orang terakhir keluar dari neraka - Encyclopedia of Translated Prophetic Hadiths",
           "url": "https://hadeethenc.com/en/browse/hadith/10405"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-02-akhirat-eps-21-orang-terakhir-yang-masuk.mp4",
+      "poster": "video/sirah/2026-12-12/02-akhirat-eps-21-orang-terakhir-yang-masuk.jpg",
+      "video_durasi": 92.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 22,
@@ -969,7 +977,11 @@
           "nama": "Surat Al-Hasyr Ayat 18 - Qur'an Tafsir Perkata",
           "url": "https://quranhadits.com/quran/59-al-hasyr/al-hasyr-ayat-18/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-03-akhirat-eps-22-bekal-menuju-akhirat.mp4",
+      "poster": "video/sirah/2026-12-12/03-akhirat-eps-22-bekal-menuju-akhirat.jpg",
+      "video_durasi": 90.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
