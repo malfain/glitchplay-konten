@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-11T06:11:13+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Season 2 tamat: Eps 20-22 siap",
+      "t": "2026-12-12T04:07:58+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -82,9 +82,9 @@
       "t": "2026-12-11T06:05:48+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-11T06:05:48+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] QC Eps 20-22 lulus",
+      "t": "2026-12-12T04:07:58+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T04:07:58+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Eps 20-22 lulus"
+    },
+    {
+      "t": "2026-12-12T04:07:58+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Season 2 tamat: Eps 20-22 siap"
+    },
     {
       "t": "2026-12-11T18:32:13+07:00",
       "agen": "gk_editor",
@@ -452,18 +462,8 @@
       "t": "2026-12-11T04:22:00+07:00",
       "agen": "asisten",
       "pesan": "Render video 3/3: Akhirat Eps 19: Shirath: jembatan "
-    },
-    {
-      "t": "2026-12-11T04:16:23+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Akhirat Eps 18: Telaga Al-Kautsar"
-    },
-    {
-      "t": "2026-12-11T04:10:48+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/3: Akhirat Eps 17: Yang paling berat "
     }
   ],
-  "updated_at": "2026-12-11T18:32:13+07:00",
+  "updated_at": "2026-12-12T04:07:58+07:00",
   "kesimpulan_t": "2026-12-11T06:11:13+07:00"
 }

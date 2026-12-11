@@ -1,0 +1,975 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "episode": 20,
+      "musim": 2,
+      "judul_episode": "Cahaya orang beriman di hari itu",
+      "judul": "Akhirat Eps 20: Cahaya orang beriman di hari itu",
+      "hook": {
+        "judul": "Cahaya yang Berlari di Depan Orang Beriman",
+        "tiga_detik": "Di hari yang gelap itu, ada cahaya yang berlari di depan orang beriman.",
+        "layar": "CAHAYA ITU TAK BISA DIPINJAM",
+        "visual": "Soft green light spreading above silhouettes"
+      },
+      "judul_alternatif": [
+        "Cahaya yang Tak Bisa Dipinjam di Hari Kiamat",
+        "QS. Al-Hadid 12-13: Cahaya di Hari Itu",
+        "Mereka Minta Cahaya, Tapi Dijawab Ini",
+        "Cahaya di Depan dan di Kanan Orang Beriman"
+      ],
+      "hook_alternatif": [
+        "Cahaya itu tak bisa dipinjam di hari kiamat.",
+        "Ada orang yang meminta cahaya, tapi tak diberi.",
+        "Allah menggambarkan cahaya berlari di depan orang beriman.",
+        "Satu ayat tentang cahaya yang disiapkan dari sekarang."
+      ],
+      "hook_layar": "CAHAYA ITU TAK BISA DIPINJAM",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Cahaya di depan orang beriman",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "CAHAYA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan episode lalu dan sanad dalil",
+          "visual": "Kitab dan ayat",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "AYAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Isi dalil dan maknanya",
+          "visual": "Ayat 12 dan 13",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KANAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Penjelasan dan open loop",
+          "visual": "Dinding berpintu",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "MUNAFIK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+          "visual": "Renungan",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "CAHAYA",
+        "AYAT",
+        "KANAN",
+        "MUNAFIK",
+        "AMAL"
+      ],
+      "alasan_menarik": "Mengajak penonton membayangkan cahaya di hari kiamat lewat ayat yang singkat dan kuat, lalu mengaitkannya dengan amal kecil yang bisa dikerjakan hari ini.",
+      "catatan_verifikasi": "Dalil: QS. Al-Hadid: 12-13 (terjemah Kemenag; teks Arab diambil otomatis dari database). Tafsir Kemenag menjelaskan cahaya diberikan sesuai amal saleh. Ayat 13 hanya dikutip terjemahannya, tanpa menunjuk orang atau kelompok tertentu. Kalimat 'cahaya tidak bisa dipinjam' dan doa harapan adalah refleksi penulis dari makna ayat, bukan teks ayat.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Amalan apa yang ingin kamu rawat supaya jadi cahayamu?",
+      "durasi_detik": 100,
+      "naskah_vo": [
+        "Di hari yang gelap itu, ada cahaya yang berlari di depan orang beriman.",
+        "Di episode sebelumnya, kita belajar tentang shirath, jembatan di atas Jahannam.",
+        "Hari ini kita bertemu ayat tentang cahaya orang beriman di hari itu.",
+        "Ayat ini ada dalam surah Al-Hadid, ayat dua belas dan tiga belas.",
+        "Allah berfirman tentang hari ketika engkau melihat orang mukmin laki-laki dan perempuan.",
+        "Cahaya mereka bersinar di depan dan di sebelah kanan mereka.",
+        "Kepada mereka dikatakan, hari ini ada kabar gembira, yaitu surga-surga yang di bawahnya mengalir sungai-sungai.",
+        "Mereka kekal di dalamnya, dan itulah kemenangan yang agung.",
+        "Menurut tafsir Kemenag, cahaya itu sesuai dengan amal saleh masing-masing.",
+        "Tapi ayat berikutnya menggambarkan suasana yang berbeda, dan sangat menggetarkan.",
+        "Pada hari itu, orang-orang munafik berkata, tunggulah kami, kami ingin mengambil sebagian cahayamu.",
+        "Dikatakan kepada mereka, kembalilah ke belakang dan carilah sendiri cahaya itu.",
+        "Lalu dibuatlah dinding yang berpintu, di dalamnya ada rahmat, dan di luarnya ada azab.",
+        "Munafik, artinya menampakkan iman tetapi menyembunyikan kekufuran di dalam hati.",
+        "Pelajarannya, cahaya di hari itu tidak bisa dipinjam, ia disiapkan lewat amal hari ini.",
+        "Semoga shalat, dzikir, dan bacaan Al-Qur'an kita menjadi bagian dari cahaya itu.",
+        "Hikmahnya: cahaya terbaik di hari itu disiapkan sejak hari ini.",
+        "Amalan kecil hari ini: kerjakan satu shalat sunnah, atau baca satu halaman Al-Qur'an.",
+        "Setelah cahaya, kita akan bertemu kisah orang yang paling terakhir masuk surga.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Orang terakhir yang masuk surga."
+      ],
+      "subtitle": [
+        "Di hari yang gelap itu, ada cahaya yang berlari di depan orang beriman.",
+        "Di episode sebelumnya, kita belajar tentang shirath, jembatan di atas Jahannam.",
+        "Hari ini kita bertemu ayat tentang cahaya orang beriman di hari itu.",
+        "Ayat ini ada dalam surah Al-Hadid, ayat 12 dan 13.",
+        "Allah berfirman tentang hari ketika engkau melihat orang mukmin laki-laki dan perempuan.",
+        "Cahaya mereka bersinar di depan dan di sebelah kanan mereka.",
+        "Kepada mereka dikatakan, hari ini ada kabar gembira, yaitu surga-surga yang di bawahnya mengalir sungai-sungai.",
+        "Mereka kekal di dalamnya, dan itulah kemenangan yang agung.",
+        "Menurut tafsir Kemenag, cahaya itu sesuai dengan amal saleh masing-masing.",
+        "Tapi ayat berikutnya menggambarkan suasana yang berbeda, dan sangat menggetarkan.",
+        "Pada hari itu, orang-orang munafik berkata, tunggulah kami, kami ingin mengambil sebagian cahayamu.",
+        "Dikatakan kepada mereka, kembalilah ke belakang dan carilah sendiri cahaya itu.",
+        "Lalu dibuatlah dinding yang berpintu, di dalamnya ada rahmat, dan di luarnya ada azab.",
+        "Munafik, artinya menampakkan iman tetapi menyembunyikan kekufuran di dalam hati.",
+        "Pelajarannya, cahaya di hari itu tidak bisa dipinjam, ia disiapkan lewat amal hari ini.",
+        "Semoga shalat, dzikir, dan bacaan Al-Qur'an kita menjadi bagian dari cahaya itu.",
+        "Hikmahnya: cahaya terbaik di hari itu disiapkan sejak hari ini.",
+        "Amalan kecil hari ini: kerjakan satu shalat sunnah, atau baca satu halaman Al-Qur'an.",
+        "Setelah cahaya, kita akan bertemu kisah orang yang paling terakhir masuk surga.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Orang terakhir yang masuk surga."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Cahaya di hari itu",
+          "visual": "cahaya"
+        },
+        {
+          "t": "0:14",
+          "teks": "QS. Al-Hadid: 12-13",
+          "visual": "quran"
+        },
+        {
+          "t": "0:45",
+          "teks": "Cahaya sesuai amal",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:10",
+          "teks": "Cahaya tak bisa dipinjam",
+          "visual": "renungan"
+        },
+        {
+          "t": "1:30",
+          "teks": "Amalan kecil: 1 halaman Al-Qur'an",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 7,
+          "surah": 57,
+          "ayat": 12,
+          "rujukan": "QS. Al-Hadid: 12"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 12,
+          "surah": 57,
+          "ayat": 13,
+          "rujukan": "QS. Al-Hadid: 13"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 1,
+          "3d": "shirath",
+          "prompt": "A thin bridge over red light with silhouettes crossing at different speeds"
+        },
+        {
+          "kalimat": 2,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 6,
+          "3d": "telaga",
+          "prompt": "A blue pond under a starry night sky"
+        },
+        {
+          "kalimat": 7,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 8,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 10,
+          "3d": "mahsyar",
+          "prompt": "A vast crowd of silhouettes on a wide plain under a red sun"
+        },
+        {
+          "kalimat": 11,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+        },
+        {
+          "kalimat": 12,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 13,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 14,
+          "3d": "jam",
+          "prompt": "An hourglass with sand steadily flowing"
+        },
+        {
+          "kalimat": 15,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 16,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Cahaya yang Berlari di Depan Orang Beriman | Menuju Akhirat Eps 20 #Shorts",
+        "deskripsi": "Allah menggambarkan cahaya orang mukmin laki-laki dan perempuan yang bersinar di depan dan di sebelah kanan mereka pada hari kiamat (QS. Al-Hadid: 12-13). Amalan kecil hari ini: kerjakan satu shalat sunnah, atau baca satu halaman Al-Qur'an.\n\nEpisode sebelumnya: Shirath, jembatan di atas neraka. Episode berikutnya: Orang terakhir yang masuk surga.\n\nDalil: QS. Al-Hadid ayat 12-13 (terjemah Kemenag).\nSumber: Terjemah & Tafsir QS. Al-Hadid 12 - Quranweb, QS. Al-Hadid ayat 12 dan 13 - Quran Tafsir Perkata (Quranhadits.com).",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "cahaya orang beriman",
+          "al hadid 12",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Cahaya orang beriman di hari kiamat, QS. Al-Hadid: 12-13. Menuju Akhirat episode 20.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Terjemahan dan Tafsir Quran surah Al-Hadid ayat 12 - Quranweb",
+          "url": "https://quranweb.id/57/12/"
+        },
+        {
+          "nama": "Surat Al-Hadid Ayat 12 - Qur'an Tafsir Perkata",
+          "url": "https://quranhadits.com/quran/57-al-hadid/al-hadid-ayat-12/"
+        },
+        {
+          "nama": "Surat Al-Hadid Ayat 13 - Qur'an Tafsir Perkata",
+          "url": "https://quranhadits.com/quran/57-al-hadid/al-hadid-ayat-13/"
+        },
+        {
+          "nama": "Surat Al-Hadid ayat 12 - Quranku",
+          "url": "https://quranku.id/al-hadid/ayat-12/"
+        }
+      ]
+    },
+    {
+      "episode": 21,
+      "musim": 2,
+      "judul_episode": "Orang terakhir yang masuk surga",
+      "judul": "Akhirat Eps 21: Orang terakhir yang masuk surga",
+      "hook": {
+        "judul": "Orang Terakhir Masuk Surga, Hadiahnya Mengejutkan",
+        "tiga_detik": "Seorang laki-laki keluar dari neraka dengan merangkak.",
+        "layar": "DIKIRA SURGA SUDAH PENUH",
+        "visual": "A dim path with a gentle green glow ahead"
+      },
+      "judul_alternatif": [
+        "Dikira Surga Penuh, Ternyata Ini Jawaban Allah",
+        "Kisah Orang Terakhir Masuk Surga | HR. Bukhari 6571",
+        "Nabi ﷺ Tertawa Mendengar Percakapan Ini",
+        "Penghuni Surga Terendah Mendapat Sebesar Ini"
+      ],
+      "hook_alternatif": [
+        "Dikira surga sudah penuh, tapi ternyata tidak.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam tertawa saat menceritakan ini.",
+        "Orang terakhir masuk surga mendapat hadiah tak terduga.",
+        "Hadits shahih tentang rahmat Allah yang luas."
+      ],
+      "hook_layar": "DIKIRA SURGA SUDAH PENUH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Orang terakhir keluar dari neraka",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "TERAKHIR"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan episode lalu dan sanad dalil",
+          "visual": "Kitab dan nomor hadits",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SURGA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Isi dalil dan maknanya",
+          "visual": "Percakapan dengan Allah",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "PENUH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Penjelasan dan open loop",
+          "visual": "Rahmat Allah yang luas",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "RAHMAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+          "visual": "Istighfar",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "ISTIGHFAR"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "TERAKHIR",
+        "SURGA",
+        "PENUH",
+        "RAHMAT",
+        "ISTIGHFAR"
+      ],
+      "alasan_menarik": "Kisah yang menyentuh tentang luasnya rahmat Allah, dengan alur percakapan yang membuat penasaran dari awal sampai akhir.",
+      "catatan_verifikasi": "Dalil: HR. Bukhari no. 6571 dan HR. Muslim no. 186 dari Abdullah bin Mas'ud radhiyallahu 'anhu (muttafaq 'alaih, shahih). Penomoran Muslim berbeda antar edisi (186/187); nomor 186 (186a) mengikuti sunnah.com. Detail 'gigi geraham' mengikuti redaksi riwayat Ibnu Mas'ud; sebagian terjemah menulis 'gigi taring/depan'. Nama 'Juhainah' yang beredar bukan bagian riwayat shahih dan tidak dipakai. Pertanyaan retoris orang itu dikutip dari hadits, bukan karangan. Kalimat hikmah dan amalan adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Kebaikan Allah apa yang paling membuatmu berharap?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Seorang laki-laki keluar dari neraka dengan merangkak.",
+        "Di episode sebelumnya, kita belajar tentang cahaya orang beriman di hari kiamat.",
+        "Hari ini kita bertemu hadits tentang orang terakhir yang masuk surga.",
+        "Hadits ini diriwayatkan dari Abdullah bin Mas'ud radhiyallahu 'anhu.",
+        "Tercatat dalam Shahih Bukhari nomor enam ribu lima ratus tujuh puluh satu.",
+        "Juga dalam Shahih Muslim nomor seratus delapan puluh enam, dan keduanya shahih.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, beliau mengetahui orang yang terakhir keluar dari neraka.",
+        "Ia keluar dengan merangkak, lalu Allah berfirman kepadanya, masuklah ke surga.",
+        "Ia datang, tetapi dibayangkan kepadanya bahwa surga sudah penuh.",
+        "Ia kembali dan berkata, wahai Rabbku, aku mendapatinya sudah penuh.",
+        "Tapi jawaban Allah setelah itu di luar dugaannya.",
+        "Allah berfirman, bagimu semisal dunia dan sepuluh kali lipatnya.",
+        "Orang itu berkata, apakah Engkau mengejekku, padahal Engkau Raja?",
+        "Abdullah bin Mas'ud berkata, aku melihat Rasulullah tertawa hingga tampak gigi gerahamnya.",
+        "Disebutkan bahwa inilah penghuni surga yang paling rendah derajatnya.",
+        "Jika yang terendah saja mendapat sebesar itu, bagaimana dengan yang lebih tinggi?",
+        "Hadits ini mengingatkan kita betapa luasnya rahmat Allah.",
+        "Hikmahnya: jangan putus asa dari rahmat Allah, dan jangan lalai berbuat baik.",
+        "Amalan kecil hari ini: ucapkan istighfar dengan sepenuh hati.",
+        "Perjalanan kita hampir sampai, dan kini saatnya membicarakan bekal.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Bekal menuju akhirat."
+      ],
+      "subtitle": [
+        "Seorang laki-laki keluar dari neraka dengan merangkak.",
+        "Di episode sebelumnya, kita belajar tentang cahaya orang beriman di hari kiamat.",
+        "Hari ini kita bertemu hadits tentang orang terakhir yang masuk surga.",
+        "Hadits ini diriwayatkan dari Abdullah bin Mas'ud radhiyallahu 'anhu.",
+        "Tercatat dalam Shahih Bukhari nomor 6571.",
+        "Juga dalam Shahih Muslim nomor 186, dan keduanya shahih.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, beliau mengetahui orang yang terakhir keluar dari neraka.",
+        "Ia keluar dengan merangkak, lalu Allah berfirman kepadanya, masuklah ke surga.",
+        "Ia datang, tetapi dibayangkan kepadanya bahwa surga sudah penuh.",
+        "Ia kembali dan berkata, wahai Rabbku, aku mendapatinya sudah penuh.",
+        "Tapi jawaban Allah setelah itu di luar dugaannya.",
+        "Allah berfirman, bagimu semisal dunia dan sepuluh kali lipatnya.",
+        "Orang itu berkata, apakah Engkau mengejekku, padahal Engkau Raja?",
+        "Abdullah bin Mas'ud berkata, aku melihat Rasulullah tertawa hingga tampak gigi gerahamnya.",
+        "Disebutkan bahwa inilah penghuni surga yang paling rendah derajatnya.",
+        "Jika yang terendah saja mendapat sebesar itu, bagaimana dengan yang lebih tinggi?",
+        "Hadits ini mengingatkan kita betapa luasnya rahmat Allah.",
+        "Hikmahnya: jangan putus asa dari rahmat Allah, dan jangan lalai berbuat baik.",
+        "Amalan kecil hari ini: ucapkan istighfar dengan sepenuh hati.",
+        "Perjalanan kita hampir sampai, dan kini saatnya membicarakan bekal.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Bekal menuju akhirat."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Orang terakhir masuk surga",
+          "visual": "renungan"
+        },
+        {
+          "t": "0:14",
+          "teks": "HR. Bukhari no. 6571",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:22",
+          "teks": "HR. Muslim no. 186",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:50",
+          "teks": "Semisal dunia dan sepuluh kali lipatnya",
+          "visual": "cahaya"
+        },
+        {
+          "t": "1:25",
+          "teks": "Amalan kecil: istighfar",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 1,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 2,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 6,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 8,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 10,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 11,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 12,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "madinah",
+          "prompt": "Ancient Madinah at night with a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 14,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 15,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+        },
+        {
+          "kalimat": 16,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 17,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 18,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "jam",
+          "prompt": "An hourglass with sand steadily flowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Orang Terakhir Masuk Surga, Hadiahnya Mengejutkan | Menuju Akhirat Eps 21 #Shorts",
+        "deskripsi": "Abdullah bin Mas'ud radhiyallahu 'anhu meriwayatkan sabda Nabi Muhammad shallallahu 'alaihi wa sallam tentang orang terakhir yang masuk surga: ia mengira surga sudah penuh, lalu Allah memberinya semisal dunia dan sepuluh kali lipatnya. Amalan kecil hari ini: istighfar dengan sepenuh hati.\n\nEpisode sebelumnya: Cahaya orang beriman di hari itu. Episode berikutnya: Bekal menuju akhirat.\n\nDalil: HR. Bukhari no. 6571 dan HR. Muslim no. 186 (muttafaq 'alaih), dari Abdullah bin Mas'ud radhiyallahu 'anhu.\nSumber: Nasib Orang yang Terakhir Masuk Surga - Rumaysho, Sahih al-Bukhari 6571 - Sounah, Sahih Muslim 186a - Sunnah.com, Hadits tentang orang terakhir keluar neraka - Hadeethenc.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "orang terakhir masuk surga",
+          "bukhari 6571",
+          "muslim 186",
+          "rahmat allah",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Orang terakhir yang masuk surga, HR. Bukhari 6571 dan Muslim 186. Menuju Akhirat episode 21.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Nasib Orang yang Terakhir Masuk Surga - Rumaysho",
+          "url": "https://rumaysho.com/10839-nasib-orang-yang-terakhir-masuk-surga.html"
+        },
+        {
+          "nama": "Sahih Muslim 186a - Sunnah.com",
+          "url": "https://sunnah.com/muslim:186a"
+        },
+        {
+          "nama": "Sahih al-Bukhari Hadith 6571 - Sounah",
+          "url": "https://sounah.com/en/hadith/8136/"
+        },
+        {
+          "nama": "Hadits orang terakhir keluar dari neraka - Encyclopedia of Translated Prophetic Hadiths",
+          "url": "https://hadeethenc.com/en/browse/hadith/10405"
+        }
+      ]
+    },
+    {
+      "episode": 22,
+      "musim": 2,
+      "judul_episode": "Bekal menuju akhirat",
+      "judul": "Akhirat Eps 22: Bekal menuju akhirat",
+      "hook": {
+        "judul": "Satu Ayat tentang Bekal untuk Hari Esok",
+        "tiga_detik": "Allah menyuruh kita melihat apa yang kita siapkan untuk esok.",
+        "layar": "SUDAHKAH KAMU SIAPKAN BEKAL?",
+        "visual": "An hourglass with sand flowing steadily"
+      },
+      "judul_alternatif": [
+        "Sudahkah Kamu Menyiapkan Bekal untuk Esok?",
+        "QS. Al-Hasyr 18: Ayat Penutup Perjalanan",
+        "Satu Kata Jawaban untuk Bekal Akhirat",
+        "Apa Bekal Terbaikmu Menuju Akhirat?"
+      ],
+      "hook_alternatif": [
+        "Sudahkah kamu menyiapkan bekal untuk esok?",
+        "Allah menyuruh kita memperhatikan hari esok.",
+        "Satu ayat menutup perjalanan menuju akhirat.",
+        "Bekal apa yang paling penting menurut Al-Qur'an?"
+      ],
+      "hook_layar": "SUDAHKAH KAMU SIAPKAN BEKAL?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Bekal untuk esok",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BEKAL"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan episode lalu dan sanad dalil",
+          "visual": "Ayat Al-Hasyr 18",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "ESOK"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Isi dalil dan maknanya",
+          "visual": "Perintah takwa",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TAKWA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Penjelasan dan open loop",
+          "visual": "Perjalanan musim ini",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "AKHIRAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah, amalan kecil, teaser episode berikutnya",
+          "visual": "Amalan kecil",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "KEBAIKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BEKAL",
+        "ESOK",
+        "TAKWA",
+        "AKHIRAT",
+        "KEBAIKAN"
+      ],
+      "alasan_menarik": "Penutup musim yang reflektif: satu ayat yang merangkum seluruh perjalanan dan mengajak penonton menentukan satu amalan kecil hari ini.",
+      "catatan_verifikasi": "Dalil: QS. Al-Hasyr: 18 (terjemah Kemenag; teks Arab diambil otomatis dari database). Penjelasan 'menurut tafsir Kemenag' dari Tafsir Ringkas Kemenag (litequran/quranweb). Daftar peristiwa di kalimat 11 adalah ringkasan tema episode sebelumnya. Kalimat takwa dalam shalat/kejujuran/akhlak/sedekah, hikmah, dan amalan kecil adalah refleksi penulis. Ini episode terakhir Season 2.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Bekal apa yang akan kamu siapkan mulai hari ini?",
+      "durasi_detik": 97,
+      "naskah_vo": [
+        "Allah menyuruh kita melihat apa yang kita siapkan untuk esok.",
+        "Di episode sebelumnya, kita belajar tentang orang terakhir yang masuk surga.",
+        "Inilah episode terakhir musim ini, dan kita tutup dengan satu ayat.",
+        "Ayat itu ada dalam surah Al-Hasyr, ayat delapan belas.",
+        "Allah berfirman, wahai orang-orang yang beriman, bertakwalah kepada Allah.",
+        "Hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok, yaitu akhirat.",
+        "Dan bertakwalah kepada Allah.",
+        "Sungguh, Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+        "Takwa, artinya menjaga diri dari murka Allah dengan taat kepada-Nya.",
+        "Menurut tafsir Kemenag, ayat ini mengajak kita memperhitungkan amal sebelum dihisab di akhirat.",
+        "Mari kita ingat perjalanan yang sudah kita lalui di musim ini.",
+        "Ajal yang tak bisa ditunda, kubur, sangkakala, mahsyar, mizan, telaga, dan shirath.",
+        "Semua itu mengingatkan bahwa dunia adalah tempat menyiapkan bekal.",
+        "Seperti di episode keempat, dari yang mengantar ke kubur, hanya amal yang tinggal bersama kita.",
+        "Tapi bekal apa yang paling penting?",
+        "Ayat ini menjawabnya dengan satu kata, yaitu takwa.",
+        "Takwa kita wujudkan dalam shalat, kejujuran, akhlak yang baik, dan sedekah.",
+        "Satu kebaikan kecil yang kita rawat bisa menjadi bekal yang berarti.",
+        "Hikmahnya: hari esok itu pasti datang, maka siapkan sejak hari ini.",
+        "Amalan kecil hari ini: tulis satu kebaikan yang akan kamu lakukan, lalu kerjakan.",
+        "Semoga Allah menerima amal kita dan mengumpulkan kita di surga-Nya.",
+        "Terima kasih telah menemani perjalanan ini, subscribe Glitchplay untuk pengingat berikutnya."
+      ],
+      "subtitle": [
+        "Allah menyuruh kita melihat apa yang kita siapkan untuk esok.",
+        "Di episode sebelumnya, kita belajar tentang orang terakhir yang masuk surga.",
+        "Inilah episode terakhir musim ini, dan kita tutup dengan satu ayat.",
+        "Ayat itu ada dalam surah Al-Hasyr, ayat 18.",
+        "Allah berfirman, wahai orang-orang yang beriman, bertakwalah kepada Allah.",
+        "Hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok, yaitu akhirat.",
+        "Dan bertakwalah kepada Allah.",
+        "Sungguh, Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+        "Takwa, artinya menjaga diri dari murka Allah dengan taat kepada-Nya.",
+        "Menurut tafsir Kemenag, ayat ini mengajak kita memperhitungkan amal sebelum dihisab di akhirat.",
+        "Mari kita ingat perjalanan yang sudah kita lalui di musim ini.",
+        "Ajal yang tak bisa ditunda, kubur, sangkakala, mahsyar, mizan, telaga, dan shirath.",
+        "Semua itu mengingatkan bahwa dunia adalah tempat menyiapkan bekal.",
+        "Seperti di episode keempat, dari yang mengantar ke kubur, hanya amal yang tinggal bersama kita.",
+        "Tapi bekal apa yang paling penting?",
+        "Ayat ini menjawabnya dengan satu kata, yaitu takwa.",
+        "Takwa kita wujudkan dalam shalat, kejujuran, akhlak yang baik, dan sedekah.",
+        "Satu kebaikan kecil yang kita rawat bisa menjadi bekal yang berarti.",
+        "Hikmahnya: hari esok itu pasti datang, maka siapkan sejak hari ini.",
+        "Amalan kecil hari ini: tulis satu kebaikan yang akan kamu lakukan, lalu kerjakan.",
+        "Semoga Allah menerima amal kita dan mengumpulkan kita di surga-Nya.",
+        "Terima kasih telah menemani perjalanan ini, subscribe Glitchplay untuk pengingat berikutnya."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Bekal untuk esok",
+          "visual": "jam"
+        },
+        {
+          "t": "0:15",
+          "teks": "QS. Al-Hasyr: 18",
+          "visual": "quran"
+        },
+        {
+          "t": "0:50",
+          "teks": "Takwa",
+          "visual": "renungan"
+        },
+        {
+          "t": "1:10",
+          "teks": "Perjalanan Menuju Akhirat",
+          "visual": "makam"
+        },
+        {
+          "t": "1:30",
+          "teks": "Amalan kecil: 1 kebaikan hari ini",
+          "visual": "sujud"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 7,
+          "surah": 59,
+          "ayat": 18,
+          "rujukan": "QS. Al-Hasyr: 18"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "jam",
+          "prompt": "An hourglass with sand steadily flowing"
+        },
+        {
+          "kalimat": 1,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 2,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 8,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "jam",
+          "prompt": "An hourglass with sand steadily flowing"
+        },
+        {
+          "kalimat": 11,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 12,
+          "3d": "mahsyar",
+          "prompt": "A vast crowd of silhouettes on a wide plain under a red sun"
+        },
+        {
+          "kalimat": 13,
+          "3d": "jenazah",
+          "prompt": "A silhouetted procession carrying a covered bier toward a cemetery at dusk"
+        },
+        {
+          "kalimat": 14,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "sujud",
+          "prompt": "A silhouette in prostration on a prayer rug near a window"
+        },
+        {
+          "kalimat": 17,
+          "3d": "manusia",
+          "prompt": "Silhouettes of an old man with a cane, a mother with child, and a youth walking together"
+        },
+        {
+          "kalimat": 18,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating in soft light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "cahaya",
+          "prompt": "A beam of soft green light above silhouettes of believers"
+        },
+        {
+          "kalimat": 20,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Satu Ayat tentang Bekal untuk Hari Esok | Menuju Akhirat Eps 22 #Shorts",
+        "deskripsi": "Allah memerintahkan orang beriman untuk bertakwa dan memperhatikan apa yang telah diperbuat untuk hari esok (QS. Al-Hasyr: 18). Amalan kecil hari ini: tulis satu kebaikan yang akan kamu lakukan, lalu kerjakan.\n\nEpisode sebelumnya: Orang terakhir yang masuk surga. Ini episode terakhir Season 2.\n\nDalil: QS. Al-Hasyr ayat 18 (terjemah Kemenag).\nSumber: Tafsir Surat Al-Hasyr Ayat 18 - Kemenag RI (LiteQuran), Terjemahan dan Tafsir QS. Al-Hasyr 18 - Quranweb, Surat Al-Hasyr Ayat 18 - Quran Tafsir Perkata.",
+        "tags": [
+          "hari akhir",
+          "akhirat",
+          "bekal akhirat",
+          "takwa",
+          "al hasyr 18",
+          "pengingat",
+          "shorts",
+          "islami",
+          "menuju akhirat"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Bekal untuk hari esok, QS. Al-Hasyr: 18. Menuju Akhirat episode 22.",
+      "hashtags": [
+        "#hariakhir",
+        "#akhirat",
+        "#pengingat",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Surat Al-Hasyr Ayat 18 - Kemenag RI (LiteQuran)",
+          "url": "https://litequran.net/al-hasyr/18"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir QS. Al-Hasyr ayat 18 - Quranweb",
+          "url": "https://quranweb.id/59/18/"
+        },
+        {
+          "nama": "Surat Al-Hasyr Ayat 18 - Qur'an Tafsir Perkata",
+          "url": "https://quranhadits.com/quran/59-al-hasyr/al-hasyr-ayat-18/"
+        }
+      ]
+    }
+  ]
+}
