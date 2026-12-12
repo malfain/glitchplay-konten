@@ -47,9 +47,9 @@
       "t": "2026-12-13T06:10:33+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-13",
-      "t": "2026-12-13T06:12:19+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-13T06:22:44+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T06:22:44+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-13T06:22:35+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Ace Attorney: Next Chapter diumumk"
+    },
+    {
+      "t": "2026-12-13T06:22:26+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: It Takes Another Two diumumkan Haz"
+    },
+    {
+      "t": "2026-12-13T06:22:18+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Armored Core: Prisoner's Vigil diu"
+    },
+    {
+      "t": "2026-12-13T06:22:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Back 4 Blood 2 diumumkan, rilis 27"
+    },
+    {
+      "t": "2026-12-13T06:22:01+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Injustice 3 resmi diumumkan Nether"
+    },
+    {
+      "t": "2026-12-13T06:20:04+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Clair Obscur bakal konser penutup "
+    },
+    {
+      "t": "2026-12-13T06:18:08+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Team Falcons Academy batal tampil "
+    },
+    {
+      "t": "2026-12-13T06:16:12+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Skin Zilong Aang gratis di MLBB le"
+    },
+    {
+      "t": "2026-12-13T06:14:16+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Free Fire Winterlands: Before Dawn"
+    },
+    {
+      "t": "2026-12-13T06:12:21+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Silksong dapat 253 ribu pemain ser"
+    },
     {
       "t": "2026-12-13T06:12:19+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-12T06:21:48+07:00",
       "agen": "studio",
       "pesan": "Render video 8/10: Resident Evil Veronica dapat trail"
-    },
-    {
-      "t": "2026-12-12T06:21:40+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: The Lord of the Rings: Legolas diu"
-    },
-    {
-      "t": "2026-12-12T06:21:34+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Judas, game baru kreator BioShock,"
-    },
-    {
-      "t": "2026-12-12T06:19:48+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Marvel Rivals Season 11.5: Dracula"
-    },
-    {
-      "t": "2026-12-12T06:17:52+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Hari pertama Grand Finals PMGC: Dp"
-    },
-    {
-      "t": "2026-12-12T06:16:08+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: BioShock: Memento Mori, seri keemp"
-    },
-    {
-      "t": "2026-12-12T06:14:16+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: The Witcher 4 tampilkan Geralt dan"
-    },
-    {
-      "t": "2026-12-12T06:12:15+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: GTA 6 jadi Game of the Year di TGA"
-    },
-    {
-      "t": "2026-12-12T06:12:14+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-12"
-    },
-    {
-      "t": "2026-12-12T06:10:11+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
-    },
-    {
-      "t": "2026-12-12T06:10:11+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai"
-    },
-    {
-      "t": "2026-12-12T06:10:11+07:00",
-      "agen": "qc",
-      "pesan": "10 konten terbit di Hasil"
     }
   ],
-  "updated_at": "2026-12-13T06:12:19+07:00",
+  "updated_at": "2026-12-13T06:22:44+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
