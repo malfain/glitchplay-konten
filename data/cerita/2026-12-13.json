@@ -165,7 +165,13 @@
         "Glitchy: Two hundred pounds a day? That is like getting bigger while I take a nap!",
         "Narrator: Blue whales sing deep, low songs in the ocean. Let's keep the sea clean and quiet for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-13/kids-2026-12-13-01-guess-blue-whale.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-13/kids-2026-12-13-01-guess-blue-whale.mp4",
+      "postdun": {
+        "post": "ca9997d6-11c0-49f5-ac5b-4e83b3f1257c",
+        "t": "2026-12-12T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T07:00:00+07:00"
+      }
     }
   ]
 }
