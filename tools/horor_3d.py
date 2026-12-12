@@ -1302,7 +1302,7 @@ def tiktok_cut(src, props, pf, out):
     remotion(["render", "Horor3D", str(tail), f"--props={fp}", f"--frames={e0}-{last}", "--muted"], CACHE / "render-follow.log", timeout=1800)
     subprocess.run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(src), "-i", str(tail),
                     "-filter_complex", f"[0:v]trim=end_frame={e0},setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1:a=0[v]",
-                    "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                    "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-pix_fmt", "yuv420p", "-c:a", "copy",
                     "-movflags", "+faststart", str(out)], check=True)
     tail.unlink(missing_ok=True)
     fp.unlink(missing_ok=True)
@@ -1418,7 +1418,7 @@ def render_job(f, part="semua"):
             try:
                 tall = CACHE / f"{slug}-tall.mp4"
                 remotion(["render", "Horor3D", str(tall), f"--props={pf}", "--concurrency=4"], CACHE / "render-tall.log", timeout=280 * 60)
-                out["video_tiktok"] = release_upload(tag, title, shrink(tall, CACHE / tk_name))
+                out["video_tiktok"] = release_upload(tag, title, shrink(tall, CACHE / tk_name, 27))   # small for phones
             except Exception as e:
                 print(f"[horor] versi 9:16 {slug} gagal: {e}", file=sys.stderr)
                 if part == "tall":

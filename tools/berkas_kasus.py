@@ -35,7 +35,7 @@ BLACK = 0.8
 END = 5.0         # CTA outro (same timing as Horor3D, click at 3.4 s)
 FILE_CARD = 3.0   # the closing index card / SUMBER page
 PANELS = {"hook_pendopo", "judul_berkas", "desa_malam", "papan_saksi", "pagi_ditemukan", "papan_bukti", "teori", "rekonstruksi",
-          "kesimpulan", "pendopo_kosong"}
+          "kesimpulan", "pendopo_kosong", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam"}
 # words that bring numbered things on screen
 NUM = {"satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "pertama": 1, "kedua": 2, "ketiga": 3, "keempat": 4}
 
@@ -132,7 +132,7 @@ def build(story, slug):
         if l.get("bisik"):
             ol["bisik"] = True
             B["glitches"].append({"t": round(starts[i] - 0.05, 3), "d": 0.25})
-        for key in ("saksi", "catatan", "bukti", "teori", "langkah", "label"):
+        for key in ("saksi", "catatan", "bukti", "teori", "langkah", "label", "legenda", "riset", "peta", "pelaku"):
             if key in l:
                 ol[key] = l[key]
         out_lines.append(ol)
@@ -151,8 +151,10 @@ def build(story, slug):
     whisper = next((ol["start"] for ol in out_lines if ol.get("bisik")), None)
     # sound beats tied to words: the fall (gong), the padlock (chain), people stepping out (gravel), motors
     word_t = lambda panel, pat: next((w["s"] for ol in out_lines if ol["panel"] == panel for w in ol["words"] if re.match(pat, H.norm(w["w"]))), None)
-    hook = [ol for ol in out_lines if ol["panel"] == "hook_pendopo"]
-    B["gong_fall"] = hook[1]["start"] + 0.4 if len(hook) > 1 else None
+    hook = [ol for ol in out_lines if ol["panel"] in ("hook_pendopo", "hook_sungai")]
+    B["gong_fall"] = hook[1]["start"] + 0.4 if len(hook) > 1 and hook[0]["panel"] == "hook_pendopo" else None
+    fire = word_t("meriam", r"meriam")
+    B["cannon"] = [fire + 0.3] if fire else []
     B["chain"] = [x for x in [word_t("pagi_ditemukan", r"tergembok|gembok")] if x]
     B["gravel"] = [x for x in [word_t("desa_malam", r"mendengar"), next((p["start"] + 0.3 for p in panels if p["id"] == "pagi_ditemukan"), None)] if x]
     rek = [p for p in panels if p["id"] == "rekonstruksi"]
@@ -236,7 +238,7 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     t = np.arange(n, dtype=np.float32) / SR
     amb = np.zeros(n, np.float32)
     sp = lambda ids, g=1.0: [(p["start"], p["end"], g) for p in panels if p["id"] in ids]
-    night_ids = ("hook_pendopo", "desa_malam", "pendopo_kosong", "rekonstruksi")
+    night_ids = ("hook_pendopo", "desa_malam", "pendopo_kosong", "rekonstruksi", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam")
     # a very low drone (not an object sound), quieter than before
     bed = np.sin(2 * np.pi * 49 * t) + 0.5 * np.sin(2 * np.pi * 73.5 * t)
     amb += 0.018 * bed * (0.65 + 0.35 * np.sin(2 * np.pi * 0.05 * t)) * (1 - H.mask(n, [(end0, total, 1.0)], 0.6))
@@ -248,7 +250,22 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     # the gamelan: the real Kraton ensemble, far away (quiet, the voice stays clear) in the pendopo scenes
     kraton = loop_span(KRATON, n, 2.0)
     amb += 0.07 * kraton * H.mask(n, sp(("hook_pendopo",)) + sp(("desa_malam",), 0.6) + sp(("pendopo_kosong",), 0.9), 1.5)
+    # river scenes: wooden boats creak (OpenGameArt CC0, real wood squeaks), the cannon = a real gong + a heavy wood slam
+    squeaks = [H.sfx(f"oga/wood_squeak_0{i}.ogg") for i in (1, 2)]
+    for p in panels:
+        if p["id"] in ("sungai_malam", "meriam"):
+            x = p["start"] + 0.8
+            k = 0
+            while x < p["end"] - 0.5:
+                H.place(amb, squeaks[k % 2], x, 0.12)
+                x += 2.2 + (k % 3) * 0.6
+                k += 1
+    for x in B.get("cannon", []):
+        H.place(amb, H.sfx("oga/wood_slam_03.ogg"), x, 0.9)
+        H.place(amb, H.sfx("oga/wood_hit_09.ogg"), x + 0.02, 0.6)
     gong = seg(GONG, 0.0, 9.0, fade=1.5)
+    for x in B.get("cannon", []):
+        H.place(amb, gong, x, 0.5)
     for at, g in [(0.25, 0.32), (B.get("gong_fall"), 0.28), (cut + 0.05, 0.42)]:
         if at:
             H.place(amb, gong, at, g)
@@ -351,7 +368,10 @@ def main():
     fp = pf.with_name(pf.stem + ".follow.json")
     fp.write_text(json.dumps(dict(props, ending=dict(props["ending"], cta="follow")), ensure_ascii=False))
     tk = out.with_name(out.stem + "-tiktok.mp4")
-    H.remotion(["render", "BerkasKasus", str(tk), f"--props={fp}", "--concurrency=6"], H.CACHE / "render-kasus-tk.log", timeout=120 * 60)
+    big = out.with_name(out.stem + "-tiktok-full.mp4")
+    H.remotion(["render", "BerkasKasus", str(big), f"--props={fp}", "--concurrency=6"], H.CACHE / "render-kasus-tk.log", timeout=120 * 60)
+    H.shrink(big, tk, 27)   # small for a phone download (≈30 MB for 3 min)
+    big.unlink(missing_ok=True)
     print(f"[kasus] TikTok: {tk}")
     cover = H.ROOT / "video" / "horor" / f"{slug}.png"
     cover.parent.mkdir(parents=True, exist_ok=True)

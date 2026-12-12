@@ -823,7 +823,7 @@ const Gown: React.FC<{ base: THREE.Vector3; floor: number; topY: number; yaw: nu
 };
 
 // the standing ghost: barely moving (the idle clip at a quarter speed), arms limp, head bowed under her hair
-const Ghost: React.FC<{ t: number; position: V3; yaw: number; silhouette?: boolean; pose?: (api: PoseApi) => void; visible?: boolean }> = ({ t, position, yaw, silhouette, pose, visible = true }) => {
+export const Ghost: React.FC<{ t: number; position: V3; yaw: number; silhouette?: boolean; pose?: (api: PoseApi) => void; visible?: boolean }> = ({ t, position, yaw, silhouette, pose, visible = true }) => {
   // in the window she is a profile: head up, hair down her back, the gown only from the chest so neck and shoulders show
   const at = useMemo(() => ({ head: new THREE.Vector3(), neck: new THREE.Vector3(), pelvis: new THREE.Vector3() }), []);
   const fwd = new THREE.Vector3(Math.sin(yaw), 0, Math.cos(yaw));

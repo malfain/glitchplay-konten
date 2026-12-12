@@ -8,7 +8,7 @@ import { useEffect, useMemo, useState } from "react";
 import { AbsoluteFill, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { z } from "zod";
-import { EndCard, type Horor3DProps } from "./Horor3D";
+import { EndCard, Ghost, type Horor3DProps } from "./Horor3D";
 import { Avatar, useHororAssets, type PoseApi } from "./HororAssets";
 import { clamp, ease } from "./OceanStory";
 
@@ -50,9 +50,14 @@ export const berkasSchema = z.object({
     saksi: z.object({ nama: z.string(), umur: z.string(), peran: z.string() }).optional(),
     catatan: z.array(z.string()).optional(),
     bukti: z.array(item).optional(),
-    teori: z.object({ label: z.string(), ikon: z.string(), catatan: z.string() }).optional(),
+    teori: z.object({ label: z.string(), ikon: z.string(), catatan: z.string(), sorot: z.boolean().optional() }).optional(),
     langkah: z.array(item).optional(),
     label: z.string().optional(),
+    // legend cases: an old-manuscript LEGENDA card, a research note and a map for the reconstruction board
+    legenda: z.object({ judul: z.string(), catatan: z.array(z.string()) }).optional(),
+    riset: z.object({ judul: z.string(), isi: z.string() }).optional(),
+    peta: z.object({ judul: z.string(), titik: z.string() }).optional(),
+    pelaku: z.boolean().optional(),
   })),
   beats: z.object({ cards: z.array(z.number()), stamps: z.array(z.number()), nums: z.array(z.any()), glitches: z.array(z.object({ t: z.number(), d: z.number() })),
     pins: z.array(z.number()), cut: z.number(), endStart: z.number(), fileCard: z.number() }),
@@ -544,6 +549,251 @@ const Rekonstruksi: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
   );
 };
 
+// ---------------------------------------------------------------- river dioramas (Berkas Kasus #02: the Kapuas, 1771)
+// dark water with slow moonlight glints, dense jungle banks, drifting mist; wooden Malay boats with lanterns
+const Water: React.FC<{ t: number; w: number; d: number; p?: V3; rot?: number }> = ({ t, w, d, p = [0, 0, 0], rot = 0 }) => (
+  <group position={p} rotation={[0, rot, 0]}>
+    <mesh rotation={[-PI / 2, 0, 0]} receiveShadow><planeGeometry args={[w, d]} /><meshStandardMaterial color="#0d1a2a" roughness={0.25} metalness={0.2} /></mesh>
+    {Array.from({ length: 26 }).map((_, i) => {
+      const x = (random(`wx${i}`) - 0.5) * w * 0.9, z = (((random(`wz${i}`) * d + t * 0.25) % d) - d / 2);
+      return <mesh key={i} rotation={[-PI / 2, 0, 0]} position={[x, 0.01, z]}><planeGeometry args={[0.5 + random(`wl${i}`) * 1.2, 0.03]} /><meshBasicMaterial color="#9fb6e8" transparent opacity={0.18 + 0.12 * Math.sin(t * 2 + i)} toneMapped={false} /></mesh>;
+    })}
+  </group>
+);
+// a bank of jungle along x from x0 to x1 at depth z: mixed blob trees, palms, low bushes, a mud edge
+const Jungle: React.FC<{ x0: number; x1: number; z: number; depth?: number; seed: string; dense?: number }> = ({ x0, x1, z, depth = 3, seed, dense = 1 }) => {
+  const n = Math.round(Math.abs(x1 - x0) * 1.6 * dense);
+  return (
+    <group>
+      <Bx p={[(x0 + x1) / 2, -0.1, z]} s={[Math.abs(x1 - x0), 0.5, depth]} c="#17211a" />
+      <Bx p={[(x0 + x1) / 2, 0.02, z + (depth / 2 - 0.15) * Math.sign(-z || 1)]} s={[Math.abs(x1 - x0), 0.06, 0.4]} c="#2a241c" cast={false} />
+      {Array.from({ length: n }).map((_, i) => {
+        const x = lerp(x0, x1, random(`${seed}x${i}`)), zz = z + (random(`${seed}z${i}`) - 0.5) * depth * 0.8;
+        const k = random(`${seed}k${i}`);
+        return k < 0.28 ? <Palm key={i} p={[x, 0, zz]} s={0.7 + random(`${seed}s${i}`) * 0.5} /> : <Tree key={i} p={[x, 0, zz]} s={0.9 + random(`${seed}s${i}`) * 1.0} c={k > 0.7 ? "#16241b" : "#1c2d21"} />;
+      })}
+    </group>
+  );
+};
+// soft mist: big radial-gradient sprites low over the water, drifting slowly
+const Mist: React.FC<{ t: number; y?: number; w?: number; n?: number; o?: number }> = ({ t, y = 0.5, w = 20, n = 8, o = 0.1 }) => {
+  const tex = useCanvasTex("mist", (g, W, H) => {
+    const gr = g.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, W / 2);
+    gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.5, "rgba(255,255,255,.45)"); gr.addColorStop(1, "rgba(255,255,255,0)");
+    g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  }, 128, 128);
+  return (
+    <>{Array.from({ length: n }).map((_, i) => (
+      <mesh key={i} rotation={[-PI / 2, 0, 0]} position={[((random(`mx${i}`) - 0.5) * w + t * 0.15 * (i % 2 ? 1 : -1)) % (w / 2), y + i * 0.05, (random(`mz${i}`) - 0.5) * w * 0.6]}>
+        <planeGeometry args={[6 + random(`mr${i}`) * 5, 4 + random(`mr${i}`) * 3]} /><meshBasicMaterial map={tex} color="#c4cfe2" transparent opacity={o * 0.55} depthWrite={false} toneMapped={false} />
+      </mesh>
+    ))}</>
+  );
+};
+const Moon: React.FC = () => (
+  <group position={[-14, 16, -22]}>
+    <mesh><circleGeometry args={[1.6, 40]} /><meshBasicMaterial color="#e9edf6" toneMapped={false} /></mesh>
+    <mesh position={[0, 0, -0.1]}><circleGeometry args={[3.2, 40]} /><meshBasicMaterial color="#9fb3e6" transparent opacity={0.12} toneMapped={false} /></mesh>
+  </group>
+);
+// a wooden Malay boat (perahu / lancang): a long hull, a palm-thatch cabin, a lantern on a pole; it rocks a little
+const Boat: React.FC<{ p: V3; rot?: number; t: number; s?: number; lantern?: number; cabin?: boolean; children?: React.ReactNode }> = ({ p, rot = 0, t, s = 1, lantern = 1, cabin = true, children }) => {
+  const hull = "#4a3222";
+  return (
+    <group position={p} rotation={[Math.sin(t * 1.1 + p[0]) * 0.02, rot, Math.sin(t * 0.9 + p[2]) * 0.03]} scale={s}>
+      <Bx p={[0, 0.12, 0]} s={[0.9, 0.28, 3.6]} c={hull} />
+      <mesh position={[0, 0.12, 1.95]} rotation={[PI / 2, 0, PI / 4]} castShadow><coneGeometry args={[0.64, 0.6, 4]} /><T c={hull} /></mesh>
+      <mesh position={[0, 0.12, -1.95]} rotation={[-PI / 2, 0, PI / 4]} castShadow><coneGeometry args={[0.64, 0.6, 4]} /><T c={hull} /></mesh>
+      <Bx p={[0, 0.27, 0]} s={[0.8, 0.03, 3.4]} c="#6a4a30" />
+      {cabin ? (
+        <group position={[0, 0.28, -0.5]}>
+          {[-0.36, 0.36].map((x) => [-0.6, 0.6].map((zz) => <Bx key={`${x}${zz}`} p={[x, 0.3, zz]} s={[0.05, 0.6, 0.05]} c="#3a2a1c" />))}
+          <mesh position={[0, 0.72, 0]} rotation={[0, 0, 0]} castShadow><cylinderGeometry args={[0.5, 0.5, 1.4, 12, 1, true, -PI / 2, PI]} /><T c="#6b5a3a" side={THREE.DoubleSide} /></mesh>
+        </group>
+      ) : null}
+      <group position={[0.3, 0.28, 1.25]}>
+        <Bx p={[0, 0.55, 0]} s={[0.04, 1.1, 0.04]} c="#2a1d14" />
+        <Glow p={[0, 1.05, 0.08]} s={[0.12, 0.16, 0.12]} c="#ffcf7a" o={0.3 + 0.7 * lantern} />
+        <pointLight position={[0, 1.0, 0.2]} color="#ff9e45" intensity={5 * lantern} distance={5} decay={1.6} />
+      </group>
+      {children}
+    </group>
+  );
+};
+// the river night: background, moon light, fog
+const RiverNight: React.FC<{ children?: React.ReactNode; bright?: number }> = ({ children, bright = 1 }) => (
+  <>
+    <hemisphereLight args={["#6a80c4", "#141822", 1.4 * bright]} />
+    <directionalLight position={[8, 6, 10]} color="#6f83c4" intensity={0.7} />
+    <directionalLight position={[-12, 16, -8]} color="#b8c6ff" intensity={2.4 * bright} castShadow shadow-mapSize={[2048, 2048]}
+      shadow-camera-left={-16} shadow-camera-right={16} shadow-camera-top={16} shadow-camera-bottom={-16} shadow-bias={-0.0006} />
+    <Moon />
+    <Stars />
+    {children}
+  </>
+);
+
+const HookSungai: React.FC<SceneArgs> = ({ t, lt, d }) => {
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  return (
+    <>
+      <IsoCam t={t} target={[0, 0.8, 0]} zoom={lerp(58, 74, push)} az={PI / 4 + 0.25} el={0.5} />
+      <RiverNight>
+        <Water t={t} w={30} d={9} />
+        <Jungle x0={-15} x1={15} z={-6.5} depth={4} seed="ja" />
+        <Jungle x0={-15} x1={15} z={6.5} depth={4} seed="jb" dense={0.8} />
+        <Mist t={t} y={0.3} w={26} n={10} o={0.12} />
+      </RiverNight>
+    </>
+  );
+};
+// the 1771 convoy going upriver; the leader only as a black silhouette from behind on the lead boat
+const SungaiMalam: React.FC<SceneArgs> = ({ t, lt, d }) => {
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const go = lt * 0.35;
+  return (
+    <>
+      <IsoCam t={t} target={[0.6, 0.6, -2.2 - go]} zoom={lerp(80, 98, push)} az={PI / 4 + 0.35} el={0.48} />
+      <RiverNight>
+        <Water t={t} w={14} d={40} p={[0, 0, -6]} />
+        <Jungle x0={-6.5} x1={-11} z={-6} depth={40} seed="jc" dense={0.12} />
+        <Jungle x0={6.5} x1={11} z={-6} depth={40} seed="jd" dense={0.12} />
+        <Boat p={[0.4, 0, -4.2 - go]} t={t}>
+          <Avatar role="narator" clip="m_idle_neutral_01" time={t * 0.5} position={[0, 0.28, 0.6]} rotation={[0, PI, 0]} look={{ silhouette: true }} />
+        </Boat>
+        <Boat p={[-1.6, 0, 0.6 - go]} t={t + 1} lantern={0.8} />
+        <Boat p={[1.9, 0, 3.8 - go]} t={t + 2} lantern={0.7} />
+        <Boat p={[-0.6, 0, 7.4 - go]} t={t + 3} lantern={0.6} cabin={false} />
+        <Mist t={t} y={0.4} w={22} n={8} o={0.1} />
+      </RiverNight>
+    </>
+  );
+};
+// the jungle edge: between the trees a pale woman in white is glimpsed for a moment, then the trees are empty
+const HutanMalam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const at = wordAt(P, idx, /putih|perempuan/);
+  const seen = t >= at && t < at + 1.4 && random(`hm${Math.floor(t * 12)}`) > 0.15;
+  return (
+    <>
+      <IsoCam t={t} target={[0, 1.4, -2.2]} zoom={lerp(96, 122, push)} az={PI / 4 + 0.15} el={0.32} />
+      <RiverNight bright={0.8}>
+        <Water t={t} w={20} d={6} p={[0, 0, 3]} />
+        <Jungle x0={-10} x1={10} z={-3} depth={6} seed="je" dense={1.3} />
+        {seen ? <Ghost t={t} position={[0.6, 0, -0.5]} yaw={0.7} /> : null}
+        <Mist t={t} y={0.25} w={16} n={12} o={0.16} />
+      </RiverNight>
+    </>
+  );
+};
+// the cannon on the lead boat: flash, smoke, the ball's arc into the trees; the landing spot gets marker 1
+const Meriam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const fire = wordAt(P, idx, /meriam/) + 0.3;
+  const land = wordAt(P, idx, /jatuh/);
+  const k = c01((t - fire) / 1.6);
+  const flash = t >= fire && t < fire + 0.18 ? 1 - (t - fire) / 0.18 : 0;
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const ball: V3 = [lerp(1.2, -2.5, k), 1.2 + Math.sin(k * PI) * 3.2 - k * 0.4, lerp(1.6, -5.0, k)];
+  return (
+    <>
+      <IsoCam t={t} target={mixV([0.8, 0.8, 0.6], [-2.0, 0.5, -4.6], after(t, Math.min(land, fire + 2.2), 1.6))} zoom={lerp(84, 100, push)} az={PI / 4 + 0.3} el={0.45} />
+      <RiverNight>
+        <Water t={t} w={18} d={10} p={[0, 0, 1.5]} />
+        <Jungle x0={-10} x1={10} z={-5.5} depth={5} seed="jf" dense={0.9} />
+        <Boat p={[1.4, 0, 2.6]} rot={0.6} t={t}>
+          {/* a bronze cannon on a wooden carriage at the bow, pointing to the forest */}
+          <group position={[0, 0.32, 1.3]} rotation={[0.25, PI, 0]}>
+            <Bx p={[0, 0.08, 0]} s={[0.36, 0.16, 0.6]} c="#4a3324" />
+            <mesh position={[0, 0.22, 0.25]} rotation={[PI / 2, 0, 0]} castShadow><cylinderGeometry args={[0.07, 0.11, 0.9, 16]} /><meshStandardMaterial color="#9a7a3a" metalness={0.7} roughness={0.4} /></mesh>
+            {flash > 0 ? <pointLight position={[0, 0.25, 0.8]} color="#ffb060" intensity={40 * flash} distance={8} decay={1.4} /> : null}
+            {flash > 0 ? <mesh position={[0, 0.22, 0.78]} scale={0.25 + flash * 0.3}><sphereGeometry args={[1, 12, 10]} /><meshBasicMaterial color="#ffd28a" toneMapped={false} /></mesh> : null}
+          </group>
+          {Array.from({ length: 8 }).map((_, i) => {
+            const u = c01((t - fire - i * 0.05) / 2.5);
+            return u > 0 && u < 1 ? <mesh key={i} position={[-0.3 - u * 0.8 + i * 0.05, 0.7 + u * 1.2, 1.9 + u * 0.6]} scale={0.15 + u * 0.5}><sphereGeometry args={[1, 10, 8]} /><meshBasicMaterial color="#c9ccd2" transparent opacity={0.45 * (1 - u)} depthWrite={false} /></mesh> : null;
+          })}
+        </Boat>
+        {k > 0 && k < 1 ? <mesh position={ball}><sphereGeometry args={[0.08, 10, 8]} /><meshBasicMaterial color="#222" /></mesh> : null}
+        {k >= 1 && t < fire + 2.6 ? <mesh position={[-2.5, 0.6, -5]} scale={0.6 + (t - fire - 1.6)}><sphereGeometry args={[1, 10, 8]} /><meshBasicMaterial color="#9a9aa0" transparent opacity={0.3} depthWrite={false} /></mesh> : null}
+        <Marker p={[-2.5, 0.0, -4.4]} n={1} on={pop(t, land)} />
+        <Mist t={t} y={0.3} w={18} n={8} o={0.1} />
+      </RiverNight>
+    </>
+  );
+};
+// a map-like model: three rivers meet (Kapuas Kecil, Kapuas, Landak), a small stilt settlement at the point, marker 2
+const TigaSungai: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const at = wordAt(P, idx, /pertemuan|tiga/);
+  const arm = (rot: number, len: number, w: number) => (
+    <group rotation={[0, rot, 0]}><mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.05, -len / 2]} receiveShadow><planeGeometry args={[w, len]} /><meshStandardMaterial color="#163a58" roughness={0.7} /></mesh></group>
+  );
+  return (
+    <>
+      <IsoCam t={t} target={[0, 0.4, 0.5]} zoom={lerp(56, 72, push)} el={0.7} />
+      <RiverNight>
+        <Slab w={20} d={20} top="#1c2a20" />
+        {arm(PI * 0.0, 11, 2.6)}{arm(PI * 0.72, 11, 2.0)}{arm(-PI * 0.68, 11, 2.2)}
+        <mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.052, 0]} receiveShadow><circleGeometry args={[1.8, 32]} /><meshStandardMaterial color="#163a58" roughness={0.7} /></mesh>
+        {[[-3.5, -4], [4, -3.5], [-5, 4], [5, 4.5], [0, 6], [-6.5, -1], [6.5, 0.5]].map(([x, zz], i) => <Tree key={i} p={[x, 0, zz]} s={1.3} />)}
+        {[[2.3, 1.6, 0.4], [3.2, 2.6, -0.2], [1.6, 2.9, 0.2], [2.8, 0.6, 0.7]].map(([x, zz, r], i) => (
+          <group key={i}>
+            {[-0.5, 0.5].map((a) => [-0.4, 0.4].map((b) => <Cyl key={`${a}${b}`} p={[x + a * 0.8, 0.2, zz + b * 0.8]} r={0.04} h={0.4} c="#3a2a1c" />))}
+            <House p={[x, 0.35, zz]} rot={r} lit={0.9} s={0.6} wall="#6a5a44" />
+          </group>
+        ))}
+        <Marker p={[0.9, 0.05, 0.3]} n={2} on={pop(t, at)} />
+        <Mist t={t} y={0.3} w={18} n={6} o={0.08} />
+      </RiverNight>
+    </>
+  );
+};
+// the Istana Kadriyah (yellow wooden palace on stilts) and a simple wooden mosque by the river, buildings only;
+// on the whisper a faint white figure far on the bank for a split second
+const IstanaMalam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const whisper = P.lines.find((l, i) => idx.includes(i) && l.bisik);
+  const seen = whisper ? t >= whisper.end - 0.9 && t < whisper.end - 0.55 : false;
+  const yellow = "#c9a43a", trim = "#2f5a3a", roof = "#2d2a2a";
+  return (
+    <>
+      <IsoCam t={t} target={[0.6, 1.8, -1.6]} zoom={lerp(58, 74, push)} az={PI / 4 + 0.05} el={0.4} />
+      <RiverNight bright={0.9}>
+        <Water t={t} w={30} d={8} p={[0, -0.05, 4.5]} />
+        <Slab w={30} d={12} top="#1f2b22" />
+        {/* the palace on stilts */}
+        <group position={[-2.4, 0, -2.2]}>
+          {Array.from({ length: 6 }).map((_, i) => [-1.5, 1.5].map((zz) => <Cyl key={`${i}${zz}`} p={[-3 + i * 1.2, 0.5, zz]} r={0.09} h={1.0} c="#3a2a1c" />))}
+          <Bx p={[0, 1.05, 0]} s={[7.2, 0.12, 3.6]} c="#5a3e28" />
+          <Bx p={[0, 2.0, 0]} s={[6.6, 1.8, 3.0]} c={yellow} />
+          {Array.from({ length: 7 }).map((_, i) => <Glow key={i} p={[-2.7 + i * 0.9, 2.0, 1.51]} s={[0.42, 0.7, 0.02]} c="#ffcf7a" o={0.85} />)}
+          <Bx p={[0, 1.15, 1.95]} s={[7.0, 0.08, 0.6]} c={trim} />
+          <Roof p={[0, 2.9, 0]} w={1.9} h={1.2} c={roof} sx={1.95} />
+          <Roof p={[0, 3.55, 0]} w={0.95} h={1.0} c={roof} sx={2.3} />
+          <Bx p={[0, 3.0, 1.62]} s={[6.9, 0.1, 0.1]} c={yellow} />
+          <pointLight position={[0, 2.2, 3]} color="#ffb766" intensity={8} distance={9} decay={1.5} />
+        </group>
+        {/* the mosque: a square wooden hall with a three-tier roof */}
+        <group position={[5.2, 0, -2.6]}>
+          <Bx p={[0, 0.25, 0]} s={[3.8, 0.5, 3.8]} c="#5d5a54" />
+          <Bx p={[0, 1.4, 0]} s={[3.4, 1.8, 3.4]} c="#e6e0d0" />
+          {[-1, 0, 1].map((i) => <Glow key={i} p={[i * 1.0, 1.4, 1.71]} s={[0.4, 0.8, 0.02]} c="#ffd99a" o={0.75} />)}
+          <Roof p={[0, 2.3, 0]} w={2.4} h={0.9} c="#2f3a32" />
+          <Roof p={[0, 3.1, 0]} w={1.5} h={0.8} c="#2f3a32" />
+          <Roof p={[0, 3.8, 0]} w={0.8} h={0.9} c="#2f3a32" />
+          <pointLight position={[0, 1.6, 2.6]} color="#ffd08a" intensity={4} distance={6} decay={1.5} />
+        </group>
+        <Lamp p={[1.6, 0, 2.2]} i={0.8} />
+        <Palm p={[-7.6, 0, 1.5]} s={1.0} />
+        <Palm p={[9.2, 0, 0.5]} s={0.9} />
+        <Jungle x0={-15} x1={15} z={10.5} depth={3} seed="jg" dense={0.6} />
+        {seen ? <Ghost t={t} position={[-9.5, 0, 3.2]} yaw={0.7} /> : null}
+        <Mist t={t} y={0.3} w={24} n={8} o={0.1} />
+      </RiverNight>
+    </>
+  );
+};
+
 // ---------------------------------------------------------------- the corkboard (perspective, the camera glides)
 type CardSpec = { key: string; p: V3; w: number; h: number; rot: number; t: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; tape?: boolean; pin?: string; stamp?: { teks: string; t: number };
   photo?: { src: string; cy: number; s: number } };
@@ -601,6 +851,14 @@ const icon = (g: CanvasRenderingContext2D, kind: string, cx: number, cy: number,
   } else if (kind === "kunci") {
     g.beginPath(); g.arc(-s * 0.18, 0, s * 0.12, 0, PI * 2); g.stroke();
     g.beginPath(); g.moveTo(-s * 0.06, 0); g.lineTo(s * 0.34, 0); g.moveTo(s * 0.22, 0); g.lineTo(s * 0.22, s * 0.1); g.moveTo(s * 0.3, 0); g.lineTo(s * 0.3, s * 0.08); g.stroke();
+  } else if (kind === "pohon") {
+    g.beginPath(); g.moveTo(0, s * 0.42); g.lineTo(0, -s * 0.05); g.stroke();
+    for (const [x, y, r] of [[0, -0.2, 0.22], [-0.18, -0.05, 0.16], [0.18, -0.05, 0.16], [0, -0.38, 0.14]]) { g.beginPath(); g.arc(x * s, y * s, r * s, 0, PI * 2); g.stroke(); }
+    g.strokeStyle = RED; g.beginPath(); g.moveTo(s * 0.38, s * 0.4); g.lineTo(s * 0.38, -s * 0.45); g.moveTo(s * 0.3, -s * 0.35); g.lineTo(s * 0.38, -s * 0.45); g.lineTo(s * 0.46, -s * 0.35); g.stroke();
+  } else if (kind === "perahu") {
+    g.beginPath(); g.moveTo(-s * 0.42, s * 0.05); g.quadraticCurveTo(0, s * 0.3, s * 0.42, s * 0.05); g.closePath(); g.stroke();
+    g.beginPath(); g.moveTo(0, s * 0.05); g.lineTo(0, -s * 0.4); g.lineTo(s * 0.28, -s * 0.05); g.closePath(); g.stroke();
+    g.beginPath(); for (let i = 0; i < 3; i++) { g.moveTo(-s * 0.4 + i * s * 0.3, s * 0.33); g.quadraticCurveTo(-s * 0.32 + i * s * 0.3, s * 0.27, -s * 0.25 + i * s * 0.3, s * 0.33); } g.stroke();
   } else if (kind === "siluet") {
     const gr = g.createLinearGradient(0, -s * 0.5, 0, s * 0.5); gr.addColorStop(0, "#3a3e46"); gr.addColorStop(1, "#15171b");
     g.fillStyle = gr; g.fillRect(-s * 0.5, -s * 0.5, s, s);
@@ -692,6 +950,22 @@ const boardLayout = (P: BerkasProps) => {
         type(g, `${s.umur} · ${s.peran}`, W / 2, H * 0.94, H * 0.04, "#444", "center");
       } });
     }
+    if (l.legenda) {
+      const lg = l.legenda;
+      cards.push({ key: "legenda", p: [-1.3, 5.9, 0.06], w: 3.6, h: 3.9, rot: 0.03, t: cardT(i) + 0.9, tape: true, draw: (g, W, H) => {
+        paper(g, W, H, "#d8c08e", "lg");
+        g.strokeStyle = "#6a3a1a"; g.lineWidth = 6; g.strokeRect(W * 0.05, H * 0.04, W * 0.9, H * 0.92);
+        g.lineWidth = 2; g.strokeRect(W * 0.08, H * 0.065, W * 0.84, H * 0.87);
+        type(g, "LEGENDA", W / 2, H * 0.14, H * 0.07, RED, "center", OSWALD, "700");
+        type(g, lg.judul, W / 2, H * 0.26, H * 0.085, INK, "center", OSWALD, "700");
+        // flowing manuscript-like strokes (no real script), then the readable notes
+        g.strokeStyle = "rgba(60,30,10,.7)"; g.lineWidth = 3;
+        for (let r = 0; r < 5; r++) { g.beginPath(); let x = W * 0.14; const y = H * (0.34 + r * 0.05); g.moveTo(x, y);
+          while (x < W * 0.86) { const dx = 10 + random(`ms${r}${x}`) * 26; g.quadraticCurveTo(x + dx / 2, y - 8 - random(`mt${r}${x}`) * 10, x + dx, y); x += dx + (random(`mg${r}${x}`) > 0.8 ? 14 : 0); }
+          g.stroke(); }
+        lg.catatan.forEach((c, k) => wrap(g, `· ${c}`, W / 2, H * (0.66 + k * 0.08), W * 0.8, H * 0.05, H * 0.06, "#3a2412"));
+      } });
+    }
     (l.catatan ?? []).forEach((c, j) => {
       const n = cards.filter((x) => x.key.startsWith("cat")).length;
       const p: V3 = [[2.2, 7.3, 0.07], [2.4, 4.9, 0.07], [-4.0, 7.6, 0.07], [-4.2, 4.3, 0.07]][n % 4] as V3;
@@ -715,18 +989,44 @@ const boardLayout = (P: BerkasProps) => {
     // teori (lower): three cards, stamped GUGUR one by one, the third circled and tied to the evidence
     if (l.teori) {
       const n = P.lines.slice(0, i + 1).filter((x) => x.teori).length - 1;
-      const p: V3 = [[-2.0, -6.0, 0.06], [2.0, -6.4, 0.06], [0, -9.4, 0.06]][n] as V3;
+      const count = P.lines.filter((x) => x.teori).length;
+      const p: V3 = (count >= 4 ? [[-2.0, -5.9, 0.06], [2.0, -6.2, 0.06], [-2.0, -9.1, 0.06], [2.0, -9.4, 0.06]][n] : [[-2.0, -6.0, 0.06], [2.0, -6.4, 0.06], [0, -9.4, 0.06]][n]) as V3;
+      const sorot = l.teori.sorot ?? (count === 3 && n === 2);
       const stampLine = P.lines.slice(i + 1).find((x) => x.panel === "teori" && (x.stempel || x.teori));
       const st = stampLine?.stempel ? { teks: stampLine.stempel.teks, t: stampLine.stempel.t } : undefined;
       const th = l.teori;
-      cards.push({ key: `teori${n}`, p, w: 3.4, h: 2.6, rot: [0.05, -0.04, 0.02][n], t: cardT(i) + 0.9, tape: n === 2, pin: n === 2 ? undefined : "#e8c23a", stamp: st, draw: (g, W, H) => {
+      cards.push({ key: `teori${n}`, p, w: 3.4, h: 2.6, rot: [0.05, -0.04, 0.02, -0.03][n], t: cardT(i) + 0.9, tape: sorot, pin: sorot ? undefined : "#e8c23a", stamp: st, draw: (g, W, H) => {
         paper(g, W, H, PAPER, `te${n}`);
         type(g, `TEORI ${n + 1}`, W * 0.07, H * 0.17, H * 0.1, RED, "left", OSWALD, "700");
         icon(g, th.ikon, W * 0.78, H * 0.36, H * 0.42);
         wrap(g, th.label, W * 0.36, H * 0.42, W * 0.62, H * 0.095, H * 0.12, INK, "center");
         wrap(g, `— ${th.catatan}`, W / 2, H * 0.82, W * 0.86, H * 0.065, H * 0.08, "#4a4036", "center");
       } });
-      if (n === 2) [[-1.75, 1.5], [1.75, 1.5], [-1.75, -1.6], [1.75, -1.6]].forEach(([x, y], j) => threads.push({ a: [0, -8.3, 0.2], b: [x, y + 1.15, 0.2], at: cardT(i) + 1.8 + j * 0.35 }));
+      if (sorot && P.lines.some((x) => x.bukti)) [[-1.75, 1.5], [1.75, 1.5], [-1.75, -1.6], [1.75, -1.6]].forEach(([x, y], j) => threads.push({ a: [0, -8.3, 0.2], b: [x, y + 1.15, 0.2], at: cardT(i) + 1.8 + j * 0.35 }));
+    }
+    if (l.riset) {
+      const rs = l.riset;
+      cards.push({ key: "riset", p: [-1.6, 0.6, 0.06], w: 3.4, h: 3.6, rot: -0.04, t: cardT(i) + 0.9, pin: RED, draw: (g, W, H) => {
+        paper(g, W, H, "#f2eee2", "rs");
+        g.strokeStyle = "rgba(70,110,170,.35)"; g.lineWidth = 2; for (let y = H * 0.2; y < H; y += H * 0.06) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+        type(g, "CATATAN PENELITIAN", W * 0.08, H * 0.12, H * 0.06, RED, "left", OSWALD, "700");
+        type(g, rs.judul, W * 0.08, H * 0.2, H * 0.05, INK, "left");
+        wrap(g, rs.isi, W / 2, H * 0.32, W * 0.84, H * 0.05, H * 0.065, "#2a2a3a");
+      } });
+    }
+    if (l.peta) {
+      const pt = l.peta;
+      cards.push({ key: "peta", p: [1.9, -0.9, 0.06], w: 3.6, h: 3.0, rot: 0.05, t: cardT(i) + 2.2, tape: true, draw: (g, W, H) => {
+        paper(g, W, H, "#e6dbbf", "pt");
+        g.strokeStyle = "#3f6fa0"; g.lineCap = "round";
+        const riv = (pts: number[][], w: number) => { g.lineWidth = w; g.beginPath(); g.moveTo(pts[0][0] * W, pts[0][1] * H); pts.slice(1).forEach(([x, y]) => g.lineTo(x * W, y * H)); g.stroke(); };
+        riv([[0.05, 0.35], [0.3, 0.45], [0.5, 0.55]], 14); riv([[0.5, 0.55], [0.75, 0.5], [0.95, 0.42]], 16); riv([[0.5, 0.55], [0.58, 0.8], [0.62, 0.98]], 10);
+        g.fillStyle = RED; g.beginPath(); g.arc(W * 0.52, H * 0.5, H * 0.035, 0, PI * 2); g.fill();
+        g.strokeStyle = RED; g.lineWidth = 4; g.beginPath(); g.arc(W * 0.52, H * 0.53, H * 0.12, 0, PI * 2); g.stroke();
+        type(g, pt.titik, W * 0.56, H * 0.36, H * 0.07, RED, "left", OSWALD, "700");
+        type(g, pt.judul, W / 2, H * 0.94, H * 0.055, INK, "center");
+      } });
+      threads.push({ a: [-1.6, 2.2, 0.2], b: [1.9, 0.4, 0.2], at: cardT(i) + 2.8 });
     }
     if (l.panel === "kesimpulan") {
       cards.push({ key: "kesimpulan", p: [0, -13.6, 0.07], w: 5.4, h: 3.4, rot: -0.01, t: l.start, tape: true, stamp: l.stempel, draw: (g, W, H) => {
@@ -735,7 +1035,7 @@ const boardLayout = (P: BerkasProps) => {
         g.fillStyle = INK; g.fillRect(W * 0.1, H * 0.25, W * 0.8, 3);
         wrap(g, l.label ?? "", W / 2, H * 0.45, W * 0.8, H * 0.1, H * 0.12);
       } });
-      cards.push({ key: "pelaku", p: [-2.6, -11.2, 0.1], w: 2.0, h: 2.5, rot: 0.08, t: l.start + 0.5, pin: RED, photo: { src: "_render/kasus-pelaku.png", cy: 0.2, s: 1.68 }, draw: (g, W, H) => {
+      if (l.pelaku) cards.push({ key: "pelaku", p: [-2.6, -11.2, 0.1], w: 2.0, h: 2.5, rot: 0.08, t: l.start + 0.5, pin: RED, photo: { src: "_render/kasus-pelaku.png", cy: 0.2, s: 1.68 }, draw: (g, W, H) => {
         g.fillStyle = "#f4f1ea"; g.fillRect(0, 0, W, H); g.save(); g.translate(W / 2, H * 0.42); icon(g, "siluet", 0, 0, W * 0.84); g.restore();
         type(g, "PELAKU", W / 2, H * 0.92, H * 0.08, RED, "center", OSWALD, "700");
       } });
@@ -748,7 +1048,7 @@ const boardLayout = (P: BerkasProps) => {
 const BOARD_FOCUS: Record<string, [V3, number]> = { judul_berkas: [[0, 9.4, 0], 19], papan_saksi: [[-0.3, 5.6, 0], 20], papan_bukti: [[0, -0.1, 0], 20], teori: [[0, -7.9, 0], 21], kesimpulan: [[-0.6, -13.0, 0], 19] };
 const BoardCam: React.FC<{ P: BerkasProps; t: number; panelId: string; pStart: number; d: number; idx: number[] }> = ({ P, t, panelId, pStart, d, idx }) => {
   const { camera } = useThree();
-  const [f, dist] = BOARD_FOCUS[panelId] ?? [[0, 0, 0], 18];
+  const [f, dist] = BOARD_FOCUS[panelId] ?? (panelId === "rekonstruksi" ? [[0, 0, 0], 20] as [V3, number] : [[0, 0, 0], 18] as [V3, number]);
   // inside a panel: follow what was pinned last (the newest card) a little
   let focus: V3 = f;
   if (panelId === "papan_bukti") {
@@ -758,7 +1058,9 @@ const BoardCam: React.FC<{ P: BerkasProps; t: number; panelId: string; pStart: n
   }
   if (panelId === "teori") {
     const ts = idx.filter((i) => P.lines[i].teori && (P.lines[i].kartu?.t ?? 0) <= t).length - 1;
-    if (ts >= 0) focus = mixV(f, ([[-2.0, -6.0, 0], [2.0, -6.4, 0], [0, -9.0, 0]] as V3[])[ts], 0.6);
+    const four = P.lines.filter((x) => x.teori).length >= 4;
+    const spots: V3[] = four ? [[-2.0, -5.9, 0], [2.0, -6.2, 0], [-2.0, -9.1, 0], [2.0, -9.4, 0]] : [[-2.0, -6.0, 0], [2.0, -6.4, 0], [0, -9.0, 0]];
+    if (ts >= 0) focus = mixV(f, spots[Math.min(ts, spots.length - 1)], 0.6);
   }
   const prevPanel = P.panels.filter((p) => p.end <= pStart + 0.01 && BOARD_FOCUS[p.id]).pop();
   const from = prevPanel && pStart - prevPanel.end < 3 ? BOARD_FOCUS[prevPanel.id][0] : mixV(f, [f[0], f[1] + 2, 0], 1);
@@ -896,7 +1198,8 @@ const FileCard: React.FC<{ P: BerkasProps; t: number }> = ({ P, t }) => {
 };
 
 // ---------------------------------------------------------------- composition
-const DIORAMA: Record<string, React.FC<SceneArgs>> = { hook_pendopo: HookPendopo, desa_malam: DesaMalam, pagi_ditemukan: PagiDitemukan, rekonstruksi: Rekonstruksi, pendopo_kosong: PendopoKosong };
+const DIORAMA: Record<string, React.FC<SceneArgs>> = { hook_pendopo: HookPendopo, desa_malam: DesaMalam, pagi_ditemukan: PagiDitemukan, rekonstruksi: Rekonstruksi, pendopo_kosong: PendopoKosong,
+  hook_sungai: HookSungai, sungai_malam: SungaiMalam, hutan_malam: HutanMalam, meriam: Meriam, tiga_sungai: TigaSungai, istana_malam: IstanaMalam };
 
 export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const frame = useCurrentFrame();
@@ -913,7 +1216,7 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const lt = sc ? t - sc.start : 0;
   const d = sc ? Math.max(0.5, sc.end - sc.start) : 1;
   const Dio = sc ? DIORAMA[sc.id] : undefined;
-  const isBoard = sc && BOARD_FOCUS[sc.id];
+  const isBoard = sc && (BOARD_FOCUS[sc.id] || (sc.id === "rekonstruksi" && !idx.some((i) => P.lines[i].langkah)));
   const g = B.glitches.find((x) => t >= x.t && t < x.t + x.d);
   const gs = Math.floor(t * 30);
   const fade = interpolate(lt, [0, 0.35], [0, 1], clamp);
