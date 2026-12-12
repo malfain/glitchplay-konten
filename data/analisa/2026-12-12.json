@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-12",
+  "t": "2026-12-12T07:34:00+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 351,
+      "naik_1hari": 11,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Channel Glitchplay (kisah Nabi) naik dari 340 menjadi 351 subscriber (+11) dalam sehari, kenaikan harian terbesar dalam pekan ini; views per video belum tersedia dari sumber data, sehingga video terlaris belum dapat ditentukan.",
+    "Data subscriber dan views GlitchPlayClips (fakta anak) serta Glitchplay Kids belum tersedia pada pembaruan pagi ini; format whatif, animal, dan versus belum dapat dibandingkan.",
+    "Season 2 Menuju Akhirat ditutup hari ini dengan Eps 22; pertumbuhan subscriber selama Season 2 berjalan stabil."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Setelah Season 2 selesai, siapkan video gabungan Season 2 dan pertahankan judul berbentuk pertanyaan atau momen dramatis."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pilih topik hewan dan antariksa yang gambarnya mudah dicocokkan; kurangi adegan 3D alam generik pada topik bersalju atau luar angkasa."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Pertahankan satu Short per hari pukul 07:00 WIB; bandingkan format setelah data views tersedia."
+    }
+  ]
+}

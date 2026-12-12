@@ -128,7 +128,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/glitch-01-gta-6-jadi-game-of-the-year-di-tga-2026.mp4",
       "poster": "video/2026-12-12/01-gta-6-jadi-game-of-the-year-di-tga-2026.jpg",
       "video_durasi": 27.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "043e1bd6-1d58-4628-bbcd-975fe0be8d36",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -255,7 +261,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/glitch-02-the-witcher-4-tampilkan-geralt-dan-lady.mp4",
       "poster": "video/2026-12-12/02-the-witcher-4-tampilkan-geralt-dan-lady.jpg",
       "video_durasi": 28.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2271c238-7965-4841-9907-064b8114d17d",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -382,7 +394,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/glitch-03-bioshock-memento-mori-seri-keempat-muncu.mp4",
       "poster": "video/2026-12-12/03-bioshock-memento-mori-seri-keempat-muncu.jpg",
       "video_durasi": 26.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "9df2c8d2-4bcf-4756-9525-336605dce33b",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T16:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -510,7 +528,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/glitch-04-hari-pertama-grand-finals-pmgc-dplus-kia.mp4",
       "poster": "video/2026-12-12/04-hari-pertama-grand-finals-pmgc-dplus-kia.jpg",
       "video_durasi": 31.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2d323372-20ee-4ae7-a5dd-bba4e36fea77",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -640,7 +664,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/glitch-05-marvel-rivals-season-11-5-dracula-jadi-h.mp4",
       "poster": "video/2026-12-12/05-marvel-rivals-season-11-5-dracula-jadi-h.jpg",
       "video_durasi": 25.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "5d9c7348-ef3d-4c2a-bc52-a1e3be8d6251",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T08:00:00+07:00"
+      }
     },
     {
       "format": "foto",

@@ -260,10 +260,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "planet bergaris mirip Jupiter di adegan Pluto; prompt ditulis ulang",
-        "ulang": 2,
-        "t": "2026-12-11T13:40:00+07:00"
+        "post": "ea7c23b2-3bd4-436c-ac25-f4b517a1d47b",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T11:00:00+07:00",
+        "ulang": 2
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-11/kids-01-6-fakta-seru-pluto-lebih-kecil-dari-bula.mp4",
       "poster": "video/kids/2026-12-11/01-6-fakta-seru-pluto-lebih-kecil-dari-bula.jpg",

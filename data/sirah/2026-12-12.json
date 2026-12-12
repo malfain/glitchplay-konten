@@ -333,7 +333,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-01-akhirat-eps-20-cahaya-orang-beriman-di-h.mp4",
       "poster": "video/sirah/2026-12-12/01-akhirat-eps-20-cahaya-orang-beriman-di-h.jpg",
       "video_durasi": 104.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "78957502-bce2-47e8-9aaa-7871cf5e3b93",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T09:00:00+07:00"
+      }
     },
     {
       "episode": 21,
@@ -658,7 +664,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-02-akhirat-eps-21-orang-terakhir-yang-masuk.mp4",
       "poster": "video/sirah/2026-12-12/02-akhirat-eps-21-orang-terakhir-yang-masuk.jpg",
       "video_durasi": 92.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "db555f0f-efeb-4a35-b12f-da2060dcb870",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T12:30:00+07:00"
+      }
     },
     {
       "episode": 22,
@@ -981,7 +993,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/sirah-03-akhirat-eps-22-bekal-menuju-akhirat.mp4",
       "poster": "video/sirah/2026-12-12/03-akhirat-eps-22-bekal-menuju-akhirat.jpg",
       "video_durasi": 90.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "7512ab29-c494-485c-8151-6f7a5e0a2cac",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T18:30:00+07:00"
+      }
     }
   ]
 }

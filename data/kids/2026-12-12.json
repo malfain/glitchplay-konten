@@ -239,7 +239,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/kids-01-6-fakta-seru-salju-bening-tapi-tampak-pu.mp4",
       "poster": "video/kids/2026-12-12/01-6-fakta-seru-salju-bening-tapi-tampak-pu.jpg",
       "video_durasi": 99.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "16ffd3fb-dccd-4f9f-800a-2a34ace0d882",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -477,7 +483,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-12/kids-02-6-fakta-seru-orangutan-manusia-hutan-len.mp4",
       "poster": "video/kids/2026-12-12/02-6-fakta-seru-orangutan-manusia-hutan-len.jpg",
       "video_durasi": 102.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "7478fe08-3eeb-4635-9f43-b59210f2745b",
+        "t": "2026-12-12T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T18:45:00+07:00"
+      }
     }
   ]
 }
