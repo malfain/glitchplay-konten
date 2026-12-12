@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-12",
-    "status": "selesai",
-    "started_at": "2026-12-12T06:05:50+07:00",
-    "finished_at": "2026-12-12T06:10:11+07:00"
+    "date": "2026-12-13",
+    "status": "berjalan",
+    "started_at": "2026-12-13T06:05:49+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Anak] 2 konten baru: kelelawar (15:30) dan asteroid (18:45)",
@@ -16,152 +16,167 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai",
-      "t": "2026-12-13T05:09:42+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "14 kandidat ditemukan",
-      "t": "2026-12-12T06:08:00+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 4 dibuang",
-      "t": "2026-12-12T06:08:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "Selesai",
-      "t": "2026-12-12T06:10:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "Selesai",
-      "t": "2026-12-12T06:10:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-12T06:10:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-12T06:22:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-12T06:08:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-13T05:28:15+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "Selesai",
-      "t": "2026-12-12T06:10:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "5 reel terjadwal",
-      "t": "2026-12-12T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 topik lolos cek fakta",
-      "t": "2026-12-13T05:09:41+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah + teks layar siap",
-      "t": "2026-12-13T05:09:41+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten terbit di Hasil",
-      "t": "2026-12-13T05:09:41+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "3 Akhirat + 3 fakta anak terjadwal",
-      "t": "2026-12-12T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "analisa 12 Des ditulis",
-      "t": "2026-12-12T07:35:07+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "rekomendasi ditulis",
-      "t": "2026-12-12T07:35:07+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 2026-12-13 Guess the Animal (blue whale)",
-      "t": "2026-12-12T12:08:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Cek bahasa lolos 2026-12-13",
-      "t": "2026-12-12T12:08:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2026-12-13 jadi",
-      "t": "2026-12-12T12:17:21+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "gk_editor": {
-      "status": "selesai",
-      "aktivitas": "semua terjadwal",
-      "t": "2026-12-12T07:35:07+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 2026-12-13: Kelas 9B yang Tidak Pernah Ada",
-      "t": "2026-12-12T10:10:29+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Short jadi: Kelas 9B yang Tidak Pernah Ada",
-      "t": "2026-12-12T10:57:28+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Short 2026-12-13 lolos cek",
-      "t": "2026-12-12T10:10:30+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "5 ide riset 2026-12-12",
-      "t": "2026-12-12T10:10:29+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-13T06:05:49+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "t": "2026-12-13T06:05:49+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T06:05:49+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2026-12-13T06:05:49+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-13T06:05:49+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-13T05:28:15+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-12T05:27:58+07:00",
       "agen": "asisten",
       "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-12T05:20:34+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 6 fakta seru orangutan: manusia hu"
-    },
-    {
-      "t": "2026-12-12T05:12:20+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 6 fakta seru salju: bening tapi ta"
-    },
-    {
-      "t": "2026-12-12T05:12:19+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-12"
     }
   ],
-  "updated_at": "2026-12-13T05:28:15+07:00",
+  "updated_at": "2026-12-13T06:05:49+07:00",
   "kesimpulan_t": "2026-12-13T05:09:42+07:00"
 }
