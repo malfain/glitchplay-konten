@@ -190,7 +190,8 @@
       "panel": "kesimpulan",
       "stempel": "KASUS DITUTUP",
       "teks": "Pelakunya tertangkap. Pengeras suara dan genset diangkut. Kasus ditutup.",
-      "label": "PELAKU TERTANGKAP"
+      "label": "PELAKU TERTANGKAP",
+      "pelaku": true
     },
     {
       "panel": "pendopo_kosong",

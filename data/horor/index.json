@@ -34,6 +34,32 @@
       }
     },
     {
+      "id": "kasus-02-pontianak",
+      "file": "data/horor/kasus-02-pontianak.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-12",
+      "judul": "Kota yang Dinamai dari Hantu",
+      "durasi": 162.0,
+      "youtube": {
+        "judul": "Kota yang Dinamai dari Hantu 🔎 Berkas Kasus #02 | Legenda Asal Usul Pontianak",
+        "made_for_kids": false,
+        "deskripsi": "Sebuah ibu kota provinsi di Indonesia konon dinamai dari hantu. Berkas Kasus #02 menelusuri legenda asal-usul nama Pontianak: meriam yang ditembakkan ke hutan pada 1771, dan empat teori tentang dari mana nama itu sebenarnya berasal.\n\nIni adalah penceritaan ulang legenda rakyat dari berbagai sumber, bukan fakta sejarah yang sudah terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- detikKalimantan: Nama Pontianak dan Cerita Kuntilanak\n- detikSulsel: 2 Versi Pontianak yang Dikaitkan dengan Kuntilanak oleh Antropolog Jerman\n- GoodNewsFromIndonesia: Dari Hantu hingga Khatulistiwa\n- detikKalimantan: Sejarah Kota Pontianak yang Berulang Tahun ke-254\n- JSTOR Daily: The Indonesian Frontier Town Named for a Jungle Vampire\n- Wikipedia: Syarif Abdurrahman Alkadrie\n\n#legenda #pontianak #kuntilanak #berkaskasus #misteri #glitchplaymistis",
+        "channel": "Glitchplay Mistis"
+      },
+      "tiktok": {
+        "caption": "Ada ibu kota provinsi di Indonesia yang namanya diambil dari nama hantu. 👻🔎 Berkas Kasus #02\n\nMeriam ditembakkan ke hutan tahun 1771... dan 4 teori asal nama kota ini. Kamu pilih versi yang mana?\n\nLegenda rakyat, diceritakan ulang dari berbagai sumber, bukan fakta yang sudah terbukti.\n\n#legenda #pontianak #kuntilanak #misteri #sejarah #berkaskasus #fyp"
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-02-pontianak/mistis-kasus-02-pontianak-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-02-pontianak/mistis-kasus-02-pontianak-tiktok.mp4",
+      "thumb": "video/horor/kasus-02-pontianak.png",
+      "postdun": {
+        "post": "80ef7b00-8264-4cda-9757-e05f87768724",
+        "status": "terjadwal",
+        "jam": "2026-12-12T21:00:00+07:00",
+        "channel": "YouTube Glitchplay Mistis (Shorts)"
+      }
+    },
+    {
       "id": "kasus-01-gamelan",
       "file": "data/horor/kasus-01-gamelan.json",
       "jenis": "kasus",

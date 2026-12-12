@@ -1,0 +1,191 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 2,
+  "dasar": "legenda",
+  "judul": "Kota yang Dinamai dari Hantu",
+  "tanggal": "2026-12-12",
+  "catatan": "Berkas Kasus #02 (user, 11-12 Des 2026): legenda asal-usul nama Pontianak. Hanya klaim yang ada di sumber hasil WebSearch. Sultan hanya siluet dari belakang (hormat). Masjid digambar sebagai bangunan saja, tanpa adegan ibadah. Teori ke-4 (hantu = perompak) disajikan sebagai dugaan penyelidik, bukan fakta.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda hantu, tempo sedang, jeda dramatis sebelum fakta penting. Seperti pembawa acara investigasi sejarah."
+  },
+  "baris": [
+    {
+      "panel": "hook_sungai",
+      "teks": "Ada sebuah kota di Indonesia yang namanya diambil dari nama hantu."
+    },
+    {
+      "panel": "hook_sungai",
+      "teks": "Bukan julukan. Bukan nama kampung. Nama resmi ibu kota provinsi."
+    },
+    {
+      "panel": "judul_berkas",
+      "kartu": "BERKAS KASUS #02",
+      "teks": "Berkas kasus nomor dua. Kota yang dinamai dari hantu."
+    },
+    {
+      "panel": "sungai_malam",
+      "kartu": "23 OKTOBER 1771",
+      "teks": "Kalimantan Barat, tahun seribu tujuh ratus tujuh puluh satu. Rombongan Syarif Abdurrahman Alkadrie menyusuri Sungai Kapuas mencari tempat untuk membangun permukiman."
+    },
+    {
+      "panel": "papan_saksi",
+      "kartu": "LEGENDA",
+      "teks": "Menurut legenda, perjalanan itu terus diganggu makhluk yang oleh orang Melayu disebut puntianak. Kita mengenalnya sebagai kuntilanak.",
+      "legenda": {
+        "judul": "PUNTIANAK",
+        "catatan": [
+          "perempuan berbaju putih",
+          "berambut panjang",
+          "muncul dari hutan tepi sungai"
+        ]
+      }
+    },
+    {
+      "panel": "hutan_malam",
+      "teks": "Sosoknya digambarkan seperti perempuan berbaju putih, berambut panjang, muncul dari hutan di tepi sungai."
+    },
+    {
+      "panel": "meriam",
+      "kartu": "BUKTI 1",
+      "teks": "Lalu sang pemimpin rombongan memerintahkan meriam ditembakkan ke arah hutan, untuk mengusir gangguan itu."
+    },
+    {
+      "panel": "meriam",
+      "teks": "Dan menurut kisah yang sama, di tempat peluru meriam itu jatuh, kemudian dibangun Istana Kadriyah dan Masjid Jami."
+    },
+    {
+      "panel": "tiga_sungai",
+      "kartu": "BUKTI 2",
+      "teks": "Tempat itu ada di pertemuan tiga sungai. Sampai sekarang, kota yang tumbuh di sana bernama Pontianak."
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 1",
+      "teks": "Tapi benarkah nama itu berasal dari hantu? Teori pertama: puntianak. Inilah versi yang paling terkenal.",
+      "teori": {
+        "label": "PUNTIANAK",
+        "ikon": "hantu",
+        "catatan": "versi paling terkenal"
+      }
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 2",
+      "teks": "Teori kedua: pohon tinggi. Dari kata po-hon ti-nggi, menggambarkan daerah yang dulu masih berupa rawa dan hutan lebat.",
+      "teori": {
+        "label": "POHON TINGGI",
+        "ikon": "pohon",
+        "catatan": "rawa & hutan lebat"
+      }
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 3",
+      "teks": "Teori ketiga: pontian, yang berarti tempat persinggahan para pedagang dan pelaut di jalur sungai.",
+      "teori": {
+        "label": "PONTIAN",
+        "ikon": "perahu",
+        "catatan": "persinggahan pedagang & pelaut"
+      }
+    },
+    {
+      "panel": "teori",
+      "kartu": "TEORI 4",
+      "teks": "Dan ada versi sejarah yang menyebut wilayah sungai ini dulu dihuni para perompak. Berkas ini mencatat satu dugaan: mungkin yang menghantui sungai itu... bukan hanya makhluk halus.",
+      "teori": {
+        "label": "PEROMPAK",
+        "ikon": "mata",
+        "catatan": "dugaan penyelidik",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "rekonstruksi",
+      "kartu": "REKONSTRUKSI",
+      "teks": "Seorang antropolog dari Jerman bahkan meneliti kisah kuntilanak dan hubungannya dengan kota ini. Tapi sampai hari ini, versi mana yang benar tidak pernah dipastikan.",
+      "riset": {
+        "judul": "Antropolog dari Jerman",
+        "isi": "Meneliti kisah kuntilanak dan hubungannya dengan nama kota ini. Versi yang benar belum pernah dipastikan."
+      },
+      "peta": {
+        "judul": "pertemuan tiga sungai",
+        "titik": "PONTIANAK"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "stempel": "BELUM TERPECAHKAN",
+      "teks": "Kesimpulan. Berkas ini belum terpecahkan.",
+      "label": "ASAL NAMA: EMPAT VERSI"
+    },
+    {
+      "panel": "istana_malam",
+      "teks": "Yang pasti, istana dan masjid itu masih berdiri di tepi sungai."
+    },
+    {
+      "panel": "istana_malam",
+      "bisik": true,
+      "teks": "Dan kota itu... tetap memakai nama hantunya."
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "detikKalimantan, Nama Pontianak dan Cerita Kuntilanak",
+      "url": "https://www.detik.com/kalimantan/budaya/d-8578866/nama-pontianak-dan-cerita-kuntilanak"
+    },
+    {
+      "nama": "detikSulsel, 2 Versi Pontianak yang Dikaitkan dengan Kuntilanak oleh Antropolog Jerman",
+      "url": "https://www.detik.com/sulsel/berita/d-6590228/2-versi-pontianak-yang-dikaitkan-dengan-kuntilanak-oleh-antropolog-jerman"
+    },
+    {
+      "nama": "GoodNewsFromIndonesia, Dari Hantu hingga Khatulistiwa",
+      "url": "https://www.goodnewsfromindonesia.id/2024/09/06/dari-hantu-hingga-khatulistiwa-mengungkap-kisah-unik-asal-usul-kota-pontianak"
+    },
+    {
+      "nama": "detikKalimantan, Sejarah Kota Pontianak yang Berulang Tahun ke-254",
+      "url": "https://www.detik.com/kalimantan/wisata/d-8174793/sejarah-kota-pontianak-yang-berulang-tahun-ke-254"
+    },
+    {
+      "nama": "JSTOR Daily, The Indonesian Frontier Town Named for a Jungle Vampire",
+      "url": "https://daily.jstor.org/the-indonesian-frontier-town-named-for-a-jungle-vampire"
+    },
+    {
+      "nama": "Wikipedia, Syarif Abdurrahman Alkadrie",
+      "url": "https://en.wikipedia.org/wiki/Syarif_Abdurrahman_Alkadrie"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau kamu yang menamai... *pilih versi mana?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Kota yang Dinamai dari Hantu 🔎 Berkas Kasus #02 | Legenda Asal Usul Pontianak",
+    "made_for_kids": false,
+    "deskripsi": "Sebuah ibu kota provinsi di Indonesia konon dinamai dari hantu. Berkas Kasus #02 menelusuri legenda asal-usul nama Pontianak: meriam yang ditembakkan ke hutan pada 1771, dan empat teori tentang dari mana nama itu sebenarnya berasal.\n\nIni adalah penceritaan ulang legenda rakyat dari berbagai sumber, bukan fakta sejarah yang sudah terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- detikKalimantan: Nama Pontianak dan Cerita Kuntilanak\n- detikSulsel: 2 Versi Pontianak yang Dikaitkan dengan Kuntilanak oleh Antropolog Jerman\n- GoodNewsFromIndonesia: Dari Hantu hingga Khatulistiwa\n- detikKalimantan: Sejarah Kota Pontianak yang Berulang Tahun ke-254\n- JSTOR Daily: The Indonesian Frontier Town Named for a Jungle Vampire\n- Wikipedia: Syarif Abdurrahman Alkadrie\n\n#legenda #pontianak #kuntilanak #berkaskasus #misteri #glitchplaymistis",
+    "channel": "Glitchplay Mistis"
+  },
+  "tiktok": {
+    "caption": "Ada ibu kota provinsi di Indonesia yang namanya diambil dari nama hantu. 👻🔎 Berkas Kasus #02\n\nMeriam ditembakkan ke hutan tahun 1771... dan 4 teori asal nama kota ini. Kamu pilih versi yang mana?\n\nLegenda rakyat, diceritakan ulang dari berbagai sumber, bukan fakta yang sudah terbukti.\n\n#legenda #pontianak #kuntilanak #misteri #sejarah #berkaskasus #fyp"
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-02-pontianak/mistis-kasus-02-pontianak-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-02-pontianak/mistis-kasus-02-pontianak-tiktok.mp4",
+  "video_durasi": 162.0,
+  "thumb": "video/horor/kasus-02-pontianak.png",
+  "postdun": {
+    "post": "80ef7b00-8264-4cda-9757-e05f87768724",
+    "status": "terjadwal",
+    "jam": "2026-12-12T21:00:00+07:00",
+    "channel": "YouTube Glitchplay Mistis (Shorts)"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "user",
+    "catatan": [
+      "Video final dicek user di chat lalu disetujui dijadwalkan 12 Des 21:00 WIB."
+    ]
+  }
+}
