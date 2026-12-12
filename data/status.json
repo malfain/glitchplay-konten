@@ -56,9 +56,9 @@
       "t": "2026-12-12T06:08:03+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-13",
-      "t": "2026-12-13T05:11:37+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-13T05:28:15+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T05:28:15+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-13T05:20:57+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru asteroid: ditabrak NA"
+    },
+    {
+      "t": "2026-12-13T05:11:39+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 6 fakta seru kelelawar: satu-satun"
+    },
     {
       "t": "2026-12-13T05:11:37+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-12T05:12:19+07:00",
       "agen": "asisten",
       "pesan": "Render 2 video untuk 2026-12-12"
-    },
-    {
-      "t": "2026-12-12T05:10:01+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
-    },
-    {
-      "t": "2026-12-12T05:10:01+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten lolos QC"
-    },
-    {
-      "t": "2026-12-12T05:10:01+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah selesai"
     }
   ],
-  "updated_at": "2026-12-13T05:11:37+07:00",
+  "updated_at": "2026-12-13T05:28:15+07:00",
   "kesimpulan_t": "2026-12-13T05:09:42+07:00"
 }
