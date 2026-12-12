@@ -194,6 +194,8 @@ TRUCK = "1145.mp3"         # diesel truck engine
 NIGHT = "1470.mp3"         # nocturnal insects
 CHAIN = "0615.mp3"         # small chain
 GRAVEL = "3202.mp3"        # footsteps on gravel
+CANNON = "wikimedia/01_Salute_Cannon_Reveille.ogg"                    # public domain
+RIVER = "wikimedia/433589_jackthemurray_stream-river-water-up-close.wav"  # CC0
 
 
 def onsets(name, thr=0.25, gap=0.06):
@@ -260,12 +262,16 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
                 H.place(amb, squeaks[k % 2], x, 0.12)
                 x += 2.2 + (k % 3) * 0.6
                 k += 1
+    # the cannon: the real shot of "01 Salute Cannon Reveille" (Wikimedia Commons, public domain), without the bugle
+    cannon = seg(CANNON, 0.12, 2.7, fade=0.4)
     for x in B.get("cannon", []):
-        H.place(amb, H.sfx("oga/wood_slam_03.ogg"), x, 0.9)
-        H.place(amb, H.sfx("oga/wood_hit_09.ogg"), x + 0.02, 0.6)
+        H.place(amb, H.reverb(cannon, 0.35, 1.2), x - 0.12, 0.85)
+    # the river: a real stream recording (CC0, jackthemurray), low-passed and low so it sounds wide and far, not babbling
+    river_ids = ("hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam")
+    if any(p["id"] in river_ids for p in panels):
+        water = H.lp(H.loop_bed(H.sfx(RIVER), n), 0.12)
+        amb += 0.07 * water * H.mask(n, sp(river_ids) + sp(("hutan_malam", "tiga_sungai"), 0.7), 1.2)
     gong = seg(GONG, 0.0, 9.0, fade=1.5)
-    for x in B.get("cannon", []):
-        H.place(amb, gong, x, 0.5)
     for at, g in [(0.25, 0.32), (B.get("gong_fall"), 0.28), (cut + 0.05, 0.42)]:
         if at:
             H.place(amb, gong, at, g)

@@ -207,7 +207,8 @@ SFX_USED = ["0015.wav", "0179.wav", "0373.wav", "0374.wav", "0881.wav", "1094.wa
             # Berkas Kasus (BigSoundBank CC0; gamelan from Wikimedia Commons: gong = Artistic License 2.0, Digitópia / Casa
             # da Música CDM Gamelan Sample Library; ensemble = CC BY 4.0, RTB45 — credit both in the description)
             "1065.mp3", "2844.mp3", "0785.mp3", "0115.mp3", "1145.mp3", "1470.mp3", "0615.mp3", "3202.mp3",
-            "gamelan/gong_GAf_casa_da_musica.ogg", "gamelan/gamelan_angka_1_kraton_ngayogyakarta.ogg"]
+            "gamelan/gong_GAf_casa_da_musica.ogg", "gamelan/gamelan_angka_1_kraton_ngayogyakarta.ogg",
+            "wikimedia/01_Salute_Cannon_Reveille.ogg", "wikimedia/433589_jackthemurray_stream-river-water-up-close.wav"]
 PACK = "horor-assets.tar.gz"
 REPO = "malfain/glitchplay-konten"
 
