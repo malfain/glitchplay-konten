@@ -127,9 +127,9 @@
       "t": "2026-12-12T12:08:42+07:00"
     },
     "gk_animator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "selesai",
+      "aktivitas": "1 animasi 2026-12-13 jadi",
+      "t": "2026-12-12T12:17:21+07:00"
     },
     "gk_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T12:17:21+07:00",
+      "agen": "gk_animator",
+      "pesan": "1 animasi 2026-12-13 jadi"
+    },
+    {
+      "t": "2026-12-12T12:10:40+07:00",
+      "agen": "gk_animator",
+      "pesan": "Render animasi 3D: Guess the Animal!"
+    },
     {
       "t": "2026-12-12T12:08:42+07:00",
       "agen": "gk_bahasa",
@@ -452,18 +462,8 @@
       "t": "2026-12-12T04:09:49+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/3: Akhirat Eps 20: Cahaya orang berim"
-    },
-    {
-      "t": "2026-12-12T04:09:47+07:00",
-      "agen": "asisten",
-      "pesan": "Render 3 video untuk 2026-12-12"
-    },
-    {
-      "t": "2026-12-12T04:07:58+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Sirah] QC Eps 20-22 lulus"
     }
   ],
-  "updated_at": "2026-12-12T12:08:42+07:00",
+  "updated_at": "2026-12-12T12:17:21+07:00",
   "kesimpulan_t": "2026-12-12T06:10:11+07:00"
 }

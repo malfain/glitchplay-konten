@@ -147,7 +147,25 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; '100 ft', 'tons' and '200 lb' on cards match lines and description; 'teeny tiny' kept as child-friendly; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-13/01-guess-blue-whale.jpg",
+      "video_durasi": 94.2,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live in the big, big ocean. I swim all day long.",
+        "Glitchy: A swimmer! Give us another clue!",
+        "Bubbles: Clue 2! I am the biggest animal that has ever lived. I am even bigger than a dinosaur!",
+        "Glitchy: Bigger than a dinosaur? Wow! One more clue, please!",
+        "Bubbles: Clue 3! I eat teeny tiny food, but I eat a LOT of it. Then I blow water high into the sky!",
+        "Narrator: It's a blue whale!",
+        "Glitchy: A blue whale! It is so big! How big is it, Bubbles?",
+        "Bubbles: A blue whale can be about 100 feet long. That is as long as three school buses!",
+        "Narrator: Blue whales have no teeth. They eat tiny shrimp-like animals called krill. A blue whale eats tons of krill every day!",
+        "Bubbles: A baby blue whale is called a calf. It drinks its mom's milk and grows fast. It can gain about 200 pounds in one day!",
+        "Glitchy: Two hundred pounds a day? That is like getting bigger while I take a nap!",
+        "Narrator: Blue whales sing deep, low songs in the ocean. Let's keep the sea clean and quiet for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-13/kids-2026-12-13-01-guess-blue-whale.mp4"
     }
   ]
 }
