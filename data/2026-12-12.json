@@ -729,7 +729,13 @@
       "foto_slides": [
         "video/2026-12-12/06-judas-game-baru-kreator-bioshock-rilis-2.jpg",
         "video/2026-12-12/06-judas-game-baru-kreator-bioshock-rilis-2-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "e56fee7e-000d-4546-9778-ac1c1c1fabc0",
+        "t": "2026-12-12T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-12T22:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -784,7 +790,13 @@
       "foto_slides": [
         "video/2026-12-12/07-the-lord-of-the-rings-legolas-diumumkan.jpg",
         "video/2026-12-12/07-the-lord-of-the-rings-legolas-diumumkan-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "4da37395-bef8-47a4-ad68-278b40bcbf1c",
+        "t": "2026-12-12T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T07:20:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -841,7 +853,13 @@
       "foto_slides": [
         "video/2026-12-12/08-resident-evil-veronica-dapat-trailer-bar.jpg",
         "video/2026-12-12/08-resident-evil-veronica-dapat-trailer-bar-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "b9bde651-cf83-437c-999b-eb4653f2f9ae",
+        "t": "2026-12-12T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T10:20:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -896,7 +914,13 @@
       "foto_slides": [
         "video/2026-12-12/09-rumor-transfer-mpl-id-s19-kiboy-dikaitka.jpg",
         "video/2026-12-12/09-rumor-transfer-mpl-id-s19-kiboy-dikaitka-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "c8f0f218-6914-49f6-8db8-a9c2ca2f6e89",
+        "t": "2026-12-12T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T14:20:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -951,7 +975,13 @@
       "foto_slides": [
         "video/2026-12-12/10-shinji-mikami-umumkan-project-sanguis-da.jpg",
         "video/2026-12-12/10-shinji-mikami-umumkan-project-sanguis-da-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "2ffbc8bb-c3fa-451e-a5aa-8b97d41951ac",
+        "t": "2026-12-12T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T18:20:00+07:00"
+      }
     }
   ]
 }
