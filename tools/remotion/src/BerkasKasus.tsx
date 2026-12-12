@@ -58,6 +58,8 @@ export const berkasSchema = z.object({
     riset: z.object({ judul: z.string(), isi: z.string() }).optional(),
     peta: z.object({ judul: z.string(), titik: z.string() }).optional(),
     pelaku: z.boolean().optional(),
+    // scene library parameters (Berkas Kasus otomatis): waktu, kabut, lampu, sekilas, penanda, sosok, label
+    param: z.record(z.string(), z.any()).optional(),
   })),
   beats: z.object({ cards: z.array(z.number()), stamps: z.array(z.number()), nums: z.array(z.any()), glitches: z.array(z.object({ t: z.number(), d: z.number() })),
     pins: z.array(z.number()), cut: z.number(), endStart: z.number(), fileCard: z.number() }),
@@ -392,7 +394,8 @@ const House: React.FC<{ p: V3; rot?: number; lit?: number; s?: number; wall?: st
 );
 
 // ---------------------------------------------------------------- diorama scenes
-type SceneArgs = { t: number; lt: number; d: number; P: BerkasProps; idx: number[]; k: number };
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type SceneArgs = { t: number; lt: number; d: number; P: BerkasProps; idx: number[]; k: number; par?: Record<string, any> };
 
 const HookPendopo: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
   const second = P.lines[idx[1] ?? idx[0]]?.start ?? NEVER;
@@ -794,6 +797,307 @@ const IstanaMalam: React.FC<SceneArgs> = ({ t, lt, d, P, idx }) => {
   );
 };
 
+// ---------------------------------------------------------------- the scene library (Berkas Kasus otomatis)
+// Every scene: an isometric diorama with real shadows and practical lights. Shared parameters on the panel's lines
+// ("param"): waktu malam|senja|pagi, kabut 0..1, lampu 0..1 (practical lights), sekilas "<word>" (the ghost glimpsed at
+// the scene's spot on that word), penanda [{n, kata}] (red numbered markers at the scene's marker spots), sosok
+// "siluet"|"warga"|"saksi" (a figure at the scene's figure spot), label (a small place tag on screen).
+type Waktu = "malam" | "senja" | "pagi";
+const SKY: Record<Waktu, { hemi: [string, string, number]; key: [string, number]; bg: string; expo: number }> = {
+  malam: { hemi: ["#6a80c4", "#141822", 1.4], key: ["#b8c6ff", 2.4], bg: "radial-gradient(circle at 50% 38%, #1d2540 0%, #0c0f1a 55%, #050608 100%)", expo: 1.7 },
+  senja: { hemi: ["#d9a0a8", "#2a1c22", 1.3], key: ["#ffb27a", 2.6], bg: "radial-gradient(circle at 50% 30%, #c86a5a 0%, #4a2a40 50%, #120a12 100%)", expo: 1.35 },
+  pagi: { hemi: ["#cfd8e4", "#4a4438", 1.5], key: ["#fff1dc", 2.4], bg: "radial-gradient(circle at 50% 40%, #a9b4bf, #5d6873 80%)", expo: 1.1 },
+};
+export const sceneBg = (id: string, par: Record<string, unknown>) =>
+  SKY[(par.waktu as Waktu) ?? (id === "pagi_ditemukan" ? "pagi" : "malam")]?.bg ?? SKY.malam.bg;
+export const sceneExpo = (id: string, par: Record<string, unknown>) =>
+  SKY[(par.waktu as Waktu) ?? (id === "pagi_ditemukan" ? "pagi" : "malam")]?.expo ?? 1.7;
+const Stage: React.FC<{ t: number; lt: number; d: number; par: Record<string, unknown>; target: V3; zoom: [number, number]; az?: number; el?: number; children: React.ReactNode }> = ({ t, lt, d, par, target, zoom, az, el, children }) => {
+  const w = SKY[(par.waktu as Waktu) ?? "malam"] ?? SKY.malam;
+  const push = interpolate(lt, [0, d], [0, 1], ease);
+  const kabut = Number(par.kabut ?? 0.4);
+  return (
+    <>
+      <IsoCam t={t} target={target} zoom={lerp(zoom[0], zoom[1], push)} az={az} el={el} />
+      <hemisphereLight args={[w.hemi[0], w.hemi[1], w.hemi[2]]} />
+      <directionalLight position={[8, 6, 10]} color={w.hemi[0]} intensity={0.6} />
+      <directionalLight position={(par.waktu === "senja" ? [-14, 6, -6] : [-11, 16, -6]) as V3} color={w.key[0]} intensity={w.key[1]} castShadow shadow-mapSize={[2048, 2048]}
+        shadow-camera-left={-16} shadow-camera-right={16} shadow-camera-top={16} shadow-camera-bottom={-16} shadow-bias={-0.0006} />
+      {(par.waktu ?? "malam") === "malam" ? <><Moon /><Stars /></> : null}
+      {children}
+      {kabut > 0 ? <Mist t={t} y={0.3} w={22} n={Math.round(4 + kabut * 8)} o={0.08 + kabut * 0.12} /> : null}
+    </>
+  );
+};
+const lamp = (par: Record<string, unknown>) => Number(par.lampu ?? ((par.waktu ?? "malam") === "malam" ? 1 : 0.2));
+const Grave: React.FC<{ p: V3; rot?: number }> = ({ p, rot = 0 }) => (
+  <group position={p} rotation={[0, rot, 0]}>
+    <Bx p={[0, 0.12, 0]} s={[0.7, 0.24, 1.6]} c="#3a3a34" />
+    <Bx p={[0, 0.26, 0]} s={[0.6, 0.06, 1.5]} c="#4b4538" />
+    {[-0.62, 0.62].map((z) => <Bx key={z} p={[0, 0.5, z]} s={[0.28, 0.6, 0.1]} c="#cfc8b8" />)}
+  </group>
+);
+const Kamboja: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
+  <group position={p} scale={s}>
+    <Cyl p={[0, 0.8, 0]} r={0.12} r2={0.08} h={1.6} c="#5a4a3a" />
+    {[[0.4, 1.7, 0], [-0.35, 1.8, 0.2], [0, 2.0, -0.3]].map(([x, y, z], i) => (
+      <group key={i} position={[x, y, z]}>
+        <mesh castShadow><icosahedronGeometry args={[0.45, 0]} /><T c="#22352a" /></mesh>
+        {Array.from({ length: 5 }).map((_, j) => <Glow key={j} p={[Math.sin(j * 2.1) * 0.35, 0.25 + (j % 2) * 0.1, Math.cos(j * 2.1) * 0.35]} s={[0.07, 0.05, 0.07]} c="#efe8d8" o={0.85} />)}
+      </group>
+    ))}
+  </group>
+);
+const Makam: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 0.8, 0.3]} zoom={[86, 106]} el={0.5}>
+    <Slab w={16} d={16} top="#1f2a20" />
+    {Array.from({ length: 12 }).map((_, i) => <Grave key={i} p={[-3.6 + (i % 4) * 2.4, 0, -3.2 + Math.floor(i / 4) * 2.8]} rot={(random(`gr${i}`) - 0.5) * 0.2} />)}
+    <Kamboja p={[-5.2, 0, 3.6]} s={1.2} /><Kamboja p={[5.0, 0, -4.4]} s={1.1} /><Kamboja p={[4.6, 0, 3.8]} s={0.9} />
+    <Fence from={[-6.8, 0, -6.8]} to={[6.8, 0, -6.8]} c="#3d3a30" /><Fence from={[-6.8, 0, -6.8]} to={[-6.8, 0, 6.8]} c="#3d3a30" />
+    <Lamp p={[2.2, 0, 5.6]} i={lamp(par)} />
+    <Tree p={[-6.4, 0, -5.6]} s={1.4} />
+  </Stage>
+);
+const SumurTua: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 0.9, 0]} zoom={[120, 150]} el={0.48}>
+    <Slab w={14} d={14} top="#25301f" />
+    <group>
+      <mesh position={[0, 0.45, 0]} castShadow receiveShadow><cylinderGeometry args={[0.9, 0.95, 0.9, 20, 1, true]} /><T c="#6a665c" side={THREE.DoubleSide} /></mesh>
+      <mesh position={[0, 0.9, 0]} rotation={[-PI / 2, 0, 0]}><ringGeometry args={[0.78, 0.95, 24]} /><T c="#7a766a" /></mesh>
+      <mesh position={[0, 0.5, 0]} rotation={[-PI / 2, 0, 0]}><circleGeometry args={[0.8, 24]} /><meshBasicMaterial color="#020203" /></mesh>
+      {[-0.95, 0.95].map((x) => <Bx key={x} p={[x, 1.3, 0]} s={[0.12, 1.6, 0.12]} c="#4a3626" />)}
+      <Bx p={[0, 2.05, 0]} s={[2.1, 0.12, 0.12]} c="#4a3626" />
+      <Bx p={[0, 2.35, 0]} s={[2.4, 0.06, 1.3]} c="#3a2a22" rot={[0, 0, 0]} />
+      <Cyl p={[0.2, 1.55, 0]} r={0.015} h={0.9} c="#8a7a5a" />
+      <Cyl p={[0.2, 1.05, 0]} r={0.16} r2={0.12} h={0.26} c="#5a4a3a" />
+    </group>
+    {[[-3.5, -2.5], [3.2, -3.0], [-4.0, 3.0]].map(([x, z], i) => <Palm key={i} p={[x, 0, z]} s={0.9} />)}
+    <House p={[3.6, 0, 2.8]} rot={-0.6} lit={lamp(par)} s={1.1} />
+    <Lamp p={[-1.8, 0, 3.2]} i={lamp(par) * 0.7} />
+  </Stage>
+);
+const RumahAdat: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.6, 0]} zoom={[86, 108]} el={0.45}>
+    <Slab w={16} d={16} top="#222c20" />
+    <group>
+      {Array.from({ length: 5 }).map((_, i) => [-1.4, 1.4].map((z) => <Cyl key={`${i}${z}`} p={[-2.4 + i * 1.2, 0.6, z]} r={0.1} h={1.2} c="#3a2a1c" />))}
+      <Bx p={[0, 1.25, 0]} s={[5.6, 0.12, 3.4]} c="#5a3e28" />
+      <Bx p={[0, 2.05, -0.2]} s={[5.2, 1.5, 2.6]} c="#6d4e34" />
+      {[-1.8, -0.6, 0.6, 1.8].map((x) => <Glow key={x} p={[x, 2.1, 1.11]} s={[0.5, 0.6, 0.02]} c={lamp(par) > 0.1 ? "#ffc773" : "#1b1d22"} o={0.4 + 0.6 * lamp(par)} />)}
+      <Roof p={[0, 2.8, -0.2]} w={1.7} h={1.6} c="#2e2520" sx={2.0} />
+      {[-1, 1].map((sx) => <Bx key={sx} p={[sx * 0.5, 0.65, 2.0]} s={[0.9, 0.08, 0.3]} c="#4a3324" rot={[-0.6, 0, 0]} />)}
+      <pointLight position={[0, 2.1, 2.3]} color="#ff9e4a" intensity={4 * lamp(par)} distance={6} decay={1.5} />
+    </group>
+    <Tree p={[-5.5, 0, -4]} s={1.5} /><Palm p={[5.2, 0, -3.4]} s={1.1} /><Tree p={[5.6, 0, 4.2]} s={1.1} />
+    <Lamp p={[-2.2, 0, 4.6]} i={lamp(par) * 0.8} />
+  </Stage>
+);
+const Jembatan: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 0.9, 0]} zoom={[78, 98]} el={0.48}>
+    <Water t={t} w={6} d={30} />
+    <Jungle x0={-3.2} x1={-12} z={0} depth={30} seed="jb1" dense={0.15} />
+    <Jungle x0={3.2} x1={12} z={0} depth={30} seed="jb2" dense={0.15} />
+    <group position={[0, 0, 0]}>
+      {Array.from({ length: 22 }).map((_, i) => <Bx key={i} p={[-4.2 + i * 0.4, 0.9, 0]} s={[0.36, 0.06, 1.4]} c={i % 3 ? "#5a4430" : "#4a3626"} />)}
+      {[-0.72, 0.72].map((z) => <Bx key={z} p={[0, 1.4, z]} s={[8.8, 0.06, 0.06]} c="#3a2a1c" />)}
+      {Array.from({ length: 6 }).map((_, i) => [-0.72, 0.72].map((z) => <Bx key={`${i}${z}`} p={[-4 + i * 1.6, 1.1, z]} s={[0.08, 0.6, 0.08]} c="#3a2a1c" />))}
+      {[-2.2, 2.2].map((x) => <Cyl key={x} p={[x, 0.3, 0]} r={0.15} h={1.3} c="#2e2218" />)}
+    </group>
+    <Lamp p={[3.8, 0, -1.2]} i={lamp(par)} />
+  </Stage>
+);
+// a village road at night under a huge banyan: a thick trunk, buttress roots, aerial roots, a dark canopy
+const Banyan: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
+  <group position={p}>
+    <Cyl p={[0, 2.2, 0]} r={1.0} r2={0.7} h={4.4} c="#3a3128" seg={12} />
+    {[0, 1.3, 2.5, 3.8, 5.0].map((a, i) => <mesh key={i} position={[Math.sin(a) * 0.9, 0.35, Math.cos(a) * 0.9]} rotation={[Math.cos(a) * 0.6, 0, -Math.sin(a) * 0.6]} castShadow><cylinderGeometry args={[0.12, 0.32, 1.2, 8]} /><T c="#3a3128" /></mesh>)}
+    {[[0, 6.2, 0, 3.4], [-2.6, 5.6, 0.8, 2.6], [2.4, 5.7, -0.6, 2.7], [0.6, 5.8, 2.2, 2.4], [-0.8, 5.9, -2.3, 2.5], [1.5, 6.9, 0.7, 2.1]].map(([x, y, z, r], i) => (
+      <mesh key={i} position={[x, y, z]} scale={[1, 0.62, 1]} castShadow><icosahedronGeometry args={[r, 1]} /><T c="#16231a" /></mesh>
+    ))}
+    {Array.from({ length: 40 }).map((_, i) => {
+      const x = (random(`bx${i}`) - 0.5) * 5.5, z = (random(`bz${i}`) - 0.5) * 4.5, l = 1.8 + random(`bl${i}`) * 3;
+      return <mesh key={i} position={[x, 5.2 - l / 2, z]} rotation={[0, 0, Math.sin(t * 0.3 + i) * 0.02]}><cylinderGeometry args={[0.01, 0.025, l, 5]} /><T c="#2a241d" /></mesh>;
+    })}
+  </group>
+);
+const JalanBeringin: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.6, 0]} zoom={[70, 88]} el={0.42}>
+    <Slab w={18} d={18} top="#1d281e" />
+    <Bx p={[2.2, 0.02, 0]} s={[2.4, 0.06, 18]} c="#3a342a" cast={false} />
+    <Banyan p={[-2.4, 0, -1.0]} t={t} />
+    {Array.from({ length: 30 }).map((_, i) => <Bx key={i} p={[4.0, 0.7, -8 + i * 0.55]} s={[0.05, 1.4, 0.05]} c="#3f3a26" />)}
+    <Lamp p={[3.6, 0, 3.4]} i={lamp(par) * 0.7} />
+    <House p={[6.8, 0, -4.5]} rot={-PI / 2} lit={lamp(par)} />
+  </Stage>
+);
+// a long old school building (classrooms with windows), a flagpole, a yard
+const SekolahTua: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.2, 0]} zoom={[70, 88]} el={0.45}>
+    <Slab w={18} d={16} top="#2a2c24" />
+    <group position={[0, 0, -2.5]}>
+      <Bx p={[0, 0.2, 0]} s={[12.4, 0.4, 3.6]} c="#5d5a54" />
+      <Bx p={[0, 1.5, -0.4]} s={[12, 2.2, 2.6]} c="#d8cfa9" />
+      <Bx p={[0, 0.85, -0.4]} s={[12.04, 0.9, 2.64]} c="#3e6a55" />
+      {Array.from({ length: 6 }).map((_, i) => (
+        <group key={i} position={[-5 + i * 2, 0, 0.92]}>
+          <Bx p={[-0.45, 1.05, 0]} s={[0.6, 1.5, 0.05]} c="#5a3e28" />
+          <Glow p={[0.4, 1.6, 0]} s={[0.8, 0.7, 0.02]} c={i === 3 && lamp(par) > 0.1 ? "#d9e6ff" : "#141a26"} o={0.9} />
+        </group>
+      ))}
+      <Bx p={[0, 2.7, 0.4]} s={[12.6, 0.12, 3.6]} c="#3a2a22" />
+      <Roof p={[0, 2.7, -0.4]} w={1.6} h={1.7} c="#5a2a22" sx={3.9} />
+      {Array.from({ length: 7 }).map((_, i) => <Bx key={i} p={[-6 + i * 2, 1.4, 1.9]} s={[0.15, 2.6, 0.15]} c="#e6e0d0" />)}
+      {lamp(par) > 0.1 ? <pointLight position={[1.4, 1.6, 2.0]} color="#cfe0ff" intensity={4 * lamp(par)} distance={6} decay={1.5} /> : null}
+    </group>
+    <Cyl p={[-4, 2.2, 3.5]} r={0.04} h={4.4} c="#bbb" />
+    <Bx p={[-3.55, 4.1, 3.5]} s={[0.8, 0.5, 0.02]} c="#b4232a" /><Bx p={[-3.55, 3.85, 3.5]} s={[0.8, 0.0, 0.02]} c="#eee" />
+    <Tree p={[6.2, 0, 3.5]} s={1.4} /><Tree p={[-7, 0, 4.2]} s={1.2} />
+    <Lamp p={[2.5, 0, 4.4]} i={lamp(par) * 0.8} />
+  </Stage>
+);
+// an old colonial hospital ward: long white building with a red roof and an arcade, a lamp-lit entrance
+const RumahSakit: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.3, 0]} zoom={[70, 88]} el={0.45}>
+    <Slab w={18} d={16} top="#263026" />
+    <group position={[0, 0, -2.2]}>
+      <Bx p={[0, 0.15, 0]} s={[12.6, 0.3, 4.4]} c="#6a665e" />
+      <Bx p={[0, 1.6, -0.6]} s={[12, 2.6, 3]} c="#e4e2da" />
+      {Array.from({ length: 9 }).map((_, i) => <Bx key={i} p={[-5.6 + i * 1.4, 1.3, 1.55]} s={[0.22, 2.3, 0.22]} c="#eeece4" />)}
+      <Bx p={[0, 2.55, 1.55]} s={[12.2, 0.3, 0.3]} c="#eeece4" />
+      {Array.from({ length: 8 }).map((_, i) => <Glow key={i} p={[-4.9 + i * 1.4, 1.6, 0.92]} s={[0.55, 1.0, 0.02]} c={(i === 2 || i === 6) && lamp(par) > 0.1 ? "#e8f0d8" : "#18201c"} o={0.9} />)}
+      <Roof p={[0, 2.9, -0.2]} w={1.9} h={1.9} c="#7a2a22" sx={3.4} />
+      <Glow p={[0, 1.9, 1.75]} s={[1.2, 0.3, 0.04]} c="#c4161c" o={0.35 + 0.4 * lamp(par)} />
+      <pointLight position={[0, 1.8, 2.8]} color="#e8f0d8" intensity={5 * lamp(par)} distance={7} decay={1.5} />
+    </group>
+    <Tree p={[-7.2, 0, 3.2]} s={1.3} /><Palm p={[7, 0, 3.4]} s={1.0} />
+    <Lamp p={[3.2, 0, 4.4]} i={lamp(par) * 0.8} />
+  </Stage>
+);
+// a beach at night: the sea with breaking foam lines, wet sand, beached fishing boats, palms
+const PantaiMalam: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 0.6, 0]} zoom={[70, 86]} el={0.45}>
+    <Water t={t} w={40} d={14} p={[0, -0.05, -6]} />
+    {Array.from({ length: 4 }).map((_, i) => {
+      const k = ((t * 0.12 + i / 4) % 1);
+      return <mesh key={i} rotation={[-PI / 2, 0, 0]} position={[0, 0.02, -1 - k * 5]}><planeGeometry args={[30, 0.08 + 0.1 * (1 - k)]} /><meshBasicMaterial color="#e9f0ff" transparent opacity={0.35 * (1 - k)} toneMapped={false} /></mesh>;
+    })}
+    <Bx p={[0, -0.1, 5]} s={[40, 0.3, 12]} c="#7a6a50" />
+    <Bx p={[0, -0.04, 0.4]} s={[40, 0.1, 1.6]} c="#4e4434" cast={false} />
+    <Boat p={[-2.4, 0.08, 3.2]} rot={1.2} t={0} lantern={lamp(par) * 0.6} cabin={false} />
+    <Boat p={[1.8, 0.08, 4.2]} rot={1.5} t={0} lantern={0} cabin={false} />
+    {[[-7, 6], [-4.5, 8], [5, 6.5], [7.5, 8.2]].map(([x, z], i) => <Palm key={i} p={[x, 0, z]} s={1.2} />)}
+  </Stage>
+);
+// a mountain slope with a forest path climbing into the mist
+const GunungHutan: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={{ kabut: 0.8, ...par }} target={[0, 2.4, -2.5]} zoom={[50, 62]} el={0.5}>
+    <Slab w={18} d={18} top="#1d2a1f" />
+    {[0, 1, 2, 3].map((i) => <Bx key={i} p={[0, 0.35 + i * 0.7, -2 - i * 2.4]} s={[18, 0.7 + i * 1.4, 3]} c={["#1f2c21", "#213024", "#233325", "#253627"][i]} />)}
+    <mesh position={[3, 6, -14]}><coneGeometry args={[9, 12, 6]} /><T c="#151b2b" /></mesh>
+    {Array.from({ length: 14 }).map((_, i) => <Bx key={i} p={[Math.sin(i * 0.7) * 1.3, 0.05 + Math.floor(i / 3.5) * 0.7, 6 - i * 0.95]} s={[0.9, 0.06, 0.9]} c="#3a352d" cast={false} />)}
+    {Array.from({ length: 22 }).map((_, i) => {
+      const x = (random(`gh${i}`) - 0.5) * 16, z = 6 - random(`gz${i}`) * 14, y = Math.max(0, Math.min(2.4, (2 - z) * 0.3));
+      return Math.abs(x - Math.sin(i) * 1.3) < 1.4 ? null : <Tree key={i} p={[x, y, z]} s={1.0 + random(`gs${i}`) * 0.6} />;
+    })}
+  </Stage>
+);
+// a night market: stalls with striped awnings, strings of bulbs, a few people
+const PasarMalam: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => {
+  const cols = ["#b4232a", "#2f5d8a", "#c9a43a", "#2a8a5a"];
+  return (
+    <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.2, 0]} zoom={[78, 96]} el={0.45}>
+      <Slab w={16} d={16} top="#2c2a26" />
+      {Array.from({ length: 6 }).map((_, i) => {
+        const x = -4.5 + (i % 3) * 4.5, z = i < 3 ? -2.4 : 2.4;
+        return (
+          <group key={i} position={[x, 0, z]} rotation={[0, i < 3 ? 0 : PI, 0]}>
+            <Bx p={[0, 0.45, 0]} s={[2.4, 0.9, 1.0]} c="#5a4430" />
+            {[-1.1, 1.1].map((xx) => <Bx key={xx} p={[xx, 1.1, -0.4]} s={[0.06, 2.2, 0.06]} c="#2a2a2a" />)}
+            <Bx p={[0, 2.15, 0.1]} s={[2.6, 0.05, 1.6]} c={cols[i % 4]} rot={[0.25, 0, 0]} />
+            <Glow p={[0, 1.8, 0.3]} s={[0.12, 0.12, 0.12]} c="#ffd28a" />
+            <pointLight position={[0, 1.6, 0.6]} color="#ffb766" intensity={4 * lamp(par)} distance={4.5} decay={1.6} />
+          </group>
+        );
+      })}
+      {Array.from({ length: 24 }).map((_, i) => <Glow key={i} p={[-6 + i * 0.52, 2.7 + Math.sin(i * 0.52) * 0.25, 0]} s={[0.08, 0.08, 0.08]} c={["#ffd28a", "#ff8a7a", "#9fd0ff"][i % 3]} o={lamp(par) > 0.1 ? 1 : 0.3} />)}
+      <Avatar role="bayu" clip="m_idle_look_around_01" time={t} position={[-1.2, 0, 0.6]} rotation={[0, 0.6, 0]} look={MATTE} />
+      <Avatar role="sari" clip="f_idle_look_around_01" time={t + 2} position={[1.6, 0, -0.4]} rotation={[0, -2.4, 0]} look={MATTE} />
+    </Stage>
+  );
+};
+// an old railway halt: rails and sleepers, a small station with a clock, a lamp post, an old carriage
+const StasiunTua: React.FC<SceneArgs> = ({ t, lt, d, par = {} }) => (
+  <Stage t={t} lt={lt} d={d} par={par} target={[0, 1.1, 0]} zoom={[70, 88]} el={0.45}>
+    <Slab w={18} d={16} top="#262a24" />
+    <Bx p={[0, 0.05, 2.6]} s={[18, 0.1, 2.4]} c="#3a3630" />
+    {Array.from({ length: 30 }).map((_, i) => <Bx key={i} p={[-8.7 + i * 0.6, 0.13, 2.6]} s={[0.18, 0.06, 2.0]} c="#3a2a1c" />)}
+    {[2.0, 3.2].map((z) => <Bx key={z} p={[0, 0.2, z]} s={[18, 0.06, 0.07]} c="#8a8a8a" />)}
+    <Bx p={[0, 0.3, -0.2]} s={[10, 0.6, 2.6]} c="#6a665e" />
+    <group position={[0, 0.6, -1.4]}>
+      <Bx p={[0, 1.1, 0]} s={[5, 2.2, 2.2]} c="#cfc6a8" />
+      {[-1.6, 0, 1.6].map((x) => <Glow key={x} p={[x, 1.1, 1.11]} s={[0.7, 1.0, 0.02]} c={x === 0 && lamp(par) > 0.1 ? "#ffd28a" : "#1b1d22"} o={0.9} />)}
+      <Roof p={[0, 2.2, 0.4]} w={1.6} h={0.9} c="#3a2a22" sx={2.4} />
+      <Clock3 p={[0, 2.0, 1.12]} />
+    </group>
+    <group position={[-5.6, 0.2, 2.6]}>
+      <Bx p={[0, 0.9, 0]} s={[4.2, 1.6, 1.6]} c="#4a3a2a" />
+      <Bx p={[0, 1.75, 0]} s={[4.3, 0.12, 1.7]} c="#2a2220" />
+      {[-1.4, -0.5, 0.4, 1.3].map((x) => <Glow key={x} p={[x, 1.1, 0.81]} s={[0.5, 0.4, 0.02]} c="#0f1218" o={0.9} />)}
+    </group>
+    <Lamp p={[3.6, 0.6, 0.6]} i={lamp(par)} />
+  </Stage>
+);
+const Clock3: React.FC<{ p: V3 }> = ({ p }) => (
+  <group position={p}>
+    <mesh><circleGeometry args={[0.28, 24]} /><meshBasicMaterial color="#ece4cc" toneMapped={false} /></mesh>
+    <Bx p={[0, 0.07, 0.01]} s={[0.03, 0.16, 0.01]} c="#111" /><Bx p={[0.06, 0, 0.01]} s={[0.13, 0.03, 0.01]} c="#111" rot={[0, 0, 0.3]} />
+  </group>
+);
+
+// generic extras on any diorama: the ghost glimpse, numbered markers, a figure (from the panel's param)
+const SPOTS: Record<string, { ghost: [number, number, number, number]; markers: V3[]; figure: [number, number, number, number] }> = {
+  makam: { ghost: [1.2, 0, -0.4, 0.7], markers: [[-1.2, 0, 1.2], [2.4, 0, -1.8], [-3.6, 0, -3.2]], figure: [2.6, 0, 4.4, PI + 0.6] },
+  sumur_tua: { ghost: [0, 0.1, -1.6, 0.5], markers: [[1.2, 0, 0.6], [-1.6, 0, 1.0], [2.8, 0, 2.0]], figure: [-1.4, 0, 2.6, PI + 0.4] },
+  rumah_adat: { ghost: [-2.6, 1.3, 1.2, 0.6], markers: [[1.0, 0, 3.0], [-2.0, 0, 3.4], [3.2, 0, 1.4]], figure: [0.6, 0, 4.2, PI] },
+  jembatan: { ghost: [0.6, 0.93, 0, 1.4], markers: [[-2.4, 0.95, 0.4], [2.4, 0.95, -0.4], [4.4, 0, 1.2]], figure: [-3.6, 0.93, 0.1, PI / 2] },
+  jalan_beringin: { ghost: [-1.2, 0, 1.4, 0.7], markers: [[2.2, 0.05, 1.6], [0, 0, 2.6], [2.2, 0.05, -2.4]], figure: [2.2, 0.05, 4.6, PI] },
+  sekolah_tua: { ghost: [1.4, 0.4, -0.9, 0.2], markers: [[0, 0, 2.6], [-3, 0, 2.2], [3, 0, 2.4]], figure: [0.8, 0, 4.2, PI] },
+  rumah_sakit: { ghost: [2.2, 0.3, -0.7, 0.3], markers: [[0, 0, 2.4], [-3.4, 0, 2.2], [3.4, 0, 2.0]], figure: [0.4, 0, 4.0, PI] },
+  pantai_malam: { ghost: [0.4, 0, 1.0, 0.6], markers: [[-2.4, 0.1, 4.6], [1.8, 0.1, 2.4], [3.8, 0.1, 5.2]], figure: [-0.6, 0.05, 5.6, PI] },
+  gunung_hutan: { ghost: [0.6, 1.4, -4.4, 0.4], markers: [[0.4, 0.05, 3.0], [-0.8, 0.7, -1.0], [1.0, 1.4, -5.0]], figure: [0.6, 0.05, 4.8, PI] },
+  pasar_malam: { ghost: [5.2, 0, 4.6, 1.0], markers: [[0, 0, 0.2], [-4.5, 0, 0.8], [4.5, 0, -0.8]], figure: [0.2, 0, 3.6, PI] },
+  stasiun_tua: { ghost: [6.4, 0.2, 2.6, -0.4], markers: [[0, 0.6, 0.6], [-3, 0.2, 3.6], [3, 0.2, 3.6]], figure: [-1.6, 0.6, 0.6, PI / 2] },
+  hook_pendopo: { ghost: [-3.4, 0, 3.4, 0.8], markers: [[0.5, 0.75, 1.5], [-1.5, 0.75, 1.0], [0, 0, 5.2]], figure: [0.25, 0, 5.4, PI + 0.2] },
+  desa_malam: { ghost: [3.0, 1.4, -4.6, 0.6], markers: [[0.5, 0.05, 4.8], [-0.6, 0.75, 1.0], [2.2, 0.05, 3.8]], figure: [2.4, 0, 4.75, PI + 0.5] },
+  hook_sungai: { ghost: [-3, 0, -4.6, 0.6], markers: [[0, 0.05, 0], [3, 0.05, 2], [-3, 0.05, -2]], figure: [2, 0, 4.6, PI] },
+  hutan_malam: { ghost: [0.6, 0, -0.5, 0.7], markers: [[-1.5, 0.05, 1.0], [1.5, 0.05, 1.4], [0, 0.05, 2.6]], figure: [-2, 0, 1.5, PI] },
+  istana_malam: { ghost: [-9.5, 0, 3.2, 0.7], markers: [[0, 0.05, 1.5], [5.2, 0.05, -0.4], [-2.4, 0.05, 0.4]], figure: [1.2, 0, 2.4, PI] },
+};
+const SceneExtras: React.FC<{ id: string; t: number; P: BerkasProps; idx: number[]; par: Record<string, unknown> }> = ({ id, t, P, idx, par }) => {
+  const sp = SPOTS[id];
+  if (!sp) return null;
+  const sek = par.sekilas ? wordAt(P, idx, new RegExp(`^${String(par.sekilas).toLowerCase().replace(/[^a-z0-9]/g, "")}`)) : NEVER;
+  const seen = t >= sek && t < sek + Number(par.sekilas_detik ?? 0.8) && random(`sx${Math.floor(t * 12)}`) > 0.12;
+  const marks = (par.penanda as { n: number; kata?: string }[] | undefined) ?? [];
+  const fig = par.sosok as string | undefined;
+  return (
+    <>
+      {seen ? <Ghost t={t} position={[sp.ghost[0], sp.ghost[1], sp.ghost[2]]} yaw={sp.ghost[3]} /> : null}
+      {marks.map((m, i) => <Marker key={i} p={sp.markers[i % sp.markers.length]} n={m.n} on={pop(t, m.kata ? wordAt(P, idx, new RegExp(`^${m.kata.toLowerCase().replace(/[^a-z0-9]/g, "")}`)) : (P.lines[idx[0]]?.start ?? 0) + 0.6)} />)}
+      {fig ? (
+        <Avatar role={fig === "saksi" ? "rusdi" : fig === "warga" ? "bayu" : "narator"} clip={fig === "warga" ? "m_idle_look_around_01" : "m_idle_neutral_01"} time={t * 0.8}
+          position={[sp.figure[0], sp.figure[1], sp.figure[2]]} rotation={[0, sp.figure[3], 0]} pose={fig === "saksi" ? stoop : undefined}
+          look={fig === "siluet" ? { silhouette: true } : MATTE} />
+      ) : null}
+    </>
+  );
+};
+// a small typewritten place tag under the brand tab
+const PlaceTag: React.FC<{ text: string; lt: number }> = ({ text, lt }) => (
+  <div style={{ position: "absolute", left: 56, top: 238, padding: "8px 16px", background: PAPER, color: INK, fontFamily: ELITE, fontSize: 30, letterSpacing: 2,
+    transform: `rotate(-1.5deg) translateX(${(1 - c01(lt / 0.4)) * -40}px)`, opacity: c01(lt / 0.4), boxShadow: "0 10px 24px rgba(0,0,0,.6)", borderLeft: `6px solid ${RED}` }}>📍 {text}</div>
+);
+
 // ---------------------------------------------------------------- the corkboard (perspective, the camera glides)
 type CardSpec = { key: string; p: V3; w: number; h: number; rot: number; t: number; draw: (g: CanvasRenderingContext2D, W: number, H: number) => void; tape?: boolean; pin?: string; stamp?: { teks: string; t: number };
   photo?: { src: string; cy: number; s: number } };
@@ -859,6 +1163,49 @@ const icon = (g: CanvasRenderingContext2D, kind: string, cx: number, cy: number,
     g.beginPath(); g.moveTo(-s * 0.42, s * 0.05); g.quadraticCurveTo(0, s * 0.3, s * 0.42, s * 0.05); g.closePath(); g.stroke();
     g.beginPath(); g.moveTo(0, s * 0.05); g.lineTo(0, -s * 0.4); g.lineTo(s * 0.28, -s * 0.05); g.closePath(); g.stroke();
     g.beginPath(); for (let i = 0; i < 3; i++) { g.moveTo(-s * 0.4 + i * s * 0.3, s * 0.33); g.quadraticCurveTo(-s * 0.32 + i * s * 0.3, s * 0.27, -s * 0.25 + i * s * 0.3, s * 0.33); } g.stroke();
+  } else if (kind === "kalender") {
+    g.strokeRect(-s * 0.32, -s * 0.3, s * 0.64, s * 0.62); g.fillRect(-s * 0.32, -s * 0.3, s * 0.64, s * 0.12);
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) g.strokeRect(-s * 0.26 + c * s * 0.13, -s * 0.12 + r * s * 0.13, s * 0.1, s * 0.1);
+    g.strokeStyle = RED; g.beginPath(); g.arc(-s * 0.21 + 2 * s * 0.13, -s * 0.07 + s * 0.13, s * 0.08, 0, PI * 2); g.stroke();
+  } else if (kind === "kaset") {
+    g.beginPath(); g.roundRect(-s * 0.4, -s * 0.24, s * 0.8, s * 0.5, s * 0.04); g.stroke();
+    for (const x of [-0.16, 0.16]) { g.beginPath(); g.arc(x * s, 0, s * 0.09, 0, PI * 2); g.stroke(); }
+    g.strokeRect(-s * 0.3, s * 0.12, s * 0.6, s * 0.1);
+  } else if (kind === "foto") {
+    g.strokeRect(-s * 0.34, -s * 0.36, s * 0.68, s * 0.72); g.fillStyle = "#333"; g.fillRect(-s * 0.28, -s * 0.3, s * 0.56, s * 0.48);
+    g.fillStyle = "#777"; g.beginPath(); g.moveTo(-s * 0.28, s * 0.18); g.lineTo(-s * 0.05, -s * 0.08); g.lineTo(s * 0.1, s * 0.06); g.lineTo(s * 0.28, -s * 0.12); g.lineTo(s * 0.28, s * 0.18); g.fill();
+  } else if (kind === "buku") {
+    g.beginPath(); g.moveTo(0, -s * 0.25); g.quadraticCurveTo(-s * 0.2, -s * 0.33, -s * 0.42, -s * 0.25); g.lineTo(-s * 0.42, s * 0.3); g.quadraticCurveTo(-s * 0.2, s * 0.22, 0, s * 0.3);
+    g.quadraticCurveTo(s * 0.2, s * 0.22, s * 0.42, s * 0.3); g.lineTo(s * 0.42, -s * 0.25); g.quadraticCurveTo(s * 0.2, -s * 0.33, 0, -s * 0.25); g.lineTo(0, s * 0.3); g.stroke();
+    for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-s * 0.34, -s * 0.12 + i * s * 0.09); g.lineTo(-s * 0.08, -s * 0.1 + i * s * 0.09); g.moveTo(s * 0.08, -s * 0.1 + i * s * 0.09); g.lineTo(s * 0.34, -s * 0.12 + i * s * 0.09); g.stroke(); }
+  } else if (kind === "peta") {
+    g.beginPath(); g.moveTo(-s * 0.4, -s * 0.3); g.lineTo(-s * 0.13, -s * 0.38); g.lineTo(s * 0.13, -s * 0.3); g.lineTo(s * 0.4, -s * 0.38); g.lineTo(s * 0.4, s * 0.3); g.lineTo(s * 0.13, s * 0.38); g.lineTo(-s * 0.13, s * 0.3); g.lineTo(-s * 0.4, s * 0.38); g.closePath(); g.stroke();
+    g.strokeStyle = RED; g.setLineDash([s * 0.04, s * 0.03]); g.beginPath(); g.moveTo(-s * 0.3, s * 0.2); g.quadraticCurveTo(0, -s * 0.2, s * 0.22, s * 0.05); g.stroke(); g.setLineDash([]);
+    g.beginPath(); g.moveTo(s * 0.17, 0); g.lineTo(s * 0.27, s * 0.1); g.moveTo(s * 0.27, 0); g.lineTo(s * 0.17, s * 0.1); g.stroke();
+  } else if (kind === "lilin") {
+    g.strokeRect(-s * 0.08, -s * 0.05, s * 0.16, s * 0.4); g.beginPath(); g.moveTo(0, -s * 0.05); g.lineTo(0, -s * 0.12); g.stroke();
+    g.fillStyle = RED; g.beginPath(); g.ellipse(0, -s * 0.2, s * 0.05, s * 0.09, 0, 0, PI * 2); g.fill();
+  } else if (kind === "sumur") {
+    g.beginPath(); g.ellipse(0, -s * 0.05, s * 0.3, s * 0.1, 0, 0, PI * 2); g.stroke(); g.beginPath(); g.moveTo(-s * 0.3, -s * 0.05); g.lineTo(-s * 0.3, s * 0.3); g.ellipse(0, s * 0.3, s * 0.3, s * 0.1, 0, PI, 0, true); g.lineTo(s * 0.3, -s * 0.05); g.stroke();
+    g.beginPath(); g.moveTo(-s * 0.36, -s * 0.05); g.lineTo(-s * 0.36, -s * 0.42); g.lineTo(s * 0.36, -s * 0.42); g.lineTo(s * 0.36, -s * 0.05); g.moveTo(0, -s * 0.42); g.lineTo(0, -s * 0.15); g.stroke();
+  } else if (kind === "nisan") {
+    g.beginPath(); g.moveTo(-s * 0.18, s * 0.35); g.lineTo(-s * 0.18, -s * 0.15); g.quadraticCurveTo(0, -s * 0.42, s * 0.18, -s * 0.15); g.lineTo(s * 0.18, s * 0.35); g.stroke();
+    g.beginPath(); g.moveTo(-s * 0.4, s * 0.35); g.lineTo(s * 0.4, s * 0.35); g.stroke();
+  } else if (kind === "kereta") {
+    g.strokeRect(-s * 0.4, -s * 0.2, s * 0.8, s * 0.38); for (const x of [-0.25, 0, 0.25]) g.strokeRect(x * s - s * 0.08, -s * 0.12, s * 0.16, s * 0.12);
+    for (const x of [-0.26, 0.26]) { g.beginPath(); g.arc(x * s, s * 0.24, s * 0.07, 0, PI * 2); g.stroke(); }
+    g.beginPath(); g.moveTo(-s * 0.46, s * 0.32); g.lineTo(s * 0.46, s * 0.32); g.stroke();
+  } else if (kind === "ombak") {
+    for (let r = 0; r < 3; r++) { g.beginPath(); for (let x = -0.4; x <= 0.4; x += 0.1) { const y = -0.15 + r * 0.17 + Math.sin(x * 15) * 0.04; if (x === -0.4) g.moveTo(x * s, y * s); else g.lineTo(x * s, y * s); } g.stroke(); }
+  } else if (kind === "bunga") {
+    for (let k = 0; k < 5; k++) { const a = (k / 5) * PI * 2; g.beginPath(); g.ellipse(Math.cos(a) * s * 0.12, Math.sin(a) * s * 0.12 - s * 0.05, s * 0.09, s * 0.05, a, 0, PI * 2); g.stroke(); }
+    g.beginPath(); g.moveTo(0, s * 0.05); g.lineTo(0, s * 0.4); g.stroke();
+  } else if (kind === "surat") {
+    g.strokeRect(-s * 0.38, -s * 0.24, s * 0.76, s * 0.5); g.beginPath(); g.moveTo(-s * 0.38, -s * 0.24); g.lineTo(0, s * 0.06); g.lineTo(s * 0.38, -s * 0.24); g.stroke();
+    g.fillStyle = RED; g.beginPath(); g.arc(0, s * 0.06, s * 0.06, 0, PI * 2); g.fill();
+  } else if (kind === "jam") {
+    g.beginPath(); g.arc(0, 0, s * 0.34, 0, PI * 2); g.stroke(); g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -s * 0.22); g.moveTo(0, 0); g.lineTo(s * 0.15, s * 0.08); g.stroke();
+    g.strokeStyle = RED; g.beginPath(); g.arc(0, 0, s * 0.42, -PI / 2, -PI / 2 + 1.2); g.stroke();
   } else if (kind === "siluet") {
     const gr = g.createLinearGradient(0, -s * 0.5, 0, s * 0.5); gr.addColorStop(0, "#3a3e46"); gr.addColorStop(1, "#15171b");
     g.fillStyle = gr; g.fillRect(-s * 0.5, -s * 0.5, s, s);
@@ -1199,7 +1546,12 @@ const FileCard: React.FC<{ P: BerkasProps; t: number }> = ({ P, t }) => {
 
 // ---------------------------------------------------------------- composition
 const DIORAMA: Record<string, React.FC<SceneArgs>> = { hook_pendopo: HookPendopo, desa_malam: DesaMalam, pagi_ditemukan: PagiDitemukan, rekonstruksi: Rekonstruksi, pendopo_kosong: PendopoKosong,
-  hook_sungai: HookSungai, sungai_malam: SungaiMalam, hutan_malam: HutanMalam, meriam: Meriam, tiga_sungai: TigaSungai, istana_malam: IstanaMalam };
+  hook_sungai: HookSungai, sungai_malam: SungaiMalam, hutan_malam: HutanMalam, meriam: Meriam, tiga_sungai: TigaSungai, istana_malam: IstanaMalam,
+  // the library (ROUTINE_MISTIS.md "Berkas Kasus otomatis"); old ids above keep #01 / #02 unchanged
+  pendopo: HookPendopo, pendopo_pagi: PagiDitemukan, pendopo_kosong_: PendopoKosong, desa: DesaMalam, sungai: HookSungai, perahu: SungaiMalam, hutan: HutanMalam,
+  pertemuan_sungai: TigaSungai, bangunan_tepi_sungai: IstanaMalam, rekonstruksi_potong: Rekonstruksi,
+  makam: Makam, sumur_tua: SumurTua, rumah_adat: RumahAdat, jembatan: Jembatan, jalan_beringin: JalanBeringin, sekolah_tua: SekolahTua, rumah_sakit: RumahSakit,
+  pantai_malam: PantaiMalam, gunung_hutan: GunungHutan, pasar_malam: PasarMalam, stasiun_tua: StasiunTua };
 
 export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const frame = useCurrentFrame();
@@ -1216,7 +1568,8 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
   const lt = sc ? t - sc.start : 0;
   const d = sc ? Math.max(0.5, sc.end - sc.start) : 1;
   const Dio = sc ? DIORAMA[sc.id] : undefined;
-  const isBoard = sc && (BOARD_FOCUS[sc.id] || (sc.id === "rekonstruksi" && !idx.some((i) => P.lines[i].langkah)));
+  const isBoard = sc && (BOARD_FOCUS[sc.id] || ((sc.id === "rekonstruksi" || sc.id === "rekonstruksi_papan" || sc.id === "peta") && !idx.some((i) => P.lines[i].langkah)));
+  const par = Object.assign({}, ...idx.map((i) => P.lines[i].param ?? {})) as Record<string, unknown>;
   const g = B.glitches.find((x) => t >= x.t && t < x.t + x.d);
   const gs = Math.floor(t * 30);
   const fade = interpolate(lt, [0, 0.35], [0, 1], clamp);
@@ -1233,10 +1586,11 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
               <Board P={P} t={t} panelId={sc.id} pStart={sc.start} d={d} idx={idx} />
             </ThreeCanvas>
           ) : Dio ? (
-            <AbsoluteFill style={{ background: sc.id === "pagi_ditemukan" ? "radial-gradient(circle at 50% 40%, #a9b4bf, #5d6873 80%)" : "radial-gradient(circle at 50% 38%, #1d2540 0%, #0c0f1a 55%, #050608 100%)" }}>
+            <AbsoluteFill style={{ background: sceneBg(sc.id, par) }}>
             <ThreeCanvas key="dio" orthographic width={width} height={height} shadows camera={{ zoom: 60, near: 0.1, far: 200, position: [20, 20, 20] }} gl={{ antialias: true }}
-              onCreated={({ gl }) => { gl.toneMappingExposure = sc.id === "pagi_ditemukan" ? 1.1 : 1.7; }}>
-              <Dio t={t} lt={lt} d={d} P={P} idx={idx} k={sc.k} />
+              onCreated={({ gl }) => { gl.toneMappingExposure = sceneExpo(sc.id, par); }}>
+              <Dio t={t} lt={lt} d={d} P={P} idx={idx} k={sc.k} par={par} />
+              <SceneExtras id={sc.id} t={t} P={P} idx={idx} par={par} />
             </ThreeCanvas>
             </AbsoluteFill>
           ) : null}
@@ -1260,6 +1614,7 @@ export const BerkasKasus: React.FC<BerkasProps> = (P) => {
         <div key={i} style={{ position: "absolute", left: 0, right: 0, top: `${random(`gy${gs}${i}`) * 100}%`, height: 6 + random(`gh${gs}${i}`) * 30, background: i % 2 ? "rgba(224,38,43,.25)" : "rgba(120,200,255,.15)", mixBlendMode: "screen" }} />
       )) : null}
       {!P.cover && sc && t < B.cut ? <BrandTab P={P} /> : null}
+      {!P.cover && sc && t < B.cut && par.label ? <PlaceTag text={String(par.label)} lt={lt} /> : null}
       {!P.cover && k ? <TypeCard k={k} t={t} big={sc?.id === "judul_berkas"} sub={k.sub || sub} /> : null}
       {!P.cover && st ? <StampHit s={st} t={t} /> : null}
       {!P.cover && t < B.cut ? <Captions P={P} t={t} /> : null}

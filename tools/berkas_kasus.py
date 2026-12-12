@@ -35,7 +35,16 @@ BLACK = 0.8
 END = 5.0         # CTA outro (same timing as Horor3D, click at 3.4 s)
 FILE_CARD = 3.0   # the closing index card / SUMBER page
 PANELS = {"hook_pendopo", "judul_berkas", "desa_malam", "papan_saksi", "pagi_ditemukan", "papan_bukti", "teori", "rekonstruksi",
-          "kesimpulan", "pendopo_kosong", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam"}
+          "kesimpulan", "pendopo_kosong", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam",
+          # the scene library (ROUTINE_MISTIS.md "Berkas Kasus otomatis")
+          "pendopo", "pendopo_pagi", "desa", "sungai", "perahu", "hutan", "pertemuan_sungai", "bangunan_tepi_sungai", "rekonstruksi_potong",
+          "rekonstruksi_papan", "peta", "makam", "sumur_tua", "rumah_adat", "jembatan", "jalan_beringin", "sekolah_tua", "rumah_sakit",
+          "pantai_malam", "gunung_hutan", "pasar_malam", "stasiun_tua"}
+NIGHT_SCENES = {"hook_pendopo", "desa_malam", "pendopo_kosong", "rekonstruksi", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai",
+                "istana_malam", "pendopo", "desa", "sungai", "perahu", "hutan", "pertemuan_sungai", "bangunan_tepi_sungai", "rekonstruksi_potong", "makam",
+                "sumur_tua", "rumah_adat", "jembatan", "jalan_beringin", "sekolah_tua", "rumah_sakit", "gunung_hutan", "stasiun_tua"}
+WATER_SCENES = {"hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam", "sungai", "perahu", "hutan", "pertemuan_sungai",
+                "bangunan_tepi_sungai", "jembatan", "pantai_malam"}
 # words that bring numbered things on screen
 NUM = {"satu": 1, "dua": 2, "tiga": 3, "empat": 4, "lima": 5, "enam": 6, "pertama": 1, "kedua": 2, "ketiga": 3, "keempat": 4}
 
@@ -132,7 +141,7 @@ def build(story, slug):
         if l.get("bisik"):
             ol["bisik"] = True
             B["glitches"].append({"t": round(starts[i] - 0.05, 3), "d": 0.25})
-        for key in ("saksi", "catatan", "bukti", "teori", "langkah", "label", "legenda", "riset", "peta", "pelaku"):
+        for key in ("saksi", "catatan", "bukti", "teori", "langkah", "label", "legenda", "riset", "peta", "pelaku", "param"):
             if key in l:
                 ol[key] = l[key]
         out_lines.append(ol)
@@ -240,7 +249,7 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     t = np.arange(n, dtype=np.float32) / SR
     amb = np.zeros(n, np.float32)
     sp = lambda ids, g=1.0: [(p["start"], p["end"], g) for p in panels if p["id"] in ids]
-    night_ids = ("hook_pendopo", "desa_malam", "pendopo_kosong", "rekonstruksi", "hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam")
+    night_ids = tuple(NIGHT_SCENES)
     # a very low drone (not an object sound), quieter than before
     bed = np.sin(2 * np.pi * 49 * t) + 0.5 * np.sin(2 * np.pi * 73.5 * t)
     amb += 0.018 * bed * (0.65 + 0.35 * np.sin(2 * np.pi * 0.05 * t)) * (1 - H.mask(n, [(end0, total, 1.0)], 0.6))
@@ -253,9 +262,10 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     kraton = loop_span(KRATON, n, 2.0)
     amb += 0.07 * kraton * H.mask(n, sp(("hook_pendopo",)) + sp(("desa_malam",), 0.6) + sp(("pendopo_kosong",), 0.9), 1.5)
     # river scenes: wooden boats creak (OpenGameArt CC0, real wood squeaks), the cannon = a real gong + a heavy wood slam
-    squeaks = [H.sfx(f"oga/wood_squeak_0{i}.ogg") for i in (1, 2)]
-    for p in panels:
-        if p["id"] in ("sungai_malam", "meriam"):
+    boats = [p for p in panels if p["id"] in ("sungai_malam", "meriam", "perahu")]
+    squeaks = [H.sfx(f"oga/wood_squeak_0{i}.ogg") for i in (1, 2)] if boats else []
+    for p in boats:
+        if True:
             x = p["start"] + 0.8
             k = 0
             while x < p["end"] - 0.5:
@@ -267,7 +277,7 @@ def ambience(total, panels, lines, B, whisper, cut, end0, fin):
     for x in B.get("cannon", []):
         H.place(amb, H.reverb(cannon, 0.35, 1.2), x - 0.12, 0.85)
     # the river: a real stream recording (CC0, jackthemurray), low-passed and low so it sounds wide and far, not babbling
-    river_ids = ("hook_sungai", "sungai_malam", "hutan_malam", "meriam", "tiga_sungai", "istana_malam")
+    river_ids = tuple(WATER_SCENES)
     if any(p["id"] in river_ids for p in panels):
         water = H.lp(H.loop_bed(H.sfx(RIVER), n), 0.12)
         amb += 0.07 * water * H.mask(n, sp(river_ids) + sp(("hutan_malam", "tiga_sungai"), 0.7), 1.2)
@@ -346,13 +356,16 @@ def portraits(force=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("story")
+    ap.add_argument("story", nargs="?")
+    ap.add_argument("--auto", action="store_true", help="job: every data/horor/kasus-<date>.json that passed the editor and has no video")
     ap.add_argument("--no-render", action="store_true")
     ap.add_argument("--stills", action="store_true")
     ap.add_argument("--frames", help="seconds for --stills (default: the middle of every panel + key moments)")
     ap.add_argument("--out")
     ap.add_argument("--foto", action="store_true", help="render the board portraits again")
     a = ap.parse_args()
+    if a.auto:
+        return auto()
     story = json.loads(Path(a.story).read_text(encoding="utf-8"))
     slug = Path(a.story).stem
     props, pf = build(story, slug)
@@ -369,20 +382,67 @@ def main():
             print(f"  still {s}")
         return 0
     out = Path(a.out).resolve() if a.out else H.CACHE / f"{slug}.mp4"
-    H.remotion(["render", "BerkasKasus", str(out), f"--props={pf}", "--concurrency=6"], H.CACHE / "render-kasus.log", timeout=120 * 60)
+    produce(props, pf, slug, out)
+    return 0
+
+
+def produce(props, pf, slug, out):
+    """YouTube MP4 + the TikTok copy (only the outro is rendered again, with "+ FOLLOW", CRF 27) + the cover"""
+    H.remotion(["render", "BerkasKasus", str(out), f"--props={pf}", "--concurrency=6"], H.CACHE / "render-kasus.log", timeout=200 * 60)
     print(f"[kasus] YouTube: {out}")
     fp = pf.with_name(pf.stem + ".follow.json")
     fp.write_text(json.dumps(dict(props, ending=dict(props["ending"], cta="follow")), ensure_ascii=False))
+    e0 = int(round(props["beats"]["endStart"] * 30))
+    last = int(props["total"] * 30) - 1
+    tail = H.CACHE / f"{slug}-follow-tail.mp4"
+    H.remotion(["render", "BerkasKasus", str(tail), f"--props={fp}", f"--frames={e0}-{last}", "--muted"], H.CACHE / "render-kasus-tk.log", timeout=30 * 60)
     tk = out.with_name(out.stem + "-tiktok.mp4")
-    big = out.with_name(out.stem + "-tiktok-full.mp4")
-    H.remotion(["render", "BerkasKasus", str(big), f"--props={fp}", "--concurrency=6"], H.CACHE / "render-kasus-tk.log", timeout=120 * 60)
-    H.shrink(big, tk, 27)   # small for a phone download (≈30 MB for 3 min)
-    big.unlink(missing_ok=True)
+    H.subprocess.run([H.FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(out), "-i", str(tail), "-filter_complex",
+                      f"[0:v]trim=end_frame={e0},setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1:a=0[v]",
+                      "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                      "-movflags", "+faststart", str(tk)], check=True)
+    tail.unlink(missing_ok=True)
+    fp.unlink(missing_ok=True)
     print(f"[kasus] TikTok: {tk}")
     cover = H.ROOT / "video" / "horor" / f"{slug}.png"
     cover.parent.mkdir(parents=True, exist_ok=True)
     H.remotion(["still", "BerkasCover", str(cover), f"--props={pf}", "--image-format=png", "--log=error"], H.CACHE / "still.log", timeout=300, stall=240)
     print(f"[kasus] cover: {cover}")
+    return out, tk, cover
+
+
+def render_job(f):
+    """job (GitHub runner or the Mac): data/horor/kasus-<date>.json that passed the editor and has no video →
+    voice (1 Gemini request, guarded + cached in the release) → YouTube + TikTok + cover → release horor-<stem> → index"""
+    story = json.loads(f.read_text(encoding="utf-8"))
+    if story.get("video") or (story.get("cek") or {}).get("status") != "lolos":
+        return 0
+    slug, tag = f.stem, H.release_tag(f.stem)
+    title = f"Glitchplay Mistis {slug}"
+    H.status("kerja", f"Render Berkas Kasus: {story['judul']}")
+    props, pf = build(story, slug)
+    portraits()
+    yt, tk, cover = produce(props, pf, slug, H.CACHE / f"{slug}.mp4")
+    out = {"video": H.release_upload(tag, title, H.shrink(yt, H.CACHE / f"mistis-{slug}-youtube.mp4", 23)),
+           "video_tiktok": H.release_upload(tag, title, tk.rename(H.CACHE / f"mistis-{slug}-tiktok.mp4")),
+           "thumb": str(cover.relative_to(H.ROOT)), "video_durasi": props["total"]}
+    H.save_story(f, out)
+    H.index_rebuild()
+    for p in H.CACHE.glob(f"*{slug}*.mp4"):
+        p.unlink(missing_ok=True)
+    H.status("selesai", f"Berkas Kasus jadi: {story['judul']}")
+    return 1
+
+
+def auto():
+    done = 0
+    for f in sorted(H.DATA.glob("kasus-2*.json")):
+        try:
+            done += render_job(f)
+        except (Exception, SystemExit) as e:
+            print(f"[kasus] {f.name} gagal: {e}", file=sys.stderr)
+            H.status("error", f"{f.stem} gagal: {str(e)[:80]}")
+    print(f"[kasus] {done} berkas dirender")
     return 0
 
 

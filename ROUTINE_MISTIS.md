@@ -50,6 +50,8 @@ Penulis memilih 1 ide (atau idenya sendiri kalau brief kosong) dan mencatat `"da
 
 ## Tugas harian: 1 Short untuk BESOK (tayang 19:00 WIB)
 
+**Mulai 14 Des 2026 selang-seling:** di hari Berkas Kasus (paritas 1, lihat "Berkas Kasus otomatis") TIDAK ada Short.
+
 Tanggal besok (WIB): `TZ=Asia/Jakarta date -d tomorrow +%F`. Tulis **`data/horor/<besok>.json`** (jenis `short`). Kalau
 file itu sudah ada, jangan buat lagi. Terbitkan: `tools/publish.sh "mistis: short <besok>"`.
 
@@ -209,6 +211,84 @@ yang cocok.** Isi `"dasar"`:
 - Perintah: `GP_HOROR_FAKE_VOICE=1 .venv/bin/python tools/berkas_kasus.py <file> --stills` (cek tanpa Gemini) →
   suara 1 request: `.venv/bin/python tools/berkas_kasus.py <file> --no-render` → render:
   `GP_HOROR_NO_TTS=1 .venv/bin/python tools/berkas_kasus.py <file>` (MP4 YouTube + salinan TikTok + cover).
+
+## Berkas Kasus otomatis (mulai 14 Des 2026, selang-seling dengan Short)
+
+**Jadwal.** Penulis menulis untuk BESOK (`B=$(TZ=Asia/Jakarta date -d tomorrow +%F)`). Paritas hari:
+`$(( $(TZ=UTC date -d "$B" +%s)/86400 % 2 ))` → **1 = hari Berkas Kasus** (tulis `data/horor/kasus-$B.json`, TIDAK ada
+Short hari itu), **0 = hari Short** (tulis `data/horor/$B.json` seperti biasa). Kalau file hari itu sudah ada, jangan
+tulis lagi. Terbitkan: `tools/publish.sh "mistis: berkas kasus $B"`. Tayang 19:00 WIB (Kurir). Job GitHub
+`render-mistis.yml` merender otomatis (1 request Gemini, ±1,5–2,5 jam) — tulis paling lambat jam 12:00 WIB.
+
+**1. LEGENDA DULU.** Cari (WebSearch) legenda/mitos mistis Indonesia yang NYATA dan belum dipakai: cerita rakyat
+daerah, asal-usul nama tempat, mitos tempat angker yang tercatat (bisa mulai dari `data/horor/riset-<tanggal>.json`).
+- Setiap klaim (nama, tahun, tempat, versi cerita) HARUS ada di halaman yang benar-benar muncul di hasil WebSearch; tulis
+  2–6 sumber di `"sumber": [{"nama", "url"}]` (URL persis dari hasil pencarian, jangan menebak). Isi `"dasar": "legenda"`.
+- JANGAN pilih legenda yang berpusat pada korban pembunuhan/bunuh diri nyata atau orang pribadi (nama orang biasa,
+  keluarga yang masih ada). Tokoh agama dan bangsawan/raja hanya tampil sebagai **siluet dari belakang** (`"sosok":
+  "siluet"`); tempat ibadah hanya sebagai bangunan (tanpa orang beribadah, tanpa close-up simbol agama).
+- Deskripsi & caption WAJIB berisi: **"legenda rakyat, diceritakan ulang, bukan fakta yang terbukti"**.
+- Kalau tidak ada legenda yang cocok: **fiksi** (`"dasar": "fiksi"`, semua nama karangan, "tim penyelidik"), deskripsi
+  menyebut "cerita fiksi".
+- **60 hari tanpa ulang**: cek `judul`/`sumber` semua `data/horor/kasus-*.json`; legenda, tempat, atau twist yang sama
+  tidak boleh dipakai lagi dalam 60 hari.
+
+**2. Naskah.** 16–24 baris, **220–320 kata** (±2–3 menit). Struktur: hook (2 baris, adegan diorama) → `judul_berkas`
+(`kartu` "BERKAS KASUS #NN") → asal-usul/kejadian (1–3 diorama, `kartu` tanggal/tempat) → `papan_saksi` (saksi/
+legenda) → bukti (`papan_bukti` dengan angka "Satu… Dua…" diucapkan, atau diorama dengan `penanda`) → `teori`
+(2–4 kartu "TEORI n") → `rekonstruksi_papan` (catatan riset + peta) atau `rekonstruksi_potong` → `kesimpulan`
+(`stempel`) → 1–2 baris akhir di diorama, baris terakhir `"bisik": true`. Nomor `nomor` = jumlah file kasus + 1.
+1 request Gemini per episode (suara dari `suara`, sama seperti contoh). Jangan ubah naskah setelah suara dibuat.
+
+**3. Adegan (`panel`) dan parameter (`param` di baris).** Diorama isometrik 3D:
+
+| panel | isi |
+|---|---|
+| `pendopo` / `pendopo_pagi` | pendopo joglo + gamelan, pagar bergembok (malam / pagi) |
+| `desa` | desa di lereng, rumah berjendela menyala |
+| `sungai` / `perahu` | sungai lebar berkabut, hutan di tepi / rombongan perahu kayu berlentera |
+| `hutan` | tepi hutan di pinggir sungai (cocok untuk `sekilas`) |
+| `meriam` | meriam di haluan perahu menembak ke hutan (penanda 1 di tempat jatuh) |
+| `pertemuan_sungai` | peta 3D pertemuan tiga sungai + permukiman panggung (penanda 2) |
+| `bangunan_tepi_sungai` | istana kayu kuning bertiang + masjid kayu sederhana (bangunan saja) |
+| `rekonstruksi_potong` | potongan pendopo: barang di bawah panggung, gudang, penanda bernomor (`langkah`) |
+| `makam` | makam desa, pohon kamboja, pagar |
+| `sumur_tua` | sumur batu tua dengan kerekan, pohon pisang, rumah |
+| `rumah_adat` | rumah panggung kayu tua |
+| `jembatan` | jembatan kayu di atas sungai |
+| `jalan_beringin` | jalan desa + pohon beringin raksasa |
+| `sekolah_tua` | gedung sekolah tua memanjang, tiang bendera |
+| `rumah_sakit` | bangsal rumah sakit lama bergaya kolonial |
+| `pantai_malam` | pantai malam, ombak, perahu nelayan |
+| `gunung_hutan` | lereng gunung berhutan, jalur setapak, kabut |
+| `pasar_malam` | lapak berterpal, lampu gantung, pengunjung |
+| `stasiun_tua` | stasiun kecil tua, rel, gerbong lama, jam |
+
+Papan gabus 3D: `judul_berkas`, `papan_saksi` (`saksi` {nama, umur, peran} + `catatan`, atau `legenda` {judul, catatan}),
+`papan_bukti` (`bukti` [{n, ikon, label}], muncul saat angka diucapkan), `teori` (`teori` {label, ikon, catatan,
+sorot?}; baris berikutnya boleh `"stempel": "GUGUR"` atau `"TIDAK TERBUKTI"`, atau tanpa stempel),
+`rekonstruksi_papan` / `peta` (`riset` {judul, isi} + `peta` {judul, titik}), `kesimpulan` (`stempel` mis. "KASUS
+DITUTUP" / "BELUM TERPECAHKAN", `label`).
+Ikon kartu: `jejak kabel jeriken lab hantu gembok mata kunci siluet pohon perahu kalender kaset foto buku peta lilin
+sumur nisan kereta ombak bunga surat jam`.
+
+`param` (diorama, semua opsional): `waktu` `malam|senja|pagi`; `kabut` 0–1; `lampu` 0–1 (lampu/jendela); `sekilas`
+"<kata>" (sosok putih terlihat sekilas di adegan saat kata itu diucapkan; `sekilas_detik`, default 0.8); `penanda`
+[{"n": 1, "kata": "<kata>"}] (penanda merah bernomor); `sosok` `siluet|warga|saksi`; `label` (tag tempat di layar,
+mis. "Makam desa"). Kartu ketik: `kartu` di baris (teks ≤ 22 huruf), `kartu_sub` opsional.
+
+**4. Teks.** `youtube.judul` ≤ 100 huruf: `<judul> 🔎 Berkas Kasus #NN | <tema>`; `youtube.deskripsi`: 2 kalimat
+pengantar tanpa membocorkan akhir + baris dasar ("legenda rakyat, diceritakan ulang, bukan fakta yang terbukti" atau
+"Cerita fiksi…") + ajakan subscribe + daftar "Sumber:" (legenda) + kredit audio kalau ada + 5–6 hashtag.
+`tiktok.caption` ≤ 2200: 1–2 kalimat hook + baris dasar + hashtag. Made for Kids = false. `akhir` seperti contoh.
+
+**5. Editor (`mh_editor`) sebelum `cek.status = "lolos"`:** semua aturan cerita Mistis; `dasar` benar; **cek sumber**
+(setiap klaim ada di salah satu URL `sumber`, URL berasal dari hasil WebSearch, minimal 2 sumber berbeda untuk legenda);
+tidak ada korban nyata/orang pribadi; tokoh agama/raja hanya siluet, tempat ibadah hanya bangunan; jumlah kata 220–320;
+semua `panel`/`param`/ikon ada di daftar; judul ≤ 100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari.
+
+Contoh: `data/horor/kasus-01-gamelan.json` (fiksi), `data/horor/kasus-02-pontianak.json` (legenda).
+Cek tanpa Gemini: `GP_HOROR_FAKE_VOICE=1 .venv/bin/python tools/berkas_kasus.py data/horor/kasus-<tanggal>.json --stills`.
 
 ## Thumbnail & cover (`mh_thumb`)
 

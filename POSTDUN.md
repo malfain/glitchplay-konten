@@ -272,6 +272,14 @@ aplikasi `data/horor/index.json` (`videos`, satu entri per video, `id` = nama fi
   **`content_type: "youtube_video"`**, sama seperti Short, tags `["glitchplay mistis", "cerita panjang"]`,
   `scheduled_at` = `tayang` (**Kamis 21:00 WIB**, malam Jumat; kalau sudah lewat, 1 jam dari sekarang + catat di ringkasan).
   Tidak dihitung dalam batas 1 Short per hari. Ingatkan user (ringkasan/Rapat) untuk memasang thumbnail dari aplikasi.
+- **Berkas Kasus** (`data/horor/kasus-<tanggal>.json`, mulai 14 Des 2026, selang-seling dengan Short): `video` URL +
+  `cek.status` "lolos" + belum ada `postdun` → `upload-media` (`width: 1080`, `height: 1920`, `duration_ms` =
+  `video_durasi` × 1000), `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` =
+  `youtube.deskripsi`, `options: {title: youtube.judul, privacy: "public", made_for_kids: false}`, tags
+  `["glitchplay mistis", "berkas kasus"]`, **19:00 WIB** pada `tanggal` file. Berkas Kasus menggantikan Short hari itu:
+  **maksimal 1 post Mistis per hari** (Short ATAU Berkas Kasus), di luar cerita panjang Kamis. Cek tambahan: kalau
+  `dasar` = "legenda", deskripsi memuat "legenda rakyat, diceritakan ulang, bukan fakta yang terbukti" + daftar sumber;
+  kalau "fiksi", memuat "cerita fiksi". `video_tiktok` + `tiktok.caption` tetap untuk unggah manual oleh user.
 - **Templat `youtube.deskripsi`** (ditulis Penulis, dicek Editor):
   ```
   <2–3 kalimat pengantar yang bikin penasaran, tanpa membocorkan twist>
