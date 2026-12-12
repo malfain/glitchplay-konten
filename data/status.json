@@ -56,9 +56,9 @@
       "t": "2026-12-12T06:08:03+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-13",
+      "t": "2026-12-13T05:11:37+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T05:11:37+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-13"
+    },
     {
       "t": "2026-12-13T05:09:42+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-12T05:10:01+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] 2 naskah selesai"
-    },
-    {
-      "t": "2026-12-12T05:09:18+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] Tulis naskah salju & orangutan"
     }
   ],
-  "updated_at": "2026-12-13T05:09:42+07:00",
+  "updated_at": "2026-12-13T05:11:37+07:00",
   "kesimpulan_t": "2026-12-13T05:09:42+07:00"
 }
