@@ -1,0 +1,68 @@
+# Manual: speed test of Berkas Kasus (BerkasKasus composition) on the GitHub runner with a SILENT dummy voice
+# (GP_HOROR_FAKE_VOICE: no Gemini, no Whisper). Keeps the MP4 + timing as an artifact; publishes nothing.
+name: Uji render Berkas Kasus
+
+on:
+  workflow_dispatch:
+    inputs:
+      cerita:
+        description: "File kasus"
+        required: true
+        default: data/horor/kasus-01-gamelan.json
+      frames:
+        description: "Rentang frame, mis. 0-899 (kosong = semua)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tools/remotion/package-lock.json
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+          nproc; free -g
+      - name: Dependencies + Mistis assets (release horor-assets)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q certifi pillow numpy edge-tts
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/horor_assets.py fetch
+      - name: Render (dummy voice)
+        env:
+          GP_HOROR_FAKE_VOICE: "1"
+        run: |
+          C="${{ inputs.cerita }}"; F="${{ inputs.frames }}"
+          .venv/bin/python tools/berkas_kasus.py "$C" --no-render
+          .venv/bin/python -c "import sys; sys.path.insert(0, 'tools'); import berkas_kasus as b; b.portraits(True)"
+          P=~/.glitchplay/horor/$(basename "$C" .json)-fake.props.json
+          mkdir -p out
+          cd tools/remotion
+          START=$(date +%s)
+          npx remotion render BerkasKasus ../../out/uji.mp4 --props="$P" --concurrency=4 --license-key=free-license ${F:+--frames=$F} 2>&1 | grep -E "Rendered|Encoded" | awk 'NR%60==1' || true
+          END=$(date +%s)
+          N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 ../../out/uji.mp4)
+          echo "frames=$N seconds=$((END-START)) fps=$(python3 -c "print(round($N/max(1,$((END-START))),2))")" | tee ../../out/speed.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uji-kasus
+          path: out/
+          retention-days: 3
