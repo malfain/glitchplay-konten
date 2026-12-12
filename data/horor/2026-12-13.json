@@ -1,0 +1,120 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-13",
+  "judul": "Kelas 9B yang Tidak Pernah Ada",
+  "hook": "JANGAN MASUK *9B*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara guru yang mengabsen datar dan dingin. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Kalau bel sekolah berbunyi malam-malam, jangan masuk kelas mana pun.",
+      "param": {
+        "nomor_ujung": "9B"
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Aku ketinggalan di sekolah sampai jam delapan, nyiapin dekorasi pentas seni sendirian. Di luar hujan deras.",
+      "param": {
+        "hujan": true
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Lampu lorong cuma menyala setengah. Sekolah sudah kosong sejak sore."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Tiba-tiba bel berbunyi. Lampunya berkedip, dan pintu kelas di ujung lorong terbuka sendiri.",
+      "beat": "kedip",
+      "param": {
+        "nomor_ujung": "9B"
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Dari dalam, ada suara orang mengabsen. Satu, dua, tiga. Dan semuanya menjawab hadir, pelan sekali."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Lalu suara itu berhenti. Aku dengar langkah kaki telanjang di lantai, pelan, makin dekat.",
+      "beat": "langkah"
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Suara guru itu menyebut namaku. Lengkap, dengan nomor absenku. Aku lari ke gerbang."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Di pos, Pak Satpam kaget. Kamu dari mana, Nak? Jam segini murid nggak boleh di dalam."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Kubilang tadi ada yang mengabsen di kelas ujung. Dia diam lama sekali.",
+      "param": {
+        "nomor_ujung": "9A"
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Lalu dia menunjuk papan di ujung lorong. Di situ cuma tertulis sampai kelas sembilan A.",
+      "param": {
+        "nomor_ujung": "9A"
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Kelas sembilan B nggak pernah ada, Nak. Dan namamu... sudah tertulis di absennya.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "absennya",
+          "akhir": true,
+          "detik": 0.75
+        }
+      ],
+      "param": {
+        "nomor_ujung": "9A"
+      }
+    }
+  ],
+  "akhir": {
+    "big": "Kamu berani *jawab* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Masuk 9B! Kelas yang Tidak Pernah Ada 😨 #shorts #horor",
+    "deskripsi": "Bel berbunyi di sekolah yang sudah kosong, dan sebuah kelas mulai mengabsen. Satu nama dipanggil, dan itu bukan nama siapa-siapa.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #sekolahmalam #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "sekolah malam",
+      "horor sekolah",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Bel berbunyi di sekolah yang sudah kosong, lalu ada yang mengabsen namaku. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani masuk kelas itu nggak?\n\n#ceritahoror #horor #ceritaseram #sekolahmalam #horor #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "Sekar: fiksi orisinal, latar sekolah malam, tanpa gore/SARA/nama nyata, tidak mengaku kisah nyata.",
+      "Adegan & beat ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf.",
+      "Tema sekolah malam sesuai giliran; twist (kelas yang tidak ada, nama sudah di absen) berbeda dari 10 Des (suara Ibu) dan 11 Des (teh di kursi kosong).",
+      "Hantu hanya sekilas (muncul di kata terakhir); narator tanpa close-up wajah.",
+      "147 kata, 11 baris"
+    ]
+  }
+}
