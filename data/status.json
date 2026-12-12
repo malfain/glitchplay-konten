@@ -117,14 +117,14 @@
       "t": "2026-12-12T07:35:07+07:00"
     },
     "gk_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 2026-12-13 Guess the Animal (blue whale)",
+      "t": "2026-12-12T12:08:42+07:00"
     },
     "gk_bahasa": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek bahasa lolos 2026-12-13",
+      "t": "2026-12-12T12:08:42+07:00"
     },
     "gk_animator": {
       "status": "idle",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T12:08:42+07:00",
+      "agen": "gk_bahasa",
+      "pesan": "Cek bahasa lolos 2026-12-13"
+    },
+    {
+      "t": "2026-12-12T12:08:42+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Short 2026-12-13 Guess the Animal (blue whale)"
+    },
+    {
+      "t": "2026-12-12T12:08:16+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Menulis Short Guess the Animal (paus biru) untuk 2026-12-13"
+    },
     {
       "t": "2026-12-12T10:57:28+07:00",
       "agen": "mh_studio",
@@ -447,23 +462,8 @@
       "t": "2026-12-12T04:07:58+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 20-22 lulus"
-    },
-    {
-      "t": "2026-12-12T04:07:58+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Season 2 tamat: Eps 20-22 siap"
-    },
-    {
-      "t": "2026-12-11T18:32:13+07:00",
-      "agen": "gk_editor",
-      "pesan": "2 terjadwal ulang (rubah 14 Des, menguap 15 Des)"
-    },
-    {
-      "t": "2026-12-11T13:40:38+07:00",
-      "agen": "asisten",
-      "pesan": "1/1 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-12T10:57:28+07:00",
+  "updated_at": "2026-12-12T12:08:42+07:00",
   "kesimpulan_t": "2026-12-12T06:10:11+07:00"
 }

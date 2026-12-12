@@ -1,0 +1,153 @@
+{
+  "tanggal": "2026-12-13",
+  "items": [
+    {
+      "id": "guess-blue-whale",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, who is hiding inside today?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live in the big, big ocean. I swim all day long.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Lives in the ocean 🌊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A swimmer! Give us another clue!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I am the biggest animal that has ever lived. I am even bigger than a dinosaur!",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "The biggest animal ever 🌍"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Bigger than a dinosaur? Wow! One more clue, please!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! I eat teeny tiny food, but I eat a LOT of it. Then I blow water high into the sky!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "Blows water up high 💦"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a blue whale!",
+          "hewan": "paus",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "A blue whale! It is so big! How big is it, Bubbles?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "A blue whale can be about 100 feet long. That is as long as three school buses!",
+          "kartu": {
+            "besar": "100 ft",
+            "kecil": "about as long as 3 school buses 🚌"
+          }
+        },
+        {
+          "adegan": "lautdalam",
+          "siapa": "narrator",
+          "teks": "Blue whales have no teeth. They eat tiny shrimp-like animals called krill. A blue whale eats tons of krill every day!",
+          "kartu": {
+            "besar": "Tons",
+            "kecil": "of krill every day 🦐"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "A baby blue whale is called a calf. It drinks its mom's milk and grows fast. It can gain about 200 pounds in one day!",
+          "kartu": {
+            "besar": "200 lb",
+            "kecil": "a calf grows this much each day 🍼"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "Two hundred pounds a day? That is like getting bigger while I take a nap!"
+        },
+        {
+          "adegan": "permukaan",
+          "siapa": "narrator",
+          "teks": "Blue whales sing deep, low songs in the ocean. Let's keep the sea clean and quiet for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is hiding in the box next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! Can You Guess It? 🐋🌊 | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the animal from three clues?\n\n🐋 A blue whale can be about 100 feet long, as long as 3 school buses\n🦐 Blue whales eat tiny krill, tons of it every day\n🍼 A baby blue whale can gain about 200 pounds in one day\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #bluewhale #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "blue whale",
+          "animals for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-wonderful-whales"
+        },
+        {
+          "nama": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/115537-largest-animal"
+        },
+        {
+          "nama": "Whalepedia",
+          "url": "https://www.whalepedia.net/faq/how-large-is-a-blue-whale/"
+        },
+        {
+          "nama": "Marine Sanctuary Foundation",
+          "url": "https://marinesanctuary.org/blog/sea-wonder-blue-whale/"
+        },
+        {
+          "nama": "Poseidon Expeditions",
+          "url": "https://poseidonexpeditions.com/about/articles/top-facts-about-blue-whales/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; '100 ft', 'tons' and '200 lb' on cards match lines and description; 'teeny tiny' kept as child-friendly; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
