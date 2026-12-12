@@ -142,9 +142,9 @@
       "t": "2026-12-12T10:10:29+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-12T06:05:50+07:00"
+      "status": "selesai",
+      "aktivitas": "Short jadi: Kelas 9B yang Tidak Pernah Ada",
+      "t": "2026-12-12T10:57:28+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-12T10:57:28+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Kelas 9B yang Tidak Pernah Ada"
+    },
+    {
+      "t": "2026-12-12T10:12:36+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Kelas 9B yang Tidak Pernah Ada"
+    },
     {
       "t": "2026-12-12T10:10:30+07:00",
       "agen": "mh_editor",
@@ -452,18 +462,8 @@
       "t": "2026-12-11T13:40:38+07:00",
       "agen": "asisten",
       "pesan": "1/1 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-11T13:35:06+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/1: 6 fakta seru Pluto: lebih kecil da"
-    },
-    {
-      "t": "2026-12-11T13:35:04+07:00",
-      "agen": "asisten",
-      "pesan": "Render 1 video untuk 2026-12-11"
     }
   ],
-  "updated_at": "2026-12-12T10:10:30+07:00",
+  "updated_at": "2026-12-12T10:57:28+07:00",
   "kesimpulan_t": "2026-12-12T06:10:11+07:00"
 }
