@@ -203,7 +203,7 @@ def rusdi():
 
 
 SFX_USED = ["0015.wav", "0179.wav", "0373.wav", "0374.wav", "0881.wav", "1094.wav", "1293.wav", "1319.wav", "2119.wav", "2143.wav",
-            "oga/wood_hit_07.ogg", "oga/wood_hit_08.ogg", "oga/wood_hit_09.ogg", "oga/wood_slam_03.ogg", "oga/lock_open_01.ogg",
+            "oga/wood_hit_07.ogg", "oga/wood_hit_08.ogg", "oga/wood_hit_09.ogg", "oga/wood_slam_03.ogg", "oga/lock_open_01.ogg", "oga/wood_squeak_01.ogg", "oga/wood_squeak_02.ogg",
             # Berkas Kasus (BigSoundBank CC0; gamelan from Wikimedia Commons: gong = Artistic License 2.0, Digitópia / Casa
             # da Música CDM Gamelan Sample Library; ensemble = CC BY 4.0, RTB45 — credit both in the description)
             "1065.mp3", "2844.mp3", "0785.mp3", "0115.mp3", "1145.mp3", "1470.mp3", "0615.mp3", "3202.mp3",
