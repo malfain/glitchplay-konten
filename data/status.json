@@ -18,8 +18,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-12T06:10:11+07:00"
+      "aktivitas": "[Sirah] Season 2 tamat",
+      "t": "2026-12-13T04:05:19+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T04:05:19+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Season 2 tamat"
+    },
     {
       "t": "2026-12-12T12:17:21+07:00",
       "agen": "gk_animator",
@@ -457,13 +462,8 @@
       "t": "2026-12-12T04:16:47+07:00",
       "agen": "asisten",
       "pesan": "Render video 2/3: Akhirat Eps 21: Orang terakhir yan"
-    },
-    {
-      "t": "2026-12-12T04:09:49+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/3: Akhirat Eps 20: Cahaya orang berim"
     }
   ],
-  "updated_at": "2026-12-12T12:17:21+07:00",
+  "updated_at": "2026-12-13T04:05:19+07:00",
   "kesimpulan_t": "2026-12-12T06:10:11+07:00"
 }
