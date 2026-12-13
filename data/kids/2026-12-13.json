@@ -223,10 +223,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "gambar lebah (bukan kelelawar) di fakta 5",
-        "ulang": 1,
-        "t": "2026-12-13T07:45:00+07:00"
+        "post": "1dc40c67-ac87-46db-a8a5-9d895570bfa8",
+        "t": "2026-12-13T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T15:30:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-01-6-fakta-seru-kelelawar-satu-satunya-mama.mp4",
       "poster": "video/kids/2026-12-13/01-6-fakta-seru-kelelawar-satu-satunya-mama.jpg",
@@ -446,10 +447,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "gambar Saturnus/Bulan tidak cocok untuk asteroid, Ceres, sabuk",
-        "ulang": 1,
-        "t": "2026-12-13T07:45:00+07:00"
+        "post": "a35b75ed-6925-471b-8ae0-2e432a7e4f4b",
+        "t": "2026-12-13T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T18:45:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.mp4",
       "poster": "video/kids/2026-12-13/02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.jpg",

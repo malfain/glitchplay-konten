@@ -138,7 +138,13 @@
         "Narrator: Scientists found T. rex bones in North America. They dig carefully and put the bones together in museums.",
         "Glitchy: The T. rex lived long, long ago. Today we can still learn about it. Let's be kind to nature, so we can learn about animals forever!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-14/kids-2026-12-14-01-how-big-t-rex.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-14/kids-2026-12-14-01-how-big-t-rex.mp4",
+      "postdun": {
+        "post": "1648f25d-b532-4238-9da6-a6b12c3bcf78",
+        "t": "2026-12-13T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T07:00:00+07:00"
+      }
     }
   ]
 }
