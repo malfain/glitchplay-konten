@@ -1,0 +1,1132 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "episode": 1,
+      "musim": 3,
+      "judul_episode": "Adam a.s. diciptakan, malaikat sujud, Iblis menolak",
+      "judul": "Para Nabi Eps 1: Adam a.s. diciptakan, malaikat sujud, Iblis menolak",
+      "hook": {
+        "judul": "Malaikat Diperintah Sujud, Satu Makhluk Menolak",
+        "tiga_detik": "Malaikat diperintah sujud, tapi satu makhluk menolak.",
+        "layar": "SATU MAKHLUK MENOLAK SUJUD!",
+        "visual": "A calm night sky full of stars over quiet land"
+      },
+      "judul_alternatif": [
+        "Kisah Manusia Pertama: Nabi Adam a.s.",
+        "Kenapa Iblis Menolak Sujud?",
+        "Awal Kisah Para Nabi: Nabi Adam a.s.",
+        "Perintah Sujud yang Ditolak Iblis"
+      ],
+      "hook_alternatif": [
+        "Kenapa satu makhluk berani menolak perintah Allah?",
+        "Manusia pertama, dan perintah yang mengguncang langit.",
+        "Ada satu makhluk yang menolak sujud. Siapa dia?",
+        "Kisah awal manusia dimulai dengan perintah sujud."
+      ],
+      "hook_layar": "SATU MAKHLUK MENOLAK SUJUD!",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Malam berbintang yang tenang",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "SUJUD"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Awal musim baru dan khalifah di bumi",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "KHALIFAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Perintah sujud dan penolakan Iblis",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "IBLIS"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Alasan Iblis dan golongannya",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SOMBONG"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Hikmah dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "RENDAH HATI"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "SUJUD",
+        "KHALIFAH",
+        "IBLIS",
+        "SOMBONG",
+        "RENDAH HATI"
+      ],
+      "alasan_menarik": "Pembuka musim yang langsung dimulai dari momen dramatis: satu perintah sujud dan satu penolakan, dijawab dengan ayat.",
+      "catatan_verifikasi": "Dalil: QS. Al-Baqarah 30-34, QS. Al-A'raf 12-13, QS. Al-Kahfi 50 (terjemah Kemenag; teks Arab otomatis dari database). Sujud sebagai penghormatan: Tafsir Ringkas Kemenag. Iblis dari golongan jin: QS. Al-Kahfi: 50 dan Tafsir Kemenag (sebagian ulama berpendapat lain, tidak dipakai). Detail israiliyat (bahan penciptaan rinci, rupa/umur Adam, kisah pangkat Iblis sebelum menolak) sengaja ditinggalkan. Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, kenapa kesombongan begitu berbahaya bagi hati?",
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Malaikat diperintah sujud, tapi satu makhluk menolak.",
+        "Musim Menuju Akhirat sudah tamat, dan inilah musim baru: Kisah Para Nabi.",
+        "Kita mulai dari manusia pertama, Nabi Adam 'alaihissalam.",
+        "Allah berfirman kepada para malaikat, \"Aku hendak menjadikan khalifah di bumi.\"",
+        "Khalifah, artinya wakil yang diberi amanah mengelola bumi.",
+        "Para malaikat pun bertanya tentang hikmahnya.",
+        "Allah menjawab, \"Sungguh, Aku mengetahui apa yang tidak kamu ketahui.\"",
+        "Lalu Allah mengajarkan nama-nama benda seluruhnya kepada Nabi Adam 'alaihissalam.",
+        "Nabi Adam 'alaihissalam menyebutkannya, dan para malaikat mengakui ilmu mereka terbatas.",
+        "Kemudian Allah memerintahkan para malaikat bersujud kepada Nabi Adam 'alaihissalam.",
+        "Menurut Tafsir Kemenag, sujud itu penghormatan, bukan ibadah kepada manusia.",
+        "Maka mereka semua sujud, kecuali Iblis.",
+        "Tapi apa alasan Iblis menolak?",
+        "Ia menyombongkan diri, dan termasuk golongan yang kafir.",
+        "Sebuah perintah yang sederhana, tetapi menguji isi hati.",
+        "Ia merasa dirinya terlalu tinggi untuk tunduk.",
+        "Ia beralasan, \"Aku lebih baik. Engkau ciptakan aku dari api, dia dari tanah.\"",
+        "Iblis termasuk golongan jin, bukan malaikat.",
+        "Karena kesombongan itu, Allah memerintahkannya turun dan keluar dari tempat yang mulia itu.",
+        "Allah Maha Mengetahui, dan setiap perintah-Nya penuh hikmah.",
+        "Hikmahnya: kesombongan menutup hati dari kebenaran.",
+        "Ilmu sejati justru membuat kita semakin rendah hati.",
+        "Lalu apa yang terjadi pada Nabi Adam 'alaihissalam di surga?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Adam 'alaihissalam di surga, tergoda, lalu bertaubat."
+      ],
+      "subtitle": [
+        "Malaikat diperintah sujud, tapi satu makhluk menolak.",
+        "Musim Menuju Akhirat sudah tamat, dan inilah musim baru: Kisah Para Nabi.",
+        "Kita mulai dari manusia pertama, Nabi Adam a.s..",
+        "Allah berfirman kepada para malaikat, \"Aku hendak menjadikan khalifah di bumi.\"",
+        "Khalifah, artinya wakil yang diberi amanah mengelola bumi.",
+        "Para malaikat pun bertanya tentang hikmahnya.",
+        "Allah menjawab, \"Sungguh, Aku mengetahui apa yang tidak kamu ketahui.\"",
+        "Lalu Allah mengajarkan nama-nama benda seluruhnya kepada Nabi Adam a.s..",
+        "Nabi Adam a.s. menyebutkannya, dan para malaikat mengakui ilmu mereka terbatas.",
+        "Kemudian Allah memerintahkan para malaikat bersujud kepada Nabi Adam a.s..",
+        "Menurut Tafsir Kemenag, sujud itu penghormatan, bukan ibadah kepada manusia.",
+        "Maka mereka semua sujud, kecuali Iblis.",
+        "Tapi apa alasan Iblis menolak?",
+        "Ia menyombongkan diri, dan termasuk golongan yang kafir.",
+        "Sebuah perintah yang sederhana, tetapi menguji isi hati.",
+        "Ia merasa dirinya terlalu tinggi untuk tunduk.",
+        "Ia beralasan, \"Aku lebih baik. Engkau ciptakan aku dari api, dia dari tanah.\"",
+        "Iblis termasuk golongan jin, bukan malaikat.",
+        "Karena kesombongan itu, Allah memerintahkannya turun dan keluar dari tempat yang mulia itu.",
+        "Allah Maha Mengetahui, dan setiap perintah-Nya penuh hikmah.",
+        "Hikmahnya: kesombongan menutup hati dari kebenaran.",
+        "Ilmu sejati justru membuat kita semakin rendah hati.",
+        "Lalu apa yang terjadi pada Nabi Adam a.s. di surga?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Adam a.s. di surga, tergoda, lalu bertaubat."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Satu makhluk menolak sujud",
+          "visual": "malam"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Al-Baqarah: 30",
+          "visual": "quran"
+        },
+        {
+          "t": "0:36",
+          "teks": "Sujud kepada Nabi Adam a.s.",
+          "visual": "taman"
+        },
+        {
+          "t": "0:59",
+          "teks": "QS. Al-A'raf: 12",
+          "visual": "quran"
+        },
+        {
+          "t": "1:16",
+          "teks": "Sombong menutup hati",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 6,
+          "surah": 2,
+          "ayat": 30,
+          "rujukan": "QS. Al-Baqarah: 30"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 13,
+          "surah": 2,
+          "ayat": 34,
+          "rujukan": "QS. Al-Baqarah: 34"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 16,
+          "surah": 7,
+          "ayat": 12,
+          "rujukan": "QS. Al-A'raf: 12"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 18,
+          "ayat": 50,
+          "rujukan": "QS. Al-Kahfi: 50"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 7,
+          "ayat": 13,
+          "rujukan": "QS. Al-A'raf: 13"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 1,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 6,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small lamp"
+        },
+        {
+          "kalimat": 11,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 12,
+          "3d": "badai",
+          "prompt": "Dark clouds over a desert"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 15,
+          "3d": "badai",
+          "prompt": "Dark clouds over a desert"
+        },
+        {
+          "kalimat": 16,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 18,
+          "3d": "badai",
+          "prompt": "Dark clouds over a desert"
+        },
+        {
+          "kalimat": 20,
+          "3d": "renungan",
+          "prompt": "A single silhouette reflecting with floating specks of light"
+        },
+        {
+          "kalimat": 22,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 23,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Malaikat Diperintah Sujud, Satu Makhluk Menolak | Kisah Para Nabi Eps 1 #Shorts",
+        "deskripsi": "Allah memerintahkan para malaikat bersujud kepada Nabi Adam a.s., semua sujud kecuali Iblis yang menyombongkan diri (QS. Al-Baqarah: 34). Hikmah: kesombongan menutup hati dari kebenaran.\n\nEpisode sebelumnya: Season 2 Menuju Akhirat (tamat). Berikutnya: Nabi Adam a.s. di surga, tergoda, lalu bertaubat.\n\nDalil: QS. Al-Baqarah 30-34, QS. Al-A'raf 12-13, QS. Al-Kahfi 50 (terjemah Kemenag).\nSumber: Tafsir Al-Baqarah 34 (Kemenag RI), NU Online, Quranweb.",
+        "tags": [
+          "kisah para nabi",
+          "nabi adam",
+          "kisah nabi adam",
+          "iblis",
+          "malaikat sujud",
+          "sejarah islam",
+          "kisah islami",
+          "shorts",
+          "glitchplay",
+          "al baqarah 34"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Perintah sujud kepada Nabi Adam a.s. dan penolakan Iblis, QS. Al-Baqarah: 34. Kisah Para Nabi episode 1.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Surat Al-Baqarah Ayat 34 - NU Online (Quran NU)",
+          "url": "https://quran.nu.or.id/al-baqarah/34"
+        },
+        {
+          "nama": "Tafsir Surat Al-Baqarah Ayat 34 - Kemenag RI (LiteQuran)",
+          "url": "https://litequran.net/al-baqarah/34"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir QS. Al-Baqarah ayat 34 - Quranweb",
+          "url": "https://quranweb.id/2/34/"
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "musim": 3,
+      "judul_episode": "Adam a.s. di surga, tergoda, lalu bertaubat",
+      "judul": "Para Nabi Eps 2: Adam a.s. di surga, tergoda, lalu bertaubat",
+      "hook": {
+        "judul": "Satu Larangan di Surga dan Doa Tobat yang Abadi",
+        "tiga_detik": "Satu pohon dilarang, dan bisikan setan mengubah segalanya.",
+        "layar": "DOA TOBAT PERTAMA MANUSIA",
+        "visual": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+      },
+      "judul_alternatif": [
+        "Bisikan Setan di Surga: Kisah Nabi Adam a.s.",
+        "Doa Tobat Nabi Adam a.s. yang Diterima",
+        "Satu Larangan di Surga, Satu Doa Tobat",
+        "Cara Nabi Adam a.s. Bertaubat"
+      ],
+      "hook_alternatif": [
+        "Satu pohon dilarang. Lalu apa yang dibisikkan setan?",
+        "Doa tobat pertama dalam sejarah manusia.",
+        "Di surga hanya ada satu larangan.",
+        "Tidak ada yang disalahkan, mereka langsung memohon ampun."
+      ],
+      "hook_layar": "DOA TOBAT PERTAMA MANUSIA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Pohon di taman surga",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "LARANGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Larangan dan bisikan setan",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SETAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Rayuan setan dan pelanggaran",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TOBAT"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Doa tobat dan jawaban Allah",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DIAMPUNI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Hikmah dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "PINTU TOBAT"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "LARANGAN",
+        "SETAN",
+        "TOBAT",
+        "DIAMPUNI",
+        "PINTU TOBAT"
+      ],
+      "alasan_menarik": "Kisah yang dekat dengan hati: bukan soal kesalahan, tapi tentang doa tobat yang diterima, sehingga penonton merasa ada harapan.",
+      "catatan_verifikasi": "Dalil: QS. Al-A'raf 19-24, QS. Thaha 120-122 (terjemah Kemenag; teks Arab otomatis). Penjelasan doa tobat merujuk Tafsir Ibnu Katsir (Al-A'raf 22-23) dan Tafsir Ringkas Kemenag (Thaha 122). Detail israiliyat ditinggalkan: jenis pohon/buahnya, rupa ular, cara setan masuk surga, tempat turun masing-masing. Naskah hanya menyebut 'pohon tertentu' sesuai ayat. Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Doa tobat apa yang paling sering kamu baca?",
+      "durasi_detik": 94,
+      "naskah_vo": [
+        "Satu pohon dilarang, dan bisikan setan mengubah segalanya.",
+        "Di episode sebelumnya, para malaikat sujud kepada Nabi Adam 'alaihissalam, kecuali Iblis.",
+        "Kini Nabi Adam 'alaihissalam dan istrinya tinggal di surga.",
+        "Allah mempersilakan keduanya makan apa saja yang mereka sukai.",
+        "Hanya ada satu larangan: jangan mendekati pohon tertentu.",
+        "Jika dilanggar, mereka akan termasuk orang-orang yang zalim.",
+        "Tapi setan mulai membisikkan sesuatu.",
+        "Iblis memang telah bersumpah akan menyesatkan manusia.",
+        "Dalam surah Thaha, setan berkata, \"Maukah kutunjukkan pohon khuldi dan kerajaan yang tidak binasa?\"",
+        "Menurut surah Al-A'raf, ia berkata larangan itu agar keduanya tidak menjadi malaikat atau kekal.",
+        "Setan bahkan bersumpah bahwa ia hanyalah penasihat bagi keduanya.",
+        "Ketika keduanya mencicipi buah pohon itu, tampaklah aurat mereka.",
+        "Mereka pun menutupinya dengan daun-daun surga.",
+        "Lalu Tuhan mereka menyeru, mengingatkan larangan itu dan bahwa setan adalah musuh yang nyata.",
+        "Keduanya tidak menyalahkan siapa pun.",
+        "Nabi Adam 'alaihissalam dan istrinya merasa sangat menyesal.",
+        "Hati mereka tunduk kepada Allah.",
+        "Mereka berkata, \"Ya Tuhan kami, kami telah menzalimi diri kami sendiri.\"",
+        "\"Jika Engkau tidak mengampuni dan merahmati kami, niscaya kami termasuk orang yang rugi.\"",
+        "Lalu bagaimana jawaban Allah?",
+        "Allah memilihnya, menerima tobatnya, dan memberinya petunjuk.",
+        "Kemudian Allah memerintahkan mereka turun ke bumi, sebagai tempat kediaman.",
+        "Hikmahnya: manusia bisa salah, tapi pintu tobat selalu terbuka.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: dua putra Nabi Adam 'alaihissalam, kurban dan pembunuhan pertama."
+      ],
+      "subtitle": [
+        "Satu pohon dilarang, dan bisikan setan mengubah segalanya.",
+        "Di episode sebelumnya, para malaikat sujud kepada Nabi Adam a.s., kecuali Iblis.",
+        "Kini Nabi Adam a.s. dan istrinya tinggal di surga.",
+        "Allah mempersilakan keduanya makan apa saja yang mereka sukai.",
+        "Hanya ada satu larangan: jangan mendekati pohon tertentu.",
+        "Jika dilanggar, mereka akan termasuk orang-orang yang zalim.",
+        "Tapi setan mulai membisikkan sesuatu.",
+        "Iblis memang telah bersumpah akan menyesatkan manusia.",
+        "Dalam surah Thaha, setan berkata, \"Maukah kutunjukkan pohon khuldi dan kerajaan yang tidak binasa?\"",
+        "Menurut surah Al-A'raf, ia berkata larangan itu agar keduanya tidak menjadi malaikat atau kekal.",
+        "Setan bahkan bersumpah bahwa ia hanyalah penasihat bagi keduanya.",
+        "Ketika keduanya mencicipi buah pohon itu, tampaklah aurat mereka.",
+        "Mereka pun menutupinya dengan daun-daun surga.",
+        "Lalu Tuhan mereka menyeru, mengingatkan larangan itu dan bahwa setan adalah musuh yang nyata.",
+        "Keduanya tidak menyalahkan siapa pun.",
+        "Nabi Adam a.s. dan istrinya merasa sangat menyesal.",
+        "Hati mereka tunduk kepada Allah.",
+        "Mereka berkata, \"Ya Tuhan kami, kami telah menzalimi diri kami sendiri.\"",
+        "\"Jika Engkau tidak mengampuni dan merahmati kami, niscaya kami termasuk orang yang rugi.\"",
+        "Lalu bagaimana jawaban Allah?",
+        "Allah memilihnya, menerima tobatnya, dan memberinya petunjuk.",
+        "Kemudian Allah memerintahkan mereka turun ke bumi, sebagai tempat kediaman.",
+        "Hikmahnya: manusia bisa salah, tapi pintu tobat selalu terbuka.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: dua putra Nabi Adam a.s., kurban dan pembunuhan pertama."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Satu pohon dilarang",
+          "visual": "taman"
+        },
+        {
+          "t": "0:20",
+          "teks": "QS. Al-A'raf: 19",
+          "visual": "quran"
+        },
+        {
+          "t": "0:28",
+          "teks": "QS. Thaha: 120",
+          "visual": "quran"
+        },
+        {
+          "t": "1:04",
+          "teks": "QS. Al-A'raf: 23",
+          "visual": "quran"
+        },
+        {
+          "t": "1:16",
+          "teks": "QS. Thaha: 122",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 5,
+          "surah": 7,
+          "ayat": 19,
+          "rujukan": "QS. Al-A'raf: 19"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 7,
+          "surah": 7,
+          "ayat": 16,
+          "rujukan": "QS. Al-A'raf: 16"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 8,
+          "surah": 20,
+          "ayat": 120,
+          "rujukan": "QS. Thaha: 120"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 10,
+          "surah": 7,
+          "ayat": [
+            20,
+            21
+          ],
+          "rujukan": "QS. Al-A'raf: 20-21"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 13,
+          "surah": 7,
+          "ayat": 22,
+          "rujukan": "QS. Al-A'raf: 22"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 18,
+          "surah": 7,
+          "ayat": 23,
+          "rujukan": "QS. Al-A'raf: 23"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 20,
+          "surah": 20,
+          "ayat": 122,
+          "rujukan": "QS. Thaha: 122"
+        },
+        {
+          "kalimat": 21,
+          "sampai_kalimat": 21,
+          "surah": 7,
+          "ayat": 24,
+          "rujukan": "QS. Al-A'raf: 24"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 1,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 3,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 4,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 6,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 14,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 19,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 20,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 21,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 22,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 23,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Satu Larangan di Surga dan Doa Tobat yang Abadi | Kisah Para Nabi Eps 2 #Shorts",
+        "deskripsi": "Nabi Adam a.s. dan istrinya tergoda bisikan setan, lalu mengakui kesalahan dengan doa 'Rabbana zhalamna anfusana' dan Allah menerima tobatnya (QS. Al-A'raf: 23; QS. Thaha: 122). Hikmah: pintu tobat selalu terbuka.\n\nEpisode sebelumnya: Nabi Adam a.s. diciptakan, malaikat sujud, Iblis menolak. Berikutnya: dua putra Nabi Adam a.s.\n\nDalil: QS. Al-A'raf 19-24, QS. Thaha 120-122 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir (Al-A'raf 19-23, Thaha 115-122), TafsirWeb.",
+        "tags": [
+          "kisah para nabi",
+          "nabi adam",
+          "doa tobat",
+          "tobat",
+          "kisah nabi adam",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "al a'raf 23",
+          "thaha 122"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Doa tobat Nabi Adam a.s., QS. Al-A'raf: 23. Kisah Para Nabi episode 2.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Al-A'raf ayat 19-21",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-al-araf-ayat-19-21.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Al-A'raf ayat 22-23",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-al-araf-ayat-22-23.html"
+        },
+        {
+          "nama": "Surat Al-A'raf Ayat 23 - TafsirWeb",
+          "url": "https://tafsirweb.com/2477-surat-al-araf-ayat-23.html"
+        },
+        {
+          "nama": "Surat Thaha Ayat 122 - TafsirWeb",
+          "url": "https://tafsirweb.com/5364-surat-thaha-ayat-122.html"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "musim": 3,
+      "judul_episode": "Dua putra Adam a.s.: kurban dan pembunuhan pertama",
+      "judul": "Para Nabi Eps 3: Dua putra Adam a.s.: kurban dan pembunuhan pertama",
+      "hook": {
+        "judul": "Kurban yang Ditolak dan Burung Gagak Pengajar",
+        "tiga_detik": "Dua bersaudara berkurban, tapi hanya satu yang diterima.",
+        "layar": "KURBAN DITOLAK, IRI HATI MENGUASAI",
+        "visual": "A wide quiet desert at golden hour"
+      },
+      "judul_alternatif": [
+        "Burung Gagak yang Mengajarkan Penguburan",
+        "Kisah Dua Putra Nabi Adam a.s.",
+        "Bahaya Iri Hati: Kisah Dua Putra Nabi Adam a.s.",
+        "Kurban yang Diterima dan yang Ditolak"
+      ],
+      "hook_alternatif": [
+        "Kenapa kurban salah satunya ditolak?",
+        "Seekor burung gagak mengajarkan sesuatu pada manusia.",
+        "Pembunuhan pertama dalam sejarah manusia.",
+        "Kisah dua putra Nabi Adam a.s. penuh pelajaran."
+      ],
+      "hook_layar": "KURBAN DITOLAK, IRI HATI MENGUASAI",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Gurun senja yang sunyi",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KURBAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Dua putra dan kurban",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BERTAKWA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Penolakan, ancaman, dan jawaban sabar",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "IRI HATI"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Pembunuhan dan burung gagak",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "GAGAK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Hikmah dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SABAR"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KURBAN",
+        "BERTAKWA",
+        "IRI HATI",
+        "GAGAK",
+        "SABAR"
+      ],
+      "alasan_menarik": "Kisah klasik yang kuat secara emosi: seekor burung gagak menjadi guru. Hook lewat rasa penasaran, ditutup pelajaran menjaga hati dari iri.",
+      "catatan_verifikasi": "Dalil: QS. Al-Ma'idah 27-31 (terjemah Kemenag; teks Arab otomatis). Nama kedua putra (Qabil dan Habil menurut jumhur ulama, Tafsir Ibnu Katsir) tidak disebut dalam ayat sehingga tidak dipakai. Detail israiliyat/riwayat tanpa sanad ditinggalkan: wujud kurban masing-masing, api yang memakan kurban, kisah pernikahan saudari mereka, tempat kejadian, umur. Hadits 'anak Adam pertama menanggung bagian darah' (Bukhari no. 3335) tidak dipakai karena nomor di Muslim belum bisa dipastikan lewat pencarian. Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Apa cara terbaikmu menjaga hati dari iri?",
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Dua bersaudara berkurban, tapi hanya satu yang diterima.",
+        "Di episode sebelumnya, Nabi Adam 'alaihissalam bertobat dan turun ke bumi.",
+        "Kini Al-Qur'an menceritakan dua putra Nabi Adam 'alaihissalam.",
+        "Allah memerintahkan agar kisah mereka diceritakan dengan sebenarnya.",
+        "Kisahnya sederhana, tetapi pelajarannya sangat besar.",
+        "Keduanya mempersembahkan kurban.",
+        "Kurban salah satunya diterima, dan yang lain tidak.",
+        "Yang ditolak berkata, \"Aku pasti membunuhmu!\"",
+        "Saudaranya menjawab, \"Allah hanya menerima dari orang yang bertakwa.\"",
+        "Ia tidak membalas dengan kekerasan.",
+        "Ia memilih menahan diri.",
+        "Ia berkata, \"Jika engkau menggerakkan tanganmu untuk membunuhku, aku tidak akan membunuhmu.\"",
+        "\"Sungguh, aku takut kepada Allah, Tuhan seluruh alam.\"",
+        "Perhatikan, ia memilih sabar, bukan membalas.",
+        "Namun hawa nafsu mendorongnya membunuh saudaranya.",
+        "Maka ia termasuk orang-orang yang rugi.",
+        "Tapi ia tak tahu bagaimana menguburkan jenazah saudaranya.",
+        "Lalu Allah mengirim seekor burung gagak yang menggali tanah.",
+        "Gagak itu memperlihatkan cara menguburkan mayat.",
+        "Ia berkata, \"Celaka aku! Mengapa aku tak mampu seperti burung gagak ini?\"",
+        "Maka ia pun menjadi orang yang menyesal.",
+        "Kedengkian kecil di hati, bila dibiarkan, bisa tumbuh menjadi kejahatan besar.",
+        "Maka mintalah kepada Allah hati yang bersih.",
+        "Hikmahnya: iri hati dan hawa nafsu dapat menyeret kita pada dosa besar.",
+        "Dari kisah ini, kita belajar menjaga hati sejak awal.",
+        "Sabar dan takwa menjaga hati dari semua itu.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Idris 'alaihissalam diangkat ke tempat yang tinggi."
+      ],
+      "subtitle": [
+        "Dua bersaudara berkurban, tapi hanya satu yang diterima.",
+        "Di episode sebelumnya, Nabi Adam a.s. bertobat dan turun ke bumi.",
+        "Kini Al-Qur'an menceritakan dua putra Nabi Adam a.s..",
+        "Allah memerintahkan agar kisah mereka diceritakan dengan sebenarnya.",
+        "Kisahnya sederhana, tetapi pelajarannya sangat besar.",
+        "Keduanya mempersembahkan kurban.",
+        "Kurban salah satunya diterima, dan yang lain tidak.",
+        "Yang ditolak berkata, \"Aku pasti membunuhmu!\"",
+        "Saudaranya menjawab, \"Allah hanya menerima dari orang yang bertakwa.\"",
+        "Ia tidak membalas dengan kekerasan.",
+        "Ia memilih menahan diri.",
+        "Ia berkata, \"Jika engkau menggerakkan tanganmu untuk membunuhku, aku tidak akan membunuhmu.\"",
+        "\"Sungguh, aku takut kepada Allah, Tuhan seluruh alam.\"",
+        "Perhatikan, ia memilih sabar, bukan membalas.",
+        "Namun hawa nafsu mendorongnya membunuh saudaranya.",
+        "Maka ia termasuk orang-orang yang rugi.",
+        "Tapi ia tak tahu bagaimana menguburkan jenazah saudaranya.",
+        "Lalu Allah mengirim seekor burung gagak yang menggali tanah.",
+        "Gagak itu memperlihatkan cara menguburkan mayat.",
+        "Ia berkata, \"Celaka aku! Mengapa aku tak mampu seperti burung gagak ini?\"",
+        "Maka ia pun menjadi orang yang menyesal.",
+        "Kedengkian kecil di hati, bila dibiarkan, bisa tumbuh menjadi kejahatan besar.",
+        "Maka mintalah kepada Allah hati yang bersih.",
+        "Hikmahnya: iri hati dan hawa nafsu dapat menyeret kita pada dosa besar.",
+        "Dari kisah ini, kita belajar menjaga hati sejak awal.",
+        "Sabar dan takwa menjaga hati dari semua itu.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Idris a.s. diangkat ke tempat yang tinggi."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Dua bersaudara berkurban",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:22",
+          "teks": "QS. Al-Ma'idah: 27",
+          "visual": "quran"
+        },
+        {
+          "t": "0:33",
+          "teks": "QS. Al-Ma'idah: 28",
+          "visual": "quran"
+        },
+        {
+          "t": "0:52",
+          "teks": "Burung gagak menggali tanah",
+          "visual": "gurun"
+        },
+        {
+          "t": "1:07",
+          "teks": "Jaga hati dari iri",
+          "visual": "bintang"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 8,
+          "surah": 5,
+          "ayat": 27,
+          "rujukan": "QS. Al-Ma'idah: 27"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 12,
+          "surah": 5,
+          "ayat": 28,
+          "rujukan": "QS. Al-Ma'idah: 28"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 15,
+          "surah": 5,
+          "ayat": 30,
+          "rujukan": "QS. Al-Ma'idah: 30"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 20,
+          "surah": 5,
+          "ayat": 31,
+          "rujukan": "QS. Al-Ma'idah: 31"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "taman",
+          "prompt": "A lush garden with rivers and fruit trees, a soft golden light beneath a great tree"
+        },
+        {
+          "kalimat": 2,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 5,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 6,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 9,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 11,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 13,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 14,
+          "3d": "badai",
+          "prompt": "Dark clouds over a desert"
+        },
+        {
+          "kalimat": 15,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 16,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 17,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 18,
+          "3d": "gurun",
+          "prompt": "A wide quiet desert at golden hour"
+        },
+        {
+          "kalimat": 19,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 20,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 21,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 23,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 25,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Kurban yang Ditolak dan Burung Gagak Pengajar | Kisah Para Nabi Eps 3 #Shorts",
+        "deskripsi": "Dua putra Nabi Adam a.s. berkurban; yang satu diterima, yang lain ditolak lalu iri hati menguasainya hingga terjadi pembunuhan pertama. Seekor burung gagak memperlihatkan cara menguburkan jenazah (QS. Al-Ma'idah: 27-31). Hikmah: jaga hati dari iri.\n\nEpisode sebelumnya: Nabi Adam a.s. di surga, tergoda, lalu bertaubat. Berikutnya: Nabi Idris a.s. diangkat ke tempat yang tinggi.\n\nDalil: QS. Al-Ma'idah 27-31 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir Al-Ma'idah 27-31, TafsirWeb, Quran Tafsir Perkata.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi adam",
+          "dua putra adam",
+          "burung gagak",
+          "iri hati",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "al maidah 27",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Kisah dua putra Nabi Adam a.s. dan burung gagak, QS. Al-Ma'idah: 27-31. Kisah Para Nabi episode 3.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Al-Ma'idah ayat 27-31",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-al-maidah-ayat-27-31.html"
+        },
+        {
+          "nama": "Surat Al-Ma'idah Ayat 27 - TafsirWeb",
+          "url": "https://tafsirweb.com/1911-surat-al-maidah-ayat-27.html"
+        },
+        {
+          "nama": "Surat Al-Ma'idah Ayat 27 - Qur'an Tafsir Perkata",
+          "url": "https://quranhadits.com/quran/5-al-ma-idah/al-maidah-ayat-27/"
+        }
+      ]
+    }
+  ]
+}
