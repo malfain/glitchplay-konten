@@ -142,9 +142,9 @@
       "t": "2026-12-13T10:10:45+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "status": "error",
+      "aktivitas": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log",
+      "t": "2026-12-13T10:15:17+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T10:15:17+07:00",
+      "agen": "mh_studio",
+      "pesan": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log"
+    },
+    {
+      "t": "2026-12-13T10:12:58+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
+    },
     {
       "t": "2026-12-13T10:10:45+07:00",
       "agen": "mh_editor",
@@ -452,18 +462,8 @@
       "t": "2026-12-12T12:08:42+07:00",
       "agen": "gk_penulis",
       "pesan": "Short 2026-12-13 Guess the Animal (blue whale)"
-    },
-    {
-      "t": "2026-12-12T12:08:16+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis Short Guess the Animal (paus biru) untuk 2026-12-13"
-    },
-    {
-      "t": "2026-12-12T10:57:28+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Kelas 9B yang Tidak Pernah Ada"
     }
   ],
-  "updated_at": "2026-12-13T10:10:45+07:00",
+  "updated_at": "2026-12-13T10:15:17+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
