@@ -1,25 +1,25 @@
 {
   "run": {
     "date": "2026-12-14",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2026-12-14T06:05:45+07:00",
-    "finished_at": null
+    "finished_at": "2026-12-14T06:10:15+07:00"
   },
   "tasks": {
-    "antri": 10,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 10
   },
   "kesimpulan_bos": [
-    "5 reel (Silksong, Free Fire Winterlands, skin Zilong Aang, M8 Falcons Academy, konser Clair Obscur) + 5 gambar (Injustice 3, Back 4 Blood 2, Armored Core, Ace Attorney, It Takes Another Two)",
-    "Urutan posting: ikuti jam_posting; Silksong 12:00 dan Free Fire 19:30 prioritas",
-    "Catatan: IGN SEA tak bisa dibuka lewat pencarian, berita gambar diverifikasi 2-3 situs lain; gambar foto pakai prompt AI (tanpa Steam)/ topik PMGC & Roblox diganti karena repetitif"
+    "5 reel (WEC, FURIA Major, Duskbloods, Marathon, Witchfire) + 5 gambar (Simpsons, Forza, MH Wilds, Vitality/Yatoro, Exodus)",
+    "Urutan reel: 12:00 WEC, 19:30 FURIA, 16:00 Duskbloods, 08:00 Marathon, 21:00 Witchfire",
+    "Catatan: sea.ign.com tidak bisa dicari, jadi 5 gambar game bersumber 2+ situs lain, bukan IGN"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -32,19 +32,19 @@
       "t": "2026-12-14T06:10:09+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "5 naskah reel selesai",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "copywriter": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "10 caption selesai",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten terbit di Hasil",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "studio": {
       "status": "idle",
@@ -52,9 +52,9 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking skor viral, hook, jam posting",
-      "t": "2026-12-14T06:10:09+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -62,9 +62,9 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten diberi produk",
+      "t": "2026-12-14T06:10:12+07:00"
     },
     "editor": {
       "status": "idle",
@@ -163,6 +163,66 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T06:10:15+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "qc",
+      "pesan": "10 konten terbit di Hasil"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan, tulis data"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "affiliate",
+      "pesan": "10 konten diberi produk"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "copywriter",
+      "pesan": "10 caption selesai"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "copywriter",
+      "pesan": "Caption & hashtag"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "narator",
+      "pesan": "5 naskah reel selesai"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah reel & adegan"
+    },
+    {
+      "t": "2026-12-14T06:10:12+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-12-14T06:10:09+07:00",
       "agen": "strategist",
@@ -402,68 +462,8 @@
       "t": "2026-12-13T10:10:17+07:00",
       "agen": "mh_riset",
       "pesan": "riset 13 Des: 5 ide"
-    },
-    {
-      "t": "2026-12-13T10:10:17+07:00",
-      "agen": "mh_riset",
-      "pesan": "riset tema horor 13 Des"
-    },
-    {
-      "t": "2026-12-13T07:51:39+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-13T07:46:21+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru asteroid: ditabrak NA"
-    },
-    {
-      "t": "2026-12-13T07:38:41+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 6 fakta seru kelelawar: satu-satun"
-    },
-    {
-      "t": "2026-12-13T07:38:39+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-13"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "an_strategi",
-      "pesan": "rekomendasi ditulis"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "analis",
-      "pesan": "analisa 13 Des ditulis"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "mh_editor",
-      "pesan": "tidak ada item baru"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "gk_editor",
-      "pesan": "tidak ada item baru"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "yt_editor",
-      "pesan": "2 fakta anak render ulang"
-    },
-    {
-      "t": "2026-12-13T07:37:02+07:00",
-      "agen": "editor",
-      "pesan": "10 terjadwal"
-    },
-    {
-      "t": "2026-12-13T06:22:44+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-14T06:10:09+07:00",
-  "kesimpulan_t": "2026-12-13T06:10:33+07:00"
+  "updated_at": "2026-12-14T06:10:15+07:00",
+  "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
