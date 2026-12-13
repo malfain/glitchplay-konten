@@ -142,9 +142,9 @@
       "t": "2026-12-13T10:10:45+07:00"
     },
     "mh_studio": {
-      "status": "error",
-      "aktivitas": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log",
-      "t": "2026-12-13T14:05:09+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus 2026-12-14 dirender ulang di Mac (GitHub gagal: concurrency, sudah diperbaiki)",
+      "t": "2026-12-13T16:19:44+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T16:19:44+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus 2026-12-14 dirender ulang di Mac (GitHub gagal: concurrency, sudah diperbaiki)"
+    },
+    {
+      "t": "2026-12-13T15:42:33+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Lidi yang Menenggelamkan Desa"
+    },
+    {
+      "t": "2026-12-13T15:26:54+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
+    },
     {
       "t": "2026-12-13T14:05:09+07:00",
       "agen": "mh_studio",
@@ -447,23 +462,8 @@
       "t": "2026-12-13T05:11:37+07:00",
       "agen": "asisten",
       "pesan": "Render 2 video untuk 2026-12-13"
-    },
-    {
-      "t": "2026-12-13T05:09:42+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
-    },
-    {
-      "t": "2026-12-13T05:09:41+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-12-13T05:09:41+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah + teks layar siap"
     }
   ],
-  "updated_at": "2026-12-13T14:05:09+07:00",
+  "updated_at": "2026-12-13T16:19:44+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
