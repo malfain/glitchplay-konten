@@ -1,0 +1,235 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 3,
+  "dasar": "legenda",
+  "judul": "Lidi yang Menenggelamkan Desa",
+  "tanggal": "2026-12-14",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #03: legenda Rawa Pening/Baru Klinting (Kab. Semarang). Klaim hanya dari ringkasan hasil WebSearch; halaman tidak bisa dibuka penuh (host diblokir sesi). Tanpa tokoh agama/bangsawan, tanpa korban nyata.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "desa",
+      "teks": "Di Jawa Tengah, ada rawa luas yang katanya dulu adalah sebuah desa.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.4
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Desa yang lenyap hanya karena satu hal. Sebatang lidi yang dicabut.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.5
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor tiga. Lidi di Rawa Pening.",
+      "kartu": "BERKAS KASUS #03"
+    },
+    {
+      "panel": "desa",
+      "teks": "Rawa Pening, di Kabupaten Semarang. Menurut cerita rakyat, dulu di sini berdiri Desa Pathok.",
+      "kartu": "RAWA PENING",
+      "kartu_sub": "KAB. SEMARANG, JATENG",
+      "param": {
+        "waktu": "senja",
+        "label": "Desa Pathok"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Suatu hari warga mengadakan sedekah bumi, untuk bersyukur atas panen yang berhasil.",
+      "param": {
+        "waktu": "senja",
+        "lampu": 0.8,
+        "sosok": "warga"
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Lalu datang seorang anak sakti bernama Baru Klinting. Dalam banyak versi, ia dikutuk menjadi ular naga. Ia meminta makanan.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "BARU KLINTING",
+        "catatan": [
+          "anak sakti",
+          "dikutuk menjadi ular",
+          "meminta makanan"
+        ]
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Warga menolaknya. Maka ia menancapkan sebatang lidi ke tanah, dan menantang semua orang untuk mencabutnya.",
+      "param": {
+        "waktu": "malam",
+        "lampu": 0.8,
+        "sosok": "warga"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Tak seorang pun berhasil. Sampai ia sendiri yang mencabutnya.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.6
+      }
+    },
+    {
+      "panel": "sungai",
+      "teks": "Dari lubang itu, air menyembur. Desa pun tenggelam. Semua warga celaka, kecuali seorang janda tua yang pernah memberinya makan.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Bukti satu. Janda tua itu, dalam satu versi bernama Nyi Latung, disebut satu-satunya yang selamat. Bukti dua. Versi lain bilang kisah ini bermula di Desa Ngasem, kaki Gunung Telomoyo. Bukti tiga. Di Telaga Ngebel, Ponorogo, warga juga menyebut Baru Klinting sebagai asal telaganya.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "buku",
+          "label": "NYI LATUNG SELAMAT"
+        },
+        {
+          "n": 2,
+          "ikon": "peta",
+          "label": "DESA NGASEM → TELOMOYO"
+        },
+        {
+          "n": 3,
+          "ikon": "ombak",
+          "label": "TELAGA NGEBEL JUGA"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: kutukan. Desa tenggelam sebagai hukuman karena menolak orang yang meminta makan.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "KUTUKAN",
+        "ikon": "hantu",
+        "catatan": "hukuman atas penolakan"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tidak ada catatan yang membuktikannya. Hanya cerita turun-temurun.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: alam. Rawa Pening berada di dataran vulkanik, di cekungan Ambarawa. Danau seperti ini bisa terbentuk tanpa campur tangan naga.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "CEKUNGAN VULKANIK",
+        "ikon": "peta",
+        "catatan": "terbentuk secara alami"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori tiga: nama. Kata pening disebut berasal dari wening, yang berarti hening dan tenang. Mungkin kisah lidi lahir untuk menjelaskan sebuah nama.",
+      "kartu": "TEORI 3",
+      "teori": {
+        "label": "WENING",
+        "ikon": "buku",
+        "catatan": "asal kata, bukan kutukan",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Nama desa, tokoh, dan awal cerita berbeda di tiap sumber. Yang selalu sama hanya dua: air, dan sebatang lidi.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Versi berbeda-beda",
+        "isi": "Nama desa dan tokoh berbeda antarsumber. Yang sama: lidi dan air."
+      },
+      "peta": {
+        "judul": "Kabupaten Semarang",
+        "titik": "RAWA PENING"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "sungai",
+      "teks": "Kini rawa itu tenang. Airnya diam, nyaris tak bergerak.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "sungai",
+      "teks": "Tapi konon... di bawah air yang tenang itu... desanya masih menunggu.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9
+      },
+      "bisik": true
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "iNews, Asal-usul Rawa Pening, Baru Klinthing dan Misteri Cabut Lidi",
+      "url": "https://www.inews.id/regional/jateng/asal-usul-rawa-pening-baru-klinthing-dan-misteri-cabut-lidi-yang-menewaskan-warga-desa/all"
+    },
+    {
+      "nama": "HaiBunda, Cerita Rakyat Legenda Rawa Pening",
+      "url": "https://www.haibunda.com/parenting/20220208010631-61-266460/cerita-rakyat-legenda-rawa-pening-bunda-bisa-ceritakan-ke-anak"
+    },
+    {
+      "nama": "Tirto, Ringkasan Cerita Rawa Pening, Tokoh dan Pesan Moralnya",
+      "url": "https://tirto.id/ringkasan-cerita-rawa-pening-tokoh-dan-pesan-moralnya-gS3G"
+    },
+    {
+      "nama": "Wikipedia, Lake Rawa Pening",
+      "url": "https://www.wikipedia.com/wiki/Rawa_Pening"
+    },
+    {
+      "nama": "Portal BPSDM Jambi, Rawa Pening Danau Legendaris di Jawa Tengah",
+      "url": "https://portalbpsdm.jambiprov.go.id/artikel/buku-sastra/rawa-pening-danau-legendaris-di-jawa-tengah-yang-menyimpan-kisah-dan-keindahan/"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau kamu di sana... *berani cabut lidinya?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Lidi yang Menenggelamkan Desa 🔎 Berkas Kasus #03 | Legenda Rawa Pening",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Sebatang lidi, sebuah tantangan, dan satu desa yang konon lenyap menjadi rawa. Berkas Kasus #03 menelusuri legenda Rawa Pening di Jawa Tengah dan tiga teori tentang asal-usulnya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- iNews: Asal-usul Rawa Pening, Baru Klinthing dan Misteri Cabut Lidi\n- HaiBunda: Cerita Rakyat Legenda Rawa Pening\n- Tirto: Ringkasan Cerita Rawa Pening, Tokoh dan Pesan Moralnya\n- Wikipedia: Lake Rawa Pening\n- Portal BPSDM Jambi: Rawa Pening Danau Legendaris di Jawa Tengah\n\n#legenda #rawapening #baruklinting #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Satu desa konon tenggelam karena sebatang lidi yang dicabut. 🔎 Berkas Kasus #03: legenda Rawa Pening.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu percaya teori yang mana?\n\n#legenda #rawapening #baruklinting #misteri #berkaskasus #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 5 sumber dari hasil WebSearch asli (iNews, HaiBunda, Tirto, Wikipedia, Portal BPSDM Jambi).",
+      "Klaim dicek terhadap ringkasan hasil pencarian: sedekah bumi Desa Pathok, anak sakti dikutuk jadi ular, lidi, semua tenggelam kecuali janda tua/Nyi Latung, versi Desa Ngasem di kaki Telomoyo, Telaga Ngebel, dataran vulkanik Cekungan Ambarawa, pening dari wening. Halaman penuh tidak bisa dibuka (host diblokir), jadi pengecekan hanya sampai ringkasan.",
+      "18 baris, 281 kata; panel/param/ikon sesuai tabel; judul 70 huruf; deskripsi & caption memuat 'legenda rakyat, diceritakan ulang, bukan fakta yang terbukti'.",
+      "Tanpa tokoh agama/bangsawan, tanpa korban nyata, tanpa gore; tidak mengaku kisah nyata; tidak mengulang kasus 60 hari."
+    ]
+  }
+}

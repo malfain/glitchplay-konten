@@ -137,9 +137,9 @@
       "t": "2026-12-13T07:37:02+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "status": "selesai",
+      "aktivitas": "kasus 2026-12-14 ditulis",
+      "t": "2026-12-13T10:10:45+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -148,13 +148,13 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "tidak ada item baru",
-      "t": "2026-12-13T07:37:02+07:00"
+      "aktivitas": "kasus 2026-12-14 lolos",
+      "t": "2026-12-13T10:10:45+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "status": "selesai",
+      "aktivitas": "riset 13 Des: 5 ide",
+      "t": "2026-12-13T10:10:17+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,31 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T10:10:45+07:00",
+      "agen": "mh_editor",
+      "pesan": "kasus 2026-12-14 lolos"
+    },
+    {
+      "t": "2026-12-13T10:10:45+07:00",
+      "agen": "mh_penulis",
+      "pesan": "kasus 2026-12-14 ditulis"
+    },
+    {
+      "t": "2026-12-13T10:10:38+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #03 Rawa Pening"
+    },
+    {
+      "t": "2026-12-13T10:10:17+07:00",
+      "agen": "mh_riset",
+      "pesan": "riset 13 Des: 5 ide"
+    },
+    {
+      "t": "2026-12-13T10:10:17+07:00",
+      "agen": "mh_riset",
+      "pesan": "riset tema horor 13 Des"
+    },
     {
       "t": "2026-12-13T07:51:39+07:00",
       "agen": "asisten",
@@ -437,33 +462,8 @@
       "t": "2026-12-12T10:57:28+07:00",
       "agen": "mh_studio",
       "pesan": "Short jadi: Kelas 9B yang Tidak Pernah Ada"
-    },
-    {
-      "t": "2026-12-12T10:12:36+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Kelas 9B yang Tidak Pernah Ada"
-    },
-    {
-      "t": "2026-12-12T10:10:30+07:00",
-      "agen": "mh_editor",
-      "pesan": "Short 2026-12-13 lolos cek"
-    },
-    {
-      "t": "2026-12-12T10:10:29+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 2026-12-13: Kelas 9B yang Tidak Pernah Ada"
-    },
-    {
-      "t": "2026-12-12T10:10:29+07:00",
-      "agen": "mh_riset",
-      "pesan": "5 ide riset 2026-12-12"
-    },
-    {
-      "t": "2026-12-12T10:10:25+07:00",
-      "agen": "mh_riset",
-      "pesan": "Intan mencari tema horor yang ramai"
     }
   ],
-  "updated_at": "2026-12-13T07:51:39+07:00",
+  "updated_at": "2026-12-13T10:10:45+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
