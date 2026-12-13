@@ -25,10 +25,14 @@ Nomor episode berikutnya = `episode_terakhir` di `data/sirah/seri.json` + 1
 diupload). Judul/tema episode = `episode[nomor - 1]` di file yang sama. Setelah
 episode hari ini dibuat, **naikkan `episode_terakhir`** ke nomor episode
 terakhir yang dibuat (ikut di commit yang sama), dan tambahkan
-`{"tanggal", "judul"}` tiap episode ke `data/riwayat_topik.json` → `sirah`. Kalau daftar Sebelum commit jalankan `python3 tools/cek_topik.py sirah data/sirah/<tanggal>.json` (harus "OK": tidak ada nomor/judul episode yang terulang).
-sudah habis, **Musim 1 tamat**: lanjut ke **Season 2 "Perjalanan Menuju Akhirat"** (lihat bagian di bawah,
+`{"tanggal", "judul"}` tiap episode ke `data/riwayat_topik.json` → `sirah`. Sebelum commit jalankan
+`python3 tools/cek_topik.py sirah data/sirah/<tanggal>.json` (harus "OK": tidak ada nomor/judul episode yang terulang).
+Kalau daftar sudah habis, **Musim 1 tamat**: lanjut ke **Season 2 "Perjalanan Menuju Akhirat"** (lihat bagian di bawah,
 pakai `data/sirah/seri-s2.json`). Kalau sisa Season 1 kurang dari 3, **sisa slot hari itu langsung diisi Season 2**
-(user, 4 Des 2026: 5 Des = Kisah Nabi Eps 32, Eps 33, lalu Akhirat Eps 1). Season 2 juga habis → jangan membuat episode baru, lapor `bos selesai "Season 2 tamat"`.
+(user, 4 Des 2026: 5 Des = Kisah Nabi Eps 32, Eps 33, lalu Akhirat Eps 1). Season 2 habis → lanjut ke **Season 3
+"Kisah Para Nabi"** (lihat bagian paling bawah, pakai `data/sirah/seri-s3.json`), dengan aturan sisa slot yang sama
+(sisa Season 2 kurang dari 3 → sisa slot hari itu diisi Season 3). Season 3 juga habis → jangan membuat episode baru,
+lapor `bos selesai "Season 3 tamat"`.
 Di awal tiap episode (setelah hook) ada kalimat sambung singkat dari episode
 sebelumnya ("Di episode sebelumnya, …"), kecuali Episode 1.
 
@@ -302,3 +306,83 @@ Padang Mahsyar, hisab, mizan, telaga, shirath, sampai bekal menuju akhirat. Semu
   (syafaat, Jibril, malaikat maut, Munkar-Nakir, Malik, Ridwan: cukup disebut di narasi; adegannya suasana saja).
   Orang yang sedang sakaratul maut **tidak digambar** (pakai `ajal`/`renungan`/`malam`); jenazah hanya keranda tertutup.
   Surga dan neraka tidak digambar secara harfiah: cukup cahaya/warna (`cahaya`, `shirath`).
+
+## Season 3: "Kisah Para Nabi" (user, 13 Des 2026)
+
+Dimulai begitu Season 2 (Menuju Akhirat, 22 episode) tamat. Tema: kisah para nabi dan rasul **dari Nabi Adam a.s.
+sampai Nabi 'Isa a.s.** (Nabi Muhammad ﷺ sudah di Season 1), urut sesuai `data/sirah/seri-s3.json`. Semua aturan di
+atas tetap berlaku (sumber sahih, hook, naskah, QC, 3 episode per hari), dengan perbedaan ini:
+
+- **Daftar & nomor**: `data/sirah/seri-s3.json`. Nomor episode mulai dari **1**; episode berikutnya =
+  `episode_terakhir` di `seri-s3.json` + 1, lalu naikkan angka itu. Tiap item diberi `"musim": 3`. Tulis di
+  `riwayat_topik.json` → `sirah` dengan judul "Para Nabi Eps <n>: …". Episode 1 tidak punya "Di episode sebelumnya";
+  boleh 1 kalimat bahwa Season 2 Menuju Akhirat sudah tamat dan ini season baru. Mulai Eps 2, kalimat sambung
+  "Di episode sebelumnya, …" merangkum episode Season 3 sebelumnya (bukan Season 2).
+- **Judul**: `judul` = "Para Nabi Eps <n>: <judul_episode>", YouTube `judul` = "<hook> | Kisah Para Nabi Eps <n> #Shorts".
+  "Kisah Nabi Eps" khusus Season 1 dan "Akhirat Eps" khusus Season 2: jangan dipakai di Season 3 (supaya cek dobel
+  `tools/cek_topik.py` tidak tertukar). Hashtag: #kisahnabi #kisahparanabi #islam (+ #glitchplay boleh).
+  Ajakan penutup episode terakhir (Eps 36): "nantikan season berikutnya" (belum ada judul episode berikutnya).
+- **Dalil seketat Season 2**: setiap bagian kisah harus dari **ayat Al-Qur'an** (dengan kartu `ayat_layar`, lihat
+  Season 2) atau **hadits shahih/hasan** lengkap dengan kitab + **nomor hadits** + derajat + siapa yang menilai kalau
+  bukan Bukhari/Muslim, dicocokkan di **minimal 2 situs terpercaya** (quran.kemenag.go.id, sunnah.com, NU Online,
+  Rumaysho, Muslim.or.id, Islamweb, Dorar). Penjelasan dari **tafsir yang diakui** (Tafsir Ibnu Katsir, Tafsir Kemenag)
+  boleh dipakai dan disebut sebagai tafsir ("menurut Tafsir Ibnu Katsir…"), bukan sebagai ayat/hadits.
+  **Israiliyat tidak dipakai** (kisah dari Ahli Kitab tanpa dasar Al-Qur'an/hadits shahih): kalau sebuah detail yang
+  terkenal ternyata hanya dari israiliyat (mis. nama-nama yang tidak disebut nash, angka umur, panjang bahtera, wujud
+  setan/ular di surga, rincian penyakit Nabi Ayyub a.s., kisah Harut-Marut versi populer), **tinggalkan detail itu**
+  dan tulis di `catatan_verifikasi`. Rujukan di tiap tema `seri-s3.json` hanya titik awal riset. Kalau ulama berbeda
+  pendapat (mis. siapa orang tua di Madyan, urutan zaman), sebut "menurut sebagian ulama".
+- **Adab menyebut nama (wajib)**: setiap menyebut nama seorang nabi/rasul di `naskah_vo` diikuti "'alaihissalam"
+  (dua nabi: "'alaihimassalam", lebih dari dua: "'alaihimussalam"); sebutan berikutnya dalam kalimat yang sama boleh
+  "beliau". Di `subtitle`, `teks_layar`, `hook_layar`, dan judul tulis "**a.s.**" (mis. "Nabi Nuh a.s."). Maryam:
+  "Maryam 'alaihassalam" / "Maryam a.s.". Nabi Muhammad ﷺ tetap memakai aturan Season 1. Para nabi tidak pernah
+  dijadikan bahan candaan atau dialog karangan; ucapan nabi hanya dikutip dari ayat/hadits yang disebut sumbernya.
+- **Tidak ada yang digambar (wajib, lebih ketat dari Season 1)**: **para nabi, malaikat, dan Allah tidak pernah
+  digambarkan dalam bentuk apa pun**, bahkan siluet atau bayangan. Kehadiran seorang nabi hanya berupa **cahaya
+  keemasan lembut** (perlakuan `"nabi": true` Season 1, sekarang berlaku untuk **semua nabi**): setiap adegan yang
+  menyangkut seorang nabi wajib `"nabi": true`. Adegan Season 3 yang sudah punya cahaya sendiri (`taman`, `bahtera`,
+  `api`, `fondasi`, `sumur`, `nil`, `lautbelah`, `ikan`, `kurma`) tidak ditambah apa-apa; adegan lain yang diberi
+  `"nabi": true` otomatis diberi cahaya Nur di atasnya. Adegan yang menampilkan siluet orang (`manusia`, `sujud`,
+  `renungan`, `mahsyar`, `jenazah`, `kubur`, `naungan`, `keringat`, `shirath`, `catatan`, `cahaya`, `matahari`)
+  **dilarang** di kalimat tentang seorang nabi (penonton akan mengira siluet itu nabinya); pakai hanya di kalimat
+  tentang kaum/pengikut/penyihir. Malaikat (Jibril, tamu Nabi Ibrahim a.s., malaikat yang diperintah sujud): cukup
+  disebut di narasi, adegannya suasana saja (`malam`, `gurun`, `bintang`) tanpa `"nabi": true`. Allah: tidak ada
+  visual yang mewakili-Nya; `thur` menggambarkan api yang dilihat Nabi Musa a.s. (QS Thaha: 10), bukan Allah.
+- **Penentang** (Fir'aun, Namrud/raja yang mendebat Nabi Ibrahim a.s., kaum 'Ad, Tsamud, Madyan, kaum Nabi Luth a.s.):
+  hanya kerumunan siluet kecil di kejauhan (`manusia`) atau tempatnya saja (`istana`, `unta`, `badai`), **tidak pernah
+  diolok-olok**, tidak ada adegan siksaan/kehancuran yang berdarah; azab cukup dinarasikan sesuai ayat dengan nada
+  peringatan. Kisah kaum Nabi Luth a.s. diceritakan sopan dan umum ("perbuatan keji yang belum pernah dilakukan
+  siapa pun", QS Al-A'raf: 80), tanpa rincian. Godaan istri Al-'Aziz (Nabi Yusuf a.s.) diceritakan seperlunya sesuai
+  ayat, tanpa rincian.
+- **Tidak ada sosok berjubah putih** (aturan lama tetap): tulis `prompt` cadangan tanpa kata "white".
+- **Gambar mengikuti suara**: sama dengan Season 2, **14–22 adegan** per episode, ganti setiap 1–2 kalimat, dan
+  **setiap** adegan wajib `"3d"`. Adegan Season 3 (animasi siluet Glitchplay, `ParaNabiScene.tsx`):
+  `taman` (taman surga dengan sungai & pohon buah, cahaya di bawah pohon besar) · `bahtera` (bahtera di atas banjir,
+  hujan, cahaya di geladak) · `banjir` (badai, kilat, hujan deras, air naik menutupi bukit) · `badai` (awan gelap &
+  angin pasir di gurun, batang kurma condong) · `unta` (rumah-rumah dipahat di gunung batu, unta betina berjalan) ·
+  `bintang` (langit malam: bintang terang, bulan, lalu fajar) · `api` (api unggun besar yang meredup menjadi taman
+  hijau di sekitar cahaya) · `fondasi` (batu fondasi Ka'bah disusun naik di lembah tandus, dua cahaya) · `sumur` (sumur
+  batu di gurun malam, cahaya di dasarnya) · `istana` (istana Mesir bertiang, lumbung gandum, ladang & sungai) · `nil`
+  (sungai Nil, alang-alang, keranjang bayi hanyut bercahaya) · `lautbelah` (laut terbelah, jalan kering, cahaya di depan
+  barisan siluet kecil) · `thur` (gunung Thur malam hari, api di lereng) · `kerajaan` (istana di bukit, burung
+  berputar, barisan semut) · `ikan` (laut malam, ikan besar dengan cahaya di dalamnya) · `mihrab` (mihrab dengan lentera
+  gantung & buah-buahan) · `kurma` (pohon kurma senja, kurma jatuh, sungai kecil, cahaya). Boleh juga adegan Season 1–2:
+  `malam`, `gurun`, `kabah`, `gua`, `madinah`, `quran` (wajib saat ayat dibacakan), `kitab` (saat hadits/nomor
+  disebut), `wadah`, `jam`, `tasbih`, `mizan`, `telaga`, dan adegan bersiluet sesuai larangan di atas.
+- **Adegan per kisah** (pilihan utama, tambah `quran`/`kitab` di kalimat dalil):
+  Adam a.s. → `taman`, `bintang`, `malam` (taubat), `gurun` (turun ke bumi) · dua putra Adam a.s. → `gurun`, `malam`,
+  `manusia` · Idris a.s. → `bintang`, `malam` · Nuh a.s. → `manusia` (kaumnya), `malam`, `bahtera`, `banjir` ·
+  Hud a.s. & 'Ad → `badai`, `gurun` · Shalih a.s. & Tsamud → `unta`, `gurun`, `malam` · Ibrahim a.s. → `bintang`, `api`,
+  `gurun`, `istana` (raja yang mendebat) · tamu Ibrahim a.s. & kaum Luth a.s. → `malam`, `gurun`, `badai` · Hajar &
+  Ismail a.s. → `gurun`, `wadah` (Zamzam), `kabah` · mimpi penyembelihan → `bintang`, `gurun`, `malam` · Ka'bah →
+  `fondasi`, `kabah` · Ishaq & Ya'qub a.s. → `mihrab`, `malam` · Yusuf a.s. → `bintang` (sebelas bintang), `sumur`,
+  `gurun` (kafilah), `istana`, `malam` (penjara), `mizan`/`istana` (lumbung) · Ayyub a.s. → `malam`, `jam`, `wadah`
+  (mata air) · Syu'aib a.s. & Madyan → `mizan`, `gurun`, `manusia` · Musa a.s. → `nil`, `istana`, `sumur` (Madyan),
+  `thur`, `manusia` (penyihir), `sujud` (penyihir bersujud, bukan nabi), `lautbelah` · Dzulkifli a.s. → `mihrab`,
+  `jam`, `malam` · Dawud a.s. → `gurun`, `manusia` (pasukan dari jauh), `kerajaan`, `tasbih`, `bintang` · Sulaiman a.s.
+  → `kerajaan`, `istana` · Ilyas & Ilyasa' a.s. → `manusia`, `gurun`, `malam` · Yunus a.s. → `banjir` (laut badai),
+  `ikan`, `malam` · Zakariya & Yahya a.s. → `mihrab` · Maryam & 'Isa a.s. → `mihrab`, `kurma`, `bintang` · 'Isa a.s.
+  → `bintang`, `kitab`, `quran`, `malam`.
+- **QC tambahan Season 3**: tiap nama nabi di `naskah_vo` diikuti "'alaihissalam" dan di layar "a.s."; tiap adegan
+  tentang nabi punya `"nabi": true` dan bukan adegan bersiluet; tidak ada detail israiliyat; tiap ayat yang dikutip
+  punya `ayat_layar`; tiap hadits punya nomor + derajat; `sumber` ≥ 2 URL terpercaya.

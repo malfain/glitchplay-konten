@@ -1450,7 +1450,10 @@ def hook_text(item):
 
 KIDS3D = ("luarangkasa", "bumi", "laut", "alam", "sains", "tatasurya", "gunungberapi", "dinosaurus")
 SIRAH_SCENES = ("malam", "gurun", "kabah", "gua", "madinah",  # Season 2 "Perjalanan Menuju Akhirat" (AkhiratScene.tsx):
-                "makam", "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan")
+                "makam", "quran", "kitab", "manusia", "wadah", "jam", "sujud", "tasbih", "ajal", "jenazah", "sangkakala", "kubur", "mahsyar", "matahari", "keringat", "naungan", "catatan", "mizan", "telaga", "shirath", "cahaya", "renungan",
+                # Season 3 "Kisah Para Nabi" (ParaNabiScene.tsx): each already shows the prophet as a light where he is
+                "taman", "bahtera", "banjir", "badai", "unta", "bintang", "api", "fondasi", "sumur", "istana", "nil", "lautbelah", "thur", "kerajaan", "ikan", "mihrab", "kurma")
+PARANABI_LIT = ("taman", "bahtera", "api", "fondasi", "sumur", "nil", "lautbelah", "ikan", "kurma")
 
 
 def kids3d_for(prompt, n):
@@ -1741,7 +1744,10 @@ def render_item_photo(item, idx, date, outdir, tmp):
                 heads = detect_heads(img) or []
                 cover = [h for h in heads if h.get("white")] or None
         if isinstance(img, str):  # vector backdrop: one continuous moving scene
-            scenes.append({"src": "", "start": round(s0, 3), "end": round(s1, 3), "vector": img.split(":", 1)[1]})
+            kind = img.split(":", 1)[1]
+            # Season 3: a prophet is only ever a light; a flagged vector scene without its own light gets the Nur overlay
+            lit = CH["theme"] == "sirah" and bool(sc.get("nabi")) and kind not in PARANABI_LIT
+            scenes.append({"src": "", "start": round(s0, 3), "end": round(s1, 3), "vector": kind, **({"light": True} if lit else {})})
             continue
         # fast pace: a still longer than ~3 s is re-framed every ~2.2 s (new Ken Burns move, hard cut) without spending
         # another picture; clips keep playing
@@ -2053,15 +2059,17 @@ def heal_index(date, items):
         ix.write_text(json.dumps(idx, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"index: {date} ditambahkan ke {ix.relative_to(ROOT)}")
     if CH["theme"] == "sirah":
-        s2 = any(str(it.get("musim")) == "2" for it in items)  # Season 2 "Perjalanan Menuju Akhirat" counts on its own
-        sf = ROOT / CH["data"] / ("seri-s2.json" if s2 else "seri.json")
-        eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit() and (str(it.get("musim")) == "2") == s2]
-        if eps and sf.exists():
-            seri = json.loads(sf.read_text(encoding="utf-8"))
-            if int(seri.get("episode_terakhir", 0)) < max(eps):
-                seri["episode_terakhir"] = max(eps)
-                sf.write_text(json.dumps(seri, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-                print(f"seri: episode_terakhir → {max(eps)}")
+        # each season counts on its own (S2 "Akhirat Eps", S3 "Para Nabi Eps"); a day may hold the end of one season
+        # and the start of the next, so every season in the file moves its own counter
+        for musim, fname in (("1", "seri.json"), ("2", "seri-s2.json"), ("3", "seri-s3.json")):
+            sf = ROOT / CH["data"] / fname
+            eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit() and str(it.get("musim") or "1") == musim]
+            if eps and sf.exists():
+                seri = json.loads(sf.read_text(encoding="utf-8"))
+                if int(seri.get("episode_terakhir", 0)) < max(eps):
+                    seri["episode_terakhir"] = max(eps)
+                    sf.write_text(json.dumps(seri, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                    print(f"seri: {fname} episode_terakhir → {max(eps)}")
 
 
 def main():

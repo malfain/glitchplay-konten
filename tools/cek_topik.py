@@ -51,6 +51,12 @@ def kids_subject(t):
     return words(head) or set(list(words(t))[:2])
 
 
+def season(t):
+    """Sirah season from the title prefix: 'Eps 3: …' = 1, 'Akhirat Eps 3: …' = 2, 'Para Nabi Eps 3: …' = 3."""
+    t = t.strip().lower()
+    return 2 if t.startswith("akhirat") else 3 if t.startswith("para nabi") else 1
+
+
 def main():
     if len(sys.argv) != 3 or sys.argv[1] not in ("ig", "kids", "sirah"):
         print(__doc__)
@@ -87,9 +93,10 @@ def main():
                 if age <= 60 and shared:
                     why = "tema sama dalam 60 hari: " + ", ".join(sorted(shared))
             else:
-                # Season 2 is "Akhirat Eps <n>": its numbers start at 1 again, so compare within the same season only
+                # Season 2 is "Akhirat Eps <n>", Season 3 "Para Nabi Eps <n>": numbers start at 1 again each season, so
+                # compare within the same season only
                 ep = re.search(r"Eps\s*(\d+)", t)
-                same_season = t.lower().startswith("akhirat") == h["judul"].strip().lower().startswith("akhirat")
+                same_season = season(t) == season(h["judul"])
                 if t.lower() == h["judul"].strip().lower() or (ep and same_season and re.search(rf"Eps\s*{ep[1]}\b", h["judul"])):
                     why = "episode sudah pernah dibuat"
             if why:
