@@ -355,7 +355,11 @@
           "nama": "Terjemahan dan Tafsir QS. Al-Baqarah ayat 34 - Quranweb",
           "url": "https://quranweb.id/2/34/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-01-para-nabi-eps-1-adam-a-s-diciptakan-mala.mp4",
+      "poster": "video/sirah/2026-12-14/01-para-nabi-eps-1-adam-a-s-diciptakan-mala.jpg",
+      "video_durasi": 97.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 2,
@@ -759,7 +763,11 @@
           "nama": "Surat Thaha Ayat 122 - TafsirWeb",
           "url": "https://tafsirweb.com/5364-surat-thaha-ayat-122.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-02-para-nabi-eps-2-adam-a-s-di-surga-tergod.mp4",
+      "poster": "video/sirah/2026-12-14/02-para-nabi-eps-2-adam-a-s-di-surga-tergod.jpg",
+      "video_durasi": 93.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 3,
@@ -1126,7 +1134,11 @@
           "nama": "Surat Al-Ma'idah Ayat 27 - Qur'an Tafsir Perkata",
           "url": "https://quranhadits.com/quran/5-al-ma-idah/al-maidah-ayat-27/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-03-para-nabi-eps-3-dua-putra-adam-a-s-kurba.mp4",
+      "poster": "video/sirah/2026-12-14/03-para-nabi-eps-3-dua-putra-adam-a-s-kurba.jpg",
+      "video_durasi": 94.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
