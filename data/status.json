@@ -47,9 +47,9 @@
       "t": "2026-12-14T06:10:12+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-14",
-      "t": "2026-12-14T06:12:00+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-14T06:25:06+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T06:25:06+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-14T06:24:38+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Exodus, RPG sci-fi buatan veteran "
+    },
+    {
+      "t": "2026-12-14T06:24:30+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Team Vitality CS2 dan Yatoro menan"
+    },
+    {
+      "t": "2026-12-14T06:24:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Monster Hunter Wilds: Ascendance d"
+    },
+    {
+      "t": "2026-12-14T06:23:51+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Forza Horizon 6: Racers Paradise r"
+    },
+    {
+      "t": "2026-12-14T06:23:43+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: The Simpsons: Hit & Run dapat rema"
+    },
+    {
+      "t": "2026-12-14T06:20:28+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Witchfire 1.0 rilis 16 Februari 20"
+    },
+    {
+      "t": "2026-12-14T06:17:56+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Marathon dapat Cryo Archive PvE 15"
+    },
+    {
+      "t": "2026-12-14T06:16:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: The Duskbloods rilis 18 Maret 2027"
+    },
+    {
+      "t": "2026-12-14T06:14:17+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: FURIA juara PGL Major Singapore 20"
+    },
+    {
+      "t": "2026-12-14T06:12:01+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: IESF WEC 2026 digelar di Banten 15"
+    },
     {
       "t": "2026-12-14T06:12:00+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-13T14:04:16+07:00",
       "agen": "mh_studio",
       "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
-    },
-    {
-      "t": "2026-12-13T12:15:42+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-14 jadi"
-    },
-    {
-      "t": "2026-12-13T12:09:48+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: How Big Was a T. Rex?"
-    },
-    {
-      "t": "2026-12-13T12:08:29+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Lolos"
-    },
-    {
-      "t": "2026-12-13T12:08:29+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Cerita 14 Des: How Big Was a T. Rex?"
-    },
-    {
-      "t": "2026-12-13T12:08:29+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Cek bahasa 14 Des"
-    },
-    {
-      "t": "2026-12-13T12:08:07+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis cerita whatif 14 Des: How big was a T-Rex?"
-    },
-    {
-      "t": "2026-12-13T10:15:17+07:00",
-      "agen": "mh_studio",
-      "pesan": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log"
-    },
-    {
-      "t": "2026-12-13T10:12:58+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
-    },
-    {
-      "t": "2026-12-13T10:10:45+07:00",
-      "agen": "mh_editor",
-      "pesan": "kasus 2026-12-14 lolos"
-    },
-    {
-      "t": "2026-12-13T10:10:45+07:00",
-      "agen": "mh_penulis",
-      "pesan": "kasus 2026-12-14 ditulis"
-    },
-    {
-      "t": "2026-12-13T10:10:38+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #03 Rawa Pening"
     }
   ],
-  "updated_at": "2026-12-14T06:12:00+07:00",
+  "updated_at": "2026-12-14T06:25:06+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }

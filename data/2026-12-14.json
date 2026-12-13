@@ -134,7 +134,11 @@
           "alasan": "Headset buat nonton dan mabar sambil jagoin Timnas.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-01-iesf-wec-2026-digelar-di-banten-15-20-de.mp4",
+      "poster": "video/2026-12-14/01-iesf-wec-2026-digelar-di-banten-15-20-de.jpg",
+      "video_durasi": 29.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -271,7 +275,11 @@
           "alasan": "Mouse presisi buat main CS dan FPS di PC atau laptop.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-02-furia-juara-pgl-major-singapore-2026-kal.mp4",
+      "poster": "video/2026-12-14/02-furia-juara-pgl-major-singapore-2026-kal.jpg",
+      "video_durasi": 26.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -408,7 +416,11 @@
           "alasan": "Headset buat menikmati atmosfer gelap dan efek suara.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-03-the-duskbloods-rilis-18-maret-2027-ekskl.mp4",
+      "poster": "video/2026-12-14/03-the-duskbloods-rilis-18-maret-2027-ekskl.jpg",
+      "video_durasi": 31.2,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -543,7 +555,11 @@
           "alasan": "Mouse presisi buat main FPS di PC atau laptop.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-04-marathon-dapat-cryo-archive-pve-15-desem.mp4",
+      "poster": "video/2026-12-14/04-marathon-dapat-cryo-archive-pve-15-desem.jpg",
+      "video_durasi": 31.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -682,7 +698,11 @@
           "alasan": "Mouse presisi buat FPS di PC atau laptop.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-05-witchfire-1-0-rilis-16-februari-2027-di.mp4",
+      "poster": "video/2026-12-14/05-witchfire-1-0-rilis-16-februari-2027-di.jpg",
+      "video_durasi": 26.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
@@ -739,6 +759,12 @@
           "alasan": "Headset buat nostalgia sambil nunggu remaster-nya.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili.jpg",
+      "poster": "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili.jpg",
+      "foto_slides": [
+        "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili.jpg",
+        "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili-produk.jpg"
       ]
     },
     {
@@ -796,6 +822,12 @@
           "alasan": "Mouse buat navigasi menu kustomisasi mobil di PC.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21.jpg",
+      "poster": "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21.jpg",
+      "foto_slides": [
+        "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21.jpg",
+        "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21-produk.jpg"
       ]
     },
     {
@@ -849,6 +881,12 @@
           "alasan": "Mouse nyaman buat sesi berburu monster panjang di PC.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal.jpg",
+      "poster": "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal.jpg",
+      "foto_slides": [
+        "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal.jpg",
+        "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal-produk.jpg"
       ]
     },
     {
@@ -902,6 +940,12 @@
           "alasan": "Headset buat nonton turnamen esports dengan suara jernih.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng.jpg",
+      "poster": "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng.jpg",
+      "foto_slides": [
+        "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng.jpg",
+        "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng-produk.jpg"
       ]
     },
     {
@@ -959,6 +1003,12 @@
           "alasan": "Headset buat tenggelam di cerita sci-fi lengkap dengan musiknya.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef.jpg",
+      "poster": "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef.jpg",
+      "foto_slides": [
+        "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef.jpg",
+        "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef-produk.jpg"
       ]
     }
   ]
