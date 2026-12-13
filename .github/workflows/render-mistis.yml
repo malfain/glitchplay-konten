@@ -122,6 +122,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           .venv/bin/python tools/berkas_kasus.py --auto
           tools/publish.sh "mistis: berkas kasus $(TZ=Asia/Jakarta date +%F)"
+      - name: Render logs (on failure / always)
+        if: always()
+        run: |
+          for f in ~/.glitchplay/horor/*.log; do [ -s "$f" ] && { echo "===== $f"; tr '\r' '\n' < "$f" | grep -v "^Rendered\|^Encoded" | tail -80; }; done || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kasus-logs
+          path: ~/.glitchplay/horor/*.log
+          if-no-files-found: ignore
+          retention-days: 7
 
   suara:
     needs: cek

@@ -46,22 +46,24 @@ jobs:
           .venv/bin/pip install -q certifi pillow numpy edge-tts
           (cd tools/remotion && npm ci --silent)
           .venv/bin/python tools/horor_assets.py fetch
-      - name: Render (dummy voice)
+      - name: Render (dummy voice, the same path as the real job)
         env:
           GP_HOROR_FAKE_VOICE: "1"
         run: |
-          C="${{ inputs.cerita }}"; F="${{ inputs.frames }}"
-          .venv/bin/python tools/berkas_kasus.py "$C" --no-render
-          .venv/bin/python -c "import sys; sys.path.insert(0, 'tools'); import berkas_kasus as b; b.portraits(True)"
-          P=~/.glitchplay/horor/$(basename "$C" .json)-fake.props.json
+          C="${{ inputs.cerita }}"
           mkdir -p out
-          cd tools/remotion
           START=$(date +%s)
-          npx remotion render BerkasKasus ../../out/uji.mp4 --props="$P" --concurrency=4 --license-key=free-license ${F:+--frames=$F} 2>&1 | grep -E "Rendered|Encoded" | awk 'NR%60==1' || true
+          .venv/bin/python tools/berkas_kasus.py "$C" --out "$PWD/out/uji.mp4"
           END=$(date +%s)
-          N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 ../../out/uji.mp4)
-          echo "frames=$N seconds=$((END-START)) fps=$(python3 -c "print(round($N/max(1,$((END-START))),2))")" | tee ../../out/speed.txt
+          N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 out/uji.mp4)
+          echo "frames=$N seconds=$((END-START)) fps=$(python3 -c "print(round($N/max(1,$((END-START))),2))")" | tee out/speed.txt
+      - name: Render logs
+        if: always()
+        run: |
+          mkdir -p out
+          for f in ~/.glitchplay/horor/*.log; do [ -s "$f" ] && { echo "===== $f"; tr '\r' '\n' < "$f" | grep -v "^Rendered\|^Encoded" | tail -80; cp "$f" out/; }; done || true
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: uji-kasus
           path: out/
