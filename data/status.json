@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-13",
-    "status": "selesai",
-    "started_at": "2026-12-13T06:05:49+07:00",
-    "finished_at": "2026-12-13T06:10:33+07:00"
+    "date": "2026-12-14",
+    "status": "berjalan",
+    "started_at": "2026-12-14T06:05:45+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "5 reel (Silksong, Free Fire Winterlands, skin Zilong Aang, M8 Falcons Academy, konser Clair Obscur) + 5 gambar (Injustice 3, Back 4 Blood 2, Armored Core, Ace Attorney, It Takes Another Two)",
@@ -17,152 +17,167 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten anak terbit",
-      "t": "2026-12-14T05:10:34+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "24 kandidat ditemukan",
-      "t": "2026-12-13T06:06:57+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 14 dibuang",
-      "t": "2026-12-13T06:09:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "",
-      "t": "2026-12-13T06:10:33+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "",
-      "t": "2026-12-13T06:10:33+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-13T06:10:33+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-13T06:22:44+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-13T06:09:17+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-14T05:25:09+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-13T06:10:33+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "10 terjadwal",
-      "t": "2026-12-13T07:37:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 tema, fakta terverifikasi",
-      "t": "2026-12-14T05:10:34+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah + judul siap",
-      "t": "2026-12-14T05:10:34+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten lolos QC",
-      "t": "2026-12-14T05:10:34+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "2 fakta anak render ulang",
-      "t": "2026-12-13T07:37:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "analisa 13 Des ditulis",
-      "t": "2026-12-13T07:37:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "rekomendasi ditulis",
-      "t": "2026-12-13T07:37:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Cerita 14 Des: How Big Was a T. Rex?",
-      "t": "2026-12-13T12:08:29+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Lolos",
-      "t": "2026-12-13T12:08:29+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2026-12-14 jadi",
-      "t": "2026-12-13T12:15:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "gk_editor": {
-      "status": "selesai",
-      "aktivitas": "tidak ada item baru",
-      "t": "2026-12-13T07:37:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "kasus 2026-12-14 ditulis",
-      "t": "2026-12-13T10:10:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus 2026-12-14 dirender ulang di Mac (GitHub gagal: concurrency, sudah diperbaiki)",
-      "t": "2026-12-13T16:19:44+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "1 Berkas Kasus terjadwal",
-      "t": "2026-12-13T18:32:30+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "riset 13 Des: 5 ide",
-      "t": "2026-12-13T10:10:17+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-13T06:05:49+07:00"
+      "t": "2026-12-14T06:05:45+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T06:05:45+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2026-12-14T06:05:45+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-14T06:05:45+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-14T05:25:09+07:00",
       "agen": "asisten",
@@ -447,23 +462,8 @@
       "t": "2026-12-13T06:22:10+07:00",
       "agen": "studio",
       "pesan": "Render video 7/10: Back 4 Blood 2 diumumkan, rilis 27"
-    },
-    {
-      "t": "2026-12-13T06:22:01+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Injustice 3 resmi diumumkan Nether"
-    },
-    {
-      "t": "2026-12-13T06:20:04+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Clair Obscur bakal konser penutup "
-    },
-    {
-      "t": "2026-12-13T06:18:08+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Team Falcons Academy batal tampil "
     }
   ],
-  "updated_at": "2026-12-14T05:25:09+07:00",
+  "updated_at": "2026-12-14T06:05:45+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
