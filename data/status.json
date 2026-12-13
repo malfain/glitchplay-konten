@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Para Nabi Eps 1-3 terbit",
-      "t": "2026-12-14T04:09:33+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-14T05:08:02+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-13T07:37:02+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Eps 1-3 selesai",
-      "t": "2026-12-14T04:09:33+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari tema fakta seru",
+      "t": "2026-12-14T05:08:02+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T05:08:02+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari tema fakta seru"
+    },
+    {
+      "t": "2026-12-14T05:08:02+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-14T04:28:09+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-13T06:10:33+07:00",
       "agen": "qc",
       "pesan": "Cek aturan, terbitkan"
-    },
-    {
-      "t": "2026-12-13T06:10:33+07:00",
-      "agen": "affiliate",
-      "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-13T06:10:33+07:00",
-      "agen": "affiliate",
-      "pesan": "Pilih produk katalog"
     }
   ],
-  "updated_at": "2026-12-14T04:28:09+07:00",
+  "updated_at": "2026-12-14T05:08:02+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
