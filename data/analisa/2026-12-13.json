@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-13",
+  "t": "2026-12-13T07:37:02+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": 378,
+      "naik_1hari": 10,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Channel Glitchplay naik dari 368 menjadi 378 subscriber (+10) dalam sehari dan dari 297 pada 7 Desember (+81 dalam enam hari), jadi pertumbuhan masih stabil setelah Season 2 selesai.",
+    "Views per video ketiga channel (Glitchplay, GlitchPlayClips, Glitchplay Kids) serta subscriber GlitchPlayClips dan Glitchplay Kids belum tersedia dari sumber data; video terlaris dan perbandingan format belum dapat ditentukan.",
+    "Dua video fakta anak hari ini (kelelawar dan asteroid) gagal cek visual karena gambar tidak sesuai topik (tupai, lebah, Saturnus, dan Bulan tampil sebagai pengganti); keduanya dikirim render ulang."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Siapkan video gabungan Season 2 dengan daftar bab, dan pertahankan judul berbentuk pertanyaan atau momen dramatis."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pada topik luar angkasa dan hewan langka, tulis prompt gambar dengan nama objek yang jelas (mis. 'bat', 'Ceres, dark gray cratered') dan hindari kata yang bisa tertukar (mis. 'bumblebee', 'moon'); kurangi adegan 3D generik yang tidak memuat objek topiknya."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Pertahankan satu Short per hari pukul 07:00 WIB; bandingkan format whatif, animal, dan versus setelah data views tersedia."
+    }
+  ]
+}

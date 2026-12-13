@@ -131,7 +131,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/glitch-01-silksong-dapat-253-ribu-pemain-serentak.mp4",
       "poster": "video/2026-12-13/01-silksong-dapat-253-ribu-pemain-serentak.jpg",
       "video_durasi": 28.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "77eb8930-3fea-45d7-b9d3-5d8b3443067c",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -261,7 +267,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/glitch-02-free-fire-winterlands-before-dawn-mulai.mp4",
       "poster": "video/2026-12-13/02-free-fire-winterlands-before-dawn-mulai.jpg",
       "video_durasi": 28.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2244163e-44a9-4b69-966f-e84f0b204c42",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T20:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -391,7 +403,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/glitch-03-skin-zilong-aang-gratis-di-mlbb-lewat-ev.mp4",
       "poster": "video/2026-12-13/03-skin-zilong-aang-gratis-di-mlbb-lewat-ev.jpg",
       "video_durasi": 29.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "8f4510cc-1bd2-422d-83b4-69d9129a31f2",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T22:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -521,7 +539,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/glitch-04-team-falcons-academy-batal-tampil-di-m8.mp4",
       "poster": "video/2026-12-13/04-team-falcons-academy-batal-tampil-di-m8.jpg",
       "video_durasi": 26.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d94836a1-f740-406f-917f-37cd5d89e6aa",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -652,7 +676,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/glitch-05-clair-obscur-bakal-konser-penutup-di-sta.mp4",
       "poster": "video/2026-12-13/05-clair-obscur-bakal-konser-penutup-di-sta.jpg",
       "video_durasi": 29.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "c21269b6-7283-404c-89d0-5ec1df3e15d2",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T08:10:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -707,7 +737,13 @@
       "foto_slides": [
         "video/2026-12-13/06-injustice-3-resmi-diumumkan-netherrealm.jpg",
         "video/2026-12-13/06-injustice-3-resmi-diumumkan-netherrealm-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "df23b2f3-6aac-4d06-9feb-91ea54df3849",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T21:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -762,7 +798,13 @@
       "foto_slides": [
         "video/2026-12-13/07-back-4-blood-2-diumumkan-rilis-27-mei-20.jpg",
         "video/2026-12-13/07-back-4-blood-2-diumumkan-rilis-27-mei-20-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "30c95f18-6850-4a9c-b303-ddadaad832b1",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T19:10:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -817,7 +859,13 @@
       "foto_slides": [
         "video/2026-12-13/08-armored-core-prisoner-s-vigil-diumumkan.jpg",
         "video/2026-12-13/08-armored-core-prisoner-s-vigil-diumumkan-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "69299748-4e2b-4607-bf6c-8d5dd0734fa6",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T15:10:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -872,7 +920,13 @@
       "foto_slides": [
         "video/2026-12-13/09-it-takes-another-two-diumumkan-hazelight.jpg",
         "video/2026-12-13/09-it-takes-another-two-diumumkan-hazelight-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d91ab70e-ecc5-4dbe-a3f7-90aa65dcf1f4",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -927,7 +981,13 @@
       "foto_slides": [
         "video/2026-12-13/10-ace-attorney-next-chapter-diumumkan-capc.jpg",
         "video/2026-12-13/10-ace-attorney-next-chapter-diumumkan-capc-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ec612145-cc08-4ad5-8190-1cf0fe79b4d2",
+        "t": "2026-12-13T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-13T11:10:00+07:00"
+      }
     }
   ]
 }

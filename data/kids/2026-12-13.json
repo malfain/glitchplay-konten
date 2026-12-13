@@ -167,7 +167,7 @@
         },
         {
           "kalimat": 20,
-          "prompt": "A tiny bumblebee bat resting on a green leaf, macro photo, soft light"
+          "prompt": "A very small reddish-brown bat, thumb-sized, with big ears, roosting upside down on a green leaf, macro photo, soft light, no insects"
         },
         {
           "kalimat": 23,
@@ -222,10 +222,12 @@
           "visual": "kuis"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-01-6-fakta-seru-kelelawar-satu-satunya-mama.mp4",
-      "poster": "video/kids/2026-12-13/01-6-fakta-seru-kelelawar-satu-satunya-mama.jpg",
-      "video_durasi": 101.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "gambar lebah (bukan kelelawar) di fakta 5",
+        "ulang": 1,
+        "t": "2026-12-13T07:45:00+07:00"
+      }
     },
     {
       "kategori": "Luar Angkasa",
@@ -365,7 +367,6 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "luarangkasa",
           "prompt": "A small spacecraft approaching a rocky asteroid in deep space with stars"
         },
         {
@@ -374,7 +375,6 @@
         },
         {
           "kalimat": 3,
-          "3d": "luarangkasa",
           "prompt": "A spacecraft heading toward a small asteroid in dark space"
         },
         {
@@ -383,22 +383,20 @@
         },
         {
           "kalimat": 9,
-          "3d": "tatasurya",
-          "prompt": "The asteroid belt between Mars and Jupiter shown as a ring of rocks around the Sun"
+          "prompt": "Many gray space rocks drifting in a wide ring around the Sun between small planets, illustration"
         },
         {
           "kalimat": 11,
-          "prompt": "The round gray dwarf planet Ceres with bright spots in space"
+          "prompt": "Dwarf planet Ceres, a dark gray round rocky world covered in small craters with a few tiny bright white spots, seen from a spacecraft, no moon, no text"
         },
         {
           "kalimat": 16,
-          "3d": "luarangkasa",
-          "prompt": "The Moon next to scattered asteroids in space, realistic render"
+          "prompt": "A few scattered small asteroids in a huge empty dark space with stars, wide shot, no planets"
         },
         {
           "kalimat": 20,
           "3d": "bumi",
-          "prompt": "A small space capsule returning to Earth over the blue planet with a parachute, no text"
+          "prompt": "A small cone-shaped space capsule hanging under a big white parachute landing in a flat desert, no text"
         }
       ],
       "teks_layar": [
@@ -443,10 +441,12 @@
           "visual": "kuis"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.mp4",
-      "poster": "video/kids/2026-12-13/02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.jpg",
-      "video_durasi": 100.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "gambar Saturnus/Bulan tidak cocok untuk asteroid, Ceres, sabuk",
+        "ulang": 1,
+        "t": "2026-12-13T07:45:00+07:00"
+      }
     }
   ]
 }
