@@ -57,9 +57,9 @@
       "t": "2026-12-13T06:09:17+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-14T04:28:09+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-14",
+      "t": "2026-12-14T05:12:35+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T05:12:35+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-14"
+    },
     {
       "t": "2026-12-14T05:10:34+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-13T06:12:21+07:00",
       "agen": "studio",
       "pesan": "Render video 1/10: Silksong dapat 253 ribu pemain ser"
-    },
-    {
-      "t": "2026-12-13T06:12:19+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-13"
     }
   ],
-  "updated_at": "2026-12-14T05:10:34+07:00",
+  "updated_at": "2026-12-14T05:12:35+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
