@@ -47,9 +47,9 @@
       "t": "2026-12-14T06:10:12+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-14",
+      "t": "2026-12-14T06:12:00+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T06:12:00+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-14"
+    },
     {
       "t": "2026-12-14T06:10:15+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-13T10:10:38+07:00",
       "agen": "mh_penulis",
       "pesan": "Berkas Kasus #03 Rawa Pening"
-    },
-    {
-      "t": "2026-12-13T10:10:17+07:00",
-      "agen": "mh_riset",
-      "pesan": "riset 13 Des: 5 ide"
     }
   ],
-  "updated_at": "2026-12-14T06:10:15+07:00",
+  "updated_at": "2026-12-14T06:12:00+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
