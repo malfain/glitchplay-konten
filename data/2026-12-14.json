@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "IESF WEC 2026 digelar di Banten 15-20 Desember, Timnas Indonesia bidik juara umum",
+      "ringkasan": "IESF World Esports Championship 2026 berlangsung 15-20 Desember di BSD City, Banten, diikuti sekitar 400 atlet dari 101 negara dengan total hadiah 500 ribu dolar AS. Timnas Indonesia turun di tujuh nomor dan membidik juara umum.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Juara dunia esports digelar di Banten, hadiahnya 500 ribu dolar",
+        "tiga_detik": "Indonesia jadi tuan rumah juara dunia esports!",
+        "layar": "TUAN RUMAH JUARA DUNIA!",
+        "visual": "Arena esports penuh lampu biru dan pink"
+      },
+      "hook_layar": "TUAN RUMAH JUARA DUNIA!",
+      "judul_cover": "*KEJUARAAN DUNIA ESPORTS IESF WEC* MAMPIR KE BANTEN, TIMNAS BIDIK JUARA UMUM!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Indonesia jadi tuan rumah juara dunia esports!",
+        "IESF WEC digelar lima belas sampai dua puluh Desember.",
+        "Tempatnya di BSD City, Banten.",
+        "Empat ratus atlet dari seratus satu negara ikut tanding.",
+        "Total hadiahnya lima ratus ribu dolar!",
+        "Timnas Indonesia turun di tujuh nomor, termasuk MLBB dan PUBG Mobile.",
+        "Targetnya juara umum, nggak main-main!",
+        "Rame banget, kayak mudik tapi bawa headset!",
+        "Kamu jagoin nomor yang mana? Tulis di komentar!",
+        "Tag temen yang siap nonton tuan rumah juara dunia!"
+      ],
+      "subtitle": [
+        "Indonesia jadi tuan rumah juara dunia esports!",
+        "IESF WEC digelar 15 sampai 20 Desember.",
+        "Tempatnya di BSD City, Banten.",
+        "400 atlet dari 101 negara ikut tanding.",
+        "Total hadiahnya 500 ribu dolar!",
+        "Timnas Indonesia turun di 7 nomor, termasuk MLBB dan PUBG Mobile.",
+        "Targetnya juara umum, nggak main-main!",
+        "Rame banget, kayak mudik tapi bawa headset!",
+        "Kamu jagoin nomor yang mana? Tulis di komentar!",
+        "Tag temen yang siap nonton tuan rumah juara dunia!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "TUAN RUMAH JUARA DUNIA!",
+          "visual": "arena"
+        },
+        {
+          "t": "0:06",
+          "teks": "15-20 DESEMBER, BANTEN",
+          "visual": "peta"
+        },
+        {
+          "t": "0:12",
+          "teks": "400 ATLET, 101 NEGARA",
+          "visual": "kerumunan"
+        },
+        {
+          "t": "0:18",
+          "teks": "HADIAH 500 RIBU DOLAR",
+          "visual": "piala"
+        },
+        {
+          "t": "0:23",
+          "teks": "TIMNAS 7 NOMOR",
+          "visual": "tim"
+        },
+        {
+          "t": "0:30",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A huge esports arena in Indonesia full of cheering fans, blue and pink stage lights, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A modern convention center exterior at dusk with crowds arriving, wide shot, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Rows of gamers at gaming PCs wearing headsets in a bright arena, faces turned away, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A shiny golden trophy on a stage lit by spotlights, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A group of young gamers holding smartphones in a mobile esports arena, backs to the camera, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Two friends pointing at a big screen in an esports arena, faces turned away, no text"
+        }
+      ],
+      "caption": "Juara dunia esports digelar di Banten, hadiahnya 500 ribu dolar! 🔥 IESF World Esports Championship 2026 berlangsung 15 sampai 20 Desember di BSD City, Banten, dengan sekitar 400 atlet dari 101 negara dan total hadiah 500 ribu dolar AS. Timnas Indonesia turun di tujuh nomor dan membidik juara umum. Kamu jagoin nomor yang mana? Tag temen yang mau nonton bareng!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#iesfwec",
+        "#mlbb",
+        "#pubgmobile"
+      ],
+      "sumber": [
+        {
+          "nama": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/olahraga/20261109152903-178-1425019/pb-esi-incar-gelar-juara-umum-iesf-world-esports-championship-2026"
+        },
+        {
+          "nama": "ANTARA News",
+          "url": "https://www.antaranews.com/berita/5918775/pelatih-kepala-timnas-esports-indonesia-optimistis-juara-umum-wec-2026"
+        },
+        {
+          "nama": "Bernama",
+          "url": "https://www.bernama.com/en/sports/news.php?id=2647308"
+        },
+        {
+          "nama": "GGWP",
+          "url": "https://www.ggwp.id/esports/others/pb-esi-umumkan-roster-timnas-esports-indonesia-untuk-iesf-wec-2026-00-c57ll-8pjz7p"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton dan mabar sambil jagoin Timnas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "FURIA juara PGL Major Singapore 2026, kalahkan NAVI 3-1",
+      "ringkasan": "FURIA juara PGL Major Singapore 2026 usai mengalahkan NAVI 3-1 di grand final 13 Desember, membawa pulang 500 ribu dolar AS. Ini Major pertama FURIA dan ketiga untuk FalleN; molodoy jadi MVP.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "FURIA juara Major Singapore, NAVI dibungkam 3-1",
+        "tiga_detik": "FURIA bikin sejarah di Singapura!",
+        "layar": "FURIA JUARA MAJOR!",
+        "visual": "Piala Major di panggung Singapura"
+      },
+      "hook_layar": "FURIA JUARA MAJOR!",
+      "judul_cover": "*FURIA JUARA PGL MAJOR SINGAPORE*, NAVI DIBUNGKAM 3-1 DI FINAL!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "FURIA bikin sejarah di Singapura!",
+        "Mereka juara PGL Major Singapore dua ribu dua puluh enam.",
+        "Di final, FURIA menang tiga satu lawan NAVI.",
+        "Hadiah juaranya lima ratus ribu dolar.",
+        "Ini gelar Major pertama buat FURIA.",
+        "FalleN menambah koleksi Major ketiganya.",
+        "Molodoy dinobatkan jadi MVP turnamen.",
+        "NAVI cuma bisa menang satu map, sayang banget!",
+        "Kamu jagoin siapa di Major berikutnya? Tulis di komentar!",
+        "Tag temen yang nonton final CS tadi malam!"
+      ],
+      "subtitle": [
+        "FURIA bikin sejarah di Singapura!",
+        "Mereka juara PGL Major Singapore 2026.",
+        "Di final, FURIA menang 3-1 lawan NAVI.",
+        "Hadiah juaranya 500 ribu dolar.",
+        "Ini gelar Major pertama buat FURIA.",
+        "FalleN menambah koleksi Major ketiganya.",
+        "Molodoy dinobatkan jadi MVP turnamen.",
+        "NAVI cuma bisa menang satu map, sayang banget!",
+        "Kamu jagoin siapa di Major berikutnya? Tulis di komentar!",
+        "Tag temen yang nonton final CS tadi malam!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FURIA JUARA MAJOR!",
+          "visual": "piala"
+        },
+        {
+          "t": "0:07",
+          "teks": "PGL MAJOR SINGAPORE",
+          "visual": "arena"
+        },
+        {
+          "t": "0:12",
+          "teks": "FINAL 3-1 VS NAVI",
+          "visual": "skor"
+        },
+        {
+          "t": "0:18",
+          "teks": "HADIAH $500 RIBU",
+          "visual": "piala"
+        },
+        {
+          "t": "0:23",
+          "teks": "MVP: MOLODOY",
+          "visual": "pemain"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Counter-Strike 2",
+          "prompt": "A huge esports arena with a glowing trophy on stage and cheering crowd, blue and gold lights, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "Singapore city skyline at night with neon lights, wide shot, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Counter-Strike 2",
+          "prompt": "Five gamers at gaming PCs on an esports stage, seen from behind, dramatic lighting, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A golden trophy surrounded by confetti falling on a stage, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Counter-Strike 2",
+          "prompt": "A gamer raising both hands in victory on a stage, seen from behind, spotlights, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends watching an esports final together on a big screen, faces turned away, no text"
+        }
+      ],
+      "caption": "FURIA juara PGL Major Singapore, NAVI dibungkam 3-1! 🔥 FURIA menang 3-1 atas NAVI di grand final 13 Desember dan membawa pulang 500 ribu dolar. Ini Major pertama FURIA, ketiga buat FalleN, dan molodoy dinobatkan MVP. Kamu jagoin siapa di Major berikutnya? Tag temen yang suka CS!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#cs2",
+        "#furia",
+        "#pglmajor"
+      ],
+      "sumber": [
+        {
+          "nama": "Strafe",
+          "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/"
+        },
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/furia-win-pgl-major-singapore-2026/en"
+        },
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026"
+        },
+        {
+          "nama": "GosuGamers",
+          "url": "https://www.gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat main CS dan FPS di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "The Duskbloods rilis 18 Maret 2027, eksklusif Switch 2",
+      "ringkasan": "FromSoftware mengonfirmasi The Duskbloods rilis 18 Maret 2027 secara eksklusif di Nintendo Switch 2, dengan pertarungan online sampai 8 pemain, setelah sebelumnya mundur dari 2026.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "The Duskbloods punya tanggal rilis, eksklusif Switch 2",
+        "tiga_detik": "Game baru FromSoftware akhirnya punya tanggal rilis!",
+        "layar": "18 MARET 2027!",
+        "visual": "Trailer The Duskbloods di The Game Awards"
+      },
+      "hook_layar": "18 MARET 2027!",
+      "judul_cover": "*THE DUSKBLOODS* RILIS 18 MARET 2027, EKSKLUSIF *SWITCH 2*!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Game baru FromSoftware akhirnya punya tanggal rilis!",
+        "The Duskbloods rilis delapan belas Maret dua ribu dua puluh tujuh.",
+        "Eksklusif cuma di Nintendo Switch dua.",
+        "Awalnya game ini diharapkan hadir di dua ribu dua puluh enam.",
+        "Tapi FromSoftware mundurkan ke tahun depan.",
+        "Pertarungan online mendukung sampai delapan pemain.",
+        "Trailer barunya tayang di The Game Awards.",
+        "Siapin mental, FromSoftware nggak pernah ramah!",
+        "Kamu bakal beli Switch dua demi ini? Tulis di komentar!",
+        "Tag temen yang siap mati bareng di sana!"
+      ],
+      "subtitle": [
+        "Game baru FromSoftware akhirnya punya tanggal rilis!",
+        "The Duskbloods rilis 18 Maret 2027.",
+        "Eksklusif cuma di Nintendo Switch 2.",
+        "Awalnya game ini diharapkan hadir di 2026.",
+        "Tapi FromSoftware mundurkan ke tahun depan.",
+        "Pertarungan online mendukung sampai 8 pemain.",
+        "Trailer barunya tayang di The Game Awards.",
+        "Siapin mental, FromSoftware nggak pernah ramah!",
+        "Kamu bakal beli Switch 2 demi ini? Tulis di komentar!",
+        "Tag temen yang siap mati bareng di sana!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "18 MARET 2027!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:07",
+          "teks": "EKSKLUSIF SWITCH 2",
+          "visual": "logo"
+        },
+        {
+          "t": "0:13",
+          "teks": "SEMPAT MUNDUR DARI 2026",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:19",
+          "teks": "ONLINE SAMPAI 8 PEMAIN",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:25",
+          "teks": "TRAILER BARU",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:30",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "The Duskbloods",
+          "trailer": true,
+          "prompt": "A dark gothic castle under a blood red moon, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar on a dark desk lit by candlelight, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A handheld game console glowing in a dark room, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A clock face with fading light and dust, moody, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "The Duskbloods",
+          "prompt": "Silhouettes of eight warriors facing each other in a ruined arena, dark fantasy, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Two friends playing a handheld console together, faces turned away, no text"
+        }
+      ],
+      "caption": "Game baru FromSoftware akhirnya punya tanggal rilis! 🔥 The Duskbloods rilis 18 Maret 2027 secara eksklusif di Nintendo Switch 2, setelah sempat mundur dari 2026. Pertarungan online mendukung sampai delapan pemain. Kamu bakal beli Switch 2 demi ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#theduskbloods",
+        "#fromsoftware",
+        "#switch2"
+      ],
+      "sumber": [
+        {
+          "nama": "Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261211774400/en/FromSoftwares-The-Duskbloods-Launch-Date-Announced-at-The-Game-Awards-2026-Coming-Exclusively-for-Nintendo-Switch-2-on-March-18-2027"
+        },
+        {
+          "nama": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march"
+        },
+        {
+          "nama": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/the-duskbloods-gets-nintendo-switch-2-release-date-new-trailer/"
+        },
+        {
+          "nama": "Gameluster",
+          "url": "https://gameluster.com/duskbloods-release-date-switch-2/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat menikmati atmosfer gelap dan efek suara.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Marathon dapat Cryo Archive PvE 15 Desember, zona baru menyusul Maret",
+      "ringkasan": "Bungie menambah Cryo Archive ke mode Expedition Marathon pada 15 Desember 2026, mode PvE kooperatif bobol vault. Update besar berikutnya dengan zona baru direncanakan Maret 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Marathon punya mode PvE baru 15 Desember, bukan extraction",
+        "tiga_detik": "Marathon bawa mode baru yang bukan extraction!",
+        "layar": "MODE BARU 15 DESEMBER!",
+        "visual": "Trailer Marathon, zona es futuristik"
+      },
+      "hook_layar": "MODE BARU 15 DESEMBER!",
+      "judul_cover": "*CRYO ARCHIVE MARATHON* RILIS 15 DESEMBER, MODE *PVE* BOBOL VAULT!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Marathon bawa mode baru yang bukan extraction!",
+        "Cryo Archive masuk Expedition tanggal lima belas Desember.",
+        "Ini mode PvE, jadi kerja bareng crew lain.",
+        "Tugasnya bobol vault, ambil loot, lalu kabur.",
+        "Bungie bilang ini bukan pengalaman extraction biasa.",
+        "Update besar berikutnya datang Maret dua ribu dua puluh tujuh.",
+        "Isinya zona baru, musuh baru, dan Challenge Run.",
+        "Siapin cemilan, vault-nya banyak banget!",
+        "Kamu tim PvE atau tim PvP? Tulis di komentar!",
+        "Tag temen crew kamu buat bobol vault bareng!"
+      ],
+      "subtitle": [
+        "Marathon bawa mode baru yang bukan extraction!",
+        "Cryo Archive masuk Expedition tanggal 15 Desember.",
+        "Ini mode PvE, jadi kerja bareng crew lain.",
+        "Tugasnya bobol vault, ambil loot, lalu kabur.",
+        "Bungie bilang ini bukan pengalaman extraction biasa.",
+        "Update besar berikutnya datang Maret 2027.",
+        "Isinya zona baru, musuh baru, dan Challenge Run.",
+        "Siapin cemilan, vault-nya banyak banget!",
+        "Kamu tim PvE atau tim PvP? Tulis di komentar!",
+        "Tag temen crew kamu buat bobol vault bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MODE BARU 15 DESEMBER!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:07",
+          "teks": "CRYO ARCHIVE",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:12",
+          "teks": "PVE, KERJA BARENG",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:18",
+          "teks": "BOBOL VAULT",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:24",
+          "teks": "ZONA BARU MARET 2027",
+          "visual": "peta"
+        },
+        {
+          "t": "0:30",
+          "teks": "TAG CREWMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Marathon",
+          "trailer": true,
+          "prompt": "A futuristic frozen facility with glowing cryo pods, sci-fi, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Marathon",
+          "prompt": "A cold alien-looking archive hall with blue light, sci-fi, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Marathon",
+          "prompt": "Three armored sci-fi explorers walking together through a corridor, seen from behind, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Marathon",
+          "prompt": "A heavy vault door opening with bright light inside, sci-fi, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A calendar on a futuristic screen with a glowing March marker, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends at gaming PCs discussing a game, faces turned away, no text"
+        }
+      ],
+      "caption": "Marathon punya mode PvE baru, bukan extraction biasa! 🔥 Bungie menambah Cryo Archive ke mode Expedition pada 15 Desember 2026, di mana pemain bekerja bareng crew lain untuk bobol vault, ambil loot, lalu kabur. Update besar berikutnya dengan zona baru direncanakan Maret 2027. Kamu tim PvE atau PvP? Tag crew kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#marathon",
+        "#bungie",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+        },
+        {
+          "nama": "MMOHuts",
+          "url": "https://mmohuts.com/news/marathon-roadmap-adds-cryo-archive-on-december-15-bigger-changes-planned-for-march"
+        },
+        {
+          "nama": "ConsolePCGaming",
+          "url": "https://consolepcgaming.com/marathon-will-add-cryo-archive-on-dec-15-and-expand-deathmatch/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat main FPS di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Witchfire 1.0 rilis 16 Februari 2027 di PC, ada sistem Gnosis",
+      "ringkasan": "The Astronauts mengumumkan Witchfire versi 1.0 rilis 16 Februari 2027 di Steam dan Epic Games Store, dengan sistem Gnosis, pertarungan jarak dekat khusus, dan wilayah peta baru. Belum ada versi konsol.",
+      "status_fakta": "resmi",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "Witchfire resmi keluar early access, rilis 16 Februari",
+        "tiga_detik": "Witchfire akhirnya keluar dari early access!",
+        "layar": "RILIS 16 FEBRUARI!",
+        "visual": "Trailer Witchfire, penyihir bersenapan"
+      },
+      "hook_layar": "RILIS 16 FEBRUARI!",
+      "judul_cover": "*WITCHFIRE 1.0* RILIS 16 FEBRUARI, SISTEM *GNOSIS* BARU!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Witchfire akhirnya keluar dari early access!",
+        "Versi satu titik nol rilis enam belas Februari tahun depan.",
+        "Tersedia di PC lewat Steam dan Epic Games Store.",
+        "Belum ada versi konsol yang diumumkan.",
+        "Ada sistem Gnosis, tingkat dunia yang dinamis.",
+        "Pertarungan jarak dekat juga dapat tombol khusus.",
+        "Peta barunya dapat wilayah tambahan.",
+        "Tembak sihir sambil nunggu, siapin cemilan!",
+        "Kamu udah main versi early access-nya? Tulis di komentar!",
+        "Tag temen penyihir bersenapan kamu!"
+      ],
+      "subtitle": [
+        "Witchfire akhirnya keluar dari early access!",
+        "Versi 1.0 rilis 16 Februari tahun depan.",
+        "Tersedia di PC lewat Steam dan Epic Games Store.",
+        "Belum ada versi konsol yang diumumkan.",
+        "Ada sistem Gnosis, tingkat dunia yang dinamis.",
+        "Pertarungan jarak dekat juga dapat tombol khusus.",
+        "Peta barunya dapat wilayah tambahan.",
+        "Tembak sihir sambil nunggu, siapin cemilan!",
+        "Kamu udah main versi early access-nya? Tulis di komentar!",
+        "Tag temen penyihir bersenapan kamu!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "RILIS 16 FEBRUARI!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:07",
+          "teks": "VERSI 1.0",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:12",
+          "teks": "PC: STEAM + EPIC",
+          "visual": "logo"
+        },
+        {
+          "t": "0:17",
+          "teks": "BELUM ADA KONSOL",
+          "visual": "layar"
+        },
+        {
+          "t": "0:22",
+          "teks": "SISTEM GNOSIS",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Witchfire",
+          "trailer": true,
+          "prompt": "A dark fantasy hunter with a rifle in a misty ruined forest, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Witchfire",
+          "prompt": "A glowing calendar page in a dark gothic library, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A gaming PC with glowing purple lights on a desk, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Witchfire",
+          "prompt": "A swirling magical energy orb over a dark landscape, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Witchfire",
+          "prompt": "A hooded warrior with a glowing blade in a ruined chapel, dark fantasy, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Two friends playing on gaming PCs together, faces turned away, no text"
+        }
+      ],
+      "caption": "Witchfire akhirnya keluar dari early access! 🔥 Versi 1.0 rilis 16 Februari 2027 di Steam dan Epic Games Store, lengkap dengan sistem Gnosis, pertarungan jarak dekat khusus, dan wilayah peta baru. Belum ada versi konsol yang diumumkan. Udah main versi early access-nya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#witchfire",
+        "#pcgaming",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/witchfire-million-seller-1-0-release-date-february-16-2027/"
+        },
+        {
+          "nama": "GamesHub",
+          "url": "https://www.gameshub.com/news/article/witchfire-1-0-release-date-trailer-tga-2026-2942580/"
+        },
+        {
+          "nama": "Games.gg",
+          "url": "https://games.gg/news/witchfire-version-1-0-release-date/"
+        },
+        {
+          "nama": "Gamers Heroes",
+          "url": "https://www.gamersheroes.com/gaming-news/witchfire-1-0-launching-february-16/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat FPS di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "The Simpsons: Hit & Run dapat remaster, rilis musim panas 2027",
+      "ringkasan": "Activision mengumumkan remaster The Simpsons: Hit & Run untuk Xbox Series X|S, PS5, Switch 2, dan PC (Steam) musim panas 2027, digarap Beenox. Belum ada tanggal rilis, harga, atau konfirmasi Game Pass.",
+      "status_fakta": "resmi",
+      "judul_cover": "*THE SIMPSONS: HIT & RUN* REMASTER RESMI, RILIS MUSIM PANAS 2027!",
+      "hook_layar": "KENANGAN LAMA BALIK!",
+      "skor_viral": 8,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "The Simpsons: Hit & Run",
+          "n": 0,
+          "prompt": "A colorful cartoon-style suburban town street with a sports car, sunny day, no people, no text"
+        },
+        "lingkaran": {
+          "trailer": "The Simpsons: Hit & Run",
+          "n": 0,
+          "prompt": "A yellow cartoon-style sedan driving down a bright suburban street, no text"
+        }
+      },
+      "caption": "Kenangan lama balik! The Simpsons: Hit & Run resmi dapat remaster. 🚗 Activision mengumumkannya di The Game Awards 2026 lewat skit animasi yang menampilkan grafis baru dari cutscene pembuka game aslinya. Remaster ini dijadwalkan rilis musim panas 2027 untuk Xbox Series X|S, PS5, Nintendo Switch 2, dan PC lewat Steam. Studio Beenox, yang juga menggarap Crash Team Racing Nitro-Fueled, memegang pengembangannya bersama Activision dan 20th Century Games. Activision menyebutnya remaster, tapi listing di Steam dan Xbox Store menyebut game ini dibangun ulang sebagai driving game semi open world. Belum ada tanggal rilis pasti, harga, atau edisi, dan belum ada konfirmasi apakah game ini masuk Game Pass. Wishlist di Steam sudah dibuka, dan kabar lanjutan dijanjikan pada World Simpsons Day, 19 April 2027. Kamu paling kangen misi yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#thesimpsons",
+        "#hitandrun",
+        "#gameawards"
+      ],
+      "sumber": [
+        {
+          "nama": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/"
+        },
+        {
+          "nama": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+        },
+        {
+          "nama": "Activision Blog",
+          "url": "https://blog.activision.com/hitandrunthegame/2026/12/simpsons-hit-and-run-is-coming-back"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/The-Simpsons-Hit-Run-gets-brand-new-trailer-and-drops-in-2027.1474932.0.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nostalgia sambil nunggu remaster-nya.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Forza Horizon 6: Racers Paradise rilis 21 Januari 2027, update gratis bawa underglow",
+      "ringkasan": "Ekspansi Racers Paradise untuk Forza Horizon 6 rilis 21 Januari 2027 dengan kampanye Okinawa, ditemani update gratis untuk semua pemain berisi underglow, 14 cat baru, dan Anjuna Radio.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FORZA HORIZON 6: RACERS PARADISE* RILIS 21 JANUARI, UPDATE GRATIS BAWA UNDERGLOW!",
+      "hook_layar": "UNDERGLOW GRATIS!",
+      "skor_viral": 7,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Forza Horizon 6",
+          "n": 0,
+          "prompt": "A sports car driving on a coastal road at night with neon underglow, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Forza Horizon 6",
+          "n": 0,
+          "prompt": "Close-up of a car wheel with glowing neon underglow on a wet road, no text"
+        }
+      },
+      "caption": "Underglow gratis buat semua pemain! 🏎️ Ekspansi Forza Horizon 6: Racers Paradise rilis 21 Januari 2027 dan membawa kampanye Okinawa serta mobil baru. Di hari yang sama, ada update gratis yang bisa diunduh tanpa membeli ekspansi atau Premium Edition. Fitur utamanya underglow yang warna dan animasinya bisa diatur, pertama kali ada di seri Forza Horizon. Update gratis itu juga membawa 14 cat baru, termasuk yang berubah warna dan bernuansa metalik, plus stasiun radio Anjuna Radio. Ekspansinya hadir di Xbox Series X|S, Xbox di PC, Steam, dan PS5, dan diunduh terpisah setelah update gratis. Detail bisa berubah sebelum rilis. Mobil apa yang bakal kamu kasih neon? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#forzahorizon6",
+        "#xbox",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Forza.net",
+          "url": "https://forza.net/news/forza-horizon-6-racers-paradise"
+        },
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced"
+        },
+        {
+          "nama": "Steam News",
+          "url": "https://store.steampowered.com/news/app/2483190/view/676265773337936686"
+        },
+        {
+          "nama": "Niche Gamer",
+          "url": "https://nichegamer.com/forza-horizon-6-expansion-racers-paradise-announced/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse buat navigasi menu kustomisasi mobil di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Monster Hunter Wilds: Ascendance dijadwalkan 2027, open beta jalan sampai 14 Desember",
+      "ringkasan": "Capcom mengumumkan ekspansi Monster Hunter Wilds: Ascendance untuk 2027 dengan Master Rank, tanpa tanggal dan harga. Open beta berlangsung 10-14 Desember 2026 (PST) di PS5, Xbox Series X|S, dan PC, menampilkan Araketa dan Teostra.",
+      "status_fakta": "resmi",
+      "judul_cover": "*MONSTER HUNTER WILDS: ASCENDANCE* BUKA OPEN BETA, MASTER RANK DATANG 2027!",
+      "hook_layar": "OPEN BETA SAMPAI 14 DES!",
+      "skor_viral": 7,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Monster Hunter Wilds",
+          "n": 2,
+          "prompt": "A huge dragon-like monster in a desert canyon facing a lone hunter, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Monster Hunter Wilds",
+          "n": 0,
+          "prompt": "A hunter holding a huge weapon in front of a fiery dragon, no text"
+        }
+      },
+      "caption": "Hunter, open beta-nya masih jalan! 🔥 Capcom mengumumkan ekspansi Monster Hunter Wilds: Ascendance di The Game Awards 2026 dengan target rilis 2027. Belum ada tanggal rilis dan harga resmi. Ekspansi ini membawa Master Rank yang menantang pemain melawan monster jauh lebih kuat, dan membutuhkan game dasar Monster Hunter Wilds. Open beta-nya berjalan 10 sampai 14 Desember 2026 waktu PST di PS5, Xbox Series X|S, dan PC lewat Steam. Fokus beta ada pada Araketa, monster mirip burung, dan Elder Dragon Teostra yang kembali. Daftar platform ekspansinya sedikit berbeda antar laporan, jadi tunggu pengumuman resmi Capcom. Kamu bakal ngejar Teostra duluan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#monsterhunterwilds",
+        "#capcom",
+        "#gameawards"
+      ],
+      "sumber": [
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/monster-hunter-wilds-ascendance-open-beta-pc-playstation-5-xbox/"
+        },
+        {
+          "nama": "MMORPG.com",
+          "url": "https://www.mmorpg.com/news/monster-hunters-wilds-launches-an-open-beta-of-its-ascendance-expansion-tonight-2000139469"
+        },
+        {
+          "nama": "iXBT Games",
+          "url": "https://ixbt.games/en/news/2026/12/11/capcom-showed-a-new-trailer-for-the-monster-hunter-wilds-expansion-ascendance.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat sesi berburu monster panjang di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Team Vitality CS2 dan Yatoro menang penghargaan esports di Game Awards",
+      "ringkasan": "Di The Game Awards 2026 (10 Desember), Team Vitality CS2 menang Best Esports Team dan Yatoro (Dota 2) menang Best Esports Athlete; League of Legends menang Best Esports Game mengalahkan MLBB, Dota 2, CS2, dan VALORANT.",
+      "status_fakta": "resmi",
+      "judul_cover": "*TEAM VITALITY* DAN *YATORO* SAPU PENGHARGAAN ESPORTS TGA 2026!",
+      "hook_layar": "MLBB BELUM MENANG!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A grand esports award stage with a golden trophy under spotlights, cinematic, no people, no text"
+        },
+        "lingkaran": {
+          "prompt": "A glowing golden trophy close-up on a dark stage, no text"
+        }
+      },
+      "caption": "Esports juga dapat panggung di The Game Awards! 🏆 Pada 10 Desember 2026, Team Vitality CS2 menang Best Esports Team, dan Yatoro, pemain Dota 2, menang Best Esports Athlete. Kategori Best Esports Game jatuh ke League of Legends, mengalahkan empat nominee lain: Mobile Legends: Bang Bang, Dota 2, CS2, dan VALORANT. MLBB jadi satu-satunya game mobile di daftar nominasi itu, kebanggaan buat skena Indonesia. Sumber berbeda soal hitungan kemenangan LoL di kategori ini, jadi angkanya tidak kami sebut. Menurutmu tahun depan MLBB bisa menang? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#gameawards",
+        "#mlbb",
+        "#cs2"
+      ],
+      "sumber": [
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/league-of-legends/news/lol-best-esports-game-the-game-awards-2026"
+        },
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/league-of-legends-best-esports-game-awards-2026/"
+        },
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/game-awards-2026-league-of-legends-wins-best-esports-game-team-vitality-s-cs-team-wins-back-to/en"
+        },
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/satu-satunya-game-mobile-bisakah-mlbb-raih-best-esports-game-di-the-game-awards-2026-20122"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton turnamen esports dengan suara jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Exodus, RPG sci-fi buatan veteran Mass Effect, bisa dicoba lewat demo gratis",
+      "ringkasan": "RPG sci-fi Exodus dari Archetype Entertainment (Wizards of the Coast) rilis 7 April 2027 di PS5, Xbox Series X|S, dan PC; demo gratis misi Khonsu sudah tersedia.",
+      "status_fakta": "resmi",
+      "judul_cover": "*EXODUS* RILIS 7 APRIL 2027, *DEMO GRATIS* SUDAH BISA DIMAINKAN!",
+      "hook_layar": "DEMO GRATIS SEKARANG!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "EXODUS",
+          "n": 0,
+          "prompt": "A lone astronaut explorer on an alien planet with two moons, cinematic sci-fi, no text"
+        },
+        "lingkaran": {
+          "trailer": "EXODUS",
+          "n": 0,
+          "prompt": "A futuristic spaceship near a glowing planet, no text"
+        }
+      },
+      "caption": "Demo gratisnya sudah bisa kamu coba sekarang! 🚀 Exodus, RPG sci-fi dari Archetype Entertainment, rilis 7 April 2027 di PS5, Xbox Series X|S, dan PC. Wizards of the Coast bertindak sebagai publisher, dan studionya diisi pembuat Mass Effect. Demo yang tayang di The Game Awards 2026 memuat misi Khonsu, kira-kira 90 menit sampai 2 jam bermain. Progress demo tidak terbawa ke game penuh. Pre-order dibuka dengan bonus AEGIS Suit dan Aslan Racing Jacket untuk edisi Standard dan Digital Deluxe. Kamu bakal coba demonya malam ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#exodus",
+        "#rpg",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/3230960/EXODUS/"
+        },
+        {
+          "nama": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/exodus-demo-now-try-mass-020857076.html"
+        },
+        {
+          "nama": "Player.one",
+          "url": "https://www.player.one/mass-effect-developers-new-sci-fi-rpg-exodus-releases-free-demo-ahead-its-april-launch-164816"
+        },
+        {
+          "nama": "Titanquisitor",
+          "url": "https://titanquisitor.com/2026/12/10/exodus-free-demo-game-awards-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat tenggelam di cerita sci-fi lengkap dengan musiknya.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}
