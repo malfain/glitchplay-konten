@@ -144,7 +144,7 @@
     "mh_studio": {
       "status": "error",
       "aktivitas": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log",
-      "t": "2026-12-13T10:15:17+07:00"
+      "t": "2026-12-13T14:05:09+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-13T14:05:09+07:00",
+      "agen": "mh_studio",
+      "pesan": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log"
+    },
+    {
+      "t": "2026-12-13T14:04:16+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
+    },
     {
       "t": "2026-12-13T12:15:42+07:00",
       "agen": "gk_animator",
@@ -452,18 +462,8 @@
       "t": "2026-12-13T05:09:41+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] 2 naskah + teks layar siap"
-    },
-    {
-      "t": "2026-12-13T05:09:41+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 topik lolos cek fakta"
-    },
-    {
-      "t": "2026-12-13T05:07:59+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] Cari fakta kelelawar & asteroid"
     }
   ],
-  "updated_at": "2026-12-13T12:15:42+07:00",
+  "updated_at": "2026-12-13T14:05:09+07:00",
   "kesimpulan_t": "2026-12-13T06:10:33+07:00"
 }
