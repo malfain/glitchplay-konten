@@ -388,14 +388,15 @@ def main():
 
 def produce(props, pf, slug, out):
     """YouTube MP4 + the TikTok copy (only the outro is rendered again, with "+ FOLLOW", CRF 27) + the cover"""
-    H.remotion(["render", "BerkasKasus", str(out), f"--props={pf}", "--concurrency=6"], H.CACHE / "render-kasus.log", timeout=200 * 60)
+    conc = max(1, min(6, H.os.cpu_count() or 4))   # Remotion refuses more than the machine's cores (the runner has 4)
+    H.remotion(["render", "BerkasKasus", str(out), f"--props={pf}", f"--concurrency={conc}"], H.CACHE / "render-kasus.log", timeout=200 * 60)
     print(f"[kasus] YouTube: {out}")
     fp = pf.with_name(pf.stem + ".follow.json")
     fp.write_text(json.dumps(dict(props, ending=dict(props["ending"], cta="follow")), ensure_ascii=False))
     e0 = int(round(props["beats"]["endStart"] * 30))
     last = int(props["total"] * 30) - 1
     tail = H.CACHE / f"{slug}-follow-tail.mp4"
-    H.remotion(["render", "BerkasKasus", str(tail), f"--props={fp}", f"--frames={e0}-{last}", "--muted"], H.CACHE / "render-kasus-tk.log", timeout=30 * 60)
+    H.remotion(["render", "BerkasKasus", str(tail), f"--props={fp}", f"--frames={e0}-{last}", "--muted", f"--concurrency={conc}"], H.CACHE / "render-kasus-tk.log", timeout=30 * 60)
     tk = out.with_name(out.stem + "-tiktok.mp4")
     H.subprocess.run([H.FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(out), "-i", str(tail), "-filter_complex",
                       f"[0:v]trim=end_frame={e0},setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1:a=0[v]",
@@ -434,14 +435,28 @@ def render_job(f):
     return 1
 
 
+def failure_reason(e):
+    """a short, human-readable cause: the last real error line of the render log named in the error, else the error"""
+    m = re.search(r"lihat (\S+\.log)", str(e))
+    f = Path(m[1]) if m else None
+    if f and f.exists():
+        lines = [l.strip() for l in f.read_text(errors="ignore").replace("\r", "\n").splitlines()
+                 if re.search(r"error|cannot|failed|timeout|timed out|enoent|404|killed|memory", l, re.I) and "DeprecationWarning" not in l]
+        if lines:
+            return lines[-1][:140]
+    return str(e)[:140]
+
+
 def auto():
     done = 0
     for f in sorted(H.DATA.glob("kasus-2*.json")):
         try:
             done += render_job(f)
         except (Exception, SystemExit) as e:
-            print(f"[kasus] {f.name} gagal: {e}", file=sys.stderr)
-            H.status("error", f"{f.stem} gagal: {str(e)[:80]}")
+            why = failure_reason(e)
+            print(f"[kasus] {f.name} gagal: {e}\n[kasus] sebab: {why}", file=sys.stderr)
+            tanggal = f.stem.replace("kasus-", "")
+            H.status("error", f"Berkas Kasus {tanggal} gagal dirender: {why}. Video belum siap; perlu dicek tim.")
     print(f"[kasus] {done} berkas dirender")
     return 0
 

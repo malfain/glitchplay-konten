@@ -280,6 +280,10 @@ aplikasi `data/horor/index.json` (`videos`, satu entri per video, `id` = nama fi
   **maksimal 1 post Mistis per hari** (Short ATAU Berkas Kasus), di luar cerita panjang Kamis. Cek tambahan: kalau
   `dasar` = "legenda", deskripsi memuat "legenda rakyat, diceritakan ulang, bukan fakta yang terbukti" + daftar sumber;
   kalau "fiksi", memuat "cerita fiksi". `video_tiktok` + `tiktok.caption` tetap untuk unggah manual oleh user.
+- **Render gagal = kendala** (langkah 7, laporan Rapat): kalau `agents.mh_studio.status` di `data/status.json` = `error`,
+  atau file Short/Berkas Kasus yang sudah `cek.status` "lolos" belum punya `video` 3 jam sebelum jam tayang, tulis pesan
+  Rapat dari `bos`: judul + tanggal, sebab dari `agents.mh_studio.aktivitas` (sudah kalimat yang bisa dibaca), dampak
+  (jam tayang terancam), dan keputusan yang dibutuhkan (render ulang di Mac, atau geser jadwal). Jangan jadwalkan apa pun.
 - **Templat `youtube.deskripsi`** (ditulis Penulis, dicek Editor):
   ```
   <2–3 kalimat pengantar yang bikin penasaran, tanpa membocorkan twist>
