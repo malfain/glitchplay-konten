@@ -227,7 +227,11 @@
         "alasan": "gambar lebah (bukan kelelawar) di fakta 5",
         "ulang": 1,
         "t": "2026-12-13T07:45:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-01-6-fakta-seru-kelelawar-satu-satunya-mama.mp4",
+      "poster": "video/kids/2026-12-13/01-6-fakta-seru-kelelawar-satu-satunya-mama.jpg",
+      "video_durasi": 104.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Luar Angkasa",
@@ -446,7 +450,11 @@
         "alasan": "gambar Saturnus/Bulan tidak cocok untuk asteroid, Ceres, sabuk",
         "ulang": 1,
         "t": "2026-12-13T07:45:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-13/kids-02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.mp4",
+      "poster": "video/kids/2026-12-13/02-5-fakta-seru-asteroid-ditabrak-nasa-sabu.jpg",
+      "video_durasi": 98.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
