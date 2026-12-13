@@ -429,10 +429,43 @@ def render_job(f):
            "thumb": str(cover.relative_to(H.ROOT)), "video_durasi": props["total"]}
     H.save_story(f, out)
     H.index_rebuild()
+    pushed = publish([f, H.DATA / "index.json", cover], f"mistis: berkas kasus {slug.replace('kasus-', '')} (video + cover)")
     for p in H.CACHE.glob(f"*{slug}*.mp4"):
         p.unlink(missing_ok=True)
-    H.status("selesai", f"Berkas Kasus jadi: {story['judul']}")
+    if pushed:
+        H.status("selesai", f"Berkas Kasus jadi: {story['judul']}")
     return 1
+
+
+def git(*a):
+    return H.subprocess.run(["git", *a], cwd=H.ROOT, capture_output=True, text=True)
+
+
+def publish(paths, msg):
+    """commit ONLY this job's files (story, index, cover) and push; other local changes (data/status.json, …) are left
+    alone (--autostash). A push that does not go through is loud and sets mh_studio to error, never silent."""
+    if H.os.environ.get("GP_NO_PUBLISH"):
+        return True
+    rel = [str(Path(p).resolve().relative_to(H.ROOT)) for p in paths if Path(p).exists()]
+    git("add", "--", *rel)
+    if git("diff", "--cached", "--quiet", "--", *rel).returncode == 0:
+        print("[kasus] tidak ada perubahan untuk diterbitkan")
+        return True
+    r = git("commit", "-m", msg, "--", *rel)
+    if r.returncode != 0:
+        why = (r.stderr or r.stdout).strip()[-200:]
+    else:
+        why = ""
+        for _ in range(3):
+            pull = git("pull", "--rebase", "--autostash", "origin", "main")
+            push = git("push", "origin", "HEAD:main")
+            if push.returncode == 0:
+                print(f"[kasus] pushed: {msg}")
+                return True
+            why = (push.stderr or pull.stderr).strip()[-200:]
+    print(f"\n!!!!! [kasus] PUBLISH GAGAL: {msg}\n!!!!! {why}\n", file=sys.stderr)
+    H.status("error", f"Berkas Kasus sudah dirender tapi gagal di-push ke GitHub ({why[:80]}). File ada di Mac; perlu di-push manual.")
+    return False
 
 
 def failure_reason(e):
