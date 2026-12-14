@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Para Nabi Eps 4-6 siap",
-      "t": "2026-12-15T04:15:07+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-15T05:08:09+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-14T07:36:45+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset Eps 4-6 selesai",
-      "t": "2026-12-15T04:12:02+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta Bulan & kucing",
+      "t": "2026-12-15T05:08:09+07:00"
     },
     "yt_naskah": {
       "status": "kerja",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T05:08:09+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta Bulan & kucing"
+    },
+    {
+      "t": "2026-12-15T05:08:09+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-15T05:01:06+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-14T06:10:12+07:00",
       "agen": "narator",
       "pesan": "Tulis naskah reel & adegan"
-    },
-    {
-      "t": "2026-12-14T06:10:12+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-14T06:10:09+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral, hook, jam posting"
     }
   ],
-  "updated_at": "2026-12-15T05:01:06+07:00",
+  "updated_at": "2026-12-15T05:08:09+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
