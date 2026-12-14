@@ -583,9 +583,118 @@ def thumb(props, pf, slug, out):
     return out
 
 
+
+# ---------------------------------------------------------------- jobs: assets, the weekly series, split render, publish
+DOK_SFX = ["0266.mp3", "1046.mp3", "2573.mp3"]  # BigSoundBank CC0 (sea, shore, harbour gulls); the rest comes with horor-assets
+ASSET_TAG = "dok-assets"
+
+
+def pack_assets():
+    import tarfile
+    import tempfile
+    tmp = Path(tempfile.mkdtemp()) / "dok-assets.tar.gz"
+    with tarfile.open(tmp, "w:gz") as tf:
+        for f in DOK_SFX:
+            tf.add(H.SFX / f, arcname=f"sfx/{f}")
+    if gh("release", "view", ASSET_TAG).returncode != 0:
+        gh("release", "create", ASSET_TAG, "--title", "Glitchplay Dokumenter: SFX", "--latest=false", "--notes",
+           "Efek suara tambahan untuk tools/dokumenter.py: BigSoundBank (CC0) 0266 sea waves, 1046 small waves, 2573 gulls on the harbor.")
+    r = gh("release", "upload", ASSET_TAG, str(tmp), "--clobber")
+    print("[dok] assets upload", "ok" if r.returncode == 0 else r.stderr[-300:])
+
+
+def fetch_assets():
+    import tarfile
+    import tempfile
+    d = Path(tempfile.mkdtemp())
+    subprocess.run(["gh", "release", "download", ASSET_TAG, "-R", H.REPO, "-p", "dok-assets.tar.gz", "-D", str(d)], check=True)
+    with tarfile.open(d / "dok-assets.tar.gz") as tf:
+        tf.extractall(H.SFX.parent, filter="data")
+    print(f"[dok] SFX siap di {H.SFX}")
+
+
+SERI = ROOT / "data" / "sirah" / "seri-walisongo.json"
+
+
+def seri_now():
+    """the Jejak Walisongo episode this week's jobs work on: airs within the next 8 days, not scheduled/aired yet, and
+    its script was reviewed ("siap_suara": true in the story). Prints JSON for the workflow."""
+    from datetime import datetime, timedelta, timezone
+    wib = timezone(timedelta(hours=7))
+    now = datetime.now(wib)
+    out = {"file": "", "slug": "", "missing": 0, "video": False, "total": 0}
+    for e in json.loads(SERI.read_text()).get("episode", []):
+        f = ROOT / e["file"]
+        t = datetime.fromisoformat(e["tayang"])
+        if not f.exists() or e.get("status") in ("terjadwal", "tayang") or not (now - timedelta(hours=6) <= t <= now + timedelta(days=8)):
+            continue
+        st = json.loads(f.read_text())
+        if not st.get("siap_suara"):
+            continue
+        n = len(st["suara"]["bagian"])
+        remote_get(f.stem, [part_files(f.stem, k, False)[0].name for k in range(1, n + 1)])
+        have = sum(1 for k in range(1, n + 1) if part_files(f.stem, k, False)[0].exists())
+        out = {"file": e["file"], "slug": f.stem, "missing": n - have, "video": bool(st.get("video")), "total": n}
+        break
+    print(json.dumps(out))
+    return out
+
+
+def frame_range(total, k, n):
+    frames = int(np.ceil(total * FPS))
+    a = frames * (k - 1) // n
+    b = frames * k // n - 1
+    return a, b
+
+
+def render_part(props, pf, slug, k, n, conc):
+    a, b = frame_range(props["total"], k, n)
+    out = OUT_DIR / f"{slug}-part{k}.mp4"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    H.remotion(["render", "DokumenterWide", str(out), f"--props={pf}", f"--frames={a}-{b}", "--muted", f"--concurrency={conc}", "--crf=20"],
+               CACHE / f"render-part{k}.log", timeout=330 * 60)
+    print(f"[dok] bagian render {k}/{n}: frame {a}-{b} → {out}")
+    return out
+
+
+def join_parts(props, slug, n, out):
+    """parts (video only) → one MP4 with the mixed audio; the parts share every encoder setting, so concat copies"""
+    lst = CACHE / f"{slug}-parts.txt"
+    lst.write_text("".join(f"file '{OUT_DIR / f'{slug}-part{k}.mp4'}'\n" for k in range(1, n + 1)))
+    audio = H.REMOTION / "public" / props["audio"]
+    subprocess.run([H.FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio),
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    print(f"[dok] digabung → {out}")
+    return out
+
+
+def publish(story_path, story, props, video, th, ytc):
+    """release dok-<slug> ← the video; the thumbnail into the repo (video/sirah/); story + app index updated"""
+    slug = Path(story_path).stem
+    title = story.get("judul_layar") or story["judul"]
+    url = H.release_upload(tag_of(slug), f"Glitchplay: {title}", video)
+    rel_th = ROOT / "video" / "sirah" / f"{slug}-thumb.png"
+    rel_th.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy(th, rel_th)
+    thumb_rel = str(rel_th.relative_to(ROOT))
+    story.update(video=url, thumb_file=thumb_rel, video_durasi=props["total"], youtube=youtube(story, ytc, props["total"]))
+    Path(story_path).write_text(json.dumps(story, ensure_ascii=False, indent=1))
+    rel = str(Path(story_path).resolve().relative_to(ROOT))
+    for f, key in ((ROOT / "data/sirah/panjang.json", "videos"), (SERI, "episode")):
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text())
+        for v in d.get(key, []):
+            if v.get("file") == rel:
+                v.update(video=url, thumb=thumb_rel, status="siap", suara={"selesai": len(story["suara"]["bagian"]), "total": len(story["suara"]["bagian"])})
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    print(f"[dok] rilis: {url}\n[dok] thumbnail: {thumb_rel}")
+    return url
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("story")
+    ap.add_argument("story", nargs="?")
     ap.add_argument("--voice-batch", type=int, default=0, help="make at most N missing voice parts (Gemini), then stop")
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--no-render", action="store_true")
@@ -595,7 +704,20 @@ def main():
     ap.add_argument("--fake", action="store_true", help="silent dummy voice (no Gemini, no Whisper)")
     ap.add_argument("--out")
     ap.add_argument("--concurrency", type=int, default=0)
+    ap.add_argument("--part", help="render only frames K/N (video only, for parallel runners), e.g. 2/3")
+    ap.add_argument("--gabung", type=int, default=0, help="join N rendered parts + audio, thumbnail, publish")
+    ap.add_argument("--publish", action="store_true", help="after a full render: release + thumbnail + story/app index")
+    ap.add_argument("--seri-now", action="store_true", help="print the Jejak Walisongo episode this week's jobs work on")
+    ap.add_argument("--pack-assets", action="store_true")
+    ap.add_argument("--fetch-assets", action="store_true")
     a = ap.parse_args()
+    if a.pack_assets:
+        return pack_assets()
+    if a.fetch_assets:
+        return fetch_assets()
+    if a.seri_now:
+        seri_now()
+        return 0
     sp = Path(a.story)
     story = json.loads(sp.read_text(encoding="utf-8"))
     slug = sp.stem
@@ -632,14 +754,23 @@ def main():
     if a.stills:
         print(f"[dok] stills → {stills(props, pf, slug, a.frames)}")
         return 0
+    conc = a.concurrency or max(1, min(8, (os.cpu_count() or 4) - 2))
+    if a.part:
+        k, n = (int(x) for x in a.part.split("/"))
+        render_part(props, pf, slug, k, n, conc)
+        return 0
     th = thumb(props, pf, slug, OUT_DIR / f"{slug}-thumb.png")
     if a.thumb:
         return 0
     out = Path(a.out).resolve() if a.out else OUT_DIR / f"{slug}{'-fake' if fake(a) else ''}.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
-    conc = a.concurrency or max(1, min(8, (os.cpu_count() or 4) - 2))
-    H.remotion(["render", "DokumenterWide", str(out), f"--props={pf}", f"--concurrency={conc}", "--crf=20"], CACHE / "render.log", timeout=600 * 60)
+    if a.gabung:
+        join_parts(props, slug, a.gabung, out)
+    else:
+        H.remotion(["render", "DokumenterWide", str(out), f"--props={pf}", f"--concurrency={conc}", "--crf=20"], CACHE / "render.log", timeout=600 * 60)
     print(f"[dok] video → {out}\n[dok] thumbnail → {th}")
+    if (a.gabung or a.publish) and not fake(a):
+        publish(sp, story, props, out, th, ytc)
     return 0
 
 

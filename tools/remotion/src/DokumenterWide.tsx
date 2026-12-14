@@ -392,7 +392,7 @@ const ROUTES: Record<string, { c: string; label: string; at: [number, number]; p
 
 const PLACES_S: Record<string, [number, number, string]> = {
   kashan: [51.45, 33.98, "Kashan (Persia)"], samarkand: [66.97, 39.65, "Samarkand"], maghrib: [27, 31.5, "← Maghrib (Afrika Utara)"],
-  champa: [108.3, 13.8, "Champa"], cambay: [72.6, 22.3, "Cambay (Gujarat)"], gresik: [112.65, -7.16, "Gresik"], mekkah: [39.83, 21.42, "Mekkah"],
+  champa: [108.3, 13.8, "Champa"], kilwa: [39.5, -8.9, "Kilwa (Afrika Timur)"], pasai: [97.15, 5.15, "Samudera Pasai"], cambay: [72.6, 22.3, "Cambay (Gujarat)"], gresik: [112.65, -7.16, "Gresik"], mekkah: [39.83, 21.42, "Mekkah"],
 };
 const PetaSamudra: React.FC<S> = ({ lt, d, p, k }) => {
   const P = SAMUDRA.proj as Proj;
@@ -550,11 +550,11 @@ const GarisWaktu: React.FC<S> = ({ lt, d, p, t }) => {
 };
 
 // ---------------------------------------------------------------- cards: theories, lists, title
-const TEORI: Record<string, { n: string; ikon: string; c: string; tokoh: string; waktu?: string; bukti: string[]; kritik: string[] }> = {
-  gujarat: { n: "Gujarat", ikon: "⛵", c: "#81b29a", tokoh: "Pijnappel · Moquette · Snouck Hurgronje", waktu: "±abad ke-13", bukti: ["Nisan Pasai & Gresik mirip nisan Cambay", "Jalur dagang India–Nusantara"], kritik: ["Nisan Malik as-Saleh beda gaya (Fatimi)", "Gujarat masih kerajaan Hindu (Marrison)", "Mazhab Syafi'i vs Hanafi"] },
-  mekkah: { n: "Mekkah", ikon: "🧭", c: "#e9b949", tokoh: "Buya Hamka · Seminar Medan 1963", waktu: "abad ke-7 M / abad 1 H", bukti: ["Catatan Cina 674 M: permukiman Arab", "Rute Arab–Cina lewat Selat Malaka"], kritik: ["Ada pedagang ≠ penduduk sudah Islam", "Kerajaan Islam baru jelas abad ke-13"] },
-  persia: { n: "Persia", ikon: "📜", c: "#e07a5f", tokoh: "Hoesein Djajadiningrat · Umar Amir Husen", bukti: ["Tradisi 10 Muharram (Tabot)", "Kosakata Persia dalam bahasa Melayu", "Pengaruh tasawuf Persia"], kritik: ["Budaya bisa terbawa belakangan", "Belum tentu yang pertama datang"] },
-  cina: { n: "Cina", ikon: "🏮", c: "#c77dff", tokoh: "Slamet Muljana (1968) · Sumanto Al Qurtuby", bukti: ["Catatan Ma Huan: Tionghoa Muslim di pesisir Jawa", "Armada Cheng Ho"], kritik: ["Naskah klenteng Semarang & Cirebon masih diperdebatkan"] },
+const TEORI: Record<string, { n: string; ikon: string; c: string; tokoh: string; inti: string; waktu?: string; bukti: string[]; kritik: string[] }> = {
+  gujarat: { n: "Gujarat", ikon: "⛵", c: "#81b29a", tokoh: "Pijnappel · Moquette · Snouck Hurgronje", waktu: "±abad ke-13", inti: "Islam dibawa pedagang Muslim dari India", bukti: ["Nisan Pasai & Gresik mirip nisan Cambay", "Jalur dagang India–Nusantara"], kritik: ["Nisan Malik as-Saleh beda gaya (Fatimi)", "Gujarat masih kerajaan Hindu (Marrison)", "Mazhab Syafi'i vs Hanafi"] },
+  mekkah: { n: "Mekkah", ikon: "🧭", c: "#e9b949", tokoh: "Buya Hamka · Seminar Medan 1963", waktu: "abad ke-7 M / abad 1 H", inti: "Islam datang langsung dari tanah Arab", bukti: ["Catatan Cina 674 M: permukiman Arab", "Rute Arab–Cina lewat Selat Malaka"], kritik: ["Ada pedagang ≠ penduduk sudah Islam", "Kerajaan Islam baru jelas abad ke-13"] },
+  persia: { n: "Persia", ikon: "📜", c: "#e07a5f", tokoh: "Hoesein Djajadiningrat · Umar Amir Husen", inti: "Jejak budaya dan bahasa dari Persia", bukti: ["Tradisi 10 Muharram (Tabot)", "Kosakata Persia dalam bahasa Melayu", "Pengaruh tasawuf Persia"], kritik: ["Budaya bisa terbawa belakangan", "Belum tentu yang pertama datang"] },
+  cina: { n: "Cina", ikon: "🏮", c: "#c77dff", tokoh: "Slamet Muljana (1968) · Sumanto Al Qurtuby", inti: "Peran Tionghoa Muslim di pesisir Jawa", bukti: ["Catatan Ma Huan: Tionghoa Muslim di pesisir Jawa", "Armada Cheng Ho"], kritik: ["Naskah klenteng Semarang & Cirebon masih diperdebatkan"] },
 };
 const Paper: React.FC<{ x: number; y: number; w: number; h: number; c?: string; r?: number }> = ({ x, y, w, h, c = "#efe2c4", r = 18 }) => (
   <g>
@@ -587,11 +587,11 @@ const Teori: React.FC<S> = ({ lt, d, p, t }) => {
       <AbsoluteFill style={bgStyle}>
         <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
           <path d={SAMUDRA.d} fill={LAND} opacity={0.05} />
-          <text x={W / 2} y={150} textAnchor="middle" fontFamily={LORA} fontWeight={700} fontSize={58} fill={CREAM} opacity={enter}>Empat Teori Kedatangan Islam</text>
+          <text x={W / 2 - 160} y={200} textAnchor="middle" fontFamily={LORA} fontWeight={700} fontSize={58} fill={CREAM} opacity={enter}>Empat Teori Kedatangan Islam</text>
           {keys.map((kk, i) => {
             const T = TEORI[kk];
             const o = interpolate(lt, [0.3 + i * 0.35, 0.8 + i * 0.35], [0, 1], clamp);
-            const x = 150 + i * 420, y = 260;
+            const x = 150 + i * 420, y = 280;
             const bob = Math.sin(t * 0.8 + i) * 4;
             return (
               <g key={kk} opacity={o} transform={`translate(0 ${(1 - o) * 40 + bob})`}>
@@ -630,7 +630,13 @@ const Teori: React.FC<S> = ({ lt, d, p, t }) => {
           {T.waktu ? <text x={335} y={315} fontFamily={SANS} fontWeight={700} fontSize={30} fill="#7a5a20">{T.waktu}</text> : null}
           <text x={200} y={400} fontFamily={SANS} fontWeight={800} fontSize={24} fill="#7a6a4a" letterSpacing={3}>TOKOH</text>
           <text x={200} y={445} fontFamily={SANS} fontWeight={700} fontSize={34} fill={INK}>{T.tokoh}</text>
-          {mode === "tokoh" ? null : (
+          {mode === "tokoh" ? (
+            <g opacity={interpolate(lt, [0.6, 1.1], [0, 1], clamp)}>
+              <text x={200} y={545} fontFamily={SANS} fontWeight={800} fontSize={24} fill="#7a6a4a" letterSpacing={3}>INTI TEORI</text>
+              <text x={200} y={610} fontFamily={LORA} fontWeight={700} fontSize={48} fill={INK}>{T.inti}</text>
+              <Star8 x={1250} y={800} r={60} c={T.c} o={0.5} rot={t * 8} />
+            </g>
+          ) : (
             <>
               <text x={200} y={545} fontFamily={SANS} fontWeight={800} fontSize={24} fill={kritik ? "#a4471f" : "#2f6b4f"} letterSpacing={3}>{kritik ? "KRITIK" : "BUKTI"}</text>
               <Bullets x={200} y={605} items={kritik ? T.kritik : T.bukti} lt={lt} at={0.6} c={kritik ? "#a4471f" : "#2f6b4f"} mark={kritik ? "✕" : "✓"} />
@@ -902,7 +908,8 @@ const Nisan: React.FC<S> = ({ lt, d, p, t }) => {
           <NisanStone gaya={gaya} x={W / 2} y={1010} s={gaya === "barus" ? 1.0 : 1.05} />
         </g>
         {p.sinar ? <LightBeam x={W / 2 - 120} y={1000} t={t} /> : null}
-        <Label x={70} y={H - 290} text={labels[gaya] || ""} lt={lt} at={0.8} size={28} />
+        {p.sinar ? <ellipse cx={W / 2} cy={760} rx={300} ry={360} fill="#ffe2a0" opacity={0.07} /> : null}
+        {p.thumb ? null : <Label x={70} y={H - 290} text={labels[gaya] || ""} lt={lt} at={0.8} size={28} />}
         {p.nama ? (
           <g opacity={interpolate(lt, [0.8, 1.4], [0, 1], clamp)}>
             <rect x={W - 760} y={150} width={690} height={120} rx={18} fill="#0b1626" opacity={0.8} />
@@ -1121,7 +1128,7 @@ const Artefak: React.FC<S> = ({ lt, p, t }) => {
             </g>
           );
         })}
-        <Label x={W / 2} y={200} text="Temuan di situs Lobu Tua, Barus (ilustrasi)" lt={lt} at={1.6} size={28} anchor="middle" />
+        <Label x={W / 2 - 300} y={200} text="Temuan di situs Lobu Tua, Barus (ilustrasi)" lt={lt} at={1.6} size={28} anchor="middle" />
       </svg>
     </AbsoluteFill>
   );
@@ -1846,7 +1853,7 @@ export const DokumenterWide: React.FC<DokProps> = (P) => {
 // ---------------------------------------------------------------- thumbnail (1280x720): lit gravestone, faint routes, hook text
 export const DokumenterThumb: React.FC<DokProps> = (P) => {
   const th = P.thumb || {};
-  const S0: S = { t: 6, lt: 6, d: 12, p: { ...(th.p || { gaya: "leran" }), sinar: true }, k: 0 };
+  const S0: S = { t: 6, lt: 6, d: 12, p: { ...(th.p || { gaya: "leran" }), sinar: true, thumb: true }, k: 0 };
   const Scene = SCENES[th.adegan || "nisan"] || Nisan;
   const parts = String(th.teks || "TANPA *PERANG?*").split(/\*(.+?)\*/);
   return (
@@ -1854,10 +1861,14 @@ export const DokumenterThumb: React.FC<DokProps> = (P) => {
       <div style={{ position: "absolute", left: 0, top: 0, width: W, height: H, transform: "translate(170px, 0) scale(0.6667)", transformOrigin: "0 0" }}>
         <Scene {...S0} />
       </div>
-      <svg width={1280} height={720} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", left: 0, top: 0, opacity: 0.55 }}>
-        {Object.values(ROUTES).slice(0, 4).map((R, i) => (
-          <path key={i} d={R.pts.map(([lo, la], j) => { const [x, y] = ll(SAMUDRA.proj as Proj, lo, la); return `${j ? "L" : "M"} ${x - 200} ${y - 80}`; }).join(" ")} stroke={R.c} strokeWidth={6} fill="none" strokeDasharray="18 12" />
-        ))}
+      {/* a faint map of the sea routes in the night sky, behind the stone */}
+      <svg width={1280} height={720} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", left: 0, top: 0, opacity: 0.5 }}>
+        <g transform="translate(860 -40) scale(0.55)">
+          <path d={SAMUDRA.d} fill="none" stroke="#c9b48a" strokeWidth={3} opacity={0.5} />
+          {Object.values(ROUTES).slice(0, 4).map((R, i) => (
+            <path key={i} d={R.pts.map(([lo, la], j) => { const [x, y] = ll(SAMUDRA.proj as Proj, lo, la); return `${j ? "L" : "M"} ${x} ${y}`; }).join(" ")} stroke={R.c} strokeWidth={9} fill="none" strokeDasharray="22 14" />
+          ))}
+        </g>
       </svg>
       <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(5,9,18,0.94) 0%, rgba(5,9,18,0.82) 38%, rgba(5,9,18,0.1) 70%)" }} />
       <div style={{ position: "absolute", left: 56, top: 70, width: 700 }}>
