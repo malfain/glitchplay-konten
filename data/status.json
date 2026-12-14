@@ -72,19 +72,19 @@
       "t": "2026-12-14T07:36:45+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset & cek fakta Para Nabi Eps 4-6",
-      "t": "2026-12-15T04:05:49+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Riset Eps 4-6 selesai",
+      "t": "2026-12-15T04:12:02+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Naskah Eps 4-6 selesai ditulis",
+      "t": "2026-12-15T04:12:02+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] QC Eps 4-6",
+      "t": "2026-12-15T04:12:03+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T04:12:03+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Eps 4-6"
+    },
+    {
+      "t": "2026-12-15T04:12:02+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Eps 4-6 selesai ditulis"
+    },
+    {
+      "t": "2026-12-15T04:12:02+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Eps 4-6 selesai"
+    },
     {
       "t": "2026-12-15T04:05:49+07:00",
       "agen": "yt_riset",
@@ -447,23 +462,8 @@
       "t": "2026-12-14T05:19:06+07:00",
       "agen": "asisten",
       "pesan": "Render video 2/2: 5 fakta seru panda raksasa: jempol"
-    },
-    {
-      "t": "2026-12-14T05:12:37+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru samudra dalam: Challe"
-    },
-    {
-      "t": "2026-12-14T05:12:35+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-14"
-    },
-    {
-      "t": "2026-12-14T05:10:34+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] 2 konten anak terbit"
     }
   ],
-  "updated_at": "2026-12-15T04:05:49+07:00",
+  "updated_at": "2026-12-15T04:12:03+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
