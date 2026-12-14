@@ -7,6 +7,8 @@ cd "$(dirname "$0")/.."
 lock=.git/gp-publish.lock
 for i in $(seq 1 120); do mkdir "$lock" 2>/dev/null && break; sleep 1; done
 trap 'rmdir "$lock" 2>/dev/null' EXIT
+# data/status.json (every job writes it) merges itself on the rebase below, see tools/merge_status.py + .gitattributes
+git config merge.gpstatus.driver "python3 \"$PWD/tools/merge_status.py\" %O %A %B"
 for f in data/*.json; do python3 -m json.tool "$f" >/dev/null; done
 git add data video 2>/dev/null || git add data
 git diff --cached --quiet && { echo "tidak ada perubahan"; exit 0; }
