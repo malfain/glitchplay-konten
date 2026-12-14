@@ -1,0 +1,193 @@
+# Glitchplay Dokumenter in the cloud (tools/dokumenter.py): the weekly "Jejak Walisongo" long video (16:9), aired
+# Friday 19:00 WIB (user, 14 Des 2026: fully automatic, Ep 1 reviewed by hand). Only episodes listed in
+# data/sirah/seri-walisongo.json are ever picked (tools/dokumenter.py --seri-now): airing within 8 days, not
+# "terjadwal"/"tayang", and the story file has "siap_suara": true (set after review).
+# data/sirah/panjang-islam-nusantara.json is never touched here.
+#   Mon–Thu morning  EXACTLY 2 Gemini voice parts per run (--voice-batch 2); every part = 1 request, marker in the
+#                    release dok-<slug> BEFORE the request, cached parts and failed parts are never asked again
+#   all parts done   "siapkan" (Whisper word timings → release) → 3 runners render a third of the frames each
+#                    (video only) → "gabung": join + audio + thumbnail → release + seri-walisongo.json status "siap"
+# workflow_dispatch bench=true: renders walisongo-01 with a silent dummy voice on one runner (no Gemini, no release)
+name: Render Dokumenter
+
+on:
+  schedule:
+    - cron: "15 1 * * *"    # 08:15 WIB: voice parts (Mon–Thu only) + render when complete
+    - cron: "15 13 * * *"   # 20:15 WIB: render when complete (never Gemini: suara_hari = 0 after 12:00 WIB)
+  workflow_dispatch:
+    inputs:
+      bench:
+        description: "Benchmark only (dummy voice, no Gemini)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-dokumenter
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GP_RELEASE: "1"
+
+jobs:
+  cek:
+    if: ${{ !inputs.bench }}
+    runs-on: ubuntu-24.04
+    outputs:
+      file: ${{ steps.c.outputs.file }}
+      missing: ${{ steps.c.outputs.missing }}
+      video: ${{ steps.c.outputs.video }}
+      suara_hari: ${{ steps.c.outputs.suara_hari }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - id: c
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
+          .venv/bin/python tools/dokumenter.py --seri-now | tail -1 > seri.json
+          cat seri.json
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt
+          s = json.load(open("seri.json"))
+          assert "panjang-islam-nusantara" not in s["file"]
+          wib = dt.datetime.utcnow() + dt.timedelta(hours=7)
+          print(f"file={s['file']}"); print(f"missing={s['missing']}"); print(f"video={int(s['video'])}")
+          # Gemini only in the morning run, Monday–Thursday (the Friday dailies keep their quota)
+          print(f"suara_hari={int(wib.weekday() <= 3 and wib.hour < 12)}")
+          EOF
+
+  suara:
+    needs: cek
+    if: needs.cek.outputs.file != '' && needs.cek.outputs.missing != '0' && needs.cek.outputs.suara_hari == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Voice, at most 2 Gemini parts (guarded, cached in the release)
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
+          mkdir -p ~/.glitchplay && printf '%s' "${{ secrets.GEMINI_KEY }}" > ~/.glitchplay/gemini_key && chmod 600 ~/.glitchplay/gemini_key
+          .venv/bin/python tools/dokumenter.py "${{ needs.cek.outputs.file }}" --voice-batch 2
+          rm -f ~/.glitchplay/gemini_key
+          git config user.name "GlitchPlay Studio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tools/publish.sh "sirah: suara $(basename '${{ needs.cek.outputs.file }}' .json)"
+
+  siapkan:
+    needs: cek
+    if: needs.cek.outputs.file != '' && needs.cek.outputs.missing == '0' && needs.cek.outputs.video == '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: "whisper-${{ github.run_id }}-d", restore-keys: whisper- }
+      - name: Whisper word timings once (→ release), so the 3 render runners agree frame for frame
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi faster-whisper
+          .venv/bin/python tools/horor_assets.py fetch
+          .venv/bin/python tools/dokumenter.py --fetch-assets
+          .venv/bin/python tools/dokumenter.py "${{ needs.cek.outputs.file }}" --no-render
+
+  render:
+    needs: [cek, siapkan]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: tools/remotion/package-lock.json }
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - name: Dependencies + assets
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi faster-whisper
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/horor_assets.py fetch
+          .venv/bin/python tools/dokumenter.py --fetch-assets
+      - name: Render part ${{ matrix.k }}/3 (voice + words from the release; no --voice-batch = never Gemini)
+        run: .venv/bin/python tools/dokumenter.py "${{ needs.cek.outputs.file }}" --part ${{ matrix.k }}/3 --concurrency 4
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.k }}", path: "~/.glitchplay/sirah/*-part${{ matrix.k }}.mp4", retention-days: 3 }
+      - name: Render log
+        if: always()
+        run: tr '\r' '\n' < ~/.glitchplay/dokumenter/render-part${{ matrix.k }}.log | grep -v "^Rendered\|^Encoded" | tail -60 || true
+
+  gabung:
+    needs: [cek, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: tools/remotion/package-lock.json }
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - name: Join + thumbnail + release + app index
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi faster-whisper
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/horor_assets.py fetch
+          .venv/bin/python tools/dokumenter.py --fetch-assets
+          mkdir -p ~/.glitchplay/sirah && mv parts/*.mp4 ~/.glitchplay/sirah/
+          .venv/bin/python tools/dokumenter.py "${{ needs.cek.outputs.file }}" --gabung 3
+          git config user.name "GlitchPlay Studio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tools/publish.sh "sirah: video $(basename '${{ needs.cek.outputs.file }}' .json) (release + thumbnail)"
+
+  bench:
+    if: ${{ inputs.bench }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env: { GP_RELEASE: "" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: tools/remotion/package-lock.json }
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - name: Dependencies + assets
+        run: |
+          python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/horor_assets.py fetch
+          .venv/bin/python tools/dokumenter.py --fetch-assets
+      - name: Render walisongo-01 whole on ONE runner (dummy voice; no Gemini)
+        run: |
+          start=$(date +%s)
+          .venv/bin/python tools/dokumenter.py data/sirah/walisongo-01.json --fake --part 1/1 --concurrency 4
+          end=$(date +%s)
+          echo "BENCH: $(( (end - start) / 60 )) menit (1 runner)" | tee -a "$GITHUB_STEP_SUMMARY"

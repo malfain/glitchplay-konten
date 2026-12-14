@@ -386,3 +386,48 @@ atas tetap berlaku (sumber sahih, hook, naskah, QC, 3 episode per hari), dengan 
 - **QC tambahan Season 3**: tiap nama nabi di `naskah_vo` diikuti "'alaihissalam" dan di layar "a.s."; tiap adegan
   tentang nabi punya `"nabi": true` dan bukan adegan bersiluet; tidak ada detail israiliyat; tiap ayat yang dikutip
   punya `ayat_layar`; tiap hadits punya nomor + derajat; `sumber` ≥ 2 URL terpercaya.
+
+## Seri Jejak Walisongo (mingguan) (user, 14 Des 2026)
+
+Video **panjang** 16:9 (±25–30 menit, 3.000–4.300 kata narasi) di channel YouTube Glitchplay, satu wali per minggu, tayang
+**Jumat 19:00 WIB** (18 Des 2026 – 12 Feb 2027). Daftar, urutan, tanggal, dan titik awal riset: `data/sirah/seri-walisongo.json`.
+Mesin: `tools/dokumenter.py` + komposisi `DokumenterWide`. Contoh format lengkap: `data/sirah/walisongo-01.json`.
+Aturan Shorts di atas (durasi, `adegan` AI, `hook_layar`, 3 episode per hari, `seri.json`) **tidak** berlaku di sini,
+kecuali adab dan aturan sumber.
+
+**Jadwal mingguan**
+- **Senin** (routine penulis): tulis `data/sirah/walisongo-<NN>.json` untuk episode yang tayang Jumat minggu itu, set
+  `status` episode itu di `seri-walisongo.json` = `"naskah"` dan `suara` = `{"selesai": 0, "total": <jumlah bagian>}`.
+- **QC (Senin, setelah naskah)**: `yt_qc` memeriksa daftar QC di bawah. Lolos → set `"siap_suara": true` di file cerita.
+  Ragu → jangan diisi; tulis pesan Rapat untuk user. (Ep 1 diperiksa & disetujui langsung oleh user.)
+- **Senin–Kamis pagi**: GitHub (`render-dokumenter.yml`) membuat **tepat 2 bagian suara Gemini per hari** (Charon),
+  dicache di release `dok-<slug>`; tidak pernah meminta ulang bagian yang sudah ada atau yang gagal.
+- **Setelah suara lengkap**: render (3 runner paralel) → thumbnail → `status` `"siap"` → Kurir menjadwalkan Jumat 19:00
+  (POSTDUN.md, "Video panjang Glitchplay: Jejak Walisongo").
+
+**Isi (substansi bersumber, tanpa pengulangan atau pengisi)**: hook kuat → konteks zaman & wilayah → yang tercatat
+(prasasti, nisan, catatan sezaman, kajian ilmiah) → versi babad/hikayat/cerita tutur (selalu ditandai) → metode dakwah
+dengan contoh konkret → situs & warisan hari ini → perdebatan para ahli → renungan → teaser wali minggu depan + ajakan
+subscribe. Kalau sumber yang lolos aturan 2-sumber hanya cukup untuk ±25 menit, **jangan diisi pengulangan**.
+
+**Sumber (ketat)**: setiap klaim ≥ 2 sumber terpercaya yang benar-benar muncul di hasil WebSearch (Kemendikbud/Jalur
+Rempah, Kemenag, BRIN, NU Online, Republika, Kompas, detik, tirto, jurnal kampus; Wikipedia sekunder). Pisahkan tegas:
+fakta terdokumentasi vs babad/cerita tutur vs perdebatan. Yang tidak bisa diverifikasi 2 sumber tidak dipakai dan
+dicatat di `catatan_verifikasi`. Daftar lengkap di `sumber` (`untuk`, `judul`, `url`); baris penting diberi `sumber_layar`.
+
+**Adab (wajib)**: tidak ada wali yang digambar sebagai sosok, siluet, atau wajah; tidak ada nabi, malaikat, atau Allah.
+Visual hanya tempat (makam, masjid, pesantren, wilayah di peta), benda (gunungan wayang, gamelan, bedug, tembang sebagai
+teks, gapura, menara), cahaya, dan teks. Orang lain hanya siluet kecil gelap, tidak berjubah putih, dan tidak pernah di
+adegan yang sedang membicarakan seorang wali.
+
+**Format file**: ikuti `data/sirah/walisongo-01.json` persis (`seri`, `episode`, `judul`, `judul_layar`, `tayang`,
+`suara` {`voice` "Charon", `style`, `bagian` 6–8 kelompok bab ≤ ±700 kata}, `naskah` 8–11 bab dengan `baris`
+{`teks`, `adegan`, `p`, opsional `tahun`/`tahun_sub`, `sumber_layar`, `tag` ("MENURUT BABAD", "MENURUT CERITA TUTUR",
+"MENURUT TRADISI", "LEGENDA", "BELUM TERVERIFIKASI")}, `akhir`, `thumb`, `youtube` {`judul` ≤ 100 huruf "<hook> |
+Jejak Walisongo N/9: <wali>", `pembuka`, `tags`, `hashtags`, `made_for_kids` false}). Angka & tahun ditulis dengan huruf
+di `teks`. Daftar `adegan` yang tersedia: lihat komposisi DokumenterWide / walisongo-01.json. Tiap baris punya visual
+yang cocok dengan kalimatnya.
+
+**QC sebelum `siap_suara`**: adab visual; tiap tradisi ditandai `tag` dan disebut di narasi; tiap klaim ada sumbernya;
+tidak ada klaim yang tidak terverifikasi; JSON valid; `tools/dokumenter.py <file> --status` menunjukkan 6–8 bagian dan
+0 request terpakai.

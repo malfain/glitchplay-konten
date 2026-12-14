@@ -297,6 +297,31 @@ aplikasi `data/horor/index.json` (`videos`, satu entri per video, `id` = nama fi
   (supaya aplikasi menampilkan "YouTube terjadwal"). Kalau user sudah mengunggah ke TikTok dan memberi tahu, isi
   `tiktok.status = "diunggah"` di kedua tempat.
 
+## Video panjang Glitchplay: Jejak Walisongo (user, 14 Des 2026)
+
+Seri mingguan **Jejak Walisongo** (9 episode, 16:9, tools/dokumenter.py) di channel YouTube **Glitchplay**
+`dc715cfa-7610-4fe8-b664-7e9dfba7f29e`. Daftar & status: `data/sirah/seri-walisongo.json` (`episode[]`: `nomor`, `wali`,
+`tayang`, `file`, `status`, `video`, `thumb`). Editor: `yt_editor`.
+- Ambil episode yang `status` = `"siap"`, `video` URL `https://…`, dan file ceritanya belum punya `postdun`.
+- **Cek** (lihat ±12 frame di seluruh durasi): tidak ada layar kosong/rusak, teks tidak keluar layar, **tidak ada wali,
+  nabi, atau ulama yang digambar** (hanya tempat, benda, cahaya, teks; orang hanya siluet kecil gelap, tidak berjubah
+  putih), tag "MENURUT BABAD / CERITA TUTUR" tampil di bagian legenda, outro "SUBSCRIBE" ada. `youtube.judul` ≤ 100
+  huruf; `youtube.deskripsi` memuat **timestamp bab** dan **daftar sumber**. Video rusak → `postdun.status = "perlu dicek"`
+  + lapor Rapat; jangan jadwalkan.
+- Tidak dobel: judul yang sama tidak boleh sudah ada di `list-posts` channel Glitchplay.
+- Lolos → `upload-media` (url `video`, `width: 1920`, `height: 1080`, `duration_ms` = `video_durasi` × 1000), lalu
+  `create-post` `action: "schedule"`, **`content_type: "youtube_video"`** (BUKAN short), channel Glitchplay,
+  `content` = `youtube.deskripsi`, `options: {title: youtube.judul, privacy: "public", made_for_kids: false}`,
+  tags `["jejak walisongo", "video panjang"]`, `scheduled_at` = `tayang` (**Jumat 19:00 WIB**; kalau sudah lewat,
+  1 jam dari sekarang + catat di ringkasan).
+- Tidak dihitung dalam 3 Short Kisah Nabi per hari. **Thumbnail dipasang manual oleh user** dari aplikasi: ingatkan di
+  ringkasan/Rapat.
+- Catat `postdun` di file cerita, dan di `seri-walisongo.json` set `status` = `"terjadwal"`; setelah tayang `"tayang"` +
+  `youtube_url`.
+- **Kendala**: Kamis 21:00 WIB episode minggu ini belum `"siap"` → pesan Rapat dari `bos` (episode, sebab, keputusan
+  yang dibutuhkan: render di Mac / geser jadwal).
+- "Sejarah Islam Masuk ke Indonesia" (`data/sirah/panjang.json`) **tidak** dijadwalkan Kurir (koordinator yang menjadwalkan).
+
 ## Video gabungan Season Kisah Nabi (user, 3 Des 2026)
 
 Setelah satu season selesai, semua episodenya digabung jadi **satu video YouTube panjang 16:9 (bukan Short)** di
