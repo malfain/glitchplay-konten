@@ -1,0 +1,2603 @@
+{
+ "jenis": "dokumenter",
+ "judul": "Sejarah Islam Masuk ke Indonesia",
+ "seri": "Glitchplay Dokumenter",
+ "catatan": "Video panjang 16:9 (±30 menit) untuk YouTube Glitchplay. Tiap klaim minimal 2 sumber (lihat `sumber`, kolom `untuk`). Legenda/babad/hikayat selalu ditandai di narasi dan di layar (`tag`). Tidak ada nabi, malaikat, Allah, wali atau ulama yang digambar; orang hanya siluet kecil, tidak berjubah putih.",
+ "suara": {
+  "voice": "Charon",
+  "style": "Narator dokumenter sejarah Islam berbahasa Indonesia: tenang, hangat, khidmat dan jernih, tempo sedang agak pelan, jeda wajar antarkalimat, jeda lebih panjang antarbab. Seperti pembawa acara dokumenter sejarah televisi.",
+  "bagian": [
+   [
+    1,
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    10
+   ]
+  ]
+ },
+ "naskah": [
+  {
+   "bab": 1,
+   "judul": "Tanpa Perang?",
+   "baris": [
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true,
+      "dorong": true
+     },
+     "teks": "Tidak ada pasukan besar. Tidak ada perang penaklukan."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [],
+      "nyala": true
+     },
+     "angka": {
+      "besar": "245 juta",
+      "kecil": "penduduk Muslim Indonesia, 2024 (±87%)"
+     },
+     "sumber_layar": "Dukcapil Kemendagri 2024 via Databoks · Pew Research Center",
+     "teks": "Tapi hari ini, lebih dari dua ratus juta orang di negeri ini memeluk Islam."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [],
+      "nyala": true
+     },
+     "teks": "Indonesia menjadi salah satu negeri dengan jumlah umat Islam terbesar di dunia."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Di sebuah makam tua di Leran, Gresik, ada batu nisan bertuliskan nama seorang perempuan Muslim."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true,
+      "dekat": true
+     },
+     "tahun": "475 H · 1082 M",
+     "tahun_sub": "Nisan Fatimah binti Maimun, Leran, Gresik",
+     "teks": "Tahun yang terpahat di sana membuat sejarawan terdiam: hampir seribu tahun yang lalu."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "persia",
+       "gujarat",
+       "cina"
+      ],
+      "cepat": true
+     },
+     "teks": "Yang datang ke negeri ini bukan armada penakluk. Yang datang adalah kapal-kapal dagang."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Bagaimana Islam *sampai* ke Nusantara?"
+     },
+     "teks": "Lalu, bagaimana sebenarnya Islam sampai ke Nusantara?"
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 0,
+      "ikhtisar": true
+     },
+     "teks": "Di video ini, kita menelusurinya pelan-pelan. Lewat jalur rempah, empat teori para sejarawan, batu nisan dan catatan para pengelana, kerajaan-kerajaan Islam dari barat sampai timur, hingga pesantren dan budaya."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Daftar sumber",
+      "sub": "lengkap di deskripsi video"
+     },
+     "teks": "Semua sumber yang kami pakai tercantum di deskripsi. Dan setiap kali kita masuk ke wilayah legenda, akan kami sebutkan bahwa itu legenda."
+    }
+   ]
+  },
+  {
+   "bab": 2,
+   "judul": "Jalur Rempah",
+   "baris": [
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "laut": true
+     },
+     "teks": "Mari kita mundur lebih dari seribu tahun."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "persia",
+       "gujarat",
+       "cina"
+      ]
+     },
+     "teks": "Saat itu, Samudra Hindia adalah jalan raya dunia. Lautnya menghubungkan Teluk Persia, Laut Merah, India, Asia Tenggara, sampai Cina."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "dhow",
+      "waktu": "senja"
+     },
+     "teks": "Kapal-kapal dari Arab, Persia, India, dan Cina berlayar mengikuti angin musim."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "dhow",
+      "waktu": "siang",
+      "layar": true
+     },
+     "teks": "Di sebagian tahun, angin bertiup dari barat daya. Di bagian tahun yang lain, angin berbalik dari timur laut. Para pelaut sudah hafal irama ini sejak berabad-abad."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "cina"
+      ],
+      "kapal": true
+     },
+     "teks": "Kapal dari Teluk Persia dan Laut Merah berlayar ke India, lalu ke Selat Malaka, dan sebagian terus ke pelabuhan-pelabuhan di Cina selatan."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Mereka mencari barang yang tidak tumbuh di negeri mereka sendiri."
+    },
+    {
+     "adegan": "rempah",
+     "p": {
+      "fokus": "cengkih"
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud · Antara: Kisah Pala",
+     "teks": "Dari kepulauan Maluku datang cengkih dan pala, rempah yang di masa itu bernilai sangat tinggi, dan kelak diperebutkan bangsa-bangsa Eropa."
+    },
+    {
+     "adegan": "rempah",
+     "p": {
+      "fokus": "pala"
+     },
+     "teks": "Di masa itu, cengkih dan pala terutama tumbuh di pulau-pulau kecil di Maluku. Karena itu, siapa pun yang menginginkannya harus datang, atau berdagang dengan orang yang pernah datang, ke Nusantara."
+    },
+    {
+     "adegan": "rempah",
+     "p": {
+      "fokus": "kapur"
+     },
+     "teks": "Dari pesisir barat Sumatra datang kapur barus, getah wangi dari pohon kamper yang dicari pedagang dari negeri-negeri jauh."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "barus"
+      ],
+      "fokus": "sumatra"
+     },
+     "teks": "Nama kapur barus sendiri diambil dari sebuah pelabuhan tua di pantai barat Sumatra: Barus."
+    },
+    {
+     "adegan": "artefak",
+     "p": {},
+     "sumber_layar": "Wikipedia: Barus · Jurnal Amerta (BRIN): Jejak-jejak Persia di Barus",
+     "teks": "Di situs Lobu Tua dekat Barus, para arkeolog menemukan benda-benda dari Cina, Persia, Arab, Mesir, dan India: keramik, kaca, dan barang dagangan lain."
+    },
+    {
+     "adegan": "artefak",
+     "p": {
+      "kaca": true
+     },
+     "teks": "Sebagian dari temuan itu berasal dari sekitar abad kesembilan sampai abad kesebelas Masehi."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "prasasti",
+      "judul": "Prasasti Lobu Tua",
+      "sub": "berbahasa Tamil, tahun 1088"
+     },
+     "tahun": "1088 M",
+     "tahun_sub": "Prasasti Tamil di Lobu Tua, Barus",
+     "sumber_layar": "Wikipedia: Lobu Tua Inscription · Good News From Indonesia: Desa Lobu Tua",
+     "teks": "Di sana juga ditemukan sebuah prasasti berbahasa Tamil dari tahun seribu delapan puluh delapan, tanda bahwa pedagang India pun punya perkumpulan di pelabuhan ini."
+    },
+    {
+     "adegan": "bukit",
+     "p": {
+      "waktu": "pagi",
+      "laut": true
+     },
+     "teks": "Barus adalah contoh yang bagus: sebuah kota kecil di pantai, tapi pada masanya ia terhubung dengan separuh dunia."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Pelabuhan-pelabuhan Nusantara tumbuh menjadi persinggahan internasional."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "perlak",
+       "pasai"
+      ],
+      "fokus": "sumatra"
+     },
+     "teks": "Di pesisir utara Sumatra ada Perlak dan Pasai, tempat kapal singgah sebelum dan sesudah menyeberangi Samudra Hindia."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "perlak",
+       "pasai",
+       "malaka"
+      ],
+      "fokus": "selat"
+     },
+     "teks": "Di selat yang sempit antara Sumatra dan Semenanjung Malaya, kelak tumbuh pelabuhan besar bernama Malaka."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "tuban",
+       "gresik"
+      ],
+      "fokus": "jawa"
+     },
+     "teks": "Di pesisir utara Jawa Timur ada Tuban dan Gresik."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "malaka",
+       "gresik",
+       "ternate"
+      ],
+      "rute": [
+       [
+        "malaka",
+        "gresik"
+       ],
+       [
+        "gresik",
+        "ternate"
+       ]
+      ]
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Gresik · Tuban",
+     "teks": "Gresik menjadi pelabuhan pengumpul, yang menghubungkan Maluku di timur dengan Malaka di barat."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "pagi",
+      "nama": "Tuban"
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Tuban",
+     "teks": "Tuban sudah lama menjadi gerbang dagang di pesisir utara Jawa Timur. Rempah dari timur singgah di sini, sebelum dibawa ke barat, sampai ke India, Mesir, dan Eropa."
+    },
+    {
+     "adegan": "pulau_cengkih",
+     "p": {
+      "waktu": "pagi"
+     },
+     "teks": "Dan jauh di timur, ada Ternate, pulau gunung api yang terkenal dengan cengkihnya."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "malam"
+     },
+     "teks": "Pelayaran sejauh ini tidak bisa terburu-buru."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Kapal harus menunggu angin musim berbalik arah. Kadang berbulan-bulan lamanya."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Selama menunggu, para pedagang tinggal di kota pelabuhan. Mereka berdagang, bergaul, membangun kampung, dan sebagian menikah dengan penduduk setempat."
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Saluran Islamisasi",
+      "sub": "Uka Tjandrasasmita",
+      "item": [
+       "Perdagangan",
+       "Perkawinan",
+       "Tasawuf",
+       "Pendidikan",
+       "Kesenian",
+       "Politik"
+      ]
+     },
+     "sumber_layar": "Uka Tjandrasasmita, dikutip di jurnal UIN Sunan Gunung Djati & UMSU",
+     "teks": "Sejarawan Uka Tjandrasasmita menyebut perdagangan sebagai saluran pertama masuknya Islam, disusul perkawinan, tasawuf, pendidikan, kesenian, dan politik."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "malam",
+      "lampu": true
+     },
+     "teks": "Dari kampung-kampung pedagang di tepi pantai itulah, Islam mulai dikenal penduduk pesisir."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "barus",
+       "perlak",
+       "pasai",
+       "malaka",
+       "tuban",
+       "gresik",
+       "ternate"
+      ],
+      "nyala": true
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud",
+     "teks": "Kota-kota pelabuhan di jalur rempah perlahan tumbuh menjadi kota-kota Muslim, terutama antara abad ketiga belas dan abad keenam belas."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua"
+     },
+     "teks": "Tapi kapan tepatnya Islam pertama kali datang? Dan dari mana? Di sinilah para sejarawan berbeda pendapat."
+    }
+   ]
+  },
+  {
+   "bab": 3,
+   "judul": "Teori Gujarat dan Teori Mekkah",
+   "baris": [
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua"
+     },
+     "sumber_layar": "detik Hikmah · tirto.id: 4 teori masuknya Islam",
+     "teks": "Ada empat teori besar tentang dari mana Islam datang ke Nusantara: teori Gujarat, teori Mekkah, teori Persia, dan teori Cina."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua"
+     },
+     "teks": "Kita bahas satu per satu: siapa pencetusnya, apa buktinya, dan apa kritiknya."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "gujarat"
+      ],
+      "sorot": "gujarat"
+     },
+     "teks": "Teori pertama adalah teori Gujarat. Gujarat adalah wilayah di pantai barat India, dengan pelabuhan dagang yang ramai seperti Cambay."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "tokoh"
+     },
+     "teks": "Teori ini dikembangkan oleh para sarjana Belanda seperti Pijnappel dan Moquette, lalu dipopulerkan oleh Snouck Hurgronje."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Sarjana kolonial Belanda",
+      "sub": "Pijnappel · Moquette · Snouck Hurgronje"
+     },
+     "teks": "Penting diingat, teori ini lahir di masa kolonial, dari para sarjana yang meneliti Nusantara dari Leiden dan Batavia, dengan sumber yang terbatas pada masanya."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "tokoh"
+     },
+     "teks": "Menurut teori ini, Islam dibawa oleh pedagang Muslim dari India, sekitar abad ketiga belas Masehi."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Bukti utamanya adalah batu nisan."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true
+     },
+     "sumber_layar": "Gramedia Literasi · Pustaka Unpad: Masuknya Islam ke Nusantara",
+     "teks": "Moquette melihat bahwa nisan-nisan di Pasai, dan nisan Maulana Malik Ibrahim di Gresik, bentuknya mirip dengan nisan di Cambay, Gujarat."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true
+     },
+     "sumber_layar": "VOI: Bukti Teori Gujarat · Gramedia Literasi",
+     "teks": "Salah satu nisan di Pasai yang ia teliti bertahun seribu empat ratus dua puluh delapan, dan bentuknya serupa dengan nisan Maulana Malik Ibrahim di Gresik."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "gujarat"
+      ],
+      "sorot": "gujarat",
+      "kapal": true
+     },
+     "teks": "Ia menyimpulkan, nisan-nisan itu dibuat di Gujarat, lalu dikirim lewat laut ke Sumatra dan Jawa."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "bukti"
+     },
+     "teks": "Kalau nisannya datang dari Gujarat, begitu alasannya, maka agamanya pun mungkin datang lewat jalur yang sama."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "kritik"
+     },
+     "teks": "Tapi teori ini mendapat beberapa kritik."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai"
+     },
+     "teks": "Sejarawan Fatimi menunjukkan bahwa nisan Sultan Malik as-Saleh di Pasai justru berbeda gaya dengan nisan-nisan Gujarat."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "kritik"
+     },
+     "sumber_layar": "detik Hikmah: 6 teori · Pustaka Unpad",
+     "teks": "Lalu Marrison mencatat, ketika Pasai menjadi kerajaan Islam di akhir abad ketiga belas, Gujarat sendiri masih diperintah oleh kerajaan Hindu."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "kritik"
+     },
+     "teks": "Ada juga soal mazhab. Umat Islam di Pasai mengikuti mazhab Syafi'i, sedangkan Muslim Gujarat umumnya bermazhab Hanafi."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "gujarat",
+      "mode": "kritik"
+     },
+     "teks": "Jadi, kemiripan nisan bisa menunjukkan adanya hubungan dagang, tapi belum tentu menunjukkan dari mana Islam pertama kali datang."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab"
+      ],
+      "sorot": "arab"
+     },
+     "teks": "Teori kedua adalah teori Mekkah, atau sering disebut teori Arab."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "mekkah",
+      "mode": "tokoh"
+     },
+     "teks": "Tokoh yang paling dikenal membela teori ini adalah Buya Hamka, ulama dan sastrawan besar dari Minangkabau."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Tafsir Al-Azhar",
+      "sub": "Buya Hamka"
+     },
+     "sumber_layar": "tafsiralquran.id · moraref Kemenag: Sejarah Islam Indonesia dalam Perspektif Hamka",
+     "teks": "Pandangannya tentang sejarah Islam di Nusantara juga ia tuangkan dalam tulisan-tulisannya, termasuk dalam Tafsir Al-Azhar."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Seminar Sejarah Masuknya Islam ke Indonesia",
+      "sub": "Medan, 17–20 Maret 1963"
+     },
+     "tahun": "1963",
+     "tahun_sub": "Seminar di Medan",
+     "sumber_layar": "Gramedia Literasi · tafsiralquran.id: Teori Masuknya Islam dalam Tafsir Al-Azhar",
+     "teks": "Dalam seminar sejarah masuknya Islam di Medan, pada Maret seribu sembilan ratus enam puluh tiga, ia menyampaikan bahwa Islam datang langsung dari tanah Arab."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab"
+      ],
+      "sorot": "arab",
+      "kapal": true
+     },
+     "teks": "Dan waktunya jauh lebih awal: sejak abad ketujuh Masehi, atau abad pertama Hijriah, tidak lama setelah masa Nabi Muhammad shallallahu 'alaihi wa sallam."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Catatan Cina, Dinasti Tang",
+      "sub": "menyebut permukiman orang Arab (Ta-shih)"
+     },
+     "tahun": "674 M",
+     "tahun_sub": "Catatan Cina tentang permukiman Arab",
+     "sumber_layar": "Journal of Southeast Asian History (Cambridge) · Wikipedia: Dashi",
+     "teks": "Pendukung teori ini menunjuk sebuah catatan Cina dari tahun enam ratus tujuh puluh empat, yang menyebut adanya permukiman orang Arab, yang diduga berada di pantai barat Sumatra."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "cina"
+      ],
+      "kapal": true
+     },
+     "teks": "Logikanya begini. Kapal-kapal Arab sudah berlayar ke Cina sejak abad ketujuh. Rute itu melewati Selat Malaka. Maka sangat mungkin, sebagian pedagang Muslim sudah singgah dan tinggal di pesisir Sumatra sejak awal."
+    },
+    {
+     "adegan": "bukit",
+     "p": {
+      "waktu": "senja"
+     },
+     "sumber_layar": "detik Hikmah: Jejak Islam di Barus",
+     "teks": "Sebagian kalangan juga meyakini bahwa Islam sudah hadir di Barus sejak abad ketujuh, walaupun umur makam-makam di sana masih terus diteliti."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "mekkah",
+      "mode": "kritik"
+     },
+     "teks": "Kritik terhadap teori ini sederhana tapi penting: kehadiran pedagang Muslim belum tentu berarti penduduk setempat sudah memeluk Islam."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "mekkah",
+      "mode": "kritik"
+     },
+     "teks": "Kerajaan Islam pertama yang buktinya jelas, baru muncul beberapa abad kemudian."
+    }
+   ]
+  },
+  {
+   "bab": 4,
+   "judul": "Teori Persia dan Teori Cina",
+   "baris": [
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "persia"
+      ],
+      "sorot": "persia"
+     },
+     "teks": "Teori ketiga adalah teori Persia, wilayah yang kini menjadi negara Iran."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "persia",
+      "mode": "tokoh"
+     },
+     "teks": "Teori ini dikemukakan antara lain oleh Hoesein Djajadiningrat dan Umar Amir Husen."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "persia",
+      "mode": "bukti"
+     },
+     "sumber_layar": "VOI · RMOL: Teori Persia",
+     "teks": "Buktinya berupa jejak budaya. Misalnya tradisi peringatan sepuluh Muharram, seperti Tabot di Bengkulu, dan sejumlah kosakata Persia yang masuk ke bahasa Melayu."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "persia",
+      "mode": "bukti"
+     },
+     "teks": "Hoesein Djajadiningrat juga melihat kuatnya pengaruh tasawuf dari Persia dalam perkembangan ajaran tasawuf di Nusantara."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gresik"
+      ],
+      "fokus": "jawa"
+     },
+     "teks": "Ada juga yang menghubungkan nama kampung Leran di Gresik dengan pendatang dari Persia."
+    },
+    {
+     "adegan": "artefak",
+     "p": {
+      "kaca": true
+     },
+     "teks": "Dan di Barus, para peneliti memang menemukan jejak benda-benda dari Persia, seperti kaca dan keramik."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "persia",
+      "mode": "kritik"
+     },
+     "teks": "Kritiknya: kemiripan budaya bisa saja terbawa belakangan lewat jaringan dagang, sehingga belum tentu menunjukkan siapa yang pertama kali datang membawa Islam."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "cina"
+      ],
+      "sorot": "cina"
+     },
+     "teks": "Teori keempat adalah teori Cina."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "cina",
+      "mode": "tokoh"
+     },
+     "sumber_layar": "tirto.id · Gramedia Literasi: Teori Cina",
+     "teks": "Tokohnya antara lain sejarawan Slamet Muljana, lewat bukunya yang terbit tahun seribu sembilan ratus enam puluh delapan, dan juga Sumanto Al Qurtuby."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "cina",
+      "mode": "bukti"
+     },
+     "teks": "Teori ini menyoroti peran orang-orang Tionghoa Muslim dalam penyebaran Islam, terutama di pesisir Jawa."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "siang",
+      "armada": true
+     },
+     "teks": "Di awal abad kelima belas, armada besar Laksamana Cheng Ho, seorang Muslim, berlayar sampai ke Nusantara."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Yingya Shenglan",
+      "sub": "catatan Ma Huan, abad ke-15"
+     },
+     "teks": "Penerjemahnya, Ma Huan, juga seorang Muslim. Ia menulis catatan perjalanan berjudul Yingya Shenglan."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Yingya Shenglan",
+      "sub": "tiga kelompok penduduk pesisir Jawa"
+     },
+     "teks": "Dalam catatannya tentang Jawa, ia membagi penduduk kota-kota pesisir menjadi tiga kelompok, dan salah satunya adalah orang-orang Tionghoa."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Pesisir Jawa Timur"
+     },
+     "sumber_layar": "tirto.id · Kyoto Review / jurnal Unusia",
+     "teks": "Ma Huan mencatat, di pesisir Jawa Timur tinggal orang-orang Tionghoa dari Guangdong, Zhangzhou, dan Quanzhou, dan kebanyakan dari mereka sudah memeluk Islam."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "kuno",
+      "waktu": "senja"
+     },
+     "teks": "Para pendukung teori ini juga menunjuk bentuk sebagian masjid tua di pesisir Jawa, dan tradisi yang menyebut adanya keturunan Tionghoa di kalangan tokoh-tokoh awal Islam di Jawa."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "cina",
+      "mode": "kritik"
+     },
+     "sumber_layar": "Pustaka Unpad: Misteri Naskah Klenteng Semarang dan Cirebon",
+     "teks": "Kritiknya: sebagian sumber yang dipakai Slamet Muljana, yaitu naskah yang disebut berasal dari klenteng di Semarang dan Cirebon, masih diperdebatkan para ahli."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua"
+     },
+     "teks": "Jadi, teori mana yang benar?"
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "teks": "Sampai hari ini, belum ada satu teori yang diterima semua sejarawan sebagai yang paling kuat."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "persia",
+       "gujarat",
+       "cina"
+      ]
+     },
+     "sumber_layar": "detik Hikmah · FAH UIN Jakarta: Trade and the Islamization",
+     "teks": "Banyak sarjana kini melihatnya sebagai proses yang bertahap, lewat banyak jalur sekaligus, selama berabad-abad."
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Empat teori, satu gambaran",
+      "sub": "masing-masing menyumbang bukti",
+      "item": [
+       "Gujarat: nisan & jalur dagang India",
+       "Mekkah: catatan awal & pedagang Arab",
+       "Persia: jejak budaya & bahasa",
+       "Cina: catatan Ma Huan & komunitas Tionghoa"
+      ]
+     },
+     "teks": "Masing-masing teori menyumbang sepotong bukti. Gujarat dengan nisannya, Mekkah dengan catatan awalnya, Persia dengan jejak budayanya, dan Cina dengan catatan Ma Huan."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab",
+       "persia",
+       "gujarat",
+       "cina"
+      ],
+      "kapal": true
+     },
+     "teks": "Pedagang dan ulama dari Arab, Persia, India, dan Cina, semuanya ikut berperan, di tempat dan waktu yang berbeda."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "teks": "Perbedaan pendapat ini wajar dalam ilmu sejarah. Setiap teori lahir dari bukti yang berbeda, dan setiap temuan baru bisa menggeser gambaran kita."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai",
+      "sinar": true
+     },
+     "teks": "Lalu, bukti apa yang benar-benar bisa kita pegang? Jawabannya ada di batu-batu nisan, dan di catatan para pengelana."
+    }
+   ]
+  },
+  {
+   "bab": 5,
+   "judul": "Jejak di Batu Nisan",
+   "baris": [
+    {
+     "adegan": "artefak",
+     "p": {},
+     "teks": "Teori-teori tadi berbeda pendapat. Tapi ada satu jenis bukti yang tidak bisa berbohong soal keberadaannya: benda yang masih bisa kita lihat dan kita ukur."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai"
+     },
+     "teks": "Di Nusantara, bukti tertua kehadiran Islam kebanyakan berupa batu nisan. Nisan mencatat nama, tahun, dan kadang ayat atau doa, dan karena itu sangat berharga bagi sejarawan."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Kita kembali ke makam tua di Leran, sekitar tujuh kilometer di utara kota Gresik."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "dekat": true,
+      "nama": true
+     },
+     "teks": "Di sana ada nisan bertuliskan nama Fatimah binti Maimun bin Hibatullah."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "dekat": true,
+      "nama": true
+     },
+     "tahun": "475 H · 1082 M",
+     "tahun_sub": "pembacaan yang paling sering dikutip",
+     "sumber_layar": "NU Online · Jurnal Avatara (UNESA)",
+     "teks": "Tahun wafatnya umumnya dibaca empat ratus tujuh puluh lima Hijriah, atau seribu delapan puluh dua Masehi."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran"
+     },
+     "sumber_layar": "Jurnal Suhuf (Kemenag)",
+     "teks": "Ada juga pembacaan lain, yaitu empat ratus sembilan puluh lima Hijriah, sekitar seribu seratus dua Masehi."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Nisan ini sering disebut sebagai bukti tertua kehadiran Muslim di Pulau Jawa."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran"
+     },
+     "teks": "Tapi sebagian ahli mengingatkan, batu ini mungkin tidak berasal dari tempat itu."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "dhow",
+      "waktu": "malam",
+      "jangkar": true
+     },
+     "sumber_layar": "Jurnal Suhuf (Kemenag)",
+     "teks": "Ada pendapat bahwa batunya didatangkan dari luar, mungkin dari Timur Tengah. Bahkan ada yang menduga, batu sejenis di Leran pernah dipakai sebagai pemberat jangkar kapal."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Artinya, nisan ini menunjukkan adanya Muslim di sekitar Jawa pada masa itu. Tapi belum tentu menunjukkan bahwa penduduk setempat sudah memeluk Islam."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "barus"
+      ],
+      "fokus": "sumatra"
+     },
+     "teks": "Jejak batu nisan juga ada di Barus."
+    },
+    {
+     "adegan": "bukit",
+     "p": {
+      "waktu": "pagi"
+     },
+     "sumber_layar": "Wikipedia: Makam Papan Tinggi · jurnal Lektur (Kemenag)",
+     "teks": "Di sana ada kompleks makam kuno Mahligai, dan makam Papan Tinggi di atas bukit, yang dicapai lewat ratusan anak tangga."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "barus"
+     },
+     "teks": "Nisan-nisannya bertuliskan huruf Arab dan Persia, dan menjadi bagian penting dari warisan sejarah Islam di pantai barat Sumatra."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Bukti berikutnya justru datang dari jantung sebuah kerajaan Hindu-Buddha."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "trowulan"
+      ],
+      "fokus": "jawa"
+     },
+     "teks": "Di Troloyo, Trowulan, dekat bekas pusat Kerajaan Majapahit, ada kompleks makam Muslim yang sudah ada sejak abad keempat belas."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "troloyo"
+     },
+     "tahun": "1376 M",
+     "tahun_sub": "nisan tertua di Troloyo, masa Hayam Wuruk",
+     "sumber_layar": "tirto.id · Berkala Arkeologi (BRIN)",
+     "teks": "Nisan tertuanya bertahun seribu tiga ratus tujuh puluh enam, pada masa pemerintahan Hayam Wuruk."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "troloyo",
+      "dekat": true
+     },
+     "teks": "Yang menarik, menurut penelitian Charles Damais, nisan-nisan di Troloyo memakai tahun Saka dan angka Jawa Kuno, bukan tahun Hijriah dan angka Arab."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Ini menunjukkan ada komunitas Muslim yang tinggal di dekat pusat Majapahit, dan mereka tetap memakai penanda waktu dan budaya Jawa."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Islam rupanya tidak hanya hidup di pelabuhan. Ia sudah sampai ke dekat istana, di tengah kerajaan yang besar dan berbudaya tinggi."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "tahun": "822 H · 1419 M",
+     "tahun_sub": "nisan Maulana Malik Ibrahim, Gresik",
+     "sumber_layar": "Wikipedia: Malik Ibrahim · UIN Maulana Malik Ibrahim Malang",
+     "teks": "Lalu di Gresik, ada makam Maulana Malik Ibrahim. Nisannya mencatat wafat pada dua belas Rabiul Awal, delapan ratus dua puluh dua Hijriah, atau seribu empat ratus sembilan belas Masehi."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Beliau sering disebut sebagai yang pertama dari para Wali Songo di Jawa."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai",
+      "sinar": true
+     },
+     "teks": "Tapi nisan yang paling menentukan justru ada di ujung utara Sumatra. Di sana, sejarah mencatat lahirnya sebuah kerajaan Islam."
+    }
+   ]
+  },
+  {
+   "bab": 6,
+   "judul": "Samudera Pasai",
+   "baris": [
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "polo",
+      "judul": "Catatan perjalanan Marco Polo",
+      "sub": "Ferlec · Basma · Samara"
+     },
+     "tahun": "1292",
+     "tahun_sub": "Marco Polo singgah di Sumatra",
+     "teks": "Tahun seribu dua ratus sembilan puluh dua, Marco Polo pulang dari Cina lewat jalur laut, dan singgah di utara Sumatra."
+    },
+    {
+     "adegan": "pantai",
+     "p": {
+      "waktu": "senja"
+     },
+     "sumber_layar": "Wikipedia: Peureulak Sultanate · AramcoWorld",
+     "teks": "Ia tertahan di sana sekitar lima bulan, menunggu angin yang tepat untuk melanjutkan pelayaran."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "perlak",
+       "pasai"
+      ],
+      "fokus": "sumatra"
+     },
+     "teks": "Dalam catatannya, ia menyebut sebuah kota bernama Ferlec, yang diduga adalah Perlak."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Menurut Marco Polo, penduduk kota itu sudah memeluk Islam karena bergaul dengan para pedagang Muslim."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai"
+     },
+     "teks": "Lima tahun kemudian, tidak jauh dari sana, wafat seorang raja."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai",
+      "dekat": true,
+      "sinar": true
+     },
+     "tahun": "1297",
+     "tahun_sub": "nisan Sultan Malik as-Saleh, Samudera Pasai",
+     "sumber_layar": "Wikipedia: Samudera Pasai · Wikipedia: Malikussaleh",
+     "teks": "Namanya Sultan Malik as-Saleh, pendiri Kerajaan Samudera Pasai. Nisannya bertahun seribu dua ratus sembilan puluh tujuh, dan seluruh tulisannya berbahasa Arab."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Samudera Pasai"
+     },
+     "sumber_layar": "Wikipedia: Samudera Pasai Sultanate · Peureulak Sultanate",
+     "teks": "Kerajaannya diperkirakan berdiri sekitar tahun seribu dua ratus enam puluh tujuh. Menurut sumber-sumber setempat, ia juga menikah dengan seorang putri dari Perlak, sehingga dua kerajaan pesisir ini terikat oleh hubungan keluarga."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai",
+      "sinar": true
+     },
+     "teks": "Inilah salah satu bukti tertua berdirinya kerajaan Islam di Asia Tenggara."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "hikayat",
+      "judul": "Hikayat Raja-raja Pasai",
+      "sub": "karya sastra Melayu, ±abad ke-14–15"
+     },
+     "tag": "MENURUT HIKAYAT",
+     "teks": "Ada juga kisahnya dalam Hikayat Raja-raja Pasai, salah satu karya sastra Melayu tertua."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "hikayat",
+      "judul": "Hikayat Raja-raja Pasai",
+      "sub": "kisah, bukan catatan saksi mata"
+     },
+     "tag": "MENURUT HIKAYAT",
+     "sumber_layar": "Wikipedia: Hikayat Raja-raja Pasai",
+     "teks": "Menurut hikayat itu, sebelum memeluk Islam sang raja bernama Merah Silu. Ia bermimpi bertemu Nabi Muhammad shallallahu 'alaihi wa sallam, lalu sebuah kapal dari Jeddah yang dinakhodai Syekh Ismail datang dan menobatkannya sebagai sultan."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "hikayat",
+      "judul": "Hikayat Raja-raja Pasai",
+      "sub": "ditulis ±satu abad setelahnya"
+     },
+     "tag": "MENURUT HIKAYAT",
+     "teks": "Ini adalah kisah tutur yang ditulis kemudian, kira-kira satu abad setelahnya. Kita menghormatinya sebagai sastra dan tradisi, tetapi bukti sejarahnya adalah nisan itu sendiri."
+    },
+    {
+     "adegan": "pantai",
+     "p": {
+      "waktu": "siang",
+      "ramai": true
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Samudra Pasai",
+     "teks": "Samudera Pasai tumbuh menjadi kota pelabuhan penting di jalur rempah, tempat kapal dari barat dan timur bertemu."
+    },
+    {
+     "adegan": "koin",
+     "p": {},
+     "sumber_layar": "Al-Aulia: Jurnal Pendidikan dan Ilmu Keislaman · detik Edu",
+     "teks": "Kerajaan ini bahkan mencetak mata uang emas sendiri, yang dikenal sebagai dirham. Koinnya kecil, garis tengahnya sekitar satu sentimeter."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "dhow",
+      "waktu": "fajar"
+     },
+     "tahun": "1345",
+     "tahun_sub": "Ibnu Battuta tiba di Samudera Pasai",
+     "teks": "Lalu pada tahun seribu tiga ratus empat puluh lima, datang seorang tamu dari jauh, dari Maroko di ujung barat dunia Islam."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "battuta",
+      "judul": "Rihlah Ibnu Battuta",
+      "sub": "catatan perjalanan, abad ke-14"
+     },
+     "teks": "Dialah Ibnu Battuta, pengelana Muslim yang menjelajahi sebagian besar dunia yang dikenal pada masanya."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Samudera Pasai"
+     },
+     "sumber_layar": "NU Online · iNews: Ibnu Batutah di Samudera Pasai",
+     "teks": "Ia singgah di Samudera Pasai sekitar dua pekan, sebagai tamu Sultan al-Malik az-Zahir."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Samudera Pasai",
+      "lampu": true
+     },
+     "teks": "Atas perintah sultan, ia disambut oleh para pejabat istana, seorang kadi, dan para ahli fikih."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "battuta",
+      "judul": "Rihlah Ibnu Battuta",
+      "sub": "tentang Sultan Pasai"
+     },
+     "teks": "Dalam catatannya, Ibnu Battuta memuji sang sultan sebagai pemimpin yang saleh, dan sangat menjunjung hukum Islam."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "battuta"
+      ]
+     },
+     "sumber_layar": "ORIAS UC Berkeley: Ibn Battuta 1345–1346",
+     "teks": "Dari Pasai, Ibnu Battuta melanjutkan pelayaran ke Cina. Catatannya menjadi salah satu kesaksian tertulis paling berharga tentang kerajaan ini."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Samudera Pasai pun dikenal sebagai salah satu pusat belajar Islam di kawasan ini, tempat para pedagang, guru, dan murid bertemu."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 1345
+     },
+     "teks": "Mari kita susun bukti-bukti tadi dalam satu garis waktu."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 1297
+     },
+     "teks": "Catatan Cina tentang permukiman Arab, tahun enam ratus tujuh puluh empat. Nisan Leran, sekitar seribu delapan puluh dua. Marco Polo di Perlak, seribu dua ratus sembilan puluh dua. Nisan Sultan Malik as-Saleh, seribu dua ratus sembilan puluh tujuh."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 1419
+     },
+     "teks": "Ibnu Battuta di Pasai, seribu tiga ratus empat puluh lima. Nisan Troloyo, seribu tiga ratus tujuh puluh enam. Dan Maulana Malik Ibrahim di Gresik, seribu empat ratus sembilan belas."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "barus",
+       "perlak",
+       "pasai",
+       "gresik",
+       "trowulan"
+      ],
+      "nyala": true
+     },
+     "teks": "Semua titik ini ada di pesisir, atau dekat dengan jalur dagang. Dari sanalah Islam pelan-pelan bergerak ke pedalaman."
+    }
+   ]
+  },
+  {
+   "bab": 7,
+   "judul": "Malaka dan Sumatra",
+   "baris": [
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "pasai",
+       "malaka"
+      ],
+      "fokus": "selat"
+     },
+     "teks": "Di awal abad kelima belas, sebuah pelabuhan baru tumbuh pesat di selat yang sempit itu. Namanya Malaka."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Malaka"
+     },
+     "sumber_layar": "Wikipedia: Malacca Sultanate · tirto.id",
+     "teks": "Pendirinya, Parameswara, menikah dengan seorang putri dari Pasai, lalu memeluk Islam dan bergelar Iskandar Syah."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Malaka",
+      "lampu": true
+     },
+     "teks": "Kisah ini memperlihatkan lagi pola yang sama: Islam menyebar lewat hubungan keluarga dan pernikahan antara istana-istana pelabuhan."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Malaka",
+      "ramai": true
+     },
+     "teks": "Malaka menjadi pusat perdagangan besar antara India dan Cina, sekaligus pusat penyebaran Islam di kawasan selat."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "siang",
+      "armada": true
+     },
+     "teks": "Armada Cheng Ho pun beberapa kali singgah di Malaka, yang menjadi salah satu persinggahan penting dalam pelayaran-pelayarannya."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Di Malaka, para ulama mengajar, para pedagang belajar, dan dari sana ajaran Islam ikut terbawa ke pelabuhan-pelabuhan lain di sekitar selat."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Bahasa Melayu menjadi bahasa dagang yang dipakai para pedagang dari berbagai bangsa."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja",
+      "nama": "Malaka",
+      "asap": true
+     },
+     "tahun": "1511",
+     "tahun_sub": "Malaka direbut Portugis",
+     "sumber_layar": "tirto.id · EBSCO: Melaka falls to the Portuguese",
+     "teks": "Tapi pada tahun seribu lima ratus sebelas, Malaka direbut oleh Portugis."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "malaka",
+       "aceh",
+       "tuban",
+       "gresik",
+       "banten"
+      ],
+      "rute": [
+       [
+        "malaka",
+        "aceh"
+       ],
+       [
+        "malaka",
+        "tuban"
+       ],
+       [
+        "malaka",
+        "banten"
+       ]
+      ]
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Tuban",
+     "teks": "Jalur dagang pun bergeser. Pedagang Muslim mencari pelabuhan lain, seperti Aceh di ujung utara Sumatra, dan pelabuhan-pelabuhan di pesisir utara Jawa."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "melayu",
+      "nama": "Aceh Darussalam"
+     },
+     "sumber_layar": "Wikipedia: Ali Mughayat Syah · Aceh Sultanate",
+     "teks": "Di ujung utara Sumatra, berdiri Kesultanan Aceh Darussalam pada awal abad keenam belas, di bawah Sultan Ali Mughayat Syah."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "aceh",
+       "pasai"
+      ],
+      "fokus": "sumatra"
+     },
+     "teks": "Aceh kemudian menguasai Pasai, dan mencapai puncak kejayaannya di masa Sultan Iskandar Muda, pada awal abad ketujuh belas."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "aceh"
+     },
+     "teks": "Karena kuatnya kehidupan agama di sana, Aceh dikenal dengan julukan Serambi Mekkah."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Syair Hamzah Fansuri",
+      "sub": "abad ke-16–17"
+     },
+     "sumber_layar": "Wikipedia: Hamzah Fansuri · Kompas TV",
+     "teks": "Dari Sumatra pula lahir Hamzah Fansuri, ulama sufi yang namanya dikaitkan dengan Barus."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Syair Hamzah Fansuri",
+      "sub": "syair Melayu tertua yang dikenal"
+     },
+     "teks": "Syair-syairnya termasuk puisi Melayu tertua yang kita kenal. Lewat bahasa Melayu yang indah, ia mengajarkan tasawuf, yaitu jalan penyucian hati."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "pagi"
+     },
+     "sumber_layar": "Wikipedia: Hamzah Fansuri (mengutip A. Hasjmy)",
+     "teks": "Menurut sejarawan Aceh, A. Hasjmy, Hamzah Fansuri bersama saudaranya juga mendirikan pesantren di daerah Singkil, tidak jauh dari tanah kelahirannya."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "pasai",
+       "malaka",
+       "aceh",
+       "barus"
+      ],
+      "fokus": "sumatra",
+      "nyala": true
+     },
+     "teks": "Dari Pasai, Malaka, sampai Aceh, Selat Malaka menjadi gerbang Islam di barat Nusantara. Sekarang, kita menyeberang ke Jawa."
+    }
+   ]
+  },
+  {
+   "bab": 8,
+   "judul": "Jawa: Dari Majapahit ke Demak",
+   "baris": [
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Di abad keempat belas, Majapahit adalah kerajaan besar di Jawa. Tapi seperti yang kita lihat di Troloyo, sudah ada Muslim yang hidup di dekat pusatnya."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam",
+      "ampel": true
+     },
+     "sumber_layar": "NU Online: Ampel Denta dan Giri Kedaton · detik",
+     "teks": "Di Surabaya, Sunan Ampel mendirikan pesantren Ampel Denta, yang menjadi salah satu pusat pendidikan Islam pertama di Jawa."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "surabaya"
+      ],
+      "fokus": "jawa"
+     },
+     "sumber_layar": "detik Hikmah: Sunan Ampel · kumparan",
+     "teks": "Menurut sejumlah sumber, Sunan Ampel yang bernama asli Raden Rahmat datang ke Jawa sekitar pertengahan abad kelima belas, dan mendapat tanah di daerah Ampel dari penguasa Majapahit."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "pagi"
+     },
+     "teks": "Murid-muridnya kelak berdakwah di banyak tempat, termasuk Sunan Giri, Sunan Bonang, Sunan Drajat, dan Raden Patah."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "senja",
+      "bukit": true
+     },
+     "sumber_layar": "NU Online: Ampel Denta dan Giri Kedaton, Prototipe Pesantren",
+     "teks": "Salah satu muridnya, Sunan Giri, mendirikan pesantren di perbukitan Giri, Gresik, yang dikenal sebagai Giri Kedaton. Santrinya datang dari banyak daerah, bahkan dari luar Jawa."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "malam",
+      "redup": true
+     },
+     "teks": "Menjelang akhir abad kelima belas, kekuasaan Majapahit makin melemah."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "demak"
+      ],
+      "fokus": "jawa"
+     },
+     "sumber_layar": "detik Hikmah: Kerajaan Demak · Wikipedia: Demak Sultanate",
+     "teks": "Di pesisir utara Jawa Tengah, berdirilah Kesultanan Demak, dipimpin Raden Patah. Demak sering disebut sebagai kerajaan Islam pertama di Pulau Jawa."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "jawa",
+      "nama": "Demak"
+     },
+     "tag": "MENURUT BABAD",
+     "sumber_layar": "detik Hikmah: Kerajaan Demak",
+     "teks": "Menurut babad dan tradisi Jawa, Raden Patah adalah putra seorang raja Majapahit, dari ibu yang berdarah Tionghoa dan telah memeluk Islam."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "pagi"
+     },
+     "teks": "Di bawah Raden Patah, yang memerintah sekitar tahun seribu lima ratus sampai seribu lima ratus delapan belas, Demak menjadi pusat penyebaran Islam di Jawa."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "pagi"
+     },
+     "tahun": "±1479",
+     "tahun_sub": "Masjid Agung Demak (1401 Saka)",
+     "sumber_layar": "Good News From Indonesia · Wikipedia: Demak Great Mosque",
+     "teks": "Masjid Agung Demak diperkirakan dibangun sekitar tahun seribu empat ratus tujuh puluh sembilan."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "senja",
+      "dekat": true
+     },
+     "teks": "Atapnya bertumpang tiga, seperti bangunan tradisional Jawa, bukan kubah. Di dalamnya berdiri empat tiang utama dari kayu jati, yang disebut soko guru."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "senja"
+     },
+     "teks": "Bentuk masjid ini kemudian menjadi contoh bagi masjid-masjid agung di Jawa selama berabad-abad."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "kuno",
+      "waktu": "malam"
+     },
+     "teks": "Di Jawa, penyebaran Islam lekat dengan sebutan Wali Songo, artinya sembilan wali: para ulama yang berdakwah di Jawa sekitar abad kelima belas dan keenam belas."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gresik",
+       "surabaya",
+       "tuban",
+       "lamongan",
+       "kudus",
+       "muria",
+       "demak",
+       "cirebon",
+       "giri"
+      ],
+      "fokus": "jawa",
+      "wali": true
+     },
+     "teks": "Makam-makam mereka tersebar di pesisir utara Jawa, dari Gresik dan Surabaya, ke Tuban, Kudus, Demak, sampai Cirebon."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Jejak *Walisongo*",
+      "sub": "seri baru · setiap Jumat"
+     },
+     "teks": "Mulai Jumat ini, kita telusuri sembilan wali satu per satu dalam seri Jejak Walisongo. Jadi di video ini, kita cukup melihat garis besarnya."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "cirebon",
+       "banten"
+      ],
+      "fokus": "jawa",
+      "rute": [
+       [
+        "cirebon",
+        "banten"
+       ]
+      ]
+     },
+     "sumber_layar": "Wikipedia: Sunan Gunungjati · Banten Sultanate",
+     "teks": "Dari Cirebon, Sunan Gunung Jati membuka jalan Islam ke Banten, sekitar tahun seribu lima ratus dua puluh enam."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "banten"
+      ],
+      "fokus": "jawa"
+     },
+     "teks": "Sebelumnya, Banten berada di bawah pengaruh Kerajaan Sunda Pajajaran. Setahun kemudian, pelabuhan Sunda Kelapa juga jatuh ke tangan pasukan Demak dan Cirebon."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Banten"
+     },
+     "teks": "Putranya, Maulana Hasanuddin, kemudian memerintah Banten dan membangun kota pelabuhan yang ramai di tepi Selat Sunda."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja",
+      "nama": "Banten",
+      "lampu": true
+     },
+     "teks": "Banten tumbuh menjadi salah satu pelabuhan lada terbesar di Nusantara, dan pusat Islam di ujung barat Jawa."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "jawa",
+      "nama": "Mataram"
+     },
+     "teks": "Di pedalaman Jawa, Kesultanan Mataram tumbuh kuat di awal abad ketujuh belas."
+    },
+    {
+     "adegan": "kalender",
+     "p": {},
+     "tahun": "1633",
+     "tahun_sub": "kalender Jawa Islam Sultan Agung",
+     "sumber_layar": "Wikipedia: Sultan Agung · Good News From Indonesia",
+     "teks": "Rajanya, Sultan Agung, memadukan kalender Saka dengan kalender Hijriah, menjadi kalender Jawa yang mulai dipakai pada tahun seribu enam ratus tiga puluh tiga."
+    },
+    {
+     "adegan": "kalender",
+     "p": {
+      "putar": true
+     },
+     "teks": "Hitungan bulannya mengikuti bulan Hijriah, tapi angka tahunnya melanjutkan tahun Saka. Sebuah jembatan antara masyarakat pesisir dan pedalaman."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 1633,
+      "jawa": true
+     },
+     "teks": "Jadi di Jawa, dalam kurang lebih dua abad, kita melihat perubahan besar: dari komunitas Muslim di Troloyo, ke pesantren Ampel dan Giri, ke Kesultanan Demak, Banten, dan Mataram."
+    }
+   ]
+  },
+  {
+   "bab": 9,
+   "judul": "Ke Timur: Maluku dan Sulawesi",
+   "baris": [
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "ternate",
+       "tidore"
+      ],
+      "fokus": "timur"
+     },
+     "teks": "Sekarang, mari kita ke timur. Ke pulau-pulau penghasil cengkih di Maluku Utara."
+    },
+    {
+     "adegan": "pulau_cengkih",
+     "p": {
+      "waktu": "pagi"
+     },
+     "sumber_layar": "Wikipedia: Zainal Abidin of Ternate · Kompas TV",
+     "teks": "Di Ternate, Sultan Zainal Abidin memerintah di akhir abad kelima belas, dan menjadikan kerajaannya kesultanan Islam."
+    },
+    {
+     "adegan": "pulau_cengkih",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Ia dikenal menerapkan hukum Islam dalam pemerintahan, dan mengubah susunan kerajaannya menjadi kesultanan."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "ternate",
+       "giri"
+      ],
+      "rute": [
+       [
+        "ternate",
+        "giri"
+       ]
+      ]
+     },
+     "tahun": "1494",
+     "tahun_sub": "Zainal Abidin belajar ke Giri",
+     "teks": "Sekitar tahun seribu empat ratus sembilan puluh empat, ia berlayar ke Jawa, untuk memperdalam Islam di pesantren Sunan Giri, di Gresik."
+    },
+    {
+     "adegan": "rempah",
+     "p": {
+      "fokus": "cengkih"
+     },
+     "teks": "Karena datang membawa cengkih, ia dijuluki Sultan Bulawa, artinya sultan cengkih."
+    },
+    {
+     "adegan": "pulau_cengkih",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Sepulangnya, ia membawa guru-guru agama, mendirikan tempat-tempat belajar Islam, dan pengaruhnya menyebar ke seluruh Maluku."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "senja"
+     },
+     "sumber_layar": "Jalur Rempah, Kemendikbud: The Cloves, the Spices and the Establishment of Port Cities",
+     "teks": "Cengkih dan pala dari Maluku kelak menarik bangsa-bangsa Eropa datang ke sini. Tapi jauh sebelum itu, para pedagang dan guru Muslim sudah lebih dulu terhubung dengan pulau-pulau ini lewat Jawa."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "maluku",
+      "nama": "Tidore"
+     },
+     "sumber_layar": "Wikipedia: Sultanate of Tidore · tirto.id",
+     "teks": "Di pulau tetangganya, Tidore, rajanya yang bernama Ciriliyati memeluk Islam dan bergelar Sultan Jamaluddin. Ia memerintah sekitar tahun seribu empat ratus sembilan puluh lima sampai seribu lima ratus dua belas."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "maluku",
+      "nama": "Tidore",
+      "lampu": true
+     },
+     "teks": "Setelah itu, masjid dan tempat belajar agama dibangun di sana."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gowa"
+      ],
+      "fokus": "timur"
+     },
+     "teks": "Lebih ke barat, di Sulawesi Selatan, berdiri dua kerajaan kembar yang kuat di laut: Gowa dan Tallo."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "bugis",
+      "nama": "Gowa-Tallo"
+     },
+     "tahun": "1605",
+     "tahun_sub": "Raja Tallo dan Raja Gowa memeluk Islam",
+     "sumber_layar": "Wikipedia: Sultanate of Gowa · Alauddin I of Gowa",
+     "teks": "Pada tahun seribu enam ratus lima, Raja Tallo memeluk Islam, disusul Raja Gowa, yang kemudian bergelar Sultan Alauddin."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "bugis",
+      "nama": "Gowa-Tallo",
+      "lampu": true
+     },
+     "sumber_layar": "Wikipedia: Karaeng Matoaya · jurnal Paramita (UNNES)",
+     "teks": "Menurut catatan tradisi, peristiwa itu terjadi pada malam Jumat, dua puluh dua September seribu enam ratus lima. Raja Tallo saat itu, Karaeng Matoaya, juga menjabat sebagai mangkubumi Gowa."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Makassar"
+     },
+     "teks": "Setelah itu, Makassar tumbuh menjadi bandar dagang Islam yang ramai di Indonesia timur."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "minangkabau",
+       "gowa"
+      ],
+      "rute": [
+       [
+        "minangkabau",
+        "gowa"
+       ]
+      ]
+     },
+     "sumber_layar": "detik Sulsel: Datuk ri Bandang · scholar UIN Imam Bonjol",
+     "teks": "Islam di sana dibawa oleh tiga ulama dari Minangkabau di Sumatra Barat, yang dikenal sebagai Datuk ri Bandang, Datuk Patimang, dan Datuk ri Tiro."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gowa",
+       "luwu",
+       "tiro"
+      ],
+      "fokus": "timur"
+     },
+     "teks": "Datuk ri Bandang berdakwah di Gowa dan Tallo, Datuk Patimang di Luwu, dan Datuk ri Tiro di daerah Bulukumba."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "pasai",
+       "malaka",
+       "aceh",
+       "demak",
+       "gresik",
+       "banten",
+       "ternate",
+       "tidore",
+       "gowa",
+       "minangkabau",
+       "giri"
+      ],
+      "rute": [
+       [
+        "pasai",
+        "malaka"
+       ],
+       [
+        "malaka",
+        "gresik"
+       ],
+       [
+        "gresik",
+        "ternate"
+       ],
+       [
+        "minangkabau",
+        "gowa"
+       ]
+      ],
+      "nyala": true
+     },
+     "teks": "Perhatikan polanya. Islam bergerak dari pelabuhan ke pelabuhan, dari guru ke murid. Dari Sumatra ke Jawa, dari Jawa ke Maluku, dan dari Minangkabau ke Sulawesi."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 99
+     },
+     "teks": "Dan semua itu terjadi bukan dalam satu generasi, tapi selama ratusan tahun."
+    }
+   ]
+  },
+  {
+   "bab": 10,
+   "judul": "Pesantren, Budaya, dan Jawabannya",
+   "baris": [
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Kalau perdagangan membuka pintu, maka pendidikan dan budaya yang membuat Islam berakar."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "pagi"
+     },
+     "sumber_layar": "NU Online: Ampel Denta dan Giri Kedaton, Prototipe Pesantren",
+     "teks": "Pesantren seperti Ampel Denta dan Giri menjadi tempat para santri belajar, lalu pulang ke daerahnya masing-masing untuk mengajar."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Jaringan Ulama",
+      "sub": "Azyumardi Azra, 1994"
+     },
+     "sumber_layar": "Azyumardi Azra, Jaringan Ulama (1994) · jurnal Substantia (UIN Ar-Raniry)",
+     "teks": "Berabad-abad kemudian, hubungan itu makin erat. Sejarawan Azyumardi Azra menulis tentang jaringan ulama yang menghubungkan Mekkah dan Madinah dengan Nusantara, pada abad ketujuh belas dan kedelapan belas."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "arab"
+      ],
+      "kapal": true
+     },
+     "teks": "Para pelajar dari Nusantara berlayar ke Tanah Suci untuk belajar, lalu pulang membawa ilmu dan semangat pembaruan."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Jadi, hubungan Nusantara dengan tanah Arab tidak berhenti di abad-abad awal. Ia terus diperbarui oleh para pelajar dan ulama dari generasi ke generasi."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Tasawuf",
+      "sub": "jalan penyucian hati"
+     },
+     "teks": "Jalur tasawuf juga penting. Para guru sufi mengajarkan Islam dengan bahasa yang dekat dengan cara berpikir masyarakat setempat."
+    },
+    {
+     "adegan": "wayang",
+     "p": {},
+     "sumber_layar": "NU Online: Serpihan Kisah Cara Dakwah Wali Songo · digilib UIN Sunan Kalijaga",
+     "teks": "Di Jawa, seni pertunjukan ikut menjadi sarana dakwah. Sunan Kalijaga dikenal memakai wayang kulit, gamelan, dan tembang, dengan menyisipkan nilai-nilai Islam ke dalamnya."
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Tembang Macapat",
+      "sub": "sarana mengajarkan nilai",
+      "item": [
+       "Kinanthi",
+       "Pucung",
+       "Maskumambang"
+      ]
+     },
+     "teks": "Tembang-tembang macapat seperti Kinanthi, Pucung, dan Maskumambang ikut dipakai untuk mengajarkan nilai dan nasihat."
+    },
+    {
+     "adegan": "gamelan",
+     "p": {
+      "sekaten": true
+     },
+     "sumber_layar": "NU Online: Gamelan Sekaten · Wikipedia: Sekaten",
+     "teks": "Tradisi Sekaten, yang digelar untuk memperingati maulid Nabi, berakar dari masa Demak, dan sampai hari ini masih dilaksanakan di Yogyakarta, Surakarta, dan Cirebon."
+    },
+    {
+     "adegan": "gamelan",
+     "p": {
+      "sekaten": true
+     },
+     "tag": "MENURUT CERITA TUTUR",
+     "teks": "Menurut cerita yang berkembang, nama Sekaten berasal dari kata syahadatain, dua kalimat syahadat."
+    },
+    {
+     "adegan": "menara",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Di Kudus, Menara Kudus berdiri dengan bentuk yang mirip bangunan candi dari bata merah. Sebuah perpaduan budaya lama dengan Islam."
+    },
+    {
+     "adegan": "menara",
+     "p": {
+      "waktu": "malam"
+     },
+     "tag": "MENURUT CERITA TUTUR",
+     "teks": "Menurut cerita tutur, Sunan Kudus juga menghormati sapi yang dimuliakan warga Hindu di sekitarnya, sehingga menumbuhkan simpati."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "malam",
+      "tatal": true
+     },
+     "tag": "MENURUT CERITA TUTUR",
+     "teks": "Ada juga kisah yang hidup di masyarakat, misalnya bahwa Masjid Demak dibangun dalam satu malam, atau salah satu tiangnya dibuat dari serpihan kayu oleh Sunan Kalijaga."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Babad & cerita tutur",
+      "sub": "tradisi yang dihormati, berbeda dengan catatan sejarah"
+     },
+     "tag": "LEGENDA",
+     "teks": "Kisah seperti ini kita hormati sebagai tradisi. Tapi kita bedakan dengan catatan sejarah, yang bisa ditelusuri buktinya."
+    },
+    {
+     "adegan": "kalender",
+     "p": {
+      "putar": true
+     },
+     "teks": "Sejarah yang bisa dibuktikan pun sudah sangat indah. Lihat bagaimana kalender Jawa, tradisi Sekaten, masjid beratap tumpang, dan tembang macapat, semuanya masih hidup sampai sekarang."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true,
+      "dorong": true
+     },
+     "teks": "Jadi, mari kita kembali ke pertanyaan di awal."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Tanpa *perang*?"
+     },
+     "teks": "Bagaimana Islam bisa menjadi agama mayoritas di negeri ini, tanpa pasukan besar dari luar yang datang menaklukkannya?"
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "sampai": 99
+     },
+     "teks": "Jawabannya bukan satu peristiwa, tapi sebuah proses panjang, selama berabad-abad."
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "dhow",
+      "waktu": "senja"
+     },
+     "teks": "Islam datang bersama para pedagang yang menunggu angin di pelabuhan."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Ia tumbuh lewat pernikahan dan keluarga, lewat pesantren dan para guru, lewat syair, tembang, dan wayang."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "jawa",
+      "nama": ""
+     },
+     "teks": "Lalu para raja memeluk Islam, dan kerajaan-kerajaan Islam ikut menyebarkannya lebih luas."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Sejarahnya memang tidak selalu tanpa konflik. Ada persaingan dan perang antarkerajaan, seperti di tempat lain di dunia."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Tetapi fondasinya dibangun lewat perdagangan, ilmu, dan hubungan antarmanusia, bukan lewat penaklukan oleh pasukan dari luar."
+    },
+    {
+     "adegan": "gamelan",
+     "p": {},
+     "teks": "Para ulama tidak menghapus budaya setempat. Mereka mengisinya dengan nilai-nilai Islam."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "demak",
+      "waktu": "pagi"
+     },
+     "teks": "Itulah sebabnya Islam di Nusantara punya wajah yang khas. Masjid beratap tumpang, pesantren, syair Melayu, tembang Jawa, dan tradisi di setiap daerah, semuanya lahir dari pertemuan Islam dengan budaya setempat."
+    },
+    {
+     "adegan": "penutup",
+     "p": {},
+     "teks": "Mungkin di sinilah pelajarannya untuk kita hari ini. Islam sampai ke negeri ini terutama lewat kepercayaan, ilmu, dan akhlak."
+    },
+    {
+     "adegan": "penutup",
+     "p": {
+      "terang": true
+     },
+     "teks": "Cara terbaik menjaganya pun sama: jujur dalam berdagang, sungguh-sungguh dalam belajar, dan rukun dengan sesama."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Batu nisan di Leran itu masih ada sampai hari ini. Menjadi saksi diam tentang sebuah perjalanan yang sangat panjang."
+    },
+    {
+     "adegan": "penutup",
+     "p": {
+      "terang": true
+     },
+     "teks": "Kalau kamu tahu kisah masuknya Islam di daerahmu, ceritakan di kolom komentar. Dan kalau video ini bermanfaat, subscribe Glitchplay, untuk kisah-kisah sejarah Islam berikutnya."
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Subscribe *Glitchplay*",
+  "sub": "Jejak Walisongo · setiap Jumat 19.00 WIB",
+  "channel": "Glitchplay"
+ },
+ "thumb": {
+  "teks": "TANPA *PERANG?*",
+  "label": "1.000 tahun lalu",
+  "sub": "Bagaimana Islam Sampai ke Nusantara",
+  "adegan": "nisan",
+  "p": {
+   "gaya": "leran",
+   "sinar": true
+  }
+ },
+ "sumber": [
+  {
+   "untuk": "Jumlah penduduk Muslim Indonesia (Dukcapil 2024)",
+   "judul": "Databoks Katadata: Mayoritas Penduduk Indonesia Beragama Islam pada Semester I 2024",
+   "url": "https://databoks.katadata.co.id/datapublish/2024/08/08/mayoritas-penduduk-indonesia-beragama-islam-pada-semester-i-2024"
+  },
+  {
+   "untuk": "Jumlah penduduk Muslim Indonesia",
+   "judul": "Pew Research Center: 5 facts about Muslims and Christians in Indonesia (2024)",
+   "url": "https://www.pewresearch.org/short-reads/2024/03/28/5-facts-about-muslims-and-christians-in-indonesia/"
+  },
+  {
+   "untuk": "Nisan Fatimah binti Maimun, Leran (475 H/1082 M)",
+   "judul": "NU Online: Mengunjungi Makam Siti Fatimah binti Maimun",
+   "url": "https://nu.or.id/daerah/mengunjungi-makam-siti-fatimah-binti-maimun-Dg1ZW"
+  },
+  {
+   "untuk": "Nisan Fatimah binti Maimun, Leran",
+   "judul": "Jurnal Avatara (UNESA): Fatimah binti Maimun sebagai Wanita Islam di Pesisir Gresik Abad XI",
+   "url": "https://ejournal.unesa.ac.id/index.php/avatara/article/view/72579"
+  },
+  {
+   "untuk": "Pembacaan 495 H (Moquette) vs 475 H (Ravaisse); batu jangkar/asal luar",
+   "judul": "Jurnal Suhuf (Kemenag)",
+   "url": "https://jurnalsuhuf.kemenag.go.id/suhuf/article/download/91/86"
+  },
+  {
+   "untuk": "Nisan Leran (pembanding)",
+   "judul": "Jatim Times: Fatimah binti Maimun, Bukti Awal Kehadiran Islam di Jawa",
+   "url": "https://jatimtimes.com/baca/314980/20240625/075900/privacy"
+  },
+  {
+   "untuk": "Empat teori masuknya Islam",
+   "judul": "detik Hikmah: 4 Teori Masuknya Islam di Indonesia",
+   "url": "https://www.detik.com/hikmah/khazanah/d-6619963/4-teori-masuknya-islam-di-indonesia-gujarat-hingga-tiongkok"
+  },
+  {
+   "untuk": "Empat teori, kelemahan teori Gujarat",
+   "judul": "detik Hikmah: 6 Teori Masuknya Islam ke Indonesia",
+   "url": "https://www.detik.com/hikmah/khazanah/d-8529889/6-teori-masuknya-islam-ke-indonesia"
+  },
+  {
+   "untuk": "Empat teori",
+   "judul": "tirto.id: Penjelasan 4 Teori Sejarah Masuknya Islam ke Indonesia",
+   "url": "https://tirto.id/penjelasan-4-teori-sejarah-masuknya-islam-ke-indonesia-f8pm"
+  },
+  {
+   "untuk": "Teori Gujarat, Moquette, Fatimi, Marrison",
+   "judul": "Pustaka Unpad: Masuknya Islam ke Nusantara",
+   "url": "https://pustaka.unpad.ac.id/wp-content/uploads/2012/05/pustaka_unpad_masuknya_islam_ke_nusantara.pdf"
+  },
+  {
+   "untuk": "Teori Gujarat",
+   "judul": "Gramedia Literasi: Teori Gujarat",
+   "url": "https://www.gramedia.com/literasi/teori-gujarat"
+  },
+  {
+   "untuk": "Teori Gujarat: nisan Pasai 1428 & Gresik",
+   "judul": "VOI: Evidence of Gujarat's Theory",
+   "url": "https://voi.id/en/news/522595"
+  },
+  {
+   "untuk": "Teori Mekkah, Hamka, seminar Medan 1963",
+   "judul": "Gramedia Literasi: Teori Mekah",
+   "url": "https://www.gramedia.com/literasi/teori-mekah-sejarah-masuknya-islam-ke-indonesia"
+  },
+  {
+   "untuk": "Teori Mekkah dalam Tafsir Al-Azhar",
+   "judul": "tafsiralquran.id: Teori Masuknya Islam di Nusantara dalam Tafsir Al-Azhar",
+   "url": "https://tafsiralquran.id/teori-masuknya-islam-di-nusantara-dalam-tafsir-al-azhar/"
+  },
+  {
+   "untuk": "Hamka dan sejarah Islam Indonesia",
+   "judul": "Moraref Kemenag: Sejarah Islam Indonesia dalam Perspektif Hamka",
+   "url": "https://moraref.kemenag.go.id/documents/article/99047180253333130"
+  },
+  {
+   "untuk": "Catatan Cina 674 M tentang permukiman Arab",
+   "judul": "Journal of Southeast Asian History (Cambridge): The Coming of Islam to North Sumatra",
+   "url": "https://core-cms.cambridgecore.org/core/journals/journal-of-southeast-asian-history/article/coming-of-islam-to-north-sumatra/E7075DDF8DA8A929A13CA55CE7A07A4E"
+  },
+  {
+   "untuk": "Ta-shih/Dashi (sebutan Cina untuk orang Arab)",
+   "judul": "Wikipedia: Dashi (Arabs)",
+   "url": "https://en.wikipedia.org/wiki/Dashi_(Arabs)"
+  },
+  {
+   "untuk": "Teori Persia: Hoesein Djajadiningrat, Tabot, kosakata Persia",
+   "judul": "VOI: Proof of the Persian Theory",
+   "url": "https://voi.id/en/amp/522533"
+  },
+  {
+   "untuk": "Teori Persia",
+   "judul": "RMOL: Masuknya Islam di Indonesia, Teori Persia",
+   "url": "https://rmol.id/read/2018/02/02/325152/masuknya-islam-di-indonesia-teori-persia"
+  },
+  {
+   "untuk": "Teori Persia, perkampungan Leran",
+   "judul": "Gramedia Literasi: Teori Persia",
+   "url": "https://www.gramedia.com/literasi/teori-persia/"
+  },
+  {
+   "untuk": "Teori Cina: Slamet Muljana (1968), Sumanto Al Qurtuby, Ma Huan",
+   "judul": "tirto.id: Teori Masuknya Islam ke Indonesia dari Cina",
+   "url": "https://tirto.id/teori-masuknya-islam-ke-indonesia-dari-cina-dan-pencetusnya-gnYN"
+  },
+  {
+   "untuk": "Teori Cina",
+   "judul": "Gramedia Literasi: Teori Cina",
+   "url": "https://www.gramedia.com/literasi/teori-cina"
+  },
+  {
+   "untuk": "Teori Cina",
+   "judul": "RMOL: Masuknya Islam di Indonesia, Teori China",
+   "url": "https://rmol.id/read/2018/02/02/325167/masuknya-islam-di-indonesia-teori-china"
+  },
+  {
+   "untuk": "Perdebatan naskah klenteng Semarang & Cirebon",
+   "judul": "Pustaka Unpad: Misteri Naskah Klenteng Semarang dan Cirebon",
+   "url": "https://pustaka.unpad.ac.id/wp-content/uploads/2018/01/Abstrak-Misteri-Naskah-Klenteng-Semarang-Dan-Cirebon_1.pdf"
+  },
+  {
+   "untuk": "Saluran islamisasi (Uka Tjandrasasmita)",
+   "judul": "Jurnal Historia (UIN Sunan Gunung Djati)",
+   "url": "https://journal.uinsgd.ac.id/index.php/historia/article/download/45591/15812/153469"
+  },
+  {
+   "untuk": "Saluran islamisasi",
+   "judul": "Jurnal INSIS (UMSU)",
+   "url": "https://jurnal.umsu.ac.id/index.php/insis/article/download/23495/pdf"
+  },
+  {
+   "untuk": "Perdagangan dan islamisasi",
+   "judul": "FAH UIN Syarif Hidayatullah: Trade and the Islamization of the Indonesian Archipelago",
+   "url": "https://fah.uinjkt.ac.id/en/trade-and-the-islamization-of-the-indonesian-archipelago"
+  },
+  {
+   "untuk": "Barus, kapur barus, Lobu Tua",
+   "judul": "Wikipedia: Barus",
+   "url": "https://en.wikipedia.org/wiki/Barus"
+  },
+  {
+   "untuk": "Jejak Persia di Barus",
+   "judul": "Jurnal Amerta (BRIN): Jejak-jejak Persia di Barus",
+   "url": "https://ejournal.brin.go.id/amerta/article/view/3169"
+  },
+  {
+   "untuk": "Lobu Tua, Barus",
+   "judul": "Good News From Indonesia: Desa Lobu Tua",
+   "url": "https://www.goodnewsfromindonesia.id/indonesiana/sejarah/desa-lobu-tua-memori-barus-sebagai-pelabuhan-internasional-yang-mendunia"
+  },
+  {
+   "untuk": "Prasasti Tamil Lobu Tua (1088)",
+   "judul": "Wikipedia: Lobu Tua Inscription",
+   "url": "https://www.wikipedia.com/wiki/Lobu_Tua_Inscription"
+  },
+  {
+   "untuk": "Islam di Barus, diyakini sejak abad ke-7",
+   "judul": "detik Hikmah: Jejak Islam di Barus",
+   "url": "https://www.detik.com/hikmah/khazanah/d-7408077/jejak-islam-di-barus-yang-diyakini-muncul-sejak-sebelum-48-h"
+  },
+  {
+   "untuk": "Makam Papan Tinggi & Mahligai, Barus",
+   "judul": "Wikipedia: Makam Papan Tinggi",
+   "url": "https://en.wikipedia.com/wiki/Makam_Papan_Tinggi"
+  },
+  {
+   "untuk": "Makam kuno Barus",
+   "judul": "Jurnal Lektur Keagamaan (Kemenag)",
+   "url": "https://jlka.kemenag.go.id/index.php/lektur/article/download/484/369/1421"
+  },
+  {
+   "untuk": "Gresik, pelabuhan pengumpul Maluku–Malaka",
+   "judul": "Jalur Rempah Kemendikbud: Gresik in the Maritime Trade Network",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/publication/a-gemstone-on-the-north-coast-of-java-gresik-in-the-maritime-trade-network-of-nusantara-8981"
+  },
+  {
+   "untuk": "Tuban, gerbang dagang; setelah 1511",
+   "judul": "Jalur Rempah Kemendikbud: Tuban, the Trading Gate",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/publication/tuban-the-trading-gate-of-the-north-coast-of-east-java-5328"
+  },
+  {
+   "untuk": "Cengkih, kota pelabuhan Muslim abad 13–16",
+   "judul": "Jalur Rempah Kemendikbud: The Cloves, the Spices and the Establishment of Port Cities",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/article/the-cloves-the-spices-and-the-establishment-of-port-cities-in-asia-8071"
+  },
+  {
+   "untuk": "Pala Maluku",
+   "judul": "Antara: Kisah Pala",
+   "url": "https://www.antaranews.com/interaktif/kisah-pala/index-mobile.html"
+  },
+  {
+   "untuk": "Samudera Pasai di jalur rempah",
+   "judul": "Jalur Rempah Kemendikbud: Samudra Pasai",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/article/samudra-pasai-a-significant-port-city-in-the-spice-routes-9079"
+  },
+  {
+   "untuk": "Marco Polo di Ferlec/Perlak (1292)",
+   "judul": "Wikipedia: Peureulak Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Peureulak_Sultanate"
+  },
+  {
+   "untuk": "Marco Polo: penduduk Sumatra memeluk Islam lewat pedagang",
+   "judul": "AramcoWorld: The Explorer Marco Polo",
+   "url": "https://archive.aramcoworld.com/issue/200504/the.explorer.marco.polo.htm"
+  },
+  {
+   "untuk": "Malik as-Saleh, nisan 1297, Merah Silu",
+   "judul": "Wikipedia: Samudera Pasai Sultanate",
+   "url": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate"
+  },
+  {
+   "untuk": "Malik as-Saleh",
+   "judul": "Wikipedia: Malikussaleh",
+   "url": "https://en.wikipedia.org/wiki/Malikussaleh"
+  },
+  {
+   "untuk": "Hikayat Raja-raja Pasai (legenda)",
+   "judul": "Wikipedia: Hikayat Raja-raja Pasai",
+   "url": "https://en.wikipedia.org/wiki/Hikayat_Raja-raja_Pasai"
+  },
+  {
+   "untuk": "Dirham emas Samudera Pasai",
+   "judul": "Al-Aulia: Jurnal Pendidikan dan Ilmu-Ilmu Keislaman",
+   "url": "https://ejournal.stai-tbh.ac.id/al-aulia/article/download/1407/509/6068"
+  },
+  {
+   "untuk": "Samudera Pasai, pusat dagang & dirham",
+   "judul": "detik Edu: Sejarah Kerajaan Samudera Pasai",
+   "url": "https://www.detik.com/edu/detikpedia/d-7587489/sejarah-kerajaan-samudera-pasai-jadi-pusat-perdagangan-karena-alasan-ini"
+  },
+  {
+   "untuk": "Ibnu Battuta di Samudera Pasai (1345)",
+   "judul": "NU Online: Ibnu Batutah, Petualang Legendaris asal Maroko",
+   "url": "https://nu.or.id/opini/ibnu-batutah-petualang-legendaris-asal-maroko-opjEh"
+  },
+  {
+   "untuk": "Ibnu Battuta di Samudera Pasai",
+   "judul": "iNews: Kisah Ibnu Batutah di Kerajaan Samudra Pasai",
+   "url": "https://www.inews.id/regional/aceh/kisah-ibnu-batutah-penjelajah-muslim-yang-pernah-berkunjung-ke-kerajaan-samudra-pasai/all"
+  },
+  {
+   "untuk": "Ibnu Battuta 1345–1346",
+   "judul": "ORIAS UC Berkeley: Through the Strait of Malacca to China",
+   "url": "https://orias.berkeley.edu/node/173"
+  },
+  {
+   "untuk": "Makam Troloyo, nisan 1376, tahun Saka (Damais)",
+   "judul": "tirto.id: Makam Troloyo, Kompleks Perkuburan Islam Kuno di Era Majapahit",
+   "url": "https://tirto.id/makam-troloyo-kompleks-perkuburan-islam-kuno-di-era-majapahit-gXi7"
+  },
+  {
+   "untuk": "Makam Troloyo",
+   "judul": "Berkala Arkeologi (BRIN)",
+   "url": "https://ejournal.brin.go.id/berkalaarkeologi/article/view/5122"
+  },
+  {
+   "untuk": "Trowulan, Troloyo",
+   "judul": "Wikipedia: Trowulan",
+   "url": "https://en.wikipedia.com/wiki/Trowulan"
+  },
+  {
+   "untuk": "Maulana Malik Ibrahim, wafat 822 H/1419",
+   "judul": "Wikipedia: Malik Ibrahim",
+   "url": "https://en.wikipedia.org/wiki/Malik_Ibrahim"
+  },
+  {
+   "untuk": "Maulana Malik Ibrahim",
+   "judul": "UIN Maulana Malik Ibrahim Malang: Sunan Maulana Malik Ibrahim",
+   "url": "https://uin-malang.ac.id/r/131101/sunan-maulana-malik-ibrahim.html"
+  },
+  {
+   "untuk": "Malaka, Parameswara/Iskandar Syah",
+   "judul": "Wikipedia: Malacca Sultanate",
+   "url": "https://www.Wikipedia.com/wiki/Melaka_Sultanate"
+  },
+  {
+   "untuk": "Malaka & jatuhnya 1511",
+   "judul": "tirto.id: Seabad Malaka Berjaya kemudian Musnah",
+   "url": "https://tirto.id/seabad-malaka-berjaya-kemudian-musnah-cuhp"
+  },
+  {
+   "untuk": "Malaka jatuh 1511",
+   "judul": "EBSCO Research Starters: Melaka Falls to the Portuguese",
+   "url": "https://ebsco.com/research-starters/history/melaka-falls-portuguese"
+  },
+  {
+   "untuk": "Aceh: Ali Mughayat Syah",
+   "judul": "Wikipedia: Ali Mughayat Syah",
+   "url": "https://Www.wikipedia.org/wiki/Ali_Mughayat_Syah"
+  },
+  {
+   "untuk": "Aceh: Iskandar Muda, Serambi Mekkah",
+   "judul": "Wikipedia: Iskandar Muda",
+   "url": "https://en.wikipedia.org/wiki/Iskandar_Muda"
+  },
+  {
+   "untuk": "Aceh Darussalam",
+   "judul": "Digilib UIN Sunan Kalijaga: Perkembangan Kesultanan Aceh Darussalam",
+   "url": "https://digilib.uin-suka.ac.id/id/eprint/77281/13/PERKEMBANGAN%20KESULTANAN%20ACEH%20DARUS%20SALAM.pdf"
+  },
+  {
+   "untuk": "Hamzah Fansuri, syair Melayu, pesantren Singkil",
+   "judul": "Wikipedia: Hamzah Fansuri",
+   "url": "https://en.wikipedia.org/wiki/Hamzah_Fansuri"
+  },
+  {
+   "untuk": "Hamzah Fansuri",
+   "judul": "Kompas TV: Jejak dan Pengaruh Hamzah Fansuri",
+   "url": "https://www.kompas.tv/article/280648/jejak-dan-pengaruh-hamzah-fansuri-sastrawan-dan-ulama-tasawuf-abad-ke-16"
+  },
+  {
+   "untuk": "Kesultanan Demak, Raden Patah",
+   "judul": "detik Hikmah: Kerajaan Demak, Kerajaan Islam Pertama di Pulau Jawa",
+   "url": "https://www.detik.com/hikmah/khazanah/d-6613020/kerajaan-demak-kerajaan-islam-pertama-di-pulau-jawa"
+  },
+  {
+   "untuk": "Kesultanan Demak",
+   "judul": "Wikipedia: Demak Sultanate",
+   "url": "https://www.wikipedia.com/wiki/Demak_Sultanate"
+  },
+  {
+   "untuk": "Masjid Agung Demak (1401 Saka/1479), tumpang tiga, soko guru, soko tatal",
+   "judul": "Good News From Indonesia: Ciri Khas Masjid Agung Demak",
+   "url": "https://www.goodnewsfromindonesia.id/2024/12/20/ciri-khas-masjid-agung-demak-harmoni-seni-budaya-dan-iman"
+  },
+  {
+   "untuk": "Masjid Agung Demak",
+   "judul": "Wikipedia: Demak Great Mosque",
+   "url": "https://www.Wikipedia.org/wiki/Demak_Mosque"
+  },
+  {
+   "untuk": "Masjid Demak, cerita satu malam",
+   "judul": "detik Hikmah: Sejarah Masjid Demak",
+   "url": "https://www.detik.com/hikmah/khazanah/d-6597572/sejarah-masjid-demak-yang-dibangun-pada-masa-pemerintahan-raden-patah"
+  },
+  {
+   "untuk": "Sunan Ampel, Ampel Denta",
+   "judul": "NU Online: Ampel Denta dan Giri Kedaton Prototipe Pesantren",
+   "url": "https://nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM"
+  },
+  {
+   "untuk": "Sunan Ampel",
+   "judul": "detik Hikmah: Sunan Ampel, Pelopor Lahirnya Kerajaan Islam Pertama di Jawa",
+   "url": "https://www.detik.com/hikmah/khazanah/d-6810048/sunan-ampel-pelopor-lahirnya-kerajaan-islam-pertama-di-jawa"
+  },
+  {
+   "untuk": "Pesantren Ampel Denta",
+   "judul": "kumparan: Pesantren Ampel Denta",
+   "url": "https://kumparan.com/ruang-kajian/pesantren-ampel-denta-sejarah-lokasi-dan-tujuan-utama-26YbRSwbbSH"
+  },
+  {
+   "untuk": "Wali Songo, wilayah dakwah",
+   "judul": "Kompas: Mengenal 9 Wali Songo",
+   "url": "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all"
+  },
+  {
+   "untuk": "Dakwah budaya Wali Songo (wayang, gamelan, tembang, Menara Kudus)",
+   "judul": "NU Online: Serpihan Kisah Cara Dakwah Wali Songo",
+   "url": "https://nu.or.id/hikmah/serpihan-kisah-cara-dakwah-wali-songo-stH7l"
+  },
+  {
+   "untuk": "Dakwah budaya Wali Songo",
+   "judul": "Digilib UIN Sunan Kalijaga: Dakwah Budaya Walisongo",
+   "url": "https://digilib.uin-suka.ac.id/id/eprint/8200/1/MUH%20FATKHAN%20DAKWAH%20BUDAYA%20WALISONGO.pdf"
+  },
+  {
+   "untuk": "Tembang macapat sebagai sarana dakwah",
+   "judul": "Jurnal MJPAI (UIN Malang)",
+   "url": "https://urj.uin-malang.ac.id/index.php/mjpai/article/download/10803/2934"
+  },
+  {
+   "untuk": "Sekaten, Grebeg Maulud",
+   "judul": "NU Online: Gamelan Sekaten, Sarana Penyebaran Agama Islam Sunan Kalijaga",
+   "url": "https://nu.or.id/warta/gamelan-sekaten-sarana-penyebaran-agama-islam-sunan-kalijaga-ToOEH"
+  },
+  {
+   "untuk": "Sekaten",
+   "judul": "Wikipedia: Sekaten",
+   "url": "https://en.wikipedia.org/wiki/Sekaten"
+  },
+  {
+   "untuk": "Sekaten",
+   "judul": "detik Jogja: Apa Itu Tradisi Sekaten",
+   "url": "https://www.detik.com/jogja/budaya/d-6945024/apa-itu-tradisi-sekaten-ini-sejarah-tujuan-hingga-prosesinya"
+  },
+  {
+   "untuk": "Banten, Sunan Gunung Jati 1526–27, Maulana Hasanuddin",
+   "judul": "Wikipedia: Sunan Gunungjati",
+   "url": "https://Www.wikipedia.org/wiki/Sunan_Gunungjati"
+  },
+  {
+   "untuk": "Kesultanan Banten",
+   "judul": "Wikipedia: Banten Sultanate",
+   "url": "https://wikipedia.com/wiki/Sultan_of_Banten"
+  },
+  {
+   "untuk": "Maulana Hasanuddin",
+   "judul": "Wikipedia: Maulana Hasanuddin",
+   "url": "https://en.wikipedia.org/wiki/Maulana_Hasanuddin"
+  },
+  {
+   "untuk": "Sultan Agung, kalender Jawa 1633",
+   "judul": "Wikipedia: Sultan Agung of Mataram",
+   "url": "https://en.wikipedia.com/wiki/Sultan_Agung"
+  },
+  {
+   "untuk": "Kalender Jawa Islam",
+   "judul": "Good News From Indonesia: Sejarah dan Karakteristik Kalender Jawa Islam",
+   "url": "https://www.goodnewsfromindonesia.id/2024/06/22/sejarah-dan-karakteristik-kalender-jawa-islam"
+  },
+  {
+   "untuk": "Ternate: Zainal Abidin, Giri 1494, Sultan Bulawa",
+   "judul": "Wikipedia: Zainal Abidin of Ternate",
+   "url": "https://en.wikipedia.org/wiki/Zainal_Abidin_of_Ternate"
+  },
+  {
+   "untuk": "Ternate: Zainal Abidin murid Sunan Giri",
+   "judul": "Kompas TV: Sultan Zainal Abidin, Peletak Dasar Islam di Ternate",
+   "url": "https://www.kompas.tv/article/280328/sultan-zainal-abidin-peletak-dasar-islam-di-ternate-dan-murid-sunan-giri"
+  },
+  {
+   "untuk": "Islam di Maluku",
+   "judul": "NU Online: Sejarah Awal Islam Masuk di Maluku",
+   "url": "https://nu.or.id/fragmen/sejarah-awal-islam-masuk-di-maluku-Eq3rf"
+  },
+  {
+   "untuk": "Tidore: Ciriliyati / Sultan Jamaluddin",
+   "judul": "Wikipedia: Sultanate of Tidore",
+   "url": "https://en.wikipedia.org/wiki/Sultanate_of_Tidore"
+  },
+  {
+   "untuk": "Tidore",
+   "judul": "tirto.id: Kerajaan Islam di Maluku Utara",
+   "url": "https://tirto.id/kerajaan-islam-di-maluku-utara-dan-sejarah-singkatnya-ggcP"
+  },
+  {
+   "untuk": "Gowa-Tallo 1605, Sultan Alauddin",
+   "judul": "Wikipedia: Sultanate of Gowa",
+   "url": "https://en.wikipedia.org/wiki/Sultanate_of_Gowa"
+  },
+  {
+   "untuk": "Karaeng Matoaya",
+   "judul": "Wikipedia: Karaeng Matoaya",
+   "url": "https://en.wikipedia.org/wiki/Karaeng_Matoaya"
+  },
+  {
+   "untuk": "Gowa-Tallo",
+   "judul": "Jurnal Paramita (UNNES)",
+   "url": "https://journal.unnes.ac.id/nju/paramita/article/download/5148/4180"
+  },
+  {
+   "untuk": "Tiga Datuk dari Minangkabau",
+   "judul": "detik Sulsel: Biografi Datuk ri Bandang",
+   "url": "https://www.detik.com/sulsel/budaya/d-7073587/biografi-datuk-ri-bandang-dan-perjuangannya-menyebar-agama-islam-di-sulsel"
+  },
+  {
+   "untuk": "Tiga Datuk dari Minangkabau",
+   "judul": "Scholar UIN Imam Bonjol: The Role of Minangkabau Ulamas in the Islamization of Gowa and Tallo",
+   "url": "https://scholar.uinib.ac.id/424/1/38-The%20role%20of%20minangkabau%20ulamas%20in%20the%20islamization%20of%20the%20kongdoms%20of%20gowa%20and%20tallo.pdf"
+  },
+  {
+   "untuk": "Jaringan ulama (Azyumardi Azra)",
+   "judul": "Jurnal Substantia (UIN Ar-Raniry): Karakteristik Jaringan Ulama Nusantara menurut Azyumardi Azra",
+   "url": "https://jurnal.ar-raniry.ac.id/index.php/substantia/article/view/4852"
+  },
+  {
+   "untuk": "Jaringan ulama (Azyumardi Azra)",
+   "judul": "Jurnal Lektur Keagamaan (Kemenag)",
+   "url": "https://jlka.kemenag.go.id/index.php/lektur/article/download/795/444/3166"
+  }
+ ],
+ "youtube": {},
+ "sfx_kredit": [
+  "BigSoundBank (CC0): 0266 Sea waves, 1046 Small waves facing the ocean, 2573 Gulls on the harbor, 1470 nocturnal insects, 1065/2844 typewriter, 0785 paper",
+  "Gamelan: Kraton Ngayogyakarta 'Gamelan angka 1' oleh RTB45 (Freesound, CC BY 4.0); gong: Digitópia, Casa da Música (Artistic License 2.0), via Wikimedia Commons",
+  "OpenGameArt (CC0): wood squeak"
+ ]
+}
