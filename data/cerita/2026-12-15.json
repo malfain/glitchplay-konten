@@ -147,7 +147,25 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; 'about two months' in lines = '2 months' on card = '2 months' in description; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-15/01-guess-sea-turtle.jpg",
+      "video_durasi": 80.51,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live in the ocean, but I breathe air, just like you.",
+        "Glitchy: Breathes air in the ocean? Tricky! Give us another clue!",
+        "Bubbles: Clue 2! I have flippers instead of feet. My front flippers work like wings!",
+        "Glitchy: Wings in the water? Wow! One more clue, please!",
+        "Bubbles: Clue 3! I have a hard shell on my back.",
+        "Narrator: It's a sea turtle!",
+        "Glitchy: A sea turtle! Hello, shelly friend!",
+        "Bubbles: Sea turtles breathe air, so they swim up to the surface to take a breath.",
+        "Narrator: A mother sea turtle comes to the beach to lay her eggs in the sand. The eggs hatch after about two months.",
+        "Bubbles: Then the tiny babies crawl toward the sea. They follow the bright sky over the water.",
+        "Glitchy: Go, little turtles, go! The ocean is waiting!",
+        "Narrator: Bright lights on land can confuse baby turtles. Let's keep our beaches clean and dark at night for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-15/kids-2026-12-15-01-guess-sea-turtle.mp4"
     }
   ]
 }
