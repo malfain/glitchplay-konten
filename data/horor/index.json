@@ -1,6 +1,57 @@
 {
   "videos": [
     {
+      "id": "episode-2026-12-17",
+      "file": "data/horor/episode-2026-12-17.json",
+      "jenis": "panjang",
+      "tanggal": "2026-12-17",
+      "judul": "Kentongan yang Mengabsen",
+      "tayang": "2026-12-17T21:00:00+07:00",
+      "youtube": {
+        "judul": "Jangan Balas Kentongan Itu! Pos Ronda yang Mengabsen 😨 Cerita Horor KKN",
+        "deskripsi": "Sekelompok mahasiswa KKN tinggal di rumah tua dekat pos ronda yang kentongannya berbunyi sendiri setiap tengah malam. Ada satu aturan desa yang tidak boleh dilanggar.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis, cerita horor baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #kkn #fiksi",
+        "tags": [
+          "cerita horor",
+          "horor indonesia",
+          "horor kkn",
+          "pos ronda",
+          "cerita fiksi",
+          "cerita seram"
+        ],
+        "made_for_kids": false
+      },
+      "tiktok": {
+        "caption": "Kentongan di pos ronda itu berbunyi tiga kali, dan kami dilarang membalas. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani nggak?\n\n#ceritahoror #horor #ceritaseram #kkn #horor #fiksi #fyp"
+      },
+      "thumb": {
+        "teks": "JANGAN BALAS *KENTONGAN!*",
+        "kutipan": "Kurang satu"
+      }
+    },
+    {
+      "id": "2026-12-15",
+      "file": "data/horor/2026-12-15.json",
+      "jenis": "short",
+      "tanggal": "2026-12-15",
+      "judul": "Ranjang Keenam di Lorong Rumah Sakit",
+      "youtube": {
+        "judul": "Jangan Hitung Ranjang Ini! Lorong Rumah Sakit Jam 2 Pagi 😨 #shorts #horor",
+        "deskripsi": "Jaga malam di rumah sakit seharusnya biasa saja, sampai jumlah ranjang di lorong berubah. Ada satu yang tidak seharusnya ada.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #rumahsakit #fiksi",
+        "tags": [
+          "cerita horor",
+          "horor indonesia",
+          "rumah sakit",
+          "horor rumah sakit",
+          "cerita fiksi",
+          "cerita seram"
+        ],
+        "made_for_kids": false
+      },
+      "tiktok": {
+        "caption": "Aku menghitung ranjang kosong di lorong rumah sakit. Lima. Lalu jadi enam. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani lewat lorong itu nggak?\n\n#ceritahoror #horor #ceritaseram #rumahsakit #horor #fiksi #fyp"
+      }
+    },
+    {
       "id": "kasus-2026-12-14",
       "file": "data/horor/kasus-2026-12-14.json",
       "jenis": "kasus",

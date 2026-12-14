@@ -1,0 +1,103 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-15",
+  "judul": "Ranjang Keenam di Lorong Rumah Sakit",
+  "hook": "JANGAN HITUNG *RANJANG*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "lorong_rs",
+      "teks": "Kalau lewat lorong rumah sakit malam-malam, jangan pernah menghitung ranjang yang kosong."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Malam itu aku jaga Bapak yang dirawat. Jam dua pagi aku keluar mau beli air minum."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Lorongnya panjang dan sepi. Lampunya pucat, dan ada ranjang dorong kosong berjajar di sisi dinding.",
+      "param": {
+        "papan_ujung": "KAMAR JENAZAH"
+      }
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Iseng, aku hitung. Satu, dua, tiga, empat, lima. Lima ranjang, semuanya rapi."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Pas aku balik bawa air, lampunya berkedip. Kulihat lagi ranjangnya.",
+      "beat": "kedip"
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Sekarang ada enam. Ranjang keenam selimutnya berantakan, seperti baru ditinggalkan."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Aku mau lari, tapi lorong itu terasa lebih panjang. Lalu terdengar langkah kaki telanjang, pelan.",
+      "beat": "langkah"
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Aku sampai di pos jaga. Perawat di sana menatapku heran. Mbak dari mana jam segini?"
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Kubilang aku lewat lorong belakang. Wajahnya langsung pucat. Lorong itu sudah ditutup sejak tahun lalu."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Katanya, kalau ada yang berhasil menghitung sampai lima, ranjang keenam akan menyusul."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Dia menatap ke belakangku, lalu berbisik. Mbak... ranjang itu sekarang berhenti tepat di belakang Mbak.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "Mbak",
+          "akhir": true,
+          "detik": 0.75
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu berani *hitung* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Hitung Ranjang Ini! Lorong Rumah Sakit Jam 2 Pagi 😨 #shorts #horor",
+    "deskripsi": "Jaga malam di rumah sakit seharusnya biasa saja, sampai jumlah ranjang di lorong berubah. Ada satu yang tidak seharusnya ada.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #rumahsakit #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "rumah sakit",
+      "horor rumah sakit",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Aku menghitung ranjang kosong di lorong rumah sakit. Lima. Lalu jadi enam. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani lewat lorong itu nggak?\n\n#ceritahoror #horor #ceritaseram #rumahsakit #horor #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "Sekar: fiksi orisinal, latar rumah sakit sesuai giliran, tanpa gore/SARA/nama nyata, tidak mengaku kisah nyata.",
+      "Adegan/param/beat ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf.",
+      "Twist (ranjang keenam di belakang narator) berbeda dari 10-13 Des; hantu hanya sekilas di kata terakhir; narator tanpa close-up."
+    ]
+  }
+}
