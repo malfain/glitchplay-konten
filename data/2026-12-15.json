@@ -1,0 +1,953 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Industri Game",
+      "judul": "Larian pamer 90 menit gameplay langsung Divinity di PAX East 2027",
+      "ringkasan": "Larian mengumumkan lewat community update 14 Desember bahwa Swen Vincke akan memainkan Divinity selama 90 menit tanpa edit di PAX East, Boston, 22 April 2027. Belum ada tanggal rilis.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Divinity akhirnya tampil lewat 90 menit gameplay langsung tanpa edit",
+        "layar": "GAMEPLAY ASLI, TANPA EDIT!",
+        "visual": "panggung konferensi game dengan layar raksasa",
+        "tiga_detik": "Larian siap pamerin Divinity sembilan puluh menit penuh!"
+      },
+      "judul_cover": "*DIVINITY* BAKAL TAMPIL *90 MENIT GAMEPLAY LANGSUNG* DI PAX EAST!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "90 MENIT GAMEPLAY!",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:06",
+          "teks": "COMMUNITY UPDATE 14 DESEMBER",
+          "visual": "layar"
+        },
+        {
+          "t": "0:12",
+          "teks": "SWEN VINCKE MAIN LANGSUNG",
+          "visual": "panggung"
+        },
+        {
+          "t": "0:17",
+          "teks": "TANPA EDIT",
+          "visual": "layar"
+        },
+        {
+          "t": "0:22",
+          "teks": "PAX EAST, 22 APRIL 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:29",
+          "teks": "TANGGAL RILIS: BELUM ADA",
+          "visual": "kalender"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A fantasy RPG knight standing on a cliff overlooking a glowing kingdom, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A big conference stage with giant screens and an audience, backs to the camera, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A glowing fantasy sword and a magic book on a stone table, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A wall calendar with a circled date next to a gaming setup, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A person watching a livestream on a laptop with a headset on, face turned away, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends excitedly watching a big screen together, faces turned away, no text"
+        }
+      ],
+      "caption": "Divinity akhirnya tampil lewat 90 menit gameplay langsung tanpa edit! 🗡️ Larian Studios mengumumkannya lewat community update pada 14 Desember 2026. Swen Vincke akan memainkan game ini secara real time di atas panggung PAX East, Boston, pada 22 April 2027. Acaranya juga akan disiarkan langsung buat yang tidak hadir. Belum ada tanggal rilis yang diumumkan bersamaan dengan pengumuman ini. Kamu paling berharap apa dari game baru Larian? Tulis di komentar dan tag temen RPG-mu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#divinity",
+        "#larianstudios",
+        "#rpg",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/divinity-first-live-gameplay-reveal-pax-east-april-22-2027/"
+        },
+        {
+          "nama": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21947-divinity-gameplay-showcase-new-larian-studios-game-pax-east"
+        },
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/general/news/larian-divinity-pax-east-gameplay-reveal-2027"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29962/larians-next-game-divinity-to-be-revealed-at-pax-east-in-april-2027"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton siaran gameplay dengan suara jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Larian siap pamerin Divinity sembilan puluh menit penuh!",
+        "Pengumumannya lewat community update tanggal empat belas Desember.",
+        "Swen Vincke bakal main langsung di atas panggung.",
+        "Tanpa diedit, murni gameplay real time!",
+        "Tempatnya PAX East di Boston.",
+        "Tanggalnya dua puluh dua April dua ribu dua puluh tujuh.",
+        "Yang nggak datang tetap bisa nonton lewat siaran langsung.",
+        "Soal tanggal rilis game-nya, Larian belum kasih kabar.",
+        "Jadi sabar dulu, siapin popcorn aja!",
+        "Kamu penasaran sama Divinity? Tulis di komentar!",
+        "Tag temen RPG-mu buat nonton sembilan puluh menit itu!"
+      ],
+      "subtitle": [
+        "Larian siap pamerin Divinity 90 menit penuh!",
+        "Pengumumannya lewat community update tanggal 14 Desember.",
+        "Swen Vincke bakal main langsung di atas panggung.",
+        "Tanpa diedit, murni gameplay real time!",
+        "Tempatnya PAX East di Boston.",
+        "Tanggalnya 22 April 2027.",
+        "Yang nggak datang tetap bisa nonton lewat siaran langsung.",
+        "Soal tanggal rilis game-nya, Larian belum kasih kabar.",
+        "Jadi sabar dulu, siapin popcorn aja!",
+        "Kamu penasaran sama Divinity? Tulis di komentar!",
+        "Tag temen RPG-mu buat nonton 90 menit itu!"
+      ],
+      "hook_layar": "GAMEPLAY ASLI, TANPA EDIT!",
+      "durasi_detik": 33
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Spek PC Final Fantasy VII Revelation: SSD 250 GB, Windows 11 wajib",
+      "ringkasan": "Square Enix umumkan spek PC Final Fantasy VII Revelation: minimum RTX 2060, 16 GB RAM, Windows 11, dan SSD 250 GB. Game rilis April 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "Final Fantasy VII Revelation di PC butuh SSD 250 GB, ini spek lengkapnya",
+        "layar": "SPEK PC AKHIRNYA KELUAR!",
+        "visual": "layar PC dengan bar penyimpanan hampir penuh",
+        "tiga_detik": "Siapin SSD kosong dua ratus lima puluh giga!"
+      },
+      "judul_cover": "*SPEK PC FF7 REVELATION* KELUAR, SIAPIN SSD *250 GB!*",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SSD 250 GB!",
+          "visual": "bar penyimpanan"
+        },
+        {
+          "t": "0:06",
+          "teks": "MINIMUM: RTX 2060",
+          "visual": "GPU"
+        },
+        {
+          "t": "0:12",
+          "teks": "60 FPS: RTX 3060",
+          "visual": "layar PC"
+        },
+        {
+          "t": "0:18",
+          "teks": "4K: RTX 5070 TI",
+          "visual": "monitor 4K"
+        },
+        {
+          "t": "0:24",
+          "teks": "WINDOWS 11, RAM 16 GB",
+          "visual": "PC"
+        },
+        {
+          "t": "0:30",
+          "teks": "RILIS APRIL 2027",
+          "visual": "kalender"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Final Fantasy VII Revelation",
+          "prompt": "A gaming PC with a nearly full storage bar on a monitor, neon lights, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Final Fantasy VII Revelation",
+          "trailer": true,
+          "prompt": "A futuristic fantasy city at night with glowing lights, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A graphics card close-up with RGB lighting, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Final Fantasy VII Revelation",
+          "prompt": "A large 4K monitor in a dark gaming room, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A computer SSD drive being installed in a PC, close-up, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Final Fantasy VII Revelation",
+          "prompt": "A wall calendar on a desk next to a gaming setup, no text"
+        }
+      ],
+      "caption": "Siapin SSD kosong 250 GB, soalnya spek PC Final Fantasy VII Revelation sudah keluar! 💾 Square Enix mengumumkan tiga tingkat spek. Minimum untuk Full HD 30 FPS: RTX 2060 atau RX 6600. Rekomendasi 1080p 60 FPS: RTX 3060. Untuk 4K 60 FPS: RTX 5070 Ti. Semua butuh Windows 11, RAM 16 GB, dan SSD 250 GB. Game ini rilis April 2027. PC kamu masuk tingkat yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#finalfantasy7",
+        "#ff7revelation",
+        "#spekpc",
+        "#gamingindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "VideoCardz",
+          "url": "https://videocardz.com/newz/final-fantasy-vii-revelation-pc-specs-revealed-requires-250-gb-ssd-and-rtx-5070-ti-for-4k"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/final-fantasy-vii-revelation-pc-system-requirements-250gb-ssd/"
+        },
+        {
+          "nama": "KitGuru",
+          "url": "https://www.kitguru.net/gaming/joao-silva/final-fantasy-vii-revelation-pc-specs-revealed-ahead-of-april-2027-launch/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat main di PC sambil nunggu rilisnya.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Siapin SSD kosong dua ratus lima puluh giga!",
+        "Square Enix buka spek PC Final Fantasy Tujuh Revelation.",
+        "Minimumnya cukup RTX dua ribu enam puluh.",
+        "Itu untuk resolusi Full HD, tiga puluh FPS.",
+        "Mau enam puluh FPS? Rekomendasinya RTX tiga ribu enam puluh.",
+        "Mau empat K? Siapin RTX lima ribu tujuh puluh Ti!",
+        "Semua tingkat butuh Windows sebelas dan RAM enam belas giga.",
+        "Ruangnya naik dari Rebirth, yang cuma seratus lima puluh lima giga.",
+        "Galeri foto kamu siap-siap ngungsi!",
+        "Gamenya rilis April dua ribu dua puluh tujuh.",
+        "Tag temen yang harus kosongin SSD dulu!"
+      ],
+      "subtitle": [
+        "Siapin SSD kosong 250 GB!",
+        "Square Enix buka spek PC Final Fantasy VII Revelation.",
+        "Minimumnya cukup RTX 2060.",
+        "Itu untuk resolusi Full HD, 30 FPS.",
+        "Mau 60 FPS? Rekomendasinya RTX 3060.",
+        "Mau 4K? Siapin RTX 5070 Ti!",
+        "Semua tingkat butuh Windows 11 dan RAM 16 GB.",
+        "Ruangnya naik dari Rebirth, yang cuma 155 GB.",
+        "Galeri foto kamu siap-siap ngungsi!",
+        "Gamenya rilis April 2027.",
+        "Tag temen yang harus kosongin SSD dulu!"
+      ],
+      "hook_layar": "SPEK PC AKHIRNYA KELUAR!",
+      "durasi_detik": 36
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Honkai: Star Rail 4.8 rilis 23 Desember, Ellen Zenless Zone Zero mampir",
+      "ringkasan": "Honkai: Star Rail versi 4.8 Traveler from the Film Reel rilis 23 Desember lewat kolaborasi dengan Zenless Zone Zero, membawa Ellen dan Astra Yao sebagai karakter playable.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Honkai: Star Rail 4.8 hadir 23 Desember dengan tamu dari Zenless",
+        "layar": "KOLABORASI BESAR 23 DESEMBER!",
+        "visual": "karakter anime berambut putih dengan latar bintang",
+        "tiga_detik": "Ellen dari Zenless Zone Zero mampir ke Star Rail!"
+      },
+      "judul_cover": "*HONKAI: STAR RAIL 4.8* RILIS 23 DESEMBER, *KOLAB ZENLESS* BAWA ELLEN!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ELLEN MAMPIR!",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:06",
+          "teks": "VERSI 4.8: 23 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:12",
+          "teks": "KOLAB ZENLESS ZONE ZERO",
+          "visual": "logo kolab"
+        },
+        {
+          "t": "0:17",
+          "teks": "ELLEN + ASTRA YAO",
+          "visual": "duo karakter"
+        },
+        {
+          "t": "0:23",
+          "teks": "PS5, PC, HP",
+          "visual": "perangkat"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Honkai: Star Rail",
+          "prompt": "A gamer on a phone with colorful sci-fi starry lights reflecting on the face, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Honkai: Star Rail",
+          "trailer": true,
+          "prompt": "A glowing train traveling through outer space, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Honkai: Star Rail",
+          "prompt": "Two bright portals merging into one in a starry sky, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A phone, console controller and gaming PC side by side on a desk, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Honkai: Star Rail",
+          "prompt": "Sparkling blue gems floating over a night sky, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends looking at a phone together and smiling, faces turned away, no text"
+        }
+      ],
+      "caption": "Ellen dari Zenless Zone Zero mampir ke Honkai: Star Rail! ✨ Versi 4.8 bertajuk Traveler from the Film Reel rilis 23 Desember di PS5, PC, dan HP lewat kolaborasi spesial dengan Zenless Zone Zero. Ellen dan Astra Yao hadir sebagai karakter yang bisa dimainkan. Karakter untuk versi 5.0 juga sudah mulai di-tease. Kamu mau tarik siapa duluan? Tulis di komentar dan tag temen Trailblazer-mu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#honkaistarrail",
+        "#hsr",
+        "#zenlesszonezero",
+        "#gachagame",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23"
+        },
+        {
+          "nama": "Siliconera",
+          "url": "https://www.siliconera.com/4-8-honkai-star-rail-release-date-set-and-characters-for-5-0-teased/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29938/honkai-star-rail-to-release-version-48-update-on-december-23"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat dengerin musik dan voice Star Rail dengan jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "naskah_vo": [
+        "Ellen dari Zenless Zone Zero mampir ke Star Rail!",
+        "Honkai Star Rail versi empat koma delapan rilis dua puluh tiga Desember.",
+        "Judul updatenya Traveler from the Film Reel.",
+        "Ini kolaborasi spesial dengan Zenless Zone Zero.",
+        "Ellen dan Astra Yao jadi karakter yang bisa dimainkan.",
+        "Tersedia di PS lima, PC, dan HP.",
+        "Versi lima koma nol juga sudah mulai di-tease!",
+        "Trailblazer, mulai ngumpulin Stellar Jade dari sekarang!",
+        "Kamu bakal tarik siapa duluan? Tulis di komentar!",
+        "Tag temen Trailblazer yang mau ketemu Ellen!"
+      ],
+      "subtitle": [
+        "Ellen dari Zenless Zone Zero mampir ke Star Rail!",
+        "Honkai Star Rail versi 4.8 rilis 23 Desember.",
+        "Judul updatenya Traveler from the Film Reel.",
+        "Ini kolaborasi spesial dengan Zenless Zone Zero.",
+        "Ellen dan Astra Yao jadi karakter yang bisa dimainkan.",
+        "Tersedia di PS5, PC, dan HP.",
+        "Versi 5.0 juga sudah mulai di-tease!",
+        "Trailblazer, mulai ngumpulin Stellar Jade dari sekarang!",
+        "Kamu bakal tarik siapa duluan? Tulis di komentar!",
+        "Tag temen Trailblazer yang mau ketemu Ellen!"
+      ],
+      "hook_layar": "KOLABORASI BESAR 23 DESEMBER!",
+      "durasi_detik": 32
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri Game",
+      "judul": "Server Escape from Tarkov mati lebih dari sehari tanpa kepastian",
+      "ringkasan": "Battlestate Games mematikan server Escape from Tarkov sejak 13 Desember untuk maintenance sekitar 6 jam, lalu memperpanjangnya tanpa batas waktu. Semua pemain dijanjikan kompensasi.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Tarkov offline tanpa kabar kapan nyala, kompensasi sudah dijanjikan",
+        "layar": "MAINTENANCE TANPA BATAS!",
+        "visual": "layar loading game yang macet",
+        "tiga_detik": "Server Tarkov mati hampir sehari penuh!"
+      },
+      "judul_cover": "*SERVER ESCAPE FROM TARKOV* MATI TOTAL, *MAINTENANCE TANPA BATAS WAKTU!*",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SERVER TARKOV MATI!",
+          "visual": "layar"
+        },
+        {
+          "t": "0:06",
+          "teks": "13 DESEMBER: MAINTENANCE",
+          "visual": "jam"
+        },
+        {
+          "t": "0:12",
+          "teks": "RENCANA 6 JAM, LALU?",
+          "visual": "jam"
+        },
+        {
+          "t": "0:17",
+          "teks": "DIPERPANJANG TANPA BATAS",
+          "visual": "layar"
+        },
+        {
+          "t": "0:24",
+          "teks": "KOMPENSASI DIJANJIKAN",
+          "visual": "hadiah"
+        },
+        {
+          "t": "0:30",
+          "teks": "TAG TEMENMU!",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Escape from Tarkov",
+          "prompt": "A dark room with a gamer staring at a PC showing a frozen loading screen, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A server room with blinking lights and a technician maintenance sign blurred, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A clock on a wall at night with a gamer waiting in the background, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Escape from Tarkov",
+          "prompt": "Lines of code on a monitor in a dark office, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A wrapped gift box glowing on a desk next to a gaming keyboard, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A group of friends at gaming PCs looking disappointed together, faces turned away, no text"
+        }
+      ],
+      "caption": "Server Escape from Tarkov mati hampir sehari penuh dan belum ada kabar kapan nyala! ⏳ Battlestate Games mematikan server pada 13 Desember untuk maintenance sekitar 6 jam, tapi beberapa jam kemudian memperpanjangnya tanpa batas waktu. Mode offline ikut mati karena tetap butuh koneksi ke server. Katanya direktur game menyebut ada masalah teknis di backend, dan profil pemain disebut aman. Semua pemain dijanjikan kompensasi. Kamu terdampak juga? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#escapefromtarkov",
+        "#tarkov",
+        "#gamingindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/29965/escape-from-tarkov-servers-down-indefinitely-after-maintenance-overrun"
+        },
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Escape-from-Tarkov-down-indefinitely-as-maintenance-overruns.1478698.0.html"
+        },
+        {
+          "nama": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23565-the-escape-from-tarkov-servers-have-been-taken-offline-indefinitely"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat bidik cepat pas servernya akhirnya nyala.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Server Tarkov mati hampir sehari penuh!",
+        "Battlestate Games matiin server tanggal tiga belas Desember.",
+        "Awalnya cuma maintenance sekitar enam jam.",
+        "Empat jam kemudian, diperpanjang tanpa batas waktu!",
+        "Mode offline juga ikut mati, soalnya tetap butuh koneksi server.",
+        "Direktur game katanya menyebut ada masalah teknis di backend.",
+        "Profil pemain disebut aman.",
+        "Semua pemain dijanjikan kompensasi, tapi detailnya belum ada.",
+        "Sabar ya, kayak antri tiket konser!",
+        "Kamu main Tarkov juga? Tulis di komentar!",
+        "Tag temen yang lagi nungguin server Tarkov nyala!"
+      ],
+      "subtitle": [
+        "Server Tarkov mati hampir sehari penuh!",
+        "Battlestate Games matiin server tanggal 13 Desember.",
+        "Awalnya cuma maintenance sekitar 6 jam.",
+        "4 jam kemudian, diperpanjang tanpa batas waktu!",
+        "Mode offline juga ikut mati, soalnya tetap butuh koneksi server.",
+        "Direktur game katanya menyebut ada masalah teknis di backend.",
+        "Profil pemain disebut aman.",
+        "Semua pemain dijanjikan kompensasi, tapi detailnya belum ada.",
+        "Sabar ya, kayak antri tiket konser!",
+        "Kamu main Tarkov juga? Tulis di komentar!",
+        "Tag temen yang lagi nungguin server Tarkov nyala!"
+      ],
+      "hook_layar": "MAINTENANCE TANPA BATAS!",
+      "durasi_detik": 31
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri Game",
+      "judul": "Data akun EVE Online dibobol, email dan nama karakter ikut bocor",
+      "ringkasan": "Fenris Creations (dulu CCP Games) mengungkap kebocoran data akun EVE Online dan EVE Vanguard: email, username, nama karakter, dan pada sebagian akun nama lengkap serta tanggal lahir. Password dan data pembayaran tidak terlibat.",
+      "status_fakta": "resmi",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "Akun EVE Online bocor, begini yang perlu kamu lakukan",
+        "layar": "EMAIL PEMAIN BOCOR!",
+        "visual": "layar login dengan ikon gembok terbuka",
+        "tiga_detik": "Data pemain EVE Online dibobol hacker!"
+      },
+      "judul_cover": "*DATA AKUN EVE ONLINE* BOCOR, *EMAIL DAN NAMA* PEMAIN IKUT KENA!",
+      "skor_viral": 6,
+      "jam_posting": "08:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DATA EVE BOCOR!",
+          "visual": "gembok"
+        },
+        {
+          "t": "0:06",
+          "teks": "FENRIS CREATIONS = CCP",
+          "visual": "logo"
+        },
+        {
+          "t": "0:12",
+          "teks": "HACKER MASUK 5 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:18",
+          "teks": "EMAIL, USERNAME, KARAKTER",
+          "visual": "daftar"
+        },
+        {
+          "t": "0:25",
+          "teks": "PASSWORD AMAN",
+          "visual": "gembok"
+        },
+        {
+          "t": "0:31",
+          "teks": "NYALAKAN 2FA!",
+          "visual": "ponsel"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "EVE Online",
+          "prompt": "A hooded figure silhouette at a computer in a dark room with green code lights, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "EVE Online",
+          "trailer": true,
+          "prompt": "A spaceship fleet in a colorful nebula, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A calendar page and a magnifying glass over a laptop, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A computer screen showing blurred personal data cards, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A smartphone showing a two-step verification screen on a desk, no text"
+        },
+        {
+          "kalimat": 10,
+          "game": "EVE Online",
+          "prompt": "Friends at gaming PCs with headsets, faces turned away, no text"
+        }
+      ],
+      "caption": "Akun EVE Online bocor, begini yang perlu kamu lakukan! 🔐 Fenris Creations, studio yang dulu bernama CCP Games, mengungkap kebocoran data akun EVE Online dan EVE Vanguard. Penyerang mendapat kredensial internal pada 5 Desember dan baru ketahuan 9 Desember. Data yang bocor: email, username, dan nama karakter, plus nama lengkap dan tanggal lahir di sebagian akun lama. Password dan data pembayaran tidak terlibat. Aktifkan verifikasi dua langkah ya. Kamu udah pasang belum? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#eveonline",
+        "#dataleak",
+        "#keamanan",
+        "#gamingindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355779/fenris-creations-confirms-eve-online-and-eve-vanguard-account-data-breach"
+        },
+        {
+          "nama": "TEISS",
+          "url": "https://www.teiss.co.uk/news/eve-online-developer-says-breach-exposed-data-linking-players-characters-to-real-identities-18622"
+        },
+        {
+          "nama": "MMOs.com",
+          "url": "https://mmos.com/news/eve-online-data-breach-exposes-player-identities-spy-networks-at-risk"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat main lagi setelah beres amankan akun.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "naskah_vo": [
+        "Data pemain EVE Online dibobol hacker!",
+        "Studionya sekarang bernama Fenris Creations, dulunya CCP Games.",
+        "Hacker dapat kredensial internal lewat salah satu situs mereka.",
+        "Baru ketahuan empat hari kemudian, tanggal sembilan Desember.",
+        "Yang bocor: email, username, dan nama karakter.",
+        "Sebagian akun juga bocor nama lengkap dan tanggal lahir.",
+        "Kebanyakan akun yang dibuat sebelum Juni dua ribu sembilan belas.",
+        "Kabar baiknya, password dan data pembayaran tidak ikut.",
+        "Pemain disarankan nyalain verifikasi dua langkah.",
+        "Jangan klik link email aneh, ya!",
+        "Kamu udah aktifin dua langkah belum? Tulis di komentar!",
+        "Tag temen yang main EVE biar data mereka aman!"
+      ],
+      "subtitle": [
+        "Data pemain EVE Online dibobol hacker!",
+        "Studionya sekarang bernama Fenris Creations, dulunya CCP Games.",
+        "Hacker dapat kredensial internal lewat salah satu situs mereka.",
+        "Baru ketahuan 4 hari kemudian, tanggal 9 Desember.",
+        "Yang bocor: email, username, dan nama karakter.",
+        "Sebagian akun juga bocor nama lengkap dan tanggal lahir.",
+        "Kebanyakan akun yang dibuat sebelum Juni 2019.",
+        "Kabar baiknya, password dan data pembayaran tidak ikut.",
+        "Pemain disarankan nyalain verifikasi dua langkah.",
+        "Jangan klik link email aneh, ya!",
+        "Kamu udah aktifin dua langkah belum? Tulis di komentar!",
+        "Tag temen yang main EVE biar data mereka aman!"
+      ],
+      "hook_layar": "EMAIL PEMAIN BOCOR!",
+      "durasi_detik": 37
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Commandos: Origins edisi Deluxe mendarat di konsol Nintendo terbaru 15 Desember",
+      "ringkasan": "Commandos: Origins edisi Deluxe rilis digital di Nintendo Switch 2 pada 15 Desember 2026, dengan kontrol mouse Joy-Con 2 dan co-op dua pemain.",
+      "status_fakta": "resmi",
+      "judul_cover": "*COMMANDOS: ORIGINS* AKHIRNYA MENDARAT DI *SWITCH 2* HARI INI!",
+      "hook_layar": "STRATEGI PERANG DI SWITCH 2!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Commandos: Origins",
+          "n": 0,
+          "prompt": "A small elite commando squad sneaking across a World War II battlefield at dusk, no text"
+        },
+        "lingkaran": {
+          "game": "Commandos: Origins",
+          "n": 2,
+          "prompt": "A soldier silhouette on a hill in a war landscape, no text"
+        }
+      },
+      "caption": "Strategi taktis ala Perang Dunia II akhirnya mampir ke Switch 2! 🎖️ Commandos: Origins edisi Deluxe rilis digital di Nintendo Switch 2 pada 15 Desember 2026. Edisi ini berisi game dasar, enam skin Commando dari Commandos 2, template 3D printing untuk Green Beret, kalender digital, dan soundtrack orisinal 15 lagu. Dua ekspansi, Shadows over Crete dan No Man Left Behind, tersedia sejak hari pertama sebagai pembelian terpisah. Versi ini membawa kontrol mouse lewat Joy-Con 2 dan co-op dua pemain. Harganya 59,99 dolar AS di Amerika Serikat. Kamu lebih suka main strategi pakai mouse atau stik? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#commandos",
+        "#nintendoswitch2",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/commandos-origins-deluxe-edition-coming-to-switch-2-on-december-15"
+        },
+        {
+          "nama": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/commandos-origins-deluxe-edition-announced-for-nintendo-switch-2/"
+        },
+        {
+          "nama": "Whats It Like",
+          "url": "https://www.whatsitlike.com.au/commandos-origins-deploys-on-nintendo-switch-2-on-december-15/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse buat main game strategi taktis di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Langganan Xbox tutup 2026 dengan gelombang terakhir, DLC Bethesda ikut untuk pertama kali",
+      "ringkasan": "Gelombang terakhir Game Pass 2026 (15-17 Desember) membawa Doki Doki Literature Club Plus!, Luna Abyss, Echo Generation 2, dan enam DLC Bethesda untuk pertama kalinya.",
+      "status_fakta": "resmi",
+      "judul_cover": "*GAME PASS* TUTUP 2026 DENGAN *DLC BETHESDA* PERTAMA KALINYA!",
+      "hook_layar": "DLC MASUK GAME PASS!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Starfield",
+          "n": 0,
+          "prompt": "A lone astronaut walking on a rocky alien planet under a huge sun, no text"
+        },
+        "lingkaran": {
+          "game": "DOOM Eternal",
+          "n": 1,
+          "prompt": "A futuristic armored soldier in a red cavern, no text"
+        }
+      },
+      "caption": "Game Pass tutup tahun dengan kejutan: DLC ikut masuk untuk pertama kalinya! 🎮 Gelombang terakhir 2026 berlaku 15 sampai 17 Desember, dan kabarnya tidak ada pengumuman lagi sampai Januari 2027. Tanggal 15 Desember hadir Doki Doki Literature Club Plus! dan Luna Abyss. Tanggal 17 Desember menyusul Echo Generation 2. Selain itu enam DLC Bethesda ikut masuk, termasuk Starfield: Shattered Space, DOOM Eternal: The Ancient Gods, dan Prey: Mooncrash, bertepatan dengan ulang tahun ke-40 Bethesda. Jumlah total game berbeda antar media, jadi cek Xbox Wire untuk daftar resminya. DLC mana yang bakal kamu sikat duluan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamepass",
+        "#xbox",
+        "#bethesda",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Neowin",
+          "url": "https://www.neowin.net/news/xbox-game-pass-final-wave-of-2026-brings-14-games-and-bethesda-expansions/"
+        },
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/subscription-news/the-final-game-pass-additions-for-2026-have-been-revealed-is-xbox-seeing-out-the-year-in-style/"
+        },
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/xbox-game-pass-coming-soon-wave-1-december-2026"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat tenggelam di game-game baru Game Pass.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Sale Game Awards di Xbox Store berakhir 16 Desember, Gears of War: E-Day sampai Control Resonant diskon",
+      "ringkasan": "Xbox Store menggelar The Game Awards Sale sampai 16 Desember 2026 dengan diskon untuk Resident Evil Requiem, Gears of War: E-Day, dan Control Resonant.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DISKON GAME AWARDS* DI XBOX TINGGAL SAMPAI *16 DESEMBER!*",
+      "hook_layar": "DISKON SEGERA BERAKHIR!",
+      "skor_viral": 5,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Resident Evil Requiem",
+          "n": 0,
+          "prompt": "A dark corridor in a survival horror game setting with flickering lights, no text"
+        },
+        "lingkaran": {
+          "game": "Resident Evil Requiem",
+          "n": 2,
+          "prompt": "A flashlight beam in a dim hallway, no text"
+        }
+      },
+      "caption": "Sale Game Awards di Xbox tinggal sebentar lagi! ⏰ The Game Awards Sale di Xbox Store berlangsung sampai 16 Desember 2026. Beberapa judul yang ikut diskon antara lain Resident Evil Requiem, Gears of War: E-Day, dan Control Resonant. Besaran diskon bisa berbeda tiap judul dan tiap sumber, ada yang menyebut sampai 60 persen, ada yang menyebut sampai 90 persen. Harga di Indonesia bisa berbeda dari harga di luar negeri, jadi cek dulu langsung di Xbox Store. Ada game yang sudah lama masuk wishlist kamu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#xbox",
+        "#diskongame",
+        "#gamesale",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/the-game-awards-2026-xbox-sale"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/features/25plus-of-the-best-discounted-games-from-xboxs-game-awards-sale"
+        },
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/deal/xbox-store-game-awards-sale/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar suasana game horor dan aksi makin kerasa.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Dome Keeper, roguelike tambang dari PC, akhirnya hadir di PS5 dan konsol hibrida Nintendo",
+      "ringkasan": "Dome Keeper dari Bippinbits (publisher Raw Fury) rilis di PS5 dan Nintendo Switch pada 14 Desember 2026, setelah lebih dulu ada di PC sejak 2022.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DOME KEEPER* ROGUELIKE TAMBANG HADIR DI *PS5* DAN *SWITCH!*",
+      "hook_layar": "GALI TERUS DI PS5 & SWITCH!",
+      "skor_viral": 5,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Dome Keeper",
+          "n": 0,
+          "prompt": "A small miner digging underground tunnels beneath a glass dome on an alien planet, no text"
+        },
+        "lingkaran": {
+          "game": "Dome Keeper",
+          "n": 2,
+          "prompt": "A glowing underground cave with crystals, no text"
+        }
+      },
+      "caption": "Roguelike tambang favorit PC ini akhirnya mampir ke konsol! ⛏️ Dome Keeper rilis di PS5 dan Nintendo Switch pada 14 Desember 2026. Game buatan Bippinbits dengan publisher Raw Fury ini pertama kali rilis di PC lewat Steam pada 27 September 2022. Sebelumnya game ini juga sudah hadir di Xbox Series, iOS, dan Android. Gamenya mengajak kamu menggali sumber daya di bawah tanah, lalu kembali ke kubah untuk bertahan dari serangan monster. Cocok buat kamu yang suka loop main singkat tapi bikin ketagihan. Kamu main di platform mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#domekeeper",
+        "#roguelike",
+        "#nintendoswitch",
+        "#ps5",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/dome-keeper-coming-to-ps5-switch-on-december-14"
+        },
+        {
+          "nama": "VGChartz",
+          "url": "https://www.vgchartz.com/article/469645/dome-keeper-launches-december-14-for-ps5-and-switch/"
+        },
+        {
+          "nama": "Steam News",
+          "url": "https://store.steampowered.com/news/group/6888061/view/708914425087657939"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset biar suara tambang dan serangan monster makin kerasa.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Winterfest Fortnite 2026 bocor mulai 17 Desember, katanya ada sekitar 11 item gratis",
+      "ringkasan": "Menurut bocoran dataminer, Winterfest Fortnite 2026 berjalan 17 Desember sampai 7 Januari 2027 dengan sekitar 11 item kosmetik gratis. Belum ada pengumuman resmi dari Epic.",
+      "status_fakta": "rumor",
+      "judul_cover": "*WINTERFEST FORTNITE* KATANYA MULAI 17 DESEMBER, ADA *ITEM GRATIS!*",
+      "hook_layar": "MASIH BOCORAN, BELUM RESMI!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A snowy cozy winter cabin with colorful festive lights and wrapped gifts at night, cinematic, no text"
+        },
+        "lingkaran": {
+          "prompt": "A wrapped present with a glowing ribbon in the snow, no text"
+        }
+      },
+      "caption": "Winterfest Fortnite katanya segera balik, tapi ini masih bocoran! ❄️ Menurut dataminer HYPEX dan ShiinaBR, Winterfest 2026 berjalan dari 17 Desember 2026 sampai 7 Januari 2027. Belum ada pengumuman resmi dari Epic Games, jadi anggap ini rumor dulu. Bocorannya menyebut sekitar 11 kosmetik gratis: dua outfit, dua pickaxe, dua Back Bling, satu contrail, satu emoji, dan tiga spray. Winterfest Cabin juga diperkirakan kembali dengan satu hadiah gratis tiap hari. Hati-hati dengan situs generator skin gratis, itu penipuan. Kosmetik mana yang paling kamu tunggu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fortnite",
+        "#winterfest",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Player.One",
+          "url": "https://www.player.one/fortnite-winterfest-2026-leaks-reveal-two-free-skins-daily-presents-return-cabin-164778"
+        },
+        {
+          "nama": "Pro Game Guides",
+          "url": "https://progameguides.com/fortnite/fortnite-winterfest/"
+        },
+        {
+          "nama": "Gamsgo",
+          "url": "https://www.gamsgo.com/blog/fortnite-winterfest-2026"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse buat main Fortnite di PC dengan bidikan lebih enak.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    }
+  ]
+}
