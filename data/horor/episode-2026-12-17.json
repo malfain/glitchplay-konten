@@ -265,10 +265,7 @@
       ]
     }
   ],
-  "thumb": {
-    "teks": "JANGAN BALAS *KENTONGAN!*",
-    "kutipan": "Kurang satu"
-  },
+  "thumb": "video/horor/episode-2026-12-17.png",
   "akhir": {
     "big": "Kalau kentongan itu berbunyi... kamu *balas* nggak?",
     "channel": "Glitchplay Mistis",
@@ -299,5 +296,8 @@
       "Adegan/param/beat ada di tabel; tepat satu bagian pisah:true (Yang mengabsen); blok thumb ada; hantu hanya sekilas/suara; narator tanpa close-up.",
       "Plot baru, bukan kompilasi Short; twist (nama berikutnya diabsen narator) berbeda dari Short 10-15 Des; 6 bagian, jumlah kata & baris sesuai."
     ]
-  }
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-tiktok.mp4",
+  "video_durasi": 454.2
 }
