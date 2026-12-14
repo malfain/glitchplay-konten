@@ -12,6 +12,7 @@ import { ChannelIcon, channelIconSchema, OceanStory, oceanStorySchema, type Ocea
 import { Horor3D, horor3DSchema, HororThumb, type Horor3DProps } from "./Horor3D";
 import { ParaNabiScene, type ParaNabiKind } from "./ParaNabiScene";
 import { BerkasCover, BerkasKasus, BerkasPortrait, berkasSchema, portraitSchema, type BerkasProps } from "./BerkasKasus";
+import { DokumenterThumb, DokumenterWide, dokSchema, type DokProps } from "./DokumenterWide";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -42,6 +43,16 @@ const hororDefault: Horor3DProps = {
   lines: [{ text: "Tiga bulan lalu, aku pindah.", start: 2, end: 3.6, words: [{ w: "Tiga", s: 2, e: 2.3 }, { w: "bulan", s: 2.3, e: 2.6 }, { w: "lalu,", s: 2.6, e: 2.9 }, { w: "aku", s: 2.9, e: 3.1 }, { w: "pindah.", s: 3.1, e: 3.6 }] }],
   beats: { flicks: [], knocks: [], bangs: [], glitches: [], swings: [], walk: null, glimpses: [], run: null, pound: [], padam: 0, kunci: 0, matiin: 0, whisper: 5, cut: 6, endStart: 6 },
   ending: { big: "Kamu berani tidur *malam ini?*", sub: "Glitchplay Mistis", channel: "Glitchplay Mistis", handle: "", tagline: "Cerita baru setiap minggu" },
+};
+
+const dokDefault: DokProps = {
+  audio: null, total: 12, title: "Sejarah Islam Masuk ke Indonesia", seri: "Glitchplay Dokumenter",
+  chapters: [{ no: 1, judul: "Tanpa Perang?", t: 0, d: 0 }],
+  scenes: [{ id: "nisan", p: { gaya: "leran", sinar: true }, start: 0, end: 6, k: 0, lines: [0], bab: 1 }, { id: "peta_samudra", p: { rute: ["arab", "cina"] }, start: 6, end: 10, k: 1, lines: [], bab: 1 }],
+  lines: [{ text: "Tidak ada pasukan besar.", start: 0.7, end: 2.4, bab: 1, caps: [{ s: 0.7, e: 2.4, w: [{ w: "Tidak", s: 0.7, e: 1.0 }, { w: "ada", s: 1.0, e: 1.3 }, { w: "pasukan", s: 1.3, e: 1.9 }, { w: "besar.", s: 1.9, e: 2.4 }] }] }],
+  beats: { cut: 10, endStart: 10, fileCard: 11 },
+  ending: { big: "Subscribe *Glitchplay*", sub: "", channel: "Glitchplay" },
+  thumb: { teks: "TANPA *PERANG?*", label: "1.000 tahun lalu", sub: "Bagaimana Islam Sampai ke Nusantara", adegan: "nisan", p: { gaya: "leran" } },
 };
 
 const berkasDefault: BerkasProps = {
@@ -194,6 +205,10 @@ export const RemotionRoot: React.FC = () => {
     {/* Season 3 "Kisah Para Nabi" scene preview: npx remotion still ParaNabiTest out.png --props='{"kind":"bahtera"}' --frame=90 */}
     <Composition id="ParaNabiTest" component={ParaNabiScene} durationInFrames={240} fps={30} width={1080} height={1920}
       defaultProps={{ kind: "bahtera" as ParaNabiKind, index: 0, dur: 8 }} />
+    {/* Glitchplay Dokumenter (tools/dokumenter.py): long 16:9 documentary + its 1280x720 thumbnail */}
+    <Composition id="DokumenterWide" component={DokumenterWide} durationInFrames={300} fps={30} width={1920} height={1080} schema={dokSchema}
+      calculateMetadata={({ props }: { props: DokProps }) => ({ durationInFrames: Math.max(30, Math.ceil(props.total * 30)) })} defaultProps={dokDefault} />
+    <Still id="DokumenterThumb" component={DokumenterThumb} width={1280} height={720} schema={dokSchema} defaultProps={dokDefault} />
     <Still id="ChannelBannerMix" component={ChannelBannerMix} width={2560} height={1440} />
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
     <Still id="AnimalTest" component={AnimalTest} width={800} height={800} defaultProps={{ who: "whale" }} />
