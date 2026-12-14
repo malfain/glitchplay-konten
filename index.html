@@ -357,6 +357,19 @@
   select:active { background-color: var(--card-2); }
   select option { background: var(--card); color: var(--text); }
   .item { background: var(--card); border: 0; border-radius: var(--r-lg); margin-bottom: 20px; overflow: hidden; }
+  /* video panjang (YouTube Glitchplay 16:9): the doc + the weekly Jejak Walisongo series */
+  .vp { margin-bottom: 20px; }
+  .vp h3 { margin: 4px 0 10px; font: 600 17px/22px var(--font-display); }
+  .vp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .vp-ep { background: var(--card); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .vp-ep .n { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .vp-ep b { font-size: 15px; line-height: 19px; }
+  .vp-ep .st { font-size: 12px; line-height: 16px; color: var(--muted); }
+  .vp-ep .st.ok { color: var(--green); }
+  .vp-ep .bar { height: 4px; border-radius: 2px; background: var(--card-2); overflow: hidden; }
+  .vp-ep .bar i { display: block; height: 100%; background: var(--tint); }
+  .vp-ep .dl { height: 30px; font-size: 13px; padding: 0 10px; align-self: flex-start; }
+  .vp-ep img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
   .item-head { padding: 16px; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
   .t2 { font: 500 12px/1 var(--font); letter-spacing: 0; height: 22px; display: inline-flex; align-items: center; padding: 0 9px; border-radius: 999px; background: var(--card-2); color: var(--muted); }
@@ -601,6 +614,10 @@
       <div class="small muted">Shift berikutnya mulai dalam</div>
       <div class="count mono" id="countdown">--:--:--</div>
       <div class="small muted" id="nextAt"></div>
+    </div>
+    <div class="card" id="vpJadwalCard" hidden>
+      <h3>🎞️ Video Panjang YouTube Glitchplay</h3>
+      <div id="vpJadwal"></div>
     </div>
     <div class="card">
       <h3>🔁 Alur Kerja</h3>
@@ -849,6 +866,13 @@ function tick() {
   $("#nextAt").textContent = n.toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Jakarta" }) + ", 06:00 WIB";
 }
 async function renderJadwal() {
+  getJSON("data/sirah/seri-walisongo.json").then((ws) => {
+    const now = Date.now();
+    const next = (ws.episode || []).filter((e) => new Date(e.tayang).getTime() > now - 3 * 3600e3 && e.status !== "tayang").slice(0, 4);
+    if (!next.length) return;
+    $("#vpJadwal").innerHTML = next.map((e) => `<div class="hist"><span class="t" style="width:auto;min-width:92px">${esc(new Date(e.tayang).toLocaleDateString("id-ID", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Jakarta" }))} 19.00</span><span style="flex:1">${esc(ws.seri)} ${esc(e.nomor)}/9: <b>${esc(e.wali)}</b></span><span class="small muted">${vpStatus(e)}</span></div>`).join("");
+    $("#vpJadwalCard").hidden = false;
+  }).catch(() => {});
   const li = (id, d, n) => `<li><span class="step">${AGENTS[id].emoji}</span><div class="n">${n}. ${esc(AGENTS[id].nama)} <span class="muted small">· ${esc(AGENTS[id].peran)}</span></div><div class="d">${esc(d)}</div></li>`;
   $("#pipeline").innerHTML = li("bos", "Membuka shift tiap divisi, membagi tugas, menulis Kesimpulan Bos.", 1) + DIVISI.map((dv) =>
     `<li style="list-style:none;margin:14px 0 4px;font-weight:700">${esc(dv.nama)} <span class="muted small" style="font-weight:400">· ${esc(dv.sub)}</span></li>` +
@@ -994,6 +1018,43 @@ function renderItem(it, n, ctx) {
   return el;
 }
 async function renderHasil(date) {
+  await renderHasilHarian(date);
+  if (state.ch === "sirah") await renderPanjang();
+}
+
+/* ---------- video panjang Glitchplay (data/sirah/panjang.json + data/sirah/seri-walisongo.json) ---------- */
+const VP_ST = { rencana: "📝 Rencana", naskah: "✍️ Naskah", suara: "🎙️ Suara", render: "🎬 Render", terjadwal: "📅 Terjadwal", tayang: "▶️ Tayang" };
+function vpStatus(v) {
+  const s = v.suara || {};
+  const lbl = VP_ST[v.status] || esc(v.status || "rencana");
+  return v.status === "suara" ? `${lbl} ${s.selesai || 0}/${s.total || "?"} bagian` : lbl;
+}
+function vpLinks(v) {
+  const dl = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+  return (v.thumb ? `<a class="dl" href="${esc(v.thumb)}" download="${esc(v.thumb.split("/").pop())}">${dl}Thumbnail</a>` : "") +
+    (v.video ? `<a class="dl" href="${esc(v.video)}" download>${dl}Video 16:9</a>` : "") +
+    (v.youtube_url ? `<a class="dl" href="${esc(v.youtube_url)}" target="_blank" rel="noopener">▶️ YouTube</a>` : "");
+}
+async function renderPanjang() {
+  const [pj, ws] = await Promise.all([getJSON("data/sirah/panjang.json").catch(() => null), getJSON("data/sirah/seri-walisongo.json").catch(() => null)]);
+  if (state.ch !== "sirah" || (!pj && !ws)) return;
+  const box = document.createElement("section");
+  box.className = "vp";
+  const pct = (v) => { const s = v.suara || {}; return s.total ? Math.round(100 * (s.selesai || 0) / s.total) : 0; };
+  const docs = (pj?.videos || []).map((v) => `<article class="item"><div class="item-head"><div class="tags"><span class="platform yt">Glitchplay</span><span class="t2">🎞️ Video panjang 16:9 · ±${esc(v.durasi_target_menit || 30)} mnt</span><span class="t2${v.status === "tayang" || v.status === "terjadwal" ? "\" style=\"color:var(--green)" : ""}">${vpStatus(v)}</span><span class="t2">🎙️ Suara ${esc((v.suara || {}).selesai || 0)}/${esc((v.suara || {}).total || "?")}</span></div><h4>${esc(v.judul)}</h4><p>${esc(v.judul_youtube || "")}</p>${v.catatan ? `<p class="muted small" style="margin-top:6px">${esc(v.catatan)}</p>` : ""}</div>` +
+    (v.thumb ? `<img class="thumb" src="${esc(v.thumb)}" alt="Thumbnail ${esc(v.judul)}" loading="lazy">` : "") +
+    `<div class="vid-bar" style="flex-wrap:wrap;padding-bottom:16px">${vpLinks(v) || '<span class="muted small">Thumbnail & video muncul di sini setelah dirender.</span>'}</div></article>`).join("");
+  const eps = (ws?.episode || []).map((e) => {
+    const tgl = new Date(e.tayang).toLocaleDateString("id-ID", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Jakarta" });
+    return `<div class="vp-ep"><span class="n">${esc(e.nomor)}/9 · ${esc(tgl)}, 19.00</span><b>${esc(e.wali)}</b><span class="st">${esc(e.nama_asli || "")}${e.wilayah ? " · " + esc(e.wilayah) : ""}</span>` +
+      (e.thumb ? `<img src="${esc(e.thumb)}" alt="Thumbnail ${esc(e.wali)}" loading="lazy">` : "") +
+      `<span class="st${e.status === "tayang" || e.status === "terjadwal" ? " ok" : ""}">${vpStatus(e)}</span><span class="bar" title="Suara ${esc((e.suara || {}).selesai || 0)}/${esc((e.suara || {}).total || "?")}"><i style="width:${pct(e)}%"></i></span>${vpLinks(e)}</div>`;
+  }).join("");
+  box.innerHTML = `<h3>🎞️ Video Panjang</h3>${docs}` + (eps ? `<h3>🕌 ${esc(ws.seri || "Jejak Walisongo")} <span class="muted small" style="font-weight:400">· setiap Jumat 19.00 WIB</span></h3><div class="vp-grid">${eps}</div>` : "");
+  $("#list").prepend(box);
+}
+
+async function renderHasilHarian(date) {
   const ch = state.ch;
   if (ch === "glitch" && !katalog) await loadKatalog(); // product photos + the user's own affiliate links
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });

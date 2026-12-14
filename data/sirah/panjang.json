@@ -1,0 +1,21 @@
+{
+ "videos": [
+  {
+   "slug": "panjang-islam-nusantara",
+   "file": "data/sirah/panjang-islam-nusantara.json",
+   "judul": "Sejarah Islam Masuk ke Indonesia",
+   "judul_youtube": "Tanpa Perang, Kok Bisa Islam Jadi Agama Mayoritas di Indonesia? | Sejarah Islam Masuk Nusantara",
+   "durasi_target_menit": 30,
+   "status": "naskah",
+   "suara": {
+    "selesai": 0,
+    "total": 8
+   },
+   "thumb": null,
+   "video": null,
+   "youtube_url": null,
+   "tayang": null,
+   "catatan": "Naskah selesai & menunggu review; suara Gemini dibuat 2–3 bagian per hari."
+  }
+ ]
+}
