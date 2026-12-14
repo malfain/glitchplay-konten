@@ -11,15 +11,14 @@
     "kelar": 10
   },
   "kesimpulan_bos": [
-    "5 reel (WEC, FURIA Major, Duskbloods, Marathon, Witchfire) + 5 gambar (Simpsons, Forza, MH Wilds, Vitality/Yatoro, Exodus)",
-    "Urutan reel: 12:00 WEC, 19:30 FURIA, 16:00 Duskbloods, 08:00 Marathon, 21:00 Witchfire",
-    "Catatan: sea.ign.com tidak bisa dicari, jadi 5 gambar game bersumber 2+ situs lain, bukan IGN"
+    "[Anak] 2 konten hari ini: kucing (15:30) dan harimau (19:00)",
+    "[Anak] Topik Bulan diganti harimau karena sudah dipakai 21 Nov"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
-      "t": "2026-12-15T05:08:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-15T05:11:17+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -77,14 +76,14 @@
       "t": "2026-12-15T05:09:33+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Tulis naskah Bulan & kucing",
-      "t": "2026-12-15T05:09:33+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Naskah kucing & harimau siap",
+      "t": "2026-12-15T05:11:17+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] QC Eps 4-6 lolos setelah perbaikan",
-      "t": "2026-12-15T04:15:07+07:00"
+      "aktivitas": "[Anak] QC lolos, 2 konten terbit",
+      "t": "2026-12-15T05:11:17+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -163,6 +162,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T05:11:17+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-15T05:11:17+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] QC lolos, 2 konten terbit"
+    },
+    {
+      "t": "2026-12-15T05:11:17+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Naskah kucing & harimau siap"
+    },
     {
       "t": "2026-12-15T05:09:33+07:00",
       "agen": "yt_naskah",
@@ -447,23 +461,8 @@
       "t": "2026-12-14T06:10:12+07:00",
       "agen": "affiliate",
       "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-14T06:10:12+07:00",
-      "agen": "affiliate",
-      "pesan": "Pilih produk katalog"
-    },
-    {
-      "t": "2026-12-14T06:10:12+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption selesai"
-    },
-    {
-      "t": "2026-12-14T06:10:12+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption & hashtag"
     }
   ],
-  "updated_at": "2026-12-15T05:09:33+07:00",
-  "kesimpulan_t": "2026-12-14T06:10:12+07:00"
+  "updated_at": "2026-12-15T05:11:17+07:00",
+  "kesimpulan_t": "2026-12-15T05:11:17+07:00"
 }
