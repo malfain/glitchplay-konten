@@ -47,9 +47,9 @@
       "t": "2026-12-15T06:11:50+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-15",
-      "t": "2026-12-15T06:13:38+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-15T06:28:19+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T06:28:19+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-15T06:28:09+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Winterfest Fortnite 2026 bocor mul"
+    },
+    {
+      "t": "2026-12-15T06:28:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Dome Keeper, roguelike tambang dar"
+    },
+    {
+      "t": "2026-12-15T06:27:55+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Sale Game Awards di Xbox Store ber"
+    },
+    {
+      "t": "2026-12-15T06:27:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Langganan Xbox tutup 2026 dengan g"
+    },
+    {
+      "t": "2026-12-15T06:27:40+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Commandos: Origins edisi Deluxe me"
+    },
+    {
+      "t": "2026-12-15T06:24:45+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Data akun EVE Online dibobol, emai"
+    },
+    {
+      "t": "2026-12-15T06:22:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Server Escape from Tarkov mati leb"
+    },
+    {
+      "t": "2026-12-15T06:19:42+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Honkai: Star Rail 4.8 rilis 23 Des"
+    },
+    {
+      "t": "2026-12-15T06:16:39+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Spek PC Final Fantasy VII Revelati"
+    },
+    {
+      "t": "2026-12-15T06:13:40+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Larian pamer 90 menit gameplay lan"
+    },
     {
       "t": "2026-12-15T06:13:38+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-14T12:09:46+07:00",
       "agen": "gk_bahasa",
       "pesan": "Short + episode lolos"
-    },
-    {
-      "t": "2026-12-14T12:09:46+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Short 2026-12-15 (penyu) + episode 2026-12-19"
-    },
-    {
-      "t": "2026-12-14T12:09:43+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis Short penyu (animal) + episode 2 luar angkasa"
-    },
-    {
-      "t": "2026-12-14T10:43:21+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Ranjang Keenam di Lorong Rumah Sakit"
-    },
-    {
-      "t": "2026-12-14T10:12:59+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Ranjang Keenam di Lorong Rumah Sakit"
-    },
-    {
-      "t": "2026-12-14T10:10:52+07:00",
-      "agen": "mh_editor",
-      "pesan": "Sekar: cek lolos Short 15 Des & episode 17 Des"
-    },
-    {
-      "t": "2026-12-14T10:10:52+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 15 Des + episode 17 Des ditulis"
-    },
-    {
-      "t": "2026-12-14T10:09:52+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Laila menulis Short 15 Des + cerita panjang Kamis"
-    },
-    {
-      "t": "2026-12-14T10:09:52+07:00",
-      "agen": "mh_riset",
-      "pesan": "5 ide riset 14 Des"
-    },
-    {
-      "t": "2026-12-14T10:09:14+07:00",
-      "agen": "mh_riset",
-      "pesan": "Intan mencari tema horor 14 Des"
-    },
-    {
-      "t": "2026-12-14T07:36:45+07:00",
-      "agen": "an_strategi",
-      "pesan": "Rekomendasi ditulis"
-    },
-    {
-      "t": "2026-12-14T07:36:45+07:00",
-      "agen": "analis",
-      "pesan": "Analisa 14 Des ditulis"
     }
   ],
-  "updated_at": "2026-12-15T06:13:38+07:00",
+  "updated_at": "2026-12-15T06:28:19+07:00",
   "kesimpulan_t": "2026-12-15T06:11:50+07:00"
 }

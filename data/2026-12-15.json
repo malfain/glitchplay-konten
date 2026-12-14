@@ -136,7 +136,11 @@
         "Tag temen RPG-mu buat nonton 90 menit itu!"
       ],
       "hook_layar": "GAMEPLAY ASLI, TANPA EDIT!",
-      "durasi_detik": 33
+      "durasi_detik": 33,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-01-larian-pamer-90-menit-gameplay-langsung.mp4",
+      "poster": "video/2026-12-15/01-larian-pamer-90-menit-gameplay-langsung.jpg",
+      "video_durasi": 34.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -274,7 +278,11 @@
         "Tag temen yang harus kosongin SSD dulu!"
       ],
       "hook_layar": "SPEK PC AKHIRNYA KELUAR!",
-      "durasi_detik": 36
+      "durasi_detik": 36,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-02-spek-pc-final-fantasy-vii-revelation-ssd.mp4",
+      "poster": "video/2026-12-15/02-spek-pc-final-fantasy-vii-revelation-ssd.jpg",
+      "video_durasi": 33.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -410,7 +418,11 @@
         "Tag temen Trailblazer yang mau ketemu Ellen!"
       ],
       "hook_layar": "KOLABORASI BESAR 23 DESEMBER!",
-      "durasi_detik": 32
+      "durasi_detik": 32,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-03-honkai-star-rail-4-8-rilis-23-desember-e.mp4",
+      "poster": "video/2026-12-15/03-honkai-star-rail-4-8-rilis-23-desember-e.jpg",
+      "video_durasi": 28.8,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -544,7 +556,11 @@
         "Tag temen yang lagi nungguin server Tarkov nyala!"
       ],
       "hook_layar": "MAINTENANCE TANPA BATAS!",
-      "durasi_detik": 31
+      "durasi_detik": 31,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-04-server-escape-from-tarkov-mati-lebih-dar.mp4",
+      "poster": "video/2026-12-15/04-server-escape-from-tarkov-mati-lebih-dar.jpg",
+      "video_durasi": 31.2,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -683,7 +699,11 @@
         "Tag temen yang main EVE biar data mereka aman!"
       ],
       "hook_layar": "EMAIL PEMAIN BOCOR!",
-      "durasi_detik": 37
+      "durasi_detik": 37,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-05-data-akun-eve-online-dibobol-email-dan-n.mp4",
+      "poster": "video/2026-12-15/05-data-akun-eve-online-dibobol-email-dan-n.jpg",
+      "video_durasi": 34.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -736,7 +756,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat.jpg",
+      "poster": "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat.jpg",
+      "foto_slides": [
+        "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat.jpg",
+        "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -790,7 +816,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba.jpg",
+      "poster": "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba.jpg",
+      "foto_slides": [
+        "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba.jpg",
+        "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -844,7 +876,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir.jpg",
+      "poster": "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir.jpg",
+      "foto_slides": [
+        "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir.jpg",
+        "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -898,7 +936,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak.jpg",
+      "poster": "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak.jpg",
+      "foto_slides": [
+        "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak.jpg",
+        "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -947,7 +991,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17.jpg",
+      "poster": "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17.jpg",
+      "foto_slides": [
+        "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17.jpg",
+        "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17-produk.jpg"
+      ]
     }
   ]
 }
