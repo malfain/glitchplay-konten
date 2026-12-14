@@ -214,7 +214,11 @@
           "kalimat": 24,
           "prompt": "A friendly family cat looking at the camera on a living room floor, realistic"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/kids-01-5-fakta-seru-kucing-mendengkur-kumis-per.mp4",
+      "poster": "video/kids/2026-12-15/01-5-fakta-seru-kucing-mendengkur-kumis-per.jpg",
+      "video_durasi": 95.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -424,7 +428,11 @@
           "kalimat": 25,
           "prompt": "A tiger resting in tall grass, stripes visible, realistic"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/kids-02-5-fakta-seru-harimau-belang-unik-belang.mp4",
+      "poster": "video/kids/2026-12-15/02-5-fakta-seru-harimau-belang-unik-belang.jpg",
+      "video_durasi": 91.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
