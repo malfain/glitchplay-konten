@@ -1112,6 +1112,7 @@ async function renderMistis() {
     const tk = v.tiktok?.status === "diunggah" ? '<span class="t2" style="color:var(--green)">🎵 TikTok diunggah ✓</span>' : "";
     el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Mistis</span><span class="t2">${v.jenis === "panjang" ? "🎞️ Cerita panjang 16:9" : v.jenis === "kasus" ? "🔎 Berkas Kasus 9:16" : "📱 Short 9:16"}</span>${st}${tk}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul)}</h4><p class="muted small">${esc(v.tanggal ? fmtDate(v.tanggal) : "")} · cerita fiksi</p></div>`;
     const box = document.createElement("div");
+    if (typeof v.thumb !== "string") delete v.thumb;   // a thumbnail spec (object) is not an image
     const thumbName = v.thumb ? v.thumb.split("/").pop() : "";
     box.innerHTML = (v.thumb ? `<img class="thumb${v.jenis === "panjang" ? "" : " tall"}" src="${esc(v.thumb)}" alt="Thumbnail ${esc(v.judul)}" loading="lazy">` : '<div class="novid">🖼️ Thumbnail sedang dibuat.</div>') +
       `<div class="vid-bar" style="flex-wrap:wrap">${v.thumb ? `<a class="dl" href="${esc(v.thumb)}" download="${esc(thumbName)}">${dlIco}Download thumbnail</a>` : ""}` +

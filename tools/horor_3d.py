@@ -1235,7 +1235,7 @@ def build(story, slug):
     if kind(story) == "short":
         props["mode"] = "short"
         props["hook"] = story.get("hook") or story["judul"]
-    if story.get("thumb"):
+    if isinstance(story.get("thumb"), dict):   # after the render "thumb" is the PNG path
         props["thumb"] = story["thumb"]
     pf = CACHE / f"{slug}{'-fake' if fake else ''}.props.json"
     pf.write_text(json.dumps(props, ensure_ascii=False, indent=1))
@@ -1272,7 +1272,7 @@ def thumb(story, props, pf, slug, out, tall=False):
     (no captions, no title) with the hook in Anton, white with red, an optional red ring around the glowing ghost eyes
     and a yellow quote tag. Story "thumb": {"teks": "JANGAN LIHAT *BAWAH KASUR!*", "kutipan": "Kok belum bobo?",
     "detik": 338.5, "mata": [0.62, 0.55]} (all optional; default text = the hook / title, frame = the whisper)."""
-    th = dict(story.get("thumb") or {})
+    th = dict(story["thumb"]) if isinstance(story.get("thumb"), dict) else {}
     b = props["beats"]
     th.setdefault("detik", (b["whisper"] + 0.6) if b.get("whisper") else max(0.5, b["endStart"] - 3))
     th.setdefault("teks", (story.get("hook") or story["judul"]).upper())

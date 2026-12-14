@@ -16,6 +16,8 @@ KEYS = ("tayang", "youtube", "tiktok", "video", "video_tiktok", "thumb", "postdu
 
 def entry(f):
     s = json.loads(f.read_text(encoding="utf-8"))
+    if not isinstance(s.get("thumb"), str):   # before the render "thumb" is the thumbnail spec, not the PNG path
+        s.pop("thumb", None)
     if not (s.get("video") or s.get("thumb") or s.get("postdun") or (s.get("cek") or {}).get("status") == "lolos"):
         return None
     jenis = s.get("jenis") or ("short" if s.get("format") == "short" else "panjang")
