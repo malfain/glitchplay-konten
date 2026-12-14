@@ -1,0 +1,421 @@
+{
+  "id": "2026-12-19",
+  "episode": 2,
+  "tema": "luarangkasa",
+  "komposisi": "Cerita3DWide",
+  "judul": "Space Adventure",
+  "seri": "Glitchy's Adventures · Episode 2",
+  "tayang": "2026-12-19T21:00:00+07:00",
+  "penutup": {
+    "besar": "A new adventure is coming soon!",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more adventures ⭐"
+  },
+  "youtube": {
+    "judul": "Space Adventure 🚀🌙🪐 | Glitchy's Adventures Episode 2 | Learning Cartoon for Kids",
+    "deskripsi": "Glitchy and Bubbles blast off in a rocket on a Space Adventure! 🚀\n\nFrom the Moon to Mars to Saturn, they find out:\n🌙 The Moon is about 239,000 miles from Earth, and its gravity is one-sixth of Earth's\n☀️ The Sun is about 93 million miles away, and its light takes about 8 minutes to reach us\n🔴 Mars looks red because of rusty iron in its dust\n⏰ A day on Mars is about 24.6 hours\n🪐 Saturn's rings are made of billions of pieces of ice and rock\n\nA new Glitchy's Adventures episode every Saturday!\n#kids #learning #space #cartoon #glitchplaykids",
+    "tags": [
+      "kids cartoon",
+      "space for kids",
+      "learning video for kids",
+      "solar system for kids",
+      "moon for kids",
+      "mars",
+      "saturn rings",
+      "rocket",
+      "glitchplay kids"
+    ],
+    "made_for_kids": true
+  },
+  "sumber": [
+    {
+      "nama": "NASA Science: Moon facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "nama": "NASA JPL Night Sky Network: Fun Facts About the Moon",
+      "url": "https://nightsky.jpl.nasa.gov/media/documents/attachments/Fun_Facts_About_the_Moon.pdf"
+    },
+    {
+      "nama": "NASA Science: Sun facts",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "nama": "NASA Space Place: What is a light-year?",
+      "url": "https://spaceplace.nasa.gov/light-year/en/"
+    },
+    {
+      "nama": "NASA Space Place: All about Mars",
+      "url": "https://spaceplace.nasa.gov/all-about-mars/en/"
+    },
+    {
+      "nama": "NASA: What is Mars?",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-mars-grades-5-8/"
+    },
+    {
+      "nama": "ESA: Facts about Mars",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Facts_about_Mars"
+    },
+    {
+      "nama": "NASA Space Place: Why does Saturn have rings?",
+      "url": "https://spaceplace.nasa.gov/saturn-rings/en/"
+    },
+    {
+      "nama": "NASA Science: Saturn facts",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "nama": "NASA: Ring-a-Round the Saturn",
+      "url": "https://www.nasa.gov/solar-system/ring-a-round-the-saturn-grades-k-4/"
+    }
+  ],
+  "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+      "American English checked; numbers consistent across lines, cards and description (239,000 mi, 93 million mi, 8 min, 24.6 hours); simple sentences for ages 4-10; no comment prompts; no subscribe call inside the story"
+    ]
+  },
+  "baris": [
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "It's a quiet night, and the stars are twinkling over our planet, Earth."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Bubbles, look up! The stars are so far away. I wish we could visit them!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Then let's go! Today is a Space Adventure. I built us a rocket!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "A real rocket? Yay! Let me put on my space helmet.",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Buckle up, Glitchy. Our first stop is the Moon."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Ten, nine, eight, seven, six..."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "...five, four, three, two, one, blast off!"
+    },
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "Whoosh! The rocket zooms up, up, up into the sky."
+    },
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "Down below, Earth gets smaller and smaller."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Bubbles, I can see our whole planet! It looks like a big blue marble!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "luarangkasa",
+      "siapa": "narrator",
+      "teks": "Now they are in space. It is quiet and dark, and the stars shine bright."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "The Moon is our closest neighbor in space. It is about 239,000 miles away.",
+      "kartu": {
+        "besar": "239,000 mi",
+        "kecil": "from Earth to the Moon 🌙"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "That's so far! Good thing we have a rocket!"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "narrator",
+      "teks": "Bump! The rocket lands softly on the Moon."
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "glitchy",
+      "teks": "We made it! Hello, Moon!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "bubbles",
+      "teks": "Take a step, Glitchy. Be careful!"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "glitchy",
+      "teks": "Whoa! I'm bouncing! I feel so light!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "bubbles",
+      "teks": "The Moon's gravity is only one-sixth of Earth's gravity.",
+      "kartu": {
+        "besar": "1/6",
+        "kecil": "the Moon's gravity compared to Earth 🌙"
+      }
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "glitchy",
+      "teks": "One-sixth? So everything feels much lighter here!"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "bubbles",
+      "teks": "Yes! Astronauts looked like they were bouncing when they walked on the Moon."
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "glitchy",
+      "teks": "Boing, boing, boing! This is the best playground ever!"
+    },
+    {
+      "adegan": "bulan",
+      "siapa": "narrator",
+      "teks": "Then a little light begins to blink inside the rocket."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Uh oh. Bubbles, what is that blinking light?",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Don't worry. It just means the rocket needs a little more power. Let's check the controls together."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Is this the right button? Click! The light is green now!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Great teamwork! When there is a problem, we stay calm and fix it step by step."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Okay, rocket friends, let's fly on and see the Sun!"
+    },
+    {
+      "adegan": "tatasurya",
+      "siapa": "narrator",
+      "teks": "The rocket leaves the Moon far behind. Now Glitchy and Bubbles can see the whole solar system."
+    },
+    {
+      "adegan": "tatasurya",
+      "siapa": "narrator",
+      "teks": "In the middle of it all is the Sun, a giant, hot, glowing ball of gas."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "The Sun is so bright! Is it close to Earth?"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Not at all. The Sun is about 93 million miles from Earth.",
+      "kartu": {
+        "besar": "93 million mi",
+        "kecil": "from Earth to the Sun ☀️"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Ninety-three million! That is a big, big number!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Sunlight is super fast, but it still needs about eight minutes to reach us.",
+      "kartu": {
+        "besar": "8 min",
+        "kecil": "for sunlight to reach Earth ☀️"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "So the sunshine on my face left the Sun eight minutes ago? Cool!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "That's right! Now let's visit a red neighbor."
+    },
+    {
+      "adegan": "tatasurya",
+      "siapa": "narrator",
+      "teks": "The rocket flies on to Mars, the fourth planet from the Sun."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Mars is red! Did someone paint it?"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Ha ha! No. The dust on Mars has lots of iron, and the iron looks like rust.",
+      "kartu": {
+        "besar": "Rusty!",
+        "kecil": "iron in the dust makes Mars red 🔴"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Rusty dust! Like an old bike left out in the rain!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "And a day on Mars is a little longer than a day on Earth.",
+      "kartu": {
+        "besar": "24.6 hours",
+        "kecil": "one day on Mars ⏰"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "So I would get a few extra minutes to sleep on Mars!"
+    },
+    {
+      "adegan": "tatasurya",
+      "siapa": "narrator",
+      "teks": "Far, far away, a beautiful planet comes into view. It wears giant, sparkling rings."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Wow! It's Saturn! Are those rings made of candy?",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Ha ha! No. Saturn's rings are made of billions of pieces of ice and rock.",
+      "kartu": {
+        "besar": "Ice + rock",
+        "kecil": "Saturn's rings are billions of pieces 🪐"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Ice and rock? Some pieces must be tiny!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Yes! Some pieces are smaller than a grain of sand, and some are as big as mountains."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Mountains of ice! That is the biggest ice show ever!"
+    },
+    {
+      "adegan": "tatasurya",
+      "siapa": "narrator",
+      "teks": "Glitchy and Bubbles watch the rings sparkle in the sunlight."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "It's getting late, Glitchy. It's time to go home."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Already? Okay. Goodbye, Saturn! Goodbye, Mars!"
+    },
+    {
+      "adegan": "luarangkasa",
+      "siapa": "narrator",
+      "teks": "The rocket turns around and heads for home."
+    },
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "Soon, a bright blue planet shines in the window. It's Earth, our home!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "There it is! Home sweet home!"
+    },
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "The rocket lands softly. Glitchy and Bubbles are back on Earth."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "That was the best space trip ever!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Let's remember what we learned."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "The Moon is about 239,000 miles away, and its gravity is only one-sixth of Earth's."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "The Sun is about 93 million miles away, and sunlight takes about eight minutes to reach us."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Mars is red because of rusty dust, and Saturn's rings are made of ice and rock!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Space is huge, and Earth is our special home. Let's take care of it."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Where should we go next time? See you next time, space explorers!"
+    }
+  ]
+}
