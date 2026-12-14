@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-14T06:10:12+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift Season 3: Para Nabi Eps 4-6",
+      "t": "2026-12-15T04:05:29+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T04:05:29+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift Season 3: Para Nabi Eps 4-6"
+    },
     {
       "t": "2026-12-14T18:32:51+07:00",
       "agen": "mh_editor",
@@ -457,13 +462,8 @@
       "t": "2026-12-14T05:10:34+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] 2 konten lolos QC"
-    },
-    {
-      "t": "2026-12-14T05:10:34+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah + judul siap"
     }
   ],
-  "updated_at": "2026-12-14T18:32:51+07:00",
+  "updated_at": "2026-12-15T04:05:29+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
