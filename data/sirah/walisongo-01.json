@@ -1,0 +1,1931 @@
+{
+ "jenis": "dokumenter",
+ "seri": "Jejak Walisongo",
+ "episode": 1,
+ "judul": "Sunan Gresik",
+ "judul_layar": "Episode 1/9 · Sunan Gresik",
+ "tayang": "2026-12-18T19:00:00+07:00",
+ "catatan": "Seri mingguan Jejak Walisongo (Jumat 19.00 WIB). Tidak ada wali yang digambar (sosok, siluet, wajah): hanya tempat, benda, cahaya, teks. Fakta terdokumentasi dipisah dari babad/cerita tutur; yang tradisi ditandai `tag` di layar dan disebut di narasi.",
+ "suara": {
+  "voice": "Charon",
+  "style": "Narator dokumenter sejarah Islam berbahasa Indonesia: tenang, hangat, khidmat dan jernih, tempo sedang agak pelan, jeda wajar antarkalimat, jeda lebih panjang antarbab. Seperti pembawa acara dokumenter sejarah televisi.",
+  "bagian": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    11
+   ]
+  ]
+ },
+ "naskah": [
+  {
+   "bab": 1,
+   "judul": "Batu dari Seberang Samudra",
+   "baris": [
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true,
+      "dorong": true
+     },
+     "teks": "Di tengah kota Gresik, ada sebuah batu nisan dari marmer."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "gujarat"
+      ],
+      "sorot": "gujarat",
+      "cepat": true,
+      "kapal": true
+     },
+     "teks": "Batu itu tidak dipahat di Jawa. Ia dibuat di Cambay, Gujarat, India, lalu dibawa menyeberangi Samudra Hindia."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true,
+      "sinar": true
+     },
+     "tahun": "822 H · 1419 M",
+     "tahun_sub": "nisan Maulana Malik Ibrahim, Gresik",
+     "teks": "Tulisannya mencatat wafatnya seseorang pada dua belas Rabiul Awal, delapan ratus dua puluh dua Hijriah. Sekitar enam ratus tahun yang lalu."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Batu itu menyebutnya sebagai sandaran para pangeran dan penyantun fakir miskin."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Siapa *Maulana Malik Ibrahim*?"
+     },
+     "teks": "Masyarakat mengenalnya sebagai Maulana Malik Ibrahim, atau Sunan Gresik. Tapi siapa sebenarnya beliau? Dari mana asalnya? Dan apa yang benar-benar bisa kita ketahui tentangnya?"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Catatan sejarah & cerita tutur",
+      "sub": "keduanya kita bedakan dengan jelas"
+     },
+     "teks": "Di episode ini, kita pisahkan dengan jujur: mana yang tercatat dalam bukti sejarah, mana yang berasal dari babad dan cerita tutur, dan mana yang masih diperdebatkan para ahli."
+    }
+   ]
+  },
+  {
+   "bab": 2,
+   "judul": "Majapahit di Akhir Abad Keempat Belas",
+   "baris": [
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Kita mundur ke akhir abad keempat belas. Di Jawa Timur berdiri Majapahit, kerajaan besar yang pengaruhnya menjangkau banyak pulau."
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "jawa",
+      "nama": "Majapahit"
+     },
+     "teks": "Tahun seribu tiga ratus delapan puluh sembilan, rajanya yang termasyhur, Hayam Wuruk, wafat. Ia digantikan oleh Wikramawardhana, keponakan sekaligus menantunya, yang memerintah sampai sekitar tahun seribu empat ratus dua puluh sembilan.",
+     "tahun": "1389",
+     "tahun_sub": "Hayam Wuruk wafat",
+     "sumber_layar": "Wikipedia: Hayam Wuruk · Vikramavardhana · tirto.id"
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "trowulan",
+       "tuban",
+       "gresik",
+       "surabaya"
+      ],
+      "fokus": "jawa",
+      "rute": [
+       [
+        "tuban",
+        "gresik"
+       ],
+       [
+        "gresik",
+        "surabaya"
+       ],
+       [
+        "surabaya",
+        "trowulan"
+       ]
+      ]
+     },
+     "teks": "Ibu kotanya ada di pedalaman, di sekitar Trowulan. Menurut catatan-catatan Cina, kapal asing biasanya datang lewat Tuban, lalu Gresik, lalu Surabaya, sebelum menuju pusat kerajaan.",
+     "sumber_layar": "Mongabay: Jejak Budaya Maritim Majapahit · Penerbit BRIN"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "prasasti",
+      "judul": "Prasasti Canggu",
+      "sub": "1358, masa Hayam Wuruk"
+     },
+     "teks": "Sungai-sungai besar menjadi jalan raya. Prasasti Canggu dari tahun seribu tiga ratus lima puluh delapan mencatat puluhan desa penyeberangan di Sungai Brantas dan Bengawan Solo.",
+     "tahun": "1358",
+     "tahun_sub": "Prasasti Canggu: desa-desa penyeberangan",
+     "sumber_layar": "Ensiklopedia: Prasasti Canggu · Mongabay"
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "malam",
+      "redup": true
+     },
+     "teks": "Tapi awal abad kelima belas adalah masa yang sulit bagi Majapahit."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Perang Paregreg",
+      "sub": "sekitar 1404–1406"
+     },
+     "teks": "Sekitar tahun seribu empat ratus empat sampai seribu empat ratus enam, terjadi perang saudara yang dikenal sebagai Perang Paregreg, antara istana barat di bawah Wikramawardhana dan istana timur di bawah Bhre Wirabhumi.",
+     "tahun": "1404–1406",
+     "tahun_sub": "Perang Paregreg",
+     "sumber_layar": "Wikipedia: Regreg War · detik Edu · RRI"
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja",
+      "redup": true
+     },
+     "teks": "Perang itu berakhir pada seribu empat ratus enam dengan kekalahan istana timur. Banyak sejarawan melihatnya sebagai salah satu awal melemahnya Majapahit."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "pagi",
+      "nama": "Tuban"
+     },
+     "teks": "Di tengah keadaan itulah, kota-kota pelabuhan di pesisir utara tetap hidup oleh perdagangan. Dan di salah satunya, seorang pendatang Muslim menjalani tahun-tahun terakhir hidupnya."
+    }
+   ]
+  },
+  {
+   "bab": 3,
+   "judul": "Pesisir yang Sudah Mengenal Islam",
+   "baris": [
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "pagi",
+      "nama": "Tuban"
+     },
+     "teks": "Tuban adalah pelabuhan utama Majapahit, dan sudah disebut dalam catatan-catatan Cina sejak abad kesebelas.",
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Tuban · UNESCO Silk Roads: The Role of Tuban"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "prasasti",
+      "judul": "Prasasti Karang Bogem",
+      "sub": "1387, masa Majapahit"
+     },
+     "teks": "Nama Gresik muncul dalam Prasasti Karang Bogem dari tahun seribu tiga ratus delapan puluh tujuh, yang menyebut orang-orang Gresik mengelola tambak di Karang Bogem.",
+     "tahun": "1387",
+     "tahun_sub": "Prasasti Karang Bogem menyebut orang Gresik",
+     "sumber_layar": "Good News From Indonesia · Jurnal Avatara (UNESA)"
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Gresik",
+      "ramai": true
+     },
+     "teks": "Menurut kajian Jalur Rempah Kemendikbud, Gresik di masa Majapahit sudah menjadi pelabuhan penting. Lautnya dalam, dan pantainya yang berbatu tidak mudah mendangkal.",
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Gresik · Jurnal Avatara (UNESA)"
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Di pelabuhan seperti ini diperdagangkan beras, rempah, logam dan besi, ternak, kain, dan keramik."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "malaka",
+       "gresik",
+       "ternate"
+      ],
+      "rute": [
+       [
+        "malaka",
+        "gresik"
+       ],
+       [
+        "gresik",
+        "ternate"
+       ]
+      ]
+     },
+     "teks": "Kelak, Gresik menjadi pelabuhan pengumpul, yang menghubungkan rempah dari Maluku di timur dengan Malaka di barat. Pelan-pelan, Gresik menyalip Tuban.",
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Gresik · UNESCO: Role of Tuban"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran"
+     },
+     "teks": "Islam juga bukan hal baru di pesisir ini. Di Leran, dekat Gresik, ada nisan seorang Muslimah, Fatimah binti Maimun, yang umumnya dibaca bertahun seribu delapan puluh dua.",
+     "tahun": "475 H · 1082 M",
+     "tahun_sub": "nisan Fatimah binti Maimun, Leran"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "leran",
+      "sinar": true
+     },
+     "teks": "Makamnya dinaungi bangunan dari batu kapur yang bentuknya mirip candi, dan kini dilindungi sebagai cagar budaya. Para ahli memang masih berbeda pendapat tentang asal batu nisannya. Tapi ia menunjukkan bahwa Muslim sudah singgah di pesisir ini, berabad-abad sebelum Sunan Gresik.",
+     "sumber_layar": "NU Online · Jurnal Suhuf (Kemenag) · Studia Islamika"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "troloyo"
+     },
+     "teks": "Lalu di Troloyo, dekat pusat Majapahit, ada makam-makam Muslim yang tahunnya ditulis dalam tahun Saka dan angka Jawa Kuno. Yang tertua dari sekitar tahun seribu tiga ratus tujuh puluh enam, yang termuda sekitar seribu empat ratus tujuh puluh lima.",
+     "tahun": "1376 – 1475",
+     "tahun_sub": "rentang tahun nisan Troloyo",
+     "sumber_layar": "tirto.id · Berkala Arkeologi (BRIN) · Direktori Majapahit"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "troloyo",
+      "dekat": true
+     },
+     "teks": "Tulisan Arabnya berisi kutipan Al-Qur'an, kalimat tauhid, dan Asmaul Husna. Peneliti Louis-Charles Damais membacanya sebagai tanda adanya Muslim, termasuk dari kalangan bangsawan Jawa, di ibu kota Majapahit sejak pertengahan abad keempat belas."
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "malam"
+     },
+     "teks": "Artinya, ketika Sunan Gresik hidup, sudah ada komunitas Muslim di pesisir, bahkan di dekat istana. Para sejarawan seperti Anthony Reid dan Ricklefs menyebut proses ini berlangsung bertahap, dan pelabuhan pesisir menjadi gerbang utamanya.",
+     "sumber_layar": "Anthony Reid (ANU Open Research) · Wikipedia: Islamization of Indonesia"
+    }
+   ]
+  },
+  {
+   "bab": 4,
+   "judul": "Armada Cheng Ho dan Catatan Ma Huan",
+   "baris": [
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "siang",
+      "armada": true
+     },
+     "teks": "Di masa yang sama, dari utara datang armada terbesar yang pernah singgah di Jawa."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "cina"
+      ],
+      "sorot": "cina",
+      "kapal": true
+     },
+     "teks": "Laksamana Cheng Ho, seorang Muslim, memimpin tujuh pelayaran besar Dinasti Ming antara tahun seribu empat ratus lima dan seribu empat ratus tiga puluh tiga. Jawa termasuk salah satu persinggahannya.",
+     "tahun": "1405–1433",
+     "tahun_sub": "tujuh pelayaran Cheng Ho",
+     "sumber_layar": "Wikipedia: Ming treasure voyages · World History Encyclopedia"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Ming Shilu",
+      "sub": "catatan resmi Dinasti Ming"
+     },
+     "teks": "Kedatangan pertamanya ke Jawa justru bertepatan dengan Perang Paregreg. Menurut catatan resmi Dinasti Ming, seratus tujuh puluh prajurit Ming yang turun ke darat untuk berdagang terbunuh oleh pasukan istana barat.",
+     "sumber_layar": "Ming Shilu (NUS e-Press) · Wikipedia: Diplomacy and commerce during the Ming treasure voyages"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Ming Shilu",
+      "sub": "1407–1408"
+     },
+     "teks": "Kaisar Yongle meminta ganti rugi enam puluh ribu tahil emas. Utusan Jawa datang meminta maaf pada tahun seribu empat ratus tujuh, dan setahun kemudian Jawa menyerahkan sepuluh ribu tahil. Kaisar lalu menghapus sisanya.",
+     "tahun": "1407–1408",
+     "tahun_sub": "utusan Jawa ke istana Ming"
+    },
+    {
+     "adegan": "kapal",
+     "p": {
+      "jenis": "jong",
+      "waktu": "senja",
+      "armada": true
+     },
+     "teks": "Peristiwa ini diselesaikan lewat diplomasi, bukan perang. Hubungan dagang pun berlanjut."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "cina",
+      "judul": "Yingya Shenglan",
+      "sub": "Ma Huan, selesai ±1433"
+     },
+     "teks": "Salah satu penerjemah Cheng Ho adalah Ma Huan, seorang Muslim yang menguasai bahasa Arab dan Persia. Ia ikut dalam beberapa pelayaran, termasuk yang singgah di Jawa, dan menulis catatan berjudul Yingya Shenglan.",
+     "sumber_layar": "Wikipedia: Ma Huan · Wikipedia: Yingya Shenglan"
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Penduduk Jawa",
+      "sub": "menurut catatan Ma Huan",
+      "item": [
+       "Muslim dari negeri barat",
+       "Orang Tionghoa, banyak yang Muslim",
+       "Penduduk setempat"
+      ]
+     },
+     "teks": "Ma Huan membagi penduduk Jawa menjadi tiga kelompok: para pedagang Muslim dari negeri-negeri barat yang menetap di sana, orang Tionghoa dari Guangdong, Zhangzhou, dan Quanzhou yang banyak di antaranya Muslim, dan penduduk setempat yang masih memegang kepercayaan lama.",
+     "sumber_layar": "JHI Blog: Ma Huan's Yingya Shenglan · Kyoto Review · jurnal Unusia"
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Gresik",
+      "ramai": true
+     },
+     "teks": "Tentang Gresik, Ma Huan menyebutnya Desa Baru: kampung yang dibuka orang Tionghoa di tanah berpasir, setengah hari perjalanan di timur Tuban, dengan kepala kampung dari Guangdong, dan lebih dari seribu keluarga.",
+     "sumber_layar": "Wikipedia: Great Lady of Gresik (mengutip Ma Huan) · Jurnal Avatara (UNESA)"
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "teks": "Catatan ini menarik, karena sumber lain menunjukkan Gresik sudah ada sebelumnya. Mungkin yang dilihat Ma Huan adalah sebuah kampung Tionghoa baru di Gresik, bukan permukiman pertamanya. Ini tafsiran, dan para ahli masih membahasnya."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Slamet Muljana",
+      "sub": "membaca catatan Ma Huan"
+     },
+     "teks": "Sejarawan Slamet Muljana membaca catatan Ma Huan sebagai tanda bahwa Islam saat itu masih menjadi agama para pendatang. Tapi nisan-nisan Troloyo dengan tahun Saka dan angka Jawa memberi gambaran yang lebih beragam.",
+     "sumber_layar": "Good News From Indonesia · Kyoto Review"
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja",
+      "nama": "Gresik",
+      "lampu": true
+     },
+     "teks": "Inilah dunia tempat Sunan Gresik hidup dan wafat: kota pelabuhan yang ramai, tempat pedagang Arab, Persia, India, Tionghoa, dan Jawa bertemu setiap hari."
+    }
+   ]
+  },
+  {
+   "bab": 5,
+   "judul": "Yang Tercatat di Batu",
+   "baris": [
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gresik"
+      ],
+      "fokus": "jawa"
+     },
+     "teks": "Sekarang kita kembali ke batu nisan itu. Makamnya ada di Gapura, di tengah kota Gresik, tidak jauh dari alun-alun."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Inilah satu-satunya catatan sezaman yang benar-benar terkait langsung dengan beliau. Jadi kita mulai dari sini."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true
+     },
+     "tahun": "12 Rabiul Awal 822 H",
+     "tahun_sub": "sekitar 7–8 April 1419",
+     "sumber_layar": "Wikipedia: Malik Ibrahim · detik Jatim: Jejak Wali Songo",
+     "teks": "Nisan itu mencatat wafat pada hari Senin, dua belas Rabiul Awal, delapan ratus dua puluh dua Hijriah. Dalam kalender Masehi, sekitar tanggal tujuh atau delapan April, seribu empat ratus sembilan belas."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true
+     },
+     "sumber_layar": "tagar.co · NU Online",
+     "teks": "Tulisannya juga memuat gelar-gelar kehormatan. Isinya kurang lebih: kebanggaan dan sandaran para pangeran, para sultan dan para menteri, dan penyantun fakir miskin."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "J.P. Moquette",
+      "sub": "membaca & membandingkan nisan, 1912"
+     },
+     "sumber_layar": "Wikipedia: Malik Ibrahim · NU Online · e-Museum Universitas Negeri Malang",
+     "teks": "Di awal abad kedua puluh, seorang ahli prasasti Belanda, J. P. Moquette, membaca tulisan pada nisan ini. Menurut pembacaannya, yang dimakamkan berasal dari Kashan, di Persia."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "kashan"
+      ]
+     },
+     "teks": "Kashan adalah kota di Iran sekarang. Tapi perlu diingat, ini adalah pembacaan seorang ahli atas tulisan tua, dan bagian ini akan kita bahas lagi nanti."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "sumber_layar": "NU Online · detik Hikmah · Gramedia Literasi: Teori Gujarat",
+     "teks": "Batunya sendiri adalah marmer jenis Cambay, dari Gujarat. Moquette membandingkannya dengan nisan-nisan di Samudera Pasai, dan menemukan bentuknya sangat mirip."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "gujarat"
+      ],
+      "sorot": "gujarat",
+      "kapal": true
+     },
+     "teks": "Perbandingan inilah, yang diterbitkan pada tahun seribu sembilan ratus dua belas, kemudian menjadi salah satu dasar teori Gujarat tentang masuknya Islam ke Nusantara."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Elizabeth Lambourn",
+      "sub": "From Cambay to Samudera-Pasai and Gresik"
+     },
+     "sumber_layar": "Elizabeth Lambourn, From Cambay to Samudera-Pasai and Gresik (academia.edu · ResearchGate)",
+     "teks": "Penelitian yang lebih baru, misalnya oleh Elizabeth Lambourn, membahas bagaimana nisan-nisan dari Cambay diekspor ke Pasai dan Gresik pada abad kelima belas."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [
+       "gujarat"
+      ],
+      "titik": [
+       "cambay",
+       "kilwa",
+       "pasai",
+       "gresik"
+      ]
+     },
+     "teks": "Bengkel-bengkel pemahat di Cambay membuat nisan dan batu makam dari marmer untuk para pemesan Muslim, sejak akhir abad ketiga belas sampai pertengahan abad kelima belas. Batu-batu itu dikirim jauh, dari Kilwa di Afrika Timur sampai Pasai dan Gresik.",
+     "sumber_layar": "Scroll.in · British Museum · E. Lambourn, Ars Orientalis 34 (2004)"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai"
+     },
+     "teks": "Para penguasa di Samudera Pasai dan Jawa Timur mulai memakai nisan impor Cambay pada paruh pertama abad kelima belas. Tercatat sekitar empat belas nisan tipe Cambay di Pasai, dan tiga di Gresik, termasuk nisan Malik Ibrahim.",
+     "sumber_layar": "Kyoto University Repository · Wikipedia: Malik Ibrahim · NU Online"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "pasai",
+      "dekat": true
+     },
+     "teks": "Kembaran terdekatnya adalah nisan Sultanah Nahrasiyah di Pasai, bertahun delapan ratus tiga puluh satu Hijriah, atau seribu empat ratus dua puluh delapan. Keduanya memuat gelar malik, dan sebutan as-said as-syahid.",
+     "tahun": "831 H · 1428",
+     "tahun_sub": "nisan Sultanah Nahrasiyah, Pasai",
+     "sumber_layar": "Berkala Arkeologi (BRIN) · Jurnal Suhuf (Kemenag) · Maritime Asia Heritage (Kyoto)"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Jadi, nisan ini sendiri adalah bukti jalur dagang. Batu mahal dari India dipesan untuk seseorang yang sangat dihormati di Gresik."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Membaca bukti dengan hati-hati",
+      "sub": "Ricklefs, Anthony Reid"
+     },
+     "sumber_layar": "Wikipedia: Islamization of Indonesia · Anthony Reid (ANU Open Research)",
+     "teks": "Para sejarawan seperti Ricklefs juga mengingatkan: makam seorang Muslim terhormat membuktikan kehadirannya, tapi belum tentu membuktikan bahwa banyak orang Jawa sudah memeluk Islam saat itu."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Dengan kata lain, nisan ini menjawab pertanyaan kapan beliau wafat, dan betapa beliau dihormati. Tapi ia tidak menceritakan seluruh kisah hidupnya."
+    }
+   ]
+  },
+  {
+   "bab": 6,
+   "judul": "Banyak Nama, Banyak Asal",
+   "baris": [
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Nama-nama yang dikenal",
+      "sub": "dari sumber & tradisi",
+      "item": [
+       "Maulana Malik Ibrahim",
+       "Sunan Gresik",
+       "Syekh Maghribi",
+       "Makhdum Ibrahim as-Samarqandi",
+       "Kakek Bantal"
+      ]
+     },
+     "teks": "Tokoh ini dikenal dengan banyak nama: Maulana Malik Ibrahim, Sunan Gresik, Syekh Maghribi, Makhdum Ibrahim as-Samarqandi, dan Kakek Bantal."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "hikayat",
+      "judul": "Kakek Bantal",
+      "sub": "menurut cerita tutur"
+     },
+     "tag": "MENURUT CERITA TUTUR",
+     "sumber_layar": "alif.id: Hikayat Walisongo · NU Online",
+     "teks": "Menurut cerita tutur, nama Kakek Bantal muncul karena kebiasaannya meletakkan Al-Qur'an di atas bantal ketika membacanya, sebagai bentuk penghormatan."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "kashan",
+       "samarkand",
+       "maghrib"
+      ]
+     },
+     "teks": "Nama-nama itu juga melahirkan beberapa pendapat tentang asal-usulnya."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "kashan"
+      ]
+     },
+     "sumber_layar": "Wikipedia: Malik Ibrahim · NU Online",
+     "teks": "Pendapat yang paling sering dikutip berasal dari pembacaan nisan oleh Moquette: beliau dari Kashan, di Persia."
+    },
+    {
+     "adegan": "artefak",
+     "p": {
+      "kaca": true
+     },
+     "teks": "Kashan sendiri pada abad kedua belas sampai keempat belas terkenal sebagai pusat keramik dan ubin yang indah. Kata Persia untuk ubin, kashi, bahkan berasal dari nama kota ini.",
+     "sumber_layar": "Encyclopaedia Iranica: Kashan ware · Wikipedia: Kashan · Museum für Islamische Kunst Berlin"
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "samarkand"
+      ]
+     },
+     "teks": "Pendapat lain mengaitkannya dengan Samarkand di Asia Tengah, karena sebutan as-Samarqandi. Ada versi yang menyebut leluhurnya berpindah dari Samarkand ke Kashan."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "maghrib"
+      ]
+     },
+     "teks": "Sebutan Syekh Maghribi juga membuat sebagian orang mengira beliau berasal dari Maghrib, yaitu Afrika Utara."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Makam Syekh Maulana Maghribi",
+      "sub": "di banyak tempat di Jawa"
+     },
+     "sumber_layar": "Digilib UIN Sunan Kalijaga · NU Online · Mojok",
+     "teks": "Tapi hati-hati: ada beberapa makam di Jawa yang dinisbatkan kepada seorang Syekh Maulana Maghribi, misalnya di Parangtritis dan Batang. Kajian akademik memandang penisbatan ini sebagai bagian dari tradisi, sehingga nama Maghribi tidak bisa begitu saja disamakan dengan Malik Ibrahim."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Babad Gresik I",
+      "sub": "naskah Museum Radya Pustaka, Surakarta"
+     },
+     "teks": "Lalu apa kata naskah-naskah Jawa? Babad Gresik, yang naskahnya tersimpan di Museum Radya Pustaka Surakarta, menceritakan beliau datang ke Gresik pada akhir abad keempat belas dari Persia, bersama ayahnya, Syekh Jumadil Kubro, dan saudaranya, Maulana Ishaq.",
+     "tag": "MENURUT BABAD",
+     "sumber_layar": "Jurnal Suluk (UIN Sunan Ampel) · Garuda Kemdiktisaintek"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Babad Gresik I",
+      "sub": "dagang & pesantren"
+     },
+     "teks": "Menurut babad itu, dakwahnya berjalan lewat dua jalan: perdagangan, dan pendidikan pesantren.",
+     "tag": "MENURUT BABAD"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Babad Tanah Jawi",
+      "sub": "edisi Meinsma"
+     },
+     "teks": "Sementara Babad Tanah Jawi edisi Meinsma menyebutnya Asmarakandi, lafal Jawa untuk as-Samarqandi. Dan daftar wali dalam naskah-naskah Babad Tanah Jawi ternyata tidak selalu sama dengan daftar Wali Songo yang kita kenal sekarang.",
+     "tag": "MENURUT BABAD",
+     "sumber_layar": "Wikipedia: Malik Ibrahim · Wikipedia: Babad Tanah Jawi · Wikipedia: Wali Sanga"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Babad ditulis jauh kemudian",
+      "sub": "berharga, tapi bukan catatan saksi mata"
+     },
+     "teks": "Naskah-naskah seperti ini ditulis jauh setelah masa beliau. Ia berharga sebagai ingatan masyarakat Jawa, tapi bukan catatan saksi mata."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "sumber_layar": "NU Online: Kenapa Maulana Malik Ibrahim Tak Tercatat di Atlas Wali Songo",
+     "teks": "NU Online merangkum keadaannya dengan jujur: tidak ada bukti sejarah yang pasti tentang asal-usulnya. Yang disepakati hanyalah bahwa beliau bukan orang Jawa, melainkan pendatang."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Kapan beliau datang?",
+      "sub": "1389 · 1392 · 1404"
+     },
+     "sumber_layar": "NU Online · Wikipedia · Liputan6",
+     "teks": "Tahun kedatangannya pun berbeda-beda menurut sumber: ada yang menyebut seribu tiga ratus delapan puluh sembilan, seribu tiga ratus sembilan puluh dua, atau seribu empat ratus empat. Tidak satu pun yang didukung prasasti."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "hikayat",
+      "judul": "Kisah di Champa",
+      "sub": "menurut babad"
+     },
+     "tag": "MENURUT BABAD",
+     "sumber_layar": "Liputan6 · Wikipedia: Malik Ibrahim",
+     "teks": "Ada juga kisah dalam tradisi, bahwa beliau tinggal tiga belas tahun di Champa, menyembuhkan raja di sana, lalu menikah dengan seorang putri. Tapi penting dicatat, babad seperti Babad Ngampeldenta menceritakan kisah ini tentang tokoh lain bernama Ibrahim Asmarakandi."
+    },
+    {
+     "adegan": "peta_samudra",
+     "p": {
+      "rute": [],
+      "titik": [
+       "champa"
+      ]
+     },
+     "teks": "Soal Champa pun perlu hati-hati. Memang ada dua nisan Muslim berhuruf Kufi dari abad kesebelas di Phan Rang, wilayah Champa. Tapi para ahli membacanya sebagai makam pedagang asing, dan orang Cham baru banyak memeluk Islam setelah abad kelima belas.",
+     "sumber_layar": "BEFEO (HAL Archives) · Wikipedia: Islam in Vietnam · Kyoto University Repository"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "troloyo"
+     },
+     "teks": "Di Trowulan juga ada makam bertahun seribu empat ratus empat puluh delapan yang dikenal masyarakat sebagai makam Putri Campa. Tahunnya tercatat, tapi siapa yang dimakamkan di sana, itu berasal dari tradisi.",
+     "tahun": "1448",
+     "tahun_sub": "makam yang dikenal sebagai Putri Campa, Trowulan",
+     "tag": "IDENTITAS MENURUT TRADISI",
+     "sumber_layar": "Koran Jakarta · Wikipedia: Trowulan"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Jadi, soal asal-usul, kita belajar untuk rendah hati. Yang pasti adalah nisannya. Selebihnya adalah pendapat, dan kisah yang dirawat dari generasi ke generasi."
+    }
+   ]
+  },
+  {
+   "bab": 7,
+   "judul": "Berdakwah Lewat Kehidupan Sehari-hari",
+   "baris": [
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "siang"
+     },
+     "teks": "Lalu, bagaimana cara beliau berdakwah? Di sini kita masuk ke wilayah yang sebagian besar berasal dari tradisi dan tulisan populer, bukan catatan sezaman."
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "pagi"
+     },
+     "tag": "MENURUT TRADISI",
+     "sumber_layar": "Good News From Indonesia · Orami · jurnal UIN Malang",
+     "teks": "Menurut tradisi, beliau membuka usaha dagang yang menjual kebutuhan sehari-hari. Dari situ, beliau bergaul dengan banyak orang, tanpa membedakan asal dan kedudukannya."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Mengobati yang sakit",
+      "sub": "menurut tradisi"
+     },
+     "tag": "MENURUT TRADISI",
+     "teks": "Beliau juga dikisahkan mengobati orang sakit, terutama yang tidak mampu, tanpa meminta bayaran."
+    },
+    {
+     "adegan": "sawah",
+     "p": {
+      "waktu": "pagi"
+     },
+     "tag": "MENURUT TRADISI",
+     "sumber_layar": "Good News From Indonesia: Dakwah Sunan Gresik Membangun Sistem Irigasi",
+     "teks": "Ada pula kisah bahwa beliau mengajarkan cara bercocok tanam yang lebih baik, dan membantu membangun pengairan untuk sawah penduduk."
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "tag": "MENURUT TRADISI",
+     "teks": "Dan beliau dikenal sebagai guru yang mengajar di sebuah tempat belajar, cikal bakal pesantren di pesisir Jawa."
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Cara berdakwah",
+      "sub": "menurut tradisi & tulisan populer",
+      "item": [
+       "Berdagang & bergaul",
+       "Mengobati yang sakit",
+       "Membantu pertanian",
+       "Mengajar"
+      ]
+     },
+     "teks": "Berdagang, mengobati, membantu pertanian, dan mengajar. Semuanya adalah cara mendekati orang lewat kebutuhan hidup mereka sehari-hari."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Pendekatan dakwah",
+      "sub": "tulisan hikmah NU Online"
+     },
+     "teks": "Tulisan-tulisan hikmah di NU Online merangkum gaya dakwah seperti ini dengan beberapa kata: lembut, memberi teladan, menolong masyarakat, jujur, dan bergotong royong.",
+     "tag": "TULISAN HIKMAH",
+     "sumber_layar": "NU Online: Lima Pendekatan Dakwah Wali Songo · Cara Wali Songo Mengislamkan Nusantara"
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "pagi"
+     },
+     "teks": "Ada juga klaim bahwa beliau mendirikan pesantren pertama di Jawa. Tapi sumber lain menyebut Sunan Ampel sebagai pendiri pesantren pertama di Jawa Timur. Jadi klaim ini pun termasuk yang masih diperdebatkan.",
+     "sumber_layar": "UIN Malang · NU Online · Moraref Kemenag"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true
+     },
+     "teks": "Menariknya, sebuah tulisan di NU Online mencatat bahwa gelar-gelar di nisannya justru menunjukkan seorang pemuka yang dihormati, bukan sekadar pedagang biasa."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "dekat": true,
+      "sinar": true
+     },
+     "teks": "Apakah ada bukti sejarahnya? Tidak ada catatan sezaman tentang bendungan, pengobatan, atau pesantren tertentu yang beliau dirikan. Tapi ada satu petunjuk kecil di nisannya sendiri: gelar penyantun fakir miskin."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Gelar itu sejalan dengan gambaran yang hidup dalam tradisi: seorang yang dekat dengan orang-orang kecil, dan dihormati oleh para penguasa."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "kuno",
+      "waktu": "pagi"
+     },
+     "tag": "MENURUT TRADISI",
+     "sumber_layar": "NU Online: Masjid Tertua Pulau Jawa Ada di Gresik · Berita Jatim",
+     "teks": "Di Leran ada Masjid Pesucinan, yang menurut tradisi setempat dibangun oleh beliau saat pertama kali tiba, sekitar tahun seribu tiga ratus delapan puluh sembilan."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "kuno",
+      "waktu": "senja"
+     },
+     "teks": "Warga menyebutnya masjid tertua di Jawa. Tapi NU Online sendiri mencatat bahwa klaim itu belum memiliki kejelasan sejarah. Kita hormati sebagai tradisi, tanpa menjadikannya fakta."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Kisah dengan Majapahit",
+      "sub": "menurut cerita tutur"
+     },
+     "tag": "MENURUT CERITA TUTUR",
+     "sumber_layar": "iNews · Liputan6",
+     "teks": "Cerita tutur juga mengisahkan hubungan baik beliau dengan Majapahit, bahkan ada yang menyebut beliau mengislamkan seorang permaisuri. Kisah ini tidak didukung catatan sezaman."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja",
+      "nama": "Gresik",
+      "lampu": true
+     },
+     "teks": "Yang bisa kita pegang adalah polanya: Islam di pesisir Jawa tumbuh lewat pergaulan sehari-hari di kota pelabuhan, lewat pertolongan dan pendidikan, bukan lewat paksaan."
+    }
+   ]
+  },
+  {
+   "bab": 8,
+   "judul": "Dua Pertanyaan Besar",
+   "baris": [
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Ayah *Sunan Ampel*?"
+     },
+     "teks": "Ada dua pertanyaan besar tentang Sunan Gresik yang sampai sekarang masih dibahas. Pertama: apakah beliau ayah Sunan Ampel?"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Versi yang populer",
+      "sub": "Malik Ibrahim, ayah Sunan Ampel"
+     },
+     "teks": "Banyak tulisan populer menyebut begitu. Tapi sejumlah sumber lain menyebut ayah Sunan Ampel adalah tokoh berbeda: Syekh Ibrahim Asmarakandi."
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "tuban",
+       "gresik"
+      ],
+      "fokus": "jawa"
+     },
+     "sumber_layar": "NU Online: Makam Asmoro Qondi · detik Jatim · Jatim Times",
+     "teks": "Makam Syekh Asmarakandi ada di Gesikharjo, Palang, Tuban, bukan di Gresik. Menurut versi ini, beliau menikah dengan Dewi Candrawulan dari Champa, dan putranya adalah Ali Murtadho dan Ali Rahmatullah, yang kelak dikenal sebagai Sunan Ampel."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Dua tokoh, satu nama?",
+      "sub": "Malik Ibrahim & Ibrahim Asmarakandi"
+     },
+     "teks": "Sebagian babad tampaknya menyatukan dua tokoh ini, padahal makam, masa hidup, dan silsilahnya berbeda."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "peristiwa": [
+       {
+        "y": 1419,
+        "t": "1419",
+        "s": "Malik Ibrahim wafat"
+       },
+       {
+        "y": 1440,
+        "t": "±1440",
+        "s": "Sunan Ampel masih muda"
+       },
+       {
+        "y": 1487,
+        "t": "1487",
+        "s": "Giri Kedaton berdiri"
+       }
+      ],
+      "judul": "Soal urutan waktu"
+     },
+     "sumber_layar": "NU Online (mengutip Agus Sunyoto)",
+     "teks": "Ada juga soal urutan waktu. Sejarawan Agus Sunyoto mencatat, ketika Malik Ibrahim wafat pada seribu empat ratus sembilan belas, Sunan Ampel diperkirakan belum lahir atau masih bayi."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Bagian dari *Wali Songo*?"
+     },
+     "teks": "Pertanyaan kedua: apakah Malik Ibrahim termasuk Wali Songo?"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Secara tradisi, beliau disebut sebagai wali pertama dari sembilan wali. Begitulah yang diajarkan di banyak buku dan diyakini masyarakat."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Atlas Wali Songo",
+      "sub": "Agus Sunyoto"
+     },
+     "sumber_layar": "NU Online: Kenapa Maulana Malik Ibrahim Tak Tercatat di Atlas Wali Songo · NU Online: Wali Songo Lebih dari Sekadar Keyakinan",
+     "teks": "Tapi dalam bukunya, Atlas Wali Songo, Agus Sunyoto berpendapat bahwa Wali Songo baru dimulai dari Sunan Ampel. Ia menempatkan Malik Ibrahim di kelompok pendakwah sebelumnya, bersama tokoh seperti Fatimah binti Maimun."
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "teks": "Pendapat ini sempat ramai dibicarakan. Bagi kita, perbedaan ini tidak mengurangi penghormatan kepada beliau. Justru ia mengajak kita membaca sejarah dengan teliti."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "babad",
+      "judul": "Kitab Kanzul Ulum",
+      "sub": "manuskripnya belum ditemukan"
+     },
+     "tag": "BELUM TERVERIFIKASI",
+     "sumber_layar": "Wikipedia: Walisanga",
+     "teks": "Ada pula kisah tentang sidang para wali pertama pada tahun seribu empat ratus empat, yang dinisbatkan pada sebuah kitab bernama Kanzul Ulum. Peneliti Hasanu Simon mencari manuskripnya di tiga perpustakaan di Istanbul, dan tidak menemukannya."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "sumber",
+      "judul": "Tiga lapis kisah",
+      "sub": "bukti · pendapat ahli · tradisi"
+     },
+     "teks": "Jadi kisah Sunan Gresik datang kepada kita dalam tiga lapis: bukti di batu, pendapat para ahli, dan tradisi yang dirawat masyarakat. Ketiganya penting, asal kita tahu sedang membaca lapis yang mana."
+    }
+   ]
+  },
+  {
+   "bab": 9,
+   "judul": "Cara Para Sejarawan Membaca",
+   "baris": [
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Mystic Synthesis in Java",
+      "sub": "M.C. Ricklefs, 2006"
+     },
+     "teks": "Untuk memahami Sunan Gresik, kita juga perlu tahu bagaimana para sejarawan membaca masa itu.",
+     "sumber_layar": "Leiden University · Itinerario (Cambridge) · OAPEN"
+    },
+    {
+     "adegan": "gapura",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Sejarawan Merle Ricklefs, dalam bukunya Mystic Synthesis in Java, menyimpulkan bahwa dari bukti yang tersisa, islamisasi Jawa dimulai pada abad keempat belas. Sudah ada Muslim di lingkungan istana Majapahit, kemungkinan orang Jawa sendiri."
+    },
+    {
+     "adegan": "garis_waktu",
+     "p": {
+      "peristiwa": [
+       {
+        "y": 1300,
+        "t": "abad ke-14",
+        "s": "Muslim di istana Majapahit"
+       },
+       {
+        "y": 1419,
+        "t": "1419",
+        "s": "Malik Ibrahim wafat"
+       },
+       {
+        "y": 1500,
+        "t": "abad ke-16",
+        "s": "Islam meluas di Jawa"
+       },
+       {
+        "y": 1800,
+        "t": "abad ke-18–19",
+        "s": "sintesis mistik matang"
+       }
+      ],
+      "judul": "Islamisasi Jawa menurut Ricklefs"
+     },
+     "teks": "Tapi menurut Ricklefs, Islam baru dipeluk secara luas di Jawa pada abad keenam belas. Dan bentuk Islam Jawa yang kita kenal, yang ia sebut sintesis mistik, baru matang pada abad kedelapan belas dan kesembilan belas."
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "teks": "Pelajarannya: kita tidak boleh membayangkan Jawa tahun seribu empat ratus sembilan belas sudah seperti Jawa hari ini. Malik Ibrahim hidup di awal sebuah perjalanan yang sangat panjang."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Tasawuf & jalur dagang",
+      "sub": "Anthony H. Johns, 1961"
+     },
+     "teks": "Sarjana lain, Anthony Johns, pada tahun seribu sembilan ratus enam puluh satu berpendapat bahwa islamisasi terutama didorong daya tarik tasawuf, yang dibawa para sufi yang ikut berlayar bersama pedagang.",
+     "sumber_layar": "Journal of Southeast Asian Studies (Cambridge) · Kyoto Review of Southeast Asia"
+    },
+    {
+     "adegan": "teori",
+     "p": {
+      "aktif": "semua",
+      "mode": "seimbang"
+     },
+     "teks": "Pendapat ini kemudian dikritik, karena tidak ada bukti bahwa para pedagang Muslim di Asia Tenggara terorganisasi dalam serikat dagang seperti yang diduga. Johns sendiri meninjau ulang pendapatnya pada tahun seribu sembilan ratus sembilan puluh lima."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "Jaringan Ulama",
+      "sub": "Azyumardi Azra"
+     },
+     "teks": "Azyumardi Azra menekankan peran orang Arab sejak awal, serta peran guru dan kaum sufi. Ia juga mengingatkan bahwa para sejarawan berbeda pendapat tentang dari mana, oleh siapa, dan kapan Islam datang.",
+     "sumber_layar": "Jurnal Yupa (Unmul) · Jurnal Ushuluddin (UIN Suska)"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Di tengah semua perdebatan itu, nisan Malik Ibrahim tetap menjadi salah satu titik yang pasti: seorang Muslim terhormat, wafat di Gresik, enam abad yang lalu."
+    }
+   ]
+  },
+  {
+   "bab": 10,
+   "judul": "Gresik Setelah Beliau",
+   "baris": [
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "siang",
+      "nama": "Gresik",
+      "ramai": true
+     },
+     "teks": "Setelah wafatnya Malik Ibrahim, Gresik terus tumbuh."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "pagi",
+      "nama": "Gresik"
+     },
+     "teks": "Pertengahan abad kelima belas, menurut berbagai sumber, Gresik dipimpin seorang syahbandar perempuan, Nyai Ageng Pinatih, Muslimah keturunan Tionghoa dari Palembang yang diangkat oleh Majapahit. Tradisi menyebutnya ibu angkat Sunan Giri.",
+     "tag": "SEBAGIAN DARI TRADISI",
+     "sumber_layar": "Wikipedia: Great Lady of Gresik · Jurnal Islah (UIN Salatiga)"
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "senja",
+      "bukit": true
+     },
+     "teks": "Pada tahun seribu empat ratus delapan puluh tujuh, Sunan Giri mendirikan Giri Kedaton di perbukitan Gresik, pesantren sekaligus pusat kekuasaan yang bertahan sampai abad ketujuh belas. Tahun itu kini diperingati sebagai hari jadi Kabupaten Gresik.",
+     "tahun": "1487",
+     "tahun_sub": "Giri Kedaton didirikan",
+     "sumber_layar": "Wikipedia: Giri Kedaton · tirto.id · Good News From Indonesia"
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "giri",
+       "ternate"
+      ],
+      "rute": [
+       [
+        "ternate",
+        "giri"
+       ]
+      ]
+     },
+     "teks": "Dari Giri, pengaruh Islam menjangkau jauh. Sultan Zainal Abidin dari Ternate, misalnya, datang belajar ke pesantren Sunan Giri. Kisah Sunan Giri akan kita telusuri di episode ketiga."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "polo",
+      "judul": "Suma Oriental",
+      "sub": "Tomé Pires, 1512–1515"
+     },
+     "teks": "Seabad setelah Malik Ibrahim wafat, penjelajah Portugis Tomé Pires dalam Suma Oriental menyebut Gresik sebagai pelabuhan terbesar dan terbaik di Jawa, permata Jawa di antara kota-kota pelabuhan.",
+     "sumber_layar": "Jalur Rempah, Kemendikbud: Gresik · Good News From Indonesia · Merdeka"
+    },
+    {
+     "adegan": "istana",
+     "p": {
+      "gaya": "jawa",
+      "nama": "Gresik"
+     },
+     "teks": "Pires juga mencatat bahwa Gresik saat itu dipimpin dua tokoh dalam satu kota kembar, yang ia tulis sebagai Pate Cucuf dan Pate Zeinal, dengan pembagian peran di antara keduanya.",
+     "sumber_layar": "Tomé Pires, Suma Oriental (arsip UNE) · Wikipedia: Tomé Pires"
+    },
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik",
+      "sinar": true
+     },
+     "teks": "Dan di tengah kota itu, nisan dari Cambay tetap berdiri, menandai salah satu bab awal dari perjalanan panjang ini."
+    }
+   ]
+  },
+  {
+   "bab": 11,
+   "judul": "Warisan Hari Ini",
+   "baris": [
+    {
+     "adegan": "nisan",
+     "p": {
+      "gaya": "gresik"
+     },
+     "sumber_layar": "Antara Jatim · detik Jatim",
+     "teks": "Hari ini, makam Maulana Malik Ibrahim di Gapura, Gresik, tetap ramai diziarahi. Bukan hanya oleh santri, tapi juga keluarga dan rombongan sekolah yang belajar sejarah."
+    },
+    {
+     "adegan": "masjid",
+     "p": {
+      "gaya": "kuno",
+      "waktu": "siang"
+     },
+     "teks": "Kompleks makamnya ada di Jalan Malik Ibrahim, Desa Gapuro Sukolilo. Gapuranya berwarna hijau dan kuning, bertuliskan nama Asy-Syaikh Maulana Ibrahim as-Samarqandi. Cungkupnya berbentuk segi empat, dan di sebelah timur makam berdiri sebuah masjid.",
+     "sumber_layar": "Antara Jatim · Wikipedia: Malik Ibrahim · Digilib UIN Sunan Ampel"
+    },
+    {
+     "adegan": "pasar",
+     "p": {
+      "waktu": "senja"
+     },
+     "teks": "Di sekitarnya ada Kampung Arab, tempat tinggal komunitas keturunan Hadrami. Tapi perlu dicatat, komunitas ini terbentuk jauh kemudian, sejak abad kesembilan belas, bukan di masa Malik Ibrahim.",
+     "sumber_layar": "Jurnal Swara Bhumi (UNESA) · CRCS UGM"
+    },
+    {
+     "adegan": "peta_nusantara",
+     "p": {
+      "titik": [
+       "gresik",
+       "surabaya",
+       "giri",
+       "lamongan",
+       "tuban"
+      ],
+      "fokus": "jawa",
+      "wali": true
+     },
+     "teks": "Makam beliau juga termasuk rute ziarah Wali Limo di Jawa Timur, bersama makam Sunan Ampel di Surabaya, Sunan Giri di Gresik, Sunan Drajat di Lamongan, dan Sunan Bonang di Tuban.",
+     "sumber_layar": "detik Jatim: Wisata Religi Wali Limo · IDN Times"
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "syair",
+      "judul": "Adab berziarah",
+      "sub": "niat karena Allah · salam · dzikir & doa"
+     },
+     "teks": "Para ulama mengingatkan adab berziarah: berniat karena Allah, mengucapkan salam, lalu berdzikir dan berdoa. Ziarah adalah untuk mengingat kematian dan meneladani kebaikan, bukan meminta kepada yang dimakamkan.",
+     "sumber_layar": "detik Hikmah: Panduan Ziarah Kubur Wali · NU Online: Ziarah Walisongo"
+    },
+    {
+     "adegan": "pesantren",
+     "p": {
+      "waktu": "malam"
+     },
+     "tahun": "Haul ke-626",
+     "tahun_sub": "25 Agustus 2026",
+     "sumber_layar": "Radar Jatim · Gresik Satu · Java Satu · Radar Gresik",
+     "teks": "Setiap tahun, sekitar dua belas Rabiul Awal, digelar haul untuk mengenang beliau: kirab dari pendopo, khataman Al-Qur'an, dan pengajian umum. Haul yang ke enam ratus dua puluh enam digelar pada dua puluh lima Agustus dua ribu dua puluh enam."
+    },
+    {
+     "adegan": "kitab",
+     "p": {
+      "gaya": "seminar",
+      "judul": "UIN Maulana Malik Ibrahim Malang",
+      "sub": "nama diresmikan 27 Januari 2009"
+     },
+     "sumber_layar": "UIN Malang · Wikipedia · Setneg",
+     "teks": "Nama beliau juga diabadikan pada sebuah perguruan tinggi: Universitas Islam Negeri Maulana Malik Ibrahim Malang, yang diresmikan dengan nama itu pada dua puluh tujuh Januari dua ribu sembilan."
+    },
+    {
+     "adegan": "pelabuhan",
+     "p": {
+      "waktu": "senja",
+      "nama": "Gresik",
+      "lampu": true
+     },
+     "teks": "Gresik sendiri dijuluki Kota Wali, karena di sana ada dua makam Wali Songo: Malik Ibrahim dan Sunan Giri. Kawasan pelabuhan lamanya kini ditata menjadi Kawasan Heritage Bandar Grissee, yang dibuka kembali pada Desember dua ribu dua puluh dua.",
+     "sumber_layar": "detik Jatim · Jurnal Thaqafiyyat (UIN Suka) · Kompas Lestari · Berita Jatim"
+    },
+    {
+     "adegan": "daftar",
+     "p": {
+      "judul": "Yang kita ketahui",
+      "sub": "dan cara mengetahuinya",
+      "item": [
+       "Wafat 12 Rabiul Awal 822 H (nisan)",
+       "Dihormati: sandaran pangeran, penyantun fakir miskin (nisan)",
+       "Asal-usul: diperdebatkan",
+       "Cara berdakwah: menurut tradisi"
+      ]
+     },
+     "teks": "Mari kita rangkum. Yang tercatat di batu: tanggal wafatnya, dan gelar penghormatannya. Yang masih diperdebatkan: asal-usulnya. Yang hidup dalam tradisi: cara beliau berdakwah."
+    },
+    {
+     "adegan": "penutup",
+     "p": {},
+     "teks": "Mungkin itulah pelajaran terbesarnya. Enam abad kemudian, yang paling diingat dari beliau bukan kekuasaan, tapi kepedulian: sandaran bagi para pemimpin, dan penyantun bagi yang lemah."
+    },
+    {
+     "adegan": "penutup",
+     "p": {
+      "terang": true
+     },
+     "teks": "Dan kita pun bisa meneladaninya dengan cara yang sederhana: jujur dalam bekerja, peduli pada yang membutuhkan, dan hati-hati dalam menerima kabar, termasuk kabar tentang sejarah."
+    },
+    {
+     "adegan": "judul",
+     "p": {
+      "teks": "Jumat depan: *Sunan Ampel*",
+      "sub": "Jejak Walisongo · Episode 2/9"
+     },
+     "teks": "Jumat depan, kita lanjutkan ke Surabaya: Sunan Ampel, dan pesantren Ampel Denta yang melahirkan banyak pendakwah. Subscribe Glitchplay, supaya tidak ketinggalan seri Jejak Walisongo."
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Subscribe *Glitchplay*",
+  "sub": "Jumat depan: Sunan Ampel · Jejak Walisongo 2/9",
+  "channel": "Glitchplay"
+ },
+ "thumb": {
+  "teks": "BATU DARI *INDIA?*",
+  "label": "Jejak Walisongo 1/9",
+  "sub": "Sunan Gresik: yang tercatat & yang dikisahkan",
+  "adegan": "nisan",
+  "p": {
+   "gaya": "gresik",
+   "sinar": true
+  }
+ },
+ "sumber": [
+  {
+   "untuk": "Nisan & wafat 822 H",
+   "judul": "Wikipedia: Malik Ibrahim",
+   "url": "https://en.wikipedia.org/wiki/Malik_Ibrahim"
+  },
+  {
+   "untuk": "Makam & Wali Limo",
+   "judul": "detik Jatim: Jejak Wali Songo di Jawa Timur",
+   "url": "https://www.detik.com/jatim/berita/d-8411186/jejak-wali-songo-di-jawa-timur"
+  },
+  {
+   "untuk": "Gelar di nisan, Kashan, Cambay, Shi Jinqing (kontroversial)",
+   "judul": "NU Online: Sunan Gresik Maulana Malik Ibrahim",
+   "url": "https://www.nu.or.id/tokoh/sunan-gresik-maulana-malik-ibrahim-penguasa-jalur-rempah-tanah-jawa-4iWHU"
+  },
+  {
+   "untuk": "Gelar di nisan",
+   "judul": "tagar.co: Malik Ibrahim, Ulama Zaman Majapahit",
+   "url": "https://tagar.co/malik-ibrahim-ulama-zaman-majapahit-begini-bunyi-kaligrafi-nisannya/"
+  },
+  {
+   "untuk": "Nisan (e-museum)",
+   "judul": "Universitas Negeri Malang: Nisan Makam Maulana Malik Ibrahim",
+   "url": "https://sites.google.com/um.ac.id/e-museulogi/masa-islam/nisan-makam-maulana-malik-ibrahim"
+  },
+  {
+   "untuk": "Teori Gujarat & nisan",
+   "judul": "detik Hikmah: 4 Teori Masuknya Islam",
+   "url": "https://www.detik.com/hikmah/khazanah/d-6619963/4-teori-masuknya-islam-di-indonesia-gujarat-hingga-tiongkok"
+  },
+  {
+   "untuk": "Teori Gujarat & nisan",
+   "judul": "Gramedia Literasi: Teori Gujarat",
+   "url": "https://www.gramedia.com/literasi/teori-gujarat"
+  },
+  {
+   "untuk": "Nisan Cambay",
+   "judul": "E. Lambourn: From Cambay to Samudera-Pasai and Gresik",
+   "url": "https://www.academia.edu/357106/From_Cambay_to_Samudera_Pasai_and_Gresik_the_Export_of_Gujarati_Grave_Memorials_to_Sumatra_and_Java_In_the_Fifteenth_Century_CE"
+  },
+  {
+   "untuk": "Nisan Cambay",
+   "judul": "ResearchGate: From Cambay to Samudera-Pasai and Gresik",
+   "url": "https://www.researchgate.net/publication/240532425_From_Cambay_to_Samudera-Pasai_and_Gresik_-_The_export_of_Gujarati_grave_memorials_to_Sumatra_and_Java_in_the_fifteenth_century_CE"
+  },
+  {
+   "untuk": "Bengkel Cambay",
+   "judul": "Scroll.in: Gujarat's Cambay, a melting pot",
+   "url": "https://scroll.in/article/1029957/centuries-before-the-europeans-landed-gujarats-cambay-was-a-melting-pot-of-trade-and-culture"
+  },
+  {
+   "untuk": "Bengkel Cambay",
+   "judul": "British Museum collection",
+   "url": "https://www.britishmuseum.org/collection/object/A_1840-0302-1"
+  },
+  {
+   "untuk": "Nisan tipe Cambay Pasai & Gresik",
+   "judul": "Kyoto University Repository",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/270383/1/13639811.2021.1873564.pdf"
+  },
+  {
+   "untuk": "Nisan Nahrasiyah 1428",
+   "judul": "Berkala Arkeologi (BRIN): Gelar al-Sahid",
+   "url": "https://ejournal.brin.go.id/berkalaarkeologi/article/download/5209/3832/15101"
+  },
+  {
+   "untuk": "Nisan Leran, Nahrasiyah",
+   "judul": "Jurnal Suhuf (Kemenag)",
+   "url": "https://jurnalsuhuf.kemenag.go.id/suhuf/article/download/91/86"
+  },
+  {
+   "untuk": "Nisan Nahrasiyah",
+   "judul": "Maritime Asia Heritage (Kyoto)",
+   "url": "https://maritimeasiaheritage.cseas.kyoto-u.ac.jp/?p=4910"
+  },
+  {
+   "untuk": "Kehati-hatian membaca makam",
+   "judul": "Wikipedia: Islamization of Indonesia",
+   "url": "https://www.wikipedia.org/wiki/Islamization_of_Indonesia"
+  },
+  {
+   "untuk": "Islamisasi bertahap",
+   "judul": "Anthony Reid, The Islamization of Southeast Asia (ANU)",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/143664/3/01%20Reid%20Anthony%20The%20Islamization%20of%20Southeast%20Asia%201984.pdf"
+  },
+  {
+   "untuk": "Leran",
+   "judul": "NU Online: Mengunjungi Makam Siti Fatimah binti Maimun",
+   "url": "https://nu.or.id/daerah/mengunjungi-makam-siti-fatimah-binti-maimun-Dg1ZW"
+  },
+  {
+   "untuk": "Leran",
+   "judul": "Jurnal Avatara (UNESA): Fatimah binti Maimun",
+   "url": "https://ejournal.unesa.ac.id/index.php/avatara/article/view/72579"
+  },
+  {
+   "untuk": "Leran (perdebatan)",
+   "judul": "Studia Islamika",
+   "url": "https://journal.uinjkt.ac.id/index.php/studia-islamika/article/download/570/449"
+  },
+  {
+   "untuk": "Troloyo",
+   "judul": "tirto.id: Makam Troloyo",
+   "url": "https://tirto.id/makam-troloyo-kompleks-perkuburan-islam-kuno-di-era-majapahit-gXi7"
+  },
+  {
+   "untuk": "Troloyo",
+   "judul": "Berkala Arkeologi (BRIN)",
+   "url": "https://ejournal.brin.go.id/berkalaarkeologi/article/view/5122"
+  },
+  {
+   "untuk": "Troloyo",
+   "judul": "Direktori Majapahit: Gravestones and candi stones (Troloyo)",
+   "url": "https://direktorimajapahit.id/yad/berkas/buku/Gravestones%20and%20candi%20stones%20Reflections%20on%20the%20grave%20complex%20of%20Troloyo.pdf"
+  },
+  {
+   "untuk": "Hayam Wuruk",
+   "judul": "Wikipedia: Hayam Wuruk",
+   "url": "https://en.wikipedia.org/wiki/Hayam_Wuruk"
+  },
+  {
+   "untuk": "Wikramawardhana",
+   "judul": "Wikipedia: Vikramavardhana",
+   "url": "https://en.wikipedia.org/wiki/Vikramavardhana"
+  },
+  {
+   "untuk": "Paregreg",
+   "judul": "Wikipedia: Regreg War",
+   "url": "https://en.wikipedia.org/wiki/Regreg_War"
+  },
+  {
+   "untuk": "Paregreg",
+   "judul": "detik Edu: Penyebab Runtuhnya Majapahit",
+   "url": "https://www.detik.com/edu/detikpedia/d-5818427/5-penyebab-runtuhnya-kerajaan-majapahit-konflik-internal-hingga-perang"
+  },
+  {
+   "untuk": "Paregreg",
+   "judul": "RRI: Penyebab Perang Paregreg",
+   "url": "https://rri.co.id/semarang/budaya/2595971/penyebab-terjadinya-paregreg-perang-yang-mengawali-keruntuhan-majapahit"
+  },
+  {
+   "untuk": "Prasasti Canggu",
+   "judul": "Ensiklopedia: Prasasti Canggu",
+   "url": "https://p2k.stekom.ac.id/ensiklopedia/Prasasti_Canggu"
+  },
+  {
+   "untuk": "Maritim Majapahit",
+   "judul": "Mongabay: Jejak Budaya Maritim Majapahit",
+   "url": "https://mongabay.co.id/2021/07/15/menelusuri-jejak-budaya-maritim-majapahit-di-jatim/"
+  },
+  {
+   "untuk": "Tuban",
+   "judul": "Jalur Rempah Kemendikbud: Tuban",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/publication/tuban-the-trading-gate-of-the-north-coast-of-east-java-5328"
+  },
+  {
+   "untuk": "Tuban",
+   "judul": "UNESCO Silk Roads: The Role of Tuban",
+   "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the_role_of_tuban_in_history.pdf"
+  },
+  {
+   "untuk": "Gresik pelabuhan",
+   "judul": "Jalur Rempah Kemendikbud: Gresik",
+   "url": "https://jalurrempah.kemdikbud.go.id/en/publication/a-gemstone-on-the-north-coast-of-java-gresik-in-the-maritime-trade-network-of-nusantara-8981"
+  },
+  {
+   "untuk": "Karang Bogem, Gresik",
+   "judul": "Good News From Indonesia: Kejayaan Pelabuhan Gresik",
+   "url": "https://www.goodnewsfromindonesia.id/2022/03/12/kejayaan-pelabuhan-gresik-sebuah-permata-dari-timur-jawa"
+  },
+  {
+   "untuk": "Karang Bogem, Gresik",
+   "judul": "Jurnal Avatara (UNESA)",
+   "url": "https://ejournal.unesa.ac.id/index.php/avatara/article/view/4095/6599"
+  },
+  {
+   "untuk": "Barang dagangan Gresik",
+   "judul": "Jurnal Avatara (UNESA)",
+   "url": "https://ejournal.unesa.ac.id/index.php/avatara/article/view/24103"
+  },
+  {
+   "untuk": "Pelayaran Cheng Ho",
+   "judul": "Wikipedia: Ming treasure voyages",
+   "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+  },
+  {
+   "untuk": "Pelayaran Cheng Ho",
+   "judul": "World History Encyclopedia: Seven Voyages of Zheng He",
+   "url": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he"
+  },
+  {
+   "untuk": "Insiden 1407",
+   "judul": "Ming Shilu (NUS e-Press), Yongle 5",
+   "url": "https://epress.nus.edu.sg/msl/reign/yong-le/year-5-month-9-day-23-0"
+  },
+  {
+   "untuk": "Insiden 1408",
+   "judul": "Ming Shilu (NUS e-Press), Yongle 6",
+   "url": "https://epress.nus.edu.sg/msl/reign/yong-le/year-6-month-12-day-7-0"
+  },
+  {
+   "untuk": "Insiden 1407–1408",
+   "judul": "Wikipedia: Diplomacy and commerce during the Ming treasure voyages",
+   "url": "https://en.wikipedia.org/wiki/Diplomacy_and_commerce_during_the_Ming_treasure_voyages"
+  },
+  {
+   "untuk": "Ma Huan",
+   "judul": "Wikipedia: Ma Huan",
+   "url": "https://en.wikipedia.org/wiki/Ma_Huan"
+  },
+  {
+   "untuk": "Ma Huan",
+   "judul": "Wikipedia: Yingya Shenglan",
+   "url": "https://en.wikipedia.org/wiki/Yingya_Shenglan"
+  },
+  {
+   "untuk": "Ma Huan tentang Jawa",
+   "judul": "JHI Blog: Ma Huan's Yingya Shenglan",
+   "url": "https://www.jhiblog.org/2023/12/11/ma-huans-yingya-shenglan/"
+  },
+  {
+   "untuk": "Ma Huan tentang Jawa",
+   "judul": "Kyoto Review of Southeast Asia",
+   "url": "https://kyotoreview.org/?p=3047"
+  },
+  {
+   "untuk": "Gresik Desa Baru, Nyai Ageng Pinatih",
+   "judul": "Wikipedia: Great Lady of Gresik",
+   "url": "https://en.wikipedia.org/wiki/Great_Lady_of_Gresik"
+  },
+  {
+   "untuk": "Nyai Ageng Pinatih",
+   "judul": "Jurnal Islah (UIN Salatiga)",
+   "url": "https://ejournal.uinsalatiga.ac.id/index.php/islah/article/view/4243"
+  },
+  {
+   "untuk": "Slamet Muljana tentang Ma Huan",
+   "judul": "Good News From Indonesia: Catatan Migrasi Muslim Tionghoa",
+   "url": "https://www.goodnewsfromindonesia.id/2020/08/14/catatan-migrasi-muslim-tionghoa-ke-nusantara"
+  },
+  {
+   "untuk": "Nama & Kakek Bantal",
+   "judul": "alif.id: Hikayat Walisongo (1)",
+   "url": "https://alif.id/wp-content/uploads/kalins-pdf/singles/Hikayat%20Walisongo%20(1):%20Sunan%20Gresik,%20Kakek%20Bantal%20dan%20Spirit%20Moderasi.pdf"
+  },
+  {
+   "untuk": "Asal-usul tidak pasti; Atlas Wali Songo",
+   "judul": "NU Online: Kenapa Maulana Malik Ibrahim Tak Tercatat di Atlas Wali Songo",
+   "url": "https://nu.or.id/nasional/kenapa-maulana-malik-ibrahim-tak-tercatat-di-atlas-wali-songo-uNiMh"
+  },
+  {
+   "untuk": "Atlas Wali Songo",
+   "judul": "NU Online: Wali Songo Lebih dari Sekadar Keyakinan",
+   "url": "https://www.nu.or.id/risalah-redaksi/wali-songo-lebih-dari-sekedar-keyakinan-masyarakat-rofdU"
+  },
+  {
+   "untuk": "Tahun kedatangan, Champa (tradisi)",
+   "judul": "Liputan6: Sunan Gresik Berdakwah",
+   "url": "https://www.liputan6.com/surabaya/read/4178948/sunan-gresik-berdakwah-hingga-jejaknya-diikuti-sang-anak"
+  },
+  {
+   "untuk": "Tahun kedatangan",
+   "judul": "Orami: Mengenal Sunan Gresik",
+   "url": "https://www.orami.co.id/magazine/mengenal-sunan-gresik"
+  },
+  {
+   "untuk": "Makam Syekh Maulana Maghribi",
+   "judul": "Digilib UIN Sunan Kalijaga",
+   "url": "https://digilib.uin-suka.ac.id/id/eprint/27057/"
+  },
+  {
+   "untuk": "Makam Syekh Maulana Maghribi",
+   "judul": "NU Online: Haul Syekh Maulana Maghribi Wonobodro",
+   "url": "https://www.nu.or.id/daerah/ribuan-peziarah-bakal-hadiri-haul-syekh-maulana-maghribi-wonobodro-batang-H1jRT"
+  },
+  {
+   "untuk": "Kashan",
+   "judul": "Encyclopaedia Iranica: Kashan ware",
+   "url": "https://www.iranicaonline.org/articles/kashan-vii-kashan-ware/"
+  },
+  {
+   "untuk": "Kashan",
+   "judul": "Wikipedia: Kashan",
+   "url": "https://en.wikipedia.com/wiki/Kashan"
+  },
+  {
+   "untuk": "Babad Gresik I",
+   "judul": "Jurnal Suluk (UIN Sunan Ampel)",
+   "url": "https://jurnalfahum.uinsa.ac.id/index.php/Suluk/article/view/262"
+  },
+  {
+   "untuk": "Babad Gresik I",
+   "judul": "Garuda Kemdiktisaintek",
+   "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2070032"
+  },
+  {
+   "untuk": "Babad Tanah Jawi",
+   "judul": "Wikipedia: Babad Tanah Jawi",
+   "url": "https://www.wikipedia.org/wiki/Babad_Tanah_Jawi"
+  },
+  {
+   "untuk": "Daftar wali berbeda; Kanzul Ulum",
+   "judul": "Wikipedia: Wali Sanga",
+   "url": "https://en.wikipedia.org/wiki/Wali_Sanga"
+  },
+  {
+   "untuk": "Champa",
+   "judul": "BEFEO (HAL): nisan Phan Rang",
+   "url": "https://halshs.archives-ouvertes.fr/halshs-02508910v1/file/befeo_0336-1519_1979_num_66_1_4016.pdf"
+  },
+  {
+   "untuk": "Champa",
+   "judul": "Wikipedia: Islam in Vietnam",
+   "url": "https://en.wikipedia.org/wiki/Islam_in_Vietnam"
+  },
+  {
+   "untuk": "Putri Campa",
+   "judul": "Koran Jakarta: Riwayat Putri Campa",
+   "url": "https://koran-jakarta.com/2023-03-13/riwayat-putri-campa-hadiah-bagi-raja-dari-vietnam"
+  },
+  {
+   "untuk": "Putri Campa, Trowulan",
+   "judul": "Wikipedia: Trowulan",
+   "url": "https://en.wikipedia.org/wiki/Trowulan"
+  },
+  {
+   "untuk": "Dakwah menurut tradisi",
+   "judul": "Good News From Indonesia: Dakwah Sunan Gresik Membangun Irigasi",
+   "url": "https://www.goodnewsfromindonesia.id/2022/04/08/dakwah-sunan-gresik-membangun-sistem-irigasi-untuk-atasi-krisis-pangan-di-tanah-jawa"
+  },
+  {
+   "untuk": "Dakwah menurut tradisi",
+   "judul": "Jurnal UIN Malang",
+   "url": "https://urj.uin-malang.ac.id/index.php/mij/article/view/33282"
+  },
+  {
+   "untuk": "Pendekatan dakwah",
+   "judul": "NU Online: Lima Pendekatan Dakwah Wali Songo",
+   "url": "https://nu.or.id/hikmah/lima-pendekatan-dakwah-wali-songo-yGmwU"
+  },
+  {
+   "untuk": "Pendekatan dakwah",
+   "judul": "NU Online: Cara Wali Songo Mengislamkan Nusantara",
+   "url": "https://nu.or.id/nasional/cara-wali-songo-mengislamkan-nusantara-DOKff"
+  },
+  {
+   "untuk": "Pesantren pertama (perdebatan)",
+   "judul": "Moraref Kemenag",
+   "url": "https://moraref.kemenag.go.id/documents/article/100608343218851077"
+  },
+  {
+   "untuk": "Masjid Pesucinan",
+   "judul": "NU Online: Masjid Tertua Pulau Jawa Ada di Gresik",
+   "url": "https://nu.or.id/nasional/masjid-tertua-pulau-jawa-ada-di-gresik-TbvIQ"
+  },
+  {
+   "untuk": "Masjid Pesucinan",
+   "judul": "Berita Jatim",
+   "url": "https://beritajatim.com/?p=1329896"
+  },
+  {
+   "untuk": "Hubungan dengan Majapahit (cerita tutur)",
+   "judul": "iNews: Kisah Sunan Gresik Islamkan Istri Raja Majapahit",
+   "url": "https://www.inews.id/regional/jatim/kisah-sunan-gresik-islamkan-istri-raja-majapahit"
+  },
+  {
+   "untuk": "Syekh Asmarakandi",
+   "judul": "NU Online: Makam Asmoro Qondi di Gesikharjo",
+   "url": "https://www.nu.or.id/daerah/makam-asmoro-qondi-di-gesikharjo-Xyk7I"
+  },
+  {
+   "untuk": "Syekh Asmarakandi",
+   "judul": "detik Jatim: Sosok Syekh Asmoroqondi",
+   "url": "https://www.detik.com/jatim/budaya/d-7268687/sosok-syekh-asmoroqondi-bapak-dan-kakek-dari-tiga-wali-songo"
+  },
+  {
+   "untuk": "Syekh Asmarakandi",
+   "judul": "Jatim Times: Syekh Ibrahim Asmarakandi",
+   "url": "https://jatimtimes.com/baca/340336/20250627/165200/syekh-ibrahim-asmarakandi-ulama-samarkand-bapak-dakwah-gisik-ayah-sunan-ampel"
+  },
+  {
+   "untuk": "Ricklefs",
+   "judul": "Itinerario (Cambridge): review Mystic Synthesis in Java",
+   "url": "https://cambridge.org/core/journals/itinerario/article/abs/mc-ricklefs-mystic-synthesis-in-java-a-history-of-islamization-from-the-fourteenth-to-the-early-nineteenth-centuries-signature-books-norwalk-ct-eastbridge-books-2006-xvi-263-pp-isbn-189193662x-hbk-1891936611-pbk/3FA43F8A1F4C0686CE5EDD8EA8F87C2F"
+  },
+  {
+   "untuk": "Ricklefs",
+   "judul": "OAPEN",
+   "url": "https://library.oapen.org/bitstream/20.500.12657/26105/1/1003982.pdf"
+  },
+  {
+   "untuk": "Johns",
+   "judul": "Journal of Southeast Asian Studies: Sufism in Southeast Asia",
+   "url": "https://cambridge.org/core/journals/journal-of-southeast-asian-studies/article/sufism-in-southeast-asia-reflections-and-reconsiderations/3BC9DED75971FB9C3B3FD2B4907C3562"
+  },
+  {
+   "untuk": "Johns",
+   "judul": "Kyoto Review",
+   "url": "https://kyoto-seas.org/pdf/31/1/310104.pdf"
+  },
+  {
+   "untuk": "Azra",
+   "judul": "Jurnal Yupa (Unmul)",
+   "url": "https://jurnal.fkip.unmul.ac.id/index.php/yupa/article/download/2045/1269"
+  },
+  {
+   "untuk": "Azra",
+   "judul": "Jurnal Ushuluddin (UIN Suska)",
+   "url": "https://ejournal.uin-suska.ac.id/index.php/ushuludin/article/download/689/640"
+  },
+  {
+   "untuk": "Giri Kedaton 1487",
+   "judul": "Wikipedia: Giri Kedaton",
+   "url": "https://www.wikipedia.com/wiki/Giri_Kedaton"
+  },
+  {
+   "untuk": "Giri Kedaton",
+   "judul": "tirto.id: Sejarah Hidup Sunan Giri",
+   "url": "https://tirto.id/sejarah-hidup-sunan-giri-lahir-nasab-ajaran-dakwah-wali-songo-gbPP"
+  },
+  {
+   "untuk": "Giri Kedaton, Hari Jadi Gresik",
+   "judul": "Good News From Indonesia: Giri Kedaton",
+   "url": "https://www.goodnewsfromindonesia.id/2024/02/29/mengenal-giri-kedaton-pesantren-sekaligus-kerajaan-islam-dari-gresik"
+  },
+  {
+   "untuk": "Zainal Abidin di Giri",
+   "judul": "Kompas TV: Sultan Zainal Abidin murid Sunan Giri",
+   "url": "https://www.kompas.tv/article/280328/sultan-zainal-abidin-peletak-dasar-islam-di-ternate-dan-murid-sunan-giri"
+  },
+  {
+   "untuk": "Tomé Pires",
+   "judul": "Wikipedia: Suma Oriental",
+   "url": "https://en.wikipedia.com/wiki/Suma_Oriental"
+  },
+  {
+   "untuk": "Tomé Pires tentang Gresik",
+   "judul": "Merdeka: Kota Lama Gresik",
+   "url": "https://www.merdeka.com/jatim/read/7915523/menguak-sejarah-kota-lama-gresik-dulunya-jadi-pusat-perdagangan-internasional-dengan-julukan-permata-pulau-jawa"
+  },
+  {
+   "untuk": "Pate Cucuf & Pate Zeinal",
+   "judul": "Tomé Pires corpus (UNE)",
+   "url": "https://rune.une.edu.au/web/bitstream/1959.11/18681/7/open/SOURCE06.pdf"
+  },
+  {
+   "untuk": "Tomé Pires",
+   "judul": "Wikipedia: Tomé Pires",
+   "url": "https://en.wikipedia.org/wiki/Tom%C3%A9_Pires"
+  },
+  {
+   "untuk": "Kompleks makam",
+   "judul": "Antara Jatim: Edukasi dan Religi di Makam Sunan Gresik",
+   "url": "https://jatim.antaranews.com/berita/159528/edukasi-dan-religi-di-makam-sunan-gresik"
+  },
+  {
+   "untuk": "Kompleks makam",
+   "judul": "Digilib UIN Sunan Ampel: Kepurbakalaan Makam Maulana Malik Ibrahim",
+   "url": "https://digilib.uinsa.ac.id/id/eprint/11517/"
+  },
+  {
+   "untuk": "Kampung Arab",
+   "judul": "Jurnal Swara Bhumi (UNESA)",
+   "url": "https://ejournal.unesa.ac.id/index.php/swara-bhumi/article/view/71786"
+  },
+  {
+   "untuk": "Kampung Arab",
+   "judul": "CRCS UGM",
+   "url": "https://crcs.ugm.ac.id/pola-interaksi-masyarakat-keturunan-arab-dengan-penduduk-lokal-di-desa-gapuro-sukolilo-gresik"
+  },
+  {
+   "untuk": "Wali Limo",
+   "judul": "detik Jatim: Wisata Religi Wali Limo",
+   "url": "https://www.detik.com/jatim/wisata/d-8074206/wisata-religi-wali-limo-di-jawa-timur"
+  },
+  {
+   "untuk": "Wali Limo",
+   "judul": "IDN Times: Wisata Religi Wali Limo",
+   "url": "https://www.idntimes.com/travel/destination/wisata-religi-wali-limo-00-mw8d5-2m39b9"
+  },
+  {
+   "untuk": "Adab ziarah",
+   "judul": "detik Hikmah: Panduan Ziarah Kubur Wali",
+   "url": "https://www.detik.com/hikmah/khazanah/d-7790690/panduan-ziarah-kubur-wali-tata-cara-dan-doa-yang-diamalkan"
+  },
+  {
+   "untuk": "Adab ziarah",
+   "judul": "NU Online: Ziarah Walisongo",
+   "url": "https://www.nu.or.id/nasional/ziarah-walisongo-bUMJf"
+  },
+  {
+   "untuk": "Haul ke-624–626",
+   "judul": "Radar Jatim: Haul ke-624",
+   "url": "https://radarjatim.id/ribuan-jamaah-ikuti-haul-ke-624-sunan-gresik-maulana-malik-ibrahim/"
+  },
+  {
+   "untuk": "Haul ke-625",
+   "judul": "Gresik Satu",
+   "url": "https://www.gresiksatu.com/antusiasme-warga-gresik-ikuti-haul-syekh-maulana-malik-ibrahim-ke-625/"
+  },
+  {
+   "untuk": "Haul ke-626",
+   "judul": "Java Satu",
+   "url": "https://javasatu.com/religi/ribuan-jemaah-hadiri-haul-sunan-gresik-ke-626-ustazah-halimah-alaydrus-isi-pengajian-putri/"
+  },
+  {
+   "untuk": "Haul: kirab & pengajian",
+   "judul": "Radar Gresik (Jawa Pos)",
+   "url": "https://radargresik.jawapos.com/features/2608270005/kirab-dari-pendopo-hingga-pengajian-akbar-lautan-manusia-sambut-haul-syekh-maulana-malik-ibrahim"
+  },
+  {
+   "untuk": "UIN Malang",
+   "judul": "UIN Maulana Malik Ibrahim Malang",
+   "url": "https://uin-malang.ac.id/r/131101/sunan-maulana-malik-ibrahim.html"
+  },
+  {
+   "untuk": "UIN Malang",
+   "judul": "Wikipedia: UIN Maulana Malik Ibrahim Malang",
+   "url": "https://en.wikipedia.org/wiki/Maulana_Malik_Ibrahim_State_Islamic_University_Malang"
+  },
+  {
+   "untuk": "UIN Malang",
+   "judul": "Setneg: Presiden Kunjungi Dua Perguruan Tinggi di Malang",
+   "url": "https://setneg.go.id/baca/index/presiden_kunjungi_dua_perguruan_tinggi_di_malang"
+  },
+  {
+   "untuk": "Kota Wali",
+   "judul": "detik Jatim: Julukan 38 Kabupaten dan Kota di Jawa Timur",
+   "url": "https://www.detik.com/jatim/berita/d-6431299/julukan-38-kabupaten-dan-kota-di-jawa-timur"
+  },
+  {
+   "untuk": "Kota Wali",
+   "judul": "Jurnal Thaqafiyyat (UIN Suka)",
+   "url": "https://ejournal.uin-suka.ac.id/adab/thaqafiyyat/article/view/1083"
+  },
+  {
+   "untuk": "Bandar Grissee",
+   "judul": "Kompas Lestari: Bandar Grissee",
+   "url": "https://lestari.kompas.com/read/2023/04/28/120000386/bandar-grissee-gresik-saksi-bisu-keragaman-budaya-indonesia"
+  },
+  {
+   "untuk": "Bandar Grissee",
+   "judul": "Berita Jatim: Wisata Bandar Grisse Diresmikan",
+   "url": "https://beritajatim.com/besok-wisata-bandar-grisse-diresmikan"
+  }
+ ],
+ "youtube": {
+  "judul": "Batu Nisan dari India di Tengah Kota Gresik | Jejak Walisongo 1/9: Sunan Gresik",
+  "pembuka": "Di tengah kota Gresik ada batu nisan marmer yang dipahat di Cambay, India, untuk seorang yang wafat pada 12 Rabiul Awal 822 H (1419 M): Maulana Malik Ibrahim, Sunan Gresik. Episode pertama seri Jejak Walisongo memisahkan dengan jujur apa yang tercatat di batu dan catatan sezaman, apa yang berasal dari babad dan cerita tutur, dan apa yang masih diperdebatkan para ahli.\n\nJejak Walisongo tayang setiap Jumat 19.00 WIB. Jumat depan: Sunan Ampel.",
+  "tags": [
+   "jejak walisongo",
+   "sunan gresik",
+   "maulana malik ibrahim",
+   "wali songo",
+   "walisongo",
+   "sejarah islam",
+   "sejarah islam indonesia",
+   "gresik",
+   "majapahit",
+   "cheng ho",
+   "dokumenter sejarah",
+   "glitchplay"
+  ],
+  "hashtags": [
+   "#jejakwalisongo",
+   "#sunangresik",
+   "#sejarahislam",
+   "#glitchplay"
+  ],
+  "made_for_kids": false
+ },
+ "sfx_kredit": [
+  "BigSoundBank (CC0): 0266, 1046, 2573, 1470, 1065, 0785",
+  "Gamelan Kraton Ngayogyakarta oleh RTB45 (Freesound, CC BY 4.0); gong: Digitópia, Casa da Música (Artistic License 2.0)",
+  "OpenGameArt (CC0): wood squeak"
+ ],
+ "catatan_verifikasi": "Tidak dipakai (tidak terverifikasi 2 sumber): ayat-ayat di nisan, tahun lahir, pengirim beliau (Sultan Mahmud/Utsmani), syahbandar Majapahit, bendungan/klinik tertentu, nomor SK cagar budaya makam, statistik peziarah, teori 'Shi Jinqing' (NU Online Nov 2025, bertentangan dengan Ming Shilu dan tahun nisan). Tanggal Masehi wafat disebut 7–8 April 1419 (sumber berbeda)."
+}
