@@ -165,7 +165,13 @@
         "Glitchy: Go, little turtles, go! The ocean is waiting!",
         "Narrator: Bright lights on land can confuse baby turtles. Let's keep our beaches clean and dark at night for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-15/kids-2026-12-15-01-guess-sea-turtle.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-15/kids-2026-12-15-01-guess-sea-turtle.mp4",
+      "postdun": {
+        "post": "0dc92946-be50-4f44-80a5-a7f30ade017b",
+        "t": "2026-12-14T13:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-18T07:00:00+07:00"
+      }
     }
   ]
 }
