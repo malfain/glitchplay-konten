@@ -1,1213 +1,1225 @@
 {
- "date": "2026-12-15",
- "items": [
-  {
-   "episode": 4,
-   "musim": 3,
-   "judul_episode": "Nabi Idris a.s. diangkat ke martabat yang tinggi",
-   "judul": "Para Nabi Eps 4: Nabi Idris a.s. diangkat ke martabat yang tinggi",
-   "hook": {
-    "judul": "Nabi yang Disebut Allah Sangat Mencintai Kebenaran",
-    "tiga_detik": "Nabi ini Allah angkat ke martabat yang tinggi.",
-    "layar": "NABI IDRIS A.S. DIANGKAT MARTABATNYA",
-    "visual": "A night sky with bright stars and a moon, then dawn"
-   },
-   "judul_alternatif": [
-    "Idris a.s., Nabi yang Diangkat Martabatnya",
-    "Kisah Idris a.s.: Jujur dan Sabar",
-    "Idris a.s. Ada di Langit Keempat Saat Mi'raj",
-    "Martabat Tinggi Nabi Idris a.s., Apa Maknanya?"
-   ],
-   "hook_alternatif": [
-    "Siapa nabi yang Allah angkat martabatnya?",
-    "Hanya dua ayat, tapi menyimpan kemuliaan seorang nabi.",
-    "Di langit keempat, Rasulullah bertemu nabi ini.",
-    "Allah menyebut nabi ini sangat mencintai kebenaran."
-   ],
-   "hook_layar": "NABI IDRIS A.S. DIANGKAT MARTABATNYA",
-   "storyboard": [
+  "date": "2026-12-15",
+  "items": [
     {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "Langit malam berbintang",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "MARTABAT"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
+      "episode": 4,
+      "musim": 3,
+      "judul_episode": "Nabi Idris a.s. diangkat ke martabat yang tinggi",
+      "judul": "Para Nabi Eps 4: Nabi Idris a.s. diangkat ke martabat yang tinggi",
+      "hook": {
+        "judul": "Nabi yang Disebut Allah Sangat Mencintai Kebenaran",
+        "tiga_detik": "Nabi ini Allah angkat ke martabat yang tinggi.",
+        "layar": "NABI IDRIS A.S. DIANGKAT MARTABATNYA",
+        "visual": "A night sky with bright stars and a moon, then dawn"
+      },
+      "judul_alternatif": [
+        "Idris a.s., Nabi yang Diangkat Martabatnya",
+        "Kisah Idris a.s.: Jujur dan Sabar",
+        "Idris a.s. Ada di Langit Keempat Saat Mi'raj",
+        "Martabat Tinggi Nabi Idris a.s., Apa Maknanya?"
+      ],
+      "hook_alternatif": [
+        "Siapa nabi yang Allah angkat martabatnya?",
+        "Hanya dua ayat, tapi menyimpan kemuliaan seorang nabi.",
+        "Di langit keempat, Rasulullah bertemu nabi ini.",
+        "Allah menyebut nabi ini sangat mencintai kebenaran."
+      ],
+      "hook_layar": "NABI IDRIS A.S. DIANGKAT MARTABATNYA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Langit malam berbintang",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "MARTABAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Sambungan dari kisah dua putra Adam",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "NABI IDRIS"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Mushaf terbuka dan ayat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "JUJUR"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Langit dan kitab hadits Mi'raj",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "LANGIT KEEMPAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Hikmah dan teaser Nabi Nuh",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SABAR"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "MARTABAT",
+        "JUJUR",
+        "SABAR",
+        "MI'RAJ",
+        "LANGIT KEEMPAT"
+      ],
+      "alasan_menarik": "Dibuka dengan misteri martabat yang tinggi, lalu dijawab dengan ayat dan hadits Mi'raj yang shahih; singkat dan khidmat.",
+      "catatan_verifikasi": "Dalil: QS. Maryam 56-57, QS. Al-Anbiya 85-86 (terjemah Kemenag; teks Arab otomatis dari database), HR. Bukhari no. 3207 dan HR. Muslim no. 164a (shahih; lafaz sambutan Idris a.s. berbeda antar-jalur sehingga hanya dinarasikan, tidak dikutip). Kemenag menerjemahkan QS. 19:57 sebagai 'martabat yang tinggi', bukan 'tempat'. Tafsir Ibnu Katsir menyebut perbedaan pendapat makna (langit keempat / surga). Israiliyat sengaja ditinggalkan: pekerjaan menjahit, penemu tulisan, naik ke langit hidup-hidup, dialog dengan malaikat maut, silsilah, umur. Tidak dinyatakan hidup atau wafatnya. Dzulkifli a.s.: sebagian ulama berbeda pendapat apakah beliau nabi; naskah hanya menyebut nama dan sifat sabar sesuai ayat 85. Nomor Muslim 164a perlu dicek ulang di sunnah.com. Terjemah ayat dicocokkan ke sumber saat render; kutipan di naskah dijaga mendekati terjemah Kemenag. Hikmah adalah refleksi penulis.",
+      "skor_viral": 7,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, kejujuran kecil apa yang paling sulit dijaga setiap hari?",
+      "durasi_detik": 116,
+      "naskah_vo": [
+        "Nabi ini Allah angkat ke martabat yang tinggi.",
+        "Ini kisah Nabi Idris 'alaihissalam.",
+        "Di episode sebelumnya, dua putra Nabi Adam 'alaihissalam berkurban, lalu terjadi pembunuhan pertama.",
+        "Kali ini, kita bertemu seorang nabi yang kisahnya singkat tapi mulia.",
+        "Allah berfirman dalam surah ke sembilan belas, ayat lima puluh enam.",
+        "Kisah Nabi Idris 'alaihissalam diperintahkan untuk disebut di dalam Al-Qur'an.",
+        "Sungguh, dia seorang yang sangat mencintai kebenaran, dan seorang nabi.",
+        "Menurut para mufassir, itu berarti jujur dalam ucapan dan perbuatan.",
+        "Lalu Allah berfirman, Kami telah mengangkatnya ke martabat yang tinggi.",
+        "Tapi apa maksud martabat yang tinggi itu?",
+        "Menurut Tafsir Ibnu Katsir, para ulama berbeda pendapat tentang maknanya.",
+        "Ada yang menyebut langit keempat, ada yang menyebut kedudukan di surga.",
+        "Allah juga menyebut Nabi Idris 'alaihissalam bersama Nabi Ismail 'alaihissalam dan Dzulkifli 'alaihissalam.",
+        "Dalam Surah Al-Anbiya ayat delapan puluh lima, mereka semua termasuk orang-orang yang sabar.",
+        "Allah memasukkan mereka ke dalam rahmat-Nya, dan mereka termasuk orang-orang yang saleh.",
+        "Sekarang kita pindah ke malam Mi'raj, artinya perjalanan naik ke langit.",
+        "Dalam hadits shahih, Nabi Muhammad shallallahu 'alaihi wa sallam naik ke langit pada malam itu.",
+        "Di langit keempat, beliau bertemu Nabi Idris 'alaihissalam.",
+        "Riwayat Bukhari nomor tiga ribu dua ratus tujuh, Muslim nomor seratus enam puluh empat, shahih.",
+        "Nabi Idris 'alaihissalam menyambut beliau sebagai saudara dan sebagai nabi.",
+        "Pertemuan itu mengingatkan kita pada mulianya kedudukan Nabi Idris 'alaihissalam.",
+        "Hikmahnya: kemuliaan diraih dengan kejujuran dan kesabaran.",
+        "Hari ini, mari latih satu hal kecil, yaitu jujur dalam ucapan.",
+        "Lalu bagaimana kisah Nabi Nuh 'alaihissalam, yang berdakwah hampir seribu tahun?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Nuh 'alaihissalam berdakwah siang dan malam selama sembilan ratus lima puluh tahun."
+      ],
+      "subtitle": [
+        "Nabi ini Allah angkat ke martabat yang tinggi.",
+        "Ini kisah Nabi Idris a.s.",
+        "Di episode sebelumnya, dua putra Nabi Adam a.s. berkurban, lalu terjadi pembunuhan pertama.",
+        "Kali ini, kita bertemu seorang nabi yang kisahnya singkat tapi mulia.",
+        "Allah berfirman dalam surah ke-19, ayat 56.",
+        "Kisah Nabi Idris a.s. diperintahkan untuk disebut di dalam Al-Qur'an.",
+        "Sungguh, dia seorang yang sangat mencintai kebenaran, dan seorang nabi.",
+        "Menurut para mufassir, itu berarti jujur dalam ucapan dan perbuatan.",
+        "Lalu Allah berfirman, Kami telah mengangkatnya ke martabat yang tinggi.",
+        "Tapi apa maksud martabat yang tinggi itu?",
+        "Menurut Tafsir Ibnu Katsir, para ulama berbeda pendapat tentang maknanya.",
+        "Ada yang menyebut langit keempat, ada yang menyebut kedudukan di surga.",
+        "Allah juga menyebut Nabi Idris a.s. bersama Nabi Ismail a.s. dan Dzulkifli a.s.",
+        "Dalam Surah Al-Anbiya ayat 85, mereka semua termasuk orang-orang yang sabar.",
+        "Allah memasukkan mereka ke dalam rahmat-Nya, dan mereka termasuk orang-orang yang saleh.",
+        "Sekarang kita pindah ke malam Mi'raj, artinya perjalanan naik ke langit.",
+        "Dalam hadits shahih, Nabi Muhammad ﷺ naik ke langit pada malam itu.",
+        "Di langit keempat, beliau bertemu Nabi Idris a.s.",
+        "Riwayat Bukhari nomor 3207, Muslim nomor 164, shahih.",
+        "Nabi Idris a.s. menyambut beliau sebagai saudara dan sebagai nabi.",
+        "Pertemuan itu mengingatkan kita pada mulianya kedudukan Nabi Idris a.s.",
+        "Hikmahnya: kemuliaan diraih dengan kejujuran dan kesabaran.",
+        "Hari ini, mari latih satu hal kecil, yaitu jujur dalam ucapan.",
+        "Lalu bagaimana kisah Nabi Nuh a.s., yang berdakwah hampir seribu tahun?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Nabi Idris a.s. diangkat martabatnya",
+          "visual": "bintang"
+        },
+        {
+          "t": "0:14",
+          "teks": "QS. Maryam: 56-57",
+          "visual": "quran"
+        },
+        {
+          "t": "0:42",
+          "teks": "QS. Al-Anbiya: 85-86",
+          "visual": "quran"
+        },
+        {
+          "t": "0:58",
+          "teks": "Mi'raj: langit keempat",
+          "visual": "bintang"
+        },
+        {
+          "t": "1:08",
+          "teks": "HR. Bukhari no. 3207, HR. Muslim no. 164a (shahih)",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:24",
+          "teks": "Jujur dan sabar",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 19,
+          "ayat": 56,
+          "rujukan": "QS. Maryam: 56"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 8,
+          "surah": 19,
+          "ayat": 57,
+          "rujukan": "QS. Maryam: 57"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 14,
+          "surah": 21,
+          "ayat": [
+            85,
+            86
+          ],
+          "rujukan": "QS. Al-Anbiya: 85-86"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 15,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 18,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small lamp"
+        },
+        {
+          "kalimat": 19,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 21,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 22,
+          "3d": "renungan",
+          "prompt": "A single dark silhouette sitting in thought with soft points of light"
+        },
+        {
+          "kalimat": 23,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Nabi yang Disebut Allah Sangat Mencintai Kebenaran | Kisah Para Nabi Eps 4 #Shorts",
+        "deskripsi": "Nabi Idris a.s. disebut Allah sebagai orang yang sangat mencintai kebenaran dan diangkat ke martabat yang tinggi (QS. Maryam: 56-57). Beliau juga bertemu Nabi Muhammad ﷺ saat Mi'raj (HR. Bukhari no. 3207). Hikmah: kemuliaan diraih dengan kejujuran dan kesabaran.\n\nEpisode sebelumnya: Dua putra Nabi Adam a.s. Berikutnya: Nabi Nuh a.s. berdakwah 950 tahun.\n\nDalil: QS. Maryam 56-57; QS. Al-Anbiya 85-86 (terjemah Kemenag); HR. Bukhari no. 3207 (shahih); HR. Muslim no. 164a (shahih).\nSumber: Tafsir Ibnu Katsir, TafsirWeb, sunnah.com, NU Online.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi idris",
+          "nabi idris",
+          "isra miraj",
+          "langit keempat",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "maryam 56",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Kisah Nabi Idris a.s., QS. Maryam: 56-57 dan hadits Mi'raj. Kisah Para Nabi episode 4.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS. Maryam: 56-57 (terjemah Kemenag)",
+          "url": "https://quran.kemenag.go.id/quran/per-ayat/surah/19?from=1&to=98"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Maryam ayat 56-57",
+          "url": "http://www.ibnukatsironline.com/2015/06/tafsir-surat-maryam-ayat-56-57.html"
+        },
+        {
+          "nama": "Surat Maryam Ayat 57 - TafsirWeb",
+          "url": "https://tafsirweb.com/5103-surat-maryam-ayat-57.html"
+        },
+        {
+          "nama": "QS. Al-Anbiya: 85 (tafsir Kemenag) - LiteQuran",
+          "url": "https://litequran.net/al-anbiya/85"
+        },
+        {
+          "nama": "Shahih Bukhari no. 3207 (shahih)",
+          "url": "https://sunnah.com/bukhari:3207"
+        },
+        {
+          "nama": "Shahih Muslim no. 164a (shahih)",
+          "url": "https://sunnah.com/muslim:164a"
+        },
+        {
+          "nama": "NU Online: pertemuan Nabi Muhammad ﷺ dengan Nabi Idris a.s. saat Isra Mi'raj",
+          "url": "https://islam.nu.or.id/hikmah/hikmah-dibalik-pertemuan-nabi-muhammad-dengan-nabi-idris-saat-isra-mi-raj-Clhs0"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/sirah-01-para-nabi-eps-4-nabi-idris-a-s-diangkat.mp4",
+      "poster": "video/sirah/2026-12-15/01-para-nabi-eps-4-nabi-idris-a-s-diangkat.jpg",
+      "video_durasi": 119.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:03-0:25",
-     "narasi": "Konteks dan sambungan episode",
-     "visual": "Sambungan dari kisah dua putra Adam",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "NABI IDRIS"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
+      "episode": 5,
+      "musim": 3,
+      "judul_episode": "Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun",
+      "judul": "Para Nabi Eps 5: Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun",
+      "hook": {
+        "judul": "950 Tahun Nabi Nuh a.s. Berdakwah Siang dan Malam",
+        "tiga_detik": "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
+        "layar": "950 TAHUN NABI NUH A.S. BERDAKWAH",
+        "visual": "A calm night sky full of stars over quiet land"
+      },
+      "judul_alternatif": [
+        "Dakwah Nabi Nuh a.s. Selama 950 Tahun",
+        "Siang dan Malam: Kesabaran Nabi Nuh a.s.",
+        "Kaumnya Menutup Telinga, Beliau Tetap Menyeru",
+        "Dakwah 950 Tahun: Ini Kisahnya"
+      ],
+      "hook_alternatif": [
+        "Ayat ini menyebut 950 tahun dakwah.",
+        "Siang dan malam, beliau terus menyeru kaumnya.",
+        "Kaumnya menutup telinga dengan jari.",
+        "Hampir seribu tahun, dan beliau tidak menyerah."
+      ],
+      "hook_layar": "950 TAHUN NABI NUH A.S. BERDAKWAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Malam yang tenang",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "950 TAHUN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Sambungan dari Nabi Idris",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "NABI NUH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Ayat dan seruan siang malam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SIANG DAN MALAM"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Kaum yang menutup telinga dan janji hujan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "MENOLAK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Hikmah dan teaser bahtera",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SABAR"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "950 TAHUN",
+        "SIANG DAN MALAM",
+        "SABAR",
+        "TELINGA",
+        "BANJIR BESAR"
+      ],
+      "alasan_menarik": "Angka 950 tahun langsung memancing rasa penasaran, lalu dijawab dengan ayat tentang cara dan kesabaran dakwah beliau.",
+      "catatan_verifikasi": "Dalil: QS. Al-'Ankabut 14, QS. Nuh 5-12 (terjemah Kemenag; teks Arab otomatis). Angka 950 tahun hanya yang disebut ayat; menurut Tafsir Ibnu Katsir itu makna lahiriah ayat (lamanya beliau di tengah kaumnya). Israiliyat ditinggalkan: umur lain, jumlah pengikut, nama istri/anak, cerita dipukul pingsan, tahapan dakwah per generasi. Tidak ada hadits di episode ini. Urutan kata 'siang dan malam' mengikuti terjemah Kemenag. Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurutmu, apa yang membuat seseorang tetap sabar menyampaikan kebaikan?",
+      "durasi_detik": 98,
+      "naskah_vo": [
+        "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
+        "Ini kisah Nabi Nuh 'alaihissalam.",
+        "Di episode sebelumnya, Nabi Idris 'alaihissalam dimuliakan Allah dengan martabat yang tinggi.",
+        "Kali ini, kita bertemu nabi yang diuji dengan kesabaran sangat panjang.",
+        "Dalam Surah Al-'Ankabut ayat empat belas, Allah berfirman tentang Nabi Nuh 'alaihissalam.",
+        "Beliau diutus kepada kaumnya, dan tinggal di antara mereka seribu tahun kurang lima puluh tahun.",
+        "Artinya, sembilan ratus lima puluh tahun.",
+        "Menurut Tafsir Ibnu Katsir, itulah makna lahiriah ayat ini.",
+        "Lalu bagaimana cara beliau berdakwah?",
+        "Di surah ke tujuh puluh satu, beliau berkata, aku menyeru kaumku siang dan malam.",
+        "Tapi seruan itu hanya membuat mereka semakin lari dari kebenaran.",
+        "Setiap kali diseru, mereka menyumbat telinga dengan jari dan menutupkan baju mereka.",
+        "Mereka tetap mengingkari, dan sangat menyombongkan diri.",
+        "Tapi beliau tidak menyerah.",
+        "Beliau menyeru terang-terangan, lalu dengan terang-terangan dan diam-diam.",
+        "Isi seruannya lembut: mohonlah ampun kepada Tuhanmu, sungguh Dia Maha Pengampun.",
+        "Niscaya Dia menurunkan hujan yang lebat dari langit untukmu.",
+        "Dan Dia memperbanyak harta dan anak-anakmu, mengadakan kebun-kebun dan sungai-sungai.",
+        "Tapi ayat Al-'Ankabut tadi menyimpan sebuah peringatan.",
+        "Mereka dilanda banjir besar, sedangkan mereka adalah orang-orang yang zalim.",
+        "Hikmahnya: tugas kita menyampaikan kebaikan dengan sabar, hidayah milik Allah.",
+        "Hari ini, ajaklah satu orang kepada kebaikan dengan kata yang lembut.",
+        "Lalu seperti apa banjir besar itu datang?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: bahtera Nabi Nuh 'alaihissalam dan banjir besar, putranya tidak mau ikut."
+      ],
+      "subtitle": [
+        "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
+        "Ini kisah Nabi Nuh a.s.",
+        "Di episode sebelumnya, Nabi Idris a.s. dimuliakan Allah dengan martabat yang tinggi.",
+        "Kali ini, kita bertemu nabi yang diuji dengan kesabaran sangat panjang.",
+        "Dalam Surah Al-'Ankabut ayat 14, Allah berfirman tentang Nabi Nuh a.s.",
+        "Beliau diutus kepada kaumnya, dan tinggal di antara mereka 1.000 tahun kurang 50 tahun.",
+        "Artinya, 950 tahun.",
+        "Menurut Tafsir Ibnu Katsir, itulah makna lahiriah ayat ini.",
+        "Lalu bagaimana cara beliau berdakwah?",
+        "Di surah ke-71, beliau berkata, aku menyeru kaumku siang dan malam.",
+        "Tapi seruan itu hanya membuat mereka semakin lari dari kebenaran.",
+        "Setiap kali diseru, mereka menyumbat telinga dengan jari dan menutupkan baju mereka.",
+        "Mereka tetap mengingkari, dan sangat menyombongkan diri.",
+        "Tapi beliau tidak menyerah.",
+        "Beliau menyeru terang-terangan, lalu dengan terang-terangan dan diam-diam.",
+        "Isi seruannya lembut: mohonlah ampun kepada Tuhanmu, sungguh Dia Maha Pengampun.",
+        "Niscaya Dia menurunkan hujan yang lebat dari langit untukmu.",
+        "Dan Dia memperbanyak harta dan anak-anakmu, mengadakan kebun-kebun dan sungai-sungai.",
+        "Tapi ayat Al-'Ankabut tadi menyimpan sebuah peringatan.",
+        "Mereka dilanda banjir besar, sedangkan mereka adalah orang-orang yang zalim.",
+        "Hikmahnya: tugas kita menyampaikan kebaikan dengan sabar, hidayah milik Allah.",
+        "Hari ini, ajaklah satu orang kepada kebaikan dengan kata yang lembut.",
+        "Lalu seperti apa banjir besar itu datang?",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "950 tahun Nabi Nuh a.s. berdakwah",
+          "visual": "malam"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Al-'Ankabut: 14",
+          "visual": "quran"
+        },
+        {
+          "t": "0:34",
+          "teks": "QS. Nuh: 5",
+          "visual": "quran"
+        },
+        {
+          "t": "0:50",
+          "teks": "QS. Nuh: 7-12",
+          "visual": "quran"
+        },
+        {
+          "t": "1:20",
+          "teks": "Sabar dan lembut",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 29,
+          "ayat": 14,
+          "rujukan": "QS. Al-'Ankabut: 14"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 9,
+          "surah": 71,
+          "ayat": 5,
+          "rujukan": "QS. Nuh: 5"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 10,
+          "surah": 71,
+          "ayat": 6,
+          "rujukan": "QS. Nuh: 6"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 12,
+          "surah": 71,
+          "ayat": 7,
+          "rujukan": "QS. Nuh: 7"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 14,
+          "surah": 71,
+          "ayat": [
+            8,
+            9
+          ],
+          "rujukan": "QS. Nuh: 8-9"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 71,
+          "ayat": 10,
+          "rujukan": "QS. Nuh: 10"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 17,
+          "surah": 71,
+          "ayat": [
+            11,
+            12
+          ],
+          "rujukan": "QS. Nuh: 11-12"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 19,
+          "surah": 29,
+          "ayat": 14,
+          "rujukan": "QS. Al-'Ankabut: 14"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 3,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 6,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand"
+        },
+        {
+          "kalimat": 7,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small lamp"
+        },
+        {
+          "kalimat": 8,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "manusia",
+          "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
+        },
+        {
+          "kalimat": 11,
+          "3d": "manusia",
+          "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 14,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "wadah",
+          "prompt": "A water vessel with ripples and drops"
+        },
+        {
+          "kalimat": 17,
+          "3d": "gurun",
+          "prompt": "A wide desert at dusk with soft dunes and a few palm trees"
+        },
+        {
+          "kalimat": 18,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 20,
+          "3d": "renungan",
+          "prompt": "A single dark silhouette sitting in thought with soft points of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "manusia",
+          "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
+        },
+        {
+          "kalimat": 22,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 23,
+          "nabi": true,
+          "3d": "bahtera",
+          "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "950 Tahun Nabi Nuh a.s. Berdakwah Siang dan Malam | Kisah Para Nabi Eps 5 #Shorts",
+        "deskripsi": "Nabi Nuh a.s. tinggal di tengah kaumnya 950 tahun (QS. Al-'Ankabut: 14) dan menyeru siang dan malam (QS. Nuh: 5), dengan lembut dan penuh harapan (QS. Nuh: 10-12). Hikmah: tugas kita menyampaikan kebaikan dengan sabar.\n\nEpisode sebelumnya: Nabi Idris a.s. Berikutnya: bahtera Nabi Nuh a.s. dan banjir besar.\n\nDalil: QS. Al-'Ankabut 14; QS. Nuh 5-12 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir, TafsirWeb, Kemenag, Quran NU Online.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi nuh",
+          "nabi nuh",
+          "950 tahun",
+          "sabar",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "surah nuh",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dakwah Nabi Nuh a.s. selama 950 tahun, QS. Al-'Ankabut: 14 dan QS. Nuh: 5-12. Kisah Para Nabi episode 5.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS. Nuh: 5-12 (terjemah Kemenag)",
+          "url": "https://quran.kemenag.go.id/quran/per-ayat/surah/71?from=1&to=28"
+        },
+        {
+          "nama": "Surat Nuh Ayat 5 - quranweb",
+          "url": "https://quranweb.id/71/5/"
+        },
+        {
+          "nama": "QS. Nuh - Quran NU Online",
+          "url": "https://quran.nu.or.id/nuh"
+        },
+        {
+          "nama": "Surat Al-Ankabut Ayat 14 - TafsirWeb",
+          "url": "https://tafsirweb.com/7240-surat-al-ankabut-ayat-14.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Al-Ankabut ayat 14-15",
+          "url": "http://www.ibnukatsironline.com/2015/08/tafsir-surat-al-ankabut-ayat-14-15.html"
+        },
+        {
+          "nama": "QS. Al-Ankabut: 14 - Alkhoirot",
+          "url": "https://alkhoirot.com/quran/29/14/"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/sirah-02-para-nabi-eps-5-nabi-nuh-a-s-berdakwah-s.mp4",
+      "poster": "video/sirah/2026-12-15/02-para-nabi-eps-5-nabi-nuh-a-s-berdakwah-s.jpg",
+      "video_durasi": 99.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:25-1:00",
-     "narasi": "Konflik dan dalil utama",
-     "visual": "Mushaf terbuka dan ayat",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "JUJUR"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:00-1:30",
-     "narasi": "Klimaks dan jawaban",
-     "visual": "Langit dan kitab hadits Mi'raj",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "LANGIT KEEMPAT"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:30-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Hikmah dan teaser Nabi Nuh",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "SABAR"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
+      "episode": 6,
+      "musim": 3,
+      "judul_episode": "Bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut",
+      "judul": "Para Nabi Eps 6: Bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut",
+      "hook": {
+        "judul": "Putra Nabi Nuh a.s. Memilih Gunung, Bukan Kapal",
+        "tiga_detik": "Putra sang nabi memilih gunung, bukan kapal.",
+        "layar": "PUTRA NUH A.S. MENOLAK NAIK KAPAL",
+        "visual": "A storm with lightning and heavy rain, water rising over the hills"
+      },
+      "judul_alternatif": [
+        "Bahtera Nabi Nuh a.s. dan Putra yang Menolak",
+        "Gunung Tak Menyelamatkan: Kisah Putra Nabi Nuh a.s.",
+        "Banjir Besar dan Doa Nabi Nuh a.s. untuk Putranya",
+        "Kapal Nabi Nuh a.s. Berlabuh di Gunung Judi"
+      ],
+      "hook_alternatif": [
+        "Hari itu, tidak ada yang melindungi selain Allah.",
+        "Kaumnya mengejek saat beliau membuat kapal.",
+        "Kapal berlayar di gelombang laksana gunung.",
+        "Nabi ini memanggil putranya, tapi ia menolak."
+      ],
+      "hook_layar": "PUTRA NUH A.S. MENOLAK NAIK KAPAL",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Badai dan banjir besar",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "KAPAL"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Sambungan dari 950 tahun dakwah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "PERINTAH"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:00",
+          "narasi": "Konflik dan dalil utama",
+          "visual": "Pembuatan kapal dan ejekan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DIEJEK"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:30",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Gelombang, panggilan dan penolakan",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "GUNUNG"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:30-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Kapal berlabuh, hikmah dan teaser Nabi Hud",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "IMAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KAPAL",
+        "GUNUNG",
+        "GELOMBANG",
+        "JUDI",
+        "IMAN"
+      ],
+      "alasan_menarik": "Konflik ayah dan putra di tengah banjir sangat menyentuh; dijawab langsung dengan ayat Hud dan ditutup hikmah yang lembut.",
+      "catatan_verifikasi": "Dalil: QS. Hud 36-38, 40-46, 48 (terjemah Kemenag; teks Arab otomatis). Diceritakan hanya yang disebut ayat. Israiliyat ditinggalkan: nama putra dan istri, nama gunung yang dituju putranya, ukuran/bahan bahtera, jumlah penumpang (hanya 'sedikit'), jenis hewan, lamanya banjir, burung gagak/merpati, dialog di luar ayat. Gunung Judi disebut ayat 44; lokasi pastinya tidak dipastikan. 'Bukan termasuk keluargamu' (ayat 46) dipahami para mufassir sebagai bukan yang dijanjikan selamat karena ingkar; disampaikan tanpa menghakimi. Ucapan basmalah ayat 41 tidak diklaim sebagai doa naik kendaraan. Tanur: para mufassir berbeda tentang maknanya (menurut sebagian ulama tungku); naskah memakai kata ayat. Hud 39 dan 47 tidak dipakai. Hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurutmu, apa pelajaran terbesar dari kisah putra Nabi Nuh a.s. ini?",
+      "durasi_detik": 111,
+      "naskah_vo": [
+        "Putra sang nabi memilih gunung, bukan kapal.",
+        "Ini kisah Nabi Nuh 'alaihissalam, bagian kedua.",
+        "Di episode sebelumnya, Nabi Nuh 'alaihissalam berdakwah selama sembilan ratus lima puluh tahun.",
+        "Allah mewahyukan, tidak akan ada lagi yang beriman kecuali yang sudah beriman.",
+        "Lalu datang perintah: buatlah kapal dengan pengawasan dan petunjuk Kami.",
+        "Nabi Nuh 'alaihissalam pun mulai membuat kapal.",
+        "Setiap kali pemimpin kaumnya lewat, mereka mengejeknya.",
+        "Beliau menjawab, jika kamu mengejek kami, kelak kami mengejekmu sebagaimana kamu mengejek.",
+        "Tapi saat perintah Allah datang, air memancar dari tanur.",
+        "Allah berfirman, muatkan sepasang dari setiap jenis, juga keluargamu dan orang-orang beriman.",
+        "Kecuali keluarga yang telah ditetapkan akan diazab, dan yang beriman hanya sedikit.",
+        "Nabi Nuh 'alaihissalam berkata, naiklah dengan menyebut nama Allah, saat berlayar dan berlabuh.",
+        "Kapal pun berlayar di tengah gelombang laksana gunung.",
+        "Beliau memanggil putranya, wahai anakku, naiklah bersama kami, jangan bersama orang kafir.",
+        "Ia menjawab, aku akan berlindung ke gunung yang akan menjagaku dari air bah.",
+        "Beliau berkata, hari ini tak ada pelindung dari azab Allah, selain Allah Yang Maha Penyayang.",
+        "Gelombang memisahkan keduanya, dan putranya termasuk yang ditenggelamkan.",
+        "Lalu Allah berfirman, wahai bumi, telanlah airmu, dan wahai langit, berhentilah.",
+        "Air pun surut, dan kapal berlabuh di atas gunung Judi.",
+        "Nabi Nuh 'alaihissalam lalu memohon kepada Allah tentang putranya.",
+        "Allah menasihati beliau agar tidak memohon sesuatu yang tidak diketahui hakikatnya.",
+        "Lalu beliau diperintahkan turun dengan selamat sejahtera dan penuh berkah.",
+        "Hikmahnya: keselamatan ada pada iman dan ketaatan kepada Allah, bukan pada gunung.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Hud 'alaihissalam dan kaum 'Ad, awan yang dikira hujan ternyata angin."
+      ],
+      "subtitle": [
+        "Putra sang nabi memilih gunung, bukan kapal.",
+        "Ini kisah Nabi Nuh a.s., bagian kedua.",
+        "Di episode sebelumnya, Nabi Nuh a.s. berdakwah selama 950 tahun.",
+        "Allah mewahyukan, tidak akan ada lagi yang beriman kecuali yang sudah beriman.",
+        "Lalu datang perintah: buatlah kapal dengan pengawasan dan petunjuk Kami.",
+        "Nabi Nuh a.s. pun mulai membuat kapal.",
+        "Setiap kali pemimpin kaumnya lewat, mereka mengejeknya.",
+        "Beliau menjawab, jika kamu mengejek kami, kelak kami mengejekmu sebagaimana kamu mengejek.",
+        "Tapi saat perintah Allah datang, air memancar dari tanur.",
+        "Allah berfirman, muatkan sepasang dari setiap jenis, juga keluargamu dan orang-orang beriman.",
+        "Kecuali keluarga yang telah ditetapkan akan diazab, dan yang beriman hanya sedikit.",
+        "Nabi Nuh a.s. berkata, naiklah dengan menyebut nama Allah, saat berlayar dan berlabuh.",
+        "Kapal pun berlayar di tengah gelombang laksana gunung.",
+        "Beliau memanggil putranya, wahai anakku, naiklah bersama kami, jangan bersama orang kafir.",
+        "Ia menjawab, aku akan berlindung ke gunung yang akan menjagaku dari air bah.",
+        "Beliau berkata, hari ini tak ada pelindung dari azab Allah, selain Allah Yang Maha Penyayang.",
+        "Gelombang memisahkan keduanya, dan putranya termasuk yang ditenggelamkan.",
+        "Lalu Allah berfirman, wahai bumi, telanlah airmu, dan wahai langit, berhentilah.",
+        "Air pun surut, dan kapal berlabuh di atas gunung Judi.",
+        "Nabi Nuh a.s. lalu memohon kepada Allah tentang putranya.",
+        "Allah menasihati beliau agar tidak memohon sesuatu yang tidak diketahui hakikatnya.",
+        "Lalu beliau diperintahkan turun dengan selamat sejahtera dan penuh berkah.",
+        "Hikmahnya: keselamatan ada pada iman dan ketaatan kepada Allah, bukan pada gunung.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Hud a.s. dan kaum 'Ad, awan yang dikira hujan ternyata angin."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Putra Nuh a.s. menolak naik kapal",
+          "visual": "banjir"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Hud: 36-38",
+          "visual": "quran"
+        },
+        {
+          "t": "0:35",
+          "teks": "QS. Hud: 40-41",
+          "visual": "quran"
+        },
+        {
+          "t": "0:58",
+          "teks": "QS. Hud: 42-43",
+          "visual": "quran"
+        },
+        {
+          "t": "1:20",
+          "teks": "QS. Hud: 44-46, 48",
+          "visual": "quran"
+        },
+        {
+          "t": "1:45",
+          "teks": "Selamat dengan iman dan taat",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 3,
+          "surah": 11,
+          "ayat": 36,
+          "rujukan": "QS. Hud: 36"
+        },
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 4,
+          "surah": 11,
+          "ayat": 37,
+          "rujukan": "QS. Hud: 37"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 7,
+          "surah": 11,
+          "ayat": 38,
+          "rujukan": "QS. Hud: 38"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 10,
+          "surah": 11,
+          "ayat": 40,
+          "rujukan": "QS. Hud: 40"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 11,
+          "surah": 11,
+          "ayat": 41,
+          "rujukan": "QS. Hud: 41"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 13,
+          "surah": 11,
+          "ayat": 42,
+          "rujukan": "QS. Hud: 42"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 16,
+          "surah": 11,
+          "ayat": 43,
+          "rujukan": "QS. Hud: 43"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 18,
+          "surah": 11,
+          "ayat": 44,
+          "rujukan": "QS. Hud: 44"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 19,
+          "surah": 11,
+          "ayat": 45,
+          "rujukan": "QS. Hud: 45"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 20,
+          "surah": 11,
+          "ayat": 46,
+          "rujukan": "QS. Hud: 46"
+        },
+        {
+          "kalimat": 21,
+          "sampai_kalimat": 21,
+          "surah": 11,
+          "ayat": 48,
+          "rujukan": "QS. Hud: 48"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A wide desert at dusk with soft dunes and a few palm trees"
+        },
+        {
+          "kalimat": 6,
+          "3d": "manusia",
+          "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 8,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "bahtera",
+          "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
+        },
+        {
+          "kalimat": 11,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 12,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "3d": "bahtera",
+          "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
+        },
+        {
+          "kalimat": 14,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 15,
+          "nabi": true,
+          "3d": "bahtera",
+          "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
+        },
+        {
+          "kalimat": 16,
+          "3d": "banjir",
+          "prompt": "A storm with lightning and heavy rain, water rising over the hills"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 18,
+          "nabi": true,
+          "3d": "bahtera",
+          "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
+        },
+        {
+          "kalimat": 19,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over quiet land"
+        },
+        {
+          "kalimat": 20,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 21,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        },
+        {
+          "kalimat": 22,
+          "3d": "renungan",
+          "prompt": "A single dark silhouette sitting in thought with soft points of light"
+        },
+        {
+          "kalimat": 23,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon, then dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Putra Nabi Nuh a.s. Memilih Gunung, Bukan Kapal | Kisah Para Nabi Eps 6 #Shorts",
+        "deskripsi": "Nabi Nuh a.s. membuat kapal atas perintah Allah, diejek kaumnya, lalu banjir datang. Putranya menolak naik dan memilih berlindung ke gunung (QS. Hud: 36-48). Hikmah: keselamatan ada pada iman dan ketaatan kepada Allah.\n\nEpisode sebelumnya: Nabi Nuh a.s. berdakwah 950 tahun. Berikutnya: Nabi Hud a.s. dan kaum 'Ad.\n\nDalil: QS. Hud 36-38, 40-46, 48 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir, Quran Hadits, quranweb, Media Indonesia.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi nuh",
+          "bahtera nuh",
+          "banjir nuh",
+          "putra nabi nuh",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "surah hud",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Bahtera Nabi Nuh a.s. dan putra yang menolak naik, QS. Hud: 36-48. Kisah Para Nabi episode 6.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Surat Hud Ayat 36 - quranweb",
+          "url": "https://quranweb.id/11/36/"
+        },
+        {
+          "nama": "QS. Hud: 36 - Quran Hadits",
+          "url": "https://quranhadits.com/quran/11-hud/hud-ayat-36/"
+        },
+        {
+          "nama": "QS. Hud: 37 - Quran Hadits",
+          "url": "https://quranhadits.com/quran/11-hud/hud-ayat-37/"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir Surat Hud ayat 41-43",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-hud-ayat-41-43.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir QS. Hud: 41 - Quran.com",
+          "url": "https://quran.com/en/11:41/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "nama": "Arti Bismillahi Majreha wa Mursaha dan tafsirnya - Media Indonesia",
+          "url": "https://mediaindonesia.com/humaniora/845847/arti-bismillahi-majreha-wa-mursaha-doa-nabi-nuh-dan-tafsirnya"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/sirah-03-para-nabi-eps-6-bahtera-nabi-nuh-a-s-dan.mp4",
+      "poster": "video/sirah/2026-12-15/03-para-nabi-eps-6-bahtera-nabi-nuh-a-s-dan.jpg",
+      "video_durasi": 101.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
-   ],
-   "kata_penting": [
-    "MARTABAT",
-    "JUJUR",
-    "SABAR",
-    "MI'RAJ",
-    "LANGIT KEEMPAT"
-   ],
-   "alasan_menarik": "Dibuka dengan misteri martabat yang tinggi, lalu dijawab dengan ayat dan hadits Mi'raj yang shahih; singkat dan khidmat.",
-   "catatan_verifikasi": "Dalil: QS. Maryam 56-57, QS. Al-Anbiya 85-86 (terjemah Kemenag; teks Arab otomatis dari database), HR. Bukhari no. 3207 dan HR. Muslim no. 164a (shahih; lafaz sambutan Idris a.s. berbeda antar-jalur sehingga hanya dinarasikan, tidak dikutip). Kemenag menerjemahkan QS. 19:57 sebagai 'martabat yang tinggi', bukan 'tempat'. Tafsir Ibnu Katsir menyebut perbedaan pendapat makna (langit keempat / surga). Israiliyat sengaja ditinggalkan: pekerjaan menjahit, penemu tulisan, naik ke langit hidup-hidup, dialog dengan malaikat maut, silsilah, umur. Tidak dinyatakan hidup atau wafatnya. Dzulkifli a.s.: sebagian ulama berbeda pendapat apakah beliau nabi; naskah hanya menyebut nama dan sifat sabar sesuai ayat 85. Nomor Muslim 164a perlu dicek ulang di sunnah.com. Terjemah ayat dicocokkan ke sumber saat render; kutipan di naskah dijaga mendekati terjemah Kemenag. Hikmah adalah refleksi penulis.",
-   "skor_viral": 7,
-   "jam_posting": "04:45",
-   "komentar_pin": "Menurutmu, kejujuran kecil apa yang paling sulit dijaga setiap hari?",
-   "durasi_detik": 116,
-   "naskah_vo": [
-    "Nabi ini Allah angkat ke martabat yang tinggi.",
-    "Ini kisah Nabi Idris 'alaihissalam.",
-    "Di episode sebelumnya, dua putra Nabi Adam 'alaihissalam berkurban, lalu terjadi pembunuhan pertama.",
-    "Kali ini, kita bertemu seorang nabi yang kisahnya singkat tapi mulia.",
-    "Allah berfirman dalam surah ke sembilan belas, ayat lima puluh enam.",
-    "Kisah Nabi Idris 'alaihissalam diperintahkan untuk disebut di dalam Al-Qur'an.",
-    "Sungguh, dia seorang yang sangat mencintai kebenaran, dan seorang nabi.",
-    "Menurut para mufassir, itu berarti jujur dalam ucapan dan perbuatan.",
-    "Lalu Allah berfirman, Kami telah mengangkatnya ke martabat yang tinggi.",
-    "Tapi apa maksud martabat yang tinggi itu?",
-    "Menurut Tafsir Ibnu Katsir, para ulama berbeda pendapat tentang maknanya.",
-    "Ada yang menyebut langit keempat, ada yang menyebut kedudukan di surga.",
-    "Allah juga menyebut Nabi Idris 'alaihissalam bersama Nabi Ismail 'alaihissalam dan Dzulkifli 'alaihissalam.",
-    "Dalam Surah Al-Anbiya ayat delapan puluh lima, mereka semua termasuk orang-orang yang sabar.",
-    "Allah memasukkan mereka ke dalam rahmat-Nya, dan mereka termasuk orang-orang yang saleh.",
-    "Sekarang kita pindah ke malam Mi'raj, artinya perjalanan naik ke langit.",
-    "Dalam hadits shahih, Nabi Muhammad shallallahu 'alaihi wa sallam naik ke langit pada malam itu.",
-    "Di langit keempat, beliau bertemu Nabi Idris 'alaihissalam.",
-    "Riwayat Bukhari nomor tiga ribu dua ratus tujuh, Muslim nomor seratus enam puluh empat, shahih.",
-    "Nabi Idris 'alaihissalam menyambut beliau sebagai saudara dan sebagai nabi.",
-    "Pertemuan itu mengingatkan kita pada mulianya kedudukan Nabi Idris 'alaihissalam.",
-    "Hikmahnya: kemuliaan diraih dengan kejujuran dan kesabaran.",
-    "Hari ini, mari latih satu hal kecil, yaitu jujur dalam ucapan.",
-    "Lalu bagaimana kisah Nabi Nuh 'alaihissalam, yang berdakwah hampir seribu tahun?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Nuh 'alaihissalam berdakwah siang dan malam selama sembilan ratus lima puluh tahun."
-   ],
-   "subtitle": [
-    "Nabi ini Allah angkat ke martabat yang tinggi.",
-    "Ini kisah Nabi Idris a.s.",
-    "Di episode sebelumnya, dua putra Nabi Adam a.s. berkurban, lalu terjadi pembunuhan pertama.",
-    "Kali ini, kita bertemu seorang nabi yang kisahnya singkat tapi mulia.",
-    "Allah berfirman dalam surah ke-19, ayat 56.",
-    "Kisah Nabi Idris a.s. diperintahkan untuk disebut di dalam Al-Qur'an.",
-    "Sungguh, dia seorang yang sangat mencintai kebenaran, dan seorang nabi.",
-    "Menurut para mufassir, itu berarti jujur dalam ucapan dan perbuatan.",
-    "Lalu Allah berfirman, Kami telah mengangkatnya ke martabat yang tinggi.",
-    "Tapi apa maksud martabat yang tinggi itu?",
-    "Menurut Tafsir Ibnu Katsir, para ulama berbeda pendapat tentang maknanya.",
-    "Ada yang menyebut langit keempat, ada yang menyebut kedudukan di surga.",
-    "Allah juga menyebut Nabi Idris a.s. bersama Nabi Ismail a.s. dan Dzulkifli a.s.",
-    "Dalam Surah Al-Anbiya ayat 85, mereka semua termasuk orang-orang yang sabar.",
-    "Allah memasukkan mereka ke dalam rahmat-Nya, dan mereka termasuk orang-orang yang saleh.",
-    "Sekarang kita pindah ke malam Mi'raj, artinya perjalanan naik ke langit.",
-    "Dalam hadits shahih, Nabi Muhammad ﷺ naik ke langit pada malam itu.",
-    "Di langit keempat, beliau bertemu Nabi Idris a.s.",
-    "Riwayat Bukhari nomor 3207, Muslim nomor 164, shahih.",
-    "Nabi Idris a.s. menyambut beliau sebagai saudara dan sebagai nabi.",
-    "Pertemuan itu mengingatkan kita pada mulianya kedudukan Nabi Idris a.s.",
-    "Hikmahnya: kemuliaan diraih dengan kejujuran dan kesabaran.",
-    "Hari ini, mari latih satu hal kecil, yaitu jujur dalam ucapan.",
-    "Lalu bagaimana kisah Nabi Nuh a.s., yang berdakwah hampir seribu tahun?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Nabi Idris a.s. diangkat martabatnya",
-     "visual": "bintang"
-    },
-    {
-     "t": "0:14",
-     "teks": "QS. Maryam: 56-57",
-     "visual": "quran"
-    },
-    {
-     "t": "0:42",
-     "teks": "QS. Al-Anbiya: 85-86",
-     "visual": "quran"
-    },
-    {
-     "t": "0:58",
-     "teks": "Mi'raj: langit keempat",
-     "visual": "bintang"
-    },
-    {
-     "t": "1:08",
-     "teks": "HR. Bukhari no. 3207, HR. Muslim no. 164a (shahih)",
-     "visual": "kitab"
-    },
-    {
-     "t": "1:24",
-     "teks": "Jujur dan sabar",
-     "visual": "renungan"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 4,
-     "sampai_kalimat": 6,
-     "surah": 19,
-     "ayat": 56,
-     "rujukan": "QS. Maryam: 56"
-    },
-    {
-     "kalimat": 8,
-     "sampai_kalimat": 8,
-     "surah": 19,
-     "ayat": 57,
-     "rujukan": "QS. Maryam: 57"
-    },
-    {
-     "kalimat": 12,
-     "sampai_kalimat": 14,
-     "surah": 21,
-     "ayat": [
-      85,
-      86
-     ],
-     "rujukan": "QS. Al-Anbiya: 85-86"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 1,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 2,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 4,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 7,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 8,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 9,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 10,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 11,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 12,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 15,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 16,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 18,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small lamp"
-    },
-    {
-     "kalimat": 19,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 21,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 22,
-     "3d": "renungan",
-     "prompt": "A single dark silhouette sitting in thought with soft points of light"
-    },
-    {
-     "kalimat": 23,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Nabi yang Disebut Allah Sangat Mencintai Kebenaran | Kisah Para Nabi Eps 4 #Shorts",
-    "deskripsi": "Nabi Idris a.s. disebut Allah sebagai orang yang sangat mencintai kebenaran dan diangkat ke martabat yang tinggi (QS. Maryam: 56-57). Beliau juga bertemu Nabi Muhammad ﷺ saat Mi'raj (HR. Bukhari no. 3207). Hikmah: kemuliaan diraih dengan kejujuran dan kesabaran.\n\nEpisode sebelumnya: Dua putra Nabi Adam a.s. Berikutnya: Nabi Nuh a.s. berdakwah 950 tahun.\n\nDalil: QS. Maryam 56-57; QS. Al-Anbiya 85-86 (terjemah Kemenag); HR. Bukhari no. 3207 (shahih); HR. Muslim no. 164a (shahih).\nSumber: Tafsir Ibnu Katsir, TafsirWeb, sunnah.com, NU Online.",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi idris",
-     "nabi idris",
-     "isra miraj",
-     "langit keempat",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "maryam 56",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Kisah Nabi Idris a.s., QS. Maryam: 56-57 dan hadits Mi'raj. Kisah Para Nabi episode 4.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "QS. Maryam: 56-57 (terjemah Kemenag)",
-     "url": "https://quran.kemenag.go.id/quran/per-ayat/surah/19?from=1&to=98"
-    },
-    {
-     "nama": "Tafsir Ibnu Katsir Surat Maryam ayat 56-57",
-     "url": "http://www.ibnukatsironline.com/2015/06/tafsir-surat-maryam-ayat-56-57.html"
-    },
-    {
-     "nama": "Surat Maryam Ayat 57 - TafsirWeb",
-     "url": "https://tafsirweb.com/5103-surat-maryam-ayat-57.html"
-    },
-    {
-     "nama": "QS. Al-Anbiya: 85 (tafsir Kemenag) - LiteQuran",
-     "url": "https://litequran.net/al-anbiya/85"
-    },
-    {
-     "nama": "Shahih Bukhari no. 3207 (shahih)",
-     "url": "https://sunnah.com/bukhari:3207"
-    },
-    {
-     "nama": "Shahih Muslim no. 164a (shahih)",
-     "url": "https://sunnah.com/muslim:164a"
-    },
-    {
-     "nama": "NU Online: pertemuan Nabi Muhammad ﷺ dengan Nabi Idris a.s. saat Isra Mi'raj",
-     "url": "https://islam.nu.or.id/hikmah/hikmah-dibalik-pertemuan-nabi-muhammad-dengan-nabi-idris-saat-isra-mi-raj-Clhs0"
-    }
-   ]
-  },
-  {
-   "episode": 5,
-   "musim": 3,
-   "judul_episode": "Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun",
-   "judul": "Para Nabi Eps 5: Nabi Nuh a.s. berdakwah siang dan malam selama 950 tahun",
-   "hook": {
-    "judul": "950 Tahun Nabi Nuh a.s. Berdakwah Siang dan Malam",
-    "tiga_detik": "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
-    "layar": "950 TAHUN NABI NUH A.S. BERDAKWAH",
-    "visual": "A calm night sky full of stars over quiet land"
-   },
-   "judul_alternatif": [
-    "Dakwah Nabi Nuh a.s. Selama 950 Tahun",
-    "Siang dan Malam: Kesabaran Nabi Nuh a.s.",
-    "Kaumnya Menutup Telinga, Beliau Tetap Menyeru",
-    "Dakwah 950 Tahun: Ini Kisahnya"
-   ],
-   "hook_alternatif": [
-    "Ayat ini menyebut 950 tahun dakwah.",
-    "Siang dan malam, beliau terus menyeru kaumnya.",
-    "Kaumnya menutup telinga dengan jari.",
-    "Hampir seribu tahun, dan beliau tidak menyerah."
-   ],
-   "hook_layar": "950 TAHUN NABI NUH A.S. BERDAKWAH",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "Malam yang tenang",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "950 TAHUN"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:25",
-     "narasi": "Konteks dan sambungan episode",
-     "visual": "Sambungan dari Nabi Idris",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "NABI NUH"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:25-1:00",
-     "narasi": "Konflik dan dalil utama",
-     "visual": "Ayat dan seruan siang malam",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "SIANG DAN MALAM"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:00-1:30",
-     "narasi": "Klimaks dan jawaban",
-     "visual": "Kaum yang menutup telinga dan janji hujan",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "MENOLAK"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:30-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Hikmah dan teaser bahtera",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "SABAR"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "950 TAHUN",
-    "SIANG DAN MALAM",
-    "SABAR",
-    "TELINGA",
-    "BANJIR BESAR"
-   ],
-   "alasan_menarik": "Angka 950 tahun langsung memancing rasa penasaran, lalu dijawab dengan ayat tentang cara dan kesabaran dakwah beliau.",
-   "catatan_verifikasi": "Dalil: QS. Al-'Ankabut 14, QS. Nuh 5-12 (terjemah Kemenag; teks Arab otomatis). Angka 950 tahun hanya yang disebut ayat; menurut Tafsir Ibnu Katsir itu makna lahiriah ayat (lamanya beliau di tengah kaumnya). Israiliyat ditinggalkan: umur lain, jumlah pengikut, nama istri/anak, cerita dipukul pingsan, tahapan dakwah per generasi. Tidak ada hadits di episode ini. Urutan kata 'siang dan malam' mengikuti terjemah Kemenag. Hikmah adalah refleksi penulis.",
-   "skor_viral": 8,
-   "jam_posting": "12:30",
-   "komentar_pin": "Menurutmu, apa yang membuat seseorang tetap sabar menyampaikan kebaikan?",
-   "durasi_detik": 98,
-   "naskah_vo": [
-    "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
-    "Ini kisah Nabi Nuh 'alaihissalam.",
-    "Di episode sebelumnya, Nabi Idris 'alaihissalam dimuliakan Allah dengan martabat yang tinggi.",
-    "Kali ini, kita bertemu nabi yang diuji dengan kesabaran sangat panjang.",
-    "Dalam Surah Al-'Ankabut ayat empat belas, Allah berfirman tentang Nabi Nuh 'alaihissalam.",
-    "Beliau diutus kepada kaumnya, dan tinggal di antara mereka seribu tahun kurang lima puluh tahun.",
-    "Artinya, sembilan ratus lima puluh tahun.",
-    "Menurut Tafsir Ibnu Katsir, itulah makna lahiriah ayat ini.",
-    "Lalu bagaimana cara beliau berdakwah?",
-    "Di surah ke tujuh puluh satu, beliau berkata, aku menyeru kaumku siang dan malam.",
-    "Tapi seruan itu hanya membuat mereka semakin lari dari kebenaran.",
-    "Setiap kali diseru, mereka menyumbat telinga dengan jari dan menutupkan baju mereka.",
-    "Mereka tetap mengingkari, dan sangat menyombongkan diri.",
-    "Tapi beliau tidak menyerah.",
-    "Beliau menyeru terang-terangan, lalu dengan terang-terangan dan diam-diam.",
-    "Isi seruannya lembut: mohonlah ampun kepada Tuhanmu, sungguh Dia Maha Pengampun.",
-    "Niscaya Dia menurunkan hujan yang lebat dari langit untukmu.",
-    "Dan Dia memperbanyak harta dan anak-anakmu, mengadakan kebun-kebun dan sungai-sungai.",
-    "Tapi ayat Al-'Ankabut tadi menyimpan sebuah peringatan.",
-    "Mereka dilanda banjir besar, sedangkan mereka adalah orang-orang yang zalim.",
-    "Hikmahnya: tugas kita menyampaikan kebaikan dengan sabar, hidayah milik Allah.",
-    "Hari ini, ajaklah satu orang kepada kebaikan dengan kata yang lembut.",
-    "Lalu seperti apa banjir besar itu datang?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: bahtera Nabi Nuh 'alaihissalam dan banjir besar, putranya tidak mau ikut."
-   ],
-   "subtitle": [
-    "Hampir seribu tahun menyeru, kaumnya tetap menolak.",
-    "Ini kisah Nabi Nuh a.s.",
-    "Di episode sebelumnya, Nabi Idris a.s. dimuliakan Allah dengan martabat yang tinggi.",
-    "Kali ini, kita bertemu nabi yang diuji dengan kesabaran sangat panjang.",
-    "Dalam Surah Al-'Ankabut ayat 14, Allah berfirman tentang Nabi Nuh a.s.",
-    "Beliau diutus kepada kaumnya, dan tinggal di antara mereka 1.000 tahun kurang 50 tahun.",
-    "Artinya, 950 tahun.",
-    "Menurut Tafsir Ibnu Katsir, itulah makna lahiriah ayat ini.",
-    "Lalu bagaimana cara beliau berdakwah?",
-    "Di surah ke-71, beliau berkata, aku menyeru kaumku siang dan malam.",
-    "Tapi seruan itu hanya membuat mereka semakin lari dari kebenaran.",
-    "Setiap kali diseru, mereka menyumbat telinga dengan jari dan menutupkan baju mereka.",
-    "Mereka tetap mengingkari, dan sangat menyombongkan diri.",
-    "Tapi beliau tidak menyerah.",
-    "Beliau menyeru terang-terangan, lalu dengan terang-terangan dan diam-diam.",
-    "Isi seruannya lembut: mohonlah ampun kepada Tuhanmu, sungguh Dia Maha Pengampun.",
-    "Niscaya Dia menurunkan hujan yang lebat dari langit untukmu.",
-    "Dan Dia memperbanyak harta dan anak-anakmu, mengadakan kebun-kebun dan sungai-sungai.",
-    "Tapi ayat Al-'Ankabut tadi menyimpan sebuah peringatan.",
-    "Mereka dilanda banjir besar, sedangkan mereka adalah orang-orang yang zalim.",
-    "Hikmahnya: tugas kita menyampaikan kebaikan dengan sabar, hidayah milik Allah.",
-    "Hari ini, ajaklah satu orang kepada kebaikan dengan kata yang lembut.",
-    "Lalu seperti apa banjir besar itu datang?",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "950 tahun Nabi Nuh a.s. berdakwah",
-     "visual": "malam"
-    },
-    {
-     "t": "0:12",
-     "teks": "QS. Al-'Ankabut: 14",
-     "visual": "quran"
-    },
-    {
-     "t": "0:34",
-     "teks": "QS. Nuh: 5",
-     "visual": "quran"
-    },
-    {
-     "t": "0:50",
-     "teks": "QS. Nuh: 7-12",
-     "visual": "quran"
-    },
-    {
-     "t": "1:20",
-     "teks": "Sabar dan lembut",
-     "visual": "renungan"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 4,
-     "sampai_kalimat": 6,
-     "surah": 29,
-     "ayat": 14,
-     "rujukan": "QS. Al-'Ankabut: 14"
-    },
-    {
-     "kalimat": 9,
-     "sampai_kalimat": 9,
-     "surah": 71,
-     "ayat": 5,
-     "rujukan": "QS. Nuh: 5"
-    },
-    {
-     "kalimat": 10,
-     "sampai_kalimat": 10,
-     "surah": 71,
-     "ayat": 6,
-     "rujukan": "QS. Nuh: 6"
-    },
-    {
-     "kalimat": 11,
-     "sampai_kalimat": 12,
-     "surah": 71,
-     "ayat": 7,
-     "rujukan": "QS. Nuh: 7"
-    },
-    {
-     "kalimat": 14,
-     "sampai_kalimat": 14,
-     "surah": 71,
-     "ayat": [
-      8,
-      9
-     ],
-     "rujukan": "QS. Nuh: 8-9"
-    },
-    {
-     "kalimat": 15,
-     "sampai_kalimat": 15,
-     "surah": 71,
-     "ayat": 10,
-     "rujukan": "QS. Nuh: 10"
-    },
-    {
-     "kalimat": 16,
-     "sampai_kalimat": 17,
-     "surah": 71,
-     "ayat": [
-      11,
-      12
-     ],
-     "rujukan": "QS. Nuh: 11-12"
-    },
-    {
-     "kalimat": 18,
-     "sampai_kalimat": 19,
-     "surah": 29,
-     "ayat": 14,
-     "rujukan": "QS. Al-'Ankabut: 14"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 1,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 2,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 3,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 4,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 5,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 6,
-     "3d": "jam",
-     "prompt": "An hourglass with flowing sand"
-    },
-    {
-     "kalimat": 7,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small lamp"
-    },
-    {
-     "kalimat": 8,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 9,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 10,
-     "3d": "manusia",
-     "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
-    },
-    {
-     "kalimat": 11,
-     "3d": "manusia",
-     "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
-    },
-    {
-     "kalimat": 13,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 14,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 16,
-     "3d": "wadah",
-     "prompt": "A water vessel with ripples and drops"
-    },
-    {
-     "kalimat": 17,
-     "3d": "gurun",
-     "prompt": "A wide desert at dusk with soft dunes and a few palm trees"
-    },
-    {
-     "kalimat": 18,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 20,
-     "3d": "renungan",
-     "prompt": "A single dark silhouette sitting in thought with soft points of light"
-    },
-    {
-     "kalimat": 21,
-     "3d": "manusia",
-     "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
-    },
-    {
-     "kalimat": 22,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 23,
-     "nabi": true,
-     "3d": "bahtera",
-     "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "950 Tahun Nabi Nuh a.s. Berdakwah Siang dan Malam | Kisah Para Nabi Eps 5 #Shorts",
-    "deskripsi": "Nabi Nuh a.s. tinggal di tengah kaumnya 950 tahun (QS. Al-'Ankabut: 14) dan menyeru siang dan malam (QS. Nuh: 5), dengan lembut dan penuh harapan (QS. Nuh: 10-12). Hikmah: tugas kita menyampaikan kebaikan dengan sabar.\n\nEpisode sebelumnya: Nabi Idris a.s. Berikutnya: bahtera Nabi Nuh a.s. dan banjir besar.\n\nDalil: QS. Al-'Ankabut 14; QS. Nuh 5-12 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir, TafsirWeb, Kemenag, Quran NU Online.",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi nuh",
-     "nabi nuh",
-     "950 tahun",
-     "sabar",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "surah nuh",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Dakwah Nabi Nuh a.s. selama 950 tahun, QS. Al-'Ankabut: 14 dan QS. Nuh: 5-12. Kisah Para Nabi episode 5.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "QS. Nuh: 5-12 (terjemah Kemenag)",
-     "url": "https://quran.kemenag.go.id/quran/per-ayat/surah/71?from=1&to=28"
-    },
-    {
-     "nama": "Surat Nuh Ayat 5 - quranweb",
-     "url": "https://quranweb.id/71/5/"
-    },
-    {
-     "nama": "QS. Nuh - Quran NU Online",
-     "url": "https://quran.nu.or.id/nuh"
-    },
-    {
-     "nama": "Surat Al-Ankabut Ayat 14 - TafsirWeb",
-     "url": "https://tafsirweb.com/7240-surat-al-ankabut-ayat-14.html"
-    },
-    {
-     "nama": "Tafsir Ibnu Katsir Surat Al-Ankabut ayat 14-15",
-     "url": "http://www.ibnukatsironline.com/2015/08/tafsir-surat-al-ankabut-ayat-14-15.html"
-    },
-    {
-     "nama": "QS. Al-Ankabut: 14 - Alkhoirot",
-     "url": "https://alkhoirot.com/quran/29/14/"
-    }
-   ]
-  },
-  {
-   "episode": 6,
-   "musim": 3,
-   "judul_episode": "Bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut",
-   "judul": "Para Nabi Eps 6: Bahtera Nabi Nuh a.s. dan banjir besar, putranya tidak mau ikut",
-   "hook": {
-    "judul": "Putra Nabi Nuh a.s. Memilih Gunung, Bukan Kapal",
-    "tiga_detik": "Putra sang nabi memilih gunung, bukan kapal.",
-    "layar": "PUTRA NUH A.S. MENOLAK NAIK KAPAL",
-    "visual": "A storm with lightning and heavy rain, water rising over the hills"
-   },
-   "judul_alternatif": [
-    "Bahtera Nabi Nuh a.s. dan Putra yang Menolak",
-    "Gunung Tak Menyelamatkan: Kisah Putra Nabi Nuh a.s.",
-    "Banjir Besar dan Doa Nabi Nuh a.s. untuk Putranya",
-    "Kapal Nabi Nuh a.s. Berlabuh di Gunung Judi"
-   ],
-   "hook_alternatif": [
-    "Hari itu, tidak ada yang melindungi selain Allah.",
-    "Kaumnya mengejek saat beliau membuat kapal.",
-    "Kapal berlayar di gelombang laksana gunung.",
-    "Nabi ini memanggil putranya, tapi ia menolak."
-   ],
-   "hook_layar": "PUTRA NUH A.S. MENOLAK NAIK KAPAL",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "Badai dan banjir besar",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "KAPAL"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:25",
-     "narasi": "Konteks dan sambungan episode",
-     "visual": "Sambungan dari 950 tahun dakwah",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "PERINTAH"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:25-1:00",
-     "narasi": "Konflik dan dalil utama",
-     "visual": "Pembuatan kapal dan ejekan",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "DIEJEK"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:00-1:30",
-     "narasi": "Klimaks dan jawaban",
-     "visual": "Gelombang, panggilan dan penolakan",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "GUNUNG"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:30-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Kapal berlabuh, hikmah dan teaser Nabi Hud",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "IMAN"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "KAPAL",
-    "GUNUNG",
-    "GELOMBANG",
-    "JUDI",
-    "IMAN"
-   ],
-   "alasan_menarik": "Konflik ayah dan putra di tengah banjir sangat menyentuh; dijawab langsung dengan ayat Hud dan ditutup hikmah yang lembut.",
-   "catatan_verifikasi": "Dalil: QS. Hud 36-38, 40-46, 48 (terjemah Kemenag; teks Arab otomatis). Diceritakan hanya yang disebut ayat. Israiliyat ditinggalkan: nama putra dan istri, nama gunung yang dituju putranya, ukuran/bahan bahtera, jumlah penumpang (hanya 'sedikit'), jenis hewan, lamanya banjir, burung gagak/merpati, dialog di luar ayat. Gunung Judi disebut ayat 44; lokasi pastinya tidak dipastikan. 'Bukan termasuk keluargamu' (ayat 46) dipahami para mufassir sebagai bukan yang dijanjikan selamat karena ingkar; disampaikan tanpa menghakimi. Ucapan basmalah ayat 41 tidak diklaim sebagai doa naik kendaraan. Tanur: para mufassir berbeda tentang maknanya (menurut sebagian ulama tungku); naskah memakai kata ayat. Hud 39 dan 47 tidak dipakai. Hikmah adalah refleksi penulis.",
-   "skor_viral": 9,
-   "jam_posting": "18:30",
-   "komentar_pin": "Menurutmu, apa pelajaran terbesar dari kisah putra Nabi Nuh a.s. ini?",
-   "durasi_detik": 111,
-   "naskah_vo": [
-    "Putra sang nabi memilih gunung, bukan kapal.",
-    "Ini kisah Nabi Nuh 'alaihissalam, bagian kedua.",
-    "Di episode sebelumnya, Nabi Nuh 'alaihissalam berdakwah selama sembilan ratus lima puluh tahun.",
-    "Allah mewahyukan, tidak akan ada lagi yang beriman kecuali yang sudah beriman.",
-    "Lalu datang perintah: buatlah kapal dengan pengawasan dan petunjuk Kami.",
-    "Nabi Nuh 'alaihissalam pun mulai membuat kapal.",
-    "Setiap kali pemimpin kaumnya lewat, mereka mengejeknya.",
-    "Beliau menjawab, jika kamu mengejek kami, kelak kami mengejekmu sebagaimana kamu mengejek.",
-    "Tapi saat perintah Allah datang, air memancar dari tanur.",
-    "Allah berfirman, muatkan sepasang dari setiap jenis, juga keluargamu dan orang-orang beriman.",
-    "Kecuali keluarga yang telah ditetapkan akan diazab, dan yang beriman hanya sedikit.",
-    "Nabi Nuh 'alaihissalam berkata, naiklah dengan menyebut nama Allah, saat berlayar dan berlabuh.",
-    "Kapal pun berlayar di tengah gelombang laksana gunung.",
-    "Beliau memanggil putranya, wahai anakku, naiklah bersama kami, jangan bersama orang kafir.",
-    "Ia menjawab, aku akan berlindung ke gunung yang akan menjagaku dari air bah.",
-    "Beliau berkata, hari ini tak ada pelindung dari azab Allah, selain Allah Yang Maha Penyayang.",
-    "Gelombang memisahkan keduanya, dan putranya termasuk yang ditenggelamkan.",
-    "Lalu Allah berfirman, wahai bumi, telanlah airmu, dan wahai langit, berhentilah.",
-    "Air pun surut, dan kapal berlabuh di atas gunung Judi.",
-    "Nabi Nuh 'alaihissalam lalu memohon kepada Allah tentang putranya.",
-    "Allah menasihati beliau agar tidak memohon sesuatu yang tidak diketahui hakikatnya.",
-    "Lalu beliau diperintahkan turun dengan selamat sejahtera dan penuh berkah.",
-    "Hikmahnya: keselamatan ada pada iman dan ketaatan kepada Allah, bukan pada gunung.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Hud 'alaihissalam dan kaum 'Ad, awan yang dikira hujan ternyata angin."
-   ],
-   "subtitle": [
-    "Putra sang nabi memilih gunung, bukan kapal.",
-    "Ini kisah Nabi Nuh a.s., bagian kedua.",
-    "Di episode sebelumnya, Nabi Nuh a.s. berdakwah selama 950 tahun.",
-    "Allah mewahyukan, tidak akan ada lagi yang beriman kecuali yang sudah beriman.",
-    "Lalu datang perintah: buatlah kapal dengan pengawasan dan petunjuk Kami.",
-    "Nabi Nuh a.s. pun mulai membuat kapal.",
-    "Setiap kali pemimpin kaumnya lewat, mereka mengejeknya.",
-    "Beliau menjawab, jika kamu mengejek kami, kelak kami mengejekmu sebagaimana kamu mengejek.",
-    "Tapi saat perintah Allah datang, air memancar dari tanur.",
-    "Allah berfirman, muatkan sepasang dari setiap jenis, juga keluargamu dan orang-orang beriman.",
-    "Kecuali keluarga yang telah ditetapkan akan diazab, dan yang beriman hanya sedikit.",
-    "Nabi Nuh a.s. berkata, naiklah dengan menyebut nama Allah, saat berlayar dan berlabuh.",
-    "Kapal pun berlayar di tengah gelombang laksana gunung.",
-    "Beliau memanggil putranya, wahai anakku, naiklah bersama kami, jangan bersama orang kafir.",
-    "Ia menjawab, aku akan berlindung ke gunung yang akan menjagaku dari air bah.",
-    "Beliau berkata, hari ini tak ada pelindung dari azab Allah, selain Allah Yang Maha Penyayang.",
-    "Gelombang memisahkan keduanya, dan putranya termasuk yang ditenggelamkan.",
-    "Lalu Allah berfirman, wahai bumi, telanlah airmu, dan wahai langit, berhentilah.",
-    "Air pun surut, dan kapal berlabuh di atas gunung Judi.",
-    "Nabi Nuh a.s. lalu memohon kepada Allah tentang putranya.",
-    "Allah menasihati beliau agar tidak memohon sesuatu yang tidak diketahui hakikatnya.",
-    "Lalu beliau diperintahkan turun dengan selamat sejahtera dan penuh berkah.",
-    "Hikmahnya: keselamatan ada pada iman dan ketaatan kepada Allah, bukan pada gunung.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Hud a.s. dan kaum 'Ad, awan yang dikira hujan ternyata angin."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Putra Nuh a.s. menolak naik kapal",
-     "visual": "banjir"
-    },
-    {
-     "t": "0:12",
-     "teks": "QS. Hud: 36-38",
-     "visual": "quran"
-    },
-    {
-     "t": "0:35",
-     "teks": "QS. Hud: 40-41",
-     "visual": "quran"
-    },
-    {
-     "t": "0:58",
-     "teks": "QS. Hud: 42-43",
-     "visual": "quran"
-    },
-    {
-     "t": "1:20",
-     "teks": "QS. Hud: 44-46, 48",
-     "visual": "quran"
-    },
-    {
-     "t": "1:45",
-     "teks": "Selamat dengan iman dan taat",
-     "visual": "renungan"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 3,
-     "sampai_kalimat": 3,
-     "surah": 11,
-     "ayat": 36,
-     "rujukan": "QS. Hud: 36"
-    },
-    {
-     "kalimat": 4,
-     "sampai_kalimat": 4,
-     "surah": 11,
-     "ayat": 37,
-     "rujukan": "QS. Hud: 37"
-    },
-    {
-     "kalimat": 6,
-     "sampai_kalimat": 7,
-     "surah": 11,
-     "ayat": 38,
-     "rujukan": "QS. Hud: 38"
-    },
-    {
-     "kalimat": 8,
-     "sampai_kalimat": 10,
-     "surah": 11,
-     "ayat": 40,
-     "rujukan": "QS. Hud: 40"
-    },
-    {
-     "kalimat": 11,
-     "sampai_kalimat": 11,
-     "surah": 11,
-     "ayat": 41,
-     "rujukan": "QS. Hud: 41"
-    },
-    {
-     "kalimat": 12,
-     "sampai_kalimat": 13,
-     "surah": 11,
-     "ayat": 42,
-     "rujukan": "QS. Hud: 42"
-    },
-    {
-     "kalimat": 14,
-     "sampai_kalimat": 16,
-     "surah": 11,
-     "ayat": 43,
-     "rujukan": "QS. Hud: 43"
-    },
-    {
-     "kalimat": 17,
-     "sampai_kalimat": 18,
-     "surah": 11,
-     "ayat": 44,
-     "rujukan": "QS. Hud: 44"
-    },
-    {
-     "kalimat": 19,
-     "sampai_kalimat": 19,
-     "surah": 11,
-     "ayat": 45,
-     "rujukan": "QS. Hud: 45"
-    },
-    {
-     "kalimat": 20,
-     "sampai_kalimat": 20,
-     "surah": 11,
-     "ayat": 46,
-     "rujukan": "QS. Hud: 46"
-    },
-    {
-     "kalimat": 21,
-     "sampai_kalimat": 21,
-     "surah": 11,
-     "ayat": 48,
-     "rujukan": "QS. Hud: 48"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 1,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 3,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 4,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 5,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A wide desert at dusk with soft dunes and a few palm trees"
-    },
-    {
-     "kalimat": 6,
-     "3d": "manusia",
-     "prompt": "Small distant silhouettes of a crowd in dark brown and indigo robes"
-    },
-    {
-     "kalimat": 7,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 8,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 9,
-     "nabi": true,
-     "3d": "bahtera",
-     "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
-    },
-    {
-     "kalimat": 11,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 12,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 13,
-     "nabi": true,
-     "3d": "bahtera",
-     "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
-    },
-    {
-     "kalimat": 14,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 15,
-     "nabi": true,
-     "3d": "bahtera",
-     "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
-    },
-    {
-     "kalimat": 16,
-     "3d": "banjir",
-     "prompt": "A storm with lightning and heavy rain, water rising over the hills"
-    },
-    {
-     "kalimat": 17,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 18,
-     "nabi": true,
-     "3d": "bahtera",
-     "prompt": "A wooden ship on a great flood with rain, a golden light on the deck"
-    },
-    {
-     "kalimat": 19,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky full of stars over quiet land"
-    },
-    {
-     "kalimat": 20,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 21,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    },
-    {
-     "kalimat": 22,
-     "3d": "renungan",
-     "prompt": "A single dark silhouette sitting in thought with soft points of light"
-    },
-    {
-     "kalimat": 23,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars and a moon, then dawn"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Putra Nabi Nuh a.s. Memilih Gunung, Bukan Kapal | Kisah Para Nabi Eps 6 #Shorts",
-    "deskripsi": "Nabi Nuh a.s. membuat kapal atas perintah Allah, diejek kaumnya, lalu banjir datang. Putranya menolak naik dan memilih berlindung ke gunung (QS. Hud: 36-48). Hikmah: keselamatan ada pada iman dan ketaatan kepada Allah.\n\nEpisode sebelumnya: Nabi Nuh a.s. berdakwah 950 tahun. Berikutnya: Nabi Hud a.s. dan kaum 'Ad.\n\nDalil: QS. Hud 36-38, 40-46, 48 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir, Quran Hadits, quranweb, Media Indonesia.",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi nuh",
-     "bahtera nuh",
-     "banjir nuh",
-     "putra nabi nuh",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "surah hud",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Bahtera Nabi Nuh a.s. dan putra yang menolak naik, QS. Hud: 36-48. Kisah Para Nabi episode 6.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Surat Hud Ayat 36 - quranweb",
-     "url": "https://quranweb.id/11/36/"
-    },
-    {
-     "nama": "QS. Hud: 36 - Quran Hadits",
-     "url": "https://quranhadits.com/quran/11-hud/hud-ayat-36/"
-    },
-    {
-     "nama": "QS. Hud: 37 - Quran Hadits",
-     "url": "https://quranhadits.com/quran/11-hud/hud-ayat-37/"
-    },
-    {
-     "nama": "Tafsir Ibnu Katsir Surat Hud ayat 41-43",
-     "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-hud-ayat-41-43.html"
-    },
-    {
-     "nama": "Tafsir Ibnu Katsir QS. Hud: 41 - Quran.com",
-     "url": "https://quran.com/en/11:41/tafsirs/en-tafisr-ibn-kathir"
-    },
-    {
-     "nama": "Arti Bismillahi Majreha wa Mursaha dan tafsirnya - Media Indonesia",
-     "url": "https://mediaindonesia.com/humaniora/845847/arti-bismillahi-majreha-wa-mursaha-doa-nabi-nuh-dan-tafsirnya"
-    }
-   ]
-  }
- ]
+  ]
 }
