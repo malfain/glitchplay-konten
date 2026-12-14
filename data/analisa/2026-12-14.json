@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-14",
+  "t": "2026-12-14T07:40:00+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": 176,
+      "naik_1hari": 0,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Subscriber GlitchPlayClips tetap 176 (sama dengan 13 dan 7 Desember), jadi belum ada pertumbuhan dalam seminggu terakhir.",
+    "Subscriber Glitchplay hari ini belum terbaca dari sumber data (kemarin 381, naik dari 297 pada 7 Desember). Views per video ketiga channel belum tersedia, sehingga video terlaris dan perbandingan format belum dapat ditentukan.",
+    "Season 3 Kisah Para Nabi dimulai hari ini (Eps 1 sampai 3), sehingga hari ini menjadi titik awal untuk membandingkan minat penonton terhadap season baru."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan judul berbentuk pertanyaan atau momen dramatis pada Season 3, dan catat views Eps 1 sampai 3 sebagai pembanding."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Subscriber stagnan di 176, jadi pilih topik hewan dan luar angkasa yang sudah dikenal anak serta pastikan setiap gambar memuat objek topiknya."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Pertahankan satu Short per hari pukul 07:00 WIB dan bandingkan format whatif, animal, dan versus setelah data views tersedia."
+    }
+  ]
+}

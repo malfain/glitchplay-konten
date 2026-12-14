@@ -228,7 +228,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/kids-01-5-fakta-seru-samudra-dalam-challenger-de.mp4",
       "poster": "video/kids/2026-12-14/01-5-fakta-seru-samudra-dalam-challenger-de.jpg",
       "video_durasi": 99.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "1dfcaab1-862c-4924-be2e-0dac6e7e0b54",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -457,7 +463,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/kids-02-5-fakta-seru-panda-raksasa-jempol-palsu.mp4",
       "poster": "video/kids/2026-12-14/02-5-fakta-seru-panda-raksasa-jempol-palsu.jpg",
       "video_durasi": 93.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "812a152a-cc7b-4468-9c83-0125325c3543",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T19:00:00+07:00"
+      }
     }
   ]
 }

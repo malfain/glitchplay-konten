@@ -67,9 +67,9 @@
       "t": "2026-12-14T06:10:12+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "9 terjadwal, 1 dobel",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "5 terjadwal (3 Para Nabi, 2 fakta anak)",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -107,14 +107,14 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "analis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Analisa 14 Des ditulis",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "an_strategi": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Rekomendasi ditulis",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "gk_penulis": {
       "status": "idle",
@@ -132,9 +132,9 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Tidak ada video baru",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "mh_penulis": {
       "status": "idle",
@@ -147,9 +147,9 @@
       "t": "2026-12-14T06:05:45+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Tidak ada video baru",
+      "t": "2026-12-14T07:36:45+07:00"
     },
     "mh_riset": {
       "status": "idle",
@@ -163,6 +163,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "an_strategi",
+      "pesan": "Rekomendasi ditulis"
+    },
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "analis",
+      "pesan": "Analisa 14 Des ditulis"
+    },
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "mh_editor",
+      "pesan": "Tidak ada video baru"
+    },
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "gk_editor",
+      "pesan": "Tidak ada video baru"
+    },
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "yt_editor",
+      "pesan": "5 terjadwal (3 Para Nabi, 2 fakta anak)"
+    },
+    {
+      "t": "2026-12-14T07:36:45+07:00",
+      "agen": "editor",
+      "pesan": "9 terjadwal, 1 dobel"
+    },
     {
       "t": "2026-12-14T06:25:06+07:00",
       "agen": "studio",
@@ -432,38 +462,8 @@
       "t": "2026-12-14T04:05:28+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Buka shift Season 3 Eps 1-3"
-    },
-    {
-      "t": "2026-12-13T18:32:30+07:00",
-      "agen": "mh_editor",
-      "pesan": "1 Berkas Kasus terjadwal"
-    },
-    {
-      "t": "2026-12-13T16:19:44+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus 2026-12-14 dirender ulang di Mac (GitHub gagal: concurrency, sudah diperbaiki)"
-    },
-    {
-      "t": "2026-12-13T15:42:33+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Lidi yang Menenggelamkan Desa"
-    },
-    {
-      "t": "2026-12-13T15:26:54+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
-    },
-    {
-      "t": "2026-12-13T14:05:09+07:00",
-      "agen": "mh_studio",
-      "pesan": "kasus-2026-12-14 gagal: remotion gagal (1); lihat /home/runner/.glitchplay/horor/render-kasus.log"
-    },
-    {
-      "t": "2026-12-13T14:04:16+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Lidi yang Menenggelamkan Desa"
     }
   ],
-  "updated_at": "2026-12-14T06:25:06+07:00",
+  "updated_at": "2026-12-14T07:36:45+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }

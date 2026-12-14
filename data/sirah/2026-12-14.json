@@ -359,7 +359,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-01-para-nabi-eps-1-adam-a-s-diciptakan-mala.mp4",
       "poster": "video/sirah/2026-12-14/01-para-nabi-eps-1-adam-a-s-diciptakan-mala.jpg",
       "video_durasi": 97.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "38046e49-1fb5-49bc-afe9-05d98e85f454",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T09:00:00+07:00"
+      }
     },
     {
       "episode": 2,
@@ -767,7 +773,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-02-para-nabi-eps-2-adam-a-s-di-surga-tergod.mp4",
       "poster": "video/sirah/2026-12-14/02-para-nabi-eps-2-adam-a-s-di-surga-tergod.jpg",
       "video_durasi": 93.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "9ba1f9dc-1596-4b20-abfa-a239764cf352",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T12:30:00+07:00"
+      }
     },
     {
       "episode": 3,
@@ -1138,7 +1150,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/sirah-03-para-nabi-eps-3-dua-putra-adam-a-s-kurba.mp4",
       "poster": "video/sirah/2026-12-14/03-para-nabi-eps-3-dua-putra-adam-a-s-kurba.jpg",
       "video_durasi": 94.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "37e1caeb-fd7b-4144-91f2-6d67f3256230",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T18:30:00+07:00"
+      }
     }
   ]
 }

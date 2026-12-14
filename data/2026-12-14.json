@@ -138,7 +138,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-01-iesf-wec-2026-digelar-di-banten-15-20-de.mp4",
       "poster": "video/2026-12-14/01-iesf-wec-2026-digelar-di-banten-15-20-de.jpg",
       "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "dobel",
+        "alasan": "Berita IESF WEC sudah diposting 7 Des (592f3444-e96b-4d1e-8569-78b0db57ddb6)"
+      }
     },
     {
       "segmen": "esports",
@@ -279,7 +284,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-02-furia-juara-pgl-major-singapore-2026-kal.mp4",
       "poster": "video/2026-12-14/02-furia-juara-pgl-major-singapore-2026-kal.jpg",
       "video_durasi": 26.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "410ab219-e4d4-4d62-9c57-467819f8e1ae",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -420,7 +431,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-03-the-duskbloods-rilis-18-maret-2027-ekskl.mp4",
       "poster": "video/2026-12-14/03-the-duskbloods-rilis-18-maret-2027-ekskl.jpg",
       "video_durasi": 31.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "e9c1fcb0-9426-4483-88a2-4f6500e19490",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -559,7 +576,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-04-marathon-dapat-cryo-archive-pve-15-desem.mp4",
       "poster": "video/2026-12-14/04-marathon-dapat-cryo-archive-pve-15-desem.jpg",
       "video_durasi": 31.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "14e265cb-525d-4562-807f-9c6f9cf43dca",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -702,7 +725,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-14/glitch-05-witchfire-1-0-rilis-16-februari-2027-di.mp4",
       "poster": "video/2026-12-14/05-witchfire-1-0-rilis-16-februari-2027-di.jpg",
       "video_durasi": 26.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "c3e2680d-6b07-47d4-9fa1-b14be90b3886",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T22:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -765,7 +794,13 @@
       "foto_slides": [
         "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili.jpg",
         "video/2026-12-14/06-the-simpsons-hit-run-dapat-remaster-rili-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "5ceae76e-72ea-412f-a90e-fba78ec3d0ad",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -828,7 +863,13 @@
       "foto_slides": [
         "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21.jpg",
         "video/2026-12-14/07-forza-horizon-6-racers-paradise-rilis-21-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "f06b2819-90c6-4900-9b38-6c176c13e569",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -887,7 +928,13 @@
       "foto_slides": [
         "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal.jpg",
         "video/2026-12-14/08-monster-hunter-wilds-ascendance-dijadwal-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "74fbe683-e8b3-4596-ab50-a7a03f169dad",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -946,7 +993,13 @@
       "foto_slides": [
         "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng.jpg",
         "video/2026-12-14/09-team-vitality-cs2-dan-yatoro-menang-peng-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "caf2889e-65f0-4d4f-9b9a-7d833b8a1478",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -1009,7 +1062,13 @@
       "foto_slides": [
         "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef.jpg",
         "video/2026-12-14/10-exodus-rpg-sci-fi-buatan-veteran-mass-ef-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "5204605d-ee57-4132-a985-5ceee2f9de3b",
+        "t": "2026-12-14T07:36:31+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-14T20:30:00+07:00"
+      }
     }
   ]
 }
