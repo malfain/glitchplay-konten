@@ -72,9 +72,9 @@
       "t": "2026-12-14T07:36:45+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-14T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset & cek fakta Para Nabi Eps 4-6",
+      "t": "2026-12-15T04:05:49+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T04:05:49+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset & cek fakta Para Nabi Eps 4-6"
+    },
     {
       "t": "2026-12-15T04:05:29+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-14T05:10:34+07:00",
       "agen": "bos",
       "pesan": "[Anak] 2 konten anak terbit"
-    },
-    {
-      "t": "2026-12-14T05:10:34+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten lolos QC"
     }
   ],
-  "updated_at": "2026-12-15T04:05:29+07:00",
+  "updated_at": "2026-12-15T04:05:49+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
