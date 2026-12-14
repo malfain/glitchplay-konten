@@ -1,303 +1,309 @@
 {
-  "jenis": "panjang",
-  "versi": 2,
-  "tanggal": "2026-12-17",
-  "tayang": "2026-12-17T21:00:00+07:00",
-  "judul": "Kentongan yang Mengabsen",
-  "dari_riset": 3,
-  "suara": {
-    "voice": "Enceladus",
-    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara kentongan dan suara hantu dibacakan pelan dan dingin. Kalimat terakhir dibisikkan sangat pelan."
-  },
-  "bagian": [
+ "jenis": "panjang",
+ "versi": 2,
+ "tanggal": "2026-12-17",
+ "tayang": "2026-12-17T21:00:00+07:00",
+ "judul": "Kentongan yang Mengabsen",
+ "dari_riset": 3,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara kentongan dan suara hantu dibacakan pelan dan dingin. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "bagian": [
+  {
+   "nama": "Posko di ujung desa",
+   "baris": [
     {
-      "nama": "Posko di ujung desa",
-      "baris": [
-        {
-          "adegan": "jalan_desa",
-          "teks": "Bulan lalu aku ikut KKN di sebuah desa kecil di lereng bukit. Sampai sekarang aku masih nggak berani menjawab bunyi kentongan."
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Kami berempat tinggal di rumah tua milik desa, di ujung jalan, dekat pohon beringin besar.",
-          "param": {
-            "hujan": true
-          }
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Hari pertama, Pak Kadus datang membawa tikar dan teh. Peraturannya cuma satu, katanya."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Kalau kentongan di pos ronda dipukul tiga kali setelah tengah malam, jangan dibalas. Jangan dijawab, dan jangan diintip."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Kami tertawa. Aku pikir itu cuma cara orang desa menakut-nakuti anak kota. Beliau nggak ikut tertawa."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Aku, Dimas, Rani, dan Gilang. Kami bagi tugas, siang mengajar anak-anak desa dan sore membantu warga membersihkan balai. Semuanya terasa hangat dan biasa."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Pos ronda itu ada di seberang jalan, tinggal satu tiang kayu dan satu kentongan bambu menggantung. Katanya sudah tidak dipakai bertahun-tahun."
-        }
-      ]
+     "adegan": "jalan_desa",
+     "teks": "Bulan lalu aku ikut KKN di sebuah desa kecil di lereng bukit. Sampai sekarang aku masih nggak berani menjawab bunyi kentongan."
     },
     {
-      "nama": "Kentongan pertama",
-      "baris": [
-        {
-          "adegan": "kamar",
-          "teks": "Malam ketiga, aku terbangun jam satu lewat. Hujan masih turun, dan dari luar terdengar bunyi tok.",
-          "beat": [
-            "kaget"
-          ],
-          "param": {
-            "mode": "tidur"
-          }
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Tok. Tok. Tok. Tiga kali, pelan dan jelas. Kentongan itu dipukul, padahal nggak ada siapa pun di jalan.",
-          "beat": [
-            "ketuk"
-          ]
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Aku diam. Teman sekamarku, Dimas, juga terbangun. Kami saling pandang di gelap dan nggak ada yang bicara."
-        },
-        {
-          "adegan": "pintu_kamar",
-          "teks": "Lalu dari bawah pintu terdengar suara perempuan, sangat pelan. Dim, balas dong. Aku sendirian di sini.",
-          "beat": [
-            "kaki_bawah_pintu"
-          ]
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Itu suara Dimas sendiri. Tapi Dimas duduk di sebelahku, menutup mulutnya dengan kedua tangan."
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Kami nggak tidur lagi sampai subuh. Setiap beberapa menit kami mendengar bunyi basah, seperti telapak kaki yang berjalan pelan di teras."
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Pagi harinya jejak kaki basah menuju pos ronda, lalu hilang di bawah tiang itu."
-        }
-      ]
+     "adegan": "jalan_desa",
+     "teks": "Kami berempat tinggal di rumah tua milik desa, di ujung jalan, dekat pohon beringin besar.",
+     "param": {
+      "hujan": true
+     }
     },
     {
-      "nama": "Makin dekat",
-      "baris": [
-        {
-          "adegan": "rumah_tua",
-          "teks": "Aku tanya Bu Warung soal kentongan itu. Tangannya berhenti mengaduk kopi, dan matanya menghindar."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Dulu pos itu dijaga empat orang, katanya. Setiap malam mereka mengabsen lewat kentongan, satu pukulan untuk satu orang."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Suatu malam pukulannya cuma tiga. Besok paginya penjaga keempat nggak ada. Pos itu ditutup, tapi kentongannya tetap berbunyi."
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Malam kelima, kentongan berbunyi lagi, dan suaranya kali ini lebih dekat. Bukan dari seberang jalan, tapi dari teras kami.",
-          "beat": [
-            "ketuk"
-          ],
-          "param": {
-            "hujan": true,
-            "jalan": false
-          }
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Rani, teman satu posko kami, tiba-tiba duduk di kasurnya dan berjalan ke pintu seperti orang tidur. Kami menahannya sekuat tenaga.",
-          "beat": [
-            "langkah"
-          ]
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Mulutnya bergerak pelan. Empat, katanya. Kurang satu. Lalu dia jatuh pingsan di pelukanku."
-        }
-      ]
+     "adegan": "rumah_tua",
+     "teks": "Hari pertama, Pak Kadus datang membawa tikar dan teh. Peraturannya cuma satu, katanya."
     },
     {
-      "nama": "Yang mengabsen",
-      "pisah": true,
-      "baris": [
-        {
-          "adegan": "rumah_tua",
-          "teks": "Sepanjang hari keenam desa terasa sepi. Warga menutup pintu lebih awal, dan anak-anak yang biasa bermain di halaman posko nggak ada satu pun."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Hari keenam aku nekat menemui Pak Kadus, membawa semua cerita itu. Beliau mendengarkan sampai habis tanpa memotong."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Kentongan itu mengabsen, Nak, katanya pelan. Ia menghitung yang masih tinggal di desa, dan yang menjawab akan dihitung."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Jadi bukan soal hantunya. Soal siapa yang membalas. Yang membalas, namanya ditulis di pos, dan ia tidak pulang."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Aku tanya kenapa nggak dibongkar saja. Beliau menunjuk jendela, ke arah tiang pos yang berdiri sendirian dalam hujan."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Sudah pernah, katanya. Tiangnya selalu berdiri lagi, dan jumlah yang dihitung makin banyak."
-        }
-      ]
+     "adegan": "rumah_tua",
+     "teks": "Kalau kentongan di pos ronda dipukul tiga kali setelah tengah malam, jangan dibalas. Jangan dijawab, dan jangan diintip."
     },
     {
-      "nama": "Malam ketujuh",
-      "baris": [
-        {
-          "adegan": "jalan_desa",
-          "teks": "Malam ketujuh, hujan turun deras. Kami berempat berkumpul di ruang tamu, lampu minyak menyala di meja.",
-          "param": {
-            "hujan": true
-          }
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Jam duabelas lewat, lampu minyak bergetar. Kentongan berbunyi satu kali. Cuma satu, dan jauh.",
-          "beat": [
-            "ketuk"
-          ]
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Gilang duduk paling dekat jendela. Dia diam sejak sore, dan matanya terus menatap ke arah pos ronda seberang jalan."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Kami berpegangan tangan dan menghitung bersama. Dua pukulan lagi. Tiga pukulan, harusnya selesai."
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Tapi pukulan keempat terdengar. Lalu kelima, keenam. Kentongan itu nggak mau berhenti, dan suaranya berjalan masuk ke rumah.",
-          "beat": [
-            "padam"
-          ]
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Lampu padam. Dalam gelap kami mendengar langkah kaki telanjang di lorong, pelan, dan berhenti tepat di depan pintu.",
-          "beat": [
-            "langkah"
-          ]
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Lalu terdengar suara Pak Kadus dari luar, mengetuk pintu. Nak, buka. Ini aku, ayo ikut aku keluar.",
-          "beat": [
-            "ketuk"
-          ]
-        },
-        {
-          "adegan": "rumah_tua",
-          "teks": "Dimas hampir menjawab. Aku menutup mulutnya dengan telapak tanganku, tepat saat suara itu bilang: Kamu yang mengabsen, kan?"
-        }
-      ]
+     "adegan": "rumah_tua",
+     "teks": "Kami tertawa. Aku pikir itu cuma cara orang desa menakut-nakuti anak kota. Beliau nggak ikut tertawa."
     },
     {
-      "nama": "Pagi hari",
-      "baris": [
-        {
-          "adegan": "jalan_desa",
-          "teks": "Pagi hari hujan berhenti. Kami keluar dan Pak Kadus ada di halaman dengan wajah pucat. Beliau bilang semalam beliau nggak keluar rumah sama sekali."
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Di pos ronda, tiang itu tegak dengan kentongan bergoyang pelan. Di sampingnya ada papan kecil yang tadinya nggak pernah kulihat."
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Di papan itu tertulis lima nama dengan arang, rapi. Empat nama penjaga lama, dan satu nama yang belum selesai ditulis.",
-          "beat": [
-            "muncul"
-          ]
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Kami pulang ke kota hari itu juga, dua hari lebih cepat dari jadwal, tanpa pamit pada siapa pun kecuali Pak Kadus. Di bus, Rani menangis tanpa sebab."
-        },
-        {
-          "adegan": "jalan_desa",
-          "teks": "Gilang nggak ikut pulang bersama kami. Katanya dia mau menyusul naik motor, tapi dia nggak pernah sampai ke kota dan ponselnya mati sejak malam itu."
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Sebulan kemudian, aku tinggal di kos baru. Malam ini hujan, dan aku baru ingat satu hal yang bikin dingin sekujur badan."
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Waktu pertama kali mendengar kentongan itu, aku nggak membalas. Dimas juga nggak. Rani nggak. Tapi ada satu orang di posko yang sempat berbisik ya, malam pertama itu, dari balik selimutnya. Gilang."
-        },
-        {
-          "adegan": "kamar_gelap",
-          "teks": "Tok. Tok. Tok. Tiga kali, dari jalan di depan kosku. Dan suaranya pelan menyebut namaku, mengabsen yang berikutnya.",
-          "beat": [
-            "ketuk",
-            {
-              "jenis": "bisik"
-            },
-            {
-              "jenis": "muncul",
-              "kata": "berikutnya",
-              "akhir": true,
-              "detik": 0.75
-            }
-          ]
-        }
-      ]
+     "adegan": "rumah_tua",
+     "teks": "Aku, Dimas, Rani, dan Gilang. Kami bagi tugas, siang mengajar anak-anak desa dan sore membantu warga membersihkan balai. Semuanya terasa hangat dan biasa."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Pos ronda itu ada di seberang jalan, tinggal satu tiang kayu dan satu kentongan bambu menggantung. Katanya sudah tidak dipakai bertahun-tahun."
     }
+   ]
+  },
+  {
+   "nama": "Kentongan pertama",
+   "baris": [
+    {
+     "adegan": "kamar",
+     "teks": "Malam ketiga, aku terbangun jam satu lewat. Hujan masih turun, dan dari luar terdengar bunyi tok.",
+     "beat": [
+      "kaget"
+     ],
+     "param": {
+      "mode": "tidur"
+     }
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Tok. Tok. Tok. Tiga kali, pelan dan jelas. Kentongan itu dipukul, padahal nggak ada siapa pun di jalan.",
+     "beat": [
+      "ketuk"
+     ]
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Aku diam. Teman sekamarku, Dimas, juga terbangun. Kami saling pandang di gelap dan nggak ada yang bicara."
+    },
+    {
+     "adegan": "pintu_kamar",
+     "teks": "Lalu dari bawah pintu terdengar suara perempuan, sangat pelan. Dim, balas dong. Aku sendirian di sini.",
+     "beat": [
+      "kaki_bawah_pintu"
+     ]
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Itu suara Dimas sendiri. Tapi Dimas duduk di sebelahku, menutup mulutnya dengan kedua tangan."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Kami nggak tidur lagi sampai subuh. Setiap beberapa menit kami mendengar bunyi basah, seperti telapak kaki yang berjalan pelan di teras."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Pagi harinya jejak kaki basah menuju pos ronda, lalu hilang di bawah tiang itu."
+    }
+   ]
+  },
+  {
+   "nama": "Makin dekat",
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku tanya Bu Warung soal kentongan itu. Tangannya berhenti mengaduk kopi, dan matanya menghindar."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Dulu pos itu dijaga empat orang, katanya. Setiap malam mereka mengabsen lewat kentongan, satu pukulan untuk satu orang."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Suatu malam pukulannya cuma tiga. Besok paginya penjaga keempat nggak ada. Pos itu ditutup, tapi kentongannya tetap berbunyi."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Malam kelima, kentongan berbunyi lagi, dan suaranya kali ini lebih dekat. Bukan dari seberang jalan, tapi dari teras kami.",
+     "beat": [
+      "ketuk"
+     ],
+     "param": {
+      "hujan": true,
+      "jalan": false
+     }
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Rani, teman satu posko kami, tiba-tiba duduk di kasurnya dan berjalan ke pintu seperti orang tidur. Kami menahannya sekuat tenaga.",
+     "beat": [
+      "langkah"
+     ]
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Mulutnya bergerak pelan. Empat, katanya. Kurang satu. Lalu dia jatuh pingsan di pelukanku."
+    }
+   ]
+  },
+  {
+   "nama": "Yang mengabsen",
+   "pisah": true,
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Sepanjang hari keenam desa terasa sepi. Warga menutup pintu lebih awal, dan anak-anak yang biasa bermain di halaman posko nggak ada satu pun."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Hari keenam aku nekat menemui Pak Kadus, membawa semua cerita itu. Beliau mendengarkan sampai habis tanpa memotong."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kentongan itu mengabsen, Nak, katanya pelan. Ia menghitung yang masih tinggal di desa, dan yang menjawab akan dihitung."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Jadi bukan soal hantunya. Soal siapa yang membalas. Yang membalas, namanya ditulis di pos, dan ia tidak pulang."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku tanya kenapa nggak dibongkar saja. Beliau menunjuk jendela, ke arah tiang pos yang berdiri sendirian dalam hujan."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Sudah pernah, katanya. Tiangnya selalu berdiri lagi, dan jumlah yang dihitung makin banyak."
+    }
+   ]
+  },
+  {
+   "nama": "Malam ketujuh",
+   "baris": [
+    {
+     "adegan": "jalan_desa",
+     "teks": "Malam ketujuh, hujan turun deras. Kami berempat berkumpul di ruang tamu, lampu minyak menyala di meja.",
+     "param": {
+      "hujan": true
+     }
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Jam duabelas lewat, lampu minyak bergetar. Kentongan berbunyi satu kali. Cuma satu, dan jauh.",
+     "beat": [
+      "ketuk"
+     ]
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Gilang duduk paling dekat jendela. Dia diam sejak sore, dan matanya terus menatap ke arah pos ronda seberang jalan."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kami berpegangan tangan dan menghitung bersama. Dua pukulan lagi. Tiga pukulan, harusnya selesai."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Tapi pukulan keempat terdengar. Lalu kelima, keenam. Kentongan itu nggak mau berhenti, dan suaranya berjalan masuk ke rumah.",
+     "beat": [
+      "padam"
+     ]
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Lampu padam. Dalam gelap kami mendengar langkah kaki telanjang di lorong, pelan, dan berhenti tepat di depan pintu.",
+     "beat": [
+      "langkah"
+     ]
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Lalu terdengar suara Pak Kadus dari luar, mengetuk pintu. Nak, buka. Ini aku, ayo ikut aku keluar.",
+     "beat": [
+      "ketuk"
+     ]
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Dimas hampir menjawab. Aku menutup mulutnya dengan telapak tanganku, tepat saat suara itu bilang: Kamu yang mengabsen, kan?"
+    }
+   ]
+  },
+  {
+   "nama": "Pagi hari",
+   "baris": [
+    {
+     "adegan": "jalan_desa",
+     "teks": "Pagi hari hujan berhenti. Kami keluar dan Pak Kadus ada di halaman dengan wajah pucat. Beliau bilang semalam beliau nggak keluar rumah sama sekali."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Di pos ronda, tiang itu tegak dengan kentongan bergoyang pelan. Di sampingnya ada papan kecil yang tadinya nggak pernah kulihat."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Di papan itu tertulis lima nama dengan arang, rapi. Empat nama penjaga lama, dan satu nama yang belum selesai ditulis.",
+     "beat": [
+      "muncul"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Kami pulang ke kota hari itu juga, dua hari lebih cepat dari jadwal, tanpa pamit pada siapa pun kecuali Pak Kadus. Di bus, Rani menangis tanpa sebab."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Gilang nggak ikut pulang bersama kami. Katanya dia mau menyusul naik motor, tapi dia nggak pernah sampai ke kota dan ponselnya mati sejak malam itu."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Sebulan kemudian, aku tinggal di kos baru. Malam ini hujan, dan aku baru ingat satu hal yang bikin dingin sekujur badan."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Waktu pertama kali mendengar kentongan itu, aku nggak membalas. Dimas juga nggak. Rani nggak. Tapi ada satu orang di posko yang sempat berbisik ya, malam pertama itu, dari balik selimutnya. Gilang."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Tok. Tok. Tok. Tiga kali, dari jalan di depan kosku. Dan suaranya pelan menyebut namaku, mengabsen yang berikutnya.",
+     "beat": [
+      "ketuk",
+      {
+       "jenis": "bisik"
+      },
+      {
+       "jenis": "muncul",
+       "kata": "berikutnya",
+       "akhir": true,
+       "detik": 0.75
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": "video/horor/episode-2026-12-17.png",
+ "akhir": {
+  "big": "Kalau kentongan itu berbunyi... kamu *balas* nggak?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap Kamis malam",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Balas Kentongan Itu! Pos Ronda yang Mengabsen 😨 Cerita Horor KKN",
+  "deskripsi": "Sekelompok mahasiswa KKN tinggal di rumah tua dekat pos ronda yang kentongannya berbunyi sendiri setiap tengah malam. Ada satu aturan desa yang tidak boleh dilanggar.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis, cerita horor baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #kkn #fiksi",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "horor kkn",
+   "pos ronda",
+   "cerita fiksi",
+   "cerita seram"
   ],
-  "thumb": "video/horor/episode-2026-12-17.png",
-  "akhir": {
-    "big": "Kalau kentongan itu berbunyi... kamu *balas* nggak?",
-    "channel": "Glitchplay Mistis",
-    "tagline": "Cerita baru setiap Kamis malam",
-    "sub": "Glitchplay Mistis"
-  },
-  "youtube": {
-    "judul": "Jangan Balas Kentongan Itu! Pos Ronda yang Mengabsen 😨 Cerita Horor KKN",
-    "deskripsi": "Sekelompok mahasiswa KKN tinggal di rumah tua dekat pos ronda yang kentongannya berbunyi sendiri setiap tengah malam. Ada satu aturan desa yang tidak boleh dilanggar.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis, cerita horor baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #kkn #fiksi",
-    "tags": [
-      "cerita horor",
-      "horor indonesia",
-      "horor kkn",
-      "pos ronda",
-      "cerita fiksi",
-      "cerita seram"
-    ],
-    "made_for_kids": false
-  },
-  "tiktok": {
-    "caption": "Kentongan di pos ronda itu berbunyi tiga kali, dan kami dilarang membalas. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani nggak?\n\n#ceritahoror #horor #ceritaseram #kkn #horor #fiksi #fyp"
-  },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
-    "catatan": [
-      "Sekar: fiksi orisinal (KKN, pos ronda, kentongan mengabsen), tanpa gore/SARA/nama nyata, tidak mengaku kisah nyata; nama tokoh hanya panggilan umum karangan.",
-      "Adegan/param/beat ada di tabel; tepat satu bagian pisah:true (Yang mengabsen); blok thumb ada; hantu hanya sekilas/suara; narator tanpa close-up.",
-      "Plot baru, bukan kompilasi Short; twist (nama berikutnya diabsen narator) berbeda dari Short 10-15 Des; 6 bagian, jumlah kata & baris sesuai."
-    ]
-  },
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-youtube.mp4",
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-tiktok.mp4",
-  "video_durasi": 454.2
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Kentongan di pos ronda itu berbunyi tiga kali, dan kami dilarang membalas. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani nggak?\n\n#ceritahoror #horor #ceritaseram #kkn #horor #fiksi #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "Sekar: fiksi orisinal (KKN, pos ronda, kentongan mengabsen), tanpa gore/SARA/nama nyata, tidak mengaku kisah nyata; nama tokoh hanya panggilan umum karangan.",
+   "Adegan/param/beat ada di tabel; tepat satu bagian pisah:true (Yang mengabsen); blok thumb ada; hantu hanya sekilas/suara; narator tanpa close-up.",
+   "Plot baru, bukan kompilasi Short; twist (nama berikutnya diabsen narator) berbeda dari Short 10-15 Des; 6 bagian, jumlah kata & baris sesuai."
+  ]
+ },
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-youtube.mp4",
+ "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-17/mistis-episode-2026-12-17-tiktok.mp4",
+ "video_durasi": 454.2,
+ "postdun": {
+  "post": "198fae09-a2fa-485a-9cac-e38088f74514",
+  "t": "2026-12-14T18:33:00+07:00",
+  "status": "terjadwal",
+  "jam": "2026-12-17T21:00:00+07:00"
+ }
 }

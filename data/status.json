@@ -148,8 +148,8 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "Sekar: cek lolos Short 15 Des & episode 17 Des",
-      "t": "2026-12-14T10:10:52+07:00"
+      "aktivitas": "Cerita panjang Kamis 21:00 terjadwal",
+      "t": "2026-12-14T18:32:51+07:00"
     },
     "mh_riset": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-14T18:32:51+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cerita panjang Kamis 21:00 terjadwal"
+    },
     {
       "t": "2026-12-14T13:43:05+07:00",
       "agen": "mh_studio",
@@ -457,13 +462,8 @@
       "t": "2026-12-14T05:10:34+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] 2 naskah + judul siap"
-    },
-    {
-      "t": "2026-12-14T05:10:34+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 tema, fakta terverifikasi"
     }
   ],
-  "updated_at": "2026-12-14T13:43:05+07:00",
+  "updated_at": "2026-12-14T18:32:51+07:00",
   "kesimpulan_t": "2026-12-14T06:10:12+07:00"
 }
