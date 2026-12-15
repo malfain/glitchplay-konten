@@ -204,7 +204,11 @@
           "3d": "bumi",
           "prompt": "Earth rotating slowly in space with soft blue light"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/kids-01-5-fakta-seru-astronaut-16-matahari-terbi.mp4",
+      "poster": "video/kids/2026-12-16/01-5-fakta-seru-astronaut-16-matahari-terbi.jpg",
+      "video_durasi": 96.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -415,7 +419,11 @@
           "kalimat": 27,
           "prompt": "A lioness looking toward the camera on the savanna, realistic photo"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/kids-02-5-fakta-seru-singa-auman-8-km-pride-beti.mp4",
+      "poster": "video/kids/2026-12-16/02-5-fakta-seru-singa-auman-8-km-pride-beti.jpg",
+      "video_durasi": 99.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }

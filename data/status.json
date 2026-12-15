@@ -57,9 +57,9 @@
       "t": "2026-12-15T06:08:34+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-16",
-      "t": "2026-12-16T05:11:52+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-16T05:23:56+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-16T05:23:56+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-16T05:17:44+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru singa: auman 8 km, pr"
+    },
+    {
+      "t": "2026-12-16T05:11:54+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru astronaut: 16 matahar"
+    },
     {
       "t": "2026-12-16T05:11:52+07:00",
       "agen": "asisten",
@@ -447,23 +462,8 @@
       "t": "2026-12-15T06:05:48+07:00",
       "agen": "radar",
       "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-15T06:05:45+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-15T06:05:45+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-15T05:22:23+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-16T05:11:52+07:00",
+  "updated_at": "2026-12-16T05:23:56+07:00",
   "kesimpulan_t": "2026-12-15T06:11:50+07:00"
 }
