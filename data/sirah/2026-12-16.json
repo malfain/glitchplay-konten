@@ -367,7 +367,11 @@
           "nama": "Tafsir Surah Al-Haqqah ayat 5-8 - tafsiralquran.id",
           "url": "https://tafsiralquran.id/tafsir-surah-al-haqqah-ayat-5-8/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/sirah-01-para-nabi-eps-7-nabi-hud-a-s-dan-kaum-ad.mp4",
+      "poster": "video/sirah/2026-12-16/01-para-nabi-eps-7-nabi-hud-a-s-dan-kaum-ad.jpg",
+      "video_durasi": 86.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 8,
@@ -831,7 +835,11 @@
           "nama": "Surah 91 Asy-Syams ayat 13 - Tafsir Ibn Kathir (alim.org)",
           "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/91/13/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/sirah-02-para-nabi-eps-8-nabi-shalih-a-s-dan-unta.mp4",
+      "poster": "video/sirah/2026-12-16/02-para-nabi-eps-8-nabi-shalih-a-s-dan-unta.jpg",
+      "video_durasi": 102.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 9,
@@ -1172,7 +1180,11 @@
           "nama": "Kisah Nabi Ibrahim mencari Tuhan melalui matahari - tafsiralquran.id",
           "url": "https://tafsiralquran.id/kisah-nabi-ibrahim-mencari-tuhan-melalui-matahari-dalam-al-quran/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/sirah-03-para-nabi-eps-9-nabi-ibrahim-a-s-mencari.mp4",
+      "poster": "video/sirah/2026-12-16/03-para-nabi-eps-9-nabi-ibrahim-a-s-mencari.jpg",
+      "video_durasi": 94.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
