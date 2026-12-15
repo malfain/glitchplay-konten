@@ -117,14 +117,14 @@
       "t": "2026-12-15T06:05:45+07:00"
     },
     "gk_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-15T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Cerita 2026-12-16 siap",
+      "t": "2026-12-15T12:08:48+07:00"
     },
     "gk_bahasa": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-15T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek bahasa 2026-12-16 lolos",
+      "t": "2026-12-15T12:08:48+07:00"
     },
     "gk_animator": {
       "status": "idle",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T12:08:48+07:00",
+      "agen": "gk_bahasa",
+      "pesan": "Cek bahasa 2026-12-16 lolos"
+    },
+    {
+      "t": "2026-12-15T12:08:48+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Cerita 2026-12-16 siap"
+    },
+    {
+      "t": "2026-12-15T12:08:16+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Menulis cerita 2026-12-16 (whatif: salju di gurun)"
+    },
     {
       "t": "2026-12-15T10:48:14+07:00",
       "agen": "mh_studio",
@@ -447,23 +462,8 @@
       "t": "2026-12-15T04:12:02+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Naskah Eps 4-6 selesai ditulis"
-    },
-    {
-      "t": "2026-12-15T04:12:02+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 4-6 selesai"
-    },
-    {
-      "t": "2026-12-15T04:05:49+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset & cek fakta Para Nabi Eps 4-6"
-    },
-    {
-      "t": "2026-12-15T04:05:29+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift Season 3: Para Nabi Eps 4-6"
     }
   ],
-  "updated_at": "2026-12-15T10:48:14+07:00",
+  "updated_at": "2026-12-15T12:08:48+07:00",
   "kesimpulan_t": "2026-12-15T06:11:50+07:00"
 }

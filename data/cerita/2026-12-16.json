@@ -1,0 +1,146 @@
+{
+  "tanggal": "2026-12-16",
+  "items": [
+    {
+      "id": "snow-in-desert",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Snow in the Desert?",
+      "baris": [
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Big question time! What if it snowed in the desert? Is that even possible, Bubbles?"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Deserts are hot and sandy. Snowballs and sand? That sounds silly!"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Surprise! A desert is not about heat. A desert is a very dry place."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "A desert gets about 10 inches of rain or snow, or less, in a whole year.",
+          "kartu": {
+            "besar": "10 in",
+            "kecil": "or less of rain or snow a year 🏜️"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "glitchy",
+          "teks": "So a desert can be cold, too? Brrr!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "narrator",
+          "teks": "Yes! Antarctica is the biggest desert on Earth. It is covered in snow and ice, but it is very dry.",
+          "kartu": {
+            "besar": "#1",
+            "kecil": "Antarctica, the biggest desert ❄️"
+          }
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Even the hot Sahara got snow! In January 2018, white snow covered sand dunes near a town in Algeria.",
+          "kartu": {
+            "besar": "2018",
+            "kecil": "snow on the Sahara dunes ❄️🏜️"
+          }
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Satellites in space saw it. The snow was about 4 to 12 inches deep.",
+          "kartu": {
+            "besar": "4–12 in",
+            "kecil": "of snow, seen from space 🛰️"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow! Sand dunes with snow on top! It looks like a giant ice cream!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "It is very rare, though. In almost 40 years, it happened only about four times in that town.",
+          "kartu": {
+            "besar": "4 times",
+            "kecil": "in almost 40 years ⏳"
+          }
+        },
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Nature is full of surprises! Let's take care of our planet, so we can see more wonders."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If It Snowed in the Desert? ❄️🏜️ | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles wonder if snow can fall on sand dunes. Surprise: it can!\n\n🏜️ A desert is a very dry place, about 10 inches of rain or snow a year, or less\n❄️ Antarctica is the biggest desert on Earth\n🛰️ In 2018, satellites saw 4 to 12 inches of snow on the Sahara dunes\n⏳ It happened only about four times in almost 40 years in that Algerian town\n\nFind out next time! 👋\n#kids #learning #funfacts #desert #snow #glitchplaykids",
+        "tags": [
+          "snow in the desert",
+          "does it snow in the desert",
+          "sahara snow for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchy big questions",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Royal Meteorological Society",
+          "url": "https://www.rmets.org/metmatters/snowfall-sahara-desert"
+        },
+        {
+          "nama": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-dusting-of-white-in-the-sahara-91556/"
+        },
+        {
+          "nama": "Space.com",
+          "url": "https://www.space.com/39411-satellite-images-capture-rare-snowfall-sahara.html"
+        },
+        {
+          "nama": "ABC News",
+          "url": "https://abcnews.com/International/rare-snowfall-hits-sahara-desert/story?id=52232890"
+        },
+        {
+          "nama": "AccuWeather",
+          "url": "https://www.accuweather.com/en/weather-news/photos-rare-snow-falls-in-the-sahara-desert-for-the-4th-time-since-1979/20424"
+        },
+        {
+          "nama": "Universe Today",
+          "url": "https://www.universetoday.com/articles/what-is-the-largest-desert-on-earth"
+        },
+        {
+          "nama": "Wikipedia: Desert",
+          "url": "https://en.wikipedia.org/wiki/Desert"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English; simple sentences for ages 4-10; 10 in, 4-12 in, 2018 and 'four times' match lines, cards and description; 'about' for rounded numbers; no comment prompts; no brands"
+        ]
+      }
+    }
+  ]
+}
