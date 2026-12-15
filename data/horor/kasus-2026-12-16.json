@@ -1,0 +1,225 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 4,
+  "dasar": "legenda",
+  "judul": "Keranda yang Terbang Saat Magrib",
+  "tanggal": "2026-12-16",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #04: legenda Lampor (Jawa Tengah/Timur). Klaim hanya dari ringkasan hasil WebSearch; halaman penuh tidak bisa dibuka (host diblokir sesi). Tanpa tokoh agama/bangsawan, tanpa korban nyata.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "jalan_beringin",
+      "teks": "Di sebagian desa Jawa Tengah, ada satu larangan yang diwariskan turun-temurun. Jangan keluar rumah saat magrib.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.4
+      }
+    },
+    {
+      "panel": "jalan_beringin",
+      "teks": "Katanya, ada rombongan yang lewat. Rombongan yang tidak boleh dilihat.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.6,
+        "sekilas": "lewat"
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor empat. Lampor, keranda yang terbang.",
+      "kartu": "BERKAS KASUS #04"
+    },
+    {
+      "panel": "desa",
+      "teks": "Lampor dikenal sebagai mitos keranda terbang. Rombongan gaib yang konon melintas membawa pagebluk, atau wabah penyakit.",
+      "kartu": "LAMPOR",
+      "kartu_sub": "JATENG & JATIM",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.5,
+        "label": "Jawa Tengah"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Namanya disebut berasal dari kata Jawa Kuno, lampur, yang berarti mengembara. Ada juga yang mengartikannya gaduh.",
+      "param": {
+        "waktu": "malam",
+        "lampu": 0.7
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Menurut cerita, kedatangannya ditandai suara gaduh, seperti derap kaki pasukan dan roda kereta kuda. Desa yang dilewatinya akan segera tertimpa musibah.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "LAMPOR",
+        "catatan": [
+          "keranda terbang",
+          "rombongan gaib",
+          "pertanda wabah"
+        ]
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Maka warga punya cara sendiri. Mereka memukul kentungan, supaya rombongan itu menjauh.",
+      "param": {
+        "waktu": "malam",
+        "lampu": 0.8,
+        "sosok": "warga",
+        "kabut": 0.6
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Bukti satu. Di Jawa Tengah, orang tua melarang anak keluar menjelang magrib. Bukti dua. Mitos ini dikenal luas, termasuk di Temanggung. Bukti tiga. Isunya disebut meresahkan Jawa Tengah dan Jawa Timur pada tahun enam puluhan, lalu viral lagi di tahun dua ribu dua puluh satu.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "kalender",
+          "label": "LARANGAN MAGRIB"
+        },
+        {
+          "n": 2,
+          "ikon": "peta",
+          "label": "DIKENAL DI TEMANGGUNG"
+        },
+        {
+          "n": 3,
+          "ikon": "kaset",
+          "label": "VIRAL LAGI 2021"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: rombongan gaib. Keranda terbang benar-benar lewat, membawa wabah ke desa.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "ROMBONGAN GAIB",
+        "ikon": "hantu",
+        "catatan": "keranda membawa pagebluk"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tidak ada bukti ilmiah. Ini tradisi lisan, dan sebagian media menyebutnya kabar burung.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: kabut. Seorang sejarawan menyebut, lampor kadang berasal dari kabut yang bergerak di malam hari.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "KABUT",
+        "ikon": "mata",
+        "catatan": "bayangan di remang senja"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori tiga: larangan. Mungkin kisah ini lahir supaya anak pulang sebelum gelap, dan warga waspada saat penyakit menyebar.",
+      "kartu": "TEORI 3",
+      "teori": {
+        "label": "PESAN ORANG TUA",
+        "ikon": "lilin",
+        "catatan": "supaya anak pulang",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Rombongannya selalu berubah di tiap cerita. Yang sama hanya tiga: senja, suara gaduh, dan musibah.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Versi berbeda-beda",
+        "isi": "Wujud dan asal rombongan berbeda. Yang sama: senja, gaduh, musibah."
+      },
+      "peta": {
+        "judul": "Jawa Tengah & Jawa Timur",
+        "titik": "AREA KEPERCAYAAN"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "jalan_beringin",
+      "teks": "Senja turun lagi di desa itu. Pintu-pintu tertutup rapat.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "jalan_beringin",
+      "teks": "Dan di jalan yang kosong... samar terdengar derap... yang makin dekat.",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9
+      }
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "GoodNewsFromIndonesia, Misteri Lampor yang Kehadirannya jadi Pertanda Wabah Mematikan",
+      "url": "https://www.goodnewsfromindonesia.id/2021/08/05/misteri-lampor-yang-kehadirannya-jadi-pertanda-wabah-mematikan"
+    },
+    {
+      "nama": "Liputan6, Asal Usul Teror Lampor, Urban Legend Pertanda Malapetaka",
+      "url": "https://www.liputan6.com/regional/read/6037246/asal-usul-teror-lampor-urban-legend-pertanda-malapetaka"
+    },
+    {
+      "nama": "Kumparan, Apa Itu Lampor, Keranda Terbang yang Viral di TikTok?",
+      "url": "https://kumparan.com/berita-hari-ini/apa-itu-lampor-keranda-terbang-yang-viral-di-tiktok-1w88q0q5CNT"
+    },
+    {
+      "nama": "Media Indonesia, Lampor Adalah Mitos Keranda Terbang Pembawa Pagebluk di Jawa",
+      "url": "https://mediaindonesia.com/nusantara/843019/lampor-adalah-mitos-keranda-terbang-pembawa-pagebluk-di-jawa"
+    },
+    {
+      "nama": "Bangkapos, Ulasan Lengkap Apa Itu Lampor atau Keranda Terbang? Isu di Pulau Jawa 1960-an yang Kembali Viral",
+      "url": "https://bangka.tribunnews.com/2021/07/14/ulasan-lengkap-apa-itu-lampor-atau-keranda-terbang-isu-di-pulau-jawa-1960-an-yang-kembali-viral?page=all"
+    },
+    {
+      "nama": "Pemkab Temanggung, Apa Itu Lampor? Mitos Keranda Terbang Jawa yang Viral di TikTok",
+      "url": "http://hebat.temanggungkab.go.id/news/2664479"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau senja ini kamu dengar derap... *berani mengintip?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Keranda yang Terbang Saat Magrib 🔎 Berkas Kasus #04 | Legenda Lampor",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Kenapa orang tua di Jawa melarang anak keluar menjelang magrib? Berkas Kasus #04 menelusuri legenda Lampor, rombongan keranda terbang pembawa wabah, dan tiga teori tentang asal-usulnya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- GoodNewsFromIndonesia, Misteri Lampor yang Kehadirannya jadi Pertanda Wabah Mematikan\n- Liputan6, Asal Usul Teror Lampor, Urban Legend Pertanda Malapetaka\n- Kumparan, Apa Itu Lampor, Keranda Terbang yang Viral di TikTok?\n- Media Indonesia, Lampor Adalah Mitos Keranda Terbang Pembawa Pagebluk di Jawa\n- Bangkapos, Ulasan Lengkap Apa Itu Lampor atau Keranda Terbang? Isu di Pulau Jawa 1960-an yang Kembali Viral\n- Pemkab Temanggung, Apa Itu Lampor? Mitos Keranda Terbang Jawa yang Viral di TikTok\n\n#legenda #lampor #keranda #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Jangan keluar saat magrib, katanya ada rombongan keranda terbang yang lewat. 🔎 Berkas Kasus #04: legenda Lampor.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu percaya teori yang mana?\n\n#legenda #lampor #misteri #berkaskasus #ceritahoror #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 6 sumber dari hasil WebSearch asli (GNFI, Liputan6, Kumparan, Media Indonesia, Bangkapos, Pemkab Temanggung).",
+      "Klaim dicek terhadap ringkasan hasil pencarian (halaman penuh tidak bisa dibuka, host diblokir): keranda terbang/rombongan gaib, pertanda pagebluk, larangan keluar menjelang magrib di Jawa Tengah, orang tua menakuti anak, lampur = mengembara/gaduh, suara gaduh derap & kereta kuda, kentungan, desa yang dilewati tertimpa musibah, isu 1960-an Jateng/Jatim, viral lagi 2021, dikenal di Temanggung, sejarawan Malang: kadang berasal dari kabut, sebagian media menyebut hoaks/kabar burung.",
+      "Nama tokoh gaib (Nyi Blorong/Nyi Roro Kidul) sengaja tidak disebut; tanpa tokoh agama/bangsawan, tanpa korban nyata, tanpa gore, tidak mengaku kisah nyata.",
+      "16 baris, 254 kata; panel/param/ikon sesuai tabel; judul <100 huruf; deskripsi & caption memuat 'legenda rakyat, diceritakan ulang, bukan fakta yang terbukti'; tidak mengulang kasus 60 hari."
+    ]
+  }
+}

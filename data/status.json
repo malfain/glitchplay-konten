@@ -137,9 +137,9 @@
       "t": "2026-12-15T06:05:45+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-15T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #04 Lampor (16 Des)",
+      "t": "2026-12-15T10:10:33+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-15T06:05:45+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-15T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos: kasus 2026-12-16",
+      "t": "2026-12-15T10:10:33+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-15T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 15 Des: 4 ide (Lampor, kos libur akhir tahun, lokasi angker, keluarga desa)",
+      "t": "2026-12-15T10:10:33+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,31 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-15T10:10:33+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos: kasus 2026-12-16"
+    },
+    {
+      "t": "2026-12-15T10:10:33+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #04 Lampor (16 Des)"
+    },
+    {
+      "t": "2026-12-15T10:10:33+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 15 Des: 4 ide (Lampor, kos libur akhir tahun, lokasi angker, keluarga desa)"
+    },
+    {
+      "t": "2026-12-15T10:09:18+07:00",
+      "agen": "mh_penulis",
+      "pesan": "menunggu riset"
+    },
+    {
+      "t": "2026-12-15T10:09:18+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tren horor 15 Des"
+    },
     {
       "t": "2026-12-15T06:28:19+07:00",
       "agen": "studio",
@@ -437,33 +462,8 @@
       "t": "2026-12-14T13:43:05+07:00",
       "agen": "mh_studio",
       "pesan": "Cerita panjang jadi: Kentongan yang Mengabsen"
-    },
-    {
-      "t": "2026-12-14T12:36:46+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 episode panjang jadi"
-    },
-    {
-      "t": "2026-12-14T12:18:20+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render episode panjang: Space Adventure"
-    },
-    {
-      "t": "2026-12-14T12:18:19+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-15 jadi"
-    },
-    {
-      "t": "2026-12-14T12:11:51+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Guess the Animal!"
-    },
-    {
-      "t": "2026-12-14T12:09:46+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Short + episode lolos"
     }
   ],
-  "updated_at": "2026-12-15T06:28:19+07:00",
+  "updated_at": "2026-12-15T10:10:33+07:00",
   "kesimpulan_t": "2026-12-15T06:11:50+07:00"
 }
