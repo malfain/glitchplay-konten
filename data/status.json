@@ -47,9 +47,9 @@
       "t": "2026-12-16T06:13:12+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-16",
-      "t": "2026-12-16T06:15:11+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-16T06:27:28+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-16T06:27:28+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-16T06:27:20+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Yooka-Laylee and the Impossible La"
+    },
+    {
+      "t": "2026-12-16T06:27:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Event Natal Roblox 2026 masih jala"
+    },
+    {
+      "t": "2026-12-16T06:27:04+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Vampire Crawlers 1.7.1 bawa cross-"
+    },
+    {
+      "t": "2026-12-16T06:26:56+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Total War: Warhammer 40,000 pamer "
+    },
+    {
+      "t": "2026-12-16T06:26:47+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Metroid Ravenous dapat Direct khus"
+    },
+    {
+      "t": "2026-12-16T06:24:42+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Voting penghargaan Steam 2026 dibu"
+    },
+    {
+      "t": "2026-12-16T06:22:35+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Rekor penonton penghargaan game te"
+    },
+    {
+      "t": "2026-12-16T06:20:22+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Game Pass Januari 2027 sudah punya"
+    },
+    {
+      "t": "2026-12-16T06:18:05+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Enam game pamit dari katalog langg"
+    },
+    {
+      "t": "2026-12-16T06:15:13+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Roadmap esports PUBG Mobile 2027: "
+    },
     {
       "t": "2026-12-16T06:15:11+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-15T10:10:33+07:00",
       "agen": "mh_penulis",
       "pesan": "Berkas Kasus #04 Lampor (16 Des)"
-    },
-    {
-      "t": "2026-12-15T10:10:33+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset 15 Des: 4 ide (Lampor, kos libur akhir tahun, lokasi angker, keluarga desa)"
-    },
-    {
-      "t": "2026-12-15T10:09:18+07:00",
-      "agen": "mh_penulis",
-      "pesan": "menunggu riset"
-    },
-    {
-      "t": "2026-12-15T10:09:18+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset tren horor 15 Des"
-    },
-    {
-      "t": "2026-12-15T06:28:19+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-15T06:28:09+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Winterfest Fortnite 2026 bocor mul"
-    },
-    {
-      "t": "2026-12-15T06:28:02+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Dome Keeper, roguelike tambang dar"
-    },
-    {
-      "t": "2026-12-15T06:27:55+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Sale Game Awards di Xbox Store ber"
-    },
-    {
-      "t": "2026-12-15T06:27:47+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: Langganan Xbox tutup 2026 dengan g"
-    },
-    {
-      "t": "2026-12-15T06:27:40+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Commandos: Origins edisi Deluxe me"
-    },
-    {
-      "t": "2026-12-15T06:24:45+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Data akun EVE Online dibobol, emai"
-    },
-    {
-      "t": "2026-12-15T06:22:10+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Server Escape from Tarkov mati leb"
     }
   ],
-  "updated_at": "2026-12-16T06:15:11+07:00",
+  "updated_at": "2026-12-16T06:27:28+07:00",
   "kesimpulan_t": "2026-12-16T06:13:12+07:00"
 }
