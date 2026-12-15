@@ -140,7 +140,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-01-larian-pamer-90-menit-gameplay-langsung.mp4",
       "poster": "video/2026-12-15/01-larian-pamer-90-menit-gameplay-langsung.jpg",
       "video_durasi": 34.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a15325f6-8ccb-4666-8e3c-b5696635ed21",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -282,7 +288,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-02-spek-pc-final-fantasy-vii-revelation-ssd.mp4",
       "poster": "video/2026-12-15/02-spek-pc-final-fantasy-vii-revelation-ssd.jpg",
       "video_durasi": 33.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "eb9c3ac3-0928-4e3e-b489-cfb226477c64",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -422,7 +434,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-03-honkai-star-rail-4-8-rilis-23-desember-e.mp4",
       "poster": "video/2026-12-15/03-honkai-star-rail-4-8-rilis-23-desember-e.jpg",
       "video_durasi": 28.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a8abdf64-1d64-44f6-8c4c-04eb1dad24a4",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -560,7 +578,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-04-server-escape-from-tarkov-mati-lebih-dar.mp4",
       "poster": "video/2026-12-15/04-server-escape-from-tarkov-mati-lebih-dar.jpg",
       "video_durasi": 31.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "70443bcd-3f49-4e60-a928-099a15f2f805",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -703,7 +727,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-15/glitch-05-data-akun-eve-online-dibobol-email-dan-n.mp4",
       "poster": "video/2026-12-15/05-data-akun-eve-online-dibobol-email-dan-n.jpg",
       "video_durasi": 34.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ee1c604b-fed6-42aa-9960-23411a776951",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -762,7 +792,13 @@
       "foto_slides": [
         "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat.jpg",
         "video/2026-12-15/06-commandos-origins-edisi-deluxe-mendarat-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "939c0374-2530-4219-986a-3249594b695b",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -822,7 +858,13 @@
       "foto_slides": [
         "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba.jpg",
         "video/2026-12-15/07-langganan-xbox-tutup-2026-dengan-gelomba-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d1f39c70-b8fc-4a06-bb31-fd0e1192e50c",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T10:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -882,7 +924,13 @@
       "foto_slides": [
         "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir.jpg",
         "video/2026-12-15/08-sale-game-awards-di-xbox-store-berakhir-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "99b5fa60-8945-4af9-b8d9-6afc74242638",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T14:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -942,7 +990,13 @@
       "foto_slides": [
         "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak.jpg",
         "video/2026-12-15/09-dome-keeper-roguelike-tambang-dari-pc-ak-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "49cccbd3-c533-48b7-849f-ad357471ccc1",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T18:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -997,7 +1051,13 @@
       "foto_slides": [
         "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17.jpg",
         "video/2026-12-15/10-winterfest-fortnite-2026-bocor-mulai-17-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7db4cf5b-c0e7-49da-a624-0a8b0ceffa78",
+        "t": "2026-12-15T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-15T22:00:00+07:00"
+      }
     }
   ]
 }
