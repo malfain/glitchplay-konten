@@ -1,0 +1,1178 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "episode": 7,
+      "musim": 3,
+      "judul_episode": "Nabi Hud a.s. dan kaum 'Ad: awan yang dikira hujan ternyata angin",
+      "judul": "Para Nabi Eps 7: Nabi Hud a.s. dan kaum 'Ad: awan yang dikira hujan ternyata angin",
+      "hook": {
+        "judul": "Awan yang Disangka Hujan Ternyata Azab",
+        "tiga_detik": "Mereka bersorak melihat awan, padahal itu azab.",
+        "layar": "AWAN KIRA HUJAN, TERNYATA AZAB",
+        "visual": "Dark heavy clouds rolling over a dry desert valley with sand dunes"
+      },
+      "judul_alternatif": [
+        "Kaum 'Ad Mengira Awan Itu Hujan",
+        "Nabi Hud a.s. dan Angin yang Dahsyat",
+        "Awan Tebal di Lembah Al-Ahqaf",
+        "Peringatan Nabi Hud a.s. kepada Kaum 'Ad"
+      ],
+      "hook_alternatif": [
+        "Awan datang, mereka mengira itu rahmat.",
+        "Mereka menantang azab, lalu azab datang.",
+        "Di Al-Ahqaf, bukit pasir menjadi saksi.",
+        "Kaum perkasa itu tinggal tempat tinggalnya saja."
+      ],
+      "hook_layar": "AWAN KIRA HUJAN, TERNYATA AZAB",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Dark heavy clouds rolling over a dry desert valley with sand dunes",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "AWAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Suasana awal kisah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HUJAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:20-1:00",
+          "narasi": "Dalil dan konflik utama",
+          "visual": "Kartu ayat dan suasana tempat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "AZAB"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Puncak kisah sesuai ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "ANGIN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Renungan dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "AL-AHQAF"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "AWAN",
+        "HUJAN",
+        "AZAB",
+        "ANGIN",
+        "AL-AHQAF"
+      ],
+      "alasan_menarik": "Kontras antara sorak gembira dan azab yang datang sangat kuat, dijawab langsung dengan ayat Al-Ahqaf dan Al-Haqqah serta ditutup hikmah yang lembut.",
+      "catatan_verifikasi": "Dalil: QS. Al-Ahqaf 21-25 dan QS. Al-Haqqah 6-8 (terjemah Kemenag; teks Arab otomatis). Al-Ahqaf = bukit-bukit pasir (Tafsir Ibnu Katsir, riwayat Ibnu Zaid/Ikrimah). Israiliyat ditinggalkan: nama pemimpin kaum, tinggi badan kaum, nama kota 'Iram, tanggal dan hari mulainya angin (riwayat tanggal 22 Syawal tidak dipakai), jumlah pengikut Nabi Hud a.s. QS. Hud:58 (Nabi Hud a.s. dan orang beriman diselamatkan) tidak dikutip di episode ini agar naskah fokus pada Al-Ahqaf/Al-Haqqah. Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, apa pelajaran dari kaum yang mengira azab sebagai hujan?",
+      "durasi_detik": 90,
+      "naskah_vo": [
+        "Mereka bersorak melihat awan, padahal itu azab.",
+        "Ini kisah Nabi Hud 'alaihissalam dan kaum 'Ad.",
+        "Di episode sebelumnya, bahtera Nabi Nuh 'alaihissalam berlabuh setelah banjir besar.",
+        "Kaum 'Ad tinggal di Al-Ahqaf, daerah bukit-bukit pasir.",
+        "Allah mengutus saudara mereka, Nabi Hud 'alaihissalam, untuk memberi peringatan.",
+        "Beliau berkata, janganlah kamu menyembah selain Allah.",
+        "Aku khawatir kamu akan ditimpa azab pada hari yang dahsyat.",
+        "Mereka menjawab, apakah engkau datang untuk memalingkan kami dari tuhan-tuhan kami?",
+        "Datangkanlah segera azab yang kamu ancamkan, jika engkau termasuk orang yang benar.",
+        "Beliau menjawab, ilmu tentang itu hanya ada pada Allah.",
+        "Aku hanya menyampaikan apa yang diutus kepadaku.",
+        "Tapi yang terjadi kemudian benar-benar di luar dugaan mereka semua.",
+        "Mereka melihat awan tebal bergerak menuju lembah-lembah mereka.",
+        "Mereka berkata, inilah awan yang akan menurunkan hujan kepada kami.",
+        "Bukan! Itulah azab yang kamu minta disegerakan, angin yang membawa azab yang pedih.",
+        "Angin itu menghancurkan segala sesuatu dengan perintah Tuhannya.",
+        "Hingga yang terlihat hanyalah tempat tinggal mereka.",
+        "Dalam surah Al-Haqqah, Allah menyebut angin topan yang sangat dingin, selama tujuh malam delapan hari terus-menerus.",
+        "Maka adakah engkau melihat seorang pun yang tersisa di antara mereka?",
+        "Hikmahnya: jangan meremehkan peringatan Allah, sebab yang kita sangka rahmat bisa jadi ujian.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Shalih 'alaihissalam dan unta betina kaum Tsamud."
+      ],
+      "subtitle": [
+        "Mereka bersorak melihat awan, padahal itu azab.",
+        "Ini kisah Nabi Hud a.s. dan kaum 'Ad.",
+        "Di episode sebelumnya, bahtera Nabi Nuh a.s. berlabuh setelah banjir besar.",
+        "Kaum 'Ad tinggal di Al-Ahqaf, daerah bukit-bukit pasir.",
+        "Allah mengutus saudara mereka, Nabi Hud a.s., untuk memberi peringatan.",
+        "Beliau berkata, janganlah kamu menyembah selain Allah.",
+        "Aku khawatir kamu akan ditimpa azab pada hari yang dahsyat.",
+        "Mereka menjawab, apakah engkau datang untuk memalingkan kami dari tuhan-tuhan kami?",
+        "Datangkanlah segera azab yang kamu ancamkan, jika engkau termasuk orang yang benar.",
+        "Beliau menjawab, ilmu tentang itu hanya ada pada Allah.",
+        "Aku hanya menyampaikan apa yang diutus kepadaku.",
+        "Tapi yang terjadi kemudian benar-benar di luar dugaan mereka semua.",
+        "Mereka melihat awan tebal bergerak menuju lembah-lembah mereka.",
+        "Mereka berkata, inilah awan yang akan menurunkan hujan kepada kami.",
+        "Bukan! Itulah azab yang kamu minta disegerakan, angin yang membawa azab yang pedih.",
+        "Angin itu menghancurkan segala sesuatu dengan perintah Tuhannya.",
+        "Hingga yang terlihat hanyalah tempat tinggal mereka.",
+        "Dalam surah Al-Haqqah, Allah menyebut angin topan yang sangat dingin, selama 7 malam 8 hari terus-menerus.",
+        "Maka adakah engkau melihat seorang pun yang tersisa di antara mereka?",
+        "Hikmahnya: jangan meremehkan peringatan Allah, sebab yang kita sangka rahmat bisa jadi ujian.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Shalih a.s. dan unta betina kaum Tsamud."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Awan kira hujan, ternyata azab",
+          "visual": "badai"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Al-Ahqaf: 21-23",
+          "visual": "quran"
+        },
+        {
+          "t": "0:40",
+          "teks": "QS. Al-Ahqaf: 24-25",
+          "visual": "quran"
+        },
+        {
+          "t": "1:10",
+          "teks": "QS. Al-Haqqah: 6-8",
+          "visual": "quran"
+        },
+        {
+          "t": "1:30",
+          "teks": "Jangan remehkan peringatan",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 6,
+          "surah": 46,
+          "ayat": 21,
+          "rujukan": "QS. Al-Ahqaf: 21"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 8,
+          "surah": 46,
+          "ayat": 22,
+          "rujukan": "QS. Al-Ahqaf: 22"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 10,
+          "surah": 46,
+          "ayat": 23,
+          "rujukan": "QS. Al-Ahqaf: 23"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 14,
+          "surah": 46,
+          "ayat": 24,
+          "rujukan": "QS. Al-Ahqaf: 24"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 16,
+          "surah": 46,
+          "ayat": 25,
+          "rujukan": "QS. Al-Ahqaf: 25"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 69,
+          "ayat": [
+            6,
+            7
+          ],
+          "rujukan": "QS. Al-Haqqah: 6-7"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 69,
+          "ayat": 8,
+          "rujukan": "QS. Al-Haqqah: 8"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "badai",
+          "prompt": "Dark heavy clouds rolling over a desert valley with sand dunes"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A soft golden glow of light over rolling sand dunes at dawn"
+        },
+        {
+          "kalimat": 2,
+          "3d": "bahtera",
+          "prompt": "A great ship resting on a mountaintop after the flood"
+        },
+        {
+          "kalimat": 3,
+          "3d": "gurun",
+          "prompt": "Rolling sand dunes and rocky hills in a wide desert valley"
+        },
+        {
+          "kalimat": 4,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A calm starry sky with a gentle golden glow of light over the dunes"
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 7,
+          "3d": "manusia",
+          "prompt": "A small crowd of distant silhouettes in dark robes in a desert valley"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A gentle golden glow of light standing over a quiet desert"
+        },
+        {
+          "kalimat": 11,
+          "3d": "malam",
+          "prompt": "A quiet desert at night under a heavy sky"
+        },
+        {
+          "kalimat": 12,
+          "3d": "badai",
+          "prompt": "Thick dark clouds moving toward desert valleys"
+        },
+        {
+          "kalimat": 13,
+          "3d": "manusia",
+          "prompt": "A small crowd of distant silhouettes looking up at the sky"
+        },
+        {
+          "kalimat": 14,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 15,
+          "3d": "badai",
+          "prompt": "Strong wind and sand swirling across the desert, palm trunks leaning"
+        },
+        {
+          "kalimat": 16,
+          "3d": "gurun",
+          "prompt": "Empty stone dwellings carved in the desert hills at dusk"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 18,
+          "3d": "badai",
+          "prompt": "A cold desert storm slowly calming over bare dunes"
+        },
+        {
+          "kalimat": 19,
+          "3d": "renungan",
+          "prompt": "A single distant silhouette in dark robes reflecting under a sky with light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "unta",
+          "prompt": "Houses carved into a rocky mountain and a she-camel walking at sunset"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Awan yang Disangka Hujan Ternyata Azab | Kisah Para Nabi Eps 7 #Shorts",
+        "deskripsi": "Kaum 'Ad menantang azab, lalu awan tebal datang ke lembah mereka. Mereka mengira itu hujan, padahal itu angin azab (QS. Al-Ahqaf: 21-25; QS. Al-Haqqah: 6-8). Hikmah: jangan meremehkan peringatan Allah.\n\nEpisode sebelumnya: bahtera Nabi Nuh a.s. Berikutnya: Nabi Shalih a.s. dan unta betina kaum Tsamud.\n\nDalil: QS. Al-Ahqaf 21-25, QS. Al-Haqqah 6-8 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir (ibnukatsironline, alim.org), tafsirweb, tafsiralquran.id.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi hud",
+          "kaum ad",
+          "surah al ahqaf",
+          "surah al haqqah",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Hud a.s. dan kaum 'Ad: awan yang dikira hujan, QS. Al-Ahqaf: 21-25. Kisah Para Nabi episode 7.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Surat Al-Ahqaf ayat 21-25 - Tafsir Ibnu Katsir (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/10/tafsir-surat-al-ahqaf-ayat-21-25.html"
+        },
+        {
+          "nama": "Surah 46 Al-Ahqaf ayah 21-25 - Tafsir Ibn Kathir (alim.org)",
+          "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/46/21/"
+        },
+        {
+          "nama": "Surat Al-Ahqaf ayat 21 - tafsirweb",
+          "url": "https://tafsirweb.com/9587-surat-al-ahqaf-ayat-21.html"
+        },
+        {
+          "nama": "Surat Al-Haqqah ayat 6 - tafsirweb",
+          "url": "https://tafsirweb.com/11198-surat-al-haqqah-ayat-6.html"
+        },
+        {
+          "nama": "Tafsir Surah Al-Haqqah ayat 5-8 - tafsiralquran.id",
+          "url": "https://tafsiralquran.id/tafsir-surah-al-haqqah-ayat-5-8/"
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "musim": 3,
+      "judul_episode": "Nabi Shalih a.s. dan unta betina kaum Tsamud",
+      "judul": "Para Nabi Eps 8: Nabi Shalih a.s. dan unta betina kaum Tsamud",
+      "hook": {
+        "judul": "Unta Betina Itu Bukti Nabi Shalih a.s.",
+        "tiga_detik": "Mereka meminta bukti, lalu mengingkarinya.",
+        "layar": "UNTA BUKTI NABI SHALIH A.S.",
+        "visual": "Houses carved into a rocky mountain and a she-camel walking at sunset"
+      },
+      "judul_alternatif": [
+        "Bukti yang Diminta Kaum Tsamud",
+        "Unta Betina Allah dan Giliran Minumnya",
+        "Rumah-Rumah di Gunung Batu Kaum Tsamud",
+        "Peringatan Nabi Shalih a.s. yang Diabaikan"
+      ],
+      "hook_alternatif": [
+        "Rumah dipahat di gunung, tapi iman tidak.",
+        "Satu unta, satu giliran minum, satu peringatan.",
+        "Mereka menyentuh yang dilarang disentuh.",
+        "Bukti sudah di depan mata."
+      ],
+      "hook_layar": "UNTA BUKTI NABI SHALIH A.S.",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Houses carved into a rocky mountain and a she-camel walking at sunset",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "UNTA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Suasana awal kisah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BUKTI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:20-1:00",
+          "narasi": "Dalil dan konflik utama",
+          "visual": "Kartu ayat dan suasana tempat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TSAMUD"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Puncak kisah sesuai ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "GILIRAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Renungan dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "PERINGATAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "UNTA",
+        "BUKTI",
+        "TSAMUD",
+        "GILIRAN",
+        "PERINGATAN"
+      ],
+      "alasan_menarik": "Permintaan bukti yang dijawab dengan seekor unta lalu pengingkaran menjadi konflik yang jelas, semuanya langsung dari ayat Asy-Syu'ara dan Asy-Syams.",
+      "catatan_verifikasi": "Dalil: QS. Asy-Syu'ara 141-159 dan QS. Asy-Syams 11-15 (terjemah Kemenag; teks Arab otomatis). Israiliyat ditinggalkan: unta keluar dari batu (ada di tafsir, bukan teks ayat ini), nama penyembelih, jumlah pelaku, ukuran unta, rincian hari-hari sebelum azab, bentuk azab (ayat Asy-Syams hanya menyebut dibinasakan/diratakan). Hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurutmu, kenapa bukti yang jelas belum tentu membuat orang beriman?",
+      "durasi_detik": 102,
+      "naskah_vo": [
+        "Mereka meminta bukti, lalu mengingkarinya.",
+        "Ini kisah Nabi Shalih 'alaihissalam dan kaum Tsamud.",
+        "Di episode sebelumnya, angin yang disangka hujan membinasakan kaum 'Ad.",
+        "Kaum Tsamud mendustakan para rasul.",
+        "Saudara mereka, Nabi Shalih 'alaihissalam, berkata: mengapa kamu tidak bertakwa?",
+        "Aku adalah rasul yang tepercaya bagimu, maka bertakwalah kepada Allah dan taatlah kepadaku.",
+        "Aku tidak meminta upah; upahku hanya dari Tuhan seluruh alam.",
+        "Beliau mengingatkan nikmat mereka: kebun-kebun, mata air, ladang, dan pohon kurma.",
+        "Mereka juga memahat gunung-gunung menjadi rumah-rumah dengan terampil.",
+        "Bertakwalah kepada Allah, dan jangan taati perintah orang-orang yang melampaui batas.",
+        "Mereka menjawab, engkau hanyalah orang yang terkena sihir.",
+        "Engkau manusia biasa seperti kami; datangkanlah bukti jika engkau termasuk orang yang benar.",
+        "Lalu bukti itu pun datang.",
+        "Nabi Shalih 'alaihissalam berkata, ini seekor unta betina.",
+        "Ia punya giliran minum, dan kamu punya giliran minum pada hari yang ditentukan.",
+        "Jangan kamu sentuh ia dengan kejahatan, nanti kamu ditimpa azab hari yang dahsyat.",
+        "Tapi mereka menyembelihnya, lalu mereka menjadi menyesal.",
+        "Dalam surah Asy-Syams, bangkitlah orang yang paling celaka di antara mereka.",
+        "Rasul Allah itu berkata, biarkanlah unta betina Allah dan minumannya.",
+        "Mereka mendustakannya dan menyembelih unta itu, maka Tuhan membinasakan mereka karena dosa mereka.",
+        "Sungguh pada yang demikian itu terdapat tanda, tetapi kebanyakan mereka tidak beriman.",
+        "Dan sungguh Tuhanmu, Dia Maha Perkasa, Maha Penyayang.",
+        "Hikmahnya: bukti yang jelas hanya bermanfaat bagi hati yang mau menerima.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ibrahim 'alaihissalam mencari Tuhan, bintang, bulan, dan matahari."
+      ],
+      "subtitle": [
+        "Mereka meminta bukti, lalu mengingkarinya.",
+        "Ini kisah Nabi Shalih a.s. dan kaum Tsamud.",
+        "Di episode sebelumnya, angin yang disangka hujan membinasakan kaum 'Ad.",
+        "Kaum Tsamud mendustakan para rasul.",
+        "Saudara mereka, Nabi Shalih a.s., berkata: mengapa kamu tidak bertakwa?",
+        "Aku adalah rasul yang tepercaya bagimu, maka bertakwalah kepada Allah dan taatlah kepadaku.",
+        "Aku tidak meminta upah; upahku hanya dari Tuhan seluruh alam.",
+        "Beliau mengingatkan nikmat mereka: kebun-kebun, mata air, ladang, dan pohon kurma.",
+        "Mereka juga memahat gunung-gunung menjadi rumah-rumah dengan terampil.",
+        "Bertakwalah kepada Allah, dan jangan taati perintah orang-orang yang melampaui batas.",
+        "Mereka menjawab, engkau hanyalah orang yang terkena sihir.",
+        "Engkau manusia biasa seperti kami; datangkanlah bukti jika engkau termasuk orang yang benar.",
+        "Lalu bukti itu pun datang.",
+        "Nabi Shalih a.s. berkata, ini seekor unta betina.",
+        "Ia punya giliran minum, dan kamu punya giliran minum pada hari yang ditentukan.",
+        "Jangan kamu sentuh ia dengan kejahatan, nanti kamu ditimpa azab hari yang dahsyat.",
+        "Tapi mereka menyembelihnya, lalu mereka menjadi menyesal.",
+        "Dalam surah Asy-Syams, bangkitlah orang yang paling celaka di antara mereka.",
+        "Rasul Allah itu berkata, biarkanlah unta betina Allah dan minumannya.",
+        "Mereka mendustakannya dan menyembelih unta itu, maka Tuhan membinasakan mereka karena dosa mereka.",
+        "Sungguh pada yang demikian itu terdapat tanda, tetapi kebanyakan mereka tidak beriman.",
+        "Dan sungguh Tuhanmu, Dia Maha Perkasa, Maha Penyayang.",
+        "Hikmahnya: bukti yang jelas hanya bermanfaat bagi hati yang mau menerima.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ibrahim a.s. mencari Tuhan, bintang, bulan, dan matahari."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Unta bukti Nabi Shalih a.s.",
+          "visual": "unta"
+        },
+        {
+          "t": "0:15",
+          "teks": "QS. Asy-Syu'ara: 141-152",
+          "visual": "quran"
+        },
+        {
+          "t": "0:50",
+          "teks": "QS. Asy-Syu'ara: 153-156",
+          "visual": "quran"
+        },
+        {
+          "t": "1:25",
+          "teks": "QS. Asy-Syams: 11-15",
+          "visual": "quran"
+        },
+        {
+          "t": "1:50",
+          "teks": "Bukti bermanfaat bagi hati yang mau",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 4,
+          "surah": 26,
+          "ayat": [
+            141,
+            142
+          ],
+          "rujukan": "QS. Asy-Syu'ara: 141-142"
+        },
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 5,
+          "surah": 26,
+          "ayat": [
+            143,
+            144
+          ],
+          "rujukan": "QS. Asy-Syu'ara: 143-144"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 6,
+          "surah": 26,
+          "ayat": 145,
+          "rujukan": "QS. Asy-Syu'ara: 145"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 8,
+          "surah": 26,
+          "ayat": [
+            146,
+            147,
+            148
+          ],
+          "rujukan": "QS. Asy-Syu'ara: 146-149"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 9,
+          "surah": 26,
+          "ayat": [
+            150,
+            151,
+            152
+          ],
+          "rujukan": "QS. Asy-Syu'ara: 150-152"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 10,
+          "surah": 26,
+          "ayat": 153,
+          "rujukan": "QS. Asy-Syu'ara: 153"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 11,
+          "surah": 26,
+          "ayat": 154,
+          "rujukan": "QS. Asy-Syu'ara: 154"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 14,
+          "surah": 26,
+          "ayat": 155,
+          "rujukan": "QS. Asy-Syu'ara: 155"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 26,
+          "ayat": 156,
+          "rujukan": "QS. Asy-Syu'ara: 156"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 16,
+          "surah": 26,
+          "ayat": 157,
+          "rujukan": "QS. Asy-Syu'ara: 157"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 91,
+          "ayat": [
+            11,
+            12
+          ],
+          "rujukan": "QS. Asy-Syams: 11-12"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 91,
+          "ayat": 13,
+          "rujukan": "QS. Asy-Syams: 13"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 19,
+          "surah": 91,
+          "ayat": [
+            14,
+            15
+          ],
+          "rujukan": "QS. Asy-Syams: 14-15"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 20,
+          "surah": 26,
+          "ayat": 158,
+          "rujukan": "QS. Asy-Syu'ara: 158"
+        },
+        {
+          "kalimat": 21,
+          "sampai_kalimat": 21,
+          "surah": 26,
+          "ayat": 159,
+          "rujukan": "QS. Asy-Syu'ara: 159"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "unta",
+          "prompt": "Houses carved into a rocky mountain and a she-camel at sunset"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "unta",
+          "prompt": "A she-camel on rocky ground with a soft golden glow of light nearby"
+        },
+        {
+          "kalimat": 2,
+          "3d": "badai",
+          "prompt": "A desert storm slowly calming over bare dunes"
+        },
+        {
+          "kalimat": 3,
+          "3d": "manusia",
+          "prompt": "A small crowd of distant silhouettes in dark robes near rocky mountains"
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A soft golden glow of light on a rocky desert plain at dawn"
+        },
+        {
+          "kalimat": 7,
+          "3d": "kurma",
+          "prompt": "Date palms at dusk with a small stream"
+        },
+        {
+          "kalimat": 8,
+          "3d": "unta",
+          "prompt": "Houses carved into a rocky mountain at sunset"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "manusia",
+          "prompt": "A small crowd of distant silhouettes in dark and indigo robes"
+        },
+        {
+          "kalimat": 12,
+          "3d": "malam",
+          "prompt": "A quiet night over rocky mountains with a rising light"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "3d": "unta",
+          "prompt": "A she-camel beside a golden glow of light on rocky ground"
+        },
+        {
+          "kalimat": 14,
+          "nabi": true,
+          "3d": "wadah",
+          "prompt": "A water trough with gentle ripples, one day for the camel and one day for the people"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "gurun",
+          "prompt": "A lonely desert plain at dusk with a heavy sky"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 18,
+          "nabi": true,
+          "3d": "unta",
+          "prompt": "A she-camel by a watering place with a soft golden glow of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "prompt": "A dark quiet night over rocky mountains"
+        },
+        {
+          "kalimat": 20,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 22,
+          "3d": "renungan",
+          "prompt": "A single distant silhouette in dark robes reflecting under a sky with light"
+        },
+        {
+          "kalimat": 23,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a moon"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Unta Betina Itu Bukti Nabi Shalih a.s. | Kisah Para Nabi Eps 8 #Shorts",
+        "deskripsi": "Kaum Tsamud meminta bukti dari Nabi Shalih a.s. Beliau menunjukkan seekor unta betina dengan giliran minumnya, tetapi mereka menyembelihnya (QS. Asy-Syu'ara: 141-159; QS. Asy-Syams: 11-15). Hikmah: bukti yang jelas hanya bermanfaat bagi hati yang mau menerima.\n\nEpisode sebelumnya: Nabi Hud a.s. dan kaum 'Ad. Berikutnya: Nabi Ibrahim a.s. dan bintang, bulan, matahari.\n\nDalil: QS. Asy-Syu'ara 141-159, QS. Asy-Syams 11-15 (terjemah Kemenag).\nSumber: Tafsir Al-Furqan (PERSIS), Tafsir Kemenag (litequran), Tafsir Ibnu Katsir (alim.org), tafsirweb.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi shalih",
+          "kaum tsamud",
+          "unta nabi shalih",
+          "surah asy syuara",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Shalih a.s., unta betina, dan kaum Tsamud, QS. Asy-Syu'ara: 141-159. Kisah Para Nabi episode 8.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Al-Furqan Surat Asy-Syu'ara 141-159 - PERSIS",
+          "url": "https://persis.or.id/index.php/kajian/read/tafsir-al-furqan-surat-asy-syuara-ayat-141-159"
+        },
+        {
+          "nama": "Surat Asy-Syu'ara ayat 159 - Tafsir Kemenag (litequran)",
+          "url": "https://litequran.net/asy-syuara/159"
+        },
+        {
+          "nama": "Surat Asy-Syu'ara ayat 141 - tafsirweb",
+          "url": "https://tafsirweb.com/6551-surat-asy-syuara-ayat-141.html"
+        },
+        {
+          "nama": "Tafsir Surah Asy-Syams ayat 11-15 - tafsiralquran.id",
+          "url": "https://tafsiralquran.id/tafsir-surah-asy-syams-ayat-11-15/"
+        },
+        {
+          "nama": "Surah 91 Asy-Syams ayat 13 - Tafsir Ibn Kathir (alim.org)",
+          "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/91/13/"
+        }
+      ]
+    },
+    {
+      "episode": 9,
+      "musim": 3,
+      "judul_episode": "Nabi Ibrahim a.s. mencari Tuhan: bintang, bulan, dan matahari",
+      "judul": "Para Nabi Eps 9: Nabi Ibrahim a.s. mencari Tuhan: bintang, bulan, dan matahari",
+      "hook": {
+        "judul": "Bintang, Bulan, Matahari: Mana yang Layak Disembah?",
+        "tiga_detik": "Bintang, bulan, matahari: mana yang layak disembah?",
+        "layar": "MANA YANG LAYAK DISEMBAH?",
+        "visual": "A night sky with one bright star over a quiet desert, a soft golden glow of light below"
+      },
+      "judul_alternatif": [
+        "Nabi Ibrahim a.s. dan Tiga Benda Langit",
+        "Inilah Tuhanku? Jawaban Nabi Ibrahim a.s.",
+        "Yang Terbenam Tidak Layak Disembah",
+        "Dari Bintang sampai Matahari: Hujah Nabi Ibrahim a.s."
+      ],
+      "hook_alternatif": [
+        "Malam gelap, sebuah bintang muncul.",
+        "Tiga benda langit, satu kesimpulan.",
+        "Ia berkata: aku tidak suka yang terbenam.",
+        "Kaumnya menyembah ciptaan; beliau menunjukkan kebenaran."
+      ],
+      "hook_layar": "MANA YANG LAYAK DISEMBAH?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "A night sky with one bright star over a quiet desert, a soft golden glow of light below",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BINTANG"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Suasana awal kisah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BULAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:20-1:00",
+          "narasi": "Dalil dan konflik utama",
+          "visual": "Kartu ayat dan suasana tempat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MATAHARI"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Puncak kisah sesuai ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "TERBENAM"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Renungan dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "TUHAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BINTANG",
+        "BULAN",
+        "MATAHARI",
+        "TERBENAM",
+        "TUHAN"
+      ],
+      "alasan_menarik": "Perjalanan tiga benda langit dengan kesimpulan yang kuat membuat rasa penasaran bertahan sampai akhir; semuanya dari ayat Al-An'am 74-79 dengan tafsir yang diakui.",
+      "catatan_verifikasi": "Dalil: QS. Al-An'am 74-79 (terjemah Kemenag; teks Arab otomatis). Para mufassir berbeda memahami 'inilah Tuhanku': sebagian (diuraikan di Rumaysho dan tafsir klasik) menjelaskan sebagai pertanyaan pengingkaran/hujah kepada kaumnya, bukan keraguan beliau; naskah memakai 'menurut sebagian mufassir'. Judul episode dari daftar seri memakai 'mencari Tuhan'; naskah tidak menyimpulkan bahwa beliau awalnya ragu. Nama ayah (Azar) tidak disebut karena ulama berbeda pendapat tentang nama dan hubungannya. Israiliyat ditinggalkan: kisah masa kecil di gua, kelahiran dan raja yang membunuh bayi. Hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurutmu, apa pelajaran dari cara Nabi Ibrahim a.s. mengajak kaumnya berpikir?",
+      "durasi_detik": 90,
+      "naskah_vo": [
+        "Bintang, bulan, matahari: mana yang layak disembah?",
+        "Ini kisah Nabi Ibrahim 'alaihissalam.",
+        "Di episode sebelumnya, Nabi Shalih 'alaihissalam memperingatkan kaum Tsamud tentang unta betina.",
+        "Nabi Ibrahim 'alaihissalam berkata kepada ayahnya: pantaskah engkau menjadikan berhala-berhala sebagai tuhan?",
+        "Sungguh aku melihat engkau dan kaummu dalam kesesatan yang nyata.",
+        "Allah memperlihatkan kepada beliau kekuasaan-Nya di langit dan bumi, agar beliau termasuk orang yang yakin.",
+        "Ketika malam telah gelap, beliau melihat sebuah bintang.",
+        "Beliau berkata, inilah Tuhanku.",
+        "Tapi ketika bintang itu terbenam, beliau berkata, aku tidak suka kepada yang terbenam.",
+        "Lalu beliau menatap langit sekali lagi.",
+        "Bulan terbit, dan beliau berkata, inilah Tuhanku.",
+        "Tapi ketika bulan itu terbenam, beliau berkata, jika Tuhanku tidak memberi petunjuk kepadaku, pastilah aku termasuk orang yang sesat.",
+        "Kemudian beliau melihat matahari terbit.",
+        "Beliau berkata, inilah Tuhanku, ini lebih besar.",
+        "Tapi ketika matahari terbenam, beliau berkata, wahai kaumku, aku berlepas diri dari apa yang kamu persekutukan.",
+        "Aku hadapkan wajahku kepada Allah yang menciptakan langit dan bumi dengan lurus, dan aku bukan termasuk orang musyrik.",
+        "Menurut sebagian mufassir, ini bukan keraguan, melainkan cara beliau menuntun kaumnya agar berpikir.",
+        "Yang terbit lalu terbenam tentu tidak layak disembah.",
+        "Hikmahnya: hanya Allah yang tidak pernah hilang, maka hanya kepada-Nya kita menghadap.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ibrahim 'alaihissalam dan berhala-berhala yang dihancurkan."
+      ],
+      "subtitle": [
+        "Bintang, bulan, matahari: mana yang layak disembah?",
+        "Ini kisah Nabi Ibrahim a.s..",
+        "Di episode sebelumnya, Nabi Shalih a.s. memperingatkan kaum Tsamud tentang unta betina.",
+        "Nabi Ibrahim a.s. berkata kepada ayahnya: pantaskah engkau menjadikan berhala-berhala sebagai tuhan?",
+        "Sungguh aku melihat engkau dan kaummu dalam kesesatan yang nyata.",
+        "Allah memperlihatkan kepada beliau kekuasaan-Nya di langit dan bumi, agar beliau termasuk orang yang yakin.",
+        "Ketika malam telah gelap, beliau melihat sebuah bintang.",
+        "Beliau berkata, inilah Tuhanku.",
+        "Tapi ketika bintang itu terbenam, beliau berkata, aku tidak suka kepada yang terbenam.",
+        "Lalu beliau menatap langit sekali lagi.",
+        "Bulan terbit, dan beliau berkata, inilah Tuhanku.",
+        "Tapi ketika bulan itu terbenam, beliau berkata, jika Tuhanku tidak memberi petunjuk kepadaku, pastilah aku termasuk orang yang sesat.",
+        "Kemudian beliau melihat matahari terbit.",
+        "Beliau berkata, inilah Tuhanku, ini lebih besar.",
+        "Tapi ketika matahari terbenam, beliau berkata, wahai kaumku, aku berlepas diri dari apa yang kamu persekutukan.",
+        "Aku hadapkan wajahku kepada Allah yang menciptakan langit dan bumi dengan lurus, dan aku bukan termasuk orang musyrik.",
+        "Menurut sebagian mufassir, ini bukan keraguan, melainkan cara beliau menuntun kaumnya agar berpikir.",
+        "Yang terbit lalu terbenam tentu tidak layak disembah.",
+        "Hikmahnya: hanya Allah yang tidak pernah hilang, maka hanya kepada-Nya kita menghadap.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Mana yang layak disembah?",
+          "visual": "bintang"
+        },
+        {
+          "t": "0:15",
+          "teks": "QS. Al-An'am: 74-75",
+          "visual": "quran"
+        },
+        {
+          "t": "0:35",
+          "teks": "QS. Al-An'am: 76-77",
+          "visual": "quran"
+        },
+        {
+          "t": "1:10",
+          "teks": "QS. Al-An'am: 78-79",
+          "visual": "quran"
+        },
+        {
+          "t": "1:35",
+          "teks": "Hanya Allah yang kekal",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 4,
+          "surah": 6,
+          "ayat": 74,
+          "rujukan": "QS. Al-An'am: 74"
+        },
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 5,
+          "surah": 6,
+          "ayat": 75,
+          "rujukan": "QS. Al-An'am: 75"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 8,
+          "surah": 6,
+          "ayat": 76,
+          "rujukan": "QS. Al-An'am: 76"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 11,
+          "surah": 6,
+          "ayat": 77,
+          "rujukan": "QS. Al-An'am: 77"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 14,
+          "surah": 6,
+          "ayat": 78,
+          "rujukan": "QS. Al-An'am: 78"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 6,
+          "ayat": 79,
+          "rujukan": "QS. Al-An'am: 79"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with one bright star over a quiet desert, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 2,
+          "3d": "unta",
+          "prompt": "Houses carved into a rocky mountain and a she-camel at sunset"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "Darkening sky with one bright star, a soft golden glow of light on a hill"
+        },
+        {
+          "kalimat": 8,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A night sky as the star sets behind the horizon, a golden glow of light"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with the moon rising, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "The moon setting low over a quiet desert, a soft golden glow of light"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "Sunrise over desert dunes with a soft golden glow of light"
+        },
+        {
+          "kalimat": 14,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "Sunset over the desert, a gentle golden glow of light on the sand"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "kitab",
+          "prompt": "A stack of tafsir books beside a small oil lamp"
+        },
+        {
+          "kalimat": 17,
+          "3d": "bintang",
+          "prompt": "A night sky from star to moon to dawn"
+        },
+        {
+          "kalimat": 18,
+          "3d": "renungan",
+          "prompt": "A single distant silhouette in dark robes reflecting under a sky with light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "api",
+          "prompt": "A great fire burning down to a green garden"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Bintang, Bulan, Matahari: Mana yang Layak Disembah? | Kisah Para Nabi Eps 9 #Shorts",
+        "deskripsi": "Nabi Ibrahim a.s. menunjukkan kepada kaumnya bahwa bintang, bulan, dan matahari terbenam sehingga tidak layak disembah (QS. Al-An'am: 74-79). Menurut sebagian mufassir, itu cara beliau menuntun kaumnya berpikir. Hikmah: hanya Allah yang tidak pernah hilang.\n\nEpisode sebelumnya: Nabi Shalih a.s. dan kaum Tsamud. Berikutnya: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan.\n\nDalil: QS. Al-An'am 74-79 (terjemah Kemenag).\nSumber: Rumaysho, Tafsir Ibnu Katsir (ibnukatsironline), learn-quran tafsir, tafsiralquran.id.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi ibrahim",
+          "bintang bulan matahari",
+          "surah al anam",
+          "tauhid",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Ibrahim a.s., bintang, bulan, dan matahari, QS. Al-An'am: 74-79. Kisah Para Nabi episode 9.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Surah Al-An'am 74-80 - Rumaysho",
+          "url": "https://rumaysho.com/41310-bukan-mencari-tuhan-nabi-ibrahim-sedang-menghancurkan-logika-syirik-kaumnya-tafsir-surah-al-anam-ayat-74-80.html"
+        },
+        {
+          "nama": "Tafsir Surat Al-An'am ayat 74-79 - Tafsir Ibnu Katsir (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-al-anam-ayat-74-79.html"
+        },
+        {
+          "nama": "Tafsir Surat Al-An'am ayat 79 - Learn Quran Tafsir",
+          "url": "https://tafsir.learn-quran.co/id/surat-6-al-an'am/ayat-79"
+        },
+        {
+          "nama": "Kisah Nabi Ibrahim mencari Tuhan melalui matahari - tafsiralquran.id",
+          "url": "https://tafsiralquran.id/kisah-nabi-ibrahim-mencari-tuhan-melalui-matahari-dalam-al-quran/"
+        }
+      ]
+    }
+  ]
+}
