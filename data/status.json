@@ -22,9 +22,9 @@
       "t": "2026-12-16T06:05:47+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-16T06:05:46+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-16T06:05:54+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-16T06:05:54+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-16T06:05:47+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-15T06:08:34+07:00",
       "agen": "strategist",
       "pesan": "Ranking skor viral & hook"
-    },
-    {
-      "t": "2026-12-15T06:08:34+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 14 dibuang"
     }
   ],
-  "updated_at": "2026-12-16T06:05:47+07:00",
+  "updated_at": "2026-12-16T06:05:54+07:00",
   "kesimpulan_t": "2026-12-15T06:11:50+07:00"
 }
