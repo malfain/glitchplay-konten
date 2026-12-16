@@ -1,0 +1,103 @@
+{
+ "jenis": "short",
+ "versi": 2,
+ "tanggal": "2026-12-17",
+ "judul": "Kamar Mandi Nggak Boleh Gelap",
+ "hook": "JANGAN *MATIKAN* LAMPUNYA",
+ "dari_riset": 1,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "adegan": "rumah_tua",
+   "teks": "Kata Nenek, kamar mandi itu nggak boleh gelap. Jangan pernah mandi sambil lampunya mati."
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Aku cuma ketawa. Sampai malam itu, waktu pulang kampung, listrik di rumah tiba-tiba padam."
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Aku lagi sabunan di kamar mandi, dan semuanya gelap total. Cuma ada suara keran yang menetes.",
+   "beat": {
+    "jenis": "padam",
+    "kata": "gelap"
+   }
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Lalu terdengar bunyi gayung menciduk air dari bak. Pelan. Byur."
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Aku diam. Gayungku masih kupegang. Jadi siapa yang menciduk air?"
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Bunyinya pindah ke belakangku. Air bak beriak pelan, seperti ada yang ikut mandi."
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Aku meraba dinding cari saklar. Ujung jariku menyentuh sesuatu yang panjang dan basah. Bukan dinding."
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Listrik menyala lagi. Lampunya berkedip, dan bak itu masih beriak, padahal nggak ada siapa-siapa.",
+   "beat": "kedip"
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Aku lari keluar. Ibu menatapku heran. Kamu mandi sama siapa tadi? Ibu dengar dua suara gayung."
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Terus pas lampu padam, Ibu dengar kamu bilang, iya, gantian ya. Padahal aku nggak ngomong apa-apa."
+  },
+  {
+   "adegan": "kamar_mandi",
+   "teks": "Dari balik pintu kamar mandi, suara perempuan berbisik pelan. Sekarang giliranku mandi, ya.",
+   "beat": [
+    "bisik",
+    {
+     "jenis": "muncul",
+     "kata": "ya",
+     "akhir": true,
+     "detik": 0.7
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Kamu berani mandi *gelap-gelapan*?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap hari",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Matikan Lampu Kamar Mandi! Ada yang Ikut Menciduk Air 😨 #shorts #horor",
+  "deskripsi": "Listrik padam saat aku sedang mandi di rumah nenek. Dalam gelap, ada yang ikut menciduk air dari bak.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #kamarmandi #fiksi",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "kamar mandi",
+   "horor kamar mandi",
+   "cerita fiksi",
+   "cerita seram"
+  ],
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Listrik padam pas aku lagi mandi, lalu ada yang menciduk air di belakangku. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani mandi gelap-gelapan nggak?\n\n#ceritahoror #horor #ceritaseram #kamarmandi #horor #fiksi #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "Sekar: fiksi orisinal, latar kamar mandi/rumah sesuai giliran (setelah rumah sakit), tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata.",
+   "Adegan/beat ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf.",
+   "Twist (giliran mandi) berbeda dari 10-15 Des; hantu hanya sekilas di kata terakhir; narator tanpa close-up; jumlah kata dicek."
+  ]
+ }
+}
