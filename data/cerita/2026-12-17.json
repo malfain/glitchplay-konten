@@ -143,7 +143,25 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; 'most fish' wording is consistent in line, card and description; no numbers to reconcile; no comment prompts"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-17/01-guess-fish.jpg",
+      "video_durasi": 82.56,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, who is hiding inside today?",
+        "Bubbles: Here is Clue 1! I live in the water all day and all night.",
+        "Glitchy: All day and all night? That is a long swim! Give us another clue!",
+        "Bubbles: Clue 2! I wiggle my tail to swim, and I have shiny scales.",
+        "Glitchy: Shiny scales! Wow! One more clue, please!",
+        "Bubbles: Clue 3! I breathe with gills, not with a nose.",
+        "Narrator: It's a fish!",
+        "Glitchy: A fish! Hello, swimmy friend!",
+        "Bubbles: A fish takes water into its mouth. The water flows over its gills.",
+        "Narrator: The gills pull the oxygen out of the water, and the fish can breathe. But out of the water, the gills cannot work well.",
+        "Bubbles: Here is a sleepy surprise! Most fish have no eyelids, so they cannot close their eyes.",
+        "Glitchy: So a fish naps with its eyes open? That is silly! Sweet dreams, fishy!",
+        "Narrator: Fish need clean water to breathe and play. Let's keep our rivers and oceans clean for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-17/kids-2026-12-17-01-guess-fish.mp4"
     }
   ]
 }
