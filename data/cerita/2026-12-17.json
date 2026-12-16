@@ -1,0 +1,149 @@
+{
+  "tanggal": "2026-12-17",
+  "items": [
+    {
+      "id": "guess-fish",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, who is hiding inside today?"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Here is Clue 1! I live in the water all day and all night.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "Lives in the water 💧"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "All day and all night? That is a long swim! Give us another clue!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 2! I wiggle my tail to swim, and I have shiny scales.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "A wiggly tail and shiny scales ✨"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Shiny scales! Wow! One more clue, please!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Clue 3! I breathe with gills, not with a nose.",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "Breathes with gills 🫧"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a fish!",
+          "ekspresi": "wow",
+          "hewan": "ikan"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "A fish! Hello, swimmy friend!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "A fish takes water into its mouth. The water flows over its gills.",
+          "kartu": {
+            "besar": "Gills",
+            "kecil": "take oxygen out of the water 🫧"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "narrator",
+          "teks": "The gills pull the oxygen out of the water, and the fish can breathe. But out of the water, the gills cannot work well."
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "Here is a sleepy surprise! Most fish have no eyelids, so they cannot close their eyes.",
+          "kartu": {
+            "besar": "No eyelids",
+            "kecil": "most fish nap with eyes open 😴"
+          }
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "glitchy",
+          "teks": "So a fish naps with its eyes open? That is silly! Sweet dreams, fishy!"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "narrator",
+          "teks": "Fish need clean water to breathe and play. Let's keep our rivers and oceans clean for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is hiding in the box next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! Can You Guess It? 🐟💧 | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the animal from three clues?\n\n🐟 A fish lives in the water and swims with its tail\n🫧 Gills take oxygen out of the water so a fish can breathe\n😴 Most fish have no eyelids, so they nap with their eyes open\n💧 Clean water keeps fish happy and healthy\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #fish #glitchplaykids",
+        "tags": [
+          "guess the animal",
+          "fish",
+          "animals for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Study.com: How Do Fish Breathe Underwater?",
+          "url": "https://study.com/academy/lesson/how-do-fish-breathe-underwater-lesson-for-kids.html"
+        },
+        {
+          "nama": "TryScience: How Do Fish Breathe Underwater?",
+          "url": "https://tryscience.org/how-do-fish-breathe-underwater/"
+        },
+        {
+          "nama": "Kiddle: Gill facts for kids",
+          "url": "https://kids.kiddle.co/Gill"
+        },
+        {
+          "nama": "ScienceABC: Do Fish Sleep With Their Eyes Open?",
+          "url": "https://www.scienceabc.com/nature/animals/how-do-fish-sleep-without-even-closing-their-eyes"
+        },
+        {
+          "nama": "Chewy: Do Fish Sleep?",
+          "url": "https://www.chewy.com/education/fish/general/do-fish-sleep"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; 'most fish' wording is consistent in line, card and description; no numbers to reconcile; no comment prompts"
+        ]
+      }
+    }
+  ]
+}
