@@ -142,9 +142,9 @@
       "t": "2026-12-16T10:10:26+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-16T06:05:46+07:00"
+      "status": "selesai",
+      "aktivitas": "Short jadi: Kamar Mandi Nggak Boleh Gelap",
+      "t": "2026-12-16T10:44:20+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-16T10:44:20+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Kamar Mandi Nggak Boleh Gelap"
+    },
+    {
+      "t": "2026-12-16T10:12:25+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Kamar Mandi Nggak Boleh Gelap"
+    },
     {
       "t": "2026-12-16T10:10:26+07:00",
       "agen": "mh_editor",
@@ -452,18 +462,8 @@
       "t": "2026-12-16T04:08:28+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Eps 7-9 selesai"
-    },
-    {
-      "t": "2026-12-16T04:08:28+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Selesai Para Nabi Eps 7-9"
-    },
-    {
-      "t": "2026-12-15T12:18:07+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-16 jadi"
     }
   ],
-  "updated_at": "2026-12-16T10:10:26+07:00",
+  "updated_at": "2026-12-16T10:44:20+07:00",
   "kesimpulan_t": "2026-12-16T06:13:12+07:00"
 }
