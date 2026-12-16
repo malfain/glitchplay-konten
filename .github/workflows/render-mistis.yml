@@ -80,6 +80,7 @@ jobs:
         run: |
           git config user.name "GlitchPlay Studio"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/gemini_tahan.py || exit 0  # Gemini hold (user, 16 Des 2026)
           .venv/bin/python tools/horor_3d.py --shorts
           tools/publish.sh "mistis: short $(TZ=Asia/Jakarta date +%F)"
 
@@ -120,6 +121,7 @@ jobs:
         run: |
           git config user.name "GlitchPlay Studio"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/gemini_tahan.py || exit 0  # Gemini hold (user, 16 Des 2026)
           .venv/bin/python tools/berkas_kasus.py --auto
           tools/publish.sh "mistis: berkas kasus $(TZ=Asia/Jakarta date +%F)"
       - name: Render logs (on failure / always)
@@ -156,6 +158,7 @@ jobs:
           .venv/bin/pip install -q certifi pillow numpy faster-whisper edge-tts
           .venv/bin/python tools/horor_assets.py fetch
           mkdir -p ~/.glitchplay && printf '%s' "${{ secrets.GEMINI_KEY }}" > ~/.glitchplay/gemini_key && chmod 600 ~/.glitchplay/gemini_key
+          python3 tools/gemini_tahan.py || exit 0  # Gemini hold (user, 16 Des 2026)
           .venv/bin/python tools/horor_3d.py --episode --part suara
 
   render:

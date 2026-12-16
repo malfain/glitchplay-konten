@@ -7,6 +7,8 @@ echo "== $(date '+%F %T')"
 git pull -q --rebase origin main || { echo "git pull gagal"; exit 1; }
 st=$(python3 -c "import json;print(json.load(open('data/status.json')).get('run',{}).get('status',''))" 2>/dev/null)
 if [ "$st" = "berjalan" ]; then echo "tim cloud masih kerja, coba lagi jam berikutnya"; exit 0; fi
+# Gemini hold (user, 16 Des 2026): wait for the quota reset instead of falling back to Flash-Lite
+python3 tools/gemini_tahan.py || exit 0
 # Remotion (default style) needs its node_modules; Python needs edge-tts + certifi (Ardi fallback, HTTPS for Gemini)
 if [ ! -d tools/remotion/node_modules ]; then (cd tools/remotion && npm install --silent) || { echo "npm install gagal"; exit 1; }; fi
 .venv/bin/python -c "import edge_tts, certifi, faster_whisper, yt_dlp" 2>/dev/null || .venv/bin/pip install -q -U edge-tts certifi pillow faster-whisper yt-dlp
