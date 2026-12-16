@@ -208,7 +208,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/kids-01-5-fakta-seru-astronaut-16-matahari-terbi.mp4",
       "poster": "video/kids/2026-12-16/01-5-fakta-seru-astronaut-16-matahari-terbi.jpg",
       "video_durasi": 96.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "7e40e395-b8bb-43bb-be3d-ab8ecf9eb577",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T16:00:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -423,7 +429,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/kids-02-5-fakta-seru-singa-auman-8-km-pride-beti.mp4",
       "poster": "video/kids/2026-12-16/02-5-fakta-seru-singa-auman-8-km-pride-beti.jpg",
       "video_durasi": 99.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "0ef84ecd-eb9e-475d-8ef9-0633fe367ba1",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T18:45:00+07:00"
+      }
     }
   ]
 }

@@ -144,7 +144,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/glitch-01-roadmap-esports-pubg-mobile-2027-indones.mp4",
       "poster": "video/2026-12-16/01-roadmap-esports-pubg-mobile-2027-indones.jpg",
       "video_durasi": 31.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "0bfb93b6-edae-4a33-90d1-3dafd80a448a",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -286,7 +292,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/glitch-02-enam-game-pamit-dari-katalog-langganan-p.mp4",
       "poster": "video/2026-12-16/02-enam-game-pamit-dari-katalog-langganan-p.jpg",
       "video_durasi": 29.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "eefa9542-cc86-43f3-8283-b4ded15c6b3d",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -426,7 +438,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/glitch-03-game-pass-januari-2027-sudah-punya-enam.mp4",
       "poster": "video/2026-12-16/03-game-pass-januari-2027-sudah-punya-enam.jpg",
       "video_durasi": 28.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "63486155-44ef-436b-a6a1-f5b80ffc5dca",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T16:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -563,7 +581,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/glitch-04-rekor-penonton-penghargaan-game-terbesar.mp4",
       "poster": "video/2026-12-16/04-rekor-penonton-penghargaan-game-terbesar.jpg",
       "video_durasi": 27.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "c8b14667-ce3d-4df4-8c91-172a29321611",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T08:05:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -702,7 +726,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-16/glitch-05-voting-penghargaan-steam-2026-dibuka-17.mp4",
       "poster": "video/2026-12-16/05-voting-penghargaan-steam-2026-dibuka-17.jpg",
       "video_durasi": 26.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "549aad0c-ae1d-4ed3-b798-b1fdd3f964be",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T22:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -766,7 +796,13 @@
       "foto_slides": [
         "video/2026-12-16/06-metroid-ravenous-dapat-direct-khusus-7-j.jpg",
         "video/2026-12-16/06-metroid-ravenous-dapat-direct-khusus-7-j-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ed067277-5b56-44cc-bec4-303646aa6fb9",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T10:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -830,7 +866,13 @@
       "foto_slides": [
         "video/2026-12-16/07-total-war-warhammer-40-000-pamer-gamepla.jpg",
         "video/2026-12-16/07-total-war-warhammer-40-000-pamer-gamepla-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "1d4ae635-7fe3-4d15-9fe0-6d18ced6174a",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T18:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -894,7 +936,13 @@
       "foto_slides": [
         "video/2026-12-16/08-vampire-crawlers-1-7-1-bawa-cross-save-l.jpg",
         "video/2026-12-16/08-vampire-crawlers-1-7-1-bawa-cross-save-l-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "a2d9dc70-63dd-425a-a1f9-ef68f25697eb",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -958,7 +1006,13 @@
       "foto_slides": [
         "video/2026-12-16/09-event-natal-roblox-2026-masih-jalan-fisc.jpg",
         "video/2026-12-16/09-event-natal-roblox-2026-masih-jalan-fisc-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "426a4a6f-5f2d-425f-aab9-2e083e044ccc",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1022,7 +1076,13 @@
       "foto_slides": [
         "video/2026-12-16/10-yooka-laylee-and-the-impossible-lair-def.jpg",
         "video/2026-12-16/10-yooka-laylee-and-the-impossible-lair-def-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "f22579d2-e73c-4185-a6bb-89ba593e18af",
+        "t": "2026-12-16T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-16T14:00:00+07:00"
+      }
     }
   ]
 }
