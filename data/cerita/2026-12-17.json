@@ -161,7 +161,13 @@
         "Glitchy: So a fish naps with its eyes open? That is silly! Sweet dreams, fishy!",
         "Narrator: Fish need clean water to breathe and play. Let's keep our rivers and oceans clean for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-17/kids-2026-12-17-01-guess-fish.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-17/kids-2026-12-17-01-guess-fish.mp4",
+      "postdun": {
+        "post": "bdf247ba-b592-4b12-9340-2560fc381363",
+        "t": "2026-12-16T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T07:00:00+07:00"
+      }
     }
   ]
 }
