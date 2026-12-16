@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 10,
     "jalan": 0,
     "kelar": 0
   },
@@ -21,14 +21,14 @@
       "t": "2026-12-17T06:05:55+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game & esports 24-48 jam",
-      "t": "2026-12-17T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "24 kandidat ditemukan",
+      "t": "2026-12-17T06:08:07+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "selesai",
+      "aktivitas": "10 lolos, 14 dibuang",
+      "t": "2026-12-17T06:08:07+07:00"
     },
     "narator": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-17T06:05:55+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "kerja",
+      "aktivitas": "Ranking & hook 10 topik",
+      "t": "2026-12-17T06:08:07+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -162,6 +162,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T06:08:07+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking & hook 10 topik"
+    },
+    {
+      "t": "2026-12-17T06:08:07+07:00",
+      "agen": "detektif",
+      "pesan": "10 lolos, 14 dibuang"
+    },
+    {
+      "t": "2026-12-17T06:08:07+07:00",
+      "agen": "radar",
+      "pesan": "24 kandidat ditemukan"
+    },
     {
       "t": "2026-12-17T06:06:04+07:00",
       "agen": "radar",
@@ -446,23 +461,8 @@
       "t": "2026-12-16T06:09:49+07:00",
       "agen": "detektif",
       "pesan": "10 lolos, 14 dibuang"
-    },
-    {
-      "t": "2026-12-16T06:08:21+07:00",
-      "agen": "detektif",
-      "pesan": "Cek fakta tiap kandidat, min 2 sumber"
-    },
-    {
-      "t": "2026-12-16T06:08:21+07:00",
-      "agen": "radar",
-      "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-16T06:05:54+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
     }
   ],
-  "updated_at": "2026-12-17T06:06:04+07:00",
+  "updated_at": "2026-12-17T06:08:07+07:00",
   "kesimpulan_t": "2026-12-17T05:10:06+07:00"
 }
