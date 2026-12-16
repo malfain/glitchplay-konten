@@ -45,10 +45,12 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null  # render_video.py exits at import without ffmpeg
       - id: c
         run: |
           python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
-          .venv/bin/python tools/dokumenter.py --seri-now | tail -1 > seri.json
+          .venv/bin/python tools/dokumenter.py --seri-now > seri.out
+          tail -1 seri.out > seri.json
           cat seri.json
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, datetime as dt
@@ -69,6 +71,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Voice, at most 2 Gemini parts (guarded, cached in the release)
         run: |
           python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
