@@ -31,9 +31,9 @@
       "t": "2026-12-17T06:08:07+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah reel",
+      "t": "2026-12-17T06:08:10+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-17T06:05:55+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking & hook 10 topik",
-      "t": "2026-12-17T06:08:07+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-17T06:08:10+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T06:08:10+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah reel"
+    },
+    {
+      "t": "2026-12-17T06:08:10+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-12-17T06:08:07+07:00",
       "agen": "strategist",
@@ -451,18 +461,8 @@
       "t": "2026-12-16T06:13:12+07:00",
       "agen": "strategist",
       "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-16T06:09:49+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral, susun hook"
-    },
-    {
-      "t": "2026-12-16T06:09:49+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 14 dibuang"
     }
   ],
-  "updated_at": "2026-12-17T06:08:07+07:00",
+  "updated_at": "2026-12-17T06:08:10+07:00",
   "kesimpulan_t": "2026-12-17T05:10:06+07:00"
 }
