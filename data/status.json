@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-16T06:13:12+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift S3 Eps 10-12",
+      "t": "2026-12-17T04:05:37+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-16T07:36:49+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-16T06:05:46+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset Para Nabi Eps 10-12",
+      "t": "2026-12-17T04:05:37+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T04:05:37+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Para Nabi Eps 10-12"
+    },
+    {
+      "t": "2026-12-17T04:05:37+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift S3 Eps 10-12"
+    },
     {
       "t": "2026-12-16T12:16:38+07:00",
       "agen": "gk_animator",
@@ -452,18 +462,8 @@
       "t": "2026-12-16T04:28:00+07:00",
       "agen": "asisten",
       "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-16T04:22:26+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 9: Nabi Ibrahim a.s."
-    },
-    {
-      "t": "2026-12-16T04:16:08+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Para Nabi Eps 8: Nabi Shalih a.s. "
     }
   ],
-  "updated_at": "2026-12-16T12:16:38+07:00",
+  "updated_at": "2026-12-17T04:05:37+07:00",
   "kesimpulan_t": "2026-12-16T06:13:12+07:00"
 }
