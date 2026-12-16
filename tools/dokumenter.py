@@ -270,9 +270,15 @@ def display_words(words):
             out.append({"w": "ﷺ" + tail, "s": words[i]["s"], "e": words[i + 3]["e"]})
             i += 4
             continue
+        # one number = one run of number words, ending at punctuation or where a new thousand starts
+        # ("seribu tiga ratus delapan puluh sembilan, seribu tiga ratus sembilan puluh dua" = 1389 and 1392, not 2781)
         j = i
         while j < len(words) and (low[j] in ANGKA or low[j] in MULT) and low[j] != "juta":
+            if j > i and low[j] == "seribu":
+                break
             j += 1
+            if re.search(r"[.,;:!?]$", words[j - 1]["w"]):
+                break
         span = low[i:j]
         if j - i >= 2 and any(t in ("ratus", "ribu", "seratus", "seribu", "puluh", "belas") for t in span):
             v = parse_num(span)
