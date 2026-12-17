@@ -1,0 +1,48 @@
+{
+ "tanggal": "2026-12-17",
+ "t": "2026-12-17T07:32:06+07:00",
+ "youtube": {
+  "sirah": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "kids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "gkids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": [],
+   "per_format": {
+    "whatif": null,
+    "animal": null,
+    "versus": null
+   }
+  }
+ },
+ "temuan": [
+  "Berkas data/analisa/youtube.json masih berisi pembacaan 16 Desember 13:34 WIB dengan subscriber dan views kosong, sehingga angka hari ini belum ada data.",
+  "Pembacaan terakhir yang tercatat di rapat kemarin: Glitchplay 411 subscriber (naik 19), GlitchPlayClips 176 (tetap).",
+  "Video terlaris dan perbandingan format whatif, animal, versus belum dapat ditentukan karena views per video belum tersedia."
+ ],
+ "rekomendasi": [
+  {
+   "untuk": "kisah_nabi",
+   "isi": "Pertahankan tiga episode per hari dan catat views Para Nabi Eps 1 sampai 9 begitu job pengambil data terisi kembali."
+  },
+  {
+   "untuk": "fakta_anak",
+   "isi": "Channel GlitchPlayClips masih menunggu sambung ulang di Postdun; sementara itu siapkan topik hewan dan antariksa dengan gambar yang jelas memuat objek topiknya."
+  },
+  {
+   "untuk": "glitchplay_kids",
+   "isi": "Pertahankan satu Short per hari pukul 07:00 WIB dan bandingkan tiga format setelah data views tersedia."
+  }
+ ]
+}
