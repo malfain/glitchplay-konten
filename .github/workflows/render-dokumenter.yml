@@ -12,8 +12,8 @@ name: Render Dokumenter
 
 on:
   schedule:
-    - cron: "15 1 * * *"    # 08:15 WIB: voice parts (Mon–Thu only) + render when complete
-    - cron: "15 13 * * *"   # 20:15 WIB: render when complete (never Gemini: suara_hari = 0 after 12:00 WIB)
+    - cron: "45 6 * * *"    # 13:45 WIB: voice parts from the quota the dailies left over (Mon–Thu) + render when complete
+    - cron: "15 13 * * *"   # 20:15 WIB: render when complete (never Gemini: suara_hari = 0 outside 13:00–14:59 WIB)
   workflow_dispatch:
     inputs:
       bench:
@@ -58,8 +58,9 @@ jobs:
           assert "panjang-islam-nusantara" not in s["file"]
           wib = dt.datetime.utcnow() + dt.timedelta(hours=7)
           print(f"file={s['file']}"); print(f"missing={s['missing']}"); print(f"video={int(s['video'])}")
-          # Gemini only in the morning run, Monday–Thursday (the Friday dailies keep their quota)
-          print(f"suara_hari={int(wib.weekday() <= 3 and wib.hour < 12)}")
+          # Gemini only 13:00–14:59 WIB Monday–Thursday: after the day's dailies rendered, before the 15:00 reset
+          # (user, 17 Des 2026: long videos must not take the dailies' quota)
+          print(f"suara_hari={int(wib.weekday() <= 3 and 13 <= wib.hour < 15)}")
           EOF
 
   suara:

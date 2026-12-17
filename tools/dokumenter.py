@@ -30,6 +30,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 import wave
 from pathlib import Path
@@ -174,7 +175,12 @@ def voice_part(story, slug, n, total, text, is_fake, allow):
             _RUN["n"] += 1
             meta.write_text(json.dumps({"requests": 1, "model": MODEL, "voice": rv.CH["voice"], "teks": h, "at": time.strftime("%F %T")}))
             remote_put(slug, meta, story.get("judul", ""))  # the marker survives a crashed job
-        return real(req, *x, **k)
+        try:
+            return real(req, *x, **k)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # quota used up: no audio was made, so this part may be asked again after the reset
+                mine["kuota"] = True
+            raise
 
     urllib.request.urlopen = once
     try:
@@ -185,6 +191,12 @@ def voice_part(story, slug, n, total, text, is_fake, allow):
             "at": time.strftime("%F %T")}
     meta.write_text(json.dumps(info))
     remote_put(slug, meta, story.get("judul", ""))
+    if not ok and mine.get("kuota"):
+        wav.unlink(missing_ok=True)
+        info.update(requests=0, kuota_habis=True)
+        meta.write_text(json.dumps(info))
+        remote_put(slug, meta, story.get("judul", ""))
+        sys.exit(f"[dok] kuota Gemini habis (429) di bagian {n}: tidak ada suara dibuat; coba lagi setelah reset 15:00 WIB.")
     if not ok:
         wav.unlink(missing_ok=True)
         sys.exit(f"[dok] Gemini TTS bagian {n} gagal ({mine['n']} request). Berhenti tanpa fallback; bagian ini tidak diminta lagi.")
