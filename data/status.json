@@ -31,9 +31,9 @@
       "t": "2026-12-18T06:08:37+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah 5 reel",
+      "t": "2026-12-18T06:10:57+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-18T06:06:03+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking skor viral & hook",
-      "t": "2026-12-18T06:08:37+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-18T06:10:57+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T06:10:57+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah 5 reel"
+    },
+    {
+      "t": "2026-12-18T06:10:57+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-12-18T06:08:37+07:00",
       "agen": "strategist",
@@ -451,18 +461,8 @@
       "t": "2026-12-17T10:09:58+07:00",
       "agen": "mh_riset",
       "pesan": "4 ide riset 17 Des"
-    },
-    {
-      "t": "2026-12-17T10:09:25+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset tren horor 17 Des"
-    },
-    {
-      "t": "2026-12-17T06:14:08+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2026-12-18T06:08:37+07:00",
+  "updated_at": "2026-12-18T06:10:57+07:00",
   "kesimpulan_t": "2026-12-18T05:09:41+07:00"
 }
