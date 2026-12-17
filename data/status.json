@@ -73,13 +73,13 @@
     },
     "yt_riset": {
       "status": "kerja",
-      "aktivitas": "[Sirah] Riset & cek fakta Eps 13-15",
-      "t": "2026-12-18T04:05:31+07:00"
+      "aktivitas": "[Sirah] Riset Eps 13-15 berjalan",
+      "t": "2026-12-18T04:06:16+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Tulis naskah Eps 13-15",
+      "t": "2026-12-18T04:06:16+07:00"
     },
     "yt_qc": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T04:06:16+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Tulis naskah Eps 13-15"
+    },
+    {
+      "t": "2026-12-18T04:06:16+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Eps 13-15 berjalan"
+    },
     {
       "t": "2026-12-18T04:05:31+07:00",
       "agen": "yt_riset",
@@ -452,18 +462,8 @@
       "t": "2026-12-17T04:05:37+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset Para Nabi Eps 10-12"
-    },
-    {
-      "t": "2026-12-17T04:05:37+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift S3 Eps 10-12"
-    },
-    {
-      "t": "2026-12-16T12:16:38+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-17 jadi"
     }
   ],
-  "updated_at": "2026-12-18T04:05:31+07:00",
+  "updated_at": "2026-12-18T04:06:16+07:00",
   "kesimpulan_t": "2026-12-17T06:14:08+07:00"
 }
