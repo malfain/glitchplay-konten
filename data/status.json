@@ -48,8 +48,8 @@
     },
     "studio": {
       "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-17",
-      "t": "2026-12-17T17:09:20+07:00"
+      "aktivitas": "Render video 5/10: DLC Nioh 3 Bloody Insurrection tay",
+      "t": "2026-12-17T17:24:37+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render video 1/2: 5 fakta seru beruang kutub: kulit ",
-      "t": "2026-12-17T17:09:19+07:00"
+      "aktivitas": "Render 3 video untuk 2026-12-17",
+      "t": "2026-12-17T17:28:12+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,46 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T17:28:12+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-17"
+    },
+    {
+      "t": "2026-12-17T17:28:11+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-17T17:24:37+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: DLC Nioh 3 Bloody Insurrection tay"
+    },
+    {
+      "t": "2026-12-17T17:20:38+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Esports Nations Cup 2027 tambah ju"
+    },
+    {
+      "t": "2026-12-17T17:18:44+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru roket: bawa oksigen s"
+    },
+    {
+      "t": "2026-12-17T17:17:01+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: The Division 2 gelar Polar Light m"
+    },
+    {
+      "t": "2026-12-17T17:13:24+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Squadron 42 akhirnya punya tanggal"
+    },
+    {
+      "t": "2026-12-17T17:09:22+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: EA akan bergabung ke Savvy Enterta"
+    },
     {
       "t": "2026-12-17T17:09:20+07:00",
       "agen": "studio",
@@ -422,48 +462,8 @@
       "t": "2026-12-16T10:10:21+07:00",
       "agen": "mh_riset",
       "pesan": "Riset tema horor 16 Des"
-    },
-    {
-      "t": "2026-12-16T07:36:49+07:00",
-      "agen": "analis",
-      "pesan": "analisa 16 Des"
-    },
-    {
-      "t": "2026-12-16T07:36:49+07:00",
-      "agen": "yt_editor",
-      "pesan": "5 terjadwal (3 Para Nabi, 2 fakta anak)"
-    },
-    {
-      "t": "2026-12-16T07:36:49+07:00",
-      "agen": "editor",
-      "pesan": "10 terjadwal"
-    },
-    {
-      "t": "2026-12-16T06:27:28+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-16T06:27:20+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Yooka-Laylee and the Impossible La"
-    },
-    {
-      "t": "2026-12-16T06:27:10+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Event Natal Roblox 2026 masih jala"
-    },
-    {
-      "t": "2026-12-16T06:27:04+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Vampire Crawlers 1.7.1 bawa cross-"
-    },
-    {
-      "t": "2026-12-16T06:26:56+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: Total War: Warhammer 40,000 pamer "
     }
   ],
-  "updated_at": "2026-12-17T17:09:20+07:00",
+  "updated_at": "2026-12-17T17:28:12+07:00",
   "kesimpulan_t": "2026-12-17T06:14:08+07:00"
 }
