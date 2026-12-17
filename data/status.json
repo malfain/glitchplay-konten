@@ -31,19 +31,19 @@
       "t": "2026-12-18T06:08:37+07:00"
     },
     "narator": {
-      "status": "kerja",
-      "aktivitas": "Tulis naskah 5 reel",
-      "t": "2026-12-18T06:10:57+07:00"
+      "status": "selesai",
+      "aktivitas": "5 naskah reel selesai",
+      "t": "2026-12-18T06:14:44+07:00"
     },
     "copywriter": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "selesai",
+      "aktivitas": "10 caption selesai",
+      "t": "2026-12-18T06:14:44+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "kerja",
+      "aktivitas": "Cek aturan, validasi JSON",
+      "t": "2026-12-18T06:14:44+07:00"
     },
     "studio": {
       "status": "idle",
@@ -61,9 +61,9 @@
       "t": "2026-12-18T06:06:03+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten diberi produk",
+      "t": "2026-12-18T06:14:44+07:00"
     },
     "editor": {
       "status": "idle",
@@ -162,6 +162,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan, validasi JSON"
+    },
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "affiliate",
+      "pesan": "10 konten diberi produk"
+    },
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog"
+    },
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "copywriter",
+      "pesan": "10 caption selesai"
+    },
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "copywriter",
+      "pesan": "Caption & judul cover"
+    },
+    {
+      "t": "2026-12-18T06:14:44+07:00",
+      "agen": "narator",
+      "pesan": "5 naskah reel selesai"
+    },
     {
       "t": "2026-12-18T06:10:57+07:00",
       "agen": "narator",
@@ -431,38 +461,8 @@
       "t": "2026-12-17T12:08:25+07:00",
       "agen": "gk_penulis",
       "pesan": "Cerita 2026-12-18 selesai"
-    },
-    {
-      "t": "2026-12-17T12:08:25+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Cek bahasa 2026-12-18 lolos"
-    },
-    {
-      "t": "2026-12-17T12:08:25+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis cerita 2026-12-18 (versus: Earth day vs Venus day)"
-    },
-    {
-      "t": "2026-12-17T10:10:23+07:00",
-      "agen": "mh_editor",
-      "pesan": "Kasus #05 lolos cek"
-    },
-    {
-      "t": "2026-12-17T10:10:23+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Kasus #05 ditulis"
-    },
-    {
-      "t": "2026-12-17T10:09:58+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #05 (siulan malam)"
-    },
-    {
-      "t": "2026-12-17T10:09:58+07:00",
-      "agen": "mh_riset",
-      "pesan": "4 ide riset 17 Des"
     }
   ],
-  "updated_at": "2026-12-18T06:10:57+07:00",
+  "updated_at": "2026-12-18T06:14:44+07:00",
   "kesimpulan_t": "2026-12-18T05:09:41+07:00"
 }

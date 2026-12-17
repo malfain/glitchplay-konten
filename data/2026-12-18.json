@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Genshin Impact 7.3 rilis 16 Desember: Anastasya dan Danica hadir",
+      "ringkasan": "Genshin Impact versi 7.3 The World She Loves rilis 16 Desember 2026 dengan dua karakter bintang lima baru, Anastasya (Cryo, Bow) dan Danica (Electro, Claymore), di banner Phase 1. Alur Archon Quest memasuki pertempuran terakhir.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Genshin 7.3 hadir bawa dua karakter bintang lima baru",
+        "tiga_detik": "Genshin Impact versi tujuh koma tiga sudah rilis!",
+        "layar": "GENSHIN 7.3 RILIS!",
+        "visual": "trailer Genshin Impact"
+      },
+      "judul_cover": "*GENSHIN IMPACT 7.3* RILIS, ANASTASYA DAN DANICA JADI KARAKTER BARU!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 30,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GENSHIN 7.3 RILIS!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:05",
+          "teks": "THE WORLD SHE LOVES",
+          "visual": "judul"
+        },
+        {
+          "t": "0:10",
+          "teks": "ANASTASYA: CRYO BOW",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:15",
+          "teks": "DANICA: ELECTRO CLAYMORE",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:22",
+          "teks": "ARCHON QUEST FINAL",
+          "visual": "peta"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Genshin Impact",
+          "trailer": true,
+          "prompt": "A fantasy open world landscape with floating islands and glowing sky, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Genshin Impact",
+          "prompt": "A glowing fantasy city at dusk with lanterns, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Genshin Impact",
+          "prompt": "An icy blue magical bow glowing in a frozen cave, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Genshin Impact",
+          "prompt": "A huge sword crackling with purple lightning in a dark storm, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A dramatic stormy sky above ancient ruins with beams of light, fantasy, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends playing a mobile RPG on phones at a cafe, laughing, no text"
+        }
+      ],
+      "caption": "Genshin 7.3 hadir bawa dua karakter bintang lima baru! ✨ HoYoverse merilis Genshin Impact versi 7.3 bertajuk The World She Loves pada 16 Desember 2026. Dua karakter bintang lima baru tampil di banner Phase 1: Anastasya, pengguna Bow elemen Cryo, dan Danica, pengguna Claymore elemen Electro yang berperan sebagai Head Maid Anastasya. Update ini juga membawa Archon Quest memasuki pertempuran terakhir melawan Heavenly Principles. Detail Phase 2 belum banyak diumumkan. Kamu bakal tarik Anastasya atau Danica dulu? Tulis di komentar dan tag temen yang main Genshin Impact!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#genshinimpact",
+        "#genshin"
+      ],
+      "sumber": [
+        {
+          "nama": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21865-genshin-impact-version-73-the-world-she-loves-launches-on-december-16"
+        },
+        {
+          "nama": "Anime Corner",
+          "url": "https://animecorner.me/genshin-impact-version-7-3-launches-december-16-introduces-anastasya-and-danica-as-teyvats-final-battle-begins/"
+        },
+        {
+          "nama": "MMO Huts",
+          "url": "https://mmohuts.com/news/genshin-impact-version-7-3-launches-december-16-with-anastasya-and-danica"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat dengerin musik orkestra dan voice line karakter dengan jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "hook_layar": "GENSHIN 7.3 RILIS!",
+      "naskah_vo": [
+        "Genshin Impact versi tujuh koma tiga sudah rilis!",
+        "Judulnya The World She Loves, tanggal enam belas Desember.",
+        "Ada dua karakter bintang lima baru.",
+        "Pertama Anastasya, pengguna Bow elemen Cryo.",
+        "Kedua Danica, pengguna Claymore elemen Electro.",
+        "Danica adalah Head Maid-nya Anastasya.",
+        "Keduanya tampil di banner Phase satu.",
+        "Alur Archon Quest masuk ke pertempuran terakhir.",
+        "Siapin primogem, tapi jangan sampai kantong kering!",
+        "Tag temen yang main Genshin, siap tarik Anastasya?"
+      ],
+      "subtitle": [
+        "Genshin Impact versi 7.3 sudah rilis!",
+        "Judulnya The World She Loves, tanggal 16 Desember.",
+        null,
+        null,
+        null,
+        null,
+        "Keduanya tampil di banner Phase 1.",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Mega Man: Dual Override rilis 23 April 2027, pengisi suara baru dikonfirmasi",
+      "ringkasan": "Capcom mengumumkan Mega Man: Dual Override rilis 23 April 2027 di PS5, Xbox Series, Switch 2, Switch, PS4, Xbox One, dan PC. Ilan Galkoff menggantikan Ben Diskin sebagai pengisi suara bahasa Inggris Mega Man.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Mega Man punya suara baru, tanggal rilisnya akhirnya jelas",
+        "tiga_detik": "Mega Man resmi punya pengisi suara baru!",
+        "layar": "SUARA MEGA MAN GANTI!",
+        "visual": "trailer Mega Man Dual Override"
+      },
+      "judul_cover": "*MEGA MAN DUAL OVERRIDE* AKHIRNYA PUNYA TANGGAL RILIS DAN SUARA BARU!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 32,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SUARA MEGA MAN GANTI!",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:05",
+          "teks": "RILIS 23 APRIL 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:12",
+          "teks": "PS5, SWITCH 2, PC",
+          "visual": "konsol"
+        },
+        {
+          "t": "0:17",
+          "teks": "ILAN GALKOFF GANTIKAN BEN DISKIN",
+          "visual": "mikrofon"
+        },
+        {
+          "t": "0:24",
+          "teks": "ADA SAND WOMAN & BUILD MEN",
+          "visual": "robot"
+        },
+        {
+          "t": "0:29",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mega Man: Dual Override",
+          "trailer": true,
+          "prompt": "A blue armored robot hero silhouette standing in a futuristic city at night, retro sci-fi style, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Mega Man: Dual Override",
+          "prompt": "A calendar page with a circled date next to a retro handheld console, soft light, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A PC, a console and a handheld console on a table side by side, neon lights, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A voice actor microphone with a pop filter in a recording studio, warm light, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Mega Man: Dual Override",
+          "trailer": true,
+          "prompt": "Colorful robot silhouettes lined up in a high-tech arena, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends in a retro-style game room playing a platformer on a TV, laughing, no text"
+        }
+      ],
+      "caption": "Mega Man punya suara baru, tanggal rilisnya akhirnya jelas! 💙 Capcom mengumumkan Mega Man: Dual Override rilis 23 April 2027 di PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, dan PC. Tanggal ini diumumkan dalam siaran perayaan 40 tahun seri Mega Man. Ilan Galkoff menggantikan Ben Diskin sebagai pengisi suara bahasa Inggris Mega Man, sementara Jay Rincon mengisi Proto Man dan Mark Noble jadi Dr. Wily. Trailer barunya juga memperkenalkan Robot Master Sand Woman dan Build Men. Kamu tim Mega Man klasik atau yang baru? Tulis di komentar dan tag temen penggemar Mega Man!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#megaman",
+        "#capcom"
+      ],
+      "sumber": [
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/"
+        },
+        {
+          "nama": "Nintendo Wire",
+          "url": "https://nintendowire.com/news/2026/12/17/mega-man-dual-override-coming-april-2027-trailer-reveals-sand-woman-and-build-men/"
+        },
+        {
+          "nama": "GosuGamers",
+          "url": "https://www.gosugamers.net/entertainment/news/79619-mega-man-dual-override-launching-in-april-2027-new-trailer-confirms-voice-cast"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat dengerin musik 8-bit dan efek tembakan Buster dengan jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "hook_layar": "SUARA MEGA MAN GANTI!",
+      "naskah_vo": [
+        "Mega Man resmi punya pengisi suara baru!",
+        "Capcom akhirnya kasih tanggal rilis Mega Man Dual Override.",
+        "Tanggalnya dua puluh tiga April dua ribu dua puluh tujuh.",
+        "Rilis di banyak platform, termasuk PS lima, Switch dua, dan PC.",
+        "Rilisnya pas perayaan empat puluh tahun Mega Man.",
+        "Mega Man sekarang disuarakan Ilan Galkoff, gantikan Ben Diskin.",
+        "Proto Man diisi Jay Rincon, Dr. Wily diisi Mark Noble.",
+        "Trailer barunya juga pamer Sand Woman dan Build Men.",
+        "Robot Master baru, siap-siap Buster kamu meledak!",
+        "Tag temen penggemar Mega Man, siap nunggu April?"
+      ],
+      "subtitle": [
+        null,
+        null,
+        "Tanggalnya 23 April 2027.",
+        "Rilis di banyak platform, termasuk PS5, Switch 2, dan PC.",
+        "Rilisnya pas perayaan 40 tahun Mega Man.",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Update",
+      "judul": "Patch MLBB 2.2.38 dan Season 43: meta EXP Lane berubah total",
+      "ringkasan": "Patch MLBB 2.2.38 rilis 16 Desember 2026 bersamaan dengan Season 43 Whimsical Tour. Fokusnya EXP Lane: EXP lane dinaikkan, EXP jungler dikurangi, dan banyak hero seperti Masha dan Lukas disesuaikan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Patch baru MLBB bikin EXP Lane jadi rebutan lagi",
+        "tiga_detik": "Meta EXP Lane MLBB baru saja diacak!",
+        "layar": "EXP LANE DIACAK!",
+        "visual": "gameplay MLBB"
+      },
+      "judul_cover": "PATCH *MLBB* 2.2.38 DAN *SEASON 43* BIKIN META EXP LANE BERUBAH!",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 31,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "EXP LANE DIACAK!",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:05",
+          "teks": "PATCH 2.2.38",
+          "visual": "patch notes"
+        },
+        {
+          "t": "0:10",
+          "teks": "SEASON 43 DIMULAI",
+          "visual": "banner"
+        },
+        {
+          "t": "0:16",
+          "teks": "EXP JUNGLER DIPANGKAS",
+          "visual": "jungle"
+        },
+        {
+          "t": "0:22",
+          "teks": "MASHA & LUKAS BERUBAH",
+          "visual": "hero"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG EXP LANER",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A gamer playing a mobile MOBA on a phone in a dark room, neon glow, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A phone screen with a glowing update progress bar, close-up, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A lone fighter silhouette walking down a lane in a fantasy battlefield, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A spinning wheel of colorful magical orbs symbolizing balance changes, dark background, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "An esports team practicing in a gaming room with several screens, faces turned away, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "Two friends playing mobile games together on a sofa, laughing, no text"
+        }
+      ],
+      "caption": "Patch baru MLBB bikin EXP Lane jadi rebutan lagi! ⚔️ Mobile Legends MLBB merilis patch 2.2.38 pada 16 Desember 2026, bersamaan dengan dimulainya Season 43 Whimsical Tour. Fokus utamanya adalah EXP Lane: EXP untuk lane dinaikkan, sementara EXP jungler dikurangi. Banyak hero EXP Lane ikut disesuaikan, termasuk Masha dan Lukas. Timnas MLBB Indonesia yang tampil di IESF WEC 2026 pun mengaku masih mempelajari patch baru ini. Hero EXP Lane mana yang bakal kamu pakai buat push rank? Tulis di komentar dan tag temen EXP laner kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#mlbb",
+        "#mobilelegends",
+        "#patchmlbb"
+      ],
+      "sumber": [
+        {
+          "nama": "Timesaver",
+          "url": "https://timesaver.gg/blog/mlbb-patch-notes"
+        },
+        {
+          "nama": "MLBB Hub",
+          "url": "https://mlbbhub.com/patch-notes"
+        },
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/mlbb-putri-indonesia-final-wec26-putra-semifinal/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat denger callout tim saat push rank di patch baru.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "hook_layar": "EXP LANE DIACAK!",
+      "naskah_vo": [
+        "Meta EXP Lane MLBB baru saja diacak!",
+        "Patch dua koma dua koma tiga puluh delapan rilis enam belas Desember.",
+        "Bersamaan itu, Season empat puluh tiga Whimsical Tour dimulai.",
+        "Fokus utamanya adalah EXP Lane.",
+        "Moonton menaikkan EXP buat EXP Lane dan memangkas EXP jungler.",
+        "Banyak hero EXP Lane dapat penyesuaian skill.",
+        "Hero seperti Masha dan Lukas ikut kena perubahan.",
+        "Timnas MLBB Indonesia pun lagi belajar patch ini di WEC.",
+        "Jadi jangan kaget kalau EXP Lane rame kayak pasar malam!",
+        "Tag temen EXP laner kamu, siap coba patch ini?"
+      ],
+      "subtitle": [
+        null,
+        "Patch 2.2.38 rilis 16 Desember.",
+        "Bersamaan itu, Season 43 Whimsical Tour dimulai.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Event Frost Festival: kristal lempar bikin pohon salju di Erangel mulai 17 Desember",
+      "ringkasan": "PUBG Mobile membuka event Frost Festival Crystal Ball mulai 17 Desember 2026 sampai 13 Januari 2027: kristal bisa dilempar untuk memunculkan Frost Festival Tree. Tersedia di Erangel, Livik, dan Erangel Subzero, bagian dari update 4.7 Arctic Chronicles.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "PUBG Mobile bisa tanam pohon salju di tengah match",
+        "tiga_detik": "Pohon festival es muncul di tengah match PUBG Mobile!",
+        "layar": "POHON SALJU DI MATCH!",
+        "visual": "Erangel bersalju"
+      },
+      "judul_cover": "*PUBG MOBILE* BAWA *FROST FESTIVAL CRYSTAL BALL*, POHON SALJU MUNCUL DI MATCH!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "POHON SALJU DI MATCH!",
+          "visual": "Erangel bersalju"
+        },
+        {
+          "t": "0:05",
+          "teks": "MULAI 17 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:10",
+          "teks": "LEMPAR CRYSTAL BALL",
+          "visual": "kristal"
+        },
+        {
+          "t": "0:18",
+          "teks": "SAMPAI 13 JANUARI",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:23",
+          "teks": "ERANGEL, LIVIK, SUBZERO",
+          "visual": "peta"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "PUBG: BATTLEGROUNDS",
+          "prompt": "A snowy battlefield village with a glowing frosty tree in the middle at dusk, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar page with a snowflake icon, winter room, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A glowing crystal ball in a gloved hand with snow around, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A shimmering ice tree standing alone in a snowfield under the northern lights, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "PUBG: BATTLEGROUNDS",
+          "prompt": "A frozen island map with snow and cold blue light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A squad of friends playing a mobile shooter together on phones, laughing, no text"
+        }
+      ],
+      "caption": "PUBG Mobile bisa tanam pohon salju di tengah match! ❄️ Event Frost Festival Crystal Ball PUBG Mobile mulai 17 Desember 2026 dan berjalan sampai 13 Januari 2027. Kristalnya bisa dilempar untuk memunculkan Frost Festival Tree tepat di tempat kamu berdiri. Fitur ini tersedia di Erangel, Livik, dan mode Erangel Subzero yang sudah hadir sejak 3 Desember. Semua ini bagian dari update 4.7 bertema Arctic Chronicles. Jadwal event lain bisa berbeda antar sumber, jadi cek pengumuman resmi di game. Kamu mau pasang pohonnya di mana? Tulis di komentar dan tag squad PUBG Mobile kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#pubgmobile",
+        "#infogame",
+        "#frostfestival"
+      ],
+      "sumber": [
+        {
+          "nama": "BitTopUp (pengumuman V4.7)",
+          "url": "https://event.bittopup.com/news/v4-7-update-announcement"
+        },
+        {
+          "nama": "Buffget",
+          "url": "https://buffget.com/news/pubg-mobile-december-2026-calendar-erangel-subzero-v48-beta-uc-bonus"
+        },
+        {
+          "nama": "LDShop",
+          "url": "https://www.ldshop.gg/blog/pubg-mobile/4-7-version-update.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless buat main PUBG Mobile di emulator atau PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "hook_layar": "POHON SALJU DI MATCH!",
+      "naskah_vo": [
+        "Pohon festival es muncul di tengah match PUBG Mobile!",
+        "Event Frost Festival Crystal Ball mulai tanggal tujuh belas Desember.",
+        "Kristalnya bisa kamu lempar buat memunculkan Frost Festival Tree.",
+        "Pohonnya muncul tepat di tempat kamu berdiri.",
+        "Event ini jalan sampai tiga belas Januari dua ribu dua puluh tujuh.",
+        "Bisa dipakai di Erangel, Livik, dan Erangel Subzero.",
+        "Erangel Subzero sendiri sudah hadir sejak tiga Desember.",
+        "Semua ini bagian dari update empat koma tujuh Arctic Chronicles.",
+        "Pas banget buat squad pecinta salju, auto adem!",
+        "Tag squad PUBG Mobile kamu, siap pasang pohon?"
+      ],
+      "subtitle": [
+        null,
+        "Event Frost Festival Crystal Ball mulai tanggal 17 Desember.",
+        null,
+        null,
+        "Event ini jalan sampai 13 Januari 2027.",
+        null,
+        "Erangel Subzero sendiri sudah hadir sejak 3 Desember.",
+        "Semua ini bagian dari update 4.7 Arctic Chronicles.",
+        null,
+        null
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "My Time at Sandrock gratis di Epic Games, cuma bisa diklaim sampai malam ini",
+      "ringkasan": "Epic Games Store mengungkap game misteri kedua musim liburan 2026, My Time at Sandrock, gratis diklaim sampai 18 Desember pukul 16.00 UTC (23.00 WIB). Game misteri ketiga dijadwalkan terungkap 18 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Game gratis Epic ini cuma bisa diklaim sampai malam ini",
+        "tiga_detik": "Game gratis Epic ini cuma bisa diklaim sampai malam!",
+        "layar": "GRATIS SAMPAI MALAM INI!",
+        "visual": "kota gurun life-sim"
+      },
+      "judul_cover": "*MY TIME AT SANDROCK* GRATIS DI EPIC, KLAIM SEBELUM MALAM INI!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 30,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GRATIS SAMPAI MALAM INI!",
+          "visual": "kota gurun"
+        },
+        {
+          "t": "0:05",
+          "teks": "MY TIME AT SANDROCK",
+          "visual": "game"
+        },
+        {
+          "t": "0:11",
+          "teks": "LIFE-SIM RPG",
+          "visual": "workshop"
+        },
+        {
+          "t": "0:16",
+          "teks": "KLAIM SAMPAI 23.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:23",
+          "teks": "GAME MISTERI KETIGA 18 DES",
+          "visual": "kotak misteri"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "My Time at Sandrock",
+          "prompt": "A cozy desert workshop town at sunset with colorful buildings, life-sim style, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A wrapped gift box with a question mark ribbon glowing on a desk next to a laptop, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "My Time at Sandrock",
+          "n": 1,
+          "prompt": "A workbench with tools and glowing crafting materials, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A wall clock showing late evening with a warm lamp, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A mysterious closed box with a glowing keyhole on a dark table, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends at a cafe table looking at a laptop together and cheering, faces turned away, no text"
+        }
+      ],
+      "caption": "Game gratis Epic ini cuma bisa diklaim sampai malam ini! 🎁 Epic Games Store mengungkap game misteri kedua musim liburan 2026: My Time at Sandrock, life-sim RPG bertema pasca-apokaliptik. Game ini bisa diklaim gratis dan jadi milik kamu selamanya, asal diklaim sebelum 18 Desember pukul 16.00 UTC atau 23.00 WIB. Karena hanya berlaku sekitar satu hari, game misteri berikutnya juga bisa singkat. Game misteri ketiga dijadwalkan terungkap 18 Desember. Login Epic kamu sekarang dan klaim sebelum kelewat. Kamu nebak game misteri berikutnya apa? Tulis di komentar dan tag temen pecinta game gratis!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#epicgames",
+        "#gamegratis"
+      ],
+      "sumber": [
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Epic-Games-Store-reveals-second-mystery-free-game-of-the-holiday-season-and-it-s-a-post-apocalyptic-life-sim-RPG.1481905.0.html"
+        },
+        {
+          "nama": "gg.deals",
+          "url": "https://gg.deals/freebie/epics-second-mystery-freebie-2026"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat main life-sim santai di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "hook_layar": "GRATIS SAMPAI MALAM INI!",
+      "naskah_vo": [
+        "Game gratis Epic ini cuma bisa diklaim sampai malam!",
+        "Epic Games Store mengungkap game misteri kedua musim liburan.",
+        "Namanya My Time at Sandrock, life-sim RPG pasca-apokaliptik.",
+        "Kamu bisa klaim gratis dan jadi milik selamanya.",
+        "Batas klaimnya tanggal delapan belas Desember, jam sebelas malam WIB.",
+        "Waktunya sempit, jadi jangan ditunda!",
+        "Game misteri ketiga katanya terungkap tanggal delapan belas Desember.",
+        "Jadi login Epic kamu sekarang, lalu klaim.",
+        "Gratis itu enak, apalagi buat dompet anak kos!",
+        "Tag temen yang suka game gratis di Epic!"
+      ],
+      "subtitle": [
+        null,
+        null,
+        null,
+        null,
+        "Batas klaimnya tanggal 18 Desember, pukul 23.00 WIB.",
+        null,
+        "Game misteri ketiga katanya terungkap tanggal 18 Desember.",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Veteran Bungie gabung studio Halo baru, bos Halo Studios pamit",
+      "ringkasan": "CJ Cowan, veteran Bungie yang menggarap Halo 2 hingga Reach, bergabung dengan Methodical Games sebagai narrative design director. Pierre Hintze keluar dari Halo Studios; Damon Conn dan Angela Hession memimpin.",
+      "status_fakta": "resmi",
+      "judul_cover": "VETERAN BUNGIE *GABUNG STUDIO HALO BARU*, BOS HALO STUDIOS PAMIT!",
+      "hook_layar": "KABAR BARU DUNIA HALO",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Halo Infinite",
+          "n": 1,
+          "prompt": "A lone armored soldier on a ringworld landscape at sunrise, sci-fi, no text"
+        },
+        "lingkaran": {
+          "game": "Halo: The Master Chief Collection",
+          "n": 0,
+          "prompt": "A futuristic helmet on a table, dramatic light, no text"
+        }
+      },
+      "caption": "Halo punya wajah baru di balik layar! 🎮 Pada 16 Desember 2026, CJ Cowan, veteran Bungie yang pernah ikut menggarap Halo 2, Halo 3, Halo 3: ODST, Halo: Reach, sampai Destiny, resmi bergabung dengan Methodical Games sebagai narrative design director. Methodical Games adalah studio Activision yang ditunjuk memimpin pengembangan game Halo berikutnya. Di sisi lain, bos Halo Studios, Pierre Hintze, dikabarkan keluar dari perusahaan. Damon Conn dan Angela Hession kini memimpin Halo Studios sebagai executive producer dan director of operations. Halo Studios sendiri difokuskan mengurus game Halo yang sudah ada. Belum ada judul, tanggal rilis, maupun platform untuk game Halo berikutnya. Kamu berharap Halo baru kayak gimana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#halo",
+        "#bungie",
+        "#xbox"
+      ],
+      "sumber": [
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/"
+        },
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+        },
+        {
+          "nama": "GameSpot",
+          "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat maraton game FPS favorit kamu.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "M8 Wild Card mulai di Bangkok, Bigetron dan NAVI langsung ke Istanbul",
+      "ringkasan": "Wild Card M8 World Championship digelar 17-20 Desember 2026 di Bangkok. Wakil Indonesia, Bigetron by Vitality dan NAVI, sudah langsung lolos ke babak utama di Istanbul yang dimulai Swiss Stage 3 Januari 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*M8 WILD CARD* MULAI, BIGETRON DAN NAVI UDAH AMAN KE ISTANBUL",
+      "hook_layar": "JALUR VIP KE ISTANBUL",
+      "skor_viral": 5,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Mobile Legends: Bang Bang",
+          "n": 0,
+          "prompt": "A huge esports arena with cheering fans, big screens, blue and gold stage lights, no text"
+        },
+        "lingkaran": {
+          "prompt": "A shiny championship trophy on a pedestal under spotlights, no text"
+        }
+      },
+      "caption": "Bigetron dan NAVI udah aman, tinggal nunggu Istanbul! 🏆 Wild Card M8 World Championship digelar 17 sampai 20 Desember 2026 di ICONSIAM, Bangkok, Thailand. Di Wild Card, 10 tim berebut 3 slot ke babak utama. Dua wakil Indonesia, Bigetron by Vitality sebagai juara MPL ID S18 dan NAVI sebagai runner-up, tidak ikut Wild Card karena sudah lolos langsung. Swiss Stage M8 digelar 3 sampai 10 Januari 2027 di Istanbul, dilanjutkan Knockout Stage 14 sampai 19 Januari. Grand Final dijadwalkan 23 Januari 2027. Kamu jagoin siapa buat bawa pulang trofi M8? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#m8",
+        "#mlbb",
+        "#mobilelegends",
+        "#bigetron"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/wild-card-m8-world-championship-jadwal-venue-total-hadiah-dan-cara-nonton-20185"
+        },
+        {
+          "nama": "Industry.co.id",
+          "url": "https://www.industry.co.id/read/160283/m8-mobile-legends-di-istanbul-selisih-4-jam-dengan-wib-ini-jadwal-jalur-mpl-id-dan-hadiah-rp18-miliar"
+        },
+        {
+          "nama": "Revival TV",
+          "url": "https://revivaltv.id/2026/11/14/jadwal-m8-world-championship-mlbb-format-tim-btr-navi/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat nonton live M8 sambil denger caster dengan jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "RRQ lengkapi roster VALORANT 2027, xavi8k jadi IGL baru",
+      "ringkasan": "RRQ melengkapi roster VCT Pacific 2027 dengan autumn (diumumkan 10 Desember) dan xavi8k (12 Desember) sebagai in-game leader, bersama Jemkin, xffero, dan monyet. Faded jadi head coach.",
+      "status_fakta": "resmi",
+      "judul_cover": "*RRQ* LENGKAPI ROSTER VALORANT 2027, *XAVI8K* JADI IGL BARU",
+      "hook_layar": "RRQ DAPAT IGL BARU!",
+      "skor_viral": 5,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "VALORANT",
+          "n": 0,
+          "prompt": "Five gamers silhouettes at gaming PCs in a futuristic esports bootcamp, red lights, faces turned away, no text"
+        },
+        "lingkaran": {
+          "prompt": "A tactical shooter crosshair glowing on a dark screen, no text"
+        }
+      },
+      "caption": "RRQ lengkapi roster VALORANT buat VCT Pacific 2027! 🔴 RRQ mengumumkan autumn pada 10 Desember dan xavi8k pada 12 Desember 2026. xavi8k datang sebagai in-game leader, menggantikan crazyguy yang pindah ke GAM Esports. Dia sebelumnya mendapat predikat IGL of the Year VCT Pacific 2026. Lineup yang dilaporkan: autumn, Jemkin, xffero, xavi8k, dan monyet, dengan Faded sebagai head coach. Jemkin sudah punya status residensi Pacific, jadi tidak memakan slot pemain impor. Menurut kamu, roster ini bisa bawa RRQ ke panggung dunia? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#valorant",
+        "#rrq",
+        "#vctpacific"
+      ],
+      "sumber": [
+        {
+          "nama": "Sheep Esports",
+          "url": "https://www.sheepesports.com/en/articles/rex-regum-qeon-completed-roster-for-vct-pacific-2027/en"
+        },
+        {
+          "nama": "Fragster",
+          "url": "https://www.fragster.com/rrq-autumn-xavi8k-vct-pacific-2027/"
+        },
+        {
+          "nama": "Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/rrq-xavi8k-autumn-vct-pacific-2027"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse buat latihan aim VALORANT ala roster pro.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "FFWS Indonesia 2027 Spring siap digelar, 18 tim berebut tiket Global Finals",
+      "ringkasan": "Garena mulai membuka detail FFWS Indonesia 2027 Spring yang diikuti 18 tim. Per 14 Desember, lima tim sudah memastikan tempat. Juara dan runner-up musim kompetisi ini mendapat tiket ke FFWS Global Finals.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FFWS INDONESIA 2027 SPRING* SIAP DIGELAR, 18 TIM REBUTAN TIKET GLOBAL FINALS",
+      "hook_layar": "18 TIM, 2 TIKET DUNIA",
+      "skor_viral": 5,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Garena Free Fire",
+          "n": 0,
+          "prompt": "An esports stage with a survival shooter theme, orange stage lights and cheering fans, no text"
+        },
+        "lingkaran": {
+          "prompt": "A shiny silver trophy under spotlights on an esports stage, no text"
+        }
+      },
+      "caption": "FFWS Indonesia balik lagi, 18 tim siap rebutan tiket dunia! 🔥 Garena mulai membuka detail FFWS Indonesia 2027 Spring, kompetisi Free Fire yang diikuti 18 tim. Per Senin, 14 Desember, sudah ada lima tim yang memastikan tempat, empat di antaranya lewat FFWS SEA 2026 Fall. Sisa slot akan diperebutkan lewat FFNS 2027 Spring yang dimulai Januari. Menurut pengumuman Garena yang diberitakan Medcom dan detikINET, juara dan runner-up FFWS Indonesia 2027 mendapat tiket ke FFWS Global Finals. Jadwal dan format lengkap masih akan diumumkan, jadi pantau terus kabar resminya. Tim Free Fire mana yang kamu jagoin? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#freefire",
+        "#ffws",
+        "#esportsindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/ffws-id-2027-spring-daftar-tim-yang-sudah-lolos-dan-pembagian-slot-20182"
+        },
+        {
+          "nama": "Medcom",
+          "url": "https://www.medcom.id/teknologi/esports/gNQrWZVb-ffws-indonesia-2027-kembali-juara-dan-runner-up-lolos-ke-global-finals"
+        },
+        {
+          "nama": "detikINET",
+          "url": "https://inet.detik.com/esport/d-8703925/ffws-indonesia-hadir-2027-jalur-menuju-kejuaraan-dunia-free-fire/amp"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat denger langkah musuh pas main Free Fire.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Fear Not: Christmas Night, horor Natal gratis berdurasi 70 menit, sudah rilis",
+      "ringkasan": "Fear Not: Christmas Night, game horor first-person gratis buatan Ekenie, rilis di Steam 16 Desember 2026. Durasi sekitar 70 menit dan menjadi episode pertama seri Fear Not.",
+      "status_fakta": "resmi",
+      "judul_cover": "*FEAR NOT: CHRISTMAS NIGHT* HOROR NATAL GRATIS, MAIN 70 MENIT!",
+      "hook_layar": "HOROR NATAL GRATIS!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Fear Not: Christmas Night",
+          "n": 0,
+          "prompt": "A dark snowy house at night with a single glowing window and a lit Christmas tree, horror mood, no text"
+        },
+        "lingkaran": {
+          "game": "Fear Not: Christmas Night",
+          "n": 2,
+          "prompt": "A dim hallway with fairy lights and shadows, horror mood, no text"
+        }
+      },
+      "caption": "Horor Natal gratis, cuma 70 menit tapi katanya bikin merinding! 🎄 Fear Not: Christmas Night rilis di Steam pada 16 Desember 2026 dan bisa dimainkan gratis di Windows. Game first-person ini dikembangkan Ekenie dan dirilis Ekenie Games, dengan durasi cerita sekitar 70 menit. Menurut ulasan Screen Rant, ceritanya lengkap dan cukup ambisius untuk game gratis, walau masih ada bagian yang kasar. Pengembang juga mencantumkan di halaman Steam bahwa AI dipakai di beberapa dialog suara. Ini baru episode pertama dari seri Fear Not, jadi episode berikutnya mungkin tidak bertema Natal. Berani main sendirian malam-malam? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gamingindonesia",
+        "#infogame",
+        "#gamehoror",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/5711870/Fear_Not_Christmas_Night/"
+        },
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/steam-free-christmas-themed-horror-game-december-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat main horor biar suara langkah dan bisikan makin kerasa.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    }
+  ]
+}
