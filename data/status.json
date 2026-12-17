@@ -56,9 +56,9 @@
       "t": "2026-12-17T06:08:10+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-18T04:43:31+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-18",
+      "t": "2026-12-18T05:11:44+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T05:11:44+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-18"
+    },
     {
       "t": "2026-12-18T05:09:41+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-17T06:08:07+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-17T06:06:04+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game & esports 24-48 jam"
     }
   ],
-  "updated_at": "2026-12-18T05:09:41+07:00",
+  "updated_at": "2026-12-18T05:11:44+07:00",
   "kesimpulan_t": "2026-12-18T05:09:41+07:00"
 }
