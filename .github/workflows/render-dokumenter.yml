@@ -76,7 +76,7 @@ jobs:
         run: |
           python -m venv .venv && .venv/bin/pip install -q numpy pillow certifi
           mkdir -p ~/.glitchplay && printf '%s' "${{ secrets.GEMINI_KEY }}" > ~/.glitchplay/gemini_key && chmod 600 ~/.glitchplay/gemini_key
-          python3 tools/gemini_tahan.py || exit 0
+          python3 tools/gemini_tahan.py dokumenter || exit 0
           .venv/bin/python tools/dokumenter.py "${{ needs.cek.outputs.file }}" --voice-batch 2
           rm -f ~/.glitchplay/gemini_key
           git config user.name "GlitchPlay Studio"
