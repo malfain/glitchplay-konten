@@ -387,7 +387,11 @@
           "nama": "QS. Ibrahim: 37 - Rumah Fiqih",
           "url": "https://www.rumahfiqih.com/quran/14/37"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/sirah-01-para-nabi-eps-13-hajar-dan-bayi-ismail-a.mp4",
+      "poster": "video/sirah/2026-12-18/01-para-nabi-eps-13-hajar-dan-bayi-ismail-a.jpg",
+      "video_durasi": 144.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 14,
@@ -853,7 +857,11 @@
           "nama": "Surat As-Saffat Ayat 102 Arab, Latin, Terjemah dan Tafsir - tafsirweb",
           "url": "https://tafsirweb.com/8224-surat-as-saffat-ayat-102.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/sirah-02-para-nabi-eps-14-mimpi-nabi-ibrahim-a-s.mp4",
+      "poster": "video/sirah/2026-12-18/02-para-nabi-eps-14-mimpi-nabi-ibrahim-a-s.jpg",
+      "video_durasi": 109.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 15,
@@ -1275,7 +1283,11 @@
           "nama": "Tafsir Surat Al-Hajj ayat 26-27 - Tafsir Ibnu Katsir (ibnukatsironline)",
           "url": "http://www.ibnukatsironline.com/2015/07/tafsir-surat-al-hajj-ayat-26-27.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/sirah-03-para-nabi-eps-15-nabi-ibrahim-a-s-dan-is.mp4",
+      "poster": "video/sirah/2026-12-18/03-para-nabi-eps-15-nabi-ibrahim-a-s-dan-is.jpg",
+      "video_durasi": 147.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
