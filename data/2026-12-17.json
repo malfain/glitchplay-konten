@@ -139,7 +139,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/glitch-01-ea-akan-bergabung-ke-savvy-entertainment.mp4",
       "poster": "video/2026-12-17/01-ea-akan-bergabung-ke-savvy-entertainment.jpg",
       "video_durasi": 34.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ad8a4526-62f8-4c29-9758-02f9ab809a3f",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -283,7 +289,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/glitch-02-squadron-42-akhirnya-punya-tanggal-rilis.mp4",
       "poster": "video/2026-12-17/02-squadron-42-akhirnya-punya-tanggal-rilis.jpg",
       "video_durasi": 29.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "cfd1965a-d6d9-4c92-97da-05251347f899",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -428,7 +440,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/glitch-03-the-division-2-gelar-polar-light-mulai-h.mp4",
       "poster": "video/2026-12-17/03-the-division-2-gelar-polar-light-mulai-h.jpg",
       "video_durasi": 33.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "16419daa-b40d-43b8-8996-4801579d778e",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T21:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -571,7 +589,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/glitch-04-esports-nations-cup-2027-tambah-judul-ke.mp4",
       "poster": "video/2026-12-17/04-esports-nations-cup-2027-tambah-judul-ke.jpg",
       "video_durasi": 31.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "667ba86c-0b7e-4481-bf54-fded3fd48dde",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T22:30:00+07:00"
+      }
     },
     {
       "segmen": "game",

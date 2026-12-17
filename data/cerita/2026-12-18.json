@@ -141,7 +141,13 @@
         "Bubbles: Venus is also the hottest planet. It is about 900 degrees Fahrenheit there, even hotter than an oven!",
         "Glitchy: Wow! Earth is just right for us. Let's take good care of our home!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-18/kids-2026-12-18-01-earth-day-vs-venus-day.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-18/kids-2026-12-18-01-earth-day-vs-venus-day.mp4",
+      "postdun": {
+        "post": "5d6a5823-622c-42fc-811e-2bd925a292f0",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T07:00:00+07:00"
+      }
     }
   ]
 }

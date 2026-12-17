@@ -510,7 +510,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-01-para-nabi-eps-10-nabi-ibrahim-a-s-dan-be.mp4",
       "poster": "video/sirah/2026-12-17/01-para-nabi-eps-10-nabi-ibrahim-a-s-dan-be.jpg",
       "video_durasi": 126.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "f97f3d61-e7ce-420a-9136-788d23c2aef1",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T19:30:00+07:00"
+      }
     },
     {
       "episode": 11,
@@ -893,7 +899,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-02-para-nabi-eps-11-wahai-api-jadilah-dingi.mp4",
       "poster": "video/sirah/2026-12-17/02-para-nabi-eps-11-wahai-api-jadilah-dingi.jpg",
       "video_durasi": 97.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "3e190dff-476a-47e0-8444-403b8ca6e7a5",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T20:30:00+07:00"
+      }
     },
     {
       "episode": 12,
@@ -1364,7 +1376,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-03-para-nabi-eps-12-tamu-nabi-ibrahim-a-s-k.mp4",
       "poster": "video/sirah/2026-12-17/03-para-nabi-eps-12-tamu-nabi-ibrahim-a-s-k.jpg",
       "video_durasi": 121.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "0ae40a5b-d94e-4f34-b084-51d1e0710867",
+        "t": "2026-12-17T18:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-17T21:30:00+07:00"
+      }
     }
   ]
 }
