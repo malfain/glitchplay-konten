@@ -1,1358 +1,1370 @@
 {
- "date": "2026-12-17",
- "items": [
-  {
-   "episode": 10,
-   "musim": 3,
-   "judul_episode": "Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan",
-   "judul": "Para Nabi Eps 10: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan",
-   "hook": {
-    "judul": "Berhala Hancur, Kecuali Satu: Apa yang Terjadi?",
-    "tiga_detik": "Semua berhala hancur, kecuali yang terbesar.",
-    "layar": "BERHALA HANCUR, KECUALI SATU",
-    "visual": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple"
-   },
-   "judul_alternatif": [
-    "Nabi Ibrahim a.s. dan Berhala yang Dihancurkan",
-    "Tanyakan Saja kepada Mereka, Jika Dapat Berbicara",
-    "Mengapa Berhala Itu Tidak Menjawab?",
-    "Hujah Nabi Ibrahim a.s. di Hadapan Kaumnya"
-   ],
-   "hook_alternatif": [
-    "Mengapa kamu tidak menjawab?",
-    "Tanyakan kepada mereka, jika dapat berbicara.",
-    "Hanya satu berhala yang dibiarkan utuh.",
-    "Mereka menunduk, lalu mengakui sesuatu."
-   ],
-   "hook_layar": "BERHALA HANCUR, KECUALI SATU",
-   "storyboard": [
+  "date": "2026-12-17",
+  "items": [
     {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "BERHALA"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
+      "episode": 10,
+      "musim": 3,
+      "judul_episode": "Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan",
+      "judul": "Para Nabi Eps 10: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan",
+      "hook": {
+        "judul": "Berhala Hancur, Kecuali Satu: Apa yang Terjadi?",
+        "tiga_detik": "Semua berhala hancur, kecuali yang terbesar.",
+        "layar": "BERHALA HANCUR, KECUALI SATU",
+        "visual": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple"
+      },
+      "judul_alternatif": [
+        "Nabi Ibrahim a.s. dan Berhala yang Dihancurkan",
+        "Tanyakan Saja kepada Mereka, Jika Dapat Berbicara",
+        "Mengapa Berhala Itu Tidak Menjawab?",
+        "Hujah Nabi Ibrahim a.s. di Hadapan Kaumnya"
+      ],
+      "hook_alternatif": [
+        "Mengapa kamu tidak menjawab?",
+        "Tanyakan kepada mereka, jika dapat berbicara.",
+        "Hanya satu berhala yang dibiarkan utuh.",
+        "Mereka menunduk, lalu mengakui sesuatu."
+      ],
+      "hook_layar": "BERHALA HANCUR, KECUALI SATU",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "BERHALA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Konteks dan sambungan episode",
+          "visual": "Suasana awal kisah",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "PETUNJUK"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:20-1:00",
+          "narasi": "Dalil dan konflik utama",
+          "visual": "Kartu ayat dan suasana tempat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TIPU DAYA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:00-1:40",
+          "narasi": "Klimaks dan jawaban",
+          "visual": "Puncak kisah sesuai ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "BERBICARA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:40-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Renungan dan teaser",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "ALLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BERHALA",
+        "PETUNJUK",
+        "TIPU DAYA",
+        "BERBICARA",
+        "ALLAH"
+      ],
+      "alasan_menarik": "Pertanyaan sederhana kepada berhala yang diam dan jawaban kaumnya yang menunduk membuat penasaran sampai akhir; seluruhnya dari QS. Al-Anbiya 51-67 dan Ash-Shaffat 83-96.",
+      "catatan_verifikasi": "Dalil: QS. Al-Anbiya 51-67 dan QS. Ash-Shaffat 85-87, 91-96 (terjemah Kemenag; teks Arab otomatis). Ucapan Nabi Ibrahim a.s. dan kaumnya hanya dikutip dari ayat. Dibuang karena tidak ada di nash/israiliyat: kapak, kapak di leher/tangan berhala besar, nama ayah (Azar; ulama berbeda soal nama/hubungan), hari raya tertentu, jumlah berhala, nama raja, serta kisah masa kecil. Jawaban 'yang besar yang melakukannya' (21:63) dijelaskan 'menurut sebagian mufassir' sebagai hujah/sindiran agar mereka sadar, bukan pengakuan bohong. Ash-Shaffat 88-89 ('memandang bintang, sesungguhnya aku sakit') sengaja tidak dimasukkan karena penafsirannya beragam (alasan tidak ikut keluar, sindiran, dsb.) dan tidak perlu untuk alur singkat. Dibakarnya beliau (21:68-70) tidak dikisahkan di sini; hanya teaser judul episode berikutnya. Catatan: sumber dibaca lewat hasil WebSearch; halaman Kemenag resmi dan beberapa situs tafsir tidak dapat dibuka dari sesi ini, sehingga kutipan terjemah perlu dicek ulang saat render terhadap database Al-Qur'an Kemenag. Hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, kenapa kaumnya akhirnya menundukkan kepala? Tulis di komentar.",
+      "durasi_detik": 121,
+      "naskah_vo": [
+        "Semua berhala hancur, kecuali yang terbesar.",
+        "Ini kisah Nabi Ibrahim 'alaihissalam.",
+        "Di episode sebelumnya, Nabi Ibrahim 'alaihissalam menunjukkan bahwa benda-benda langit tidak layak disembah.",
+        "Allah telah memberi petunjuk kepada Nabi Ibrahim 'alaihissalam sebelumnya, dan Dia mengetahui keadaannya.",
+        "Beliau bertanya kepada ayahnya dan kaumnya: patung-patung apakah ini yang kamu tekun menyembahnya?",
+        "Mereka menjawab: kami mendapati bapak-bapak kami menyembahnya.",
+        "Beliau berkata: sungguh, kamu dan bapak-bapakmu berada dalam kesesatan yang nyata.",
+        "Beliau juga bertanya: maka bagaimana anggapanmu terhadap Tuhan seluruh alam?",
+        "Beliau bersumpah: demi Allah, aku akan melakukan tipu daya terhadap berhala-berhalamu setelah kamu pergi.",
+        "Beliau mendatangi berhala-berhala itu: mengapa kamu tidak makan? Mengapa kamu tidak menjawab?",
+        "Beliau memukulnya dengan tangan kanan.",
+        "Beliau menghancurkannya berkeping-keping, kecuali yang terbesar, agar mereka kembali bertanya kepadanya.",
+        "Kaumnya datang bergegas dan berkata: siapakah yang melakukan ini terhadap tuhan-tuhan kami?",
+        "Mereka teringat seorang pemuda yang mencela berhala-berhala itu, yaitu Ibrahim 'alaihissalam.",
+        "Mereka membawanya ke hadapan orang banyak dan bertanya: apakah engkau yang melakukan ini?",
+        "Beliau menjawab: sebenarnya yang besar di antara mereka inilah yang melakukannya.",
+        "Maka tanyakanlah kepada mereka, jika mereka dapat berbicara.",
+        "Menurut sebagian mufassir, ini hujah agar mereka sadar bahwa berhala tidak bisa berbuat apa-apa.",
+        "Mereka pun kembali kepada kesadaran, lalu menundukkan kepala.",
+        "Mereka berkata: engkau pasti tahu bahwa berhala-berhala itu tidak dapat berbicara.",
+        "Beliau berkata: mengapa kamu menyembah selain Allah sesuatu yang tidak memberi manfaat maupun mudarat?",
+        "Celakalah kamu dan apa yang kamu sembah selain Allah! Tidakkah kamu mengerti?",
+        "Beliau bertanya: apakah kamu menyembah patung-patung yang kamu pahat itu?",
+        "Padahal Allah-lah yang menciptakan kamu dan apa yang kamu perbuat.",
+        "Hikmahnya: yang tidak bisa berbicara dan berbuat tak pantas disembah; hanya Allah Pencipta kita.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim 'alaihissalam dibakar."
+      ],
+      "subtitle": [
+        "Semua berhala hancur, kecuali yang terbesar.",
+        "Ini kisah Nabi Ibrahim a.s.",
+        "Di episode sebelumnya, Nabi Ibrahim a.s. menunjukkan bahwa benda-benda langit tidak layak disembah.",
+        "Allah telah memberi petunjuk kepada Nabi Ibrahim a.s. sebelumnya, dan Dia mengetahui keadaannya.",
+        "Beliau bertanya kepada ayahnya dan kaumnya: patung-patung apakah ini yang kamu tekun menyembahnya?",
+        "Mereka menjawab: kami mendapati bapak-bapak kami menyembahnya.",
+        "Beliau berkata: sungguh, kamu dan bapak-bapakmu berada dalam kesesatan yang nyata.",
+        "Beliau juga bertanya: maka bagaimana anggapanmu terhadap Tuhan seluruh alam?",
+        "Beliau bersumpah: demi Allah, aku akan melakukan tipu daya terhadap berhala-berhalamu setelah kamu pergi.",
+        "Beliau mendatangi berhala-berhala itu: mengapa kamu tidak makan? Mengapa kamu tidak menjawab?",
+        "Beliau memukulnya dengan tangan kanan.",
+        "Beliau menghancurkannya berkeping-keping, kecuali yang terbesar, agar mereka kembali bertanya kepadanya.",
+        "Kaumnya datang bergegas dan berkata: siapakah yang melakukan ini terhadap tuhan-tuhan kami?",
+        "Mereka teringat seorang pemuda yang mencela berhala-berhala itu, yaitu Ibrahim a.s..",
+        "Mereka membawanya ke hadapan orang banyak dan bertanya: apakah engkau yang melakukan ini?",
+        "Beliau menjawab: sebenarnya yang besar di antara mereka inilah yang melakukannya.",
+        "Maka tanyakanlah kepada mereka, jika mereka dapat berbicara.",
+        "Menurut sebagian mufassir, ini hujah agar mereka sadar bahwa berhala tidak bisa berbuat apa-apa.",
+        "Mereka pun kembali kepada kesadaran, lalu menundukkan kepala.",
+        "Mereka berkata: engkau pasti tahu bahwa berhala-berhala itu tidak dapat berbicara.",
+        "Beliau berkata: mengapa kamu menyembah selain Allah sesuatu yang tidak memberi manfaat maupun mudarat?",
+        "Celakalah kamu dan apa yang kamu sembah selain Allah! Tidakkah kamu mengerti?",
+        "Beliau bertanya: apakah kamu menyembah patung-patung yang kamu pahat itu?",
+        "Padahal Allah-lah yang menciptakan kamu dan apa yang kamu perbuat.",
+        "Hikmahnya: yang tidak bisa berbicara dan berbuat tak pantas disembah; hanya Allah Pencipta kita.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Berhala hancur, kecuali satu",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:15",
+          "teks": "QS. Al-Anbiya: 51-54",
+          "visual": "quran"
+        },
+        {
+          "t": "0:40",
+          "teks": "QS. Al-Anbiya: 57-58",
+          "visual": "malam"
+        },
+        {
+          "t": "1:00",
+          "teks": "QS. Al-Anbiya: 59-65",
+          "visual": "manusia"
+        },
+        {
+          "t": "1:25",
+          "teks": "QS. Ash-Shaffat: 95-96",
+          "visual": "quran"
+        },
+        {
+          "t": "1:45",
+          "teks": "Hanya Allah yang menciptakan",
+          "visual": "renungan"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 3,
+          "surah": 21,
+          "ayat": 51,
+          "rujukan": "QS. Al-Anbiya: 51"
+        },
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 4,
+          "surah": 21,
+          "ayat": 52,
+          "rujukan": "QS. Al-Anbiya: 52"
+        },
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 5,
+          "surah": 21,
+          "ayat": 53,
+          "rujukan": "QS. Al-Anbiya: 53"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 6,
+          "surah": 21,
+          "ayat": 54,
+          "rujukan": "QS. Al-Anbiya: 54"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 7,
+          "surah": 37,
+          "ayat": 87,
+          "rujukan": "QS. Ash-Shaffat: 87"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 8,
+          "surah": 21,
+          "ayat": 57,
+          "rujukan": "QS. Al-Anbiya: 57"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 9,
+          "surah": 37,
+          "ayat": [
+            91,
+            92
+          ],
+          "rujukan": "QS. Ash-Shaffat: 91-92"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 10,
+          "surah": 37,
+          "ayat": 93,
+          "rujukan": "QS. Ash-Shaffat: 93"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 11,
+          "surah": 21,
+          "ayat": 58,
+          "rujukan": "QS. Al-Anbiya: 58"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 12,
+          "surah": 21,
+          "ayat": 59,
+          "rujukan": "QS. Al-Anbiya: 59"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 13,
+          "surah": 21,
+          "ayat": 60,
+          "rujukan": "QS. Al-Anbiya: 60"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 14,
+          "surah": 21,
+          "ayat": [
+            61,
+            62
+          ],
+          "rujukan": "QS. Al-Anbiya: 61-62"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 21,
+          "ayat": 63,
+          "rujukan": "QS. Al-Anbiya: 63"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 21,
+          "ayat": 64,
+          "rujukan": "QS. Al-Anbiya: 64"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 19,
+          "surah": 21,
+          "ayat": 65,
+          "rujukan": "QS. Al-Anbiya: 65"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 20,
+          "surah": 21,
+          "ayat": 66,
+          "rujukan": "QS. Al-Anbiya: 66"
+        },
+        {
+          "kalimat": 21,
+          "sampai_kalimat": 21,
+          "surah": 21,
+          "ayat": 67,
+          "rujukan": "QS. Al-Anbiya: 67"
+        },
+        {
+          "kalimat": 22,
+          "sampai_kalimat": 22,
+          "surah": 37,
+          "ayat": 95,
+          "rujukan": "QS. Ash-Shaffat: 95"
+        },
+        {
+          "kalimat": 23,
+          "sampai_kalimat": 23,
+          "surah": 37,
+          "ayat": 96,
+          "rujukan": "QS. Ash-Shaffat: 96"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars over a desert, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "bintang",
+          "prompt": "A night sky from star to moon to dawn, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 4,
+          "nabi": true,
+          "3d": "istana",
+          "prompt": "A great ancient city with stone gates at golden hour, a soft golden glow of light at the gate"
+        },
+        {
+          "kalimat": 6,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A wide desert at sunset with a gentle golden glow of light on the sand"
+        },
+        {
+          "kalimat": 8,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A quiet moonlit night over an ancient city, a soft golden glow of light"
+        },
+        {
+          "kalimat": 9,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A dim silent hall in moonlight with a gentle golden glow of light at the entrance"
+        },
+        {
+          "kalimat": 11,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "Broken stone pieces on a dark floor in dim lantern light, a soft golden glow of light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "manusia",
+          "prompt": "A small distant crowd in indigo and green robes hurrying toward an ancient city"
+        },
+        {
+          "kalimat": 13,
+          "nabi": true,
+          "3d": "istana",
+          "prompt": "An ancient stone square at dusk with a gentle golden glow of light"
+        },
+        {
+          "kalimat": 14,
+          "nabi": true,
+          "3d": "istana",
+          "prompt": "A grand ancient courtyard with tall pillars at dusk, a soft golden glow of light"
+        },
+        {
+          "kalimat": 15,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A quiet torchlit night in an ancient courtyard, a soft golden glow of light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "kitab",
+          "prompt": "A stack of tafsir books beside a small oil lamp"
+        },
+        {
+          "kalimat": 18,
+          "3d": "manusia",
+          "prompt": "A small distant crowd in dark robes standing quietly in an ancient square"
+        },
+        {
+          "kalimat": 19,
+          "3d": "istana",
+          "prompt": "An ancient courtyard with tall pillars falling quiet at dusk"
+        },
+        {
+          "kalimat": 20,
+          "nabi": true,
+          "3d": "istana",
+          "prompt": "A grand ancient courtyard at sunset, a soft golden glow of light between the pillars"
+        },
+        {
+          "kalimat": 21,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A vast desert under a darkening sky with a soft golden glow of light"
+        },
+        {
+          "kalimat": 22,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky above an ancient city, a soft golden glow of light"
+        },
+        {
+          "kalimat": 23,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 24,
+          "3d": "renungan",
+          "prompt": "A single distant silhouette in dark robes reflecting under a sky with light"
+        },
+        {
+          "kalimat": 25,
+          "nabi": true,
+          "3d": "api",
+          "prompt": "A great fire burning down to a green garden"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Berhala Hancur, Kecuali Satu: Apa yang Terjadi? | Kisah Para Nabi Eps 10 #Shorts",
+        "deskripsi": "Nabi Ibrahim a.s. bertanya kepada kaumnya tentang patung yang mereka sembah, lalu berhala-berhala itu dihancurkan kecuali yang terbesar. Kaumnya akhirnya sadar bahwa berhala tidak dapat berbicara (QS. Al-Anbiya: 51-67; QS. Ash-Shaffat: 83-96). Hikmah: hanya Allah yang menciptakan kita dan perbuatan kita.\n\nEpisode sebelumnya: Nabi Ibrahim a.s. mencari Tuhan: bintang, bulan, matahari. Berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar.\n\nDalil: QS. Al-Anbiya 51-67 dan QS. Ash-Shaffat 85-87, 91-96 (terjemah Kemenag).\nSumber: Quran.com (terjemah Kemenag), Learn Quran Tafsir, Tafsirweb, Quran NU Online, Tafsir Ibnu Katsir (ibnukatsironline).",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi ibrahim",
+          "berhala",
+          "tauhid",
+          "surah al anbiya",
+          "surah ash shaffat",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan, QS. Al-Anbiya: 51-67 & Ash-Shaffat: 83-96. Kisah Para Nabi episode 10.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "QS. Al-Anbiya 57-67 (terjemah Kemenag) - Quran.com",
+          "url": "https://quran.com/id/al-anbya/57-67"
+        },
+        {
+          "nama": "Tafsir Surat Al-Anbiya ayat 60 - Learn Quran Tafsir",
+          "url": "https://tafsir.learn-quran.co/id/surat-21-al-anbiya'/ayat-60"
+        },
+        {
+          "nama": "Surat Al-Anbiya ayat 51 - Tafsirweb (terjemah & tafsir Kemenag/Ibnu Katsir)",
+          "url": "https://tafsirweb.com/5563-surat-al-anbiya-ayat-51.html"
+        },
+        {
+          "nama": "Surat Ash-Shaffat - Quran NU Online",
+          "url": "https://quran.nu.or.id/ash-shaffat"
+        },
+        {
+          "nama": "Tafsir Surat Ash-Shaffat ayat 88-89 - Tafsir Ibnu Katsir (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/10/tafsir-surat-ash-shaffat-ayat-88-89.html"
+        },
+        {
+          "nama": "Tafsir Surat As-Saffat ayat 96 - Learn Quran Tafsir",
+          "url": "https://tafsir.learn-quran.co/id/surat-37-as-saffat/ayat-96"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-01-para-nabi-eps-10-nabi-ibrahim-a-s-dan-be.mp4",
+      "poster": "video/sirah/2026-12-17/01-para-nabi-eps-10-nabi-ibrahim-a-s-dan-be.jpg",
+      "video_durasi": 126.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:03-0:20",
-     "narasi": "Konteks dan sambungan episode",
-     "visual": "Suasana awal kisah",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "PETUNJUK"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
+      "episode": 11,
+      "musim": 3,
+      "judul_episode": "Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar",
+      "judul": "Para Nabi Eps 11: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar",
+      "hook": {
+        "judul": "Api Menyala Besar, Lalu Allah Berfirman: Jadilah Dingin!",
+        "tiga_detik": "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
+        "layar": "WAHAI API, JADILAH DINGIN!",
+        "visual": "A great bonfire burning at night in a rocky valley, flames rising high"
+      },
+      "judul_alternatif": [
+        "Wahai Api, Jadilah Dingin: Kisah Nabi Ibrahim a.s.",
+        "Api Itu Tunduk pada Perintah Allah",
+        "Nabi Ibrahim a.s. Dibakar, Tapi Api Berkata Lain",
+        "Kalimat Tawakal Nabi Ibrahim a.s. di Tengah Api"
+      ],
+      "hook_alternatif": [
+        "Api yang membakar, tapi diperintah menjadi dingin.",
+        "Mereka menyalakan api; Allah punya perintah lain.",
+        "Kalimat apa yang diucapkan di tengah kobaran api?",
+        "Dinginnya api pun bisa menyakitkan, kecuali ini."
+      ],
+      "hook_layar": "WAHAI API, JADILAH DINGIN!",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "A great bonfire burning at night in a rocky valley, flames rising high",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "API"
+          ],
+          "sfx": "-",
+          "musik": "musik menegangkan pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:15",
+          "narasi": "Sambungan episode dan ucapan kaum (QS. 21:68)",
+          "visual": "Gurun senja, kartu ayat",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "BAKARLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:15-0:45",
+          "narasi": "Perintah kepada api (QS. 21:69-70)",
+          "visual": "Api besar dan kartu ayat",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DINGIN",
+            "SELAMAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "0:45-1:25",
+          "narasi": "Hadits Bukhari no. 4563 dan penjelasan tafsir",
+          "visual": "Kitab hadits dan api",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "CUKUPLAH ALLAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:25-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Langit berbintang",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SANDARAN"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "API",
+        "BAKARLAH",
+        "DINGIN",
+        "SELAMAT",
+        "CUKUPLAH ALLAH",
+        "SANDARAN"
+      ],
+      "alasan_menarik": "Perintah Allah kepada api adalah momen paling dramatis dalam kisah Nabi Ibrahim a.s. dan langsung dijawab ayat serta hadits shahih; ada pelajaran tawakal yang dekat dengan penonton.",
+      "catatan_verifikasi": "Dalil: QS. Al-Anbiya 68-70 (kutipan mengikuti terjemah Kemenag; teks resmi diambil otomatis saat render, mohon dicek ulang karena situs quran.kemenag.go.id tidak bisa dibuka dari sesi ini dan terjemah di situs-situs pihak ketiga berbeda tipis, mis. 'dan penyelamat' vs 'dan keselamatan'). Hadits: Shahih al-Bukhari no. 4563 (Kitab Tafsir, bab QS. Ali 'Imran: 173), dari Ibnu 'Abbas radhiyallahu 'anhuma: 'Hasbunallah wa ni'mal wakil' diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke api dan oleh Nabi Muhammad ﷺ ketika dikatakan orang-orang telah berkumpul menyerang; derajat shahih (riwayat Bukhari dalam Shahih-nya). Nomor dicocokkan lewat hasil WebSearch di sunnah.com (halaman bukhari:4563), sounah.com, hadithunlocked.com, dan rujukan Almanhaj/Muslim.or.id (situs-situs ini tidak bisa dibuka langsung dari sesi, jadi isi halaman dibaca dari ringkasan hasil pencarian); sebagian situs memakai penomoran lain (USC-MSA Vol 6 Book 60 no. 86; ada situs yang menaruh teks Arab di 4563 dan terjemah Inggris di 4564), nomor Fathul Bari 4563 dipakai sesuai arahan. Penjelasan 'salaman' dari Ibnu 'Abbas dan Abu al-'Aliyah dikutip dari Tafsir Ibnu Katsir dan disebut sebagai tafsir. Detail dibuang karena tidak ada di ayat/hadits shahih (israiliyat/riwayat tanpa sanad jelas): manjanik/katapel, tempat dan lamanya kayu bakar dikumpulkan, Jibril menawarkan bantuan dan mengusap keringat, malaikat hujan, cicak meniup api, api padam di seluruh bumi, nama raja (Namrud), usia beliau, dan percakapan karangan. Nama raja tidak disebut. Hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "12:30",
+      "komentar_pin": "Kalimat apa yang paling menenangkanmu saat keadaan terasa menyempit? Tulis di komentar.",
+      "durasi_detik": 99,
+      "naskah_vo": [
+        "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
+        "Ini kisah Nabi Ibrahim 'alaihissalam.",
+        "Di episode sebelumnya, Nabi Ibrahim 'alaihissalam menghancurkan berhala-berhala kaumnya.",
+        "Kaumnya pun berkata: bakarlah dia dan bantulah tuhan-tuhanmu, jika kamu benar-benar hendak bertindak.",
+        "Ucapan itu terdapat dalam Surah Al-Anbiya ayat enam puluh delapan.",
+        "Mereka bersiap membakar Nabi Ibrahim 'alaihissalam dengan api yang besar.",
+        "Lalu Allah berfirman kepada api itu.",
+        "Wahai api! Jadilah kamu dingin, dan penyelamat bagi Ibrahim 'alaihissalam!",
+        "Api yang biasanya membakar itu pun tunduk pada perintah Tuhannya.",
+        "Itulah firman Allah dalam Surah Al-Anbiya ayat enam puluh sembilan.",
+        "Mereka hendak berbuat jahat terhadap Nabi Ibrahim 'alaihissalam.",
+        "Tetapi Allah menjadikan mereka orang-orang yang paling rugi, dalam ayat tujuh puluh.",
+        "Lalu apa yang beliau ucapkan saat itu?",
+        "Shahih Bukhari nomor empat ribu lima ratus enam puluh tiga menjawabnya.",
+        "Ibnu 'Abbas radhiyallahu 'anhuma berkata: cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung.",
+        "Kalimat itu diucapkan Nabi Ibrahim 'alaihissalam ketika dilemparkan ke dalam api.",
+        "Kalimat itu juga diucapkan Nabi Muhammad shallallahu 'alaihi wa sallam ketika orang-orang berkata: musuh telah berkumpul.",
+        "Menurut Tafsir Ibnu Katsir, Ibnu 'Abbas menjelaskan makna kata penyelamat.",
+        "Tanpa kata itu, dinginnya api pun bisa menyakiti beliau.",
+        "Maka Allah menyebut dingin sekaligus selamat.",
+        "Hikmahnya: saat semua jalan seakan tertutup, cukuplah Allah sebagai sandaran.",
+        "Bahkan api pun tunduk kepada perintah-Nya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tamu Nabi Ibrahim 'alaihissalam: kabar Ishaq 'alaihissalam dan peringatan untuk kaum Nabi Luth 'alaihissalam."
+      ],
+      "subtitle": [
+        "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
+        "Ini kisah Nabi Ibrahim a.s.",
+        "Di episode sebelumnya, Nabi Ibrahim a.s. menghancurkan berhala-berhala kaumnya.",
+        "Kaumnya pun berkata: bakarlah dia dan bantulah tuhan-tuhanmu, jika kamu benar-benar hendak bertindak.",
+        "Ucapan itu terdapat dalam Surah Al-Anbiya ayat 68.",
+        "Mereka bersiap membakar Nabi Ibrahim a.s. dengan api yang besar.",
+        "Lalu Allah berfirman kepada api itu.",
+        "Wahai api! Jadilah kamu dingin, dan penyelamat bagi Ibrahim a.s.!",
+        "Api yang biasanya membakar itu pun tunduk pada perintah Tuhannya.",
+        "Itulah firman Allah dalam Surah Al-Anbiya ayat 69.",
+        "Mereka hendak berbuat jahat terhadap Nabi Ibrahim a.s.",
+        "Tetapi Allah menjadikan mereka orang-orang yang paling rugi, dalam ayat 70.",
+        "Lalu apa yang beliau ucapkan saat itu?",
+        "Shahih Bukhari no. 4563 menjawabnya.",
+        "Ibnu 'Abbas r.a. berkata: cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung.",
+        "Kalimat itu diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke dalam api.",
+        "Kalimat itu juga diucapkan Nabi Muhammad ﷺ ketika orang-orang berkata: musuh telah berkumpul.",
+        "Menurut Tafsir Ibnu Katsir, Ibnu 'Abbas menjelaskan makna kata penyelamat.",
+        "Tanpa kata itu, dinginnya api pun bisa menyakiti beliau.",
+        "Maka Allah menyebut dingin sekaligus selamat.",
+        "Hikmahnya: saat semua jalan seakan tertutup, cukuplah Allah sebagai sandaran.",
+        "Bahkan api pun tunduk kepada perintah-Nya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Tamu Nabi Ibrahim a.s.: kabar Ishaq a.s. dan peringatan untuk kaum Nabi Luth a.s."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Wahai api, jadilah dingin!",
+          "visual": "api"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Al-Anbiya: 68",
+          "visual": "quran"
+        },
+        {
+          "t": "0:24",
+          "teks": "QS. Al-Anbiya: 69",
+          "visual": "quran"
+        },
+        {
+          "t": "0:40",
+          "teks": "QS. Al-Anbiya: 70",
+          "visual": "quran"
+        },
+        {
+          "t": "0:52",
+          "teks": "HR. Bukhari no. 4563 (shahih)",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:20",
+          "teks": "Cukuplah Allah sebagai sandaran",
+          "visual": "bintang"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 4,
+          "surah": 21,
+          "ayat": 68,
+          "rujukan": "QS. Al-Anbiya: 68"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 7,
+          "surah": 21,
+          "ayat": 69,
+          "rujukan": "QS. Al-Anbiya: 69"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 9,
+          "surah": 21,
+          "ayat": 69,
+          "rujukan": "QS. Al-Anbiya: 69"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 11,
+          "surah": 21,
+          "ayat": 70,
+          "rujukan": "QS. Al-Anbiya: 70"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 1,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with a soft golden glow of light on the sand"
+        },
+        {
+          "kalimat": 2,
+          "nabi": true,
+          "3d": "malam",
+          "prompt": "A calm night sky over a desert, a gentle golden glow of light on a hill"
+        },
+        {
+          "kalimat": 3,
+          "nabi": true,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 5,
+          "nabi": true,
+          "3d": "istana",
+          "prompt": "A grand stone palace on a hill at dusk with a soft golden glow of light below"
+        },
+        {
+          "kalimat": 6,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 7,
+          "nabi": true,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 8,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "nabi": true,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 11,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 12,
+          "nabi": true,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 13,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 15,
+          "nabi": true,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 16,
+          "nabi": true,
+          "3d": "madinah",
+          "prompt": "An ancient town of mud-brick houses and palm trees at dusk, a soft golden glow of light"
+        },
+        {
+          "kalimat": 17,
+          "nabi": true,
+          "3d": "kitab",
+          "prompt": "A stack of hadith books beside a small oil lamp"
+        },
+        {
+          "kalimat": 19,
+          "nabi": true,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 20,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars over a quiet desert, a soft golden glow of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "api",
+          "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
+        },
+        {
+          "kalimat": 22,
+          "nabi": true,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with a soft golden glow of light on the sand"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Api Menyala Besar, Lalu Allah Berfirman: Jadilah Dingin! | Kisah Para Nabi Eps 11 #Shorts",
+        "deskripsi": "Kaum Nabi Ibrahim a.s. hendak membakar beliau, tetapi Allah memerintahkan api menjadi dingin dan penyelamat baginya (QS. Al-Anbiya: 68-70). Dalam hadits shahih, Ibnu 'Abbas menyebut kalimat \"Hasbunallahu wa ni'mal wakil\" diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke api. Hikmah: saat semua jalan tertutup, cukuplah Allah sebagai sandaran.\n\nEpisode sebelumnya: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan. Berikutnya: Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.\n\nDalil: QS. Al-Anbiya 68-70 (terjemah Kemenag); HR. Bukhari no. 4563 dari Ibnu 'Abbas (shahih).\nSumber: sunnah.com, sounah.com, Almanhaj, Muslim.or.id, Tafsir Ibnu Katsir (ibnukatsironline), tafsirweb.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi ibrahim",
+          "nabi ibrahim dibakar",
+          "surah al anbiya",
+          "hasbunallah wa nikmal wakil",
+          "tawakal",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Ibrahim a.s. dan api yang menjadi dingin, QS. Al-Anbiya: 68-70 dan HR. Bukhari no. 4563. Kisah Para Nabi episode 11.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Shahih al-Bukhari no. 4563 (Kitab Tafsir), dari Ibnu 'Abbas, shahih - Sunnah.com",
+          "url": "https://sunnah.com/bukhari:4563"
+        },
+        {
+          "nama": "Shahih al-Bukhari no. 4563 - sounah.com",
+          "url": "https://sounah.com/en/hadith/3827/"
+        },
+        {
+          "nama": "Hasbunallah wa Ni'mal Wakiil (HR. Bukhari dari Ibnu 'Abbas) - Muslim.or.id",
+          "url": "https://muslim.or.id/7790-hasbunallah-wa-nimal-wakiil.html"
+        },
+        {
+          "nama": "Doa Saat Khawatir Hal Buruk Menimpa (HR. Bukhari no. 4563) - Almanhaj",
+          "url": "https://almanhaj.or.id/9745-doa-saat-khawatir-hal-buruk-menimpa.html"
+        },
+        {
+          "nama": "Tafsir Surat Al-Anbiya ayat 68-70 - Tafsir Ibnu Katsir (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/07/tafsir-surat-al-anbiya-ayat-68-70.html"
+        },
+        {
+          "nama": "Surat Al-Anbiya ayat 69 terjemah dan tafsir - tafsirweb",
+          "url": "https://tafsirweb.com/5581-surat-al-anbiya-ayat-69.html"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-02-para-nabi-eps-11-wahai-api-jadilah-dingi.mp4",
+      "poster": "video/sirah/2026-12-17/02-para-nabi-eps-11-wahai-api-jadilah-dingi.jpg",
+      "video_durasi": 97.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
-     "waktu": "0:20-1:00",
-     "narasi": "Dalil dan konflik utama",
-     "visual": "Kartu ayat dan suasana tempat",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "TIPU DAYA"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "1:00-1:40",
-     "narasi": "Klimaks dan jawaban",
-     "visual": "Puncak kisah sesuai ayat",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "BERBICARA"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:40-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Renungan dan teaser",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "ALLAH"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
+      "episode": 12,
+      "musim": 3,
+      "judul_episode": "Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.",
+      "judul": "Para Nabi Eps 12: Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.",
+      "hook": {
+        "judul": "Tamu Menolak Hidangan, Lalu Datang Kabar Besar",
+        "tiga_detik": "Tamu itu menolak hidangan Nabi Ibrahim 'alaihissalam.",
+        "layar": "TAMU YANG MENOLAK HIDANGAN",
+        "visual": "A quiet desert tent at dusk, a soft golden glow of light beside it"
+      },
+      "judul_alternatif": [
+        "Kabar Gembira di Balik Tamu yang Tak Mau Makan",
+        "Kabar Ishaq a.s. dan Peringatan yang Menyertainya",
+        "Tamu Nabi Ibrahim a.s.: Rahmat dan Peringatan Datang Bersamaan",
+        "Mengapa Tamu Itu Tidak Menyentuh Hidangan?"
+      ],
+      "hook_alternatif": [
+        "Hidangan sudah siap, tetapi para tamu tidak menyentuhnya.",
+        "Kabar gembira itu datang bersama sebuah peringatan.",
+        "Beliau sudah tua, namun kabar itu tetap datang.",
+        "Satu kunjungan, dua kabar yang berbeda."
+      ],
+      "hook_layar": "TAMU YANG MENOLAK HIDANGAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "A quiet desert tent at dusk, a soft golden glow of light beside it",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "TAMU"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Konteks, sambungan episode, tamu datang dan hidangan",
+          "visual": "Gurun dan tenda, cahaya lembut",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "HIDANGAN"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:20-0:55",
+          "narasi": "Kabar gembira tentang Ishaq a.s. dan Ya'qub a.s.",
+          "visual": "Kartu ayat, mihrab, langit berbintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ISHAQ",
+            "KABAR GEMBIRA"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "0:55-1:35",
+          "narasi": "Peringatan untuk kaum Nabi Luth a.s. dan azab sesuai ayat",
+          "visual": "Awan gelap, malam, subuh",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SUBUH",
+            "PERINGATAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:35-end",
+          "narasi": "Hikmah dan teaser episode berikutnya",
+          "visual": "Tasbih dan wadah air di lembah",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "RAHMAT"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "TAMU",
+        "HIDANGAN",
+        "ISHAQ",
+        "KABAR GEMBIRA",
+        "SUBUH",
+        "PERINGATAN",
+        "RAHMAT"
+      ],
+      "alasan_menarik": "Dua kabar datang dalam satu kunjungan: kabar gembira bagi keluarga Nabi Ibrahim a.s. dan peringatan bagi kaum Nabi Luth a.s.; hook berupa tamu yang menolak hidangan membuat penasaran dan semua isinya dari ayat.",
+      "catatan_verifikasi": "Dalil: QS. Hud 69-83, QS. Al-Hijr 51-77 (hanya 56 dan 77 yang dikutip kartu), QS. Al-A'raf 80 (terjemah Kemenag; teks Arab otomatis dari database; redaksi terjemah antar edisi Kemenag sedikit berbeda, mis. 'Selamat'/'salam' di Hud 69 dan 'akhir malam'/'sebagian malam' di Hud 81, naskah memakai bentuk netral). Nama istri Nabi Ibrahim a.s. tidak disebut di ayat; Tafsir Ibnu Katsir menyebut Sarah, tetapi naskah memakai 'istri beliau'. Tafsir Ibnu Katsir menguatkan bahwa kabar gembira di Hud 69 adalah kabar kelahiran Ishaq a.s.; sebagian ulama menyebut kabar kehancuran kaum Luth. Israiliyat/riwayat non-nash dibuang: jumlah dan nama malaikat tamu (riwayat Jibril, Mikail, Israfil, Rafa'il), tafsir tawa istri beliau versi Wahb bin Munabbih (yang dinilai Ibnu Katsir bertentangan dengan konteks), perincian jamuan, dan rincian perbuatan kaum Luth (sengaja tidak diuraikan). Azab hanya dinarasikan sesuai Hud 82. Malaikat hanya disebut di narasi. Kalimat hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurutmu, apa pelajaran dari kabar rahmat yang datang kepada Nabi Ibrahim a.s. di usia senja?",
+      "durasi_detik": 124,
+      "naskah_vo": [
+        "Tamu itu menolak hidangan Nabi Ibrahim 'alaihissalam.",
+        "Ini kisah tamu Nabi Ibrahim 'alaihissalam.",
+        "Di episode sebelumnya, Allah menjadikan api dingin dan selamat bagi Nabi Ibrahim 'alaihissalam.",
+        "Suatu hari, para malaikat datang kepada beliau membawa kabar gembira.",
+        "Mereka memberi salam, dan beliau membalasnya.",
+        "Tak lama, beliau menyuguhkan daging anak sapi yang dipanggang.",
+        "Tetapi tangan para tamu tidak menyentuh hidangan itu.",
+        "Beliau curiga, dan rasa takut pun muncul di hati beliau.",
+        "Para tamu berkata: jangan takut, kami diutus kepada kaum Nabi Luth 'alaihissalam.",
+        "Lalu istri beliau berdiri dan tertawa.",
+        "Kabar gembira pun disampaikan: akan lahir Ishaq 'alaihissalam, dan setelahnya Ya'qub 'alaihissalam.",
+        "Istri beliau heran: mungkinkah ia melahirkan, padahal ia dan suaminya sudah tua?",
+        "Para malaikat menjawab: mengapa heran terhadap ketetapan Allah? Itu rahmat dan berkah bagi kalian.",
+        "Nabi Ibrahim 'alaihissalam berkata: tiada yang putus asa dari rahmat Tuhannya kecuali orang sesat.",
+        "Tapi para tamu itu membawa satu tugas lagi.",
+        "Setelah rasa takut hilang, beliau berbicara dengan para malaikat tentang kaum Nabi Luth 'alaihissalam.",
+        "Allah menyifati beliau sebagai orang yang penyantun, lembut hati, dan suka kembali kepada-Nya.",
+        "Namun datang jawaban: urusan itu telah ditetapkan Tuhanmu, dan azab tidak dapat ditolak.",
+        "Kaum Nabi Luth 'alaihissalam melakukan perbuatan keji yang belum pernah dilakukan siapa pun.",
+        "Ketika para tamu datang kepada Nabi Luth 'alaihissalam, beliau bersedih dan merasa sempit dadanya.",
+        "Para tamu berkata: kami utusan Tuhanmu; pergilah bersama keluargamu pada malam hari, kecuali istrimu.",
+        "Waktu yang dijanjikan adalah subuh, dan subuh itu sudah dekat.",
+        "Maka ketika ketetapan Allah datang, negeri itu dijungkirbalikkan dan dihujani batu dari tanah terbakar.",
+        "Itu tanda yang nyata bagi orang-orang yang beriman.",
+        "Hikmahnya: rahmat Allah tak pernah terlambat, dan peringatan-Nya mengajak kita kembali kepada-Nya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hajar dan bayi Ismail 'alaihissalam di lembah tandus: lahirnya air Zamzam."
+      ],
+      "subtitle": [
+        "Tamu itu menolak hidangan Nabi Ibrahim a.s.",
+        "Ini kisah tamu Nabi Ibrahim a.s.",
+        "Di episode sebelumnya, Allah menjadikan api dingin dan selamat bagi Nabi Ibrahim a.s.",
+        "Suatu hari, para malaikat datang kepada beliau membawa kabar gembira.",
+        "Mereka memberi salam, dan beliau membalasnya.",
+        "Tak lama, beliau menyuguhkan daging anak sapi yang dipanggang.",
+        "Tetapi tangan para tamu tidak menyentuh hidangan itu.",
+        "Beliau curiga, dan rasa takut pun muncul di hati beliau.",
+        "Para tamu berkata: jangan takut, kami diutus kepada kaum Nabi Luth a.s.",
+        "Lalu istri beliau berdiri dan tertawa.",
+        "Kabar gembira pun disampaikan: akan lahir Ishaq a.s., dan setelahnya Ya'qub a.s.",
+        "Istri beliau heran: mungkinkah ia melahirkan, padahal ia dan suaminya sudah tua?",
+        "Para malaikat menjawab: mengapa heran terhadap ketetapan Allah? Itu rahmat dan berkah bagi kalian.",
+        "Nabi Ibrahim a.s. berkata: tiada yang putus asa dari rahmat Tuhannya kecuali orang sesat.",
+        "Tapi para tamu itu membawa satu tugas lagi.",
+        "Setelah rasa takut hilang, beliau berbicara dengan para malaikat tentang kaum Nabi Luth a.s.",
+        "Allah menyifati beliau sebagai orang yang penyantun, lembut hati, dan suka kembali kepada-Nya.",
+        "Namun datang jawaban: urusan itu telah ditetapkan Tuhanmu, dan azab tidak dapat ditolak.",
+        "Kaum Nabi Luth a.s. melakukan perbuatan keji yang belum pernah dilakukan siapa pun.",
+        "Ketika para tamu datang kepada Nabi Luth a.s., beliau bersedih dan merasa sempit dadanya.",
+        "Para tamu berkata: kami utusan Tuhanmu; pergilah bersama keluargamu pada malam hari, kecuali istrimu.",
+        "Waktu yang dijanjikan adalah subuh, dan subuh itu sudah dekat.",
+        "Maka ketika ketetapan Allah datang, negeri itu dijungkirbalikkan dan dihujani batu dari tanah terbakar.",
+        "Itu tanda yang nyata bagi orang-orang yang beriman.",
+        "Hikmahnya: rahmat Allah tak pernah terlambat, dan peringatan-Nya mengajak kita kembali kepada-Nya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Hajar dan bayi Ismail a.s. di lembah tandus: lahirnya air Zamzam."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Tamu yang menolak hidangan",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:10",
+          "teks": "QS. Hud: 69-70",
+          "visual": "quran"
+        },
+        {
+          "t": "0:25",
+          "teks": "QS. Hud: 71-73",
+          "visual": "quran"
+        },
+        {
+          "t": "0:45",
+          "teks": "QS. Al-Hijr: 56",
+          "visual": "quran"
+        },
+        {
+          "t": "1:00",
+          "teks": "QS. Hud: 76 & Al-A'raf: 80",
+          "visual": "quran"
+        },
+        {
+          "t": "1:20",
+          "teks": "QS. Hud: 77-82",
+          "visual": "quran"
+        },
+        {
+          "t": "1:40",
+          "teks": "Rahmat Allah tak pernah terlambat",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 5,
+          "surah": 11,
+          "ayat": 69,
+          "rujukan": "QS. Hud: 69"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 8,
+          "surah": 11,
+          "ayat": 70,
+          "rujukan": "QS. Hud: 70"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 10,
+          "surah": 11,
+          "ayat": 71,
+          "rujukan": "QS. Hud: 71"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 11,
+          "surah": 11,
+          "ayat": 72,
+          "rujukan": "QS. Hud: 72"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 12,
+          "surah": 11,
+          "ayat": 73,
+          "rujukan": "QS. Hud: 73"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 13,
+          "surah": 15,
+          "ayat": 56,
+          "rujukan": "QS. Al-Hijr: 56"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 16,
+          "surah": 11,
+          "ayat": [
+            74,
+            75
+          ],
+          "rujukan": "QS. Hud: 74-75"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 11,
+          "ayat": 76,
+          "rujukan": "QS. Hud: 76"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 7,
+          "ayat": 80,
+          "rujukan": "QS. Al-A'raf: 80"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 19,
+          "surah": 11,
+          "ayat": 77,
+          "rujukan": "QS. Hud: 77"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 21,
+          "surah": 11,
+          "ayat": 81,
+          "rujukan": "QS. Hud: 81"
+        },
+        {
+          "kalimat": 22,
+          "sampai_kalimat": 22,
+          "surah": 11,
+          "ayat": 82,
+          "rujukan": "QS. Hud: 82"
+        },
+        {
+          "kalimat": 23,
+          "sampai_kalimat": 23,
+          "surah": 15,
+          "ayat": 77,
+          "rujukan": "QS. Al-Hijr: 77"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "gurun",
+          "nabi": true,
+          "prompt": "A quiet desert tent at dusk, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 1,
+          "3d": "bintang",
+          "nabi": true,
+          "prompt": "A night sky with a bright star over a quiet desert, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 2,
+          "3d": "api",
+          "nabi": true,
+          "prompt": "A great fire burning down to a green garden, a gentle golden glow of light"
+        },
+        {
+          "kalimat": 3,
+          "3d": "gurun",
+          "nabi": true,
+          "prompt": "A desert at midday with distant dunes, a soft golden glow of light near a tent"
+        },
+        {
+          "kalimat": 5,
+          "3d": "malam",
+          "nabi": true,
+          "prompt": "A tent at night with a warm oil lamp and a golden glow of light"
+        },
+        {
+          "kalimat": 7,
+          "3d": "bintang",
+          "nabi": true,
+          "prompt": "A dark sky with stars above a desert camp, a soft golden glow of light"
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A quiet desert night with a single tent and a warm lamp"
+        },
+        {
+          "kalimat": 10,
+          "3d": "mihrab",
+          "nabi": true,
+          "prompt": "A mihrab with a hanging lantern and fruit, a soft golden glow of light"
+        },
+        {
+          "kalimat": 11,
+          "3d": "bintang",
+          "prompt": "A night sky with many stars over a calm desert"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 14,
+          "3d": "gurun",
+          "prompt": "A vast desert under a darkening sky"
+        },
+        {
+          "kalimat": 15,
+          "3d": "malam",
+          "nabi": true,
+          "prompt": "A desert night with a lamp and a soft golden glow of light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand glowing softly, a golden glow of light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "badai",
+          "prompt": "Dark clouds and wind-blown sand over a distant ancient town"
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "nabi": true,
+          "prompt": "A night over a quiet stone house, a soft golden glow of light at its door"
+        },
+        {
+          "kalimat": 20,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand glowing softly, a golden glow of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "bintang",
+          "prompt": "A night sky slowly turning to dawn over the desert"
+        },
+        {
+          "kalimat": 22,
+          "3d": "badai",
+          "prompt": "A heavy storm of dark clouds and sand over a distant plain"
+        },
+        {
+          "kalimat": 24,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 25,
+          "3d": "wadah",
+          "nabi": true,
+          "prompt": "A water jar with ripples in a desert valley, a soft golden glow of light"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Tamu Menolak Hidangan, Lalu Datang Kabar Besar | Kisah Para Nabi Eps 12 #Shorts",
+        "deskripsi": "Para malaikat datang kepada Nabi Ibrahim a.s. membawa kabar gembira kelahiran Ishaq a.s. dan Ya'qub a.s., sekaligus kabar peringatan untuk kaum Nabi Luth a.s. (QS. Hud: 69-83; QS. Al-Hijr: 51-77). Hikmah: rahmat Allah tak pernah terlambat dan peringatan-Nya mengajak kita kembali kepada-Nya.\n\nEpisode sebelumnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar. Berikutnya: Hajar dan bayi Ismail a.s. di lembah tandus: lahirnya air Zamzam.\n\nDalil: QS. Hud 69-83, QS. Al-Hijr 51-77, QS. Al-A'raf 80 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir (Quran.com & ibnukatsironline), Qur'an NU Online, Tafsir Kemenag (tafsirweb).",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi ibrahim",
+          "tamu nabi ibrahim",
+          "kisah nabi luth",
+          "nabi ishaq",
+          "surah hud",
+          "surah al hijr",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay",
+          "kisah islami"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Tamu Nabi Ibrahim a.s., kabar Ishaq a.s., dan peringatan bagi kaum Nabi Luth a.s., QS. Hud: 69-83. Kisah Para Nabi episode 12.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Ibnu Katsir Surah Hud ayat 69 - Quran.com",
+          "url": "https://quran.com/hud/69/tafsirs/ar-tafsir-ibn-kathir"
+        },
+        {
+          "nama": "Tafsir Surat Hud ayat 69-73 - Tafsir Ibnu Katsir (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-hud-ayat-69-73.html"
+        },
+        {
+          "nama": "Surat Hud Ayat 69 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/hud/69"
+        },
+        {
+          "nama": "Surat Hud Ayat 81 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/hud/81"
+        },
+        {
+          "nama": "Tafsir Surat Hud Ayat 81 - Kemenag RI (litequran)",
+          "url": "https://litequran.net/hud/81"
+        },
+        {
+          "nama": "Surat Al-Hijr Ayat 51 Arab, Latin, Terjemah dan Tafsir - tafsirweb",
+          "url": "https://tafsirweb.com/4201-surat-al-hijr-ayat-51.html"
+        }
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/sirah-03-para-nabi-eps-12-tamu-nabi-ibrahim-a-s-k.mp4",
+      "poster": "video/sirah/2026-12-17/03-para-nabi-eps-12-tamu-nabi-ibrahim-a-s-k.jpg",
+      "video_durasi": 121.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
-   ],
-   "kata_penting": [
-    "BERHALA",
-    "PETUNJUK",
-    "TIPU DAYA",
-    "BERBICARA",
-    "ALLAH"
-   ],
-   "alasan_menarik": "Pertanyaan sederhana kepada berhala yang diam dan jawaban kaumnya yang menunduk membuat penasaran sampai akhir; seluruhnya dari QS. Al-Anbiya 51-67 dan Ash-Shaffat 83-96.",
-   "catatan_verifikasi": "Dalil: QS. Al-Anbiya 51-67 dan QS. Ash-Shaffat 85-87, 91-96 (terjemah Kemenag; teks Arab otomatis). Ucapan Nabi Ibrahim a.s. dan kaumnya hanya dikutip dari ayat. Dibuang karena tidak ada di nash/israiliyat: kapak, kapak di leher/tangan berhala besar, nama ayah (Azar; ulama berbeda soal nama/hubungan), hari raya tertentu, jumlah berhala, nama raja, serta kisah masa kecil. Jawaban 'yang besar yang melakukannya' (21:63) dijelaskan 'menurut sebagian mufassir' sebagai hujah/sindiran agar mereka sadar, bukan pengakuan bohong. Ash-Shaffat 88-89 ('memandang bintang, sesungguhnya aku sakit') sengaja tidak dimasukkan karena penafsirannya beragam (alasan tidak ikut keluar, sindiran, dsb.) dan tidak perlu untuk alur singkat. Dibakarnya beliau (21:68-70) tidak dikisahkan di sini; hanya teaser judul episode berikutnya. Catatan: sumber dibaca lewat hasil WebSearch; halaman Kemenag resmi dan beberapa situs tafsir tidak dapat dibuka dari sesi ini, sehingga kutipan terjemah perlu dicek ulang saat render terhadap database Al-Qur'an Kemenag. Hikmah adalah refleksi penulis.",
-   "skor_viral": 9,
-   "jam_posting": "04:45",
-   "komentar_pin": "Menurutmu, kenapa kaumnya akhirnya menundukkan kepala? Tulis di komentar.",
-   "durasi_detik": 121,
-   "naskah_vo": [
-    "Semua berhala hancur, kecuali yang terbesar.",
-    "Ini kisah Nabi Ibrahim 'alaihissalam.",
-    "Di episode sebelumnya, Nabi Ibrahim 'alaihissalam menunjukkan bahwa benda-benda langit tidak layak disembah.",
-    "Allah telah memberi petunjuk kepada Nabi Ibrahim 'alaihissalam sebelumnya, dan Dia mengetahui keadaannya.",
-    "Beliau bertanya kepada ayahnya dan kaumnya: patung-patung apakah ini yang kamu tekun menyembahnya?",
-    "Mereka menjawab: kami mendapati bapak-bapak kami menyembahnya.",
-    "Beliau berkata: sungguh, kamu dan bapak-bapakmu berada dalam kesesatan yang nyata.",
-    "Beliau juga bertanya: maka bagaimana anggapanmu terhadap Tuhan seluruh alam?",
-    "Beliau bersumpah: demi Allah, aku akan melakukan tipu daya terhadap berhala-berhalamu setelah kamu pergi.",
-    "Beliau mendatangi berhala-berhala itu: mengapa kamu tidak makan? Mengapa kamu tidak menjawab?",
-    "Beliau memukulnya dengan tangan kanan.",
-    "Beliau menghancurkannya berkeping-keping, kecuali yang terbesar, agar mereka kembali bertanya kepadanya.",
-    "Kaumnya datang bergegas dan berkata: siapakah yang melakukan ini terhadap tuhan-tuhan kami?",
-    "Mereka teringat seorang pemuda yang mencela berhala-berhala itu, yaitu Ibrahim 'alaihissalam.",
-    "Mereka membawanya ke hadapan orang banyak dan bertanya: apakah engkau yang melakukan ini?",
-    "Beliau menjawab: sebenarnya yang besar di antara mereka inilah yang melakukannya.",
-    "Maka tanyakanlah kepada mereka, jika mereka dapat berbicara.",
-    "Menurut sebagian mufassir, ini hujah agar mereka sadar bahwa berhala tidak bisa berbuat apa-apa.",
-    "Mereka pun kembali kepada kesadaran, lalu menundukkan kepala.",
-    "Mereka berkata: engkau pasti tahu bahwa berhala-berhala itu tidak dapat berbicara.",
-    "Beliau berkata: mengapa kamu menyembah selain Allah sesuatu yang tidak memberi manfaat maupun mudarat?",
-    "Celakalah kamu dan apa yang kamu sembah selain Allah! Tidakkah kamu mengerti?",
-    "Beliau bertanya: apakah kamu menyembah patung-patung yang kamu pahat itu?",
-    "Padahal Allah-lah yang menciptakan kamu dan apa yang kamu perbuat.",
-    "Hikmahnya: yang tidak bisa berbicara dan berbuat tak pantas disembah; hanya Allah Pencipta kita.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim 'alaihissalam dibakar."
-   ],
-   "subtitle": [
-    "Semua berhala hancur, kecuali yang terbesar.",
-    "Ini kisah Nabi Ibrahim a.s.",
-    "Di episode sebelumnya, Nabi Ibrahim a.s. menunjukkan bahwa benda-benda langit tidak layak disembah.",
-    "Allah telah memberi petunjuk kepada Nabi Ibrahim a.s. sebelumnya, dan Dia mengetahui keadaannya.",
-    "Beliau bertanya kepada ayahnya dan kaumnya: patung-patung apakah ini yang kamu tekun menyembahnya?",
-    "Mereka menjawab: kami mendapati bapak-bapak kami menyembahnya.",
-    "Beliau berkata: sungguh, kamu dan bapak-bapakmu berada dalam kesesatan yang nyata.",
-    "Beliau juga bertanya: maka bagaimana anggapanmu terhadap Tuhan seluruh alam?",
-    "Beliau bersumpah: demi Allah, aku akan melakukan tipu daya terhadap berhala-berhalamu setelah kamu pergi.",
-    "Beliau mendatangi berhala-berhala itu: mengapa kamu tidak makan? Mengapa kamu tidak menjawab?",
-    "Beliau memukulnya dengan tangan kanan.",
-    "Beliau menghancurkannya berkeping-keping, kecuali yang terbesar, agar mereka kembali bertanya kepadanya.",
-    "Kaumnya datang bergegas dan berkata: siapakah yang melakukan ini terhadap tuhan-tuhan kami?",
-    "Mereka teringat seorang pemuda yang mencela berhala-berhala itu, yaitu Ibrahim a.s..",
-    "Mereka membawanya ke hadapan orang banyak dan bertanya: apakah engkau yang melakukan ini?",
-    "Beliau menjawab: sebenarnya yang besar di antara mereka inilah yang melakukannya.",
-    "Maka tanyakanlah kepada mereka, jika mereka dapat berbicara.",
-    "Menurut sebagian mufassir, ini hujah agar mereka sadar bahwa berhala tidak bisa berbuat apa-apa.",
-    "Mereka pun kembali kepada kesadaran, lalu menundukkan kepala.",
-    "Mereka berkata: engkau pasti tahu bahwa berhala-berhala itu tidak dapat berbicara.",
-    "Beliau berkata: mengapa kamu menyembah selain Allah sesuatu yang tidak memberi manfaat maupun mudarat?",
-    "Celakalah kamu dan apa yang kamu sembah selain Allah! Tidakkah kamu mengerti?",
-    "Beliau bertanya: apakah kamu menyembah patung-patung yang kamu pahat itu?",
-    "Padahal Allah-lah yang menciptakan kamu dan apa yang kamu perbuat.",
-    "Hikmahnya: yang tidak bisa berbicara dan berbuat tak pantas disembah; hanya Allah Pencipta kita.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Berhala hancur, kecuali satu",
-     "visual": "gurun"
-    },
-    {
-     "t": "0:15",
-     "teks": "QS. Al-Anbiya: 51-54",
-     "visual": "quran"
-    },
-    {
-     "t": "0:40",
-     "teks": "QS. Al-Anbiya: 57-58",
-     "visual": "malam"
-    },
-    {
-     "t": "1:00",
-     "teks": "QS. Al-Anbiya: 59-65",
-     "visual": "manusia"
-    },
-    {
-     "t": "1:25",
-     "teks": "QS. Ash-Shaffat: 95-96",
-     "visual": "quran"
-    },
-    {
-     "t": "1:45",
-     "teks": "Hanya Allah yang menciptakan",
-     "visual": "renungan"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 3,
-     "sampai_kalimat": 3,
-     "surah": 21,
-     "ayat": 51,
-     "rujukan": "QS. Al-Anbiya: 51"
-    },
-    {
-     "kalimat": 4,
-     "sampai_kalimat": 4,
-     "surah": 21,
-     "ayat": 52,
-     "rujukan": "QS. Al-Anbiya: 52"
-    },
-    {
-     "kalimat": 5,
-     "sampai_kalimat": 5,
-     "surah": 21,
-     "ayat": 53,
-     "rujukan": "QS. Al-Anbiya: 53"
-    },
-    {
-     "kalimat": 6,
-     "sampai_kalimat": 6,
-     "surah": 21,
-     "ayat": 54,
-     "rujukan": "QS. Al-Anbiya: 54"
-    },
-    {
-     "kalimat": 7,
-     "sampai_kalimat": 7,
-     "surah": 37,
-     "ayat": 87,
-     "rujukan": "QS. Ash-Shaffat: 87"
-    },
-    {
-     "kalimat": 8,
-     "sampai_kalimat": 8,
-     "surah": 21,
-     "ayat": 57,
-     "rujukan": "QS. Al-Anbiya: 57"
-    },
-    {
-     "kalimat": 9,
-     "sampai_kalimat": 9,
-     "surah": 37,
-     "ayat": [
-      91,
-      92
-     ],
-     "rujukan": "QS. Ash-Shaffat: 91-92"
-    },
-    {
-     "kalimat": 10,
-     "sampai_kalimat": 10,
-     "surah": 37,
-     "ayat": 93,
-     "rujukan": "QS. Ash-Shaffat: 93"
-    },
-    {
-     "kalimat": 11,
-     "sampai_kalimat": 11,
-     "surah": 21,
-     "ayat": 58,
-     "rujukan": "QS. Al-Anbiya: 58"
-    },
-    {
-     "kalimat": 12,
-     "sampai_kalimat": 12,
-     "surah": 21,
-     "ayat": 59,
-     "rujukan": "QS. Al-Anbiya: 59"
-    },
-    {
-     "kalimat": 13,
-     "sampai_kalimat": 13,
-     "surah": 21,
-     "ayat": 60,
-     "rujukan": "QS. Al-Anbiya: 60"
-    },
-    {
-     "kalimat": 14,
-     "sampai_kalimat": 14,
-     "surah": 21,
-     "ayat": [
-      61,
-      62
-     ],
-     "rujukan": "QS. Al-Anbiya: 61-62"
-    },
-    {
-     "kalimat": 15,
-     "sampai_kalimat": 15,
-     "surah": 21,
-     "ayat": 63,
-     "rujukan": "QS. Al-Anbiya: 63"
-    },
-    {
-     "kalimat": 18,
-     "sampai_kalimat": 18,
-     "surah": 21,
-     "ayat": 64,
-     "rujukan": "QS. Al-Anbiya: 64"
-    },
-    {
-     "kalimat": 19,
-     "sampai_kalimat": 19,
-     "surah": 21,
-     "ayat": 65,
-     "rujukan": "QS. Al-Anbiya: 65"
-    },
-    {
-     "kalimat": 20,
-     "sampai_kalimat": 20,
-     "surah": 21,
-     "ayat": 66,
-     "rujukan": "QS. Al-Anbiya: 66"
-    },
-    {
-     "kalimat": 21,
-     "sampai_kalimat": 21,
-     "surah": 21,
-     "ayat": 67,
-     "rujukan": "QS. Al-Anbiya: 67"
-    },
-    {
-     "kalimat": 22,
-     "sampai_kalimat": 22,
-     "surah": 37,
-     "ayat": 95,
-     "rujukan": "QS. Ash-Shaffat: 95"
-    },
-    {
-     "kalimat": 23,
-     "sampai_kalimat": 23,
-     "surah": 37,
-     "ayat": 96,
-     "rujukan": "QS. Ash-Shaffat: 96"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A quiet desert at dawn with a soft golden glow of light before a dark stone temple"
-    },
-    {
-     "kalimat": 1,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky with bright stars over a desert, a soft golden glow of light below"
-    },
-    {
-     "kalimat": 2,
-     "nabi": true,
-     "3d": "bintang",
-     "prompt": "A night sky from star to moon to dawn, a soft golden glow of light below"
-    },
-    {
-     "kalimat": 3,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 4,
-     "nabi": true,
-     "3d": "istana",
-     "prompt": "A great ancient city with stone gates at golden hour, a soft golden glow of light at the gate"
-    },
-    {
-     "kalimat": 6,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A wide desert at sunset with a gentle golden glow of light on the sand"
-    },
-    {
-     "kalimat": 8,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A quiet moonlit night over an ancient city, a soft golden glow of light"
-    },
-    {
-     "kalimat": 9,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A dim silent hall in moonlight with a gentle golden glow of light at the entrance"
-    },
-    {
-     "kalimat": 11,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "Broken stone pieces on a dark floor in dim lantern light, a soft golden glow of light"
-    },
-    {
-     "kalimat": 12,
-     "3d": "manusia",
-     "prompt": "A small distant crowd in indigo and green robes hurrying toward an ancient city"
-    },
-    {
-     "kalimat": 13,
-     "nabi": true,
-     "3d": "istana",
-     "prompt": "An ancient stone square at dusk with a gentle golden glow of light"
-    },
-    {
-     "kalimat": 14,
-     "nabi": true,
-     "3d": "istana",
-     "prompt": "A grand ancient courtyard with tall pillars at dusk, a soft golden glow of light"
-    },
-    {
-     "kalimat": 15,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A quiet torchlit night in an ancient courtyard, a soft golden glow of light"
-    },
-    {
-     "kalimat": 17,
-     "3d": "kitab",
-     "prompt": "A stack of tafsir books beside a small oil lamp"
-    },
-    {
-     "kalimat": 18,
-     "3d": "manusia",
-     "prompt": "A small distant crowd in dark robes standing quietly in an ancient square"
-    },
-    {
-     "kalimat": 19,
-     "3d": "istana",
-     "prompt": "An ancient courtyard with tall pillars falling quiet at dusk"
-    },
-    {
-     "kalimat": 20,
-     "nabi": true,
-     "3d": "istana",
-     "prompt": "A grand ancient courtyard at sunset, a soft golden glow of light between the pillars"
-    },
-    {
-     "kalimat": 21,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A vast desert under a darkening sky with a soft golden glow of light"
-    },
-    {
-     "kalimat": 22,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky above an ancient city, a soft golden glow of light"
-    },
-    {
-     "kalimat": 23,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 24,
-     "3d": "renungan",
-     "prompt": "A single distant silhouette in dark robes reflecting under a sky with light"
-    },
-    {
-     "kalimat": 25,
-     "nabi": true,
-     "3d": "api",
-     "prompt": "A great fire burning down to a green garden"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Berhala Hancur, Kecuali Satu: Apa yang Terjadi? | Kisah Para Nabi Eps 10 #Shorts",
-    "deskripsi": "Nabi Ibrahim a.s. bertanya kepada kaumnya tentang patung yang mereka sembah, lalu berhala-berhala itu dihancurkan kecuali yang terbesar. Kaumnya akhirnya sadar bahwa berhala tidak dapat berbicara (QS. Al-Anbiya: 51-67; QS. Ash-Shaffat: 83-96). Hikmah: hanya Allah yang menciptakan kita dan perbuatan kita.\n\nEpisode sebelumnya: Nabi Ibrahim a.s. mencari Tuhan: bintang, bulan, matahari. Berikutnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar.\n\nDalil: QS. Al-Anbiya 51-67 dan QS. Ash-Shaffat 85-87, 91-96 (terjemah Kemenag).\nSumber: Quran.com (terjemah Kemenag), Learn Quran Tafsir, Tafsirweb, Quran NU Online, Tafsir Ibnu Katsir (ibnukatsironline).",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi ibrahim",
-     "berhala",
-     "tauhid",
-     "surah al anbiya",
-     "surah ash shaffat",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan, QS. Al-Anbiya: 51-67 & Ash-Shaffat: 83-96. Kisah Para Nabi episode 10.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "QS. Al-Anbiya 57-67 (terjemah Kemenag) - Quran.com",
-     "url": "https://quran.com/id/al-anbya/57-67"
-    },
-    {
-     "nama": "Tafsir Surat Al-Anbiya ayat 60 - Learn Quran Tafsir",
-     "url": "https://tafsir.learn-quran.co/id/surat-21-al-anbiya'/ayat-60"
-    },
-    {
-     "nama": "Surat Al-Anbiya ayat 51 - Tafsirweb (terjemah & tafsir Kemenag/Ibnu Katsir)",
-     "url": "https://tafsirweb.com/5563-surat-al-anbiya-ayat-51.html"
-    },
-    {
-     "nama": "Surat Ash-Shaffat - Quran NU Online",
-     "url": "https://quran.nu.or.id/ash-shaffat"
-    },
-    {
-     "nama": "Tafsir Surat Ash-Shaffat ayat 88-89 - Tafsir Ibnu Katsir (ibnukatsironline)",
-     "url": "http://www.ibnukatsironline.com/2015/10/tafsir-surat-ash-shaffat-ayat-88-89.html"
-    },
-    {
-     "nama": "Tafsir Surat As-Saffat ayat 96 - Learn Quran Tafsir",
-     "url": "https://tafsir.learn-quran.co/id/surat-37-as-saffat/ayat-96"
-    }
-   ]
-  },
-  {
-   "episode": 11,
-   "musim": 3,
-   "judul_episode": "Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar",
-   "judul": "Para Nabi Eps 11: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar",
-   "hook": {
-    "judul": "Api Menyala Besar, Lalu Allah Berfirman: Jadilah Dingin!",
-    "tiga_detik": "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
-    "layar": "WAHAI API, JADILAH DINGIN!",
-    "visual": "A great bonfire burning at night in a rocky valley, flames rising high"
-   },
-   "judul_alternatif": [
-    "Wahai Api, Jadilah Dingin: Kisah Nabi Ibrahim a.s.",
-    "Api Itu Tunduk pada Perintah Allah",
-    "Nabi Ibrahim a.s. Dibakar, Tapi Api Berkata Lain",
-    "Kalimat Tawakal Nabi Ibrahim a.s. di Tengah Api"
-   ],
-   "hook_alternatif": [
-    "Api yang membakar, tapi diperintah menjadi dingin.",
-    "Mereka menyalakan api; Allah punya perintah lain.",
-    "Kalimat apa yang diucapkan di tengah kobaran api?",
-    "Dinginnya api pun bisa menyakitkan, kecuali ini."
-   ],
-   "hook_layar": "WAHAI API, JADILAH DINGIN!",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "A great bonfire burning at night in a rocky valley, flames rising high",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "API"
-     ],
-     "sfx": "-",
-     "musik": "musik menegangkan pelan",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:15",
-     "narasi": "Sambungan episode dan ucapan kaum (QS. 21:68)",
-     "visual": "Gurun senja, kartu ayat",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "BAKARLAH"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:15-0:45",
-     "narasi": "Perintah kepada api (QS. 21:69-70)",
-     "visual": "Api besar dan kartu ayat",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "DINGIN",
-      "SELAMAT"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "push in"
-    },
-    {
-     "waktu": "0:45-1:25",
-     "narasi": "Hadits Bukhari no. 4563 dan penjelasan tafsir",
-     "visual": "Kitab hadits dan api",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "CUKUPLAH ALLAH"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:25-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Langit berbintang",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "SANDARAN"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "API",
-    "BAKARLAH",
-    "DINGIN",
-    "SELAMAT",
-    "CUKUPLAH ALLAH",
-    "SANDARAN"
-   ],
-   "alasan_menarik": "Perintah Allah kepada api adalah momen paling dramatis dalam kisah Nabi Ibrahim a.s. dan langsung dijawab ayat serta hadits shahih; ada pelajaran tawakal yang dekat dengan penonton.",
-   "catatan_verifikasi": "Dalil: QS. Al-Anbiya 68-70 (kutipan mengikuti terjemah Kemenag; teks resmi diambil otomatis saat render, mohon dicek ulang karena situs quran.kemenag.go.id tidak bisa dibuka dari sesi ini dan terjemah di situs-situs pihak ketiga berbeda tipis, mis. 'dan penyelamat' vs 'dan keselamatan'). Hadits: Shahih al-Bukhari no. 4563 (Kitab Tafsir, bab QS. Ali 'Imran: 173), dari Ibnu 'Abbas radhiyallahu 'anhuma: 'Hasbunallah wa ni'mal wakil' diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke api dan oleh Nabi Muhammad ﷺ ketika dikatakan orang-orang telah berkumpul menyerang; derajat shahih (riwayat Bukhari dalam Shahih-nya). Nomor dicocokkan lewat hasil WebSearch di sunnah.com (halaman bukhari:4563), sounah.com, hadithunlocked.com, dan rujukan Almanhaj/Muslim.or.id (situs-situs ini tidak bisa dibuka langsung dari sesi, jadi isi halaman dibaca dari ringkasan hasil pencarian); sebagian situs memakai penomoran lain (USC-MSA Vol 6 Book 60 no. 86; ada situs yang menaruh teks Arab di 4563 dan terjemah Inggris di 4564), nomor Fathul Bari 4563 dipakai sesuai arahan. Penjelasan 'salaman' dari Ibnu 'Abbas dan Abu al-'Aliyah dikutip dari Tafsir Ibnu Katsir dan disebut sebagai tafsir. Detail dibuang karena tidak ada di ayat/hadits shahih (israiliyat/riwayat tanpa sanad jelas): manjanik/katapel, tempat dan lamanya kayu bakar dikumpulkan, Jibril menawarkan bantuan dan mengusap keringat, malaikat hujan, cicak meniup api, api padam di seluruh bumi, nama raja (Namrud), usia beliau, dan percakapan karangan. Nama raja tidak disebut. Hikmah adalah refleksi penulis.",
-   "skor_viral": 9,
-   "jam_posting": "12:30",
-   "komentar_pin": "Kalimat apa yang paling menenangkanmu saat keadaan terasa menyempit? Tulis di komentar.",
-   "durasi_detik": 99,
-   "naskah_vo": [
-    "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
-    "Ini kisah Nabi Ibrahim 'alaihissalam.",
-    "Di episode sebelumnya, Nabi Ibrahim 'alaihissalam menghancurkan berhala-berhala kaumnya.",
-    "Kaumnya pun berkata: bakarlah dia dan bantulah tuhan-tuhanmu, jika kamu benar-benar hendak bertindak.",
-    "Ucapan itu terdapat dalam Surah Al-Anbiya ayat enam puluh delapan.",
-    "Mereka bersiap membakar Nabi Ibrahim 'alaihissalam dengan api yang besar.",
-    "Lalu Allah berfirman kepada api itu.",
-    "Wahai api! Jadilah kamu dingin, dan penyelamat bagi Ibrahim 'alaihissalam!",
-    "Api yang biasanya membakar itu pun tunduk pada perintah Tuhannya.",
-    "Itulah firman Allah dalam Surah Al-Anbiya ayat enam puluh sembilan.",
-    "Mereka hendak berbuat jahat terhadap Nabi Ibrahim 'alaihissalam.",
-    "Tetapi Allah menjadikan mereka orang-orang yang paling rugi, dalam ayat tujuh puluh.",
-    "Lalu apa yang beliau ucapkan saat itu?",
-    "Shahih Bukhari nomor empat ribu lima ratus enam puluh tiga menjawabnya.",
-    "Ibnu 'Abbas radhiyallahu 'anhuma berkata: cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung.",
-    "Kalimat itu diucapkan Nabi Ibrahim 'alaihissalam ketika dilemparkan ke dalam api.",
-    "Kalimat itu juga diucapkan Nabi Muhammad shallallahu 'alaihi wa sallam ketika orang-orang berkata: musuh telah berkumpul.",
-    "Menurut Tafsir Ibnu Katsir, Ibnu 'Abbas menjelaskan makna kata penyelamat.",
-    "Tanpa kata itu, dinginnya api pun bisa menyakiti beliau.",
-    "Maka Allah menyebut dingin sekaligus selamat.",
-    "Hikmahnya: saat semua jalan seakan tertutup, cukuplah Allah sebagai sandaran.",
-    "Bahkan api pun tunduk kepada perintah-Nya.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Tamu Nabi Ibrahim 'alaihissalam: kabar Ishaq 'alaihissalam dan peringatan untuk kaum Nabi Luth 'alaihissalam."
-   ],
-   "subtitle": [
-    "Api menyala besar, lalu Allah berfirman: jadilah dingin!",
-    "Ini kisah Nabi Ibrahim a.s.",
-    "Di episode sebelumnya, Nabi Ibrahim a.s. menghancurkan berhala-berhala kaumnya.",
-    "Kaumnya pun berkata: bakarlah dia dan bantulah tuhan-tuhanmu, jika kamu benar-benar hendak bertindak.",
-    "Ucapan itu terdapat dalam Surah Al-Anbiya ayat 68.",
-    "Mereka bersiap membakar Nabi Ibrahim a.s. dengan api yang besar.",
-    "Lalu Allah berfirman kepada api itu.",
-    "Wahai api! Jadilah kamu dingin, dan penyelamat bagi Ibrahim a.s.!",
-    "Api yang biasanya membakar itu pun tunduk pada perintah Tuhannya.",
-    "Itulah firman Allah dalam Surah Al-Anbiya ayat 69.",
-    "Mereka hendak berbuat jahat terhadap Nabi Ibrahim a.s.",
-    "Tetapi Allah menjadikan mereka orang-orang yang paling rugi, dalam ayat 70.",
-    "Lalu apa yang beliau ucapkan saat itu?",
-    "Shahih Bukhari no. 4563 menjawabnya.",
-    "Ibnu 'Abbas r.a. berkata: cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung.",
-    "Kalimat itu diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke dalam api.",
-    "Kalimat itu juga diucapkan Nabi Muhammad ﷺ ketika orang-orang berkata: musuh telah berkumpul.",
-    "Menurut Tafsir Ibnu Katsir, Ibnu 'Abbas menjelaskan makna kata penyelamat.",
-    "Tanpa kata itu, dinginnya api pun bisa menyakiti beliau.",
-    "Maka Allah menyebut dingin sekaligus selamat.",
-    "Hikmahnya: saat semua jalan seakan tertutup, cukuplah Allah sebagai sandaran.",
-    "Bahkan api pun tunduk kepada perintah-Nya.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Tamu Nabi Ibrahim a.s.: kabar Ishaq a.s. dan peringatan untuk kaum Nabi Luth a.s."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Wahai api, jadilah dingin!",
-     "visual": "api"
-    },
-    {
-     "t": "0:12",
-     "teks": "QS. Al-Anbiya: 68",
-     "visual": "quran"
-    },
-    {
-     "t": "0:24",
-     "teks": "QS. Al-Anbiya: 69",
-     "visual": "quran"
-    },
-    {
-     "t": "0:40",
-     "teks": "QS. Al-Anbiya: 70",
-     "visual": "quran"
-    },
-    {
-     "t": "0:52",
-     "teks": "HR. Bukhari no. 4563 (shahih)",
-     "visual": "kitab"
-    },
-    {
-     "t": "1:20",
-     "teks": "Cukuplah Allah sebagai sandaran",
-     "visual": "bintang"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 3,
-     "sampai_kalimat": 4,
-     "surah": 21,
-     "ayat": 68,
-     "rujukan": "QS. Al-Anbiya: 68"
-    },
-    {
-     "kalimat": 7,
-     "sampai_kalimat": 7,
-     "surah": 21,
-     "ayat": 69,
-     "rujukan": "QS. Al-Anbiya: 69"
-    },
-    {
-     "kalimat": 9,
-     "sampai_kalimat": 9,
-     "surah": 21,
-     "ayat": 69,
-     "rujukan": "QS. Al-Anbiya: 69"
-    },
-    {
-     "kalimat": 10,
-     "sampai_kalimat": 11,
-     "surah": 21,
-     "ayat": 70,
-     "rujukan": "QS. Al-Anbiya: 70"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 1,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A quiet desert at dusk with a soft golden glow of light on the sand"
-    },
-    {
-     "kalimat": 2,
-     "nabi": true,
-     "3d": "malam",
-     "prompt": "A calm night sky over a desert, a gentle golden glow of light on a hill"
-    },
-    {
-     "kalimat": 3,
-     "nabi": true,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 5,
-     "nabi": true,
-     "3d": "istana",
-     "prompt": "A grand stone palace on a hill at dusk with a soft golden glow of light below"
-    },
-    {
-     "kalimat": 6,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 7,
-     "nabi": true,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 8,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 9,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 10,
-     "nabi": true,
-     "3d": "quran",
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 11,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 12,
-     "nabi": true,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 13,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 15,
-     "nabi": true,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 16,
-     "nabi": true,
-     "3d": "madinah",
-     "prompt": "An ancient town of mud-brick houses and palm trees at dusk, a soft golden glow of light"
-    },
-    {
-     "kalimat": 17,
-     "nabi": true,
-     "3d": "kitab",
-     "prompt": "A stack of hadith books beside a small oil lamp"
-    },
-    {
-     "kalimat": 19,
-     "nabi": true,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 20,
-     "3d": "bintang",
-     "prompt": "A night sky full of stars over a quiet desert, a soft golden glow of light"
-    },
-    {
-     "kalimat": 21,
-     "3d": "api",
-     "prompt": "A great bonfire burning at night in a rocky valley, flames rising high"
-    },
-    {
-     "kalimat": 22,
-     "nabi": true,
-     "3d": "gurun",
-     "prompt": "A quiet desert at dusk with a soft golden glow of light on the sand"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Api Menyala Besar, Lalu Allah Berfirman: Jadilah Dingin! | Kisah Para Nabi Eps 11 #Shorts",
-    "deskripsi": "Kaum Nabi Ibrahim a.s. hendak membakar beliau, tetapi Allah memerintahkan api menjadi dingin dan penyelamat baginya (QS. Al-Anbiya: 68-70). Dalam hadits shahih, Ibnu 'Abbas menyebut kalimat \"Hasbunallahu wa ni'mal wakil\" diucapkan Nabi Ibrahim a.s. ketika dilemparkan ke api. Hikmah: saat semua jalan tertutup, cukuplah Allah sebagai sandaran.\n\nEpisode sebelumnya: Nabi Ibrahim a.s. dan berhala-berhala yang dihancurkan. Berikutnya: Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.\n\nDalil: QS. Al-Anbiya 68-70 (terjemah Kemenag); HR. Bukhari no. 4563 dari Ibnu 'Abbas (shahih).\nSumber: sunnah.com, sounah.com, Almanhaj, Muslim.or.id, Tafsir Ibnu Katsir (ibnukatsironline), tafsirweb.",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi ibrahim",
-     "nabi ibrahim dibakar",
-     "surah al anbiya",
-     "hasbunallah wa nikmal wakil",
-     "tawakal",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Nabi Ibrahim a.s. dan api yang menjadi dingin, QS. Al-Anbiya: 68-70 dan HR. Bukhari no. 4563. Kisah Para Nabi episode 11.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Shahih al-Bukhari no. 4563 (Kitab Tafsir), dari Ibnu 'Abbas, shahih - Sunnah.com",
-     "url": "https://sunnah.com/bukhari:4563"
-    },
-    {
-     "nama": "Shahih al-Bukhari no. 4563 - sounah.com",
-     "url": "https://sounah.com/en/hadith/3827/"
-    },
-    {
-     "nama": "Hasbunallah wa Ni'mal Wakiil (HR. Bukhari dari Ibnu 'Abbas) - Muslim.or.id",
-     "url": "https://muslim.or.id/7790-hasbunallah-wa-nimal-wakiil.html"
-    },
-    {
-     "nama": "Doa Saat Khawatir Hal Buruk Menimpa (HR. Bukhari no. 4563) - Almanhaj",
-     "url": "https://almanhaj.or.id/9745-doa-saat-khawatir-hal-buruk-menimpa.html"
-    },
-    {
-     "nama": "Tafsir Surat Al-Anbiya ayat 68-70 - Tafsir Ibnu Katsir (ibnukatsironline)",
-     "url": "http://www.ibnukatsironline.com/2015/07/tafsir-surat-al-anbiya-ayat-68-70.html"
-    },
-    {
-     "nama": "Surat Al-Anbiya ayat 69 terjemah dan tafsir - tafsirweb",
-     "url": "https://tafsirweb.com/5581-surat-al-anbiya-ayat-69.html"
-    }
-   ]
-  },
-  {
-   "episode": 12,
-   "musim": 3,
-   "judul_episode": "Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.",
-   "judul": "Para Nabi Eps 12: Tamu Nabi Ibrahim a.s.: kabar Ishaq dan peringatan untuk kaum Nabi Luth a.s.",
-   "hook": {
-    "judul": "Tamu Menolak Hidangan, Lalu Datang Kabar Besar",
-    "tiga_detik": "Tamu itu menolak hidangan Nabi Ibrahim 'alaihissalam.",
-    "layar": "TAMU YANG MENOLAK HIDANGAN",
-    "visual": "A quiet desert tent at dusk, a soft golden glow of light beside it"
-   },
-   "judul_alternatif": [
-    "Kabar Gembira di Balik Tamu yang Tak Mau Makan",
-    "Kabar Ishaq a.s. dan Peringatan yang Menyertainya",
-    "Tamu Nabi Ibrahim a.s.: Rahmat dan Peringatan Datang Bersamaan",
-    "Mengapa Tamu Itu Tidak Menyentuh Hidangan?"
-   ],
-   "hook_alternatif": [
-    "Hidangan sudah siap, tetapi para tamu tidak menyentuhnya.",
-    "Kabar gembira itu datang bersama sebuah peringatan.",
-    "Beliau sudah tua, namun kabar itu tetap datang.",
-    "Satu kunjungan, dua kabar yang berbeda."
-   ],
-   "hook_layar": "TAMU YANG MENOLAK HIDANGAN",
-   "storyboard": [
-    {
-     "waktu": "0:00-0:03",
-     "narasi": "Hook",
-     "visual": "A quiet desert tent at dusk, a soft golden glow of light beside it",
-     "ganti_scene": "hard cut",
-     "subtitle_besar": [
-      "TAMU"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "0:03-0:20",
-     "narasi": "Konteks, sambungan episode, tamu datang dan hidangan",
-     "visual": "Gurun dan tenda, cahaya lembut",
-     "ganti_scene": "dissolve",
-     "subtitle_besar": [
-      "HIDANGAN"
-     ],
-     "sfx": "-",
-     "musik": "musik tenang",
-     "efek": "pan"
-    },
-    {
-     "waktu": "0:20-0:55",
-     "narasi": "Kabar gembira tentang Ishaq a.s. dan Ya'qub a.s.",
-     "visual": "Kartu ayat, mihrab, langit berbintang",
-     "ganti_scene": "cut",
-     "subtitle_besar": [
-      "ISHAQ",
-      "KABAR GEMBIRA"
-     ],
-     "sfx": "-",
-     "musik": "musik menggantung",
-     "efek": "push in"
-    },
-    {
-     "waktu": "0:55-1:35",
-     "narasi": "Peringatan untuk kaum Nabi Luth a.s. dan azab sesuai ayat",
-     "visual": "Awan gelap, malam, subuh",
-     "ganti_scene": "cross-dissolve",
-     "subtitle_besar": [
-      "SUBUH",
-      "PERINGATAN"
-     ],
-     "sfx": "-",
-     "musik": "musik khusyuk",
-     "efek": "slow zoom"
-    },
-    {
-     "waktu": "1:35-end",
-     "narasi": "Hikmah dan teaser episode berikutnya",
-     "visual": "Tasbih dan wadah air di lembah",
-     "ganti_scene": "fade-out",
-     "subtitle_besar": [
-      "RAHMAT"
-     ],
-     "sfx": "-",
-     "musik": "musik harapan",
-     "efek": "zoom out"
-    }
-   ],
-   "kata_penting": [
-    "TAMU",
-    "HIDANGAN",
-    "ISHAQ",
-    "KABAR GEMBIRA",
-    "SUBUH",
-    "PERINGATAN",
-    "RAHMAT"
-   ],
-   "alasan_menarik": "Dua kabar datang dalam satu kunjungan: kabar gembira bagi keluarga Nabi Ibrahim a.s. dan peringatan bagi kaum Nabi Luth a.s.; hook berupa tamu yang menolak hidangan membuat penasaran dan semua isinya dari ayat.",
-   "catatan_verifikasi": "Dalil: QS. Hud 69-83, QS. Al-Hijr 51-77 (hanya 56 dan 77 yang dikutip kartu), QS. Al-A'raf 80 (terjemah Kemenag; teks Arab otomatis dari database; redaksi terjemah antar edisi Kemenag sedikit berbeda, mis. 'Selamat'/'salam' di Hud 69 dan 'akhir malam'/'sebagian malam' di Hud 81, naskah memakai bentuk netral). Nama istri Nabi Ibrahim a.s. tidak disebut di ayat; Tafsir Ibnu Katsir menyebut Sarah, tetapi naskah memakai 'istri beliau'. Tafsir Ibnu Katsir menguatkan bahwa kabar gembira di Hud 69 adalah kabar kelahiran Ishaq a.s.; sebagian ulama menyebut kabar kehancuran kaum Luth. Israiliyat/riwayat non-nash dibuang: jumlah dan nama malaikat tamu (riwayat Jibril, Mikail, Israfil, Rafa'il), tafsir tawa istri beliau versi Wahb bin Munabbih (yang dinilai Ibnu Katsir bertentangan dengan konteks), perincian jamuan, dan rincian perbuatan kaum Luth (sengaja tidak diuraikan). Azab hanya dinarasikan sesuai Hud 82. Malaikat hanya disebut di narasi. Kalimat hikmah adalah refleksi penulis.",
-   "skor_viral": 8,
-   "jam_posting": "18:30",
-   "komentar_pin": "Menurutmu, apa pelajaran dari kabar rahmat yang datang kepada Nabi Ibrahim a.s. di usia senja?",
-   "durasi_detik": 124,
-   "naskah_vo": [
-    "Tamu itu menolak hidangan Nabi Ibrahim 'alaihissalam.",
-    "Ini kisah tamu Nabi Ibrahim 'alaihissalam.",
-    "Di episode sebelumnya, Allah menjadikan api dingin dan selamat bagi Nabi Ibrahim 'alaihissalam.",
-    "Suatu hari, para malaikat datang kepada beliau membawa kabar gembira.",
-    "Mereka memberi salam, dan beliau membalasnya.",
-    "Tak lama, beliau menyuguhkan daging anak sapi yang dipanggang.",
-    "Tetapi tangan para tamu tidak menyentuh hidangan itu.",
-    "Beliau curiga, dan rasa takut pun muncul di hati beliau.",
-    "Para tamu berkata: jangan takut, kami diutus kepada kaum Nabi Luth 'alaihissalam.",
-    "Lalu istri beliau berdiri dan tertawa.",
-    "Kabar gembira pun disampaikan: akan lahir Ishaq 'alaihissalam, dan setelahnya Ya'qub 'alaihissalam.",
-    "Istri beliau heran: mungkinkah ia melahirkan, padahal ia dan suaminya sudah tua?",
-    "Para malaikat menjawab: mengapa heran terhadap ketetapan Allah? Itu rahmat dan berkah bagi kalian.",
-    "Nabi Ibrahim 'alaihissalam berkata: tiada yang putus asa dari rahmat Tuhannya kecuali orang sesat.",
-    "Tapi para tamu itu membawa satu tugas lagi.",
-    "Setelah rasa takut hilang, beliau berbicara dengan para malaikat tentang kaum Nabi Luth 'alaihissalam.",
-    "Allah menyifati beliau sebagai orang yang penyantun, lembut hati, dan suka kembali kepada-Nya.",
-    "Namun datang jawaban: urusan itu telah ditetapkan Tuhanmu, dan azab tidak dapat ditolak.",
-    "Kaum Nabi Luth 'alaihissalam melakukan perbuatan keji yang belum pernah dilakukan siapa pun.",
-    "Ketika para tamu datang kepada Nabi Luth 'alaihissalam, beliau bersedih dan merasa sempit dadanya.",
-    "Para tamu berkata: kami utusan Tuhanmu; pergilah bersama keluargamu pada malam hari, kecuali istrimu.",
-    "Waktu yang dijanjikan adalah subuh, dan subuh itu sudah dekat.",
-    "Maka ketika ketetapan Allah datang, negeri itu dijungkirbalikkan dan dihujani batu dari tanah terbakar.",
-    "Itu tanda yang nyata bagi orang-orang yang beriman.",
-    "Hikmahnya: rahmat Allah tak pernah terlambat, dan peringatan-Nya mengajak kita kembali kepada-Nya.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Hajar dan bayi Ismail 'alaihissalam di lembah tandus: lahirnya air Zamzam."
-   ],
-   "subtitle": [
-    "Tamu itu menolak hidangan Nabi Ibrahim a.s.",
-    "Ini kisah tamu Nabi Ibrahim a.s.",
-    "Di episode sebelumnya, Allah menjadikan api dingin dan selamat bagi Nabi Ibrahim a.s.",
-    "Suatu hari, para malaikat datang kepada beliau membawa kabar gembira.",
-    "Mereka memberi salam, dan beliau membalasnya.",
-    "Tak lama, beliau menyuguhkan daging anak sapi yang dipanggang.",
-    "Tetapi tangan para tamu tidak menyentuh hidangan itu.",
-    "Beliau curiga, dan rasa takut pun muncul di hati beliau.",
-    "Para tamu berkata: jangan takut, kami diutus kepada kaum Nabi Luth a.s.",
-    "Lalu istri beliau berdiri dan tertawa.",
-    "Kabar gembira pun disampaikan: akan lahir Ishaq a.s., dan setelahnya Ya'qub a.s.",
-    "Istri beliau heran: mungkinkah ia melahirkan, padahal ia dan suaminya sudah tua?",
-    "Para malaikat menjawab: mengapa heran terhadap ketetapan Allah? Itu rahmat dan berkah bagi kalian.",
-    "Nabi Ibrahim a.s. berkata: tiada yang putus asa dari rahmat Tuhannya kecuali orang sesat.",
-    "Tapi para tamu itu membawa satu tugas lagi.",
-    "Setelah rasa takut hilang, beliau berbicara dengan para malaikat tentang kaum Nabi Luth a.s.",
-    "Allah menyifati beliau sebagai orang yang penyantun, lembut hati, dan suka kembali kepada-Nya.",
-    "Namun datang jawaban: urusan itu telah ditetapkan Tuhanmu, dan azab tidak dapat ditolak.",
-    "Kaum Nabi Luth a.s. melakukan perbuatan keji yang belum pernah dilakukan siapa pun.",
-    "Ketika para tamu datang kepada Nabi Luth a.s., beliau bersedih dan merasa sempit dadanya.",
-    "Para tamu berkata: kami utusan Tuhanmu; pergilah bersama keluargamu pada malam hari, kecuali istrimu.",
-    "Waktu yang dijanjikan adalah subuh, dan subuh itu sudah dekat.",
-    "Maka ketika ketetapan Allah datang, negeri itu dijungkirbalikkan dan dihujani batu dari tanah terbakar.",
-    "Itu tanda yang nyata bagi orang-orang yang beriman.",
-    "Hikmahnya: rahmat Allah tak pernah terlambat, dan peringatan-Nya mengajak kita kembali kepada-Nya.",
-    "Subscribe Glitchplay dan nantikan episode berikutnya: Hajar dan bayi Ismail a.s. di lembah tandus: lahirnya air Zamzam."
-   ],
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "Tamu yang menolak hidangan",
-     "visual": "gurun"
-    },
-    {
-     "t": "0:10",
-     "teks": "QS. Hud: 69-70",
-     "visual": "quran"
-    },
-    {
-     "t": "0:25",
-     "teks": "QS. Hud: 71-73",
-     "visual": "quran"
-    },
-    {
-     "t": "0:45",
-     "teks": "QS. Al-Hijr: 56",
-     "visual": "quran"
-    },
-    {
-     "t": "1:00",
-     "teks": "QS. Hud: 76 & Al-A'raf: 80",
-     "visual": "quran"
-    },
-    {
-     "t": "1:20",
-     "teks": "QS. Hud: 77-82",
-     "visual": "quran"
-    },
-    {
-     "t": "1:40",
-     "teks": "Rahmat Allah tak pernah terlambat",
-     "visual": "tasbih"
-    }
-   ],
-   "ayat_layar": [
-    {
-     "kalimat": 3,
-     "sampai_kalimat": 5,
-     "surah": 11,
-     "ayat": 69,
-     "rujukan": "QS. Hud: 69"
-    },
-    {
-     "kalimat": 6,
-     "sampai_kalimat": 8,
-     "surah": 11,
-     "ayat": 70,
-     "rujukan": "QS. Hud: 70"
-    },
-    {
-     "kalimat": 9,
-     "sampai_kalimat": 10,
-     "surah": 11,
-     "ayat": 71,
-     "rujukan": "QS. Hud: 71"
-    },
-    {
-     "kalimat": 11,
-     "sampai_kalimat": 11,
-     "surah": 11,
-     "ayat": 72,
-     "rujukan": "QS. Hud: 72"
-    },
-    {
-     "kalimat": 12,
-     "sampai_kalimat": 12,
-     "surah": 11,
-     "ayat": 73,
-     "rujukan": "QS. Hud: 73"
-    },
-    {
-     "kalimat": 13,
-     "sampai_kalimat": 13,
-     "surah": 15,
-     "ayat": 56,
-     "rujukan": "QS. Al-Hijr: 56"
-    },
-    {
-     "kalimat": 15,
-     "sampai_kalimat": 16,
-     "surah": 11,
-     "ayat": [
-      74,
-      75
-     ],
-     "rujukan": "QS. Hud: 74-75"
-    },
-    {
-     "kalimat": 17,
-     "sampai_kalimat": 17,
-     "surah": 11,
-     "ayat": 76,
-     "rujukan": "QS. Hud: 76"
-    },
-    {
-     "kalimat": 18,
-     "sampai_kalimat": 18,
-     "surah": 7,
-     "ayat": 80,
-     "rujukan": "QS. Al-A'raf: 80"
-    },
-    {
-     "kalimat": 19,
-     "sampai_kalimat": 19,
-     "surah": 11,
-     "ayat": 77,
-     "rujukan": "QS. Hud: 77"
-    },
-    {
-     "kalimat": 20,
-     "sampai_kalimat": 21,
-     "surah": 11,
-     "ayat": 81,
-     "rujukan": "QS. Hud: 81"
-    },
-    {
-     "kalimat": 22,
-     "sampai_kalimat": 22,
-     "surah": 11,
-     "ayat": 82,
-     "rujukan": "QS. Hud: 82"
-    },
-    {
-     "kalimat": 23,
-     "sampai_kalimat": 23,
-     "surah": 15,
-     "ayat": 77,
-     "rujukan": "QS. Al-Hijr: 77"
-    }
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "gurun",
-     "nabi": true,
-     "prompt": "A quiet desert tent at dusk, a soft golden glow of light beside it"
-    },
-    {
-     "kalimat": 1,
-     "3d": "bintang",
-     "nabi": true,
-     "prompt": "A night sky with a bright star over a quiet desert, a soft golden glow of light below"
-    },
-    {
-     "kalimat": 2,
-     "3d": "api",
-     "nabi": true,
-     "prompt": "A great fire burning down to a green garden, a gentle golden glow of light"
-    },
-    {
-     "kalimat": 3,
-     "3d": "gurun",
-     "nabi": true,
-     "prompt": "A desert at midday with distant dunes, a soft golden glow of light near a tent"
-    },
-    {
-     "kalimat": 5,
-     "3d": "malam",
-     "nabi": true,
-     "prompt": "A tent at night with a warm oil lamp and a golden glow of light"
-    },
-    {
-     "kalimat": 7,
-     "3d": "bintang",
-     "nabi": true,
-     "prompt": "A dark sky with stars above a desert camp, a soft golden glow of light"
-    },
-    {
-     "kalimat": 8,
-     "3d": "quran",
-     "nabi": true,
-     "prompt": "An open Quran on a wooden stand glowing softly"
-    },
-    {
-     "kalimat": 9,
-     "3d": "malam",
-     "prompt": "A quiet desert night with a single tent and a warm lamp"
-    },
-    {
-     "kalimat": 10,
-     "3d": "mihrab",
-     "nabi": true,
-     "prompt": "A mihrab with a hanging lantern and fruit, a soft golden glow of light"
-    },
-    {
-     "kalimat": 11,
-     "3d": "bintang",
-     "prompt": "A night sky with many stars over a calm desert"
-    },
-    {
-     "kalimat": 13,
-     "3d": "quran",
-     "nabi": true,
-     "prompt": "An open Quran on a wooden stand, a soft golden glow of light beside it"
-    },
-    {
-     "kalimat": 14,
-     "3d": "gurun",
-     "prompt": "A vast desert under a darkening sky"
-    },
-    {
-     "kalimat": 15,
-     "3d": "malam",
-     "nabi": true,
-     "prompt": "A desert night with a lamp and a soft golden glow of light"
-    },
-    {
-     "kalimat": 17,
-     "3d": "quran",
-     "nabi": true,
-     "prompt": "An open Quran on a wooden stand glowing softly, a golden glow of light"
-    },
-    {
-     "kalimat": 18,
-     "3d": "badai",
-     "prompt": "Dark clouds and wind-blown sand over a distant ancient town"
-    },
-    {
-     "kalimat": 19,
-     "3d": "malam",
-     "nabi": true,
-     "prompt": "A night over a quiet stone house, a soft golden glow of light at its door"
-    },
-    {
-     "kalimat": 20,
-     "3d": "quran",
-     "nabi": true,
-     "prompt": "An open Quran on a wooden stand glowing softly, a golden glow of light"
-    },
-    {
-     "kalimat": 21,
-     "3d": "bintang",
-     "prompt": "A night sky slowly turning to dawn over the desert"
-    },
-    {
-     "kalimat": 22,
-     "3d": "badai",
-     "prompt": "A heavy storm of dark clouds and sand over a distant plain"
-    },
-    {
-     "kalimat": 24,
-     "3d": "tasbih",
-     "prompt": "Prayer beads turning slowly in warm light"
-    },
-    {
-     "kalimat": 25,
-     "3d": "wadah",
-     "nabi": true,
-     "prompt": "A water jar with ripples in a desert valley, a soft golden glow of light"
-    }
-   ],
-   "youtube": {
-    "channel": "Glitchplay",
-    "judul": "Tamu Menolak Hidangan, Lalu Datang Kabar Besar | Kisah Para Nabi Eps 12 #Shorts",
-    "deskripsi": "Para malaikat datang kepada Nabi Ibrahim a.s. membawa kabar gembira kelahiran Ishaq a.s. dan Ya'qub a.s., sekaligus kabar peringatan untuk kaum Nabi Luth a.s. (QS. Hud: 69-83; QS. Al-Hijr: 51-77). Hikmah: rahmat Allah tak pernah terlambat dan peringatan-Nya mengajak kita kembali kepada-Nya.\n\nEpisode sebelumnya: Wahai api, jadilah dingin: Nabi Ibrahim a.s. dibakar. Berikutnya: Hajar dan bayi Ismail a.s. di lembah tandus: lahirnya air Zamzam.\n\nDalil: QS. Hud 69-83, QS. Al-Hijr 51-77, QS. Al-A'raf 80 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir (Quran.com & ibnukatsironline), Qur'an NU Online, Tafsir Kemenag (tafsirweb).",
-    "tags": [
-     "kisah para nabi",
-     "kisah nabi ibrahim",
-     "tamu nabi ibrahim",
-     "kisah nabi luth",
-     "nabi ishaq",
-     "surah hud",
-     "surah al hijr",
-     "tafsir ibnu katsir",
-     "sejarah islam",
-     "shorts",
-     "glitchplay",
-     "kisah islami"
-    ],
-    "made_for_kids": false
-   },
-   "caption": "Tamu Nabi Ibrahim a.s., kabar Ishaq a.s., dan peringatan bagi kaum Nabi Luth a.s., QS. Hud: 69-83. Kisah Para Nabi episode 12.",
-   "hashtags": [
-    "#kisahnabi",
-    "#kisahparanabi",
-    "#islam",
-    "#glitchplay"
-   ],
-   "sumber": [
-    {
-     "nama": "Tafsir Ibnu Katsir Surah Hud ayat 69 - Quran.com",
-     "url": "https://quran.com/hud/69/tafsirs/ar-tafsir-ibn-kathir"
-    },
-    {
-     "nama": "Tafsir Surat Hud ayat 69-73 - Tafsir Ibnu Katsir (ibnukatsironline)",
-     "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-hud-ayat-69-73.html"
-    },
-    {
-     "nama": "Surat Hud Ayat 69 - Qur'an NU Online",
-     "url": "https://quran.nu.or.id/hud/69"
-    },
-    {
-     "nama": "Surat Hud Ayat 81 - Qur'an NU Online",
-     "url": "https://quran.nu.or.id/hud/81"
-    },
-    {
-     "nama": "Tafsir Surat Hud Ayat 81 - Kemenag RI (litequran)",
-     "url": "https://litequran.net/hud/81"
-    },
-    {
-     "nama": "Surat Al-Hijr Ayat 51 Arab, Latin, Terjemah dan Tafsir - tafsirweb",
-     "url": "https://tafsirweb.com/4201-surat-al-hijr-ayat-51.html"
-    }
-   ]
-  }
- ]
+  ]
 }

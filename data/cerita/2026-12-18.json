@@ -125,7 +125,23 @@
         "catatan": [
           "American English; simple sentences for ages 4-10; 243, 225, 900°F consistent across lines, cards and description; 'about' for rounded numbers; no comment prompts; no brands"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-18/01-earth-day-vs-venus-day.jpg",
+      "video_durasi": 83.64,
+      "naskah_vo": [
+        "Glitchy: Normal day versus Venus day! Bubbles, how long is a day on Venus?",
+        "Narrator: On Earth, one day is 24 hours. The Sun comes up, goes down, and then it is time for bed!",
+        "Narrator: Venus is the second planet from the Sun. It spins very, very slowly.",
+        "Bubbles: One day on Venus takes about 243 Earth days. That is a super long day!",
+        "Glitchy: Two hundred forty-three days? I would need so many snacks!",
+        "Narrator: Now a year is how long a planet takes to go around the Sun. A year on Venus is about 225 Earth days.",
+        "Bubbles: Here is the silly part. A day on Venus is longer than its year!",
+        "Glitchy: A day longer than a year? My brain is spinning, too!",
+        "Narrator: Venus also spins backward. So on Venus, the Sun would rise in the west and set in the east!",
+        "Bubbles: Venus is also the hottest planet. It is about 900 degrees Fahrenheit there, even hotter than an oven!",
+        "Glitchy: Wow! Earth is just right for us. Let's take good care of our home!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-18/kids-2026-12-18-01-earth-day-vs-venus-day.mp4"
     }
   ]
 }
