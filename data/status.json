@@ -59,7 +59,7 @@
     "asisten": {
       "status": "kerja",
       "aktivitas": "Render 3 video untuk 2026-12-17",
-      "t": "2026-12-17T17:28:12+07:00"
+      "t": "2026-12-17T17:55:13+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T17:55:13+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-17"
+    },
     {
       "t": "2026-12-17T17:29:53+07:00",
       "agen": "mh_studio",
@@ -457,13 +462,8 @@
       "t": "2026-12-16T10:10:26+07:00",
       "agen": "mh_penulis",
       "pesan": "Short 17 Des siap"
-    },
-    {
-      "t": "2026-12-16T10:10:21+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Menulis Short 17 Des (kamar mandi)"
     }
   ],
-  "updated_at": "2026-12-17T17:29:53+07:00",
+  "updated_at": "2026-12-17T17:55:13+07:00",
   "kesimpulan_t": "2026-12-17T06:14:08+07:00"
 }
