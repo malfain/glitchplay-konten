@@ -48,7 +48,7 @@
     },
     {
       "panel": "desa",
-      "teks": "Menurut cerita, bersiul di malam hari bisa mengundang makhluk halus datang.",
+      "teks": "Menurut cerita, bersiul di malam hari bisa mengundang makhluk halus datang. Mereka mengira itu panggilan, lalu mendekat, pelan-pelan, mengikuti arah suaranya.",
       "param": {
         "waktu": "malam",
         "kabut": 0.6,
@@ -137,7 +137,7 @@
     },
     {
       "panel": "rekonstruksi_papan",
-      "teks": "Rekonstruksi. Alasannya berbeda-beda. Yang sama hanya satu: jangan bersiul sendirian, di gelap.",
+      "teks": "Rekonstruksi. Alasannya berbeda-beda di tiap cerita dan tiap daerah. Yang sama hanya satu: jangan bersiul sendirian, di tempat gelap.",
       "kartu": "REKONSTRUKSI",
       "riset": {
         "judul": "Satu larangan, banyak alasan",
@@ -156,7 +156,7 @@
     },
     {
       "panel": "jalan_beringin",
-      "teks": "Malam ini sunyi lagi. Mungkin kamu ingin bersiul pelan. Cuma sekali.",
+      "teks": "Malam ini sunyi lagi. Mungkin kamu ingin bersiul pelan, hanya untuk mengusir sepi. Cuma sekali.",
       "param": {
         "waktu": "malam",
         "kabut": 0.8
@@ -220,7 +220,8 @@
     "catatan": [
       "dasar legenda; 6 sumber dari hasil WebSearch asli, halaman penuh tidak dibuka (klaim dicek terhadap ringkasan hasil pencarian).",
       "Klaim: larangan bersiul malam di budaya Jawa/pamali, mengundang makhluk halus, kemamang/pocong/genderuwo, siulan balasan dari arah tak jelas = tanda, penjelasan tata krama & kode pengintai, tidak ada bukti ilmiah, versi Bali.",
-      "Tanpa korban nyata/orang pribadi/tokoh agama/gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (Pontianak, Rawa Pening, Lampor)."
+      "Tanpa korban nyata/orang pribadi/tokoh agama/gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (Pontianak, Rawa Pening, Lampor).",
+      "16 baris, 226 kata."
     ]
   }
 }
