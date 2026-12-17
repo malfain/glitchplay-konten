@@ -1,0 +1,131 @@
+{
+  "tanggal": "2026-12-18",
+  "items": [
+    {
+      "id": "earth-day-vs-venus-day",
+      "format": "versus",
+      "seri": "Normal vs Extreme",
+      "judul": "Earth Day vs Venus Day",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Normal day versus Venus day! Bubbles, how long is a day on Venus?"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "On Earth, one day is 24 hours. The Sun comes up, goes down, and then it is time for bed!"
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "narrator",
+          "teks": "Venus is the second planet from the Sun. It spins very, very slowly."
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "bubbles",
+          "teks": "One day on Venus takes about 243 Earth days. That is a super long day!",
+          "ekspresi": "wow",
+          "kartu": {
+            "besar": "243",
+            "kecil": "Earth days in one Venus day 🌞"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Two hundred forty-three days? I would need so many snacks!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "narrator",
+          "teks": "Now a year is how long a planet takes to go around the Sun. A year on Venus is about 225 Earth days.",
+          "kartu": {
+            "besar": "225",
+            "kecil": "Earth days in one Venus year 🪐"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Here is the silly part. A day on Venus is longer than its year!"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "glitchy",
+          "teks": "A day longer than a year? My brain is spinning, too!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "Venus also spins backward. So on Venus, the Sun would rise in the west and set in the east!"
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "bubbles",
+          "teks": "Venus is also the hottest planet. It is about 900 degrees Fahrenheit there, even hotter than an oven!",
+          "kartu": {
+            "besar": "900°F",
+            "kecil": "the hot surface of Venus 🔥"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow! Earth is just right for us. Let's take good care of our home!"
+        }
+      ],
+      "penutup": {
+        "besar": "Which planet should Glitchy visit next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Earth Day vs Venus Day! 🌍🪐 | Normal vs Extreme #Shorts",
+        "deskripsi": "Glitchy and Bubbles compare a normal day on Earth with a super long day on Venus.\n\n🌍 One day on Earth is 24 hours\n🌞 One day on Venus takes about 243 Earth days\n🪐 One year on Venus is about 225 Earth days, so its day is longer than its year\n🔥 Venus is about 900°F, the hottest planet\n\nFind out next time! 👋\n#kids #learning #funfacts #space #venus #glitchplaykids",
+        "tags": [
+          "earth vs venus",
+          "venus for kids",
+          "space for kids",
+          "planets for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NASA Space Place: All About Venus",
+          "url": "https://spaceplace.nasa.gov/all-about-venus/"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/science/space/solar-system/venus/"
+        },
+        {
+          "nama": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/space/article/mission-to-venus"
+        },
+        {
+          "nama": "Time and Date",
+          "url": "https://www.timeanddate.com/astronomy/planets/venus"
+        },
+        {
+          "nama": "NASA StarChild",
+          "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/venus_answer.html"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English; simple sentences for ages 4-10; 243, 225, 900°F consistent across lines, cards and description; 'about' for rounded numbers; no comment prompts; no brands"
+        ]
+      }
+    }
+  ]
+}
