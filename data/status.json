@@ -47,9 +47,9 @@
       "t": "2026-12-17T06:14:07+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-17",
+      "t": "2026-12-17T17:09:20+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-17",
-      "t": "2026-12-17T17:09:17+07:00"
+      "aktivitas": "Render video 1/2: 5 fakta seru beruang kutub: kulit ",
+      "t": "2026-12-17T17:09:19+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-17T17:09:20+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-17"
+    },
+    {
+      "t": "2026-12-17T17:09:19+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru beruang kutub: kulit "
+    },
     {
       "t": "2026-12-17T17:09:17+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-16T06:26:56+07:00",
       "agen": "studio",
       "pesan": "Render video 7/10: Total War: Warhammer 40,000 pamer "
-    },
-    {
-      "t": "2026-12-16T06:26:47+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Metroid Ravenous dapat Direct khus"
-    },
-    {
-      "t": "2026-12-16T06:24:42+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Voting penghargaan Steam 2026 dibu"
     }
   ],
-  "updated_at": "2026-12-17T17:09:17+07:00",
+  "updated_at": "2026-12-17T17:09:20+07:00",
   "kesimpulan_t": "2026-12-17T06:14:08+07:00"
 }
