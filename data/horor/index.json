@@ -1,6 +1,22 @@
 {
   "videos": [
     {
+      "id": "kasus-2026-12-18",
+      "file": "data/horor/kasus-2026-12-18.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-18",
+      "judul": "Jangan Bersiul Saat Malam",
+      "youtube": {
+        "judul": "Jangan Bersiul Saat Malam 🔎 Berkas Kasus #05 | Mitos Siulan",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis",
+        "deskripsi": "Kenapa orang tua di Jawa melarang bersiul saat malam? Berkas Kasus #05 menelusuri mitos siulan yang katanya bisa dibalas oleh yang tak terlihat, dan tiga teori tentang asal-usulnya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Trenggalek Njenggelek (Jawa Pos), Mitos Siul di Malam Hari, Benarkah Bisa Datangkan Makhluk Halus?\n- Tugu Jogja, Kenapa Orang Jawa Dulu Melarang Bersiul di Malam Hari?\n- detikJatim, 5 Mitos Masyarakat Jawa yang Pantang Dilakukan Saat Malam Hari\n- Kumparan (Portal Madura), Bersiul di Malam Hari Dapat Mengundang Makhluk Halus, Benarkah?\n- Kabar Jawa, Mitos Jawa Bersiul di Malam Hari: Jadi Pertanda Apa?\n- Halo Jember (Jawa Pos), Siulan Malam Hari Cara untuk Memanggil Setan, Mitos atau Fakta\n\n#legenda #mitos #pamali #berkaskasus #misteri #glitchplaymistis"
+      },
+      "tiktok": {
+        "caption": "Jangan bersiul saat malam, katanya bisa ada yang membalas. 🔎 Berkas Kasus #05: mitos siulan.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar siulan balasan?\n\n#legenda #mitos #pamali #berkaskasus #ceritahoror #fyp"
+      }
+    },
+    {
       "id": "episode-2026-12-17",
       "file": "data/horor/episode-2026-12-17.json",
       "jenis": "panjang",
