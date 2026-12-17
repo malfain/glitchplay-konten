@@ -1,208 +1,208 @@
 {
- "seri": "Jejak Walisongo",
- "channel": "Glitchplay",
- "jenis": "panjang 16:9",
- "durasi_target_menit": 30,
- "jadwal": "Setiap Jumat 19:00 WIB. Senin: naskah ditulis & dicek; Senin–Kamis: 2 bagian suara Gemini per hari; Kamis malam/Jumat pagi: render; Jumat 19:00: tayang.",
- "status_kemungkinan": [
-  "rencana",
-  "naskah",
-  "suara",
-  "render",
-  "terjadwal",
-  "tayang"
- ],
- "episode": [
-  {
-   "nomor": 1,
-   "wali": "Sunan Gresik",
-   "nama_asli": "Maulana Malik Ibrahim",
-   "wilayah": "Gresik",
-   "judul": "Jejak Walisongo 1/9: Sunan Gresik",
-   "tayang": "2026-12-18T19:00:00+07:00",
-   "file": "data/sirah/walisongo-01.json",
-   "status": "naskah",
-   "suara": {
-    "selesai": 0,
-    "total": 6
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://en.wikipedia.org/wiki/Malik_Ibrahim",
-    "https://uin-malang.ac.id/r/131101/sunan-maulana-malik-ibrahim.html",
-    "https://www.liputan6.com/surabaya/read/4178948/sunan-gresik-berdakwah-hingga-jejaknya-diikuti-sang-anak"
-   ]
-  },
-  {
-   "nomor": 2,
-   "wali": "Sunan Ampel",
-   "nama_asli": "Raden Rahmat",
-   "wilayah": "Surabaya",
-   "judul": "Jejak Walisongo 2/9: Sunan Ampel",
-   "tayang": "2026-12-25T19:00:00+07:00",
-   "file": "data/sirah/walisongo-02.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM",
-    "https://www.detik.com/hikmah/khazanah/d-6810048/sunan-ampel-pelopor-lahirnya-kerajaan-islam-pertama-di-jawa",
-    "https://www.cnnindonesia.com/gaya-hidup/20200430130416-269-498844/masjid-ampel-tanah-pinjaman-raja-demi-akhlak-arek-suroboyo"
-   ]
-  },
-  {
-   "nomor": 3,
-   "wali": "Sunan Giri",
-   "nama_asli": "Raden Paku",
-   "wilayah": "Gresik (Giri Kedaton)",
-   "judul": "Jejak Walisongo 3/9: Sunan Giri",
-   "tayang": "2027-01-01T19:00:00+07:00",
-   "file": "data/sirah/walisongo-03.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM",
-    "https://www.kompas.tv/article/280328/sultan-zainal-abidin-peletak-dasar-islam-di-ternate-dan-murid-sunan-giri"
-   ]
-  },
-  {
-   "nomor": 4,
-   "wali": "Sunan Bonang",
-   "nama_asli": "Makhdum Ibrahim",
-   "wilayah": "Tuban",
-   "judul": "Jejak Walisongo 4/9: Sunan Bonang",
-   "tayang": "2027-01-08T19:00:00+07:00",
-   "file": "data/sirah/walisongo-04.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
-    "https://www.Wikipedia.org/wiki/Walisanga"
-   ]
-  },
-  {
-   "nomor": 5,
-   "wali": "Sunan Drajat",
-   "nama_asli": "Raden Qasim",
-   "wilayah": "Lamongan",
-   "judul": "Jejak Walisongo 5/9: Sunan Drajat",
-   "tayang": "2027-01-15T19:00:00+07:00",
-   "file": "data/sirah/walisongo-05.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
-    "https://www.detik.com/jatim/berita/d-8411186/jejak-wali-songo-di-jawa-timur"
-   ]
-  },
-  {
-   "nomor": 6,
-   "wali": "Sunan Kalijaga",
-   "nama_asli": "Raden Mas Said",
-   "wilayah": "Demak / Kadilangu",
-   "judul": "Jejak Walisongo 6/9: Sunan Kalijaga",
-   "tayang": "2027-01-22T19:00:00+07:00",
-   "file": "data/sirah/walisongo-06.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://nu.or.id/warta/gamelan-sekaten-sarana-penyebaran-agama-islam-sunan-kalijaga-ToOEH",
-    "https://digilib.uin-suka.ac.id/id/eprint/8200/1/MUH%20FATKHAN%20DAKWAH%20BUDAYA%20WALISONGO.pdf"
-   ]
-  },
-  {
-   "nomor": 7,
-   "wali": "Sunan Kudus",
-   "nama_asli": "Ja'far Shadiq",
-   "wilayah": "Kudus",
-   "judul": "Jejak Walisongo 7/9: Sunan Kudus",
-   "tayang": "2027-01-29T19:00:00+07:00",
-   "file": "data/sirah/walisongo-07.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://nu.or.id/hikmah/serpihan-kisah-cara-dakwah-wali-songo-stH7l",
-    "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all"
-   ]
-  },
-  {
-   "nomor": 8,
-   "wali": "Sunan Muria",
-   "nama_asli": "Raden Umar Said",
-   "wilayah": "Gunung Muria, Kudus",
-   "judul": "Jejak Walisongo 8/9: Sunan Muria",
-   "tayang": "2027-02-05T19:00:00+07:00",
-   "file": "data/sirah/walisongo-08.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
-    "https://www.Wikipedia.org/wiki/Walisanga"
-   ]
-  },
-  {
-   "nomor": 9,
-   "wali": "Sunan Gunung Jati",
-   "nama_asli": "Syarif Hidayatullah",
-   "wilayah": "Cirebon",
-   "judul": "Jejak Walisongo 9/9: Sunan Gunung Jati",
-   "tayang": "2027-02-12T19:00:00+07:00",
-   "file": "data/sirah/walisongo-09.json",
-   "status": "rencana",
-   "suara": {
-    "selesai": 0,
-    "total": 8
-   },
-   "thumb": null,
-   "video": null,
-   "youtube_url": null,
-   "riset_awal": [
-    "https://Www.wikipedia.org/wiki/Sunan_Gunungjati",
-    "https://wikipedia.com/wiki/Sultan_of_Banten"
-   ]
-  }
- ]
+  "seri": "Jejak Walisongo",
+  "channel": "Glitchplay",
+  "jenis": "panjang 16:9",
+  "durasi_target_menit": 30,
+  "jadwal": "Setiap Jumat 19:00 WIB. Senin: naskah ditulis & dicek; Senin–Kamis: 2 bagian suara Gemini per hari; Kamis malam/Jumat pagi: render; Jumat 19:00: tayang.",
+  "status_kemungkinan": [
+    "rencana",
+    "naskah",
+    "suara",
+    "render",
+    "terjadwal",
+    "tayang"
+  ],
+  "episode": [
+    {
+      "nomor": 1,
+      "wali": "Sunan Gresik",
+      "nama_asli": "Maulana Malik Ibrahim",
+      "wilayah": "Gresik",
+      "judul": "Jejak Walisongo 1/9: Sunan Gresik",
+      "tayang": "2026-12-18T19:00:00+07:00",
+      "file": "data/sirah/walisongo-01.json",
+      "status": "terjadwal",
+      "suara": {
+        "selesai": 6,
+        "total": 6
+      },
+      "thumb": "video/sirah/walisongo-01-thumb.png",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/dok-walisongo-01/walisongo-01.mp4",
+      "youtube_url": null,
+      "riset_awal": [
+        "https://en.wikipedia.org/wiki/Malik_Ibrahim",
+        "https://uin-malang.ac.id/r/131101/sunan-maulana-malik-ibrahim.html",
+        "https://www.liputan6.com/surabaya/read/4178948/sunan-gresik-berdakwah-hingga-jejaknya-diikuti-sang-anak"
+      ]
+    },
+    {
+      "nomor": 2,
+      "wali": "Sunan Ampel",
+      "nama_asli": "Raden Rahmat",
+      "wilayah": "Surabaya",
+      "judul": "Jejak Walisongo 2/9: Sunan Ampel",
+      "tayang": "2026-12-25T19:00:00+07:00",
+      "file": "data/sirah/walisongo-02.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM",
+        "https://www.detik.com/hikmah/khazanah/d-6810048/sunan-ampel-pelopor-lahirnya-kerajaan-islam-pertama-di-jawa",
+        "https://www.cnnindonesia.com/gaya-hidup/20200430130416-269-498844/masjid-ampel-tanah-pinjaman-raja-demi-akhlak-arek-suroboyo"
+      ]
+    },
+    {
+      "nomor": 3,
+      "wali": "Sunan Giri",
+      "nama_asli": "Raden Paku",
+      "wilayah": "Gresik (Giri Kedaton)",
+      "judul": "Jejak Walisongo 3/9: Sunan Giri",
+      "tayang": "2027-01-01T19:00:00+07:00",
+      "file": "data/sirah/walisongo-03.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM",
+        "https://www.kompas.tv/article/280328/sultan-zainal-abidin-peletak-dasar-islam-di-ternate-dan-murid-sunan-giri"
+      ]
+    },
+    {
+      "nomor": 4,
+      "wali": "Sunan Bonang",
+      "nama_asli": "Makhdum Ibrahim",
+      "wilayah": "Tuban",
+      "judul": "Jejak Walisongo 4/9: Sunan Bonang",
+      "tayang": "2027-01-08T19:00:00+07:00",
+      "file": "data/sirah/walisongo-04.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
+        "https://www.Wikipedia.org/wiki/Walisanga"
+      ]
+    },
+    {
+      "nomor": 5,
+      "wali": "Sunan Drajat",
+      "nama_asli": "Raden Qasim",
+      "wilayah": "Lamongan",
+      "judul": "Jejak Walisongo 5/9: Sunan Drajat",
+      "tayang": "2027-01-15T19:00:00+07:00",
+      "file": "data/sirah/walisongo-05.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
+        "https://www.detik.com/jatim/berita/d-8411186/jejak-wali-songo-di-jawa-timur"
+      ]
+    },
+    {
+      "nomor": 6,
+      "wali": "Sunan Kalijaga",
+      "nama_asli": "Raden Mas Said",
+      "wilayah": "Demak / Kadilangu",
+      "judul": "Jejak Walisongo 6/9: Sunan Kalijaga",
+      "tayang": "2027-01-22T19:00:00+07:00",
+      "file": "data/sirah/walisongo-06.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://nu.or.id/warta/gamelan-sekaten-sarana-penyebaran-agama-islam-sunan-kalijaga-ToOEH",
+        "https://digilib.uin-suka.ac.id/id/eprint/8200/1/MUH%20FATKHAN%20DAKWAH%20BUDAYA%20WALISONGO.pdf"
+      ]
+    },
+    {
+      "nomor": 7,
+      "wali": "Sunan Kudus",
+      "nama_asli": "Ja'far Shadiq",
+      "wilayah": "Kudus",
+      "judul": "Jejak Walisongo 7/9: Sunan Kudus",
+      "tayang": "2027-01-29T19:00:00+07:00",
+      "file": "data/sirah/walisongo-07.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://nu.or.id/hikmah/serpihan-kisah-cara-dakwah-wali-songo-stH7l",
+        "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all"
+      ]
+    },
+    {
+      "nomor": 8,
+      "wali": "Sunan Muria",
+      "nama_asli": "Raden Umar Said",
+      "wilayah": "Gunung Muria, Kudus",
+      "judul": "Jejak Walisongo 8/9: Sunan Muria",
+      "tayang": "2027-02-05T19:00:00+07:00",
+      "file": "data/sirah/walisongo-08.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://www.kompas.com/tren/read/2025/05/12/083000665/mengenal-9-wali-songo-nama-asli-dan-wilayah-dakwahnya?page=all",
+        "https://www.Wikipedia.org/wiki/Walisanga"
+      ]
+    },
+    {
+      "nomor": 9,
+      "wali": "Sunan Gunung Jati",
+      "nama_asli": "Syarif Hidayatullah",
+      "wilayah": "Cirebon",
+      "judul": "Jejak Walisongo 9/9: Sunan Gunung Jati",
+      "tayang": "2027-02-12T19:00:00+07:00",
+      "file": "data/sirah/walisongo-09.json",
+      "status": "rencana",
+      "suara": {
+        "selesai": 0,
+        "total": 8
+      },
+      "thumb": null,
+      "video": null,
+      "youtube_url": null,
+      "riset_awal": [
+        "https://Www.wikipedia.org/wiki/Sunan_Gunungjati",
+        "https://wikipedia.com/wiki/Sultan_of_Banten"
+      ]
+    }
+  ]
 }
