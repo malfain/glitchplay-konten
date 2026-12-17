@@ -214,7 +214,11 @@
           "kalimat": 29,
           "prompt": "A child holding out a hand to catch raindrops under grey sky, smiling"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/kids-01-5-fakta-seru-hujan-bentuk-roti-burger-uk.mp4",
+      "poster": "video/kids/2026-12-18/01-5-fakta-seru-hujan-bentuk-roti-burger-uk.jpg",
+      "video_durasi": 95.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -425,7 +429,11 @@
           "kalimat": 29,
           "prompt": "A family smiling together showing healthy teeth outdoors"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/kids-02-5-fakta-seru-gigi-enamel-terkeras-tak-tu.mp4",
+      "poster": "video/kids/2026-12-18/02-5-fakta-seru-gigi-enamel-terkeras-tak-tu.jpg",
+      "video_durasi": 91.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
