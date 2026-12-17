@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-17T06:14:08+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift Para Nabi Eps 13-15",
+      "t": "2026-12-18T04:05:31+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-17T06:05:55+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-17T06:05:55+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset & cek fakta Eps 13-15",
+      "t": "2026-12-18T04:05:31+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T04:05:31+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset & cek fakta Eps 13-15"
+    },
+    {
+      "t": "2026-12-18T04:05:31+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift Para Nabi Eps 13-15"
+    },
     {
       "t": "2026-12-17T18:29:52+07:00",
       "agen": "gk_animator",
@@ -452,18 +462,8 @@
       "t": "2026-12-16T12:16:38+07:00",
       "agen": "gk_animator",
       "pesan": "1 animasi 2026-12-17 jadi"
-    },
-    {
-      "t": "2026-12-16T12:10:13+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Guess the Animal!"
-    },
-    {
-      "t": "2026-12-16T12:08:28+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Cerita 2026-12-17 siap"
     }
   ],
-  "updated_at": "2026-12-17T18:29:52+07:00",
+  "updated_at": "2026-12-18T04:05:31+07:00",
   "kesimpulan_t": "2026-12-17T06:14:08+07:00"
 }
