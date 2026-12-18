@@ -134,7 +134,11 @@
         null,
         null,
         null
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-01-genshin-impact-7-3-rilis-16-desember-ana.mp4",
+      "poster": "video/2026-12-18/01-genshin-impact-7-3-rilis-16-desember-ana.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -269,7 +273,11 @@
         null,
         null,
         null
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-02-mega-man-dual-override-rilis-23-april-20.mp4",
+      "poster": "video/2026-12-18/02-mega-man-dual-override-rilis-23-april-20.jpg",
+      "video_durasi": 32.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -402,7 +410,11 @@
         null,
         null,
         null
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-03-patch-mlbb-2-2-38-dan-season-43-meta-exp.mp4",
+      "poster": "video/2026-12-18/03-patch-mlbb-2-2-38-dan-season-43-meta-exp.jpg",
+      "video_durasi": 31.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -534,7 +546,11 @@
         "Semua ini bagian dari update 4.7 Arctic Chronicles.",
         null,
         null
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-04-event-frost-festival-kristal-lempar-biki.mp4",
+      "poster": "video/2026-12-18/04-event-frost-festival-kristal-lempar-biki.jpg",
+      "video_durasi": 33.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -663,7 +679,11 @@
         null,
         null,
         null
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-05-my-time-at-sandrock-gratis-di-epic-games.mp4",
+      "poster": "video/2026-12-18/05-my-time-at-sandrock-gratis-di-epic-games.jpg",
+      "video_durasi": 30.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -716,7 +736,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b.jpg",
+      "poster": "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b.jpg",
+      "foto_slides": [
+        "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b.jpg",
+        "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -768,7 +794,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d.jpg",
+      "poster": "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d.jpg",
+      "foto_slides": [
+        "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d.jpg",
+        "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -819,7 +851,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k.jpg",
+      "poster": "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k.jpg",
+      "foto_slides": [
+        "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k.jpg",
+        "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -870,7 +908,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar.jpg",
+      "poster": "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar.jpg",
+      "foto_slides": [
+        "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar.jpg",
+        "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -919,7 +963,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra.jpg",
+      "poster": "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra.jpg",
+      "foto_slides": [
+        "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra.jpg",
+        "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra-produk.jpg"
+      ]
     }
   ]
 }
