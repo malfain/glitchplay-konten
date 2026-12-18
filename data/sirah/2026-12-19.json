@@ -364,7 +364,11 @@
           "nama": "Surah Maryam 19:49 Tafsir Ibn Kathir (alim.org)",
           "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/19/49/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/sirah-01-para-nabi-eps-16-nabi-ishaq-dan-ya-qub-a.mp4",
+      "poster": "video/sirah/2026-12-19/01-para-nabi-eps-16-nabi-ishaq-dan-ya-qub-a.jpg",
+      "video_durasi": 102.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 17,
@@ -844,7 +848,11 @@
           "nama": "Surat Yusuf Ayat 18 - terjemah & tafsir (tafsirweb)",
           "url": "https://tafsirweb.com/3756-surat-yusuf-ayat-18.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/sirah-02-para-nabi-eps-17-nabi-yusuf-a-s-mimpi-se.mp4",
+      "poster": "video/sirah/2026-12-19/02-para-nabi-eps-17-nabi-yusuf-a-s-mimpi-se.jpg",
+      "video_durasi": 125.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 18,
@@ -1322,7 +1330,11 @@
           "nama": "Tafsir Surah Yusuf ayat 21-22 - Ibn Kathir (alim.org)",
           "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/12/21/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/sirah-03-para-nabi-eps-18-nabi-yusuf-a-s-di-istan.mp4",
+      "poster": "video/sirah/2026-12-19/03-para-nabi-eps-18-nabi-yusuf-a-s-di-istan.jpg",
+      "video_durasi": 120.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
