@@ -131,7 +131,11 @@
           "alasan": "Headset enak buat nonton siaran final esports sambil ikut teriak.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-01-tim-putri-indonesia-juara-dunia-esports.mp4",
+      "poster": "video/2026-12-19/01-tim-putri-indonesia-juara-dunia-esports.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -267,7 +271,11 @@
           "alasan": "Headset enak buat dengerin soundtrack sinematik game spy.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-02-sekuel-007-first-light-resmi-dikembangka.mp4",
+      "poster": "video/2026-12-19/02-sekuel-007-first-light-resmi-dikembangka.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -398,7 +406,11 @@
           "alasan": "Headset bantu dengerin komentator dan sorak arena saat nonton siaran KIC.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-03-kic-2026-honor-of-kings-digelar-di-jakar.mp4",
+      "poster": "video/2026-12-19/03-kic-2026-honor-of-kings-digelar-di-jakar.jpg",
+      "video_durasi": 32.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -534,7 +546,11 @@
           "alasan": "Headset enak buat dengerin soundtrack Persona yang ikonik.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-04-atlus-persona-3-reload-laku-di-atas-4-ju.mp4",
+      "poster": "video/2026-12-19/04-atlus-persona-3-reload-laku-di-atas-4-ju.jpg",
+      "video_durasi": 28.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -669,7 +685,11 @@
           "alasan": "Mouse wireless nyaman buat main versi PC sambil santai.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-05-dragon-quest-monsters-the-withered-world.mp4",
+      "poster": "video/2026-12-19/05-dragon-quest-monsters-the-withered-world.jpg",
+      "video_durasi": 27.0,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -722,6 +742,12 @@
           "alasan": "Mouse wireless nyaman buat klaim dan main game gratis di PC.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa.jpg",
+      "poster": "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa.jpg",
+      "foto_slides": [
+        "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa.jpg",
+        "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa-produk.jpg"
       ]
     },
     {
@@ -775,6 +801,12 @@
           "alasan": "Mouse wireless nyaman buat main Roblox lama-lama di PC atau laptop.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling.jpg",
+      "poster": "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling.jpg",
+      "foto_slides": [
+        "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling.jpg",
+        "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling-produk.jpg"
       ]
     },
     {
@@ -828,6 +860,12 @@
           "alasan": "Mouse wireless nyaman buat yang main Dispatch di PC.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons.jpg",
+      "poster": "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons.jpg",
+      "foto_slides": [
+        "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons.jpg",
+        "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons-produk.jpg"
       ]
     },
     {
@@ -881,6 +919,12 @@
           "alasan": "Headset bikin suasana dungeon gelap makin dapat saat grinding.",
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
+      ],
+      "foto": "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai.jpg",
+      "poster": "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai.jpg",
+      "foto_slides": [
+        "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai.jpg",
+        "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai-produk.jpg"
       ]
     },
     {
@@ -934,6 +978,12 @@
           "alasan": "Mouse wireless presisi buat game manajemen yang banyak klik.",
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
+      ],
+      "foto": "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel.jpg",
+      "poster": "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel.jpg",
+      "foto_slides": [
+        "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel.jpg",
+        "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel-produk.jpg"
       ]
     }
   ]
