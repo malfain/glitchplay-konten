@@ -215,7 +215,7 @@ def voice_chunk(story, slug, n, text):
     s = story["suara"]
     rv.CH.update(voice=s["voice"], style=s["style"], models=[MODEL])
     os.environ["GP_GEMINI_VOICE"] = s["voice"]  # gemini_tts lets this env override CH["voice"]
-    import urllib.request
+    import urllib.error, urllib.request
     real = urllib.request.urlopen
     mine = {"n": 0}
 
@@ -227,6 +227,12 @@ def voice_chunk(story, slug, n, text):
             _REQ["n"] += 1
             meta.write_text(json.dumps({"requests": 1, "model": MODEL, "voice": s["voice"], "teks": h, "at": time.strftime("%F %T")}))
             remote_put(slug, meta, story.get("judul", ""))  # the marker survives a crashed job: never a second request
+            try:
+                return real(req, *a, **k)
+            except urllib.error.HTTPError as e:
+                if e.code == 429:  # quota used up: no audio was made, so this part may be asked again after the reset
+                    mine["kuota"] = True
+                raise
         return real(req, *a, **k)
 
     urllib.request.urlopen = once
@@ -237,6 +243,12 @@ def voice_chunk(story, slug, n, text):
     info = {"requests": mine["n"], "model": MODEL, "voice": s["voice"], "teks": h, "engine": rv.LAST_VOICE.get("engine") if ok else None}
     meta.write_text(json.dumps(info))
     remote_put(slug, meta, story.get("judul", ""))
+    if not ok and mine.get("kuota"):
+        wav.unlink(missing_ok=True)
+        info.update(requests=0, kuota_habis=True)
+        meta.write_text(json.dumps(info))
+        remote_put(slug, meta, story.get("judul", ""))
+        sys.exit(f"[horor] kuota Gemini habis (429) di bagian {n}: tidak ada suara dibuat; coba lagi setelah reset 15:00 WIB.")
     if not ok:
         wav.unlink(missing_ok=True)
         sys.exit(f"[horor] Gemini TTS bagian {n} gagal ({mine['n']} request). Berhenti tanpa fallback.")
