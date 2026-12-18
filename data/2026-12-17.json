@@ -736,7 +736,12 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-17/glitch-05-dlc-nioh-3-bloody-insurrection-tayang-ha.mp4",
       "poster": "video/2026-12-17/05-dlc-nioh-3-bloody-insurrection-tayang-ha.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "status": "perlu dicek",
+        "t": "2026-12-18T19:50:00+07:00",
+        "alasan": "Kedaluwarsa: narasi \"tayang hari ini\" (17 Des) sudah lewat"
+      }
     },
     {
       "segmen": "game",

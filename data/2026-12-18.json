@@ -138,7 +138,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-01-genshin-impact-7-3-rilis-16-desember-ana.mp4",
       "poster": "video/2026-12-18/01-genshin-impact-7-3-rilis-16-desember-ana.jpg",
       "video_durasi": 29.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "128a038b-d768-41e5-b538-5f90bd431219",
+        "t": "2026-12-18T19:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -277,7 +283,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-02-mega-man-dual-override-rilis-23-april-20.mp4",
       "poster": "video/2026-12-18/02-mega-man-dual-override-rilis-23-april-20.jpg",
       "video_durasi": 32.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1412f9f3-a356-495e-8149-f5c51891f325",
+        "t": "2026-12-18T19:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T19:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -414,7 +426,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-03-patch-mlbb-2-2-38-dan-season-43-meta-exp.mp4",
       "poster": "video/2026-12-18/03-patch-mlbb-2-2-38-dan-season-43-meta-exp.jpg",
       "video_durasi": 31.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "b82ba799-2747-4299-8afd-6c71fd96bc47",
+        "t": "2026-12-18T19:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-18T22:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -550,7 +568,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-04-event-frost-festival-kristal-lempar-biki.mp4",
       "poster": "video/2026-12-18/04-event-frost-festival-kristal-lempar-biki.jpg",
       "video_durasi": 33.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "826b86b0-9b0b-465f-9bc6-508d86280ff3",
+        "t": "2026-12-18T19:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -683,7 +707,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/glitch-05-my-time-at-sandrock-gratis-di-epic-games.mp4",
       "poster": "video/2026-12-18/05-my-time-at-sandrock-gratis-di-epic-games.jpg",
       "video_durasi": 30.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ba839c5d-caf0-4909-9664-112a6a74f7ab",
+        "t": "2026-12-18T19:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-18T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
