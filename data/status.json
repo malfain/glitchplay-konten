@@ -142,9 +142,9 @@
       "t": "2026-12-18T10:10:31+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "error",
+      "aktivitas": "Berkas Kasus 2026-12-18 gagal dirender: [horor] request Gemini untuk kasus-2026-12-18-p1.wav sudah pernah dipakai dan gagal; berhenti (tidak minta lagi).. Video belum siap; perlu dicek tim.",
+      "t": "2026-12-18T19:46:47+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T19:46:47+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus 2026-12-18 gagal dirender: [horor] request Gemini untuk kasus-2026-12-18-p1.wav sudah pernah dipakai dan gagal; berhenti (tidak minta lagi).. Video belum siap; perlu dicek tim."
+    },
+    {
+      "t": "2026-12-18T19:46:46+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Jangan Bersiul Saat Malam"
+    },
     {
       "t": "2026-12-18T18:45:49+07:00",
       "agen": "studio",
@@ -452,18 +462,8 @@
       "t": "2026-12-18T05:08:12+07:00",
       "agen": "bos",
       "pesan": "[Anak] Buka shift, bagi tugas"
-    },
-    {
-      "t": "2026-12-18T04:43:31+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-18T04:34:27+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 15: Nabi Ibrahim a.s"
     }
   ],
-  "updated_at": "2026-12-18T18:45:49+07:00",
+  "updated_at": "2026-12-18T19:46:47+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
