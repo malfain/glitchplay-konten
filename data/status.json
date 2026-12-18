@@ -48,8 +48,8 @@
     },
     "studio": {
       "status": "kerja",
-      "aktivitas": "Render 6 video untuk 2026-12-17",
-      "t": "2026-12-18T18:33:20+07:00"
+      "aktivitas": "Render 10 video untuk 2026-12-18",
+      "t": "2026-12-18T18:36:18+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,46 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T18:36:18+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-18"
+    },
+    {
+      "t": "2026-12-18T18:36:18+07:00",
+      "agen": "studio",
+      "pesan": "6/6 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-18T18:36:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/6: Falcon Esports juarai MCT SEA perd"
+    },
+    {
+      "t": "2026-12-18T18:36:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/6: Monster Jam Mania diumumkan, rilis"
+    },
+    {
+      "t": "2026-12-18T18:35:49+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/6: Capcom: penjualan Pragmata lewati "
+    },
+    {
+      "t": "2026-12-18T18:35:35+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/6: Bungie buka akses gratis Marathon "
+    },
+    {
+      "t": "2026-12-18T18:35:21+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/6: Demon Slayer Mobile Kengeki, game "
+    },
+    {
+      "t": "2026-12-18T18:33:22+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/6: DLC Nioh 3 Bloody Insurrection tay"
+    },
     {
       "t": "2026-12-18T18:33:20+07:00",
       "agen": "studio",
@@ -422,48 +462,8 @@
       "t": "2026-12-18T04:05:31+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset & cek fakta Eps 13-15"
-    },
-    {
-      "t": "2026-12-18T04:05:31+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift Para Nabi Eps 13-15"
-    },
-    {
-      "t": "2026-12-17T18:29:52+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-18 jadi"
-    },
-    {
-      "t": "2026-12-17T18:23:03+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Earth Day vs Venus Day"
-    },
-    {
-      "t": "2026-12-17T18:23:02+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-17T18:13:19+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 12: Tamu Nabi Ibrahi"
-    },
-    {
-      "t": "2026-12-17T18:05:22+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Para Nabi Eps 11: Wahai api, jadil"
-    },
-    {
-      "t": "2026-12-17T17:55:16+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/3: Para Nabi Eps 10: Nabi Ibrahim a.s"
-    },
-    {
-      "t": "2026-12-17T17:55:13+07:00",
-      "agen": "asisten",
-      "pesan": "Render 3 video untuk 2026-12-17"
     }
   ],
-  "updated_at": "2026-12-18T18:33:20+07:00",
+  "updated_at": "2026-12-18T18:36:18+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
