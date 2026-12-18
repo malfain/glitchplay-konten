@@ -77,14 +77,14 @@
       "t": "2026-12-19T04:05:40+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Tulis naskah Para Nabi Eps 16-18",
-      "t": "2026-12-19T04:06:17+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Naskah Eps 16-18 selesai",
+      "t": "2026-12-19T04:11:57+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] QC Para Nabi Eps 16-18",
+      "t": "2026-12-19T04:11:57+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-19T04:11:57+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Para Nabi Eps 16-18"
+    },
+    {
+      "t": "2026-12-19T04:11:57+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Eps 16-18 selesai"
+    },
     {
       "t": "2026-12-19T04:06:17+07:00",
       "agen": "yt_naskah",
@@ -452,18 +462,8 @@
       "t": "2026-12-18T05:23:23+07:00",
       "agen": "asisten",
       "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-18T05:18:11+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru gigi: enamel terkeras"
-    },
-    {
-      "t": "2026-12-18T05:11:46+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru hujan: bentuk roti bu"
     }
   ],
-  "updated_at": "2026-12-19T04:06:17+07:00",
+  "updated_at": "2026-12-19T04:11:57+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
