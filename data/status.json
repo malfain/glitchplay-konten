@@ -56,9 +56,9 @@
       "t": "2026-12-18T06:10:57+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-19",
-      "t": "2026-12-19T05:11:43+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-19T05:27:38+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-19T05:27:38+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-19T05:20:43+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru telinga: 3 tulang mun"
+    },
+    {
+      "t": "2026-12-19T05:11:45+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru bunglon: mata bergera"
+    },
     {
       "t": "2026-12-19T05:11:43+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-18T06:14:51+07:00",
       "agen": "bos",
       "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
-    },
-    {
-      "t": "2026-12-18T06:14:51+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai"
-    },
-    {
-      "t": "2026-12-18T06:14:51+07:00",
-      "agen": "qc",
-      "pesan": "10 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-12-18T06:14:44+07:00",
-      "agen": "qc",
-      "pesan": "Cek aturan, validasi JSON"
     }
   ],
-  "updated_at": "2026-12-19T05:11:43+07:00",
+  "updated_at": "2026-12-19T05:27:38+07:00",
   "kesimpulan_t": "2026-12-19T05:09:46+07:00"
 }

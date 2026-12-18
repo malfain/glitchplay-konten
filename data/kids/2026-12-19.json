@@ -210,7 +210,11 @@
           "kalimat": 27,
           "prompt": "A cheerful family of children looking at a chameleon in a zoo, safe and curious, bright daylight"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/kids-01-5-fakta-seru-bunglon-mata-bergerak-sendi.mp4",
+      "poster": "video/kids/2026-12-19/01-5-fakta-seru-bunglon-mata-bergerak-sendi.jpg",
+      "video_durasi": 101.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -418,7 +422,11 @@
           "kalimat": 25,
           "prompt": "Children and a parent sitting together at home learning, laughing, bright cozy living room"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/kids-02-5-fakta-seru-telinga-3-tulang-mungil-gen.mp4",
+      "poster": "video/kids/2026-12-19/02-5-fakta-seru-telinga-3-tulang-mungil-gen.jpg",
+      "video_durasi": 91.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
