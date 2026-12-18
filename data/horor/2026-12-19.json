@@ -1,109 +1,115 @@
 {
-  "jenis": "short",
-  "versi": 2,
-  "tanggal": "2026-12-19",
-  "judul": "Sandal Asing di Depan Pintu Kos",
-  "hook": "JANGAN BAWA *MASUK*",
-  "dari_riset": 1,
-  "suara": {
-    "voice": "Enceladus",
-    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan."
+ "jenis": "short",
+ "versi": 2,
+ "tanggal": "2026-12-19",
+ "judul": "Sandal Asing di Depan Pintu Kos",
+ "hook": "JANGAN BAWA *MASUK*",
+ "dari_riset": 1,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "adegan": "ibu_kos",
+   "teks": "Pesan ibu kosku cuma satu. Kalau ada sandal asing di depan pintumu, jangan disentuh. Jangan dibawa masuk."
   },
-  "baris": [
+  {
+   "adegan": "kos_malam",
+   "teks": "Aku cuma mengangguk. Sampai malam itu, hujan deras, dan aku baru pulang lembur."
+  },
+  {
+   "adegan": "lorong",
+   "teks": "Di depan pintu kamarku ada sepasang sandal jepit putih. Basah kuyup, padahal teras kering."
+  },
+  {
+   "adegan": "lorong",
+   "teks": "Aku ingat pesan ibu kos. Tapi sandal itu kelihatan kasihan, kehujanan sendirian. Ya sudah, kuletakkan di dalam, dekat pintu."
+  },
+  {
+   "adegan": "kamar",
+   "teks": "Jam dua pagi aku kebangun. Ada bunyi tapak basah di lantai. Pelan. Cetak. Cetak.",
+   "beat": "kaget"
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Aku mengintip dari balik selimut. Sandal itu sudah nggak di dekat pintu. Sekarang ada di samping kasurku."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Aku nggak berani bergerak. Lantai di sebelahku basah, dan air menetes dari atas kepalaku.",
+   "beat": [
     {
-      "adegan": "ibu_kos",
-      "teks": "Pesan ibu kosku cuma satu. Kalau ada sandal asing di depan pintumu, jangan disentuh. Jangan dibawa masuk."
-    },
-    {
-      "adegan": "kos_malam",
-      "teks": "Aku cuma mengangguk. Sampai malam itu, hujan deras, dan aku baru pulang lembur."
-    },
-    {
-      "adegan": "lorong",
-      "teks": "Di depan pintu kamarku ada sepasang sandal jepit putih. Basah kuyup, padahal teras kering."
-    },
-    {
-      "adegan": "lorong",
-      "teks": "Aku ingat pesan ibu kos. Tapi sandal itu kelihatan kasihan, kehujanan sendirian. Ya sudah, kuletakkan di dalam, dekat pintu."
-    },
-    {
-      "adegan": "kamar",
-      "teks": "Jam dua pagi aku kebangun. Ada bunyi tapak basah di lantai. Pelan. Cetak. Cetak.",
-      "beat": "kaget"
-    },
-    {
-      "adegan": "kamar_gelap",
-      "teks": "Aku mengintip dari balik selimut. Sandal itu sudah nggak di dekat pintu. Sekarang ada di samping kasurku."
-    },
-    {
-      "adegan": "kamar_gelap",
-      "teks": "Aku nggak berani bergerak. Lantai di sebelahku basah, dan air menetes dari atas kepalaku.",
-      "beat": [
-        {
-          "jenis": "langkah",
-          "sampai": "basah"
-        }
-      ]
-    },
-    {
-      "adegan": "ibu_kos",
-      "teks": "Paginya aku cerita ke ibu kos. Mukanya pucat. Sandal itu cuma muncul kalau lagi cari tempat pulang, Nak."
-    },
-    {
-      "adegan": "kamar",
-      "teks": "Aku lari ke kamar. Sandalnya sudah hilang. Cuma ada jejak basah dari pintu sampai ke kasurku."
-    },
-    {
-      "adegan": "kamar_gelap",
-      "teks": "Malam ini hujan lagi. Aku tidur dengan lampu menyala dan pintu terkunci."
-    },
-    {
-      "adegan": "kamar_gelap",
-      "teks": "Tepat di dekat telingaku, ada yang berbisik. Makasih ya, sudah ngajak aku masuk. Kamarmu hangat.",
-      "beat": [
-        "bisik",
-        {
-          "jenis": "muncul",
-          "kata": "hangat",
-          "akhir": true,
-          "detik": 0.7
-        }
-      ]
+     "jenis": "langkah",
+     "sampai": "basah"
     }
+   ]
+  },
+  {
+   "adegan": "ibu_kos",
+   "teks": "Paginya aku cerita ke ibu kos. Mukanya pucat. Sandal itu cuma muncul kalau lagi cari tempat pulang, Nak."
+  },
+  {
+   "adegan": "kamar",
+   "teks": "Aku lari ke kamar. Sandalnya sudah hilang. Cuma ada jejak basah dari pintu sampai ke kasurku."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Malam ini hujan lagi. Aku tidur dengan lampu menyala dan pintu terkunci."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Tepat di dekat telingaku, ada yang berbisik. Makasih ya, sudah ngajak aku masuk. Kamarmu hangat.",
+   "beat": [
+    "bisik",
+    {
+     "jenis": "muncul",
+     "kata": "hangat",
+     "akhir": true,
+     "detik": 0.7
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Kamu bakal *bawa masuk* nggak?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap hari",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Bawa Masuk Sandal Itu! Ada yang Cari Tempat Pulang 😨 #shorts #horor",
+  "deskripsi": "Ibu kos melarang menyentuh sandal asing di depan pintu. Malam itu hujan deras, dan aku melanggarnya.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #kos #fiksi",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "horor kos",
+   "sandal misterius",
+   "cerita fiksi",
+   "cerita seram"
   ],
-  "akhir": {
-    "big": "Kamu bakal *bawa masuk* nggak?",
-    "channel": "Glitchplay Mistis",
-    "tagline": "Cerita baru setiap hari",
-    "sub": "Glitchplay Mistis"
-  },
-  "youtube": {
-    "judul": "Jangan Bawa Masuk Sandal Itu! Ada yang Cari Tempat Pulang 😨 #shorts #horor",
-    "deskripsi": "Ibu kos melarang menyentuh sandal asing di depan pintu. Malam itu hujan deras, dan aku melanggarnya.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #kos #fiksi",
-    "tags": [
-      "cerita horor",
-      "horor indonesia",
-      "horor kos",
-      "sandal misterius",
-      "cerita fiksi",
-      "cerita seram"
-    ],
-    "made_for_kids": false
-  },
-  "tiktok": {
-    "caption": "Ada sandal basah di depan pintu kosku, dan aku membawanya masuk. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu bakal bawa masuk nggak?\n\n#ceritahoror #horor #ceritaseram #hororkos #horor #fiksi #fyp"
-  },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
-    "catatan": [
-      "Sekar: fiksi orisinal, latar kos sesuai giliran (setelah kamar mandi), tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata.",
-      "Adegan/beat ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf.",
-      "Twist (undangan masuk) berbeda dari kos 10 Des (panggilan jam 3) dan 30 hari terakhir; hantu hanya sekilas di kata terakhir; narator tanpa close-up; jumlah kata dicek."
-    ]
-  },
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-youtube.mp4",
-  "thumb": "video/horor/2026-12-19.png",
-  "video_durasi": 98.3,
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-tiktok.mp4"
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Ada sandal basah di depan pintu kosku, dan aku membawanya masuk. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu bakal bawa masuk nggak?\n\n#ceritahoror #horor #ceritaseram #hororkos #horor #fiksi #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "Sekar: fiksi orisinal, latar kos sesuai giliran (setelah kamar mandi), tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata.",
+   "Adegan/beat ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf.",
+   "Twist (undangan masuk) berbeda dari kos 10 Des (panggilan jam 3) dan 30 hari terakhir; hantu hanya sekilas di kata terakhir; narator tanpa close-up; jumlah kata dicek."
+  ]
+ },
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-youtube.mp4",
+ "thumb": "video/horor/2026-12-19.png",
+ "video_durasi": 98.3,
+ "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-tiktok.mp4",
+ "postdun": {
+  "post": "58775b21-9bb6-48b7-9dfd-02daef345462",
+  "t": "2026-12-18T21:16:18+07:00",
+  "status": "terjadwal",
+  "jam": "2026-12-19T19:00:00+07:00"
+ }
 }

@@ -25,7 +25,13 @@
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-youtube.mp4",
       "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-19/mistis-2026-12-19-tiktok.mp4",
-      "thumb": "video/horor/2026-12-19.png"
+      "thumb": "video/horor/2026-12-19.png",
+      "postdun": {
+        "post": "58775b21-9bb6-48b7-9dfd-02daef345462",
+        "t": "2026-12-18T21:16:18+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T19:00:00+07:00"
+      }
     },
     {
       "id": "kasus-2026-12-18",
@@ -45,7 +51,13 @@
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-youtube.mp4",
       "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-tiktok.mp4",
-      "thumb": "video/horor/kasus-2026-12-18.png"
+      "thumb": "video/horor/kasus-2026-12-18.png",
+      "postdun": {
+        "post": "573ee5fb-ee19-441a-becc-301f5c7b18f9",
+        "t": "2026-12-18T21:16:18+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T19:00:00+07:00"
+      }
     },
     {
       "id": "episode-2026-12-17",

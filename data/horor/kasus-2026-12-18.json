@@ -1,231 +1,237 @@
 {
-  "jenis": "kasus",
-  "seri": "Berkas Kasus",
-  "nomor": 5,
-  "dasar": "legenda",
-  "judul": "Jangan Bersiul Saat Malam",
-  "tanggal": "2026-12-18",
-  "dari_riset": 1,
-  "catatan": "Berkas Kasus #05: mitos larangan bersiul malam (Jawa). Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata/orang pribadi/tokoh agama.",
-  "suara": {
-    "voice": "Enceladus",
-    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+ "jenis": "kasus",
+ "seri": "Berkas Kasus",
+ "nomor": 5,
+ "dasar": "legenda",
+ "judul": "Jangan Bersiul Saat Malam",
+ "tanggal": "2026-12-18",
+ "dari_riset": 1,
+ "catatan": "Berkas Kasus #05: mitos larangan bersiul malam (Jawa). Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata/orang pribadi/tokoh agama.",
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "panel": "jalan_beringin",
+   "teks": "Di banyak desa Jawa, ada satu larangan sederhana. Jangan bersiul saat malam.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.5,
+    "lampu": 0.4
+   }
   },
-  "baris": [
-    {
-      "panel": "jalan_beringin",
-      "teks": "Di banyak desa Jawa, ada satu larangan sederhana. Jangan bersiul saat malam.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.5,
-        "lampu": 0.4
-      }
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Karena katanya, siulan itu bisa dibalas. Oleh sesuatu... yang tidak terlihat.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.7,
-        "sekilas": "dibalas"
-      }
-    },
-    {
-      "panel": "judul_berkas",
-      "teks": "Berkas kasus nomor lima. Larangan bersiul di malam hari.",
-      "kartu": "BERKAS KASUS #05"
-    },
-    {
-      "panel": "desa",
-      "teks": "Orang Jawa menyebutnya pantangan, atau pamali. Ora ilok, kata orang tua.",
-      "kartu": "PAMALI",
-      "kartu_sub": "JAWA",
-      "param": {
-        "waktu": "malam",
-        "lampu": 0.7,
-        "label": "Desa di Jawa"
-      }
-    },
-    {
-      "panel": "desa",
-      "teks": "Menurut cerita, bersiul di malam hari bisa mengundang makhluk halus datang. Mereka mengira itu panggilan, lalu mendekat, pelan-pelan, mengikuti arah suaranya.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.6,
-        "lampu": 0.5
-      }
-    },
-    {
-      "panel": "papan_saksi",
-      "teks": "Yang dipanggil, kata berbagai versi, berbeda-beda. Paling sering disebut kemamang. Ada pula yang menyebut pocong dan genderuwo.",
-      "kartu": "LEGENDA",
-      "legenda": {
-        "judul": "SIULAN MALAM",
-        "catatan": [
-          "memanggil makhluk halus",
-          "kemamang, pocong, genderuwo",
-          "versi tiap daerah berbeda"
-        ]
-      }
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Tanda paling menakutkan, kalau terdengar siulan lain dari arah yang tidak jelas.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8,
-        "lampu": 0.3
-      }
-    },
-    {
-      "panel": "papan_bukti",
-      "teks": "Bukti satu. Larangan ini dikenal luas di budaya Jawa. Bukti dua. Siulan balasan dipercaya sebagai tanda ada yang menanggapi. Bukti tiga. Daerah lain punya versinya sendiri, termasuk Bali.",
-      "kartu": "BUKTI",
-      "bukti": [
-        {
-          "n": 1,
-          "ikon": "kalender",
-          "label": "PANTANGAN JAWA"
-        },
-        {
-          "n": 2,
-          "ikon": "mata",
-          "label": "SIULAN BALASAN"
-        },
-        {
-          "n": 3,
-          "ikon": "peta",
-          "label": "VERSI DAERAH LAIN"
-        }
-      ]
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori satu: makhluk halus. Siulan benar-benar memanggil mereka.",
-      "kartu": "TEORI 1",
-      "teori": {
-        "label": "MAKHLUK HALUS",
-        "ikon": "hantu",
-        "catatan": "siulan memanggil yang gaib"
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Tapi tidak ada bukti ilmiah bahwa bersiul bisa mendatangkan makhluk halus.",
-      "stempel": "TIDAK TERBUKTI"
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori dua: tata krama. Leluhur melarang supaya tetangga yang sedang beristirahat tidak terganggu.",
-      "kartu": "TEORI 2",
-      "teori": {
-        "label": "TATA KRAMA",
-        "ikon": "lilin",
-        "catatan": "menghormati tetangga tidur"
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori tiga: kode. Siulan di malam hari dulu bisa jadi isyarat pengintai, dan warga pun waspada.",
-      "kartu": "TEORI 3",
-      "teori": {
-        "label": "KODE PENGINTAI",
-        "ikon": "siluet",
-        "catatan": "isyarat di gelap",
-        "sorot": true
-      }
-    },
-    {
-      "panel": "rekonstruksi_papan",
-      "teks": "Rekonstruksi. Alasannya berbeda-beda di tiap cerita dan tiap daerah. Yang sama hanya satu: jangan bersiul sendirian, di tempat gelap.",
-      "kartu": "REKONSTRUKSI",
-      "riset": {
-        "judul": "Satu larangan, banyak alasan",
-        "isi": "Makhluk halus, tata krama, atau kode. Larangannya tetap sama."
-      },
-      "peta": {
-        "judul": "Jawa, juga Bali",
-        "titik": "AREA KEPERCAYAAN"
-      }
-    },
-    {
-      "panel": "kesimpulan",
-      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
-      "stempel": "BELUM TERPECAHKAN",
-      "label": "LEGENDA, BUKAN FAKTA"
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Malam ini sunyi lagi. Mungkin kamu ingin bersiul pelan, hanya untuk mengusir sepi. Cuma sekali.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8
-      }
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Tapi dari gelap... terdengar siulan yang sama... lebih dekat.",
-      "bisik": true,
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.9,
-        "sekilas": "dekat"
-      }
-    }
-  ],
-  "sumber": [
-    {
-      "nama": "Trenggalek Njenggelek (Jawa Pos), Mitos Siul di Malam Hari, Benarkah Bisa Datangkan Makhluk Halus?",
-      "url": "https://trenggaleknjenggelek.jawapos.com/rona-rona/2510220011/mitos-siul-di-malam-hari-benarkah-bisa-datangkan-makhluk-halus"
-    },
-    {
-      "nama": "Tugu Jogja, Kenapa Orang Jawa Dulu Melarang Bersiul di Malam Hari?",
-      "url": "https://tugujogja.id/kisah-jogja/kenapa-orang-jawa-dulu-melarang-bersiul-di-malam-hari-ini-alasannya"
-    },
-    {
-      "nama": "detikJatim, 5 Mitos Masyarakat Jawa yang Pantang Dilakukan Saat Malam Hari",
-      "url": "https://www.detik.com/jatim/budaya/d-8544097/5-mitos-masyarakat-jawa-yang-pantang-dilakukan-saat-malam-hari"
-    },
-    {
-      "nama": "Kumparan (Portal Madura), Bersiul di Malam Hari Dapat Mengundang Makhluk Halus, Benarkah?",
-      "url": "https://kumparan.com/redaksiportalmadura/bersiul-di-malam-hari-dapat-mengundang-makhluk-halus-banarkah-1535376508703295107"
-    },
-    {
-      "nama": "Kabar Jawa, Mitos Jawa Bersiul di Malam Hari: Jadi Pertanda Apa?",
-      "url": "https://kabarjawa.com/budaya-dan-sejarah/sejarah-dan-mitologi-jawa/mitos-jawa-bersiul-di-malam-hari-jadi-pertanda-apa"
-    },
-    {
-      "nama": "Halo Jember (Jawa Pos), Siulan Malam Hari Cara untuk Memanggil Setan, Mitos atau Fakta",
-      "url": "https://halojember.jawapos.com/jtizen/2215074770/siulan-malam-hari-cara-untuk-memanggil-setan-mitos-atau-fakta"
-    }
-  ],
-  "akhir": {
-    "big": "Kalau ada yang membalas siulanmu... *kamu berani menoleh?*",
-    "channel": "Glitchplay Mistis",
-    "tagline": "Berkas kasus berikutnya segera dibuka",
-    "sub": "Glitchplay Mistis"
+  {
+   "panel": "jalan_beringin",
+   "teks": "Karena katanya, siulan itu bisa dibalas. Oleh sesuatu... yang tidak terlihat.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.7,
+    "sekilas": "dibalas"
+   }
   },
-  "youtube": {
-    "judul": "Jangan Bersiul Saat Malam 🔎 Berkas Kasus #05 | Mitos Siulan",
-    "made_for_kids": false,
-    "channel": "Glitchplay Mistis",
-    "deskripsi": "Kenapa orang tua di Jawa melarang bersiul saat malam? Berkas Kasus #05 menelusuri mitos siulan yang katanya bisa dibalas oleh yang tak terlihat, dan tiga teori tentang asal-usulnya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Trenggalek Njenggelek (Jawa Pos), Mitos Siul di Malam Hari, Benarkah Bisa Datangkan Makhluk Halus?\n- Tugu Jogja, Kenapa Orang Jawa Dulu Melarang Bersiul di Malam Hari?\n- detikJatim, 5 Mitos Masyarakat Jawa yang Pantang Dilakukan Saat Malam Hari\n- Kumparan (Portal Madura), Bersiul di Malam Hari Dapat Mengundang Makhluk Halus, Benarkah?\n- Kabar Jawa, Mitos Jawa Bersiul di Malam Hari: Jadi Pertanda Apa?\n- Halo Jember (Jawa Pos), Siulan Malam Hari Cara untuk Memanggil Setan, Mitos atau Fakta\n\n#legenda #mitos #pamali #berkaskasus #misteri #glitchplaymistis"
+  {
+   "panel": "judul_berkas",
+   "teks": "Berkas kasus nomor lima. Larangan bersiul di malam hari.",
+   "kartu": "BERKAS KASUS #05"
   },
-  "tiktok": {
-    "caption": "Jangan bersiul saat malam, katanya bisa ada yang membalas. 🔎 Berkas Kasus #05: mitos siulan.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar siulan balasan?\n\n#legenda #mitos #pamali #berkaskasus #ceritahoror #fyp"
+  {
+   "panel": "desa",
+   "teks": "Orang Jawa menyebutnya pantangan, atau pamali. Ora ilok, kata orang tua.",
+   "kartu": "PAMALI",
+   "kartu_sub": "JAWA",
+   "param": {
+    "waktu": "malam",
+    "lampu": 0.7,
+    "label": "Desa di Jawa"
+   }
   },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
+  {
+   "panel": "desa",
+   "teks": "Menurut cerita, bersiul di malam hari bisa mengundang makhluk halus datang. Mereka mengira itu panggilan, lalu mendekat, pelan-pelan, mengikuti arah suaranya.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.6,
+    "lampu": 0.5
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Yang dipanggil, kata berbagai versi, berbeda-beda. Paling sering disebut kemamang. Ada pula yang menyebut pocong dan genderuwo.",
+   "kartu": "LEGENDA",
+   "legenda": {
+    "judul": "SIULAN MALAM",
     "catatan": [
-      "dasar legenda; 6 sumber dari hasil WebSearch asli, halaman penuh tidak dibuka (klaim dicek terhadap ringkasan hasil pencarian).",
-      "Klaim: larangan bersiul malam di budaya Jawa/pamali, mengundang makhluk halus, kemamang/pocong/genderuwo, siulan balasan dari arah tak jelas = tanda, penjelasan tata krama & kode pengintai, tidak ada bukti ilmiah, versi Bali.",
-      "Tanpa korban nyata/orang pribadi/tokoh agama/gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (Pontianak, Rawa Pening, Lampor).",
-      "16 baris, 226 kata."
+     "memanggil makhluk halus",
+     "kemamang, pocong, genderuwo",
+     "versi tiap daerah berbeda"
     ]
+   }
   },
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-youtube.mp4",
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-tiktok.mp4",
-  "thumb": "video/horor/kasus-2026-12-18.png",
-  "video_durasi": 151.48
+  {
+   "panel": "jalan_beringin",
+   "teks": "Tanda paling menakutkan, kalau terdengar siulan lain dari arah yang tidak jelas.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8,
+    "lampu": 0.3
+   }
+  },
+  {
+   "panel": "papan_bukti",
+   "teks": "Bukti satu. Larangan ini dikenal luas di budaya Jawa. Bukti dua. Siulan balasan dipercaya sebagai tanda ada yang menanggapi. Bukti tiga. Daerah lain punya versinya sendiri, termasuk Bali.",
+   "kartu": "BUKTI",
+   "bukti": [
+    {
+     "n": 1,
+     "ikon": "kalender",
+     "label": "PANTANGAN JAWA"
+    },
+    {
+     "n": 2,
+     "ikon": "mata",
+     "label": "SIULAN BALASAN"
+    },
+    {
+     "n": 3,
+     "ikon": "peta",
+     "label": "VERSI DAERAH LAIN"
+    }
+   ]
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori satu: makhluk halus. Siulan benar-benar memanggil mereka.",
+   "kartu": "TEORI 1",
+   "teori": {
+    "label": "MAKHLUK HALUS",
+    "ikon": "hantu",
+    "catatan": "siulan memanggil yang gaib"
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Tapi tidak ada bukti ilmiah bahwa bersiul bisa mendatangkan makhluk halus.",
+   "stempel": "TIDAK TERBUKTI"
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori dua: tata krama. Leluhur melarang supaya tetangga yang sedang beristirahat tidak terganggu.",
+   "kartu": "TEORI 2",
+   "teori": {
+    "label": "TATA KRAMA",
+    "ikon": "lilin",
+    "catatan": "menghormati tetangga tidur"
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori tiga: kode. Siulan di malam hari dulu bisa jadi isyarat pengintai, dan warga pun waspada.",
+   "kartu": "TEORI 3",
+   "teori": {
+    "label": "KODE PENGINTAI",
+    "ikon": "siluet",
+    "catatan": "isyarat di gelap",
+    "sorot": true
+   }
+  },
+  {
+   "panel": "rekonstruksi_papan",
+   "teks": "Rekonstruksi. Alasannya berbeda-beda di tiap cerita dan tiap daerah. Yang sama hanya satu: jangan bersiul sendirian, di tempat gelap.",
+   "kartu": "REKONSTRUKSI",
+   "riset": {
+    "judul": "Satu larangan, banyak alasan",
+    "isi": "Makhluk halus, tata krama, atau kode. Larangannya tetap sama."
+   },
+   "peta": {
+    "judul": "Jawa, juga Bali",
+    "titik": "AREA KEPERCAYAAN"
+   }
+  },
+  {
+   "panel": "kesimpulan",
+   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+   "stempel": "BELUM TERPECAHKAN",
+   "label": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "panel": "jalan_beringin",
+   "teks": "Malam ini sunyi lagi. Mungkin kamu ingin bersiul pelan, hanya untuk mengusir sepi. Cuma sekali.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8
+   }
+  },
+  {
+   "panel": "jalan_beringin",
+   "teks": "Tapi dari gelap... terdengar siulan yang sama... lebih dekat.",
+   "bisik": true,
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.9,
+    "sekilas": "dekat"
+   }
+  }
+ ],
+ "sumber": [
+  {
+   "nama": "Trenggalek Njenggelek (Jawa Pos), Mitos Siul di Malam Hari, Benarkah Bisa Datangkan Makhluk Halus?",
+   "url": "https://trenggaleknjenggelek.jawapos.com/rona-rona/2510220011/mitos-siul-di-malam-hari-benarkah-bisa-datangkan-makhluk-halus"
+  },
+  {
+   "nama": "Tugu Jogja, Kenapa Orang Jawa Dulu Melarang Bersiul di Malam Hari?",
+   "url": "https://tugujogja.id/kisah-jogja/kenapa-orang-jawa-dulu-melarang-bersiul-di-malam-hari-ini-alasannya"
+  },
+  {
+   "nama": "detikJatim, 5 Mitos Masyarakat Jawa yang Pantang Dilakukan Saat Malam Hari",
+   "url": "https://www.detik.com/jatim/budaya/d-8544097/5-mitos-masyarakat-jawa-yang-pantang-dilakukan-saat-malam-hari"
+  },
+  {
+   "nama": "Kumparan (Portal Madura), Bersiul di Malam Hari Dapat Mengundang Makhluk Halus, Benarkah?",
+   "url": "https://kumparan.com/redaksiportalmadura/bersiul-di-malam-hari-dapat-mengundang-makhluk-halus-banarkah-1535376508703295107"
+  },
+  {
+   "nama": "Kabar Jawa, Mitos Jawa Bersiul di Malam Hari: Jadi Pertanda Apa?",
+   "url": "https://kabarjawa.com/budaya-dan-sejarah/sejarah-dan-mitologi-jawa/mitos-jawa-bersiul-di-malam-hari-jadi-pertanda-apa"
+  },
+  {
+   "nama": "Halo Jember (Jawa Pos), Siulan Malam Hari Cara untuk Memanggil Setan, Mitos atau Fakta",
+   "url": "https://halojember.jawapos.com/jtizen/2215074770/siulan-malam-hari-cara-untuk-memanggil-setan-mitos-atau-fakta"
+  }
+ ],
+ "akhir": {
+  "big": "Kalau ada yang membalas siulanmu... *kamu berani menoleh?*",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Berkas kasus berikutnya segera dibuka",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Bersiul Saat Malam 🔎 Berkas Kasus #05 | Mitos Siulan",
+  "made_for_kids": false,
+  "channel": "Glitchplay Mistis",
+  "deskripsi": "Kenapa orang tua di Jawa melarang bersiul saat malam? Berkas Kasus #05 menelusuri mitos siulan yang katanya bisa dibalas oleh yang tak terlihat, dan tiga teori tentang asal-usulnya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Trenggalek Njenggelek (Jawa Pos), Mitos Siul di Malam Hari, Benarkah Bisa Datangkan Makhluk Halus?\n- Tugu Jogja, Kenapa Orang Jawa Dulu Melarang Bersiul di Malam Hari?\n- detikJatim, 5 Mitos Masyarakat Jawa yang Pantang Dilakukan Saat Malam Hari\n- Kumparan (Portal Madura), Bersiul di Malam Hari Dapat Mengundang Makhluk Halus, Benarkah?\n- Kabar Jawa, Mitos Jawa Bersiul di Malam Hari: Jadi Pertanda Apa?\n- Halo Jember (Jawa Pos), Siulan Malam Hari Cara untuk Memanggil Setan, Mitos atau Fakta\n\n#legenda #mitos #pamali #berkaskasus #misteri #glitchplaymistis"
+ },
+ "tiktok": {
+  "caption": "Jangan bersiul saat malam, katanya bisa ada yang membalas. 🔎 Berkas Kasus #05: mitos siulan.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar siulan balasan?\n\n#legenda #mitos #pamali #berkaskasus #ceritahoror #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "dasar legenda; 6 sumber dari hasil WebSearch asli, halaman penuh tidak dibuka (klaim dicek terhadap ringkasan hasil pencarian).",
+   "Klaim: larangan bersiul malam di budaya Jawa/pamali, mengundang makhluk halus, kemamang/pocong/genderuwo, siulan balasan dari arah tak jelas = tanda, penjelasan tata krama & kode pengintai, tidak ada bukti ilmiah, versi Bali.",
+   "Tanpa korban nyata/orang pribadi/tokoh agama/gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (Pontianak, Rawa Pening, Lampor).",
+   "16 baris, 226 kata."
+  ]
+ },
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-youtube.mp4",
+ "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-18/mistis-kasus-2026-12-18-tiktok.mp4",
+ "thumb": "video/horor/kasus-2026-12-18.png",
+ "video_durasi": 151.48,
+ "postdun": {
+  "post": "573ee5fb-ee19-441a-becc-301f5c7b18f9",
+  "t": "2026-12-18T21:16:18+07:00",
+  "status": "terjadwal",
+  "jam": "2026-12-20T19:00:00+07:00"
+ }
 }
