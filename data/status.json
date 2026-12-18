@@ -142,9 +142,9 @@
       "t": "2026-12-18T10:10:31+07:00"
     },
     "mh_studio": {
-      "status": "error",
-      "aktivitas": "Berkas Kasus 2026-12-18 gagal dirender: [horor] request Gemini untuk kasus-2026-12-18-p1.wav sudah pernah dipakai dan gagal; berhenti (tidak minta lagi).. Video belum siap; perlu dicek tim.",
-      "t": "2026-12-18T19:46:47+07:00"
+      "status": "selesai",
+      "aktivitas": "Short jadi: Sandal Asing di Depan Pintu Kos",
+      "t": "2026-12-18T20:37:22+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -164,6 +164,11 @@
   },
   "log": [
     {
+      "t": "2026-12-18T20:37:22+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Sandal Asing di Depan Pintu Kos"
+    },
+    {
       "t": "2026-12-18T19:46:47+07:00",
       "agen": "mh_studio",
       "pesan": "Berkas Kasus 2026-12-18 gagal dirender: [horor] request Gemini untuk kasus-2026-12-18-p1.wav sudah pernah dipakai dan gagal; berhenti (tidak minta lagi).. Video belum siap; perlu dicek tim."
@@ -172,6 +177,11 @@
       "t": "2026-12-18T19:46:46+07:00",
       "agen": "mh_studio",
       "pesan": "Render Berkas Kasus: Jangan Bersiul Saat Malam"
+    },
+    {
+      "t": "2026-12-18T19:46:46+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Sandal Asing di Depan Pintu Kos"
     },
     {
       "t": "2026-12-18T18:45:49+07:00",
@@ -452,18 +462,8 @@
       "t": "2026-12-18T05:09:41+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] 2 naskah siap"
-    },
-    {
-      "t": "2026-12-18T05:09:41+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 tema, fakta lolos 2 sumber"
-    },
-    {
-      "t": "2026-12-18T05:08:12+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift, bagi tugas"
     }
   ],
-  "updated_at": "2026-12-18T19:46:47+07:00",
+  "updated_at": "2026-12-18T20:37:22+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
