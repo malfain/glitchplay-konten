@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 14,
     "jalan": 0,
     "kelar": 0
   },
@@ -21,14 +21,14 @@
       "t": "2026-12-19T06:05:47+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-19T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "14 kandidat ditemukan",
+      "t": "2026-12-19T06:08:28+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi fakta minimal 2 sumber",
+      "t": "2026-12-19T06:08:28+07:00"
     },
     "narator": {
       "status": "idle",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-19T06:08:28+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi fakta minimal 2 sumber"
+    },
+    {
+      "t": "2026-12-19T06:08:28+07:00",
+      "agen": "radar",
+      "pesan": "14 kandidat ditemukan"
+    },
     {
       "t": "2026-12-19T06:05:47+07:00",
       "agen": "radar",
@@ -451,18 +461,8 @@
       "t": "2026-12-18T10:10:31+07:00",
       "agen": "mh_editor",
       "pesan": "Cek lolos Short 19 Des"
-    },
-    {
-      "t": "2026-12-18T10:10:31+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 19 Des: Sandal Asing di Depan Pintu Kos"
-    },
-    {
-      "t": "2026-12-18T10:10:00+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Menulis Short 19 Des (kos)"
     }
   ],
-  "updated_at": "2026-12-19T06:05:47+07:00",
+  "updated_at": "2026-12-19T06:08:28+07:00",
   "kesimpulan_t": "2026-12-19T05:09:46+07:00"
 }
