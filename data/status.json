@@ -137,9 +137,9 @@
       "t": "2026-12-18T06:06:03+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 19 Des: Sandal Asing di Depan Pintu Kos",
+      "t": "2026-12-18T10:10:31+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-18T06:06:03+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos Short 19 Des",
+      "t": "2026-12-18T10:10:31+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "selesai",
+      "aktivitas": "4 ide riset 18 Des",
+      "t": "2026-12-18T10:10:00+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,31 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T10:10:31+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos Short 19 Des"
+    },
+    {
+      "t": "2026-12-18T10:10:31+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 19 Des: Sandal Asing di Depan Pintu Kos"
+    },
+    {
+      "t": "2026-12-18T10:10:00+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Menulis Short 19 Des (kos)"
+    },
+    {
+      "t": "2026-12-18T10:10:00+07:00",
+      "agen": "mh_riset",
+      "pesan": "4 ide riset 18 Des"
+    },
+    {
+      "t": "2026-12-18T10:10:00+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tren horor 18 Des"
+    },
     {
       "t": "2026-12-18T06:14:51+07:00",
       "agen": "bos",
@@ -437,33 +462,8 @@
       "t": "2026-12-17T17:20:38+07:00",
       "agen": "studio",
       "pesan": "Render video 4/10: Esports Nations Cup 2027 tambah ju"
-    },
-    {
-      "t": "2026-12-17T17:18:44+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru roket: bawa oksigen s"
-    },
-    {
-      "t": "2026-12-17T17:17:01+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: The Division 2 gelar Polar Light m"
-    },
-    {
-      "t": "2026-12-17T17:13:24+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: Squadron 42 akhirnya punya tanggal"
-    },
-    {
-      "t": "2026-12-17T17:09:22+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: EA akan bergabung ke Savvy Enterta"
-    },
-    {
-      "t": "2026-12-17T17:09:20+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-17"
     }
   ],
-  "updated_at": "2026-12-18T06:14:51+07:00",
+  "updated_at": "2026-12-18T10:10:31+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
