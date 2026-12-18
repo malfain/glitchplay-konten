@@ -47,9 +47,9 @@
       "t": "2026-12-19T06:12:55+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-19",
+      "t": "2026-12-19T06:14:48+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-19T06:14:48+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-19"
+    },
     {
       "t": "2026-12-19T06:12:55+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-18T18:35:35+07:00",
       "agen": "studio",
       "pesan": "Render video 3/6: Bungie buka akses gratis Marathon "
-    },
-    {
-      "t": "2026-12-18T18:35:21+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/6: Demon Slayer Mobile Kengeki, game "
     }
   ],
-  "updated_at": "2026-12-19T06:12:55+07:00",
+  "updated_at": "2026-12-19T06:14:48+07:00",
   "kesimpulan_t": "2026-12-19T06:12:55+07:00"
 }
