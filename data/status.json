@@ -47,9 +47,9 @@
       "t": "2026-12-18T06:14:51+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-18T06:06:03+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 6 video untuk 2026-12-17",
+      "t": "2026-12-18T18:33:20+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-18T18:33:20+07:00",
+      "agen": "studio",
+      "pesan": "Render 6 video untuk 2026-12-17"
+    },
     {
       "t": "2026-12-18T12:13:44+07:00",
       "agen": "gk_animator",
@@ -457,13 +462,8 @@
       "t": "2026-12-17T17:55:13+07:00",
       "agen": "asisten",
       "pesan": "Render 3 video untuk 2026-12-17"
-    },
-    {
-      "t": "2026-12-17T17:29:53+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus 2026-12-18 gagal dirender: [horor] Gemini TTS bagian 1 gagal (1 request). Berhenti tanpa fallback.. Video belum siap; perlu dicek tim."
     }
   ],
-  "updated_at": "2026-12-18T12:13:44+07:00",
+  "updated_at": "2026-12-18T18:33:20+07:00",
   "kesimpulan_t": "2026-12-18T06:14:51+07:00"
 }
