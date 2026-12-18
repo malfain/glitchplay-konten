@@ -162,7 +162,13 @@
       ],
       "poster": "video/cerita/2026-12-19/01-guess-axolotl-forever-young.jpg",
       "video_durasi": 70.48,
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-19/kids-2026-12-19-01-guess-axolotl-forever-young.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-19/kids-2026-12-19-01-guess-axolotl-forever-young.mp4",
+      "postdun": {
+        "post": "51f3d934-d4a6-425e-a183-e58b2b16d5f8",
+        "t": "2026-12-18T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T07:00:00+07:00"
+      }
     }
   ]
 }
