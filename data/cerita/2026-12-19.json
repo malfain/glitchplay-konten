@@ -1,165 +1,168 @@
 {
- "tanggal": "2026-12-19",
- "items": [
-  {
-   "id": "guess-axolotl-forever-young",
-   "format": "animal",
-   "seri": "Guess the Animal",
-   "judul": "Guess the Animal!",
-   "baris": [
+  "tanggal": "2026-12-19",
+  "items": [
     {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Mystery box time! Bubbles, today's animal never grows up!"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Never grows up? Give me a clue!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue one. I stay a baby-faced kid my whole life!",
-     "kartu": {
-      "besar": "Clue 1",
-      "kecil": "I stay baby-faced forever 🍼"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue two. I keep my feathery gills, like a fancy crown.",
-     "kartu": {
-      "besar": "Clue 2",
-      "kecil": "Feathery gills like a crown 👑"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "A baby with a crown? Is it a tiny fish prince?",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue three. In the wild, I live in only one place on Earth, near Mexico City.",
-     "kartu": {
-      "besar": "Clue 3",
-      "kecil": "Only one place on Earth 🌎"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It's an axolotl!",
-     "hewan": "axolotl",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Most salamanders lose their gills as they grow up. Not the axolotl!",
-     "hewan": "axolotl"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It keeps its baby features for life. Scientists call this staying young.",
-     "hewan": "axolotl",
-     "kartu": {
-      "besar": "Forever young",
-      "kecil": "Keeps feathery gills for life 🌟"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "And it can still grow up and have its own babies!",
-     "hewan": "axolotl"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Wild axolotls live only in the lakes and canals of Xochimilco, near Mexico City.",
-     "hewan": "axolotl",
-     "kartu": {
-      "besar": "Only 1 home",
-      "kecil": "Xochimilco, near Mexico City 🇲🇽"
-     }
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "Wow, a smiling animal that keeps its baby look forever!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Wild axolotls are very rare, so clean water helps keep them safe.",
-     "hewan": "axolotl"
+      "id": "guess-axolotl-forever-young",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, today's animal never grows up!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Never grows up? Give me a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I stay a baby-faced kid my whole life!",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I stay baby-faced forever 🍼"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I keep my feathery gills, like a fancy crown.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Feathery gills like a crown 👑"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A baby with a crown? Is it a tiny fish prince?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. In the wild, I live in only one place on Earth, near Mexico City.",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "Only one place on Earth 🌎"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an axolotl!",
+          "hewan": "axolotl",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Most salamanders lose their gills as they grow up. Not the axolotl!",
+          "hewan": "axolotl"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It keeps its baby features for life. Scientists call this staying young.",
+          "hewan": "axolotl",
+          "kartu": {
+            "besar": "Forever young",
+            "kecil": "Keeps feathery gills for life 🌟"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "And it can still grow up and have its own babies!",
+          "hewan": "axolotl"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Wild axolotls live only in the lakes and canals of Xochimilco, near Mexico City.",
+          "hewan": "axolotl",
+          "kartu": {
+            "besar": "Only 1 home",
+            "kecil": "Xochimilco, near Mexico City 🇲🇽"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow, a smiling animal that keeps its baby look forever!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Wild axolotls are very rare, so clean water helps keep them safe.",
+          "hewan": "axolotl"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🍼 The Animal That Never Grows Up | Guess the Animal #Shorts",
+        "deskripsi": "Can you guess the mystery animal that never grows up? Glitchy and Bubbles follow three clues to meet an axolotl!\n\n🍼 It keeps its baby look for life\n👑 Its feathery gills stay for life\n🌎 Wild ones live in only one place on Earth\n🇲🇽 That place is near Mexico City\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #cartoon #glitchplaykids",
+        "tags": [
+          "axolotl",
+          "guess the animal",
+          "animals for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/animals/amphibians/facts/axolotl"
+        },
+        {
+          "nama": "SeaWorld",
+          "url": "https://seaworld.org/animals/facts/amphibians/axolotl/"
+        },
+        {
+          "nama": "World Animal Rescue Network",
+          "url": "https://worldanimalrescuenetwork.org/wildlife-guides/axolotl/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Changed 'baby-faced kid' wording kept simple; 'staying young' used instead of the word neoteny",
+          "No numbers used, so none to reconcile",
+          "No call to comment; ending uses 'See you next time!'",
+          "American English checked"
+        ]
+      },
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, today's animal never grows up!",
+        "Bubbles: Never grows up? Give me a clue!",
+        "Narrator: Clue one. I stay a baby-faced kid my whole life!",
+        "Narrator: Clue two. I keep my feathery gills, like a fancy crown.",
+        "Glitchy: A baby with a crown? Is it a tiny fish prince?",
+        "Narrator: Clue three. In the wild, I live in only one place on Earth, near Mexico City.",
+        "Narrator: It's an axolotl!",
+        "Bubbles: Most salamanders lose their gills as they grow up. Not the axolotl!",
+        "Narrator: It keeps its baby features for life. Scientists call this staying young.",
+        "Bubbles: And it can still grow up and have its own babies!",
+        "Bubbles: Wild axolotls live only in the lakes and canals of Xochimilco, near Mexico City.",
+        "Glitchy: Wow, a smiling animal that keeps its baby look forever!",
+        "Bubbles: Wild axolotls are very rare, so clean water helps keep them safe."
+      ],
+      "poster": "video/cerita/2026-12-19/01-guess-axolotl-forever-young.jpg",
+      "video_durasi": 70.48,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-19/kids-2026-12-19-01-guess-axolotl-forever-young.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "Who is the next mystery animal?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Guess the Animal! 🍼 The Animal That Never Grows Up | Guess the Animal #Shorts",
-    "deskripsi": "Can you guess the mystery animal that never grows up? Glitchy and Bubbles follow three clues to meet an axolotl!\n\n🍼 It keeps its baby look for life\n👑 Its feathery gills stay for life\n🌎 Wild ones live in only one place on Earth\n🇲🇽 That place is near Mexico City\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #cartoon #glitchplaykids",
-    "tags": [
-     "axolotl",
-     "guess the animal",
-     "animals for kids",
-     "kids facts",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "National Geographic Kids",
-     "url": "https://kids.nationalgeographic.com/animals/amphibians/facts/axolotl"
-    },
-    {
-     "nama": "SeaWorld",
-     "url": "https://seaworld.org/animals/facts/amphibians/axolotl/"
-    },
-    {
-     "nama": "World Animal Rescue Network",
-     "url": "https://worldanimalrescuenetwork.org/wildlife-guides/axolotl/"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "Changed 'baby-faced kid' wording kept simple; 'staying young' used instead of the word neoteny",
-     "No numbers used, so none to reconcile",
-     "No call to comment; ending uses 'See you next time!'",
-     "American English checked"
-    ]
-   },
-   "naskah_vo": [
-    "Glitchy: Mystery box time! Bubbles, today's animal never grows up!",
-    "Bubbles: Never grows up? Give me a clue!",
-    "Narrator: Clue one. I stay a baby-faced kid my whole life!",
-    "Narrator: Clue two. I keep my feathery gills, like a fancy crown.",
-    "Glitchy: A baby with a crown? Is it a tiny fish prince?",
-    "Narrator: Clue three. In the wild, I live in only one place on Earth, near Mexico City.",
-    "Narrator: It's an axolotl!",
-    "Bubbles: Most salamanders lose their gills as they grow up. Not the axolotl!",
-    "Narrator: It keeps its baby features for life. Scientists call this staying young.",
-    "Bubbles: And it can still grow up and have its own babies!",
-    "Bubbles: Wild axolotls live only in the lakes and canals of Xochimilco, near Mexico City.",
-    "Glitchy: Wow, a smiling animal that keeps its baby look forever!",
-    "Bubbles: Wild axolotls are very rare, so clean water helps keep them safe."
-   ]
-  }
- ]
+  ]
 }
