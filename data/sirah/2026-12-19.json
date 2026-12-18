@@ -1,0 +1,1328 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "episode": 16,
+      "musim": 3,
+      "judul_episode": "Nabi Ishaq dan Ya'qub a.s.: wasiat tauhid menjelang wafat",
+      "judul": "Para Nabi Eps 16: Nabi Ishaq dan Ya'qub a.s.: wasiat tauhid menjelang wafat",
+      "hook": {
+        "judul": "Pertanyaan Terakhir Nabi Ya'qub a.s. kepada Anak-Anaknya",
+        "tiga_detik": "Apa wasiat terakhir seorang nabi kepada anak-anaknya?",
+        "layar": "APA YANG KAMU SEMBAH SEPENINGGALKU?",
+        "visual": "A mihrab with a hanging lantern at night, a soft golden glow of light in front, warm quiet light"
+      },
+      "judul_alternatif": [
+        "Wasiat Tauhid Nabi Ya'qub a.s. Menjelang Wafat",
+        "Apa yang Kamu Sembah Sepeninggalku?",
+        "Nabi Ishaq a.s. dan Nabi Ya'qub a.s., Dua Nabi Penerus Tauhid",
+        "Janganlah Kamu Mati Kecuali sebagai Muslim"
+      ],
+      "hook_alternatif": [
+        "Menjelang wafat, seorang nabi bertanya satu hal penting.",
+        "Warisan terbesarnya bukan harta, melainkan tauhid.",
+        "Jawaban anak-anaknya diabadikan dalam Al-Qur'an.",
+        "Dua nabi, satu pesan: berserah diri kepada Allah."
+      ],
+      "hook_layar": "APA YANG KAMU SEMBAH SEPENINGGALKU?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Mihrab dengan lentera, cahaya keemasan lembut",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "WASIAT"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks, sambungan Eps 15; Nabi Ishaq a.s. dan Nabi Ya'qub a.s. sebagai karunia (QS. Maryam: 49-50)",
+          "visual": "Fondasi, malam, kartu ayat",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "KARUNIA",
+            "NABI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-0:50",
+          "narasi": "Tafsir Ibnu Katsir: nabi dari keturunan Nabi Ibrahim a.s.",
+          "visual": "Kitab tafsir, mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KETURUNAN"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "0:50-1:35",
+          "narasi": "Wasiat dan pertanyaan Nabi Ya'qub a.s. (QS. Al-Baqarah: 132-133)",
+          "visual": "Kartu ayat, malam, bintang",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "MUSLIM",
+            "SEPENINGGALKU",
+            "TUHAN YANG MAHA ESA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:35-end",
+          "narasi": "Hikmah dan teaser Eps 17",
+          "visual": "Tasbih, malam, bintang",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "TAUHID"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "WASIAT",
+        "KARUNIA",
+        "NABI",
+        "KETURUNAN",
+        "MUSLIM",
+        "SEPENINGGALKU",
+        "TUHAN YANG MAHA ESA",
+        "TAUHID"
+      ],
+      "alasan_menarik": "Pertanyaan seorang nabi di ujung hidupnya, 'apa yang kamu sembah sepeninggalku?', langsung memancing penasaran; seluruh isi bersumber dari QS. Al-Baqarah 132-133 dan QS. Maryam 49-50 beserta tafsir.",
+      "catatan_verifikasi": "Dalil: QS. Maryam 49-50 (Ishaq & Ya'qub dianugerahkan setelah Nabi Ibrahim a.s. menjauhi kaumnya dan sesembahan mereka; keduanya dijadikan nabi; diberi sebagian rahmat dan 'lisan sidq aliyya' = buah tutur baik lagi tinggi) dan QS. Al-Baqarah 132-133 (wasiat Nabi Ibrahim a.s. dan Nabi Ya'qub a.s. kepada anak-anaknya; pertanyaan Nabi Ya'qub a.s. menjelang wafat dan jawaban anak-anaknya), dicocokkan di quran.nu.or.id, tafsirweb (Kemenag), rumahfiqih, aqiqohmandiri (Kemenag), ibnukatsironline, dan alim.org lewat WebSearch (halaman resmi quran.kemenag.go.id tidak muncul di hasil, WebFetch tidak dipakai; kartu ayat otomatis dari database memakai terjemah Kemenag, naskah memakai redaksi netral). Tafsir Ibnu Katsir (Maryam 49): disebutnya Nabi Ya'qub a.s. menunjukkan Allah menjadikan nabi dari keturunan Nabi Ibrahim a.s. dan menghibur beliau semasa hidupnya. Tafsir Kemenag (2:133): wasiat Nabi Ya'qub a.s. ialah menyembah Allah dan berislam. Tidak ada hadits yang dipakai. Dibuang karena ragu/israiliyat: umur Nabi Ishaq a.s. dan Nabi Ya'qub a.s. saat wafat, tempat dan tanggal wafat, nama anak-anak Nabi Ya'qub a.s. yang hadir (jumlah 'dua belas' tidak dikutip ayat), hubungan Nabi Ya'qub a.s. dengan gelar 'Israil' dan kisah pergulatannya, rincian kisah kelahiran Nabi Ishaq a.s., dan dialog tambahan; ucapan hanya dari ayat. Penjelasan Ibnu Katsir bahwa Nabi Ismail a.s. disebut 'ayah' (taghlib, karena paman) hanya ada di satu ringkasan sehingga tidak dipakai; tafsir yang membantah klaim kelompok tertentu tentang agama Nabi Ya'qub a.s. juga tidak dipakai agar tidak menghakimi kelompok. Hubungan Nabi Ya'qub a.s. sebagai putra Nabi Ishaq a.s. dan cucu Nabi Ibrahim a.s. tersirat dari QS. 2:133 dan tidak disebut di naskah. Malaikat dan para nabi tidak digambar (nabi:true, tidak ada adegan bersiluet di kalimat nabi). Kalimat hikmah adalah refleksi penulis. Sumber Ibnu Katsir 2:133 hanya dari terjemahan Inggris/ringkasan jadi tidak dikutip langsung.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Pesan apa yang ingin kamu wariskan kepada keluarga? Tulis di kolom komentar.",
+      "durasi_detik": 106,
+      "naskah_vo": [
+        "Apa wasiat terakhir seorang nabi kepada anak-anaknya?",
+        "Ini kisah Nabi Ishaq dan Nabi Ya'qub 'alaihimassalam, wasiat tauhid menjelang wafat.",
+        "Di episode sebelumnya, Nabi Ibrahim dan Nabi Ismail 'alaihimassalam meninggikan fondasi Ka'bah sambil berdoa.",
+        "Dalam doa itu, mereka memohon anak cucu menjadi umat yang berserah diri.",
+        "Kini kita lihat bagaimana pesan itu dijaga dalam keluarga mereka.",
+        "Setelah Nabi Ibrahim 'alaihissalam menjauhi kaumnya, Allah menganugerahkan Nabi Ishaq dan Nabi Ya'qub 'alaihimassalam.",
+        "Allah menjadikan masing-masing dari keduanya seorang nabi.",
+        "Allah juga memberi mereka sebagian rahmat-Nya, dan menjadikan buah tutur mereka baik lagi tinggi.",
+        "Menurut Tafsir Ibnu Katsir, Allah menjadikan nabi dari keturunan Nabi Ibrahim 'alaihissalam.",
+        "Itu juga menghibur Nabi Ibrahim 'alaihissalam semasa hidupnya.",
+        "Dalam Al-Baqarah, Allah menyebut wasiat Nabi Ibrahim 'alaihissalam kepada anak-anaknya.",
+        "Demikian pula wasiat Nabi Ya'qub 'alaihissalam.",
+        "Wahai anak-anakku, sesungguhnya Allah telah memilih agama ini untukmu.",
+        "Maka janganlah kamu mati kecuali dalam keadaan muslim.",
+        "Lalu Allah bertanya: apakah kamu menyaksikan saat maut datang kepada Nabi Ya'qub 'alaihissalam?",
+        "Beliau bertanya kepada anak-anaknya: apa yang kamu sembah sepeninggalku?",
+        "Mereka menjawab: kami akan menyembah Tuhanmu dan Tuhan nenek moyangmu.",
+        "Yaitu Nabi Ibrahim, Nabi Ismail, dan Nabi Ishaq 'alaihimussalam.",
+        "Tuhan Yang Maha Esa, dan hanya kepada-Nya kami berserah diri.",
+        "Menurut Tafsir Kemenag, wasiat Nabi Ya'qub 'alaihissalam adalah menyembah Allah dan berislam.",
+        "Hikmah: warisan terbaik untuk keluarga adalah iman yang dijaga sampai akhir hayat.",
+        "Maka kuatkan tauhid di rumah, dan doakan anak cucu agar tetap berserah diri.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf 'alaihissalam: mimpi sebelas bintang dan sumur yang gelap."
+      ],
+      "subtitle": [
+        "Apa wasiat terakhir seorang nabi kepada anak-anaknya?",
+        "Ini kisah Nabi Ishaq a.s. dan Nabi Ya'qub a.s., wasiat tauhid menjelang wafat.",
+        "Di episode sebelumnya, Nabi Ibrahim a.s. dan Nabi Ismail a.s. meninggikan fondasi Ka'bah sambil berdoa.",
+        "Dalam doa itu, mereka memohon anak cucu menjadi umat yang berserah diri.",
+        "Kini kita lihat bagaimana pesan itu dijaga dalam keluarga mereka.",
+        "Setelah Nabi Ibrahim a.s. menjauhi kaumnya, Allah menganugerahkan Nabi Ishaq a.s. dan Nabi Ya'qub a.s.",
+        "Allah menjadikan masing-masing dari keduanya seorang nabi.",
+        "Allah juga memberi mereka sebagian rahmat-Nya, dan menjadikan buah tutur mereka baik lagi tinggi.",
+        "Menurut Tafsir Ibnu Katsir, Allah menjadikan nabi dari keturunan Nabi Ibrahim a.s.",
+        "Itu juga menghibur Nabi Ibrahim a.s. semasa hidupnya.",
+        "Dalam Al-Baqarah, Allah menyebut wasiat Nabi Ibrahim a.s. kepada anak-anaknya.",
+        "Demikian pula wasiat Nabi Ya'qub a.s.",
+        "Wahai anak-anakku, sesungguhnya Allah telah memilih agama ini untukmu.",
+        "Maka janganlah kamu mati kecuali dalam keadaan muslim.",
+        "Lalu Allah bertanya: apakah kamu menyaksikan saat maut datang kepada Nabi Ya'qub a.s.?",
+        "Beliau bertanya kepada anak-anaknya: apa yang kamu sembah sepeninggalku?",
+        "Mereka menjawab: kami akan menyembah Tuhanmu dan Tuhan nenek moyangmu.",
+        "Yaitu Nabi Ibrahim a.s., Nabi Ismail a.s., dan Nabi Ishaq a.s.",
+        "Tuhan Yang Maha Esa, dan hanya kepada-Nya kami berserah diri.",
+        "Menurut Tafsir Kemenag, wasiat Nabi Ya'qub a.s. adalah menyembah Allah dan berislam.",
+        "Hikmah: warisan terbaik untuk keluarga adalah iman yang dijaga sampai akhir hayat.",
+        "Maka kuatkan tauhid di rumah, dan doakan anak cucu agar tetap berserah diri.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf a.s.: mimpi sebelas bintang dan sumur yang gelap."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Wasiat tauhid sebelum wafat",
+          "visual": "mihrab"
+        },
+        {
+          "t": "0:26",
+          "teks": "QS. Maryam: 49",
+          "visual": "quran"
+        },
+        {
+          "t": "0:36",
+          "teks": "QS. Maryam: 50",
+          "visual": "quran"
+        },
+        {
+          "t": "0:54",
+          "teks": "QS. Al-Baqarah: 132",
+          "visual": "quran"
+        },
+        {
+          "t": "1:01",
+          "teks": "QS. Al-Baqarah: 133",
+          "visual": "quran"
+        },
+        {
+          "t": "1:44",
+          "teks": "Warisan terbaik: iman yang dijaga",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 6,
+          "surah": 19,
+          "ayat": 49,
+          "rujukan": "QS. Maryam: 49"
+        },
+        {
+          "kalimat": 7,
+          "surah": 19,
+          "ayat": 50,
+          "rujukan": "QS. Maryam: 50"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 13,
+          "surah": 2,
+          "ayat": 132,
+          "rujukan": "QS. Al-Baqarah: 132"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 18,
+          "surah": 2,
+          "ayat": 133,
+          "rujukan": "QS. Al-Baqarah: 133"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mihrab",
+          "nabi": true,
+          "prompt": "A mihrab niche with a hanging lantern and fruit, a soft golden glow of light in front"
+        },
+        {
+          "kalimat": 2,
+          "3d": "fondasi",
+          "nabi": true,
+          "prompt": "Stones of a Kaaba foundation in a barren valley at dusk, two soft golden glows of light"
+        },
+        {
+          "kalimat": 4,
+          "3d": "malam",
+          "nabi": true,
+          "prompt": "A calm desert night with a warm lamp and a soft golden glow of light"
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran glowing softly on a stand, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 8,
+          "3d": "kitab",
+          "nabi": true,
+          "prompt": "A stack of old tafsir books beside an oil lamp, a soft golden glow of light"
+        },
+        {
+          "kalimat": 10,
+          "3d": "mihrab",
+          "nabi": true,
+          "prompt": "A mihrab with a hanging lantern, a soft golden glow of light in front"
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran on a wooden stand, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 14,
+          "3d": "quran",
+          "nabi": true,
+          "prompt": "An open Quran glowing softly on a wooden stand, a soft golden glow of light beside it"
+        },
+        {
+          "kalimat": 17,
+          "3d": "bintang",
+          "nabi": true,
+          "prompt": "A night sky with bright stars over a quiet desert, a soft golden glow of light below"
+        },
+        {
+          "kalimat": 19,
+          "3d": "kitab",
+          "nabi": true,
+          "prompt": "Old books beside an oil lamp, a soft golden glow of light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "malam",
+          "prompt": "A calm night with a warm lamp in a quiet house"
+        },
+        {
+          "kalimat": 22,
+          "3d": "bintang",
+          "nabi": true,
+          "prompt": "A night sky with eleven bright stars over a quiet desert, a soft golden glow of light"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Pertanyaan Terakhir Nabi Ya'qub a.s. kepada Anak-Anaknya | Kisah Para Nabi Eps 16 #Shorts",
+        "deskripsi": "Allah menganugerahkan Nabi Ishaq a.s. dan Nabi Ya'qub a.s. kepada Nabi Ibrahim a.s. dan menjadikan keduanya nabi. Menjelang wafat, Nabi Ya'qub a.s. bertanya kepada anak-anaknya: apa yang kamu sembah sepeninggalku? (QS. Maryam: 49-50; QS. Al-Baqarah: 132-133). Hikmah: warisan terbaik untuk keluarga adalah iman yang dijaga sampai akhir hayat.\n\nEpisode sebelumnya: Nabi Ibrahim a.s. dan Nabi Ismail a.s. meninggikan fondasi Ka'bah. Berikutnya: Nabi Yusuf a.s.: mimpi sebelas bintang dan sumur yang gelap.\n\nDalil: QS. Maryam 49-50; QS. Al-Baqarah 132-133 (terjemah Kemenag).\nSumber: Qur'an NU Online, Tafsir Kemenag (tafsirweb, rumahfiqih), Tafsir Ibnu Katsir (ibnukatsironline, alim.org).",
+        "tags": [
+          "kisah para nabi",
+          "nabi ishaq",
+          "nabi yaqub",
+          "wasiat nabi yaqub",
+          "tauhid",
+          "al baqarah 133",
+          "surat maryam",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Ya'qub a.s. bertanya kepada anak-anaknya menjelang wafat: apa yang kamu sembah sepeninggalku? QS. Al-Baqarah: 132-133 & Maryam: 49-50. Kisah Para Nabi episode 16.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Surat Al-Baqarah Ayat 132 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/al-baqarah/132"
+        },
+        {
+          "nama": "Surat Al-Baqarah Ayat 132 - terjemah Kemenag RI 2019 (rumahfiqih)",
+          "url": "http://www.rumahfiqih.com/r/2/132"
+        },
+        {
+          "nama": "Surat Al-Baqarah Ayat 132 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/574-surat-al-baqarah-ayat-132.html"
+        },
+        {
+          "nama": "Surat Al-Baqarah Ayat 133 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/576-surat-al-baqarah-ayat-133.html"
+        },
+        {
+          "nama": "Terjemahan dan Tafsir Al-Baqarah ayat 133 (Kemenag)",
+          "url": "https://www.aqiqohmandiri.com/quran/2/133/index.htm"
+        },
+        {
+          "nama": "Surat Maryam Ayat 49 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/maryam/49"
+        },
+        {
+          "nama": "Surat Maryam Ayat 50 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/5096-surat-maryam-ayat-50.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Maryam ayat 49-50 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/06/tafsir-surat-maryam-ayat-49-50.html"
+        },
+        {
+          "nama": "Surah Maryam 19:49 Tafsir Ibn Kathir (alim.org)",
+          "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/19/49/"
+        }
+      ]
+    },
+    {
+      "episode": 17,
+      "musim": 3,
+      "judul_episode": "Nabi Yusuf a.s.: mimpi sebelas bintang dan sumur yang gelap",
+      "judul": "Para Nabi Eps 17: Nabi Yusuf a.s.: mimpi sebelas bintang dan sumur yang gelap",
+      "hook": {
+        "judul": "Mimpi Indah Nabi Yusuf a.s. yang Berujung di Sumur",
+        "tiga_detik": "Sebelas bintang bersujud dalam mimpi, lalu dasar sumur.",
+        "layar": "DARI MIMPI BINTANG KE DASAR SUMUR",
+        "visual": "A night sky with eleven bright stars, a sun and a moon above a quiet desert, a soft golden glow of light"
+      },
+      "judul_alternatif": [
+        "Sebelas Bintang, Matahari, Bulan, dan Sumur yang Gelap",
+        "Pesan Nabi Ya'qub a.s. tentang Mimpi Anaknya",
+        "Sabar yang Baik: Jawaban Nabi Ya'qub a.s. atas Kehilangan",
+        "Wahyu di Dasar Sumur untuk Nabi Yusuf a.s."
+      ],
+      "hook_alternatif": [
+        "Jangan ceritakan mimpimu kepada saudara-saudaramu, pesan sang ayah.",
+        "Mereka sepakat memasukkannya ke dasar sumur.",
+        "Gamis itu berlumur darah palsu.",
+        "Allah mewahyukan sesuatu di dasar sumur yang gelap."
+      ],
+      "hook_layar": "DARI MIMPI BINTANG KE DASAR SUMUR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Langit malam, sebelas bintang, matahari dan bulan",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "MIMPI"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan Eps 16 dan mimpi Nabi Yusuf a.s. (QS. Yusuf: 4)",
+          "visual": "Mihrab, malam, kartu ayat, bintang",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "SEBELAS BINTANG",
+            "SUJUD"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Pesan Nabi Ya'qub a.s. dan kabar takwil mimpi (QS. Yusuf: 5-6)",
+          "visual": "Kartu ayat, malam, gurun",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TIPU DAYA",
+            "TAKWIL"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "0:55-1:35",
+          "narasi": "Rencana saudara-saudara, sumur, dan wahyu (QS. Yusuf: 8-10, 15)",
+          "visual": "Gurun, sumur, kartu ayat",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "SUMUR",
+            "WAHYU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:35-end",
+          "narasi": "Gamis darah palsu, sabar yang baik (QS. Yusuf: 18), hikmah, teaser Eps 18",
+          "visual": "Kartu ayat, kitab, tasbih, istana",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "SABAR",
+            "DARAH PALSU"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "MIMPI",
+        "SEBELAS BINTANG",
+        "SUJUD",
+        "TIPU DAYA",
+        "TAKWIL",
+        "SUMUR",
+        "WAHYU",
+        "SABAR",
+        "DARAH PALSU"
+      ],
+      "alasan_menarik": "Dari mimpi indah menjadi dasar sumur yang gelap: kontras kuat yang menjaga rasa penasaran, seluruh isinya bersumber dari QS. Yusuf: 4-18 dan tafsir yang diakui, dengan pelajaran sabar yang baik.",
+      "catatan_verifikasi": "Dalil: QS. Yusuf 4, 5, 6, 8-10, 15-18 (terjemah mengikuti Kemenag; kartu ayat otomatis dari database). Tidak ada hadits yang dikutip. Cocok di >=2 sumber: ayat 4 (quran.nu.or.id, tafsirweb, Ibnu Katsir ibnukatsironline), ayat 10 (Tafsir Ringkas Kemenag litequran, Ibnu Katsir 7-10), ayat 15 (Ibnu Katsir, tafsirweb), ayat 18 (Ibnu Katsir 16-18, tafsirq, tafsirweb). Ayat 5-6 dicocokkan lewat ringkasan pencarian islami.co dan abuanasmadani (Ibnu Katsir ayat 4-6) tanpa membuka halaman Ibnu Katsir ayat 5-6 langsung; WebFetch tidak dipakai, jadi redaksi terjemah ayat 5-6 mengikuti ingatan terjemah Kemenag dan perlu cek visual cepat. Tafsir: sebelas bintang = sebelas saudara, matahari dan bulan = ayah dan ibu (menurut sebagian besar mufasir; ditulis di naskah hanya sebagai mimpi sesuai ayat, tanpa menyebut tafsirnya); mimpi nabi adalah wahyu (Ibnu Abbas, tidak dipakai). Sabar yang baik = sabar tanpa keluh kesah (Tafsir Ibnu Katsir, disebut sebagai tafsir). Israiliyat/ragu dibuang: nama-nama dan urutan saudara (Yahuda, Rubil, dll), nama saudara kandung Yusuf, usia Nabi Yusuf a.s. saat itu, kedalaman dan lokasi sumur, nama kafilah, kisah batu atau dasar sumur yang bercahaya/kisah malaikat Jibril menghibur, ayat 19-20 (kafilah dan penjualan) ditunda ke episode berikutnya, jenis hewan yang disembelih untuk darah (riwayat Mujahid/As-Suddi), jumlah tahun hingga mimpi terwujud (40 atau 80 tahun, khilaf), rincian gamis. Ayat 18 dipakai hanya sebatas 'darah palsu' tanpa detail. Tidak ada dialog karangan: ucapan hanya dari ayat 4, 5, 6, 9, 10, 15, 17, 18 (ucapan saudara-saudara diringkas dari ayat). Kalimat hikmah adalah refleksi penulis. Kalimat 'sepeninggalku' mengacu QS. Al-Baqarah: 133 (Eps 16). Adegan: tidak ada siluet nabi; nabi:true untuk semua kalimat yang menyangkut nabi; saudara-saudara tidak digambar. QC: kartu ayat ditambah untuk QS. Yusuf 9 dan 17 (dikutip di naskah); terjemah ayat 18 di naskah diperbaiki menjadi 'kesabaranku adalah sabar yang baik' agar tidak bergeser dari makna ayat.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Pernahkah kamu bersabar atas sesuatu yang menyakitkan dari orang terdekat? Ceritakan pelajarannya di kolom komentar.",
+      "durasi_detik": 117,
+      "naskah_vo": [
+        "Sebelas bintang bersujud dalam mimpi, lalu dasar sumur.",
+        "Ini kisah Nabi Yusuf 'alaihissalam, episode tujuh belas.",
+        "Di episode sebelumnya, Nabi Ya'qub 'alaihissalam bertanya kepada anak-anaknya: apa yang kamu sembah sepeninggalku?",
+        "Kali ini kisahnya tentang putra beliau, Nabi Yusuf 'alaihissalam.",
+        "Nabi Yusuf 'alaihissalam berkata: wahai ayahku, aku bermimpi melihat sebelas bintang.",
+        "Juga matahari dan bulan; kulihat semuanya sujud kepadaku.",
+        "Nabi Ya'qub 'alaihissalam menjawab: wahai anakku, jangan ceritakan mimpimu kepada saudara-saudaramu.",
+        "Mereka akan membuat tipu daya; sungguh setan adalah musuh yang nyata bagi manusia.",
+        "Demikianlah Tuhanmu memilihmu dan mengajarkan takwil, yaitu tafsir mimpi.",
+        "Tapi saudara-saudaranya merasa ayah lebih mencintai Nabi Yusuf 'alaihissalam dan saudaranya.",
+        "Mereka berkata: bunuhlah Yusuf 'alaihissalam, atau buanglah dia ke suatu negeri.",
+        "Salah seorang berkata: jangan bunuh dia, masukkan saja ke dasar sumur.",
+        "Nanti dia dipungut sebagian musafir, yaitu orang yang sedang bepergian.",
+        "Lalu mereka membawanya, dan sepakat memasukkannya ke dasar sumur.",
+        "Allah mewahyukan kepada Nabi Yusuf 'alaihissalam: pasti engkau akan menceritakan perbuatan ini.",
+        "Sedangkan mereka tidak menyadarinya.",
+        "Petang harinya, mereka datang kepada ayah mereka sambil menangis.",
+        "Mereka berkata: kami berlomba, dan Yusuf 'alaihissalam kami tinggalkan, lalu dimakan serigala.",
+        "Kata mereka lagi: engkau tentu tidak akan percaya kepada kami.",
+        "Mereka pun datang membawa gamisnya dengan darah palsu.",
+        "Nabi Ya'qub 'alaihissalam berkata: sebenarnya hanya diri kalian yang memandang baik urusan ini.",
+        "Maka kesabaranku adalah sabar yang baik, dan hanya kepada Allah aku memohon pertolongan.",
+        "Menurut Tafsir Ibnu Katsir, sabar yang baik adalah sabar tanpa keluh kesah.",
+        "Tapi dasar sumur itu belum menjadi akhir kisahnya.",
+        "Hikmah: saat terluka oleh orang terdekat, bersabarlah dengan baik dan bersandarlah kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf 'alaihissalam di istana Mesir: lebih memilih penjara daripada maksiat."
+      ],
+      "subtitle": [
+        "11 bintang bersujud dalam mimpi, lalu dasar sumur.",
+        "Ini kisah Nabi Yusuf a.s., episode 17.",
+        "Di episode sebelumnya, Nabi Ya'qub a.s. bertanya kepada anak-anaknya: apa yang kamu sembah sepeninggalku?",
+        "Kali ini kisahnya tentang putra beliau, Nabi Yusuf a.s.",
+        "Nabi Yusuf a.s. berkata: wahai ayahku, aku bermimpi melihat 11 bintang.",
+        "Juga matahari dan bulan; kulihat semuanya sujud kepadaku.",
+        "Nabi Ya'qub a.s. menjawab: wahai anakku, jangan ceritakan mimpimu kepada saudara-saudaramu.",
+        "Mereka akan membuat tipu daya; sungguh setan adalah musuh yang nyata bagi manusia.",
+        "Demikianlah Tuhanmu memilihmu dan mengajarkan takwil, yaitu tafsir mimpi.",
+        "Tapi saudara-saudaranya merasa ayah lebih mencintai Nabi Yusuf a.s. dan saudaranya.",
+        "Mereka berkata: bunuhlah Yusuf a.s., atau buanglah dia ke suatu negeri.",
+        "Salah seorang berkata: jangan bunuh dia, masukkan saja ke dasar sumur.",
+        "Nanti dia dipungut sebagian musafir, yaitu orang yang sedang bepergian.",
+        "Lalu mereka membawanya, dan sepakat memasukkannya ke dasar sumur.",
+        "Allah mewahyukan kepada Nabi Yusuf a.s.: pasti engkau akan menceritakan perbuatan ini.",
+        "Sedangkan mereka tidak menyadarinya.",
+        "Petang harinya, mereka datang kepada ayah mereka sambil menangis.",
+        "Mereka berkata: kami berlomba, dan Yusuf a.s. kami tinggalkan, lalu dimakan serigala.",
+        "Kata mereka lagi: engkau tentu tidak akan percaya kepada kami.",
+        "Mereka pun datang membawa gamisnya dengan darah palsu.",
+        "Nabi Ya'qub a.s. berkata: sebenarnya hanya diri kalian yang memandang baik urusan ini.",
+        "Maka kesabaranku adalah sabar yang baik, dan hanya kepada Allah aku memohon pertolongan.",
+        "Menurut Tafsir Ibnu Katsir, sabar yang baik adalah sabar tanpa keluh kesah.",
+        "Tapi dasar sumur itu belum menjadi akhir kisahnya.",
+        "Hikmah: saat terluka oleh orang terdekat, bersabarlah dengan baik dan bersandarlah kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf a.s. di istana Mesir: lebih memilih penjara daripada maksiat."
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Mimpi bintang, lalu sumur gelap",
+          "visual": "bintang"
+        },
+        {
+          "t": "0:16",
+          "teks": "QS. Yusuf: 4",
+          "visual": "quran"
+        },
+        {
+          "t": "0:24",
+          "teks": "QS. Yusuf: 5",
+          "visual": "quran"
+        },
+        {
+          "t": "0:35",
+          "teks": "QS. Yusuf: 6",
+          "visual": "quran"
+        },
+        {
+          "t": "0:44",
+          "teks": "QS. Yusuf: 9",
+          "visual": "quran"
+        },
+        {
+          "t": "0:48",
+          "teks": "QS. Yusuf: 10",
+          "visual": "quran"
+        },
+        {
+          "t": "0:57",
+          "teks": "QS. Yusuf: 15",
+          "visual": "quran"
+        },
+        {
+          "t": "1:12",
+          "teks": "QS. Yusuf: 17",
+          "visual": "quran"
+        },
+        {
+          "t": "1:21",
+          "teks": "QS. Yusuf: 18",
+          "visual": "quran"
+        },
+        {
+          "t": "1:35",
+          "teks": "Tafsir Ibnu Katsir",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:44",
+          "teks": "Sabar yang baik, bersandar pada Allah",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 5,
+          "surah": 12,
+          "ayat": 4,
+          "rujukan": "QS. Yusuf: 4"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 7,
+          "surah": 12,
+          "ayat": 5,
+          "rujukan": "QS. Yusuf: 5"
+        },
+        {
+          "kalimat": 8,
+          "surah": 12,
+          "ayat": 6,
+          "rujukan": "QS. Yusuf: 6"
+        },
+        {
+          "kalimat": 10,
+          "surah": 12,
+          "ayat": 9,
+          "rujukan": "QS. Yusuf: 9"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 12,
+          "surah": 12,
+          "ayat": 10,
+          "rujukan": "QS. Yusuf: 10"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 15,
+          "surah": 12,
+          "ayat": 15,
+          "rujukan": "QS. Yusuf: 15"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 18,
+          "surah": 12,
+          "ayat": 17,
+          "rujukan": "QS. Yusuf: 17"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 21,
+          "surah": 12,
+          "ayat": 18,
+          "rujukan": "QS. Yusuf: 18"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "bintang",
+          "prompt": "A night sky with eleven bright stars, a sun and a moon glowing softly above a quiet desert",
+          "nabi": true
+        },
+        {
+          "kalimat": 1,
+          "3d": "malam",
+          "prompt": "A calm desert night with a warm lamp and a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 2,
+          "3d": "mihrab",
+          "prompt": "A mihrab with a hanging lantern and fruits, a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 5,
+          "3d": "bintang",
+          "prompt": "Eleven stars, a sun and a moon in a deep night sky over dunes, a soft golden glow below",
+          "nabi": true
+        },
+        {
+          "kalimat": 6,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "malam",
+          "prompt": "A quiet desert night under bright stars with a warm lamp",
+          "nabi": true
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly on a wooden stand, a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 9,
+          "3d": "gurun",
+          "prompt": "Wide desert dunes at dusk, a soft golden glow of light on a distant hill",
+          "nabi": true
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly on a wooden stand, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 11,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "sumur",
+          "prompt": "A stone well in a desert at night with a soft golden light at the bottom",
+          "nabi": true
+        },
+        {
+          "kalimat": 14,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 16,
+          "3d": "malam",
+          "prompt": "A quiet desert evening turning to night, a single lamp glowing in a tent, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 21,
+          "3d": "mihrab",
+          "prompt": "A mihrab with a hanging lantern, a gentle golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 22,
+          "3d": "kitab",
+          "prompt": "A stack of old tafsir books beside an oil lamp"
+        },
+        {
+          "kalimat": 23,
+          "3d": "sumur",
+          "prompt": "A stone well in the desert night with a soft golden light inside",
+          "nabi": true
+        },
+        {
+          "kalimat": 24,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 25,
+          "3d": "istana",
+          "prompt": "An ancient palace with tall columns, granaries and fields by a river at golden hour",
+          "nabi": true
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Mimpi Indah Nabi Yusuf a.s. yang Berujung di Sumur | Kisah Para Nabi Eps 17 #Shorts",
+        "deskripsi": "Nabi Yusuf a.s. bermimpi sebelas bintang, matahari, dan bulan bersujud kepadanya; Nabi Ya'qub a.s. berpesan agar mimpi itu tidak diceritakan, lalu saudara-saudaranya sepakat memasukkannya ke dasar sumur (QS. Yusuf: 4-18). Hikmah: saat terluka oleh orang terdekat, bersabarlah dengan baik dan bersandarlah kepada Allah.\n\nEpisode sebelumnya: Nabi Ishaq a.s. dan Ya'qub a.s.: wasiat tauhid menjelang wafat. Berikutnya: Nabi Yusuf a.s. di istana Mesir: lebih memilih penjara daripada maksiat.\n\nDalil: QS. Yusuf 4, 5, 6, 9, 10, 15, 17, 18 (terjemah Kemenag). Tafsir Ibnu Katsir dan Tafsir Ringkas Kemenag.\nSumber: Qur'an NU Online, Tafsir Ibnu Katsir (ibnukatsironline), Tafsir Kemenag (litequran), tafsirweb, tafsirq.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi yusuf",
+          "nabi yusuf",
+          "nabi yaqub",
+          "mimpi nabi yusuf",
+          "sebelas bintang",
+          "surah yusuf",
+          "sabar yang baik",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Mimpi sebelas bintang Nabi Yusuf a.s. dan sumur yang gelap, QS. Yusuf: 4-18. Kisah Para Nabi episode 17.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Surat Yusuf Ayat 4 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/yusuf/4"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 4 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/3742-surat-yusuf-ayat-4.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 4 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-4.html"
+        },
+        {
+          "nama": "Tafsir Surat Yusuf Ayat 4-5 (islami.co)",
+          "url": "https://islami.co/tafsir-surat-yusuf-ayat-4-5-usaha-nabi-yaqub-agar-orang-tidak-iri-kepada-nabi-yusuf/"
+        },
+        {
+          "nama": "Surah Yusuf Ayat 4-6 (Abu Anas Madani)",
+          "url": "https://abuanasmadani.com/docs/surah-yusuf/3-surah-yusuf-ayat-4-6/"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 7-10 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-7-10.html"
+        },
+        {
+          "nama": "Tafsir Surat Yusuf Ayat 10 - Kemenag RI (litequran)",
+          "url": "https://litequran.net/yusuf/10"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 15 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-15.html"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 15 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/3753-surat-yusuf-ayat-15.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 16-18 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-16-18.html"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 18 (tafsirq)",
+          "url": "https://tafsirq.com/12-yusuf/ayat-18"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 18 - terjemah & tafsir (tafsirweb)",
+          "url": "https://tafsirweb.com/3756-surat-yusuf-ayat-18.html"
+        }
+      ]
+    },
+    {
+      "episode": 18,
+      "musim": 3,
+      "judul_episode": "Nabi Yusuf a.s. di istana Mesir: lebih memilih penjara daripada maksiat",
+      "judul": "Para Nabi Eps 18: Nabi Yusuf a.s. di istana Mesir: lebih memilih penjara daripada maksiat",
+      "hook": {
+        "judul": "Lebih Baik Dipenjara daripada Maksiat: Doa Nabi Yusuf a.s.",
+        "tiga_detik": "Penjara lebih ia sukai daripada berbuat maksiat.",
+        "layar": "UJIAN BERAT DI ISTANA MESIR",
+        "visual": "A quiet stone cell in a desert night with a warm lamp and a soft golden glow of light"
+      },
+      "judul_alternatif": [
+        "Ma'adzallah: Jawaban Nabi Yusuf a.s. di Istana Mesir",
+        "Nabi Yusuf a.s. Memilih Penjara, Bukan Dosa",
+        "Doa Nabi Yusuf a.s.: Penjara Lebih Aku Sukai",
+        "Baju yang Koyak dari Belakang Membuktikan Kebenaran"
+      ],
+      "hook_alternatif": [
+        "Baju itu koyak dari belakang, dan semua menjadi jelas.",
+        "Ia berkata: aku berlindung kepada Allah.",
+        "Penjara terasa lebih ringan daripada satu dosa.",
+        "Di istana Mesir, ujian terberat justru datang dari dalam."
+      ],
+      "hook_layar": "UJIAN BERAT DI ISTANA MESIR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook",
+          "visual": "Sel batu di malam gurun, lampu hangat, cahaya keemasan",
+          "ganti_scene": "hard cut",
+          "subtitle_besar": [
+            "PENJARA"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Konteks: sambungan Eps 17; dibeli pembesar Mesir, diberi tempat yang baik, diberi hukum dan ilmu (QS. Yusuf: 21-22)",
+          "visual": "Bintang, sumur, istana, kartu ayat",
+          "ganti_scene": "dissolve",
+          "subtitle_besar": [
+            "MESIR",
+            "ILMU"
+          ],
+          "sfx": "-",
+          "musik": "musik tenang",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:25-1:05",
+          "narasi": "Ujian: diajak berbuat dosa, jawaban Ma'adzallah (QS. Yusuf: 23); baju koyak dari belakang dan kesaksian (QS. Yusuf: 25-29)",
+          "visual": "Kartu ayat, istana, pintu, timbangan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MA'ADZALLAH",
+            "BERLINDUNG",
+            "SAKSI"
+          ],
+          "sfx": "-",
+          "musik": "musik menggantung",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:50",
+          "narasi": "Doa penjara lebih disukai dan Allah memperkenankan (QS. Yusuf: 33-35)",
+          "visual": "Kartu ayat, malam, bintang, sel",
+          "ganti_scene": "cross-dissolve",
+          "subtitle_besar": [
+            "DOA",
+            "PENJARA",
+            "DIJAGA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:50-end",
+          "narasi": "Hikmah dan teaser Eps 19",
+          "visual": "Tasbih, istana dan lumbung",
+          "ganti_scene": "fade-out",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik harapan",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "PENJARA",
+        "MESIR",
+        "ILMU",
+        "MA'ADZALLAH",
+        "BERLINDUNG",
+        "SAKSI",
+        "DOA",
+        "DIJAGA",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Hook berupa pilihan mengejutkan, penjara lebih disukai daripada dosa, yang dijawab lewat doa Nabi Yusuf a.s. di QS. Yusuf: 33; seluruh isi bersumber dari ayat (QS. Yusuf: 21-35) dan diceritakan sopan.",
+      "catatan_verifikasi": "Dalil: QS. Yusuf 21, 22, 23, 25-29, 33, 34, 35 (terjemah mengikuti Kemenag, kartu ayat otomatis). Terjemah dan tafsir ayat dicocokkan lewat hasil pencarian di quran.nu.or.id, quranweb.id, tafsirweb.com, ibnukatsironline.com, dan alim.org; akses halaman langsung diblokir jaringan, jadi hanya ringkasan hasil pencarian yang dibaca. Tidak ada hadits yang dipakai. Ayat 24, 30-32 tidak dikutip kartu (ayat 24 diperselisihkan penafsirannya, ayat 30-32 memuat rincian yang tidak perlu), godaan diceritakan sopan sesuai ayat: ia mengajak, Nabi Yusuf a.s. berlindung kepada Allah, lalu memilih penjara. Ayat 33 memuat ucapan perempuan-perempuan lain (jamak, 'mereka'), jadi naskah memakai 'mereka'. Tafsir Ibnu Katsir/Kemenag: 'pembesar Mesir' = Al-'Aziz. Detail israiliyat/non-nash dibuang: nama pembeli (Qitfir/Fithfir, Malik bin Za'r) dan nama istrinya (Zulaikha), usia Nabi Yusuf a.s., rincian harga penjualan, identitas saksi (riwayat bayi dalam ayunan hanya riwayat, bukan nash; naskah hanya 'seorang saksi dari keluarga perempuan itu'), riwayat tentang wujud Nabi Ya'qub a.s. atau tulisan di dinding pada ayat 24, rincian jamuan para perempuan, lamanya di penjara, dan dialog karangan. Nabi tidak digambar (hanya cahaya keemasan, nabi:true); adegan bersiluet tidak dipakai di kalimat tentang nabi. Kalimat hikmah adalah refleksi penulis. Judul Eps 19 diambil dari seri-s3.json.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Pelajaran apa dari Nabi Yusuf a.s. yang paling menguatkanmu saat menghadapi godaan? Tulis di kolom komentar.",
+      "naskah_vo": [
+        "Penjara lebih ia sukai daripada berbuat maksiat.",
+        "Ini kisah Nabi Yusuf 'alaihissalam di istana Mesir.",
+        "Di episode sebelumnya, Nabi Yusuf 'alaihissalam bermimpi sebelas bintang, matahari, dan bulan sujud kepadanya.",
+        "Saudara-saudaranya memasukkannya ke sumur, lalu sebuah kafilah membawanya ke Mesir.",
+        "Seorang pembesar Mesir membelinya, lalu berkata kepada istrinya.",
+        "Berikanlah kepadanya tempat dan layanan yang baik, mudah-mudahan ia bermanfaat bagi kita.",
+        "Demikianlah Allah memberi Nabi Yusuf 'alaihissalam kedudukan di negeri Mesir.",
+        "Setelah dewasa, Allah menganugerahkan kepadanya hukum dan ilmu.",
+        "Begitulah Allah membalas orang-orang yang berbuat baik.",
+        "Lalu datang ujian: perempuan di rumah itu mengajaknya berbuat dosa.",
+        "Nabi Yusuf 'alaihissalam menjawab: Ma'adzallah, aku berlindung kepada Allah.",
+        "Sungguh, tuanku telah memperlakukan aku dengan baik.",
+        "Sesungguhnya orang-orang zalim tidak akan beruntung.",
+        "Keduanya berlomba menuju pintu, dan baju beliau koyak dari belakang.",
+        "Di depan pintu, mereka bertemu suami perempuan itu.",
+        "Seorang saksi dari keluarga perempuan itu memberi kesaksian tentang baju tersebut.",
+        "Sang suami melihat baju itu koyak dari belakang, lalu berkata: ini tipu daya kalian.",
+        "Wahai Yusuf 'alaihissalam, lupakanlah ini.",
+        "Dan kamu, mohonlah ampun atas dosamu.",
+        "Ujian itu belum selesai, maka Nabi Yusuf 'alaihissalam berdoa kepada Tuhannya.",
+        "Ya Tuhanku, penjara lebih aku sukai daripada memenuhi ajakan mereka.",
+        "Jika tipu daya mereka tidak Engkau hindarkan, aku akan cenderung dan menjadi orang bodoh.",
+        "Maka Allah memperkenankan doanya dan menghindarkannya dari tipu daya mereka.",
+        "Setelah melihat tanda-tanda kebenaran, para pembesar tetap memenjarakannya sampai waktu tertentu.",
+        "Hikmah: menjaga diri dari maksiat, dengan memohon pertolongan Allah, lebih berharga daripada kebebasan.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf 'alaihissalam menakwilkan mimpi raja: tujuh tahun lumbung gandum."
+      ],
+      "subtitle": [
+        "Penjara lebih ia sukai daripada berbuat maksiat.",
+        "Ini kisah Nabi Yusuf a.s. di istana Mesir.",
+        "Di episode sebelumnya, Nabi Yusuf a.s. bermimpi 11 bintang, matahari, dan bulan sujud kepadanya.",
+        "Saudara-saudaranya memasukkannya ke sumur, lalu sebuah kafilah membawanya ke Mesir.",
+        "Seorang pembesar Mesir membelinya, lalu berkata kepada istrinya.",
+        "Berikanlah kepadanya tempat dan layanan yang baik, mudah-mudahan ia bermanfaat bagi kita.",
+        "Demikianlah Allah memberi Nabi Yusuf a.s. kedudukan di negeri Mesir.",
+        "Setelah dewasa, Allah menganugerahkan kepadanya hukum dan ilmu.",
+        "Begitulah Allah membalas orang-orang yang berbuat baik.",
+        "Lalu datang ujian: perempuan di rumah itu mengajaknya berbuat dosa.",
+        "Nabi Yusuf a.s. menjawab: Ma'adzallah, aku berlindung kepada Allah.",
+        "Sungguh, tuanku telah memperlakukan aku dengan baik.",
+        "Sesungguhnya orang-orang zalim tidak akan beruntung.",
+        "Keduanya berlomba menuju pintu, dan baju beliau koyak dari belakang.",
+        "Di depan pintu, mereka bertemu suami perempuan itu.",
+        "Seorang saksi dari keluarga perempuan itu memberi kesaksian tentang baju tersebut.",
+        "Sang suami melihat baju itu koyak dari belakang, lalu berkata: ini tipu daya kalian.",
+        "Wahai Yusuf a.s., lupakanlah ini.",
+        "Dan kamu, mohonlah ampun atas dosamu.",
+        "Ujian itu belum selesai, maka Nabi Yusuf a.s. berdoa kepada Tuhannya.",
+        "Ya Tuhanku, penjara lebih aku sukai daripada memenuhi ajakan mereka.",
+        "Jika tipu daya mereka tidak Engkau hindarkan, aku akan cenderung dan menjadi orang bodoh.",
+        "Maka Allah memperkenankan doanya dan menghindarkannya dari tipu daya mereka.",
+        "Setelah melihat tanda-tanda kebenaran, para pembesar tetap memenjarakannya sampai waktu tertentu.",
+        "Hikmah: menjaga diri dari maksiat, dengan memohon pertolongan Allah, lebih berharga daripada kebebasan.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yusuf a.s. menakwilkan mimpi raja: 7 tahun lumbung gandum."
+      ],
+      "durasi_detik": 109,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "Penjara lebih disukai daripada maksiat",
+          "visual": "malam"
+        },
+        {
+          "t": "0:12",
+          "teks": "QS. Yusuf: 21",
+          "visual": "quran"
+        },
+        {
+          "t": "0:24",
+          "teks": "QS. Yusuf: 22",
+          "visual": "quran"
+        },
+        {
+          "t": "0:36",
+          "teks": "QS. Yusuf: 23",
+          "visual": "quran"
+        },
+        {
+          "t": "0:52",
+          "teks": "QS. Yusuf: 25",
+          "visual": "quran"
+        },
+        {
+          "t": "1:00",
+          "teks": "QS. Yusuf: 26-27",
+          "visual": "quran"
+        },
+        {
+          "t": "1:08",
+          "teks": "QS. Yusuf: 28-29",
+          "visual": "quran"
+        },
+        {
+          "t": "1:20",
+          "teks": "QS. Yusuf: 33",
+          "visual": "quran"
+        },
+        {
+          "t": "1:34",
+          "teks": "QS. Yusuf: 34-35",
+          "visual": "quran"
+        },
+        {
+          "t": "1:46",
+          "teks": "Jaga diri, mohon pertolongan Allah",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 12,
+          "ayat": 21,
+          "rujukan": "QS. Yusuf: 21"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 8,
+          "surah": 12,
+          "ayat": 22,
+          "rujukan": "QS. Yusuf: 22"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 12,
+          "surah": 12,
+          "ayat": 23,
+          "rujukan": "QS. Yusuf: 23"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 14,
+          "surah": 12,
+          "ayat": 25,
+          "rujukan": "QS. Yusuf: 25"
+        },
+        {
+          "kalimat": 15,
+          "surah": 12,
+          "ayat": [
+            26,
+            27
+          ],
+          "rujukan": "QS. Yusuf: 26-27"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 18,
+          "surah": 12,
+          "ayat": [
+            28,
+            29
+          ],
+          "rujukan": "QS. Yusuf: 28-29"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 21,
+          "surah": 12,
+          "ayat": 33,
+          "rujukan": "QS. Yusuf: 33"
+        },
+        {
+          "kalimat": 22,
+          "sampai_kalimat": 23,
+          "surah": 12,
+          "ayat": [
+            34,
+            35
+          ],
+          "rujukan": "QS. Yusuf: 34-35"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "malam",
+          "prompt": "A quiet stone cell in a desert night with a warm lamp and a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 1,
+          "3d": "istana",
+          "prompt": "An ancient Egyptian palace with tall columns at sunset, a soft golden glow of light in the courtyard",
+          "nabi": true
+        },
+        {
+          "kalimat": 2,
+          "3d": "bintang",
+          "prompt": "A night sky with eleven bright stars, a sun and a moon, a soft golden glow of light below",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "3d": "sumur",
+          "prompt": "A deep stone well in a desert at night, a gentle golden glow of light at the bottom",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 6,
+          "3d": "istana",
+          "prompt": "Palace of ancient Egypt with columns and a river, a soft golden glow of light in the hall",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A quiet palace courtyard at night with a warm lamp and a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly on a wooden stand, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 16,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 18,
+          "3d": "istana",
+          "prompt": "A palace hall with tall columns at dusk, warm lamps"
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "prompt": "A calm night sky over a palace roof, a soft golden glow of light, quiet prayer",
+          "nabi": true
+        },
+        {
+          "kalimat": 20,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 22,
+          "3d": "quran",
+          "prompt": "An open Quran glowing softly, a soft golden glow of light beside it",
+          "nabi": true
+        },
+        {
+          "kalimat": 23,
+          "3d": "malam",
+          "prompt": "A stone prison cell in a quiet night with a small lamp, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 24,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 25,
+          "3d": "istana",
+          "prompt": "Egyptian granary and palace by the river at dawn, a soft golden glow of light",
+          "nabi": true
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Lebih Baik Dipenjara daripada Maksiat: Doa Nabi Yusuf a.s. | Kisah Para Nabi Eps 18 #Shorts",
+        "deskripsi": "Nabi Yusuf a.s. diuji di istana Mesir: diajak berbuat dosa, ia berlindung kepada Allah, lalu berdoa dan memilih penjara (QS. Yusuf: 21-35). Hikmah: menjaga diri dari maksiat dengan memohon pertolongan Allah lebih berharga daripada kebebasan.\n\nEpisode sebelumnya: Nabi Yusuf a.s.: mimpi sebelas bintang dan sumur yang gelap. Berikutnya: Nabi Yusuf a.s. menakwilkan mimpi raja: tujuh tahun lumbung gandum.\n\nDalil: QS. Yusuf 21, 22, 23, 25-29, 33, 34, 35 (terjemah Kemenag).\nSumber: Qur'an NU Online, Tafsir Ibnu Katsir (ibnukatsironline, alim.org), Tafsir Kemenag (tafsirweb, quranweb).",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi yusuf",
+          "nabi yusuf",
+          "surat yusuf",
+          "ma'adzallah",
+          "istana mesir",
+          "penjara",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Yusuf a.s. di istana Mesir memilih penjara daripada maksiat, QS. Yusuf: 21-35. Kisah Para Nabi episode 18.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Surat Yusuf Ayat 21 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/yusuf/21"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 33 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/yusuf/33"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 34 - Qur'an NU Online",
+          "url": "https://quran.nu.or.id/yusuf/34"
+        },
+        {
+          "nama": "Terjemah & tafsir Yusuf ayat 23 (quranweb)",
+          "url": "https://quranweb.id/12/23/"
+        },
+        {
+          "nama": "Terjemah & tafsir Yusuf ayat 21 (quranweb)",
+          "url": "https://quranweb.id/12/21/"
+        },
+        {
+          "nama": "Terjemah & tafsir Yusuf ayat 33 (quranweb)",
+          "url": "https://quranweb.id/12/33/"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 25 - tafsirweb",
+          "url": "https://tafsirweb.com/3763-surat-yusuf-ayat-25.html"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 28 - tafsirweb",
+          "url": "https://tafsirweb.com/3766-surat-yusuf-ayat-28.html"
+        },
+        {
+          "nama": "Surat Yusuf Ayat 35 - tafsirweb",
+          "url": "https://tafsirweb.com/3773-surat-yusuf-ayat-35.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 21-22 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-21-22.html"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir, Surat Yusuf ayat 25-29 (ibnukatsironline)",
+          "url": "http://www.ibnukatsironline.com/2015/05/tafsir-surat-yusuf-ayat-25-29.html"
+        },
+        {
+          "nama": "Tafsir Surah Yusuf ayat 21-22 - Ibn Kathir (alim.org)",
+          "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/12/21/"
+        }
+      ]
+    }
+  ]
+}
