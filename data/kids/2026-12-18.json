@@ -218,7 +218,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/kids-01-5-fakta-seru-hujan-bentuk-roti-burger-uk.mp4",
       "poster": "video/kids/2026-12-18/01-5-fakta-seru-hujan-bentuk-roti-burger-uk.jpg",
       "video_durasi": 95.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "b62a015f-27ef-4898-925c-5b15b9cbe146",
+        "t": "2026-12-18T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-18T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -433,7 +439,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-18/kids-02-5-fakta-seru-gigi-enamel-terkeras-tak-tu.mp4",
       "poster": "video/kids/2026-12-18/02-5-fakta-seru-gigi-enamel-terkeras-tak-tu.jpg",
       "video_durasi": 91.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "8a5a4a6a-4910-41a9-9279-7e2f63a79968",
+        "t": "2026-12-18T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-18T18:30:00+07:00"
+      }
     }
   ]
 }
