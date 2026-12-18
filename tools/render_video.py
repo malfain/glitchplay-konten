@@ -38,7 +38,9 @@ GEMINI_STYLE = os.environ.get("GP_GEMINI_STYLE", "Bahasa Indonesia santai anak m
 CHANNELS = {
     "glitch": {
         "data": "data", "video": "video", "theme": "glitch", "handle": "@glitchplayclips",
-        "voice": "Fenrir", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"],
+        "voice": "Fenrir", "models": ["gemini-3.8-flash-tts"],
+        # user, 18 Des 2026: Flash only; when its quota is used up, wait for the 15:00 WIB reset (no Flash-Lite, no Ardi)
+        "tunggu_reset": True,
         "style": None,  # GEMINI_STYLE
         "pill": "berita game", "cta_head": "follow", "cta_tag": "biar nggak ketinggalan",
         "stickers": {"hook": "update!", "number": "gokil!", "cta": "follow!"},
@@ -585,6 +587,20 @@ LAST_VOICE = {"engine": None}
 EXHAUSTED = set()  # models that kept answering 429 in this run: skip them for the remaining videos
 
 
+def wait_for_reset():
+    """channels with "tunggu_reset": Gemini quota used up → hold this channel's renders until 15:05 WIB (the reset)
+    in data/gemini_tahan.json (committed by publish.sh, read by tools/gemini_tahan.py) and stop this video"""
+    now = datetime.now(timezone(timedelta(hours=7)))
+    until = now.replace(hour=15, minute=5, second=0, microsecond=0)
+    if now >= until:
+        until += timedelta(days=1)
+    f = ROOT / "data" / "gemini_tahan.json"
+    f.write_text(json.dumps({"sampai": until.isoformat(), "hanya": ["ig"],
+                             "alasan": "kuota Gemini Flash habis (429); IG menunggu reset 15:00 WIB, tanpa Flash-Lite/suara cadangan (user, 18 Des 2026)"},
+                            ensure_ascii=False, indent=1) + "\n")
+    raise RuntimeError(f"kuota Gemini Flash habis; IG menunggu reset (ditahan sampai {until:%d %b %H:%M} WIB)")
+
+
 def gemini_tts(text, out_wav):
     """Whole script in one call to Google AI Studio TTS, retrying on 429 and trying the lite model (separate quota).
     Returns True on success and records which model spoke in LAST_VOICE."""
@@ -793,6 +809,8 @@ def render_item_remotion(item, idx, date, outdir, tmp):
     if TTS == "gemini" and gemini_tts(" ".join(sents), tmp / "gemini.wav"):
         run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(tmp / "gemini.wav"), "-b:a", "192k", str(tmp / "script.mp3")])
         spans = align_by_pauses(tmp / "script.mp3", sents)
+    if spans is None and CH.get("tunggu_reset") and EXHAUSTED:
+        wait_for_reset()
     if spans is None:
         spans = tts_script(sents, tmp / "script.mp3")
         LAST_VOICE["engine"] = f"edge/{EDGE_VOICE}" if spans else f"say/{VOICE}"
@@ -1703,6 +1721,8 @@ def render_item_photo(item, idx, date, outdir, tmp):
     if TTS == "gemini" and gemini_tts(" ".join(sents), tmp / "gemini.wav"):
         run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", str(tmp / "gemini.wav"), "-b:a", "192k", str(tmp / "script.mp3")])
         spans = align_by_pauses(tmp / "script.mp3", sents)
+    if spans is None and CH.get("tunggu_reset") and EXHAUSTED:
+        wait_for_reset()
     if spans is None:
         spans = tts_script(sents, tmp / "script.mp3")
         LAST_VOICE["engine"] = f"edge/{EDGE_VOICE}" if spans else None
