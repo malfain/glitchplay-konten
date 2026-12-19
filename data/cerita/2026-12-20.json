@@ -1,0 +1,154 @@
+{
+  "tanggal": "2026-12-20",
+  "items": [
+    {
+      "id": "why-mosquito-bites-itch",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Why Do Mosquito Bites Itch?",
+      "baris": [
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Big question time! Why are mosquito bites so itchy, Bubbles? Bzzzz!"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "One tiny bite, and my arm wants to scratch, scratch, scratch!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Let's find out! First, a surprise. Only girl mosquitoes bite people.",
+          "kartu": {
+            "besar": "Only girls",
+            "kecil": "Female mosquitoes bite 🦟"
+          }
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "A mother mosquito needs a little blood to help her eggs grow. Boy mosquitoes sip sweet nectar from flowers instead.",
+          "kartu": {
+            "besar": "Eggs need blood",
+            "kecil": "Boys drink flower nectar 🌸"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow! So how does she find me?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "She sniffs the air! Every time we breathe out, we send a puff of carbon dioxide. Mosquitoes can smell it from far away.",
+          "kartu": {
+            "besar": "Breath",
+            "kecil": "Mosquitoes sniff our carbon dioxide 💨"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "glitchy",
+          "teks": "Hee hee! My breath is a mosquito map!"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "When she bites, she leaves a little spit in your skin. It helps her drink without the blood getting sticky.",
+          "kartu": {
+            "besar": "Mosquito spit",
+            "kecil": "A tiny drop stays in your skin 💧"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Your body does not like that spit. It sends a special helper called histamine to say, Something is here!",
+          "kartu": {
+            "besar": "Body alarm",
+            "kecil": "Histamine makes skin itch 🚨"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So the itch is my body's alarm! Cool! Should I scratch it?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "Try not to. Scratching can make it itchier. Ask a grown-up for help instead."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Mosquitoes are tiny, but they are part of nature. Bye-bye, buzzy friends!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Why Do Mosquito Bites Itch? 🦟 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles find out why a tiny mosquito bite makes us want to scratch!\n\n🦟 Only female mosquitoes bite people\n🥚 They need a little blood to help their eggs grow\n💨 Mosquitoes can smell the carbon dioxide in our breath\n🚨 The itch is the body's alarm, set off by mosquito spit\n\nFind out next time! 👋\n#kids #learning #funfacts #science #cartoon #glitchplaykids",
+        "tags": [
+          "mosquito",
+          "why do mosquito bites itch",
+          "science for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "University of Pittsburgh Immunology",
+          "url": "https://www.immunology.pitt.edu/news/ask-immunologist-why-does-mosquito-bite-itch"
+        },
+        {
+          "nama": "Cleveland Clinic",
+          "url": "https://my.clevelandclinic.org/health/diseases/17695-mosquito-bites"
+        },
+        {
+          "nama": "Medical News Today",
+          "url": "https://www.medicalnewstoday.com/articles/320979"
+        },
+        {
+          "nama": "Revista Mètode",
+          "url": "https://metode.org/metodes-whys-and-wherefores/why-do-only-female-mosquitoes-bite.html"
+        },
+        {
+          "nama": "MedicineNet",
+          "url": "https://www.medicinenet.com/why_do_mosquitoes_suck_your_blood/article.htm"
+        },
+        {
+          "nama": "Futurity",
+          "url": "https://www.futurity.org/breath-mosquito-brains-2110562-2/"
+        },
+        {
+          "nama": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2019/07/190718112528.htm"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Replaced 'saliva' with 'spit' in lines for young kids; kept 'histamine' with a simple explanation",
+          "No numbers used, so none to reconcile",
+          "Added 'Ask a grown-up' for safety; no call to comment, ending uses 'See you next time!'",
+          "American English checked"
+        ]
+      }
+    }
+  ]
+}
