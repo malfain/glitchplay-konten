@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-19",
-    "status": "selesai",
-    "started_at": "2026-12-19T06:05:47+07:00",
-    "finished_at": "2026-12-19T06:12:55+07:00"
+    "date": "2026-12-20",
+    "status": "berjalan",
+    "started_at": "2026-12-20T06:06:04+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Anak] 2 konten 2026-12-20: laba-laba (16:00) dan hutan tropis (19:00)",
@@ -16,152 +16,167 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai",
-      "t": "2026-12-20T05:11:14+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "14 kandidat ditemukan",
-      "t": "2026-12-19T06:08:28+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 4 dibuang",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel + 5 postingan gambar",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-19T06:25:59+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-20T05:25:08+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-19T06:12:55+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "13 konten IG terjadwal",
-      "t": "2026-12-19T07:38:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 tema lolos cek fakta",
-      "t": "2026-12-20T05:09:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah siap",
-      "t": "2026-12-20T05:11:09+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten anak terbit",
-      "t": "2026-12-20T05:11:13+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "3 Kisah Nabi + 2 fakta anak terjadwal",
-      "t": "2026-12-19T07:38:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "analis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "an_strategi": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "2026-12-20 siap",
-      "t": "2026-12-19T12:08:57+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "cek_bahasa lolos 2026-12-20",
-      "t": "2026-12-19T12:08:57+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2026-12-20 jadi",
-      "t": "2026-12-19T12:22:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus #06 siap",
-      "t": "2026-12-19T10:10:30+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus jadi: Pasar Setan di Gunung",
-      "t": "2026-12-19T11:02:23+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek lolos kasus 2026-12-20",
-      "t": "2026-12-19T10:10:30+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset 19 Des: 4 ide (Pasar Setan Lawu terpilih)",
-      "t": "2026-12-19T10:10:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-19T06:05:47+07:00"
+      "t": "2026-12-20T06:06:04+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T06:06:04+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2026-12-20T06:06:04+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-20T06:06:04+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-20T05:25:08+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-19T06:12:55+07:00",
       "agen": "narator",
       "pesan": "5 naskah reel + 5 postingan gambar"
-    },
-    {
-      "t": "2026-12-19T06:12:55+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-19T06:12:55+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 4 dibuang"
-    },
-    {
-      "t": "2026-12-19T06:08:28+07:00",
-      "agen": "detektif",
-      "pesan": "Verifikasi fakta minimal 2 sumber"
     }
   ],
-  "updated_at": "2026-12-20T05:25:08+07:00",
+  "updated_at": "2026-12-20T06:06:04+07:00",
   "kesimpulan_t": "2026-12-20T05:11:14+07:00"
 }
