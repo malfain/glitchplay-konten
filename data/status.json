@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Shift selesai",
-      "t": "2026-12-20T04:13:52+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-20T05:08:03+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T05:08:03+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-20T04:46:26+07:00",
       "agen": "asisten",
@@ -456,13 +461,8 @@
       "t": "2026-12-19T05:09:46+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] Cek aturan & validasi JSON"
-    },
-    {
-      "t": "2026-12-19T05:09:46+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] Naskah 2 video siap"
     }
   ],
-  "updated_at": "2026-12-20T04:46:26+07:00",
+  "updated_at": "2026-12-20T05:08:03+07:00",
   "kesimpulan_t": "2026-12-20T04:13:52+07:00"
 }
