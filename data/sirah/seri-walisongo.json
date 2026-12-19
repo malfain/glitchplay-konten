@@ -21,14 +21,14 @@
       "judul": "Jejak Walisongo 1/9: Sunan Gresik",
       "tayang": "2026-12-18T19:00:00+07:00",
       "file": "data/sirah/walisongo-01.json",
-      "status": "terjadwal",
+      "status": "tayang",
       "suara": {
         "selesai": 6,
         "total": 6
       },
       "thumb": "video/sirah/walisongo-01-thumb.png",
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/dok-walisongo-01/walisongo-01.mp4",
-      "youtube_url": null,
+      "youtube_url": "https://www.youtube.com/watch?v=qYSGslHowVo",
       "riset_awal": [
         "https://en.wikipedia.org/wiki/Malik_Ibrahim",
         "https://uin-malang.ac.id/r/131101/sunan-maulana-malik-ibrahim.html",

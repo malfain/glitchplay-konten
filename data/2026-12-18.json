@@ -772,7 +772,13 @@
       "foto_slides": [
         "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b.jpg",
         "video/2026-12-18/06-veteran-bungie-gabung-studio-halo-baru-b-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d7f40740-edc2-4195-9d27-dae0b9f8df2c",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T14:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -830,7 +836,13 @@
       "foto_slides": [
         "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d.jpg",
         "video/2026-12-18/07-m8-wild-card-mulai-di-bangkok-bigetron-d-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "b0705e03-6d65-4781-90ad-f9c90346f57b",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T18:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -887,7 +899,13 @@
       "foto_slides": [
         "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k.jpg",
         "video/2026-12-18/08-rrq-lengkapi-roster-valorant-2027-xavi8k-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "a0f4f253-6466-4b35-8ab4-8e648c450b82",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T07:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -944,7 +962,13 @@
       "foto_slides": [
         "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar.jpg",
         "video/2026-12-18/09-ffws-indonesia-2027-spring-siap-digelar-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d997d5c2-0ee8-4c06-8393-aae64a423d48",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -999,7 +1023,13 @@
       "foto_slides": [
         "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra.jpg",
         "video/2026-12-18/10-fear-not-christmas-night-horor-natal-gra-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ad51f473-2007-4807-8916-48d1e9b11961",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T09:00:00+07:00"
+      }
     }
   ]
 }

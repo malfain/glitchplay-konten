@@ -778,7 +778,13 @@
       "foto_slides": [
         "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa.jpg",
         "video/2026-12-19/06-plateup-gratis-di-epic-games-store-sampa-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "6af45039-a48c-4800-97e2-b48f427b89fe",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -837,7 +843,13 @@
       "foto_slides": [
         "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling.jpg",
         "video/2026-12-19/07-roblox-replay-2026-brookhaven-rp-paling-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "008224da-2278-4845-b8b1-b4ac3bb45b9c",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T10:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -896,7 +908,13 @@
       "foto_slides": [
         "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons.jpg",
         "video/2026-12-19/08-dispatch-akan-hadir-tanpa-sensor-di-kons-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7590109d-777a-4526-8e38-eac2891e85ff",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T13:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -955,7 +973,13 @@
       "foto_slides": [
         "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai.jpg",
         "video/2026-12-19/09-path-of-exile-2-rilis-1-0-958-ribu-pemai-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "f1f3cf92-af85-4e71-b203-2e387119f04a",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T17:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1014,7 +1038,13 @@
       "foto_slides": [
         "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel.jpg",
         "video/2026-12-19/10-prison-architect-2-akhirnya-punya-jendel-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "5b958782-2efb-4b1a-a194-8ab23443757d",
+        "t": "2026-12-19T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T22:15:00+07:00"
+      }
     }
   ]
 }
