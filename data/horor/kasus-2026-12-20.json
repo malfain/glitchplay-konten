@@ -237,5 +237,11 @@
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-20/mistis-kasus-2026-12-20-youtube.mp4",
   "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-20/mistis-kasus-2026-12-20-tiktok.mp4",
   "thumb": "video/horor/kasus-2026-12-20.png",
-  "video_durasi": 157.33
+  "video_durasi": 157.33,
+  "postdun": {
+    "post": "26515d5f-2dcf-4f14-b82d-96e0d3f3228b",
+    "t": "2026-12-19T13:33:00+07:00",
+    "status": "terjadwal",
+    "jam": "2026-12-20T19:00:00+07:00"
+  }
 }

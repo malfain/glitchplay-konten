@@ -165,7 +165,13 @@
         "Bubbles: Try not to. Scratching can make it itchier. Ask a grown-up for help instead.",
         "Glitchy: Mosquitoes are tiny, but they are part of nature. Bye-bye, buzzy friends!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-20/kids-2026-12-20-01-why-mosquito-bites-itch.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-20/kids-2026-12-20-01-why-mosquito-bites-itch.mp4",
+      "postdun": {
+        "post": "fe46953f-b116-4b3f-9fc6-51f2b1b06b33",
+        "t": "2026-12-19T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-23T07:00:00+07:00"
+      }
     }
   ]
 }
