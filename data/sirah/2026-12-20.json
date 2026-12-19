@@ -509,7 +509,11 @@
           "nama": "Surat Yusuf Ayat 54 - tafsirweb",
           "url": "https://tafsirweb.com/3792-surat-yusuf-ayat-54.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-01-para-nabi-eps-19-nabi-yusuf-a-s-menakwil.mp4",
+      "poster": "video/sirah/2026-12-20/01-para-nabi-eps-19-nabi-yusuf-a-s-menakwil.jpg",
+      "video_durasi": 125.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 20,
@@ -1048,7 +1052,11 @@
           "nama": "Tafsir Surah Yusuf ayat 58-62 - Ibn Kathir (alim.org)",
           "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/12/58/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-02-para-nabi-eps-20-nabi-yusuf-a-s-memaafka.mp4",
+      "poster": "video/sirah/2026-12-20/02-para-nabi-eps-20-nabi-yusuf-a-s-memaafka.jpg",
+      "video_durasi": 148.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 21,
@@ -1476,7 +1484,11 @@
           "nama": "Shahih Bukhari 279 (alim.org)",
           "url": "https://www.alim.org/hadith/sahih-bukhari/1/5/279/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-03-para-nabi-eps-21-nabi-ayyub-a-s-sabar-da.mp4",
+      "poster": "video/sirah/2026-12-20/03-para-nabi-eps-21-nabi-ayyub-a-s-sabar-da.jpg",
+      "video_durasi": 112.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
