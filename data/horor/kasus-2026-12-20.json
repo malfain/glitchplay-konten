@@ -1,0 +1,237 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 6,
+  "dasar": "legenda",
+  "judul": "Pasar Setan di Gunung",
+  "tanggal": "2026-12-20",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #06: mitos Pasar Setan Gunung Lawu. Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata/orang pribadi/tokoh agama/raja.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "gunung_hutan",
+      "teks": "Malam gelap di lereng gunung. Tiba-tiba terdengar suara keramaian. Seperti pasar. Padahal tidak ada siapa-siapa.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Dan kalau ada yang menawarimu sesuatu di sana... jangan diterima begitu saja.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "sekilas": "menawarimu"
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor enam. Pasar setan di gunung.",
+      "kartu": "BERKAS KASUS #06"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Ini legenda dari Gunung Lawu, Jawa. Disebut Pasar Setan, atau Pasar Dieng.",
+      "kartu": "PASAR SETAN",
+      "kartu_sub": "GUNUNG LAWU",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.5,
+        "label": "Gunung Lawu"
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Menurut cerita, di sana ada pasar tempat makhluk gaib berjual beli. Letaknya dipercaya dekat pos lima, di padang ilalang dan bebatuan.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.6
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Yang diceritakan para pendaki, bukan wujudnya. Melainkan suaranya. Riuh seperti pasar, dan kadang terasa seperti diajak bertransaksi.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "PASAR DI GUNUNG",
+        "catatan": [
+          "suara keramaian seperti pasar",
+          "terasa diajak bertransaksi",
+          "dekat pos lima, jalur Candi Cetho"
+        ]
+      }
+    },
+    {
+      "panel": "pasar_malam",
+      "teks": "Konon, suara itu paling sering dikaitkan dengan malam Jumat.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.8,
+        "label": "Pasar gaib (cerita)"
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Bukti satu. Kisahnya dikenal luas dalam cerita pendaki. Bukti dua. Ada pantangan: kalau ditawari, jawab dengan batu, air, atau daun. Bukti tiga. Mitos serupa ada di gunung lain, seperti Merapi dan Arjuno.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "buku",
+          "label": "KISAH PENDAKI"
+        },
+        {
+          "n": 2,
+          "ikon": "pohon",
+          "label": "JAWAB: BATU, AIR, DAUN"
+        },
+        {
+          "n": 3,
+          "ikon": "peta",
+          "label": "MERAPI & ARJUNO"
+        }
+      ]
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Katanya, orang yang sudah masuk ke pasar itu sulit keluar sendiri.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "sekilas": "keluar"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: pasar gaib itu sungguhan, tempat makhluk halus berdagang.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "PASAR GAIB",
+        "ikon": "hantu",
+        "catatan": "makhluk halus berjual beli"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tidak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: etika pendakian. Peneliti menilai mitos ini menjaga pendaki agar sopan dan berhati-hati di gunung.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "ETIKA PENDAKI",
+        "ikon": "buku",
+        "catatan": "pedoman sikap di gunung",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori tiga: sebatas kepercayaan. Sebagian pendaki percaya, sebagian lagi tidak.",
+      "kartu": "TEORI 3",
+      "teori": {
+        "label": "KEPERCAYAAN",
+        "ikon": "siluet",
+        "catatan": "tidak semua percaya"
+      }
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Asal-usul pasti cerita ini tidak tercatat jelas. Yang bertahan hanya pesannya: jaga sikap di gunung.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Cerita tanpa asal pasti",
+        "isi": "Dituturkan turun-temurun. Pesannya: sopan dan waspada di gunung."
+      },
+      "peta": {
+        "judul": "Lawu, Merapi, Arjuno",
+        "titik": "KISAH PASAR GAIB"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Bayangkan kamu mendaki sendirian. Di tengah sunyi, terdengar suara orang menawar harga.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "pasar_malam",
+      "teks": "Lalu, dari kabut, ada yang berbisik... mau beli apa?",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.9,
+        "sekilas": "beli"
+      }
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "Mitos di Gunung Lawu: Pasar Setan (detikJatim)",
+      "url": "https://www.detik.com/jatim/wisata/d-6371284/mitos-di-gunung-lawu-pasar-setan"
+    },
+    {
+      "nama": "Mitos Pasar Setan di Gunung yang Menjadi Tempat Jual Beli Makhluk Gaib (Good News From Indonesia)",
+      "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-pasar-setan-di-gunung-yang-menjadi-tempat-jual-beli-makhluk-gaib"
+    },
+    {
+      "nama": "9 Mitos Gunung Lawu yang Menarik Ditelusuri (Bola.com)",
+      "url": "https://www.bola.com/ragam/read/5635503/9-mitos-gunung-lawu-yang-menarik-ditelusuri"
+    },
+    {
+      "nama": "Menikmati Keindahan Gunung Lawu yang Menyimpan Misteri Pasar Setan (iNews)",
+      "url": "https://www.inews.id/travel/destinasi/menikmati-keindahan-gunung-lawu-yang-menyimpan-misteri-pasar-setan"
+    },
+    {
+      "nama": "Misteri Gunung Arjuno dari Pasar Setan hingga Suara Gamelan Mistis (Liputan6)",
+      "url": "https://www.liputan6.com/regional/read/5492157/misteri-gunung-arjuno-dari-pasar-setan-hingga-suara-gamelan-mistis"
+    },
+    {
+      "nama": "Rentetan Kisah Mistis Pasar Bubrah Gunung Merapi (Liputan6)",
+      "url": "https://www.liputan6.com/regional/read/5077460/rentetan-kisah-mistis-pasar-bubrah-gunung-merapi-tempatnya-makhluk-gaib-bertransaksi"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau ada yang menawarimu sesuatu... *kamu jawab apa?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Pasar Setan di Gunung 🔎 Berkas Kasus #06 | Mitos Gunung Lawu",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Pendaki sering bercerita tentang suara keramaian pasar di tengah gunung yang sepi. Berkas Kasus #06 menelusuri mitos Pasar Setan di Gunung Lawu dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos di Gunung Lawu: Pasar Setan (detikJatim)\n- Mitos Pasar Setan di Gunung yang Menjadi Tempat Jual Beli Makhluk Gaib (Good News From Indonesia)\n- 9 Mitos Gunung Lawu yang Menarik Ditelusuri (Bola.com)\n- Menikmati Keindahan Gunung Lawu yang Menyimpan Misteri Pasar Setan (iNews)\n- Misteri Gunung Arjuno dari Pasar Setan hingga Suara Gamelan Mistis (Liputan6)\n- Rentetan Kisah Mistis Pasar Bubrah Gunung Merapi (Liputan6)\n\n#legenda #mitos #gununglawu #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Di tengah gunung yang sepi, terdengar suara pasar. 🔎 Berkas Kasus #06: Pasar Setan Gunung Lawu.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #gununglawu #berkaskasus #ceritahoror #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 6 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+      "Klaim: pasar makhluk gaib di Lawu (Pasar Setan/Pasar Dieng), dekat pos 5 jalur Candi Cetho, ilalang & bebatuan, terdengar suara keramaian, diajak bertransaksi, jawab batu/air/daun, sulit keluar sendiri, dikaitkan malam Jumat, mitos serupa Merapi (Pasar Bubrah) & Arjuno, fungsi etika pendakian, kepercayaan tidak seragam, asal-usul tidak tercatat jelas.",
+      "Tanpa korban nyata/orang pribadi/tokoh agama/raja (Brawijaya sengaja tidak dipakai); tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari.",
+      "Jumlah kata dan baris dihitung otomatis."
+    ]
+  }
+}

@@ -1,6 +1,22 @@
 {
   "videos": [
     {
+      "id": "kasus-2026-12-20",
+      "file": "data/horor/kasus-2026-12-20.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-20",
+      "judul": "Pasar Setan di Gunung",
+      "youtube": {
+        "judul": "Pasar Setan di Gunung 🔎 Berkas Kasus #06 | Mitos Gunung Lawu",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis",
+        "deskripsi": "Pendaki sering bercerita tentang suara keramaian pasar di tengah gunung yang sepi. Berkas Kasus #06 menelusuri mitos Pasar Setan di Gunung Lawu dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos di Gunung Lawu: Pasar Setan (detikJatim)\n- Mitos Pasar Setan di Gunung yang Menjadi Tempat Jual Beli Makhluk Gaib (Good News From Indonesia)\n- 9 Mitos Gunung Lawu yang Menarik Ditelusuri (Bola.com)\n- Menikmati Keindahan Gunung Lawu yang Menyimpan Misteri Pasar Setan (iNews)\n- Misteri Gunung Arjuno dari Pasar Setan hingga Suara Gamelan Mistis (Liputan6)\n- Rentetan Kisah Mistis Pasar Bubrah Gunung Merapi (Liputan6)\n\n#legenda #mitos #gununglawu #berkaskasus #misteri #glitchplaymistis"
+      },
+      "tiktok": {
+        "caption": "Di tengah gunung yang sepi, terdengar suara pasar. 🔎 Berkas Kasus #06: Pasar Setan Gunung Lawu.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #gununglawu #berkaskasus #ceritahoror #fyp"
+      }
+    },
+    {
       "id": "2026-12-19",
       "file": "data/horor/2026-12-19.json",
       "jenis": "short",
