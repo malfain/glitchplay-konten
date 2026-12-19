@@ -1,0 +1,970 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "GTA VI diperkirakan laku lebih dari 61 juta kopi, bukan angka resmi",
+      "ringkasan": "Alinea Analytics memperkirakan GTA VI terjual sekitar 61,4 juta kopi per 14 Desember 2026 dengan pendapatan sekitar 5,4 miliar dolar. Ini estimasi pihak ketiga; Take-Two belum memperbarui angka penjualan resminya.",
+      "status_fakta": "rumor",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "GTA VI diperkirakan 61 juta kopi, tapi ini bukan angka resmi",
+        "tiga_detik": "GTA enam dikabarkan laku enam puluh juta kopi lebih!",
+        "layar": "61 JUTA KOPI? MASIH ESTIMASI",
+        "visual": "poster GTA VI"
+      },
+      "hook_layar": "61 JUTA KOPI? MASIH ESTIMASI",
+      "judul_cover": "*GTA VI DIPERKIRAKAN LAKU 61 JUTA KOPI*, TAPI INI BUKAN ANGKA RESMI!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "GTA enam dikabarkan laku enam puluh juta kopi lebih!",
+        "Tapi ini angka perkiraan, bukan angka resmi Rockstar.",
+        "Perkiraannya dari lembaga riset Alinea Analytics.",
+        "Per empat belas Desember, sekitar enam puluh satu koma empat juta kopi.",
+        "Pendapatannya diperkirakan lima koma empat miliar dolar.",
+        "Itu cuma dalam waktu kurang dari sebulan, gokil!",
+        "Alinea menghitung penjualan ke pembeli, bukan pembukuan perusahaan.",
+        "Take-Two sendiri belum memperbarui angka penjualan resminya.",
+        "Jadi anggap ini masih estimasi, ya!",
+        "Tag temen yang udah tamatin GTA enam, kamu sampai mana?"
+      ],
+      "subtitle": [
+        "GTA 6 dikabarkan laku 60 juta kopi lebih!",
+        "Tapi ini angka perkiraan, bukan angka resmi Rockstar.",
+        "Perkiraannya dari lembaga riset Alinea Analytics.",
+        "Per 14 Desember, sekitar 61,4 juta kopi.",
+        "Pendapatannya diperkirakan 5,4 miliar dolar.",
+        "Itu cuma dalam waktu kurang dari sebulan, gokil!",
+        "Alinea menghitung penjualan ke pembeli, bukan pembukuan perusahaan.",
+        "Take-Two sendiri belum memperbarui angka penjualan resminya.",
+        "Jadi anggap ini masih estimasi, ya!",
+        "Tag temen yang udah tamatin GTA 6, kamu sampai mana?"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "61 JUTA KOPI? ESTIMASI",
+          "visual": "poster"
+        },
+        {
+          "t": "0:04",
+          "teks": "BUKAN ANGKA RESMI",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:08",
+          "teks": "ESTIMASI ALINEA ANALYTICS",
+          "visual": "sumber"
+        },
+        {
+          "t": "0:13",
+          "teks": "61,4 JUTA PER 14 DES",
+          "visual": "angka"
+        },
+        {
+          "t": "0:18",
+          "teks": "PENDAPATAN ±$5,4 MILIAR",
+          "visual": "angka"
+        },
+        {
+          "t": "0:24",
+          "teks": "TAKE-TWO BELUM UPDATE",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A neon lit tropical city at sunset with palm trees and sports cars, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A business analyst looking at charts on multiple screens in a dark office, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A stack of game boxes piling up in a big warehouse, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Grand Theft Auto VI",
+          "trailer": true,
+          "prompt": "A glowing city skyline at night with neon signs, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A modern corporate building at dusk with glass windows, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends playing a console game together on a big TV in a cozy room, no text"
+        }
+      ],
+      "caption": "GTA VI diperkirakan sudah laku lebih dari 61 juta kopi, tapi ini belum angka resmi! 🔥 Menurut estimasi Alinea Analytics, penjualan GTA VI mencapai sekitar 61,4 juta kopi per 14 Desember 2026 dengan pendapatan sekitar 5,4 miliar dolar. Alinea menghitung penjualan ke pembeli, jadi angkanya bukan pembukuan resmi Take-Two. Take-Two belum memperbarui angka penjualannya. Sebagai pengingat, Rockstar sudah melaporkan penjualan hari pertama 3,79 miliar dolar. Kamu udah sampai mana main GTA 6? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gta6",
+        "#gtavi",
+        "#rockstargames",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Vice",
+          "url": "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
+        },
+        {
+          "nama": "Stupiddope",
+          "url": "https://stupiddope.com/2026/12/gta-vi-sales-hit-an-estimated-60-million-copies-in-21-days-a-mark-gta-v-needed-869-days-for/"
+        },
+        {
+          "nama": "Wolfs Gaming Blog",
+          "url": "https://wolfsgamingblog.com/2026/12/18/gta-6-sales-61-million-5-billion-revenue/"
+        },
+        {
+          "nama": "Take-Two",
+          "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bikin musik dan suara kota GTA kerasa lebih hidup pas main.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Siaran khusus film Zelda tayang 22 Desember, ada cuplikan baru",
+      "ringkasan": "Nintendo mengumumkan Direct khusus film live-action The Legend of Zelda pada Selasa 22 Desember 2026 pukul 06.00 PT (21.00 WIB). Miyamoto menjanjikan cuplikan film yang belum pernah dilihat, dan tidak ada kabar game Zelda baru.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Film Zelda akhirnya pamer cuplikan perdana, ini jadwalnya",
+        "tiga_detik": "Film Zelda bakal pamer cuplikan baru minggu ini!",
+        "layar": "FILM ZELDA PAMER FOOTAGE!",
+        "visual": "logo Zelda dan Triforce"
+      },
+      "hook_layar": "FILM ZELDA PAMER FOOTAGE!",
+      "judul_cover": "NINTENDO UMUMKAN *DIRECT KHUSUS FILM ZELDA*, CUPLIKAN BARU 22 DESEMBER!",
+      "skor_viral": 9,
+      "jam_posting": "19:30",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Film Zelda bakal pamer cuplikan baru minggu ini!",
+        "Nintendo umumkan Direct khusus buat film Zelda.",
+        "Siarannya Selasa, dua puluh dua Desember.",
+        "Jamnya enam pagi waktu Pasifik, atau sembilan malam WIB.",
+        "Miyamoto sendiri yang janji ada footage belum pernah dilihat.",
+        "Pemerannya Benjamin Evan Ainsworth jadi Link.",
+        "Zelda diperankan Bo Bragason, sutradaranya Wes Ball.",
+        "Tapi catat, nggak ada kabar game Zelda baru di siaran ini.",
+        "Jadi jangan berharap bocoran game, ya!",
+        "Tag temen pecinta Zelda, siapin popcorn buat footage baru!"
+      ],
+      "subtitle": [
+        "Film Zelda bakal pamer cuplikan baru minggu ini!",
+        "Nintendo umumkan Direct khusus buat film Zelda.",
+        "Siarannya Selasa, 22 Desember.",
+        "Jamnya 06.00 waktu Pasifik, atau 21.00 WIB.",
+        "Miyamoto sendiri yang janji ada footage belum pernah dilihat.",
+        "Pemerannya Benjamin Evan Ainsworth jadi Link.",
+        "Zelda diperankan Bo Bragason, sutradaranya Wes Ball.",
+        "Tapi catat, nggak ada kabar game Zelda baru di siaran ini.",
+        "Jadi jangan berharap bocoran game, ya!",
+        "Tag temen pecinta Zelda, siapin popcorn buat footage baru!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FILM ZELDA PAMER FOOTAGE!",
+          "visual": "logo"
+        },
+        {
+          "t": "0:04",
+          "teks": "DIRECT 22 DESEMBER",
+          "visual": "jadwal"
+        },
+        {
+          "t": "0:09",
+          "teks": "21.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:14",
+          "teks": "LINK: BENJAMIN E. AINSWORTH",
+          "visual": "pemeran"
+        },
+        {
+          "t": "0:19",
+          "teks": "ZELDA: BO BRAGASON",
+          "visual": "pemeran"
+        },
+        {
+          "t": "0:24",
+          "teks": "TANPA GAME BARU",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "The Legend of Zelda: Tears of the Kingdom",
+          "prompt": "A glowing golden triangle symbol floating above a misty green fantasy valley at sunrise, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A dark movie theater with a huge glowing screen and silhouettes of an audience, popcorn in the foreground, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "The Legend of Zelda: Tears of the Kingdom",
+          "prompt": "A film director's chair and clapperboard on a fantasy movie set with medieval props, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A young actor in a green tunic costume standing in a forest film set, soft light, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A gamer holding a Nintendo style handheld console in a cozy room, neon light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends sharing popcorn and cheering in front of a big TV in a living room, no text"
+        }
+      ],
+      "caption": "Film Zelda akhirnya mau pamer footage pertamanya! 🎬 Nintendo mengumumkan Direct khusus The Legend of Zelda movie yang tayang Selasa, 22 Desember 2026 pukul 06.00 PT atau 21.00 WIB. Miyamoto bilang bakal ada cuplikan yang belum pernah dilihat. Benjamin Evan Ainsworth jadi Link, Bo Bragason jadi Zelda, dan Wes Ball duduk di kursi sutradara. Catat, siaran ini khusus film, jadi nggak ada kabar game Zelda baru. Kamu paling penasaran lihat apa dari filmnya? Tulis di komentar dan tag temen sesama fans Zelda!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#zelda",
+        "#legendofzelda",
+        "#nintendo",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+        },
+        {
+          "nama": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
+        },
+        {
+          "nama": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december"
+        },
+        {
+          "nama": "Zelda Dungeon",
+          "url": "https://www.zeldadungeon.net/zelda-movie-nintendo-direct-announced-for-tuesday-december-22nd/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset nyaman buat nonton siaran Direct dan trailer film dengan suara jernih.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Kiboy pindah ke RRQ, ONIC belum umumkan pengganti",
+      "ringkasan": "Kiboy meninggalkan ONIC setelah hampir tujuh tahun dan resmi menjadi roamer RRQ Hoshi untuk MPL ID Season 19 (diumumkan 16 Desember). ONIC belum mengumumkan pengganti; jungler Kairi hanya memberi kode lewat live streaming.",
+      "status_fakta": "resmi",
+      "hook_formula": "Contrarian Flip",
+      "hook": {
+        "judul": "Kiboy pamit dari ONIC, siapa pengganti yang katanya hype?",
+        "tiga_detik": "Kiboy resmi pindah dari ONIC ke RRQ!",
+        "layar": "SIAPA GANTI KIBOY?",
+        "visual": "foto roamer dan logo tim"
+      },
+      "hook_layar": "SIAPA GANTI KIBOY?",
+      "judul_cover": "*KIBOY RESMI KE RRQ*, ONIC KASIH KODE PENGGANTI YANG KATANYA HYPE!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Kiboy resmi pindah dari ONIC ke RRQ!",
+        "Roamer andalan itu kini jadi roamer baru RRQ Hoshi.",
+        "Hampir tujuh tahun dia bela ONIC.",
+        "Koleksinya tujuh gelar MPL Indonesia.",
+        "Plus juara MSC dua ribu dua puluh tiga.",
+        "Dia juga runner up M lima bareng ONIC.",
+        "Terus siapa pengganti Kiboy di ONIC?",
+        "Kairi bilang penggantinya nggak kalah hype.",
+        "Katanya ada pemain luar yang datang, tapi belum resmi.",
+        "Menurut kamu siapa? Tulis di komentar soal Kiboy tadi!"
+      ],
+      "subtitle": [
+        "Kiboy resmi pindah dari ONIC ke RRQ!",
+        "Roamer andalan itu kini jadi roamer baru RRQ Hoshi.",
+        "Hampir 7 tahun dia bela ONIC.",
+        "Koleksinya 7 gelar MPL Indonesia.",
+        "Plus juara MSC 2023.",
+        "Dia juga runner up M5 bareng ONIC.",
+        "Terus siapa pengganti Kiboy di ONIC?",
+        "Kairi bilang penggantinya nggak kalah hype.",
+        "Katanya ada pemain luar yang datang, tapi belum resmi.",
+        "Menurut kamu siapa? Tulis di komentar soal Kiboy tadi!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SIAPA GANTI KIBOY?",
+          "visual": "foto"
+        },
+        {
+          "t": "0:04",
+          "teks": "KIBOY KE RRQ HOSHI",
+          "visual": "logo"
+        },
+        {
+          "t": "0:09",
+          "teks": "7 TAHUN DI ONIC",
+          "visual": "durasi"
+        },
+        {
+          "t": "0:14",
+          "teks": "7X JUARA MPL ID",
+          "visual": "piala"
+        },
+        {
+          "t": "0:19",
+          "teks": "MSC 2023 + RUNNER UP M5",
+          "visual": "prestasi"
+        },
+        {
+          "t": "0:24",
+          "teks": "PENGGANTI: BELUM RESMI",
+          "visual": "tanda tanya"
+        },
+        {
+          "t": "0:28",
+          "teks": "KOMEN TEBAKANMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A young esports player in a red jersey walking onto a stage with spotlights, arena crowd behind, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A team gaming house with PCs and headsets, warm lights, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A golden trophy on a stage under spotlights, dramatic light, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "An empty gaming chair in an esports team room with a question mark shaped light, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A mysterious silhouette of a gamer in a dark room with neon blue light, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends debating about esports on phones in a cozy room, no text"
+        }
+      ],
+      "caption": "Kiboy resmi pindah ke RRQ Hoshi, terus siapa pengganti di ONIC? 👀 Setelah hampir tujuh tahun bareng ONIC dengan tujuh gelar MPL Indonesia, juara MSC 2023, dan runner up M5, Kiboy diumumkan sebagai roamer RRQ Hoshi untuk MPL ID Season 19. ONIC belum mengumumkan pengganti. Kairi cuma kasih kode lewat live streaming kalau penggantinya nggak kalah hype dan mungkin ada pemain dari luar. Itu masih kode, belum resmi ya. Kamu nebak siapa roamer baru ONIC? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mplid",
+        "#mlbb",
+        "#kiboy",
+        "#rrq",
+        "#onic"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/rrq-kiboy-is-real-resmi-gabung-rrq-hoshi-jelang-mpl-indonesia-season-19-20208"
+        },
+        {
+          "nama": "Duniagames",
+          "url": "https://duniagames.co.id/discover/article/rrq-kiboy-resmi-bergabung-ke-rrq-hoshi-untuk-mpl-id-s19"
+        },
+        {
+          "nama": "Radar Pati",
+          "url": "https://radarpati.jawapos.com/entertainment/2612180043/resmi-tinggalkan-onic-kiboy-gabung-rrq-hoshi-misi-berat-menanti-di-mpl-season-19"
+        },
+        {
+          "nama": "Harian Terbit",
+          "url": "https://www.harianterbit.com/olahraga/27418056964/kairi-onic-beri-kode-pengganti-kiboy-sebut-bakal-ada-orang-luar-yang-datang-ke-indonesia"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming wireless cocok buat yang suka main PC sambil nonton esports.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Jumanji: Open World ambil alih game Brainrot lewat event 19 Desember",
+      "ringkasan": "Mulai 19 Desember 2026, film Jumanji: Open World mengambil alih game Steal a Brainrot di Roblox lewat event Admin Abuse pukul 20.00 UTC dan versi Steal the Brainrot di Fortnite selama sehari, menjelang rilis film pada Natal.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Roblox dan Fortnite diserbu karakter Jumanji hari ini",
+        "tiga_detik": "Roblox dan Fortnite diserbu karakter Jumanji!",
+        "layar": "JUMANJI MASUK ROBLOX!",
+        "visual": "event Brainrot di Roblox"
+      },
+      "hook_layar": "JUMANJI MASUK ROBLOX!",
+      "judul_cover": "*JUMANJI OPEN WORLD* AMBIL ALIH GAME BRAINROT DI ROBLOX DAN FORTNITE!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Roblox dan Fortnite diserbu karakter Jumanji!",
+        "Film Jumanji Open World masuk game Brainrot.",
+        "Di Roblox, namanya Steal a Brainrot.",
+        "Eventnya Admin Abuse, mulai jam delapan malam UTC.",
+        "Itu jam tiga pagi WIB, tanggal dua puluh Desember.",
+        "Map-nya berubah, penuh visual dan karakter filmnya.",
+        "Ada koleksi Brainrot edisi terbatas, tujuh hari.",
+        "Di Fortnite namanya Steal the Brainrot, cuma sehari.",
+        "Filmnya sendiri tayang pas Natal.",
+        "Tag temen kamu, siapa yang kebagian koleksi Brainrot?"
+      ],
+      "subtitle": [
+        "Roblox dan Fortnite diserbu karakter Jumanji!",
+        "Film Jumanji: Open World masuk game Brainrot.",
+        "Di Roblox, namanya Steal a Brainrot.",
+        "Eventnya Admin Abuse, mulai jam 20.00 UTC.",
+        "Itu jam 03.00 WIB, tanggal 20 Desember.",
+        "Map-nya berubah, penuh visual dan karakter filmnya.",
+        "Ada koleksi Brainrot edisi terbatas, 7 hari.",
+        "Di Fortnite namanya Steal the Brainrot, cuma sehari.",
+        "Filmnya sendiri tayang pas Natal.",
+        "Tag temen kamu, siapa yang kebagian koleksi Brainrot?"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "JUMANJI MASUK ROBLOX!",
+          "visual": "event"
+        },
+        {
+          "t": "0:05",
+          "teks": "STEAL A BRAINROT",
+          "visual": "roblox"
+        },
+        {
+          "t": "0:09",
+          "teks": "ADMIN ABUSE 20.00 UTC",
+          "visual": "jam"
+        },
+        {
+          "t": "0:13",
+          "teks": "03.00 WIB 20 DESEMBER",
+          "visual": "jam"
+        },
+        {
+          "t": "0:18",
+          "teks": "KOLEKSI EDISI TERBATAS",
+          "visual": "koleksi"
+        },
+        {
+          "t": "0:23",
+          "teks": "FORTNITE: SEHARI SAJA",
+          "visual": "fortnite"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A jungle with giant colorful vines growing through a bright blocky playground, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A blocky colorful game world with silly characters running, bright light, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A glowing wall clock showing late night beside a gaming monitor, dark room, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Collectible cartoon figurines on a shelf under neon light, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A gamer playing on a PC with a colorful battle royale island on screen, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends laughing together while playing games on their phones, no text"
+        }
+      ],
+      "caption": "Roblox dan Fortnite lagi kedatangan Jumanji! 🌴 Mulai 19 Desember 2026, film Jumanji: Open World mengambil alih game Brainrot lewat kerja sama dengan kreator Steal a Brainrot. Di Roblox, event Admin Abuse dimulai pukul 20.00 UTC (03.00 WIB, 20 Desember) dengan map yang berubah dan koleksi Brainrot edisi terbatas yang bisa didapat dari drop selama tujuh hari. Di Fortnite, versinya bernama Steal the Brainrot dan berlangsung sehari saja. Filmnya sendiri tayang pada Hari Natal. Kamu bakal ikut event yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#roblox",
+        "#fortnite",
+        "#stealabrainrot",
+        "#jumanji",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30162/jumanji-open-world-takes-over-roblox-and-fortnite-brainrot-games"
+        },
+        {
+          "nama": "Dexerto",
+          "url": "https://www.dexerto.com/roblox/roblox-and-fortnite-turn-the-rock-and-jack-black-into-brainrot-in-bizarre-jumanji-crossover-3438201/"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/roblox-news/steal-brainrot-x-jumanji-open-world-announced-ahead-christmas"
+        },
+        {
+          "nama": "Stock Titan",
+          "url": "https://www.stocktitan.net/news/SUPA/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-8ovc93zvy44w.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat main Roblox dan Fortnite di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Call of Duty Modern Warfare 4 bisa dicoba gratis akhir pekan ini, tanpa Game Pass",
+      "ringkasan": "Xbox membuka trial Call of Duty: Modern Warfare 4 (dua misi pertama campaign, playlist multiplayer, dan DMZ) lewat Free Play Days For All pada 18-21 Desember 2026 tanpa Game Pass. Game lain di daftar termasuk Bloodstained, PGA Tour 2K25, dan WWE 2K26.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Xbox bagi Call of Duty gratis, Game Pass nggak perlu",
+        "tiga_detik": "Xbox lagi bagi game gratis, tanpa Game Pass!",
+        "layar": "COD GRATIS, NO GAME PASS!",
+        "visual": "logo Xbox dan Call of Duty"
+      },
+      "hook_layar": "COD GRATIS, NO GAME PASS!",
+      "judul_cover": "XBOX BUKA *COD MODERN WARFARE 4 GRATIS*, TANPA GAME PASS, CUMA AKHIR PEKAN!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 30,
+      "naskah_vo": [
+        "Xbox lagi bagi game gratis, tanpa Game Pass!",
+        "Call of Duty Modern Warfare empat bisa dicoba gratis.",
+        "Ada dua misi pertama campaign dan playlist multiplayer.",
+        "Mode DMZ juga terbuka buat semua pemain.",
+        "Trialnya berlaku sampai tanggal dua puluh satu Desember.",
+        "Ada juga Bloodstained dan PGA Tour dua K dua puluh lima.",
+        "Plus WWE dua K dua puluh enam.",
+        "Cek di tab Subscriptions, bagian Free Play Days.",
+        "Siapin kuota dan cemilan, mumpung gratis!",
+        "Tag squad kamu, ajak mabar gratis akhir pekan ini!"
+      ],
+      "subtitle": [
+        "Xbox lagi bagi game gratis, tanpa Game Pass!",
+        "Call of Duty: Modern Warfare 4 bisa dicoba gratis.",
+        "Ada 2 misi pertama campaign dan playlist multiplayer.",
+        "Mode DMZ juga terbuka buat semua pemain.",
+        "Trialnya berlaku sampai 21 Desember.",
+        "Ada juga Bloodstained dan PGA Tour 2K25.",
+        "Plus WWE 2K26.",
+        "Cek di tab Subscriptions, bagian Free Play Days.",
+        "Siapin kuota dan cemilan, mumpung gratis!",
+        "Tag squad kamu, ajak mabar gratis akhir pekan ini!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "COD GRATIS, NO GAME PASS!",
+          "visual": "logo"
+        },
+        {
+          "t": "0:04",
+          "teks": "MODERN WARFARE 4",
+          "visual": "game"
+        },
+        {
+          "t": "0:09",
+          "teks": "CAMPAIGN + MULTIPLAYER",
+          "visual": "mode"
+        },
+        {
+          "t": "0:13",
+          "teks": "ADA MODE DMZ",
+          "visual": "mode"
+        },
+        {
+          "t": "0:17",
+          "teks": "SAMPAI 21 DESEMBER",
+          "visual": "tanggal"
+        },
+        {
+          "t": "0:23",
+          "teks": "+ WWE 2K26 & BLOODSTAINED",
+          "visual": "daftar"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Call of Duty: Modern Warfare III",
+          "prompt": "A soldier silhouette in a dark urban battlefield with orange sparks, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A gamer holding a console controller in front of a TV with a glowing green light, dark room, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Friends playing a shooter game together on a big TV, tense and excited, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Bloodstained: Ritual of the Night",
+          "prompt": "A pixel gothic castle corridor with soft purple light, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A console home screen on a TV showing colorful game tiles, living room, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A group of friends cheering with controllers on a sofa, popcorn on the table, no text"
+        }
+      ],
+      "caption": "Xbox lagi baik hati nih, Call of Duty: Modern Warfare 4 bisa dicoba gratis tanpa Game Pass! 🎮 Lewat Free Play Days, kamu bisa main dua misi pertama campaign, playlist multiplayer, dan mode DMZ. Trial Call of Duty ini berlaku 18 sampai 21 Desember 2026. Daftar game gratis akhir pekan ini juga ada Bloodstained: Ritual of the Night, PGA Tour 2K25, dan WWE 2K26. Cari di tab Subscriptions, bagian Free Play Days di Xbox Store. Mau mabar sama siapa? Tag di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#callofduty",
+        "#modernwarfare4",
+        "#xbox",
+        "#infogame",
+        "#gamegratis"
+      ],
+      "sumber": [
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/xbox-free-play-days-december-17-2026"
+        },
+        {
+          "nama": "Mixed News",
+          "url": "https://mixed-news.com/en/xbox-free-play-days-modern-warfare-4-dmz-december-2026/"
+        },
+        {
+          "nama": "GamingBible",
+          "url": "https://www.gamingbible.com/news/platform/xbox/call-of-duty-modern-warfare-4-xbox-free-trial-campaign-multiplayer-839179-20261218"
+        },
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/xbox-4-free-games-weekend-no-game-pass-december-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset gaming bikin suara tembakan dan komunikasi tim lebih jelas pas mabar.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Titan Quest II rilis 1.0 pada 19 Januari 2027, pertama kali ke konsol",
+      "ringkasan": "THQ Nordic dan Grimlore Games menetapkan rilis penuh Titan Quest II versi 1.0 pada 19 Januari 2027 untuk PC, PS5, dan Xbox Series X|S, pertama kalinya hadir di konsol.",
+      "status_fakta": "resmi",
+      "judul_cover": "*TITAN QUEST II* RILIS PENUH 19 JANUARI, PERTAMA KALI KE KONSOL!",
+      "hook_layar": "RILIS PENUH 19 JANUARI!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Titan Quest II",
+          "n": 0,
+          "prompt": "A warrior in ancient Greek armor facing a giant mythical beast on a cliff, cinematic, no text"
+        },
+        "lingkaran": {
+          "game": "Titan Quest II",
+          "n": 1,
+          "prompt": "A warrior with a glowing sword in an ancient ruin, no text"
+        }
+      },
+      "caption": "Titan Quest II akhirnya punya tanggal rilis penuh! ⚔️ THQ Nordic dan Grimlore Games menetapkan versi 1.0 pada 19 Januari 2027. Game action RPG ini hadir di PC, PS5, dan Xbox Series X|S, dan ini pertama kalinya Titan Quest II main di konsol. Versi sebelumnya hanya bisa dimainkan lewat early access di PC. Menjelang rilis, pengembang merilis video Deep Dive yang mengulas perubahan di versi 1.0. Waktu peluncuran jam pastinya belum diumumkan. Kalau kamu suka hack and slash bertema mitologi, ini layak masuk wishlist. Kamu main di PC atau konsol? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#titanquest2",
+        "#thqnordic",
+        "#actionrpg"
+      ],
+      "sumber": [
+        {
+          "nama": "THQ Nordic",
+          "url": "https://titanquest2.thqnordic.com/"
+        },
+        {
+          "nama": "DLCompare",
+          "url": "https://www.dlcompare.co.uk/gaming-news/titan-quest-ii-sets-its-1-0-release-date-for-january-2027-84430"
+        },
+        {
+          "nama": "Zero1",
+          "url": "https://zero1.gg/news/titan-quest-ii-full-release-january-19-2027"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming presisi cocok buat action RPG yang butuh klik cepat di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Game mech first-person Steel Bounty masuk early access 12 Januari",
+      "ringkasan": "Apoc dan MicroProse mengumumkan Steel Bounty masuk Steam Early Access pada 12 Januari 2027. Game simulasi mech first-person ini menjadikan pemain pemimpin perusahaan tentara bayaran, dengan early access sekitar 12 bulan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*STEEL BOUNTY* GAME MECH FIRST-PERSON MASUK EARLY ACCESS 12 JANUARI!",
+      "hook_layar": "MECH SIM SIAP TURUN!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Steel Bounty",
+          "n": 0,
+          "prompt": "A giant armored combat mech standing on a destroyed battlefield at dusk, cinematic, no text"
+        },
+        "lingkaran": {
+          "trailer": "Steel Bounty",
+          "n": 0,
+          "prompt": "Cockpit view of a mech with glowing instruments, no text"
+        }
+      },
+      "caption": "Fans game mech wajib catat tanggal ini! 🤖 Apoc dan MicroProse mengumumkan Steel Bounty masuk Steam Early Access pada 12 Januari 2027. Ini simulasi mech first-person di mana kamu memimpin perusahaan tentara bayaran sendiri. Di luar pertempuran kamu mengurus rekrutmen, latihan pilot, keuangan, dan modifikasi mech. Dari kokpit, kamu mengendalikan mech di medan perang yang bisa hancur, dengan instrumen kokpit yang interaktif. Early access direncanakan sekitar 12 bulan dan akan menambah misi dinamis, upgrade, editor skenario, dan dukungan Steam Workshop. Kamu bakal wishlist? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#steelbounty",
+        "#mech",
+        "#steam"
+      ],
+      "sumber": [
+        {
+          "nama": "Games Press",
+          "url": "https://www.gamespress.com/en-US/Steel-Bounty-Enters-Steam-Early-Access-on-January-12"
+        },
+        {
+          "nama": "COGconnected",
+          "url": "https://cogconnected.com/2026/12/steel-bounty-is-officially-entering-steam-early-access-on-12-january-2027/"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/1574290/Steel_Bounty/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming bantu kontrol bidik dan menu manajemen game simulasi di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "MeatZn dan Sharper Esports berebut satu tiket VCT Pacific Kickoff di Jakarta",
+      "ringkasan": "Di Last Chance Qualifier VCT 2027 Pacific Kickoff di Jakarta (17-20 Desember), MeatZn menang 2-0 atas Sharper Esport di upper final pada 18 Desember dan Kryon Esports tersingkir. Hanya satu dari empat tim yang lolos ke Kickoff di Bangkok; grand final MeatZn vs Sharper digelar 20 Desember.",
+      "status_fakta": "resmi",
+      "judul_cover": "*LAST CHANCE VCT* DI JAKARTA, HANYA SATU TIM YANG LOLOS KE BANGKOK!",
+      "hook_layar": "SATU TIKET, EMPAT TIM!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A VALORANT style esports stage with a glowing red and blue arena, two teams at desks, crowd silhouettes, no text"
+        },
+        "lingkaran": {
+          "prompt": "A gamer with headset focused on a monitor in an esports arena, no text"
+        }
+      },
+      "caption": "Perebutan tiket terakhir VCT Pacific Kickoff berlangsung di Jakarta! 🎯 Last Chance Qualifier VCT 2027 Pacific Kickoff digelar offline pada 17 sampai 20 Desember dengan empat tim. Hanya satu tim yang akan lolos ke Pacific Kickoff di Bangkok. Pada 17 Desember, MeatZn mengalahkan Kryon Esports 2-1 di semifinal upper bracket setelah menang di map Bind. Pada 18 Desember, MeatZn menyapu Sharper Esport 2-0 di upper final, menjadi hasil kalah pertama bagi Sharper di turnamen ini. Kryon kemudian tersingkir di lower bracket setelah kalah dari Sharper. Grand final MeatZn melawan Sharper digelar Minggu, 20 Desember. Kamu jagoin siapa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#valorant",
+        "#vct",
+        "#esportsindonesia",
+        "#valorantindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports Insider",
+          "url": "https://esportsinsider.com/2026/12/meatzn-take-decider-against-kryon-esports-to-extend-winning-run-to-three-in-pacific-lcq"
+        },
+        {
+          "nama": "Esports News UK",
+          "url": "https://esports-news.co.uk/2026/12/18/meatzn-sweep-sharper-esport-to-win-vct-pacific-last-chance-qualifier-upper-final/"
+        },
+        {
+          "nama": "VLR.gg",
+          "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bantu dengar footstep dan komunikasi tim saat main Valorant.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Sale eShop Play the Hits: diskon game mulai 21 Desember sampai 3 Januari",
+      "ringkasan": "Nintendo menggelar sale eShop Play the Hits dari 21 Desember pukul 9 pagi PT sampai 3 Januari 2027 pukul 11.59 malam PT. Daftar game dan besar diskon belum dipublikasikan.",
+      "status_fakta": "resmi",
+      "judul_cover": "NINTENDO GELAR *SALE PLAY THE HITS* 21 DESEMBER SAMPAI 3 JANUARI!",
+      "hook_layar": "SALE NINTENDO MULAI 21 DES!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A handheld game console glowing in a dark room with colorful reflections, festive lights, no text"
+        },
+        "lingkaran": {
+          "prompt": "A gamer holding a handheld console on a sofa, no text"
+        }
+      },
+      "caption": "Nintendo siapin sale akhir tahun buat kamu yang main di Switch! 🎮 Nintendo menggelar eShop sale bernama Play the Hits mulai 21 Desember pukul 9 pagi waktu Pasifik sampai 3 Januari 2027 pukul 11.59 malam waktu Pasifik. Dalam waktu Indonesia, mulainya Selasa 22 Desember pukul 00.00 WIB. Sampai sekarang daftar game dan besaran diskonnya belum dipublikasikan. Jadi sambil menunggu, cek dulu wishlist eShop kamu dan siapkan saldo. Kalau ada pengumuman daftar resminya, kami kabari. Game Switch mana yang kamu tunggu diskonnya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#nintendo",
+        "#nintendoswitch",
+        "#eshop",
+        "#diskongame"
+      ],
+      "sumber": [
+        {
+          "nama": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/when-does-nintendo-holiday-sale-end-switch-2-bundle-december-19-eshop-play-the-hits"
+        },
+        {
+          "nama": "Gaming Route",
+          "url": "https://gamingroute.com/switch-2-christmas-deals/"
+        },
+        {
+          "nama": "GameLoop",
+          "url": "https://gameloop.gg/articles/nintendo-switch-2-holiday-sale-deals-dates-japan-s-dec-17-games/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless cocok buat yang juga main PC sambil nunggu diskon game.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Tiga game gratis PS Plus Essential Desember bisa diklaim sampai 4 Januari",
+      "ringkasan": "PS Plus Essential Desember 2026 membagikan Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, dan Amnesia: The Bunker (PS4) yang bisa diklaim dari 1 Desember sampai 4 Januari 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*3 GAME GRATIS PS PLUS* DESEMBER, KLAIM SEBELUM 4 JANUARI!",
+      "hook_layar": "KLAIM SEBELUM 4 JANUARI!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Dragon Ball Xenoverse 2",
+          "n": 0,
+          "prompt": "A glowing PS5 console and a controller on a desk with blue light, no text"
+        },
+        "lingkaran": {
+          "game": "Dragon Ball Xenoverse 2",
+          "n": 1,
+          "prompt": "A gamer holding a PlayStation controller, no text"
+        }
+      },
+      "caption": "Pelanggan PS Plus, jangan lupa klaim game gratis Desember! 🎁 PS Plus Essential Desember 2026 membagikan Tony Hawk's Pro Skater 3+4 versi Cross-Gen (PS5 dan PS4), Dragon Ball Xenoverse 2 (PS5 dan PS4), dan Amnesia: The Bunker (PS4). Ketiganya bisa diklaim dari 1 Desember 2026 sampai 4 Januari 2027. Setelah diklaim, game tetap bisa dimainkan selama langgananmu aktif. Buka PS Store, cari bagian PS Plus, lalu klaim satu per satu. Kamu bakal main yang mana dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#psplus",
+        "#playstation",
+        "#gamegratis"
+      ],
+      "sumber": [
+        {
+          "nama": "Gamewatcher",
+          "url": "https://www.gamewatcher.com/playstation-plus-essential-games-list-for-december-2026"
+        },
+        {
+          "nama": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/01/ps-plus-essential-december-free-games-out-now"
+        },
+        {
+          "nama": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/playstation-plus-essential-free-games-december-2026-news-n/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset cocok buat main game konsol dengan suara yang jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}
