@@ -6,19 +6,19 @@
     "finished_at": "2026-12-19T06:12:55+07:00"
   },
   "tasks": {
-    "antri": 1,
-    "jalan": 1,
-    "kelar": 0
+    "antri": 0,
+    "jalan": 0,
+    "kelar": 2
   },
   "kesimpulan_bos": [
-    "[Sirah] Para Nabi Eps 19-21 terbit (Yusuf x3 + Ayyub)",
-    "Catatan: terjemah beberapa ayat belum dicocokkan kata per kata dgn Kemenag (Yusuf 20: 16,17,24; Shad 42,44); cek saat render"
+    "[Anak] 2 konten 2026-12-20: laba-laba (16:00) dan hutan tropis (19:00)",
+    "Semua fakta dicek minimal 2 sumber; cek_topik OK"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
-      "t": "2026-12-20T05:08:03+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-20T05:11:14+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -76,14 +76,14 @@
       "t": "2026-12-20T05:09:56+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Tulis naskah laba-laba & gerhana",
-      "t": "2026-12-20T05:09:56+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 naskah siap",
+      "t": "2026-12-20T05:11:09+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] 3 episode lolos QC",
-      "t": "2026-12-20T04:13:52+07:00"
+      "aktivitas": "[Anak] 2 konten anak terbit",
+      "t": "2026-12-20T05:11:13+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -162,6 +162,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T05:11:14+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-20T05:11:13+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten anak terbit"
+    },
+    {
+      "t": "2026-12-20T05:11:09+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] Cek aturan & validasi"
+    },
+    {
+      "t": "2026-12-20T05:11:09+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] 2 naskah siap"
+    },
     {
       "t": "2026-12-20T05:09:56+07:00",
       "agen": "yt_naskah",
@@ -441,28 +461,8 @@
       "t": "2026-12-19T06:05:47+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-19T05:27:38+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-19T05:20:43+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru telinga: 3 tulang mun"
-    },
-    {
-      "t": "2026-12-19T05:11:45+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru bunglon: mata bergera"
-    },
-    {
-      "t": "2026-12-19T05:11:43+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-19"
     }
   ],
-  "updated_at": "2026-12-20T05:09:56+07:00",
-  "kesimpulan_t": "2026-12-20T04:13:52+07:00"
+  "updated_at": "2026-12-20T05:11:14+07:00",
+  "kesimpulan_t": "2026-12-20T05:11:14+07:00"
 }
