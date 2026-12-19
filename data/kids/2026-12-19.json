@@ -214,7 +214,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/kids-01-5-fakta-seru-bunglon-mata-bergerak-sendi.mp4",
       "poster": "video/kids/2026-12-19/01-5-fakta-seru-bunglon-mata-bergerak-sendi.jpg",
       "video_durasi": 101.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "5d444f20-6412-45d6-abc5-2314bbc46060",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -426,7 +432,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/kids-02-5-fakta-seru-telinga-3-tulang-mungil-gen.mp4",
       "poster": "video/kids/2026-12-19/02-5-fakta-seru-telinga-3-tulang-mungil-gen.jpg",
       "video_durasi": 91.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "0a870a92-5005-4c96-9d4c-76739ed376cb",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T18:30:00+07:00"
+      }
     }
   ]
 }

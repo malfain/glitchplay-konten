@@ -135,7 +135,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-01-tim-putri-indonesia-juara-dunia-esports.mp4",
       "poster": "video/2026-12-19/01-tim-putri-indonesia-juara-dunia-esports.jpg",
       "video_durasi": 29.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "8e1028ee-718a-4d5a-880b-adeeb08fa72c",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -275,7 +281,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-02-sekuel-007-first-light-resmi-dikembangka.mp4",
       "poster": "video/2026-12-19/02-sekuel-007-first-light-resmi-dikembangka.jpg",
       "video_durasi": 29.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "ba5717e4-690b-4651-b014-7b2f7148aafb",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T11:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -410,7 +422,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-03-kic-2026-honor-of-kings-digelar-di-jakar.mp4",
       "poster": "video/2026-12-19/03-kic-2026-honor-of-kings-digelar-di-jakar.jpg",
       "video_durasi": 32.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "b50788f1-dd59-4fa8-84d4-a29b145c3c9f",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T21:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -550,7 +568,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-04-atlus-persona-3-reload-laku-di-atas-4-ju.mp4",
       "poster": "video/2026-12-19/04-atlus-persona-3-reload-laku-di-atas-4-ju.jpg",
       "video_durasi": 28.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "b084f6ea-55d9-4cc0-92b2-c3ef7675d246",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T15:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -689,7 +713,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-19/glitch-05-dragon-quest-monsters-the-withered-world.mp4",
       "poster": "video/2026-12-19/05-dragon-quest-monsters-the-withered-world.jpg",
       "video_durasi": 27.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "57140cac-3746-4ad8-887f-2cd3997ad9c0",
+        "t": "2026-12-19T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-19T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
