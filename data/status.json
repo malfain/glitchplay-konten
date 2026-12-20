@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-20",
-    "status": "selesai",
-    "started_at": "2026-12-20T06:06:04+07:00",
-    "finished_at": "2026-12-20T06:13:12+07:00"
+    "date": "2026-12-21",
+    "status": "berjalan",
+    "started_at": "2026-12-21T06:05:52+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 2
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Anak 21 Des: unta & kulit (2 item)",
@@ -16,152 +16,167 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai",
-      "t": "2026-12-21T05:10:06+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "24 kandidat ditemukan",
-      "t": "2026-12-20T06:08:37+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, IGN SEA",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 14 dibuang",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel selesai",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption selesai",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-20T07:40:44+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-21T05:22:37+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-20T06:13:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "3 terjadwal, 2 render ulang",
-      "t": "2026-12-20T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 topik lolos 2 sumber",
-      "t": "2026-12-21T05:08:57+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah siap",
-      "t": "2026-12-21T05:10:05+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten anak terbit",
-      "t": "2026-12-21T05:10:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "5 terjadwal (3 kisah Nabi, 2 fakta anak)",
-      "t": "2026-12-20T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "Analisa 20 Des ditulis (data views kosong)",
-      "t": "2026-12-20T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "Rekomendasi ditulis",
-      "t": "2026-12-20T07:35:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 2026-12-21 narwhal",
-      "t": "2026-12-20T12:08:53+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Cek bahasa 2026-12-21 lolos",
-      "t": "2026-12-20T12:08:53+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2026-12-21 jadi",
-      "t": "2026-12-20T12:14:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 21 Des: Jangan Menyapu Halaman Setelah Magrib",
-      "t": "2026-12-20T10:10:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Short jadi: Jangan Menyapu Halaman Setelah Magrib",
-      "t": "2026-12-20T11:02:14+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek lolos Short 21 Des",
-      "t": "2026-12-20T10:10:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset 20 Des: 3 ide",
-      "t": "2026-12-20T10:10:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-21T06:05:52+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "t": "2026-12-21T06:05:52+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-21T06:05:52+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, IGN SEA"
+    },
+    {
+      "t": "2026-12-21T06:05:52+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-21T06:05:52+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-21T05:22:37+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-20T06:19:38+07:00",
       "agen": "studio",
       "pesan": "Render video 3/10: Kiboy pindah ke RRQ, ONIC belum um"
-    },
-    {
-      "t": "2026-12-20T06:17:45+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: Siaran khusus film Zelda tayang 22"
-    },
-    {
-      "t": "2026-12-20T06:15:20+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: GTA VI diperkirakan laku lebih dar"
-    },
-    {
-      "t": "2026-12-20T06:15:18+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-20"
     }
   ],
-  "updated_at": "2026-12-21T05:22:37+07:00",
+  "updated_at": "2026-12-21T06:05:52+07:00",
   "kesimpulan_t": "2026-12-21T05:10:06+07:00"
 }
