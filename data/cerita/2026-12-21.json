@@ -1,0 +1,148 @@
+{
+  "tanggal": "2026-12-21",
+  "items": [
+    {
+      "id": "guess-narwhal-sea-unicorn",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, today's animal looks like a unicorn of the sea!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "A sea unicorn? Give me a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I live in the icy cold waters of the Arctic.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I live in icy Arctic water ❄️"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I am a whale, but I have a long spiral spike on my head.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "A whale with a spiral spike 🌀"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A whale with a magic spike? Is it a unicorn whale?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. That spike is not a horn. It is something you have in your mouth too!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "You have some in your mouth too 😁"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a narwhal!",
+          "hewan": "narwhal",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "The narwhal's spike is really a tooth! It is a super long tooth that grows out through its lip.",
+          "hewan": "narwhal",
+          "kartu": {
+            "besar": "A tooth!",
+            "kecil": "The tusk is a long, spiral tooth 🦷"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "A tusk can grow about 9 feet long. That is longer than a car door is tall!",
+          "hewan": "narwhal",
+          "kartu": {
+            "besar": "About 9 ft",
+            "kecil": "The longest tusks are about 9 feet 📏"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "And the tusk keeps growing for a narwhal's whole life!",
+          "hewan": "narwhal"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow, a tooth that never stops growing! I will keep brushing mine!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Narwhals live in the cold Arctic sea, so keeping the ocean clean helps them stay safe.",
+          "hewan": "narwhal"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🦄 The Unicorn of the Sea | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the unicorn of the sea from three clues?\n\n🦄 The narwhal is a whale that lives in the Arctic\n🦷 Its long spiral tusk is really a tooth\n📏 A tusk can grow about 9 feet long\n🌀 The tusk keeps growing for a narwhal's whole life\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #narwhal #glitchplaykids",
+        "tags": [
+          "narwhal",
+          "guess the animal",
+          "animals for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Smithsonian Ocean",
+          "url": "https://ocean.si.edu/ocean-life/marine-mammals/why-tusk-real-life-unicorns-sea-and-tusks-make-them-famous"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/mammals/facts/narwhal"
+        },
+        {
+          "nama": "WWF Arctic",
+          "url": "https://www.arcticwwf.org/wildlife/narwhal/"
+        },
+        {
+          "nama": "Smithsonian National Museum of Natural History",
+          "url": "https://naturalhistory.si.edu/exhibits/narwhal-revealing-arctic-legend"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Checked American English and simple words for ages 4-10",
+          "Number 'about 9 feet' matches card and description (Smithsonian 9 ft, WWF about 8.8 ft)",
+          "Changed 'horn' wording to make clear the tusk is a tooth",
+          "No call to comment; ending uses 'See you next time!'"
+        ]
+      }
+    }
+  ]
+}
