@@ -513,7 +513,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-01-para-nabi-eps-19-nabi-yusuf-a-s-menakwil.mp4",
       "poster": "video/sirah/2026-12-20/01-para-nabi-eps-19-nabi-yusuf-a-s-menakwil.jpg",
       "video_durasi": 125.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "208e30a3-5e24-43ed-bfcf-b13bb520a591",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T12:30:00+07:00"
+      }
     },
     {
       "episode": 20,
@@ -1056,7 +1062,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-02-para-nabi-eps-20-nabi-yusuf-a-s-memaafka.mp4",
       "poster": "video/sirah/2026-12-20/02-para-nabi-eps-20-nabi-yusuf-a-s-memaafka.jpg",
       "video_durasi": 148.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "7be642a2-597a-4af3-b3a7-4ed9f599f862",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T18:30:00+07:00"
+      }
     },
     {
       "episode": 21,
@@ -1488,7 +1500,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/sirah-03-para-nabi-eps-21-nabi-ayyub-a-s-sabar-da.mp4",
       "poster": "video/sirah/2026-12-20/03-para-nabi-eps-21-nabi-ayyub-a-s-sabar-da.jpg",
       "video_durasi": 112.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "9b8a0c8d-08c8-450d-947a-06dc754b179a",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T20:00:00+07:00"
+      }
     }
   ]
 }

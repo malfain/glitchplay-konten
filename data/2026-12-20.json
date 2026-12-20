@@ -146,7 +146,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-01-gta-vi-diperkirakan-laku-lebih-dari-61-j.mp4",
       "poster": "video/2026-12-20/01-gta-vi-diperkirakan-laku-lebih-dari-61-j.jpg",
       "video_durasi": 34.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "0b6bda91-5871-4b28-af4f-1420a266dd94",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -252,7 +258,7 @@
         },
         {
           "kalimat": 9,
-          "prompt": "Friends sharing popcorn and cheering in front of a big TV in a living room, no text"
+          "prompt": "Friends sharing popcorn and cheering in front of a big dark TV screen in a cozy living room, everyone smiling, family friendly, no text"
         }
       ],
       "caption": "Film Zelda akhirnya mau pamer footage pertamanya! 🎬 Nintendo mengumumkan Direct khusus The Legend of Zelda movie yang tayang Selasa, 22 Desember 2026 pukul 06.00 PT atau 21.00 WIB. Miyamoto bilang bakal ada cuplikan yang belum pernah dilihat. Benjamin Evan Ainsworth jadi Link, Bo Bragason jadi Zelda, dan Wes Ball duduk di kursi sutradara. Catat, siaran ini khusus film, jadi nggak ada kabar game Zelda baru. Kamu paling penasaran lihat apa dari filmnya? Tulis di komentar dan tag temen sesama fans Zelda!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -288,10 +294,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-02-siaran-khusus-film-zelda-tayang-22-desem.mp4",
-      "poster": "video/2026-12-20/02-siaran-khusus-film-zelda-tayang-22-desem.jpg",
-      "video_durasi": 30.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Frame akhir: layar TV menampilkan gambar tidak pantas (sosok tanpa busana)",
+        "ulang": 1,
+        "t": "2026-12-20T07:35:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -376,7 +384,7 @@
         {
           "kalimat": 0,
           "game": "Mobile Legends: Bang Bang",
-          "prompt": "A young esports player in a red jersey walking onto a stage with spotlights, arena crowd behind, no text"
+          "prompt": "An empty esports arena stage with spotlights, glowing gaming PCs and a big glowing screen, no people, no text"
         },
         {
           "kalimat": 2,
@@ -434,10 +442,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-03-kiboy-pindah-ke-rrq-onic-belum-umumkan-p.mp4",
-      "poster": "video/2026-12-20/03-kiboy-pindah-ke-rrq-onic-belum-umumkan-p.jpg",
-      "video_durasi": 25.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Adegan 1: anak berkaus klub bola tidak nyambung dengan berita esports MPL",
+        "ulang": 1,
+        "t": "2026-12-20T07:35:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -581,7 +591,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-04-jumanji-open-world-ambil-alih-game-brain.mp4",
       "poster": "video/2026-12-20/04-jumanji-open-world-ambil-alih-game-brain.jpg",
       "video_durasi": 28.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d6f33d4f-90c7-45eb-954a-5291f7c2669c",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -727,7 +743,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-05-call-of-duty-modern-warfare-4-bisa-dicob.mp4",
       "poster": "video/2026-12-20/05-call-of-duty-modern-warfare-4-bisa-dicob.jpg",
       "video_durasi": 28.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "e1f7fd29-d7a9-410b-a819-787ce43e429b",
+        "t": "2026-12-20T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T11:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
