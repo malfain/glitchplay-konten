@@ -190,7 +190,11 @@
           "kalimat": 25,
           "prompt": "A friendly camel looking at the camera in the desert, warm light"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/kids-01-5-fakta-seru-unta-punuk-berisi-lemak-bul.mp4",
+      "poster": "video/kids/2026-12-21/01-5-fakta-seru-unta-punuk-berisi-lemak-bul.jpg",
+      "video_durasi": 97.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -391,7 +395,11 @@
           "kalimat": 21,
           "prompt": "Close-up of a child's fingertip showing fingerprint ridges, macro photo"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/kids-02-5-fakta-seru-kulit-organ-terbesar-luas-2.mp4",
+      "poster": "video/kids/2026-12-21/02-5-fakta-seru-kulit-organ-terbesar-luas-2.jpg",
+      "video_durasi": 96.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
