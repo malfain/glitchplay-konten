@@ -6,9 +6,9 @@
     "finished_at": "2026-12-20T06:13:12+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "5 reel + 5 gambar: GTA VI estimasi 61 juta kopi, film Zelda, Kiboy ke RRQ, CoD gratis, Jumanji di Roblox.",
@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 episode S3 (22-24) terbit",
-      "t": "2026-12-21T04:09:27+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-21T05:08:09+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-20T07:35:06+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 topik lolos riset",
-      "t": "2026-12-21T04:09:27+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta bintang laut & kulit",
+      "t": "2026-12-21T05:08:09+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-21T05:08:09+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta bintang laut & kulit"
+    },
+    {
+      "t": "2026-12-21T05:08:09+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-21T04:29:23+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-20T06:08:37+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-20T06:06:04+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-20T06:06:04+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
     }
   ],
-  "updated_at": "2026-12-21T04:29:23+07:00",
+  "updated_at": "2026-12-21T05:08:09+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }
