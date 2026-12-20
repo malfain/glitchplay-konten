@@ -57,9 +57,9 @@
       "t": "2026-12-20T06:13:12+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2026-12-21",
+      "t": "2026-12-21T04:10:50+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-21T04:10:50+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2026-12-21"
+    },
     {
       "t": "2026-12-21T04:09:27+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-20T05:13:11+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 5 fakta seru laba-laba: benang leb"
-    },
-    {
-      "t": "2026-12-20T05:13:09+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-20"
     }
   ],
-  "updated_at": "2026-12-21T04:09:27+07:00",
+  "updated_at": "2026-12-21T04:10:50+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }
