@@ -47,9 +47,9 @@
       "t": "2026-12-21T06:14:03+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-21T06:05:52+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-21",
+      "t": "2026-12-21T06:15:59+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-21T06:15:59+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-21"
+    },
     {
       "t": "2026-12-21T06:14:03+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-20T07:37:17+07:00",
       "agen": "studio",
       "pesan": "Render video 1/2: Siaran khusus film Zelda tayang 22"
-    },
-    {
-      "t": "2026-12-20T07:37:16+07:00",
-      "agen": "studio",
-      "pesan": "Render 2 video untuk 2026-12-20"
     }
   ],
-  "updated_at": "2026-12-21T06:14:03+07:00",
+  "updated_at": "2026-12-21T06:15:59+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
