@@ -137,9 +137,9 @@
       "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 21 Des: Jangan Menyapu Halaman Setelah Magrib",
+      "t": "2026-12-20T10:10:16+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-20T06:06:04+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos Short 21 Des",
+      "t": "2026-12-20T10:10:16+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 20 Des: 3 ide",
+      "t": "2026-12-20T10:10:16+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T10:10:16+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos Short 21 Des"
+    },
+    {
+      "t": "2026-12-20T10:10:16+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 21 Des: Jangan Menyapu Halaman Setelah Magrib"
+    },
+    {
+      "t": "2026-12-20T10:10:16+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 20 Des: 3 ide"
+    },
+    {
+      "t": "2026-12-20T10:09:59+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tema horor 20 Des"
+    },
     {
       "t": "2026-12-20T07:40:44+07:00",
       "agen": "studio",
@@ -442,28 +462,8 @@
       "t": "2026-12-20T04:06:29+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Tulis naskah Eps 19-21"
-    },
-    {
-      "t": "2026-12-20T04:06:29+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset+naskah 3 episode paralel"
-    },
-    {
-      "t": "2026-12-20T04:05:41+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 19-21 (Yusuf, Ayyub)"
-    },
-    {
-      "t": "2026-12-20T04:05:41+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift S3 Eps 19-21"
-    },
-    {
-      "t": "2026-12-19T12:22:11+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-20 jadi"
     }
   ],
-  "updated_at": "2026-12-20T07:40:44+07:00",
+  "updated_at": "2026-12-20T10:10:16+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }

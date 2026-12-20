@@ -1,0 +1,120 @@
+{
+ "jenis": "short",
+ "versi": 2,
+ "tanggal": "2026-12-21",
+ "judul": "Jangan Menyapu Halaman Setelah Magrib",
+ "hook": "JANGAN *MENYAPU* MALAM",
+ "dari_riset": 1,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Kalimat terakhir dibisikkan sangat pelan, dari banyak suara sekaligus."
+ },
+ "baris": [
+  {
+   "adegan": "jalan_desa",
+   "teks": "Tetangga baruku cuma pesan satu hal. Jangan pernah menyapu halaman setelah magrib. Jangan.",
+   "param": {
+    "jalan": false
+   }
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Rumah tua di ujung desa ini murah banget, makanya aku nggak banyak tanya. Halamannya penuh daun kering."
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Malam itu jam sebelas, aku nggak tahan. Kuambil sapu lidi, dan mulai menyapu."
+  },
+  {
+   "adegan": "jalan_desa",
+   "teks": "Sapunya berat. Seperti ada yang ikut menahan dari ujung satunya. Tapi kuteruskan, sampai halaman bersih.",
+   "param": {
+    "hujan": false
+   }
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Lampu minyak di teras tersendat. Daun yang kusapu menumpuk membentuk jejak kaki. Banyak. Semuanya menuju pintu rumahku.",
+   "beat": [
+    {
+     "jenis": "muncul",
+     "kata": "jejak",
+     "detik": 0.6
+    }
+   ]
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Aku masuk dan mengunci pintu. Dari luar terdengar bunyi kres, kres. Seperti ada yang menyapu balik.",
+   "beat": [
+    "kunci"
+   ]
+  },
+  {
+   "adegan": "pintu_kamar",
+   "teks": "Lalu ada yang mengetuk pelan. Tiga kali. Aku diam saja.",
+   "beat": [
+    "ketuk"
+   ]
+  },
+  {
+   "adegan": "rumah_tua",
+   "teks": "Paginya tetangga datang dan menatap halaman yang bersih. Mukanya langsung pucat."
+  },
+  {
+   "adegan": "jalan_desa",
+   "teks": "Kamu menyapu jejak mereka, ya? Itu penunjuk jalan pulang buat mereka.",
+   "param": {
+    "jalan": false
+   }
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Sekarang jalannya sudah hilang. Dan malam ini, dari bawah dipan, terdengar banyak suara berbisik."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Kami nggak bisa pulang lagi. Jadi kami tinggal di sini, ya.",
+   "beat": [
+    "bisik",
+    {
+     "jenis": "muncul",
+     "kata": "sini",
+     "akhir": true,
+     "detik": 0.7
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Kamu masih mau *menyapu* nggak?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap hari",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Menyapu Halaman Setelah Magrib! Jejaknya Menuju Pintumu 😨 #shorts #horor",
+  "deskripsi": "Tetangga baru melarangku menyapu halaman setelah magrib. Malam itu aku nggak tahan, dan daun-daun itu membentuk sesuatu.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #rumahtua #fiksi",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "horor rumah tua",
+   "pantangan menyapu",
+   "cerita fiksi",
+   "cerita seram"
+  ],
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Aku menyapu halaman rumah tua jam sebelas malam. Seharusnya nggak kulakukan. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu masih mau menyapu malam-malam?\n\n#ceritahoror #horor #ceritaseram #rumahtua #horor #fiksi #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "Sekar: fiksi orisinal, giliran rumah tua/desa (setelah kos), tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata.",
+   "Adegan/beat/param ada di tabel; hook 3 kata; deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf; narator tanpa close-up.",
+   "Twist (jejak penunjuk jalan hilang, mereka menetap) beda dari 30 hari terakhir; hantu hanya sekilas di kata terakhir; jumlah kata dicek 140-200."
+  ]
+ }
+}
