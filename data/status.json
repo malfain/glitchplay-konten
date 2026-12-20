@@ -72,14 +72,14 @@
       "t": "2026-12-20T07:35:06+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Cari fakta bintang laut & kulit",
-      "t": "2026-12-21T05:08:09+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 topik lolos 2 sumber",
+      "t": "2026-12-21T05:08:57+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 22-24 siap",
-      "t": "2026-12-21T04:09:27+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Tulis naskah bintang laut & kulit",
+      "t": "2026-12-21T05:08:57+07:00"
     },
     "yt_qc": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-21T05:08:57+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Tulis naskah bintang laut & kulit"
+    },
+    {
+      "t": "2026-12-21T05:08:57+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] 2 topik lolos 2 sumber"
+    },
     {
       "t": "2026-12-21T05:08:09+07:00",
       "agen": "yt_riset",
@@ -452,18 +462,8 @@
       "t": "2026-12-20T06:13:12+07:00",
       "agen": "detektif",
       "pesan": "10 lolos, 14 dibuang"
-    },
-    {
-      "t": "2026-12-20T06:08:37+07:00",
-      "agen": "detektif",
-      "pesan": "Cek fakta tiap kandidat, min 2 sumber"
-    },
-    {
-      "t": "2026-12-20T06:08:37+07:00",
-      "agen": "radar",
-      "pesan": "24 kandidat ditemukan"
     }
   ],
-  "updated_at": "2026-12-21T05:08:09+07:00",
+  "updated_at": "2026-12-21T05:08:57+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }
