@@ -438,7 +438,11 @@
           "nama": "Tafsir Surat Hud ayat 84-95 (tafsir.id)",
           "url": "https://tafsir.id/2016/10/tafsir-surat-hud-ayat-84-95.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-01-para-nabi-eps-22-nabi-syu-aib-a-s-dan-ka.mp4",
+      "poster": "video/sirah/2026-12-21/01-para-nabi-eps-22-nabi-syu-aib-a-s-dan-ka.jpg",
+      "video_durasi": 106.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 23,
@@ -909,7 +913,11 @@
           "nama": "Tafsir Surat Thaha ayat 36-40 (ibnukatsironline)",
           "url": "http://www.ibnukatsironline.com/2015/06/tafsir-surat-thaha-ayat-36-40.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-02-para-nabi-eps-23-bayi-nabi-musa-a-s-diha.mp4",
+      "poster": "video/sirah/2026-12-21/02-para-nabi-eps-23-bayi-nabi-musa-a-s-diha.jpg",
+      "video_durasi": 110.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 24,
@@ -1421,7 +1429,11 @@
           "nama": "Surat Thaha - Rumah Fiqih",
           "url": "https://www.rumahfiqih.com/quran/20/15"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-03-para-nabi-eps-24-nabi-musa-a-s-ke-madyan.mp4",
+      "poster": "video/sirah/2026-12-21/03-para-nabi-eps-24-nabi-musa-a-s-ke-madyan.jpg",
+      "video_durasi": 137.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
