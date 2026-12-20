@@ -47,9 +47,9 @@
       "t": "2026-12-20T06:13:12+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-20",
-      "t": "2026-12-20T07:37:16+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-20T07:40:44+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T07:40:44+07:00",
+      "agen": "studio",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-20T07:39:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/2: Kiboy pindah ke RRQ, ONIC belum um"
+    },
+    {
+      "t": "2026-12-20T07:37:17+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/2: Siaran khusus film Zelda tayang 22"
+    },
     {
       "t": "2026-12-20T07:37:16+07:00",
       "agen": "studio",
@@ -447,23 +462,8 @@
       "t": "2026-12-19T12:22:11+07:00",
       "agen": "gk_animator",
       "pesan": "1 animasi 2026-12-20 jadi"
-    },
-    {
-      "t": "2026-12-19T12:10:55+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Why Do Mosquito Bites Itch?"
-    },
-    {
-      "t": "2026-12-19T12:08:57+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "cek_bahasa lolos 2026-12-20"
-    },
-    {
-      "t": "2026-12-19T12:08:57+07:00",
-      "agen": "gk_penulis",
-      "pesan": "2026-12-20 siap"
     }
   ],
-  "updated_at": "2026-12-20T07:37:16+07:00",
+  "updated_at": "2026-12-20T07:40:44+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }
