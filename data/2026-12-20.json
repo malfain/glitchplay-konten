@@ -818,7 +818,13 @@
       "foto_slides": [
         "video/2026-12-20/06-titan-quest-ii-rilis-1-0-pada-19-januari.jpg",
         "video/2026-12-20/06-titan-quest-ii-rilis-1-0-pada-19-januari-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "9d559995-ad9e-4988-9e9d-e494b19b333a",
+        "t": "2026-12-20T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T10:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -877,7 +883,13 @@
       "foto_slides": [
         "video/2026-12-20/07-game-mech-first-person-steel-bounty-masu.jpg",
         "video/2026-12-20/07-game-mech-first-person-steel-bounty-masu-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "eba59139-8c94-4854-8d17-5af0ec0144e0",
+        "t": "2026-12-20T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T14:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -932,7 +944,13 @@
       "foto_slides": [
         "video/2026-12-20/08-meatzn-dan-sharper-esports-berebut-satu.jpg",
         "video/2026-12-20/08-meatzn-dan-sharper-esports-berebut-satu-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "812cd444-85e6-4273-b6f8-9f89da613505",
+        "t": "2026-12-20T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T20:15:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -987,7 +1005,13 @@
       "foto_slides": [
         "video/2026-12-20/09-sale-eshop-play-the-hits-diskon-game-mul.jpg",
         "video/2026-12-20/09-sale-eshop-play-the-hits-diskon-game-mul-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "07c4c0c7-69d3-4935-bf01-48628dca0b83",
+        "t": "2026-12-20T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1046,7 +1070,13 @@
       "foto_slides": [
         "video/2026-12-20/10-tiga-game-gratis-ps-plus-essential-desem.jpg",
         "video/2026-12-20/10-tiga-game-gratis-ps-plus-essential-desem-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "df0e95b3-ccc6-462c-8d3e-263eb954c497",
+        "t": "2026-12-20T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T07:00:00+07:00"
+      }
     }
   ]
 }
