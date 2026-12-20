@@ -159,7 +159,11 @@
         "Glitchy: Wow, a tooth that never stops growing! I will keep brushing mine!",
         "Bubbles: Narwhals live in the cold Arctic sea, so keeping the ocean clean helps them stay safe."
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-21/kids-2026-12-21-01-guess-narwhal-sea-unicorn.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-21/kids-2026-12-21-01-guess-narwhal-sea-unicorn.mp4",
+      "postdun": {
+        "status": "dobel",
+        "alasan": "Topik narwhal sudah tayang 8 Des (662e80b9-6f15-4726-af4e-f0b525e06b64)"
+      }
     }
   ]
 }

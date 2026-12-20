@@ -295,10 +295,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Frame akhir: layar TV menampilkan gambar tidak pantas (sosok tanpa busana)",
-        "ulang": 1,
-        "t": "2026-12-20T07:35:00+07:00"
+        "post": "103f8989-a767-4a72-8d51-d886ddb73c28",
+        "t": "2026-12-20T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T19:30:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-02-siaran-khusus-film-zelda-tayang-22-desem.mp4",
       "poster": "video/2026-12-20/02-siaran-khusus-film-zelda-tayang-22-desem.jpg",
@@ -447,10 +448,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Adegan 1: anak berkaus klub bola tidak nyambung dengan berita esports MPL",
-        "ulang": 1,
-        "t": "2026-12-20T07:35:00+07:00"
+        "post": "3a5794f5-3aa9-4322-aaf7-12230659f85f",
+        "t": "2026-12-20T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-20T16:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-20/glitch-03-kiboy-pindah-ke-rrq-onic-belum-umumkan-p.mp4",
       "poster": "video/2026-12-20/03-kiboy-pindah-ke-rrq-onic-belum-umumkan-p.jpg",
