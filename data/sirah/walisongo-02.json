@@ -1,0 +1,1320 @@
+{
+  "jenis": "dokumenter",
+  "seri": "Jejak Walisongo",
+  "episode": 2,
+  "judul": "Sunan Ampel",
+  "judul_layar": "Episode 2/9 · Sunan Ampel",
+  "tayang": "2026-12-25T19:00:00+07:00",
+  "catatan": "Seri mingguan Jejak Walisongo (Jumat 19.00 WIB). Tidak ada wali yang digambar (sosok, siluet, wajah): hanya tempat, benda, cahaya, teks. Fakta terdokumentasi dipisah dari babad/cerita tutur; yang tradisi ditandai `tag` di layar dan disebut di narasi.",
+  "suara": {
+    "voice": "Charon",
+    "style": "Narator dokumenter sejarah Islam berbahasa Indonesia: tenang, hangat, khidmat dan jernih, tempo sedang agak pelan, jeda wajar antarkalimat, jeda lebih panjang antarbab. Seperti pembawa acara dokumenter sejarah televisi.",
+    "bagian": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14
+      ]
+    ]
+  },
+  "naskah": [
+    {
+      "bab": 1,
+      "judul": "Tanah Pinjaman di Pesisir Surabaya",
+      "baris": [
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "pagi"
+          },
+          "teks": "Di kota Surabaya, tidak jauh dari pelabuhan tua, ada sebuah masjid yang usianya berabad-abad. Jalan di sekitarnya sempit, ramai, dan hampir selalu dipenuhi peziarah."
+        },
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Kawasan ini bernama Ampel. Menurut cerita yang diulang dari generasi ke generasi, dulunya tempat ini hanyalah tanah rawa yang dipinjamkan seorang raja kepada seorang pendatang dari seberang lautan."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Tanah Ampel Denta",
+            "sub": "dipinjamkan oleh raja Majapahit"
+          },
+          "teks": "Pendatang itu dikenal sebagai Raden Rahmat. Hari ini kita menyebutnya Sunan Ampel.",
+          "sumber_layar": "CNN Indonesia · Perpustakaan Jawa Timur"
+        },
+        {
+          "adegan": "judul",
+          "p": {
+            "teks": "Siapa *Raden Rahmat*?"
+          },
+          "teks": "Siapa sebenarnya Raden Rahmat? Dari mana beliau datang? Mengapa sebidang tanah pinjaman bisa menjadi salah satu pusat pendidikan Islam tertua di Jawa?"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Catatan sejarah & cerita tutur",
+            "sub": "kita bedakan, seperti di episode pertama"
+          },
+          "teks": "Seperti di episode pertama, kita akan memisahkan dengan jujur: mana yang disepakati banyak sumber, mana yang berasal dari babad dan tradisi, dan mana yang masih diperdebatkan para ahli."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Dua kali dua sumber",
+            "sub": "satu klaim, minimal dua rujukan"
+          },
+          "teks": "Dan satu aturan kami: sebuah klaim hanya kami pakai kalau ada sekurang-kurangnya dua sumber yang dapat dirujuk. Yang tidak memenuhinya, kami buang atau kami katakan terus terang bahwa belum terverifikasi."
+        }
+      ]
+    },
+    {
+      "bab": 2,
+      "judul": "Pesisir Utara Jawa pada Abad Kelima Belas",
+      "baris": [
+        {
+          "adegan": "gapura",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Kita kembali ke abad kelima belas. Di pedalaman Jawa Timur, Majapahit masih berdiri, kerajaan besar yang pengaruhnya pernah menjangkau banyak pulau."
+        },
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "trowulan",
+              "tuban",
+              "gresik",
+              "surabaya"
+            ],
+            "fokus": "jawa"
+          },
+          "teks": "Di pesisir utaranya, deretan kota pelabuhan terus hidup oleh perdagangan: Tuban, Gresik, dan Surabaya. Di tiga kota inilah kisah kita bergerak."
+        },
+        {
+          "adegan": "pelabuhan",
+          "p": {
+            "waktu": "pagi",
+            "nama": "Pelabuhan pesisir utara Jawa (ilustrasi)"
+          },
+          "teks": "Di pelabuhan seperti itu, pedagang dari banyak negeri bertemu. Bahasa, barang, dan keyakinan ikut berpindah dari kapal ke dermaga."
+        },
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "gresik",
+              "surabaya"
+            ],
+            "fokus": "jawa",
+            "rute": [
+              [
+                "gresik",
+                "surabaya"
+              ]
+            ]
+          },
+          "teks": "Di episode pertama kita sudah menyusuri Gresik, tempat Maulana Malik Ibrahim dimakamkan. Hari ini, kita bergeser sedikit ke arah selatan, ke Surabaya."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Wali Lima di Jawa Timur",
+            "sub": "Gresik · Surabaya · Giri · Tuban · Lamongan"
+          },
+          "teks": "Para penulis sejarah populer mengelompokkan lima wali yang makamnya berada di Jawa Timur sebagai Wali Lima. Sunan Ampel adalah salah satunya.",
+          "sumber_layar": "detik Jatim: Lima Wali Songo di Jawa Timur · Wisata Religi Wali Limo"
+        },
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "gresik",
+              "giri",
+              "surabaya",
+              "tuban",
+              "lamongan"
+            ],
+            "fokus": "jawa"
+          },
+          "teks": "Letaknya berdekatan: Gresik, Giri, Surabaya, Tuban, dan Lamongan. Seolah ada sebuah jaringan yang terhubung oleh jalur laut dan sungai.",
+          "sumber_layar": "detik Jatim: Lima Wali Songo di Jawa Timur · Wisata Religi Wali Limo"
+        }
+      ]
+    },
+    {
+      "bab": 3,
+      "judul": "Majapahit yang Sedang Berubah",
+      "baris": [
+        {
+          "adegan": "istana",
+          "p": {
+            "gaya": "jawa",
+            "nama": "Majapahit"
+          },
+          "teks": "Untuk memahami mengapa Ampel tumbuh, kita perlu melihat keadaan Majapahit pada paruh kedua abad kelima belas. Kerajaan itu masih berdiri, tapi tidak lagi setenang masa kejayaannya."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "prasasti",
+            "judul": "Prasasti Petak dan Jiwu",
+            "sub": "Girindrawardhana Dyah Ranawijaya"
+          },
+          "teks": "Prasasti-prasasti dari masa itu menyebut seorang raja bernama Girindrawardhana Dyah Ranawijaya, yang digambarkan menyatukan kembali kerajaan setelah masa perebutan kekuasaan.",
+          "tahun": "1478",
+          "tahun_sub": "tahun yang sering dikaitkan dengan peralihan kekuasaan",
+          "sumber_layar": "Wikipedia: Girindrawardhana · Wikipedia: Demak–Majapahit conflicts · Jawa Pos"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Tahun seribu empat ratus tujuh puluh delapan",
+            "sub": "pergantian kekuasaan di Trowulan"
+          },
+          "teks": "Sejarawan sering menyebut tahun seribu empat ratus tujuh puluh delapan sebagai titik ketika Bhre Kertabhumi tersingkir dan Ranawijaya naik takhta. Tulisan Wikipedia dan media Jawa Pos sama-sama menyebutnya.",
+          "sumber_layar": "Wikipedia: Girindrawardhana · Jawa Pos Trenggalek"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Dan yang lain berkata",
+            "sub": "Pararaton menyebut nama lain"
+          },
+          "teks": "Namun sumber lain mengingatkan bahwa Pararaton menyebut nama berbeda: Bhre Pandansalas. Maka siapa yang sebenarnya raja terakhir di Trowulan, masih diperdebatkan.",
+          "sumber_layar": "Menara Madinah · Wikipedia: Girindrawardhana",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Hubungan dengan Demak",
+            "sub": "tidak sesederhana buku pelajaran"
+          },
+          "teks": "Hal yang cukup disepakati: keruntuhan Majapahit bukan satu peristiwa tunggal, dan bukan semata-mata karena serangan Demak. Ia berlangsung bertahap, lewat perebutan takhta dan perang saudara.",
+          "sumber_layar": "Jawa Pos Trenggalek · Wikipedia: Demak–Majapahit conflicts"
+        },
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "trowulan",
+              "surabaya",
+              "demak"
+            ],
+            "fokus": "jawa"
+          },
+          "teks": "Di tengah perubahan itu, kota-kota pesisir seperti Surabaya terus berdagang. Di sinilah seorang guru dari seberang laut menemukan tempat untuk mengajar."
+        },
+        {
+          "adegan": "pelabuhan",
+          "p": {
+            "waktu": "siang",
+            "nama": "Pelabuhan pesisir Jawa (ilustrasi)"
+          },
+          "teks": "Kita tidak tahu dengan pasti seperti apa Ampel pada hari ketika Raden Rahmat tiba. Yang kita tahu, ia berada di dekat pesisir yang ramai, dan itu penting bagi cara dakwah yang tumbuh di sana."
+        }
+      ]
+    },
+    {
+      "bab": 4,
+      "judul": "Dari Champa",
+      "baris": [
+        {
+          "adegan": "peta_samudra",
+          "p": {
+            "rute": [
+              "cina"
+            ],
+            "sorot": "champa",
+            "cepat": true
+          },
+          "teks": "Tahun kelahiran Raden Rahmat umumnya disebut sekitar seribu empat ratus satu. Banyak sumber menyebut tempat kelahirannya di Champa, sebuah kerajaan pesisir di wilayah Vietnam tengah sekarang.",
+          "tahun": "±1401",
+          "tahun_sub": "kelahiran Raden Rahmat, menurut banyak sumber",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Pustaka Pejaten"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Ayah dan ibu",
+            "sub": "putra Maulana Malik Ibrahim"
+          },
+          "teks": "Ayah beliau disebut sebagai Maulana Malik Ibrahim, wali yang makamnya kita kunjungi di episode lalu. Ibunya adalah seorang putri dari Champa.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Malik Ibrahim · kumparan"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Hubungan dengan Majapahit",
+            "sub": "bibi yang menikah dengan raja"
+          },
+          "teks": "Cerita yang paling sering dikutip menyebut bahwa bibi Raden Rahmat, seorang putri Champa bernama Dwarawati, menikah dengan seorang raja Majapahit. Itulah sebabnya perjalanan beliau ke Jawa kerap digambarkan sebagai kunjungan kepada keluarga.",
+          "sumber_layar": "Pustaka Pejaten · kumparan · Wikipedia: Sunan Ampel"
+        },
+        {
+          "adegan": "kapal",
+          "p": {
+            "jenis": "jong",
+            "waktu": "siang",
+            "armada": true
+          },
+          "teks": "Kita bisa membayangkan perjalanannya: kapal-kapal dagang yang menyusuri pantai Asia Tenggara, singgah di pelabuhan demi pelabuhan, sebelum akhirnya merapat di pesisir Jawa."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Silsilah leluhur",
+            "sub": "ada beberapa versi"
+          },
+          "teks": "Tapi di sinilah sumber-sumber mulai berbeda. Silsilah yang lebih panjang, yang menghubungkan beliau ke leluhur-leluhur di Asia Tengah atau bahkan lebih jauh, bersumber dari babad dan penulisan belakangan. Karena itu kami tandai sebagai tradisi, bukan fakta yang sudah dikonfirmasi.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Pustaka Pejaten",
+          "tag": "MENURUT BABAD"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Nama ibu",
+            "sub": "tidak seragam"
+          },
+          "teks": "Nama ibunda pun tidak seragam. Sebagian sumber menyebut Dewi Candrawulan, tetapi penulisannya berbeda-beda. Karena itu kami tidak menjadikannya patokan.",
+          "sumber_layar": "Pustaka Pejaten · Wikipedia: Sunan Ampel"
+        }
+      ]
+    },
+    {
+      "bab": 5,
+      "judul": "Di Mana Sebenarnya Champa?",
+      "baris": [
+        {
+          "adegan": "judul",
+          "p": {
+            "teks": "Champa di *mana*?"
+          },
+          "teks": "Pertanyaan yang tampak sederhana ini ternyata tidak sederhana. Di mana tepatnya Champa yang dimaksud dalam kisah Raden Rahmat?"
+        },
+        {
+          "adegan": "teori",
+          "p": {
+            "aktif": "semua",
+            "mode": "seimbang"
+          },
+          "teks": "Sebagian besar sumber populer menunjuk Champa di Asia Tenggara daratan. Namun sejarawan belum sepakat tentang letaknya yang dimaksud dalam kisah ini."
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Tafsir letak Champa",
+            "sub": "menurut berbagai tulisan",
+            "item": [
+              "Vietnam tengah",
+              "Kamboja",
+              "Jeumpa di Aceh",
+              "Wilayah lain di Asia Tenggara"
+            ]
+          },
+          "teks": "Ada yang menunjuk Vietnam tengah. Ada yang menyebut Kamboja. Ada pula yang menduga bahwa Champa adalah nama lain dari Jeumpa di Aceh.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · PWMU · Aswaja Nusantara",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Tidak ada prasasti",
+            "sub": "yang menyebutkan secara langsung"
+          },
+          "teks": "Kesulitannya, belum ada prasasti atau tulisan sezaman yang menyebut langsung Raden Rahmat berasal dari tempat tertentu. Sejarawan hanya bisa membaca petunjuk dari tulisan-tulisan belakangan.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Aswaja Nusantara"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Cara kita bersikap",
+            "sub": "menyebut yang disepakati, mengakui yang diperdebatkan"
+          },
+          "teks": "Karena itu cara paling jujur untuk menyebutnya adalah begini: banyak sumber menyebut Champa, dan letak Champa itu sendiri masih diperdebatkan. Selebihnya, kita belum tahu pasti."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Tahun kedatangan",
+            "sub": "juga diperdebatkan"
+          },
+          "teks": "Hal yang sama berlaku untuk kapan beliau tiba di Jawa. Sebagian sumber menyebut tahun seribu empat ratus empat puluh tiga, tetapi tulisan lain menunjukkan angka yang berbeda, dan sejarawan belum sepakat.",
+          "tahun": "1443",
+          "tahun_sub": "tahun yang sering disebut",
+          "sumber_layar": "kumparan · Pustaka Pejaten · Wikipedia: Sunan Ampel",
+          "tag": "BELUM TERVERIFIKASI"
+        }
+      ]
+    },
+    {
+      "bab": 6,
+      "judul": "Tanah Ampel Denta",
+      "baris": [
+        {
+          "adegan": "istana",
+          "p": {
+            "gaya": "jawa",
+            "nama": "Majapahit"
+          },
+          "teks": "Menurut kisah yang paling sering dikutip, Raden Rahmat disambut oleh raja Majapahit, kerabat bibinya, dan diminta membantu membina akhlak masyarakat."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Raja yang mana?",
+            "sub": "namanya berbeda di tiap sumber"
+          },
+          "teks": "Tetapi siapa nama raja itu? Beberapa sumber menyebut Kertawijaya, ada yang menyebut Brawijaya, ada pula yang menyebut Bhre Kertabhumi. Nama-nama ini berasal dari tradisi yang tidak selalu cocok satu sama lain, sehingga kami tidak memilih salah satunya.",
+          "sumber_layar": "kumparan · Pustaka Pejaten · Wikipedia: Sunan Ampel",
+          "tag": "MENURUT BABAD"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Hadiah tanah di Ampel",
+            "sub": "menurut CNN Indonesia & sumber daerah"
+          },
+          "teks": "Yang disebut berulang adalah pemberian sebidang tanah di Ampel Denta, dekat Surabaya, sebagai tempat beliau menetap dan mengajar.",
+          "sumber_layar": "CNN Indonesia · Perpustakaan Jawa Timur · Pustaka Pejaten",
+          "tag": "MENURUT TRADISI"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Luas tanah",
+            "sub": "angkanya berbeda-beda"
+          },
+          "teks": "Berapa luas tanah itu? Satu sumber menyebut dua belas hektare, sumber lain menyebut ukuran yang jauh lebih kecil. Karena angkanya tidak bisa dipastikan, kami tidak memakainya.",
+          "sumber_layar": "CNN Indonesia · tvonenews"
+        },
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "malam"
+          },
+          "teks": "Di tanah itulah Raden Rahmat mendirikan sebuah pesantren, yang kemudian dikenal sebagai Ampel Denta. Para penulis menyebutnya pusat dakwah dan pendidikan."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Prototipe pesantren",
+            "sub": "Ampel Denta & Giri Kedaton"
+          },
+          "teks": "NU Online dalam sebuah ulasan menyebut Ampel Denta dan Giri Kedaton sebagai prototipe pesantren, tempat para kader dai disiapkan.",
+          "sumber_layar": "NU Online: Ampel Denta dan Giri Kedaton Prototipe Pesantren · detik: Pesantren Wali Songo"
+        },
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "pagi"
+          },
+          "teks": "Kabarnya langkah pertama beliau di Ampel adalah membangun sebuah masjid, sebagai pusat ibadah sekaligus pusat belajar.",
+          "sumber_layar": "Pustaka Pejaten · CNN Indonesia"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Angka tahun masjid",
+            "sub": "yang beredar tidak cocok"
+          },
+          "teks": "Sebagian tulisan menyebut masjid itu berdiri pada seribu empat ratus dua puluh satu. Tetapi bila Raden Rahmat lahir sekitar seribu empat ratus satu, angka itu tidak mudah dicocokkan. Maka kami tidak memakainya.",
+          "sumber_layar": "tvonenews · CNN Indonesia · Wikipedia: Sunan Ampel",
+          "tag": "BELUM TERVERIFIKASI"
+        }
+      ]
+    },
+    {
+      "bab": 7,
+      "judul": "Masjid, Tiang Jati, dan Lima Gapura",
+      "baris": [
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "pagi"
+          },
+          "teks": "Mari kita masuk ke dalam masjid itu. Masjid Agung Sunan Ampel berdiri di Kampung Ampel, Kecamatan Semampir, Surabaya."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Enam belas tiang jati",
+            "sub": "tinggi sekitar tujuh belas meter"
+          },
+          "teks": "Banyak tulisan menyebut bangunan utamanya ditopang enam belas tiang kayu jati, masing-masing setinggi sekitar tujuh belas meter. Angka tujuh belas sering dikaitkan dengan jumlah rakaat salat dalam sehari.",
+          "sumber_layar": "tvonenews · Wikipedia: Ampel Mosque · Radar Surabaya"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Tiang tanpa sambungan",
+            "sub": "cerita yang melekat pada masjid"
+          },
+          "teks": "Beberapa tulisan menambahkan bahwa tiang-tiang itu dibuat tanpa sambungan. Ini kami tandai sebagai cerita yang melekat pada masjid, bukan hasil pengukuran yang kami temukan di dua sumber.",
+          "sumber_layar": "tvonenews · Traveloka",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "gapura",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Di sekeliling masjid berdiri gapura-gapura tua. Banyak tulisan menyebut lima gapura, dan masing-masing diberi nama yang mengingatkan pada lima rukun Islam."
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Lima gapura",
+            "sub": "menurut tulisan populer",
+            "item": [
+              "Munggah · haji",
+              "Poso · puasa",
+              "Ngamal · zakat",
+              "Madep · salat",
+              "Paneksen · syahadat"
+            ]
+          },
+          "teks": "Namanya Munggah, Poso, Ngamal, Madep, dan Paneksen. Jumlah dan nama gapura disebut berbeda-beda di beberapa tulisan, tetapi gagasan lima gapura ini muncul berulang.",
+          "sumber_layar": "tvonenews · Radar Surabaya · Kompas",
+          "tag": "MENURUT TRADISI"
+        },
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "malam"
+          },
+          "teks": "Arsitekturnya memadukan gaya Jawa lama dengan pengaruh Arab. Atapnya bertingkat, dan kayu menjadi unsur utama bangunannya.",
+          "sumber_layar": "tvonenews · detik Jatim: Masjid Sunan Ampel"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Cagar budaya",
+            "sub": "dikembangkan sebagai wisata religi"
+          },
+          "teks": "Pemerintah Kota Surabaya disebut menetapkan masjid ini sebagai cagar budaya dan mengembangkan kawasannya sebagai tujuan wisata religi.",
+          "sumber_layar": "tvonenews · Wikipedia: Ampel Mosque"
+        }
+      ]
+    },
+    {
+      "bab": 8,
+      "judul": "Keluarga dan Murid",
+      "baris": [
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "tuban",
+              "surabaya"
+            ],
+            "fokus": "jawa",
+            "rute": [
+              [
+                "tuban",
+                "surabaya"
+              ]
+            ]
+          },
+          "teks": "Di masa Majapahit, beliau disebut menikah dengan Nyai Ageng Manila, putri seorang pejabat di Tuban."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Ayah Nyai Ageng Manila",
+            "sub": "dua versi"
+          },
+          "teks": "Banyak sumber menyebut ayahnya sebagai Arya Teja, bupati Tuban. Wikipedia bahasa Inggris mencatat versi lain, yaitu seorang kapten Tionghoa bernama Gan Eng Cu. Keduanya tidak bisa dipastikan.",
+          "sumber_layar": "Perpustakaan Jawa Timur · Pustaka Pejaten · Wikipedia: Sunan Ampel",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Putra Sunan Ampel",
+            "sub": "yang disebut banyak sumber",
+            "item": [
+              "Raden Makhdum Ibrahim · Sunan Bonang",
+              "Raden Qasim · Sunan Drajat"
+            ]
+          },
+          "teks": "Dua putra beliau yang paling sering disebut adalah Raden Makhdum Ibrahim, yang kelak dikenal sebagai Sunan Bonang, dan Raden Qasim, yang kelak dikenal sebagai Sunan Drajat.",
+          "sumber_layar": "Wikipedia: Sunan Bonang · Sunan Drajat · Perpustakaan Jawa Timur"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Jumlah anak",
+            "sub": "tidak seragam"
+          },
+          "teks": "Berapa jumlah putra dan putrinya? Satu sumber menyebut lima, yang lain enam. Sumber-sumber kita belum menyepakatinya.",
+          "sumber_layar": "Perpustakaan Jawa Timur · Pustaka Pejaten"
+        },
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Di pesantren itu pula belajar seorang anak muda dari Gresik, Raden Paku, yang diasuh seorang saudagar perempuan bernama Nyai Gede Pinatih. Anak muda itu kelak dikenal sebagai Sunan Giri.",
+          "sumber_layar": "Perpustakaan Jawa Timur · NU Online · Wikipedia: Sunan Ampel"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Murid yang lain",
+            "sub": "Raden Patah, menurut banyak sumber"
+          },
+          "teks": "Nama lain yang disebut sebagai murid beliau adalah Raden Patah, yang kemudian menjadi sultan pertama Demak.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · detik Hikmah · liputan6"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Hubungan keluarga",
+            "sub": "Raden Patah dan Sunan Giri"
+          },
+          "teks": "Beberapa sumber menyebut keduanya bahkan dinikahkan dengan putri beliau. Tapi dua hubungan itu masih disebut berbeda-beda di tiap tulisan, jadi kami hanya menyebut bahwa hubungan guru dan murid itu dicatat banyak sumber.",
+          "sumber_layar": "detik Hikmah · Perpustakaan Jawa Timur",
+          "tag": "BELUM TERVERIFIKASI"
+        }
+      ]
+    },
+    {
+      "bab": 9,
+      "judul": "Seorang Saudagar dan Seorang Murid",
+      "baris": [
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "gresik",
+              "surabaya"
+            ],
+            "fokus": "jawa",
+            "rute": [
+              [
+                "gresik",
+                "surabaya"
+              ]
+            ]
+          },
+          "teks": "Jarak Gresik ke Surabaya tidak jauh. Dan di Gresik ada seorang perempuan yang namanya muncul dalam banyak kisah: Nyai Gede Pinatih."
+        },
+        {
+          "adegan": "pelabuhan",
+          "p": {
+            "waktu": "pagi",
+            "nama": "Gresik (ilustrasi)"
+          },
+          "teks": "Dalam beberapa tulisan, ia disebut sebagai syahbandar, pengelola pelabuhan, dan pedagang besar di Gresik.",
+          "sumber_layar": "Wikipedia: Great Lady of Gresik · Sindonews"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Anak yang diasuh",
+            "sub": "Raden Paku, kelak Sunan Giri"
+          },
+          "teks": "Menurut kisah yang beredar, Nyai Gede Pinatih mengasuh seorang anak yang kelak dikenal sebagai Sunan Giri. Detail awal kisahnya, termasuk kisah anak itu ditemukan di dalam peti, berasal dari tradisi, bukan dari dokumen sezaman.",
+          "sumber_layar": "Katadata · detik Jatim · Wikipedia: Great Lady of Gresik",
+          "tag": "MENURUT CERITA TUTUR"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Belajar di Ampel",
+            "sub": "sejak kecil, menurut dua sumber"
+          },
+          "teks": "Yang disebut berulang adalah bahwa anak itu kemudian belajar agama di pesantren Ampel Denta. Usianya ketika masuk pesantren berbeda-beda: ada yang menyebut tujuh tahun, ada yang menyebut dua belas.",
+          "sumber_layar": "detik Jatim · Katadata · Pelajaran Sejarah Islam"
+        },
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "malam"
+          },
+          "teks": "Di Ampel, kata sebagian sumber, ia belajar Al-Quran, hadis, fikih, dan tasawuf, dan menjadi murid kesayangan gurunya bersama Raden Makhdum Ibrahim, kelak Sunan Bonang.",
+          "sumber_layar": "Katadata · detik Jatim"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Jejaring Gresik–Ampel",
+            "sub": "pendidikan dan perniagaan"
+          },
+          "teks": "Kita bisa melihat polanya: seorang saudagar di Gresik, sebuah pesantren di Surabaya, dan murid yang kelak membangun pusatnya sendiri. Jaringan dagang dan jaringan ilmu berjalan berdampingan.",
+          "sumber_layar": "NU Online · detik Jatim"
+        }
+      ]
+    },
+    {
+      "bab": 10,
+      "judul": "Moh Limo: Lima Hal yang Ditolak",
+      "baris": [
+        {
+          "adegan": "judul",
+          "p": {
+            "teks": "*Moh Limo*"
+          },
+          "teks": "Ajaran yang paling sering dikaitkan dengan Sunan Ampel dikenal dengan nama Moh Limo. Moh berarti tidak mau, limo berarti lima."
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Moh Limo",
+            "sub": "lima hal yang dihindari",
+            "item": [
+              "Moh main · tidak berjudi",
+              "Moh ngombe · tidak minum yang memabukkan",
+              "Moh maling · tidak mencuri",
+              "Moh madat · tidak menghisap candu",
+              "Moh madon · tidak berzina"
+            ]
+          },
+          "teks": "Lima hal yang ditolak itu adalah main, atau berjudi. Ngombe, atau minum yang memabukkan. Maling, atau mencuri. Madat, atau menghisap candu. Dan madon, atau berzina.",
+          "sumber_layar": "Kompas · detik Hikmah · liputan6 · NU Lampung",
+          "tag": "MENURUT TRADISI"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Moh Limo",
+            "sub": "ajaran yang dikaitkan dengan Sunan Ampel"
+          },
+          "teks": "Ajaran ini dituturkan dalam banyak tulisan populer. Pesannya sederhana: sebelum masyarakat diajak pada hal yang lebih tinggi, ajak mereka meninggalkan kebiasaan yang merusak diri dan orang lain.",
+          "sumber_layar": "Kompas · liputan6 · NU Lampung",
+          "tag": "MENURUT TRADISI"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Daftar yang berbeda",
+            "sub": "di beberapa sumber"
+          },
+          "teks": "Namun daftarnya tidak sama di semua tulisan. Ada yang menyebut mabuk, bukan minum. Ada daftar yang tidak memuat salah satu dari lima itu. Ini wajar pada ajaran yang diteruskan lewat tuturan.",
+          "sumber_layar": "Kompas · liputan6 · detik Hikmah"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Belum ada naskah sezaman",
+            "sub": "yang memuat ajaran ini"
+          },
+          "teks": "Perlu kita akui, belum ada naskah sezaman yang kita kenal dan menyebut ajaran ini langsung dari Sunan Ampel. Para penulis menyebutnya sebagai tradisi dakwah yang melekat pada nama beliau.",
+          "sumber_layar": "Kompas · liputan6",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "pasar",
+          "p": {
+            "waktu": "siang"
+          },
+          "teks": "Meski begitu, sulit membantah bahwa pesan ini terasa membumi. Ia berbicara tentang kehidupan sehari-hari di pasar, di pelabuhan, di antara orang-orang biasa."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Dakwah lewat akhlak",
+            "sub": "contoh yang paling konkret"
+          },
+          "teks": "Dakwah yang dimulai dari akhlak. Bukan dari perdebatan yang rumit, melainkan dari sikap yang bisa dilihat dalam keseharian.",
+          "sumber_layar": "Kompas · detik Hikmah"
+        }
+      ]
+    },
+    {
+      "bab": 11,
+      "judul": "Ampel dan Lahirnya Demak",
+      "baris": [
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "surabaya",
+              "demak"
+            ],
+            "fokus": "jawa",
+            "rute": [
+              [
+                "surabaya",
+                "demak"
+              ]
+            ]
+          },
+          "teks": "Dari Surabaya, ke arah barat, ada Demak. Banyak tulisan mengaitkan Sunan Ampel dengan lahirnya kesultanan Islam pertama di Jawa itu."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Peran Sunan Ampel",
+            "sub": "disebut dalam banyak tulisan"
+          },
+          "teks": "Beberapa sumber populer menyebut beliau memprakarsai berdirinya Demak, dan ikut mengangkat muridnya, Raden Patah, sebagai sultan pertama.",
+          "sumber_layar": "detik Hikmah: Pelopor Kerajaan Islam Pertama di Jawa · liputan6"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Gambaran yang lebih hati-hati",
+            "sub": "perannya diperdebatkan"
+          },
+          "teks": "Tetapi sumber yang sama mengingatkan bahwa seberapa besar peran beliau tidak disepakati. Ada yang menyebut beliau penasihat dan hakim kerajaan, ada yang memberi peran yang lebih kecil.",
+          "sumber_layar": "liputan6 · Wikipedia: Sunan Ampel · Wikipedia: Demak Sultanate"
+        },
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "demak",
+            "waktu": "senja"
+          },
+          "teks": "Hal serupa berlaku untuk masjid agung di Demak. Sebagian tulisan mengaitkannya dengan Sunan Ampel, sementara yang lain mengaitkannya dengan Sunan Kalijaga.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · detik Hikmah"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Yang bisa dipastikan",
+            "sub": "dan yang belum"
+          },
+          "teks": "Yang cukup aman kita katakan: Ampel adalah salah satu pusat pendidikan yang melahirkan tokoh-tokoh penting di pesisir utara Jawa. Peran langsungnya pada Demak masih perlu dikaji lebih dalam."
+        },
+        {
+          "adegan": "garis_waktu",
+          "p": {
+            "peristiwa": [
+              {
+                "y": 1401,
+                "t": "±1401",
+                "s": "kelahiran Raden Rahmat"
+              },
+              {
+                "y": 1443,
+                "t": "1443",
+                "s": "tahun kedatangan yang sering disebut"
+              },
+              {
+                "y": 1481,
+                "t": "1481",
+                "s": "wafat, menurut Babad Gresik"
+              }
+            ],
+            "judul": "Garis waktu yang sering disebut"
+          },
+          "teks": "Jika kita letakkan tahun-tahun yang sering disebut pada satu garis waktu, tampak bahwa banyak di antaranya bersandar pada tulisan yang jauh lebih muda dari peristiwanya.",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Pustaka Pejaten"
+        }
+      ]
+    },
+    {
+      "bab": 12,
+      "judul": "Wafat dan Makam",
+      "baris": [
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "malam"
+          },
+          "teks": "Malam hari di kompleks makam Ampel, lampu-lampu menyala, dan peziarah datang dari berbagai daerah. Namun kapan tepatnya beliau wafat?"
+        },
+        {
+          "adegan": "garis_waktu",
+          "p": {
+            "peristiwa": [
+              {
+                "y": 1478,
+                "t": "1478",
+                "s": "disebut satu sumber"
+              },
+              {
+                "y": 1481,
+                "t": "1481",
+                "s": "Babad Gresik · Wikipedia"
+              }
+            ],
+            "judul": "Tahun wafat Sunan Ampel"
+          },
+          "teks": "Wikipedia dan Babad Gresik menyebut tahun seribu empat ratus delapan puluh satu. Sumber lain menyebut seribu empat ratus tujuh puluh delapan.",
+          "tahun": "1481 / 1478",
+          "tahun_sub": "tahun wafat, belum disepakati",
+          "sumber_layar": "Wikipedia: Sunan Ampel · Pustaka Pejaten · Geni"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "babad",
+            "judul": "Ngulama Ampel Seda Masjid",
+            "sub": "candrasengkala dalam Babad Gresik"
+          },
+          "teks": "Dalam tradisi Jawa, tahun sering ditulis dengan kalimat sandi yang disebut candrasengkala. Babad Gresik disebut memiliki candrasengkala untuk wafat beliau: Ngulama Ampel Seda Masjid.",
+          "sumber_layar": "Pustaka Pejaten · Wikipedia: Sunan Ampel",
+          "tag": "MENURUT BABAD"
+        },
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "senja"
+          },
+          "teks": "Beliau dimakamkan di sebelah barat Masjid Ampel, di Surabaya. Tempat itu kini menjadi salah satu tujuan wisata religi yang paling ramai di Jawa Timur.",
+          "sumber_layar": "Pustaka Pejaten · detik Jatim: Wisata Religi Wali Limo"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Makam dan sekitar",
+            "sub": "wisata religi"
+          },
+          "teks": "Letak persis makam dalam kompleks, dan sejarah bangunan di sekitarnya, disebut berbeda-beda dalam tulisan. Yang pasti, tempat ini terus hidup sebagai ruang ziarah dan kegiatan keagamaan.",
+          "sumber_layar": "Pustaka Pejaten · kumparan · Dispusip Surabaya"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Soal angka peziarah",
+            "sub": "tidak kami pakai"
+          },
+          "teks": "Kami tidak menyebut angka peziarah per tahun, karena tidak menemukan dua sumber yang cocok."
+        }
+      ]
+    },
+    {
+      "bab": 13,
+      "judul": "Kampung Ampel Hari Ini",
+      "baris": [
+        {
+          "adegan": "pasar",
+          "p": {
+            "waktu": "siang"
+          },
+          "teks": "Jika kita berjalan di lorong-lorong Kampung Ampel hari ini, kita akan melihat kios yang menjual kurma, pakaian ibadah, dan oleh-oleh khas Timur Tengah."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Kampung Arab Ampel",
+            "sub": "jejak komunitas Hadramaut"
+          },
+          "teks": "Kawasan ini juga dikenal sebagai Kampung Arab, tempat komunitas keturunan Arab dari Hadramaut, Yaman, menetap dan berbaur dengan warga Jawa, Madura, dan Tionghoa.",
+          "sumber_layar": "ANTARA · Kompas · Indonesia.go.id"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Tahun kedatangan",
+            "sub": "tidak sama di semua tulisan"
+          },
+          "teks": "Kapan komunitas ini datang disebut berbeda-beda. Kompas menyebut tahun seribu empat ratus lima puluh satu dan gelombang besar tahun seribu delapan ratus dua puluh. Karena merujuk sumber populer, kami tidak menjadikannya patokan.",
+          "sumber_layar": "Kompas · ANTARA",
+          "tag": "BELUM TERVERIFIKASI"
+        },
+        {
+          "adegan": "gapura",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Di pintu masuk kampung ini berdiri sebuah gapura yang diberi nama sesuai ajaran yang sering dikaitkan dengan Sunan Ampel: Gapura Moh Limo.",
+          "sumber_layar": "Indonesia.go.id: Gapura Moh Limo di Kampung Ampel"
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Dari sejarah ke ruang hidup",
+            "sub": "ziarah, perdagangan, dan keseharian"
+          },
+          "teks": "Di sini sejarah tidak tinggal di museum. Ia hidup di antara pedagang, peziarah, dan keluarga yang tinggal di sekitarnya.",
+          "sumber_layar": "ANTARA · Kompas"
+        }
+      ]
+    },
+    {
+      "bab": 14,
+      "judul": "Cara Membaca Kisah Ampel",
+      "baris": [
+        {
+          "adegan": "teori",
+          "p": {
+            "aktif": "semua",
+            "mode": "seimbang"
+          },
+          "teks": "Sekarang mari kita rangkum cara membacanya."
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Yang disepakati banyak sumber",
+            "sub": "",
+            "item": [
+              "Raden Rahmat tokoh dakwah di Ampel",
+              "Asal dari Champa (letaknya diperdebatkan)",
+              "Pesantren di Ampel Denta",
+              "Murid dan keturunan yang menjadi tokoh"
+            ]
+          },
+          "teks": "Banyak sumber sepakat bahwa beliau adalah tokoh dakwah di Ampel, bahwa beliau disebut berasal dari Champa, bahwa pesantren Ampel Denta menjadi tempat belajar, dan bahwa murid serta keturunannya menjadi tokoh penting.",
+          "sumber_layar": "Wikipedia · NU Online · detik · Kompas"
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Yang diperdebatkan",
+            "sub": "",
+            "item": [
+              "Letak Champa",
+              "Tahun kedatangan & wafat",
+              "Nama raja Majapahit",
+              "Peran dalam Demak"
+            ]
+          },
+          "teks": "Yang diperdebatkan: letak Champa, tahun kedatangan dan wafat, nama raja Majapahit yang menerima beliau, dan seberapa besar perannya di Demak.",
+          "sumber_layar": "Wikipedia · liputan6 · PWMU"
+        },
+        {
+          "adegan": "daftar",
+          "p": {
+            "judul": "Yang berasal dari tradisi",
+            "sub": "",
+            "item": [
+              "Silsilah panjang",
+              "Hadiah tanah dari raja",
+              "Ajaran Moh Limo",
+              "Candrasengkala wafat"
+            ]
+          },
+          "teks": "Dan yang bersandar pada tradisi: silsilah yang panjang, kisah tanah pemberian raja, ajaran Moh Limo, dan candrasengkala tahun wafat.",
+          "tag": "MENURUT TRADISI"
+        },
+        {
+          "adegan": "masjid",
+          "p": {
+            "gaya": "kuno",
+            "waktu": "pagi"
+          },
+          "teks": "Mungkin yang paling menarik dari Sunan Ampel justru bukan angka tahunnya. Beliau dikenang sebagai guru, orang yang menyiapkan murid-murid, dan sebuah pesantren menjadi saksi."
+        },
+        {
+          "adegan": "pesantren",
+          "p": {
+            "waktu": "senja"
+          },
+          "teks": "Kalau kita ingat sebuah tempat belajar yang bermula dari tanah pinjaman, kita diingatkan bahwa perubahan besar sering dimulai dari ruang kecil dan kesabaran."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Jejak yang tersisa",
+            "sub": "tempat, bukan gambar"
+          },
+          "teks": "Karena itu, seperti seluruh seri ini, kami tidak menggambar wajah beliau. Yang kami tampilkan hanya tempat, benda, dan tulisan yang bisa kita periksa."
+        },
+        {
+          "adegan": "peta_nusantara",
+          "p": {
+            "titik": [
+              "surabaya",
+              "giri",
+              "gresik"
+            ],
+            "fokus": "jawa",
+            "rute": [
+              [
+                "surabaya",
+                "gresik"
+              ]
+            ]
+          },
+          "teks": "Jumat depan, kita akan menyeberang ke Gresik lagi, menyusuri jejak murid Sunan Ampel yang diasuh saudagar perempuan itu: Sunan Giri, atau Raden Paku."
+        },
+        {
+          "adegan": "kitab",
+          "p": {
+            "gaya": "sumber",
+            "judul": "Jumat depan",
+            "sub": "Sunan Giri · Jejak Walisongo 3/9"
+          },
+          "teks": "Bagaimana seorang anak muda dari Gresik mendirikan Giri Kedaton? Itu kisah episode ketiga. Terima kasih sudah menonton, sampai jumpa di Jumat depan."
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Subscribe *Glitchplay*",
+    "sub": "Jumat depan: Sunan Giri · Jejak Walisongo 3/9",
+    "channel": "Glitchplay"
+  },
+  "thumb": {
+    "teks": "TANAH *PINJAMAN*",
+    "label": "Jejak Walisongo 2/9",
+    "sub": "Sunan Ampel: yang tercatat & yang dikisahkan",
+    "adegan": "masjid",
+    "p": {
+      "gaya": "kuno",
+      "waktu": "senja"
+    }
+  },
+  "sumber": [
+    {
+      "untuk": "Biografi, asal & orang tua",
+      "judul": "Wikipedia: Sunan Ampel",
+      "url": "https://en.wikipedia.org/wiki/Sunan_Ampel"
+    },
+    {
+      "untuk": "Biografi, asal & orang tua",
+      "judul": "Wikipedia: Malik Ibrahim",
+      "url": "https://en.wikipedia.org/wiki/Malik_Ibrahim"
+    },
+    {
+      "untuk": "Biografi, bibi Dwarawati, Ampel",
+      "judul": "Pustaka Pejaten: Sunan Ampel",
+      "url": "https://sites.google.com/site/pustakapejaten/manaqibbiografi/8-ulama-nusantara/sunan-ampel"
+    },
+    {
+      "untuk": "Biografi, bibi Dwarawati",
+      "judul": "kumparan: Biografi Sunan Ampel",
+      "url": "https://kumparan.com/profil-tokoh/biografi-sunan-ampel-salah-satu-wali-songo-di-tanah-jawa-22hnLNaoevK"
+    },
+    {
+      "untuk": "Tanah Ampel Denta, masjid",
+      "judul": "CNN Indonesia: Masjid Ampel, Tanah Pinjaman Raja",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20200430130416-269-498844/masjid-ampel-tanah-pinjaman-raja-demi-akhlak-arek-suroboyo"
+    },
+    {
+      "untuk": "Keluarga, murid, tanah Ampel",
+      "judul": "Perpustakaan Jawa Timur: Sunan Ampel",
+      "url": "https://jawatimuran.disperpusip.jatimprov.go.id/2011/11/29/sunan-ampel/"
+    },
+    {
+      "untuk": "Pesantren Ampel Denta, Giri",
+      "judul": "NU Online: Ampel Denta dan Giri Kedaton Prototipe Pesantren",
+      "url": "https://www.nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM"
+    },
+    {
+      "untuk": "Pesantren Wali Songo",
+      "judul": "detik Hikmah: 5 Pesantren yang Didirikan Wali Songo",
+      "url": "https://www.detik.com/hikmah/dakwah/d-6774687/5-pesantren-yang-didirikan-wali-songo-dirintis-sejak-wali-pertama"
+    },
+    {
+      "untuk": "Peran Demak, Raden Patah",
+      "judul": "detik Hikmah: Sunan Ampel, Pelopor Kerajaan Islam Pertama di Jawa",
+      "url": "https://www.detik.com/hikmah/khazanah/d-6810048/sunan-ampel-pelopor-lahirnya-kerajaan-islam-pertama-di-jawa"
+    },
+    {
+      "untuk": "Peran Demak (perdebatan)",
+      "judul": "Liputan6: Biografi Sunan Ampel",
+      "url": "https://www.liputan6.com/hot/read/5698381/biografi-sunan-ampel-salah-satu-tokoh-penyebar-islam-di-tanah-jawa"
+    },
+    {
+      "untuk": "Moh Limo",
+      "judul": "Kompas: Moh Limo, Ajaran Dakwah Sunan Ampel",
+      "url": "https://www.kompas.com/stori/read/2021/04/24/174710679/moh-limo-ajaran-dakwah-sunan-ampel?page=all"
+    },
+    {
+      "untuk": "Moh Limo",
+      "judul": "detik Hikmah: Sosok Wali Songo yang Ajarkan Falsafah Moh Limo",
+      "url": "https://www.detik.com/hikmah/dakwah/d-6784900/sosok-wali-songo-yang-ajarkan-falsafah-moh-limo"
+    },
+    {
+      "untuk": "Moh Limo",
+      "judul": "NU Online Lampung: Menjadi Manusia Baik dengan Ajaran Moh Limo",
+      "url": "https://lampung.nu.or.id/keislaman/menjadi-manusia-baik-dengan-ajaran-moh-limo-sunan-ampel-EEmnV"
+    },
+    {
+      "untuk": "Letak Champa (perdebatan)",
+      "judul": "PWMU: Cara Dakwah Sunan Ampel Mengislamkan Majapahit",
+      "url": "https://pwmu.co/144987/04/26/cara-dakwah-sunan-ampel-mengislamkan-majapahit/"
+    },
+    {
+      "untuk": "Letak Champa, kedatangan",
+      "judul": "Aswaja Nusantara: Sunan Ampel dalam Lapisan Sejarah",
+      "url": "https://aswajanusantara.com/esai/sunan-ampel-dalam-lapisan-sejarah/"
+    },
+    {
+      "untuk": "Anak-anak Sunan Ampel",
+      "judul": "Wikipedia: Sunan Bonang",
+      "url": "https://en.wikipedia.org/wiki/Sunan_Bonang"
+    },
+    {
+      "untuk": "Anak-anak Sunan Ampel",
+      "judul": "Wikipedia: Sunan Drajat",
+      "url": "https://en.wikipedia.org/wiki/Sunan_Drajat"
+    },
+    {
+      "untuk": "Wali Lima di Jawa Timur, makam",
+      "judul": "detik Jatim: Lima Wali Songo yang Makamnya Ada di Jawa Timur",
+      "url": "https://www.detik.com/jatim/budaya/d-7755089/lima-wali-songo-yang-makamnya-ada-di-jawa-timur"
+    },
+    {
+      "untuk": "Wali Lima, wisata religi",
+      "judul": "detik Jatim: Wisata Religi Wali Limo di Jawa Timur",
+      "url": "https://www.detik.com/jatim/wisata/d-8074206/wisata-religi-wali-limo-di-jawa-timur"
+    },
+    {
+      "untuk": "Masjid Ampel: tiang, gapura",
+      "judul": "tvonenews: Masjid Agung Sunan Ampel",
+      "url": "https://www.tvonenews.com/daerah/jatim/195525-masjid-agung-sunan-ampel-bukti-sejarah-penyebaran-islam-di-surabaya"
+    },
+    {
+      "untuk": "Masjid Ampel: tiang, cagar budaya",
+      "judul": "Wikipedia: Ampel Mosque",
+      "url": "https://en.wikipedia.org/wiki/Ampel_Mosque"
+    },
+    {
+      "untuk": "Masjid Ampel",
+      "judul": "Radar Surabaya: Masjid Sunan Ampel Didirikan Tahun 1421",
+      "url": "https://radarsurabaya.jawapos.com/kota-lama/77979634/masjid-sunan-ampel-didirikan-sunan-ampel-tahun-1421"
+    },
+    {
+      "untuk": "Kampung Arab Ampel",
+      "judul": "ANTARA: Sejarah Kampung Arab Ampel Surabaya",
+      "url": "https://www.antaranews.com/berita/5921981/sejarah-kampung-arab-ampel-surabaya-berawal-dari-dakwah-sunan-ampel"
+    },
+    {
+      "untuk": "Kampung Ampel",
+      "judul": "Kompas: Mengenal Kampung Ampel Surabaya",
+      "url": "https://surabaya.kompas.com/read/2022/05/05/125500378/mengenal-kampung-ampel-surabaya-wisata-religi-yang-kaya-cerita-sejarah?page=all"
+    },
+    {
+      "untuk": "Gapura Moh Limo",
+      "judul": "Indonesia.go.id: Gapura Mo Limo di Kampung Ampel",
+      "url": "https://indonesia.go.id/kategori/budaya/1413/gapura-mo-limo-di-kampung-ampel"
+    },
+    {
+      "untuk": "Nyai Gede Pinatih & Raden Paku",
+      "judul": "Katadata: Biografi Sunan Giri",
+      "url": "https://katadata.co.id/lifestyle/edukasi/6626233a8d0bc/biografi-sunan-giri-yang-menyebarkan-islam-dengan-musik"
+    },
+    {
+      "untuk": "Nyai Gede Pinatih",
+      "judul": "Wikipedia: Great Lady of Gresik",
+      "url": "https://en.wikipedia.org/wiki/Great_Lady_of_Gresik"
+    },
+    {
+      "untuk": "Nyai Gede Pinatih",
+      "judul": "Sindonews: Nyai Ageng Pinatih, Saudagar yang Aktif Berdakwah",
+      "url": "https://daerah.sindonews.com/berita/1308922/29/nyai-ageng-pinatih-saudagar-yang-aktif-berdakwah"
+    },
+    {
+      "untuk": "Majapahit akhir, 1478",
+      "judul": "Wikipedia: Girindrawardhana",
+      "url": "https://en.wikipedia.org/wiki/Girindrawardhana"
+    },
+    {
+      "untuk": "Majapahit akhir, Demak",
+      "judul": "Wikipedia: Demak–Majapahit conflicts",
+      "url": "https://en.wikipedia.org/wiki/Demak%E2%80%93Majapahit_conflicts"
+    },
+    {
+      "untuk": "Majapahit akhir",
+      "judul": "Jawa Pos Trenggalek: Runtuhnya Majapahit, perebutan tahta & perang saudara",
+      "url": "https://trenggaleknjenggelek.jawapos.com/lifestyle/2601140030/runtuhnya-kerajaan-majapahit-terungkap-bukan-karena-demak-perebutan-tahta-hingga-perang-saudara-jadi-pemicu-utama"
+    },
+    {
+      "untuk": "Majapahit akhir (Bhre Pandansalas)",
+      "judul": "Menara Madinah: Raja terakhir Trowulan",
+      "url": "https://menaramadinah.com/105548/meluruskan-kesalah-pahaman-sejarah-majapahit-akhir-raja-terakhir-trowulan-bhre-pandan-salas-dyah-suraprabhawa-bukan-bhre-kertabumi-dan-tidak-digulingkan-sultan-demak-bintoro.html"
+    }
+  ],
+  "youtube": {
+    "judul": "Tanah Pinjaman di Surabaya yang Melahirkan Pesantren | Jejak Walisongo 2/9: Sunan Ampel",
+    "pembuka": "Di Surabaya ada sebidang tanah yang menurut tradisi dipinjamkan seorang raja Majapahit kepada seorang pendatang dari Champa: Raden Rahmat, Sunan Ampel. Episode kedua Jejak Walisongo memisahkan dengan jujur apa yang disepakati banyak sumber, apa yang berasal dari babad dan tradisi (silsilah, tanah pemberian raja, ajaran Moh Limo), dan apa yang masih diperdebatkan (letak Champa, tahun kedatangan dan wafat, peran dalam Demak).\n\nJejak Walisongo tayang setiap Jumat 19.00 WIB. Jumat depan: Sunan Giri.",
+    "tags": [
+      "jejak walisongo",
+      "sunan ampel",
+      "raden rahmat",
+      "wali songo",
+      "walisongo",
+      "sejarah islam",
+      "sejarah islam indonesia",
+      "ampel denta",
+      "surabaya",
+      "masjid ampel",
+      "moh limo",
+      "dokumenter sejarah",
+      "glitchplay"
+    ],
+    "hashtags": [
+      "#jejakwalisongo",
+      "#sunanampel",
+      "#sejarahislam",
+      "#glitchplay"
+    ],
+    "made_for_kids": false,
+    "deskripsi": "Di Surabaya ada sebidang tanah yang menurut tradisi dipinjamkan seorang raja Majapahit kepada seorang pendatang dari Champa: Raden Rahmat, Sunan Ampel. Episode kedua Jejak Walisongo memisahkan dengan jujur apa yang disepakati banyak sumber, apa yang berasal dari babad dan tradisi (silsilah, tanah pemberian raja, ajaran Moh Limo), dan apa yang masih diperdebatkan (letak Champa, tahun kedatangan dan wafat, peran dalam Demak).\n\nJejak Walisongo tayang setiap Jumat 19.00 WIB. Jumat depan: Sunan Giri.\n\nBAB\n- Tanah Pinjaman di Pesisir Surabaya\n- Pesisir Utara Jawa pada Abad Kelima Belas\n- Majapahit yang Sedang Berubah\n- Dari Champa\n- Di Mana Sebenarnya Champa?\n- Tanah Ampel Denta\n- Masjid, Tiang Jati, dan Lima Gapura\n- Keluarga dan Murid\n- Seorang Saudagar dan Seorang Murid\n- Moh Limo: Lima Hal yang Ditolak\n- Ampel dan Lahirnya Demak\n- Wafat dan Makam\n- Kampung Ampel Hari Ini\n- Cara Membaca Kisah Ampel\n\nSUMBER\n- Wikipedia: Sunan Ampel: https://en.wikipedia.org/wiki/Sunan_Ampel\n- Wikipedia: Malik Ibrahim: https://en.wikipedia.org/wiki/Malik_Ibrahim\n- Pustaka Pejaten: Sunan Ampel: https://sites.google.com/site/pustakapejaten/manaqibbiografi/8-ulama-nusantara/sunan-ampel\n- kumparan: Biografi Sunan Ampel: https://kumparan.com/profil-tokoh/biografi-sunan-ampel-salah-satu-wali-songo-di-tanah-jawa-22hnLNaoevK\n- CNN Indonesia: Masjid Ampel, Tanah Pinjaman Raja: https://www.cnnindonesia.com/gaya-hidup/20200430130416-269-498844/masjid-ampel-tanah-pinjaman-raja-demi-akhlak-arek-suroboyo\n- Perpustakaan Jawa Timur: Sunan Ampel: https://jawatimuran.disperpusip.jatimprov.go.id/2011/11/29/sunan-ampel/\n- NU Online: Ampel Denta dan Giri Kedaton Prototipe Pesantren: https://www.nu.or.id/nasional/ampel-denta-dan-giri-kedaton-prototipe-pesantren-tC1LM\n- detik Hikmah: 5 Pesantren yang Didirikan Wali Songo: https://www.detik.com/hikmah/dakwah/d-6774687/5-pesantren-yang-didirikan-wali-songo-dirintis-sejak-wali-pertama\n- detik Hikmah: Sunan Ampel, Pelopor Kerajaan Islam Pertama di Jawa: https://www.detik.com/hikmah/khazanah/d-6810048/sunan-ampel-pelopor-lahirnya-kerajaan-islam-pertama-di-jawa\n- Liputan6: Biografi Sunan Ampel: https://www.liputan6.com/hot/read/5698381/biografi-sunan-ampel-salah-satu-tokoh-penyebar-islam-di-tanah-jawa\n- Kompas: Moh Limo, Ajaran Dakwah Sunan Ampel: https://www.kompas.com/stori/read/2021/04/24/174710679/moh-limo-ajaran-dakwah-sunan-ampel?page=all\n- detik Hikmah: Sosok Wali Songo yang Ajarkan Falsafah Moh Limo: https://www.detik.com/hikmah/dakwah/d-6784900/sosok-wali-songo-yang-ajarkan-falsafah-moh-limo\n- NU Online Lampung: Menjadi Manusia Baik dengan Ajaran Moh Limo: https://lampung.nu.or.id/keislaman/menjadi-manusia-baik-dengan-ajaran-moh-limo-sunan-ampel-EEmnV\n- PWMU: Cara Dakwah Sunan Ampel Mengislamkan Majapahit: https://pwmu.co/144987/04/26/cara-dakwah-sunan-ampel-mengislamkan-majapahit/\n- Aswaja Nusantara: Sunan Ampel dalam Lapisan Sejarah: https://aswajanusantara.com/esai/sunan-ampel-dalam-lapisan-sejarah/\n- Wikipedia: Sunan Bonang: https://en.wikipedia.org/wiki/Sunan_Bonang\n- Wikipedia: Sunan Drajat: https://en.wikipedia.org/wiki/Sunan_Drajat\n- detik Jatim: Lima Wali Songo yang Makamnya Ada di Jawa Timur: https://www.detik.com/jatim/budaya/d-7755089/lima-wali-songo-yang-makamnya-ada-di-jawa-timur\n- detik Jatim: Wisata Religi Wali Limo di Jawa Timur: https://www.detik.com/jatim/wisata/d-8074206/wisata-religi-wali-limo-di-jawa-timur\n- tvonenews: Masjid Agung Sunan Ampel: https://www.tvonenews.com/daerah/jatim/195525-masjid-agung-sunan-ampel-bukti-sejarah-penyebaran-islam-di-surabaya\n- Wikipedia: Ampel Mosque: https://en.wikipedia.org/wiki/Ampel_Mosque\n- Radar Surabaya: Masjid Sunan Ampel Didirikan Tahun 1421: https://radarsurabaya.jawapos.com/kota-lama/77979634/masjid-sunan-ampel-didirikan-sunan-ampel-tahun-1421\n- ANTARA: Sejarah Kampung Arab Ampel Surabaya: https://www.antaranews.com/berita/5921981/sejarah-kampung-arab-ampel-surabaya-berawal-dari-dakwah-sunan-ampel\n- Kompas: Mengenal Kampung Ampel Surabaya: https://surabaya.kompas.com/read/2022/05/05/125500378/mengenal-kampung-ampel-surabaya-wisata-religi-yang-kaya-cerita-sejarah?page=all\n- Indonesia.go.id: Gapura Mo Limo di Kampung Ampel: https://indonesia.go.id/kategori/budaya/1413/gapura-mo-limo-di-kampung-ampel\n- Katadata: Biografi Sunan Giri: https://katadata.co.id/lifestyle/edukasi/6626233a8d0bc/biografi-sunan-giri-yang-menyebarkan-islam-dengan-musik\n- Wikipedia: Great Lady of Gresik: https://en.wikipedia.org/wiki/Great_Lady_of_Gresik\n- Sindonews: Nyai Ageng Pinatih, Saudagar yang Aktif Berdakwah: https://daerah.sindonews.com/berita/1308922/29/nyai-ageng-pinatih-saudagar-yang-aktif-berdakwah\n- Wikipedia: Girindrawardhana: https://en.wikipedia.org/wiki/Girindrawardhana\n- Wikipedia: Demak–Majapahit conflicts: https://en.wikipedia.org/wiki/Demak%E2%80%93Majapahit_conflicts\n- Jawa Pos Trenggalek: Runtuhnya Majapahit, perebutan tahta & perang saudara: https://trenggaleknjenggelek.jawapos.com/lifestyle/2601140030/runtuhnya-kerajaan-majapahit-terungkap-bukan-karena-demak-perebutan-tahta-hingga-perang-saudara-jadi-pemicu-utama\n- Menara Madinah: Raja terakhir Trowulan: https://menaramadinah.com/105548/meluruskan-kesalah-pahaman-sejarah-majapahit-akhir-raja-terakhir-trowulan-bhre-pandan-salas-dyah-suraprabhawa-bukan-bhre-kertabumi-dan-tidak-digulingkan-sultan-demak-bintoro.html"
+  },
+  "catatan_verifikasi": "Tidak dipakai (tidak terverifikasi 2 sumber atau saling bertentangan): luas tanah Ampel (12 hektare), tahun masjid 1421 (tidak cocok dengan tahun lahir ±1401; hanya disebut sebagai tidak terverifikasi), nama raja Majapahit yang menerima beliau (Kertawijaya/Brawijaya/Bhre Kertabhumi berbeda), nama ibu (Candrawulan), silsilah panjang (hanya ditandai babad), tahun kedatangan 1443 (hanya ditandai belum terverifikasi), jumlah anak, hubungan menantu Giri/Patah (ditandai), kisah Raden Paku ditemukan dalam peti (ditandai cerita tutur), pengiriman santri lewat armada Pinatih (satu sumber NU Online), peran Palembang/Arya Damar (satu sumber), tahun kedatangan komunitas Arab, angka peziarah, tiang tanpa sambungan (ditandai). Tahun wafat disebut 1481 (Babad Gresik/Wikipedia) dan 1478 (satu sumber lain): perdebatan. Banyak sumber adalah media populer; belum ada prasasti atau naskah sezaman tentang Ampel.",
+  "sfx_kredit": [
+    "BigSoundBank (CC0): 0266, 1046, 2573, 1470, 1065, 0785",
+    "Gamelan Kraton Ngayogyakarta oleh RTB45 (Freesound, CC BY 4.0); gong: Digitópia, Casa da Música (Artistic License 2.0)",
+    "OpenGameArt (CC0): wood squeak"
+  ]
+}

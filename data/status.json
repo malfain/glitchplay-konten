@@ -18,8 +18,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-20T06:13:12+07:00"
+      "aktivitas": "[Walisongo] Ep 2 naskah diterbitkan; siap_suara belum, pesan Rapat dikirim",
+      "t": "2026-12-20T20:06:41+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,19 +72,19 @@
       "t": "2026-12-20T07:35:06+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "[Walisongo] riset Sunan Ampel selesai, 33 sumber",
+      "t": "2026-12-20T20:06:41+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "[Walisongo] naskah Ep 2 selesai: 2138 kata, 6 bagian suara",
+      "t": "2026-12-20T20:06:41+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-20T06:06:04+07:00"
+      "status": "selesai",
+      "aktivitas": "[Walisongo] QC Ep 2: ditahan, durasi ±15 mnt & sumber populer, menunggu keputusan user",
+      "t": "2026-12-20T20:06:41+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -163,6 +163,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-20T20:06:41+07:00",
+      "agen": "bos",
+      "pesan": "[Walisongo] Ep 2 naskah diterbitkan; siap_suara belum, pesan Rapat dikirim"
+    },
+    {
+      "t": "2026-12-20T20:06:41+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Walisongo] QC Ep 2: ditahan, durasi ±15 mnt & sumber populer, menunggu keputusan user"
+    },
+    {
+      "t": "2026-12-20T20:06:41+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Walisongo] naskah Ep 2 selesai: 2138 kata, 6 bagian suara"
+    },
+    {
+      "t": "2026-12-20T20:06:41+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Walisongo] riset Sunan Ampel selesai, 33 sumber"
+    },
+    {
+      "t": "2026-12-20T20:02:45+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Walisongo] riset Sunan Ampel"
+    },
+    {
+      "t": "2026-12-20T20:02:45+07:00",
+      "agen": "bos",
+      "pesan": "[Walisongo] Ep 2 Sunan Ampel: mulai riset"
+    },
     {
       "t": "2026-12-20T12:14:48+07:00",
       "agen": "gk_animator",
@@ -432,38 +462,8 @@
       "t": "2026-12-20T05:09:56+07:00",
       "agen": "yt_riset",
       "pesan": "[Anak] 2 tema lolos cek fakta"
-    },
-    {
-      "t": "2026-12-20T05:08:09+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] Cari fakta laba-laba & gerhana"
-    },
-    {
-      "t": "2026-12-20T05:08:03+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
-    },
-    {
-      "t": "2026-12-20T04:46:26+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-20T04:37:37+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 21: Nabi Ayyub a.s.:"
-    },
-    {
-      "t": "2026-12-20T04:25:51+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Para Nabi Eps 20: Nabi Yusuf a.s. "
-    },
-    {
-      "t": "2026-12-20T04:15:47+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/3: Para Nabi Eps 19: Nabi Yusuf a.s. "
     }
   ],
-  "updated_at": "2026-12-20T12:14:48+07:00",
+  "updated_at": "2026-12-20T20:06:41+07:00",
   "kesimpulan_t": "2026-12-20T06:13:12+07:00"
 }
