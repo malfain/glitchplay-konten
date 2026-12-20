@@ -139,7 +139,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "durasi_detik": 30
+      "durasi_detik": 30,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-01-pedoman-baru-eshop-game-asal-jadi-dan-ti.mp4",
+      "poster": "video/2026-12-21/01-pedoman-baru-eshop-game-asal-jadi-dan-ti.jpg",
+      "video_durasi": 32.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -279,7 +283,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "durasi_detik": 30
+      "durasi_detik": 30,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-02-laufey-sekuel-kratos-dikabarkan-paling-b.mp4",
+      "poster": "video/2026-12-21/02-laufey-sekuel-kratos-dikabarkan-paling-b.jpg",
+      "video_durasi": 31.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -423,7 +431,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "durasi_detik": 30
+      "durasi_detik": 30,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-03-s1mple-dan-bc-game-juara-zowie-extremesl.mp4",
+      "poster": "video/2026-12-21/03-s1mple-dan-bc-game-juara-zowie-extremesl.jpg",
+      "video_durasi": 28.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -568,7 +580,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "durasi_detik": 30
+      "durasi_detik": 30,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-04-cast-n-chill-warhounds-dan-die-in-the-du.mp4",
+      "poster": "video/2026-12-21/04-cast-n-chill-warhounds-dan-die-in-the-du.jpg",
+      "video_durasi": 31.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -713,7 +729,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "durasi_detik": 30
+      "durasi_detik": 30,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-05-wuthering-waves-4-0-rilis-22-desember-ba.mp4",
+      "poster": "video/2026-12-21/05-wuthering-waves-4-0-rilis-22-desember-ba.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -766,7 +786,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta.jpg",
+      "poster": "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta.jpg",
+      "foto_slides": [
+        "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta.jpg",
+        "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -816,7 +842,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di.jpg",
+      "poster": "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di.jpg",
+      "foto_slides": [
+        "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di.jpg",
+        "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -869,7 +901,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k.jpg",
+      "poster": "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k.jpg",
+      "foto_slides": [
+        "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k.jpg",
+        "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -914,7 +952,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset.jpg",
+      "poster": "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset.jpg",
+      "foto_slides": [
+        "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset.jpg",
+        "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -967,7 +1011,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6.jpg",
+      "poster": "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6.jpg",
+      "foto_slides": [
+        "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6.jpg",
+        "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6-produk.jpg"
+      ]
     }
   ]
 }
