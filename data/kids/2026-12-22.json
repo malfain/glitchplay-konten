@@ -204,7 +204,11 @@
           "3d": "laut",
           "prompt": "Manta ray swimming gently in blue ocean with sun rays, peaceful and bright"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/kids-01-5-fakta-seru-pari-manta-sayap-7-meter-sa.mp4",
+      "poster": "video/kids/2026-12-22/01-5-fakta-seru-pari-manta-sayap-7-meter-sa.jpg",
+      "video_durasi": 89.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -415,7 +419,11 @@
           "kalimat": 28,
           "prompt": "A family of children and parents looking at a body science poster in a bright living room"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/kids-02-5-fakta-seru-darah-sekitar-5-liter-plasm.mp4",
+      "poster": "video/kids/2026-12-22/02-5-fakta-seru-darah-sekitar-5-liter-plasm.jpg",
+      "video_durasi": 95.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
