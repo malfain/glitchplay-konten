@@ -37,9 +37,9 @@
       "t": "2026-12-22T06:14:13+07:00"
     },
     "copywriter": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "10 caption siap",
+      "t": "2026-12-22T06:14:16+07:00"
     },
     "qc": {
       "status": "idle",
@@ -62,9 +62,9 @@
       "t": "2026-12-22T06:05:47+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten diberi produk",
+      "t": "2026-12-22T06:14:16+07:00"
     },
     "editor": {
       "status": "idle",
@@ -163,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T06:14:16+07:00",
+      "agen": "affiliate",
+      "pesan": "10 konten diberi produk"
+    },
+    {
+      "t": "2026-12-22T06:14:16+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog tiap konten"
+    },
+    {
+      "t": "2026-12-22T06:14:16+07:00",
+      "agen": "copywriter",
+      "pesan": "10 caption siap"
+    },
+    {
+      "t": "2026-12-22T06:14:16+07:00",
+      "agen": "copywriter",
+      "pesan": "Caption dan hashtag 10 konten"
+    },
     {
       "t": "2026-12-22T06:14:13+07:00",
       "agen": "narator",
@@ -442,28 +462,8 @@
       "t": "2026-12-21T07:37:24+07:00",
       "agen": "an_strategi",
       "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "analis",
-      "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "tt_editor",
-      "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "mh_editor",
-      "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "gk_editor",
-      "pesan": "Pagi 21 Des: selesai"
     }
   ],
-  "updated_at": "2026-12-22T06:14:13+07:00",
+  "updated_at": "2026-12-22T06:14:16+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
