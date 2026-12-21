@@ -260,9 +260,6 @@
         "jam": "2026-12-07T20:00:00+07:00",
         "ulang": 2
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-01-6-fakta-seru-neptunus-angin-tercepat-set.mp4",
-      "poster": "video/kids/2026-12-07/01-6-fakta-seru-neptunus-angin-tercepat-set.jpg",
-      "video_durasi": 98.2,
       "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
@@ -520,9 +517,6 @@
         "status": "terjadwal",
         "jam": "2026-12-07T18:45:00+07:00"
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-07/kids-02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.mp4",
-      "poster": "video/kids/2026-12-07/02-6-fakta-seru-hiu-tulang-rawan-kulit-berg.jpg",
-      "video_durasi": 97.4,
       "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
