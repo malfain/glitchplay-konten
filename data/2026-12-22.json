@@ -1,0 +1,987 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Timnas esports Indonesia tutup kejuaraan dunia di Banten dengan tiga emas dan satu perunggu",
+      "ringkasan": "Indonesia menutup IESF World Esports Championship 2026 di ICE BSD, Banten, sebagai juara umum dengan tiga emas (MLBB putri, Dota 2, MLBB putra) dan satu perunggu (PUBG Mobile).",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "Indonesia borong 3 emas di kejuaraan dunia esports",
+        "tiga_detik": "Indonesia juara dunia esports, tiga emas sekaligus!",
+        "layar": "3 EMAS, JUARA UMUM!",
+        "visual": "arena ICE BSD dan trofi juara"
+      },
+      "hook_layar": "3 EMAS, JUARA UMUM!",
+      "judul_cover": "INDONESIA *JUARA UMUM* DUNIA ESPORTS, BORONG *3 EMAS* DI KANDANG SENDIRI!",
+      "skor_viral": 10,
+      "jam_posting": "19:30",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Indonesia juara dunia esports, tiga emas sekaligus!",
+        "Di IESF WEC dua ribu dua puluh enam, tuan rumah gaspol!",
+        "Timnas MLBB putri menang tiga lawan dua atas Mesir.",
+        "Timnas Dota dua menang dua kosong atas Belarus.",
+        "Timnas MLBB putra tutup dengan tiga satu atas Myanmar.",
+        "PUBG Mobile menambah satu perunggu.",
+        "Total tiga emas dan satu perunggu, Indonesia juara umum!",
+        "Semua digelar enam hari di ICE BSD, Banten.",
+        "Tag temen yang bangga sama timnas, ini juara dunia esports beneran!"
+      ],
+      "subtitle": [
+        "Indonesia juara dunia esports, tiga emas sekaligus!",
+        "Di IESF WEC 2026, tuan rumah gaspol!",
+        "Timnas MLBB putri menang 3-2 atas Mesir.",
+        "Timnas Dota 2 menang 2-0 atas Belarus.",
+        "Timnas MLBB putra tutup dengan 3-1 atas Myanmar.",
+        "PUBG Mobile menambah satu perunggu.",
+        "Total 3 emas dan 1 perunggu, Indonesia juara umum!",
+        "Semua digelar 6 hari di ICE BSD, Banten.",
+        "Tag temen yang bangga sama timnas, ini juara dunia esports beneran!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "3 EMAS, JUARA UMUM!",
+          "visual": "arena"
+        },
+        {
+          "t": "0:04",
+          "teks": "MLBB PUTRI 3-2 MESIR",
+          "visual": "mlbb"
+        },
+        {
+          "t": "0:08",
+          "teks": "DOTA 2 2-0 BELARUS",
+          "visual": "dota"
+        },
+        {
+          "t": "0:12",
+          "teks": "MLBB PUTRA 3-1 MYANMAR",
+          "visual": "mlbb"
+        },
+        {
+          "t": "0:17",
+          "teks": "PUBG MOBILE: PERUNGGU",
+          "visual": "pubg"
+        },
+        {
+          "t": "0:21",
+          "teks": "3 EMAS + 1 PERUNGGU",
+          "visual": "trofi"
+        },
+        {
+          "t": "0:27",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A huge esports arena packed with cheering fans, red and white stage lights, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "Two teams of young women gamers on stage with phones, blue stage lights, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Dota 2",
+          "prompt": "Five gamers at PCs in a bright esports stage, big screens behind them, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A young esports team raising a golden trophy on stage, confetti falling, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A golden trophy with red and white confetti in a stadium, cinematic, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "Friends cheering together in front of a big screen at night, red and white colors, no text"
+        }
+      ],
+      "caption": "Indonesia juara dunia esports, tiga emas sekaligus! 🔥 Di IESF World Esports Championship 2026 yang digelar di ICE BSD, Banten, kontingen Indonesia menutup kejuaraan sebagai juara umum. Hasilnya tiga emas: MLBB putri menang 3-2 atas Mesir, Dota 2 menang 2-0 atas Belarus, dan MLBB putra menang 3-1 atas Myanmar. Satu perunggu datang dari PUBG Mobile, sementara emasnya direbut Turki. Tag temen yang bangga sama timnas, mau game apa yang kamu tunggu juara berikutnya?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#iesf",
+        "#esportsindonesia",
+        "#mlbb",
+        "#dota2",
+        "#timnasesports"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/iesf-wec-2026-resmi-berakhir-indonesia-raih-juara-umum-20255"
+        },
+        {
+          "nama": "Kontan",
+          "url": "https://lifestyle.kontan.co.id/news/timnas-indonesia-jadi-juara-umum-usai-borong-3-emas-dan-1-perunggu-di-iesf-wec26"
+        },
+        {
+          "nama": "ANTARA News",
+          "url": "https://www.antaranews.com/berita/5929841/tekuk-myanmar-3-1-indonesia-sapu-bersih-gelar-juara-dunia-mlbb"
+        },
+        {
+          "nama": "Republika",
+          "url": "https://news.republika.co.id/berita/tqdunf348/wec-2026-resmi-ditutup-indonesia-jadi-juara-umum"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop True",
+          "alasan": "Mouse wireless nyaman buat push rank dan main game di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Skydance garap film Halo dan serial TV Warcraft",
+      "ringkasan": "Skydance dan Xbox memperluas kerja sama untuk mengembangkan film layar lebar Halo dan serial TV Warcraft. Pemeran dan jadwal tayang belum diumumkan.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Halo jadi film, Warcraft jadi serial TV",
+        "tiga_detik": "Halo jadi film, Warcraft jadi serial TV!",
+        "layar": "HALO FILM, WARCRAFT SERIAL!",
+        "visual": "logo Halo dan Warcraft"
+      },
+      "hook_layar": "HALO FILM, WARCRAFT SERIAL!",
+      "judul_cover": "*HALO* BAKAL JADI FILM LAYAR LEBAR, *WARCRAFT* DIGARAP JADI SERIAL TV!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Halo jadi film, Warcraft jadi serial TV!",
+        "Skydance dan Xbox memperluas kerja sama mereka.",
+        "Tujuannya, mengembangkan film layar lebar Halo.",
+        "Dan serial TV Warcraft.",
+        "Formatnya ketuker dari sebelumnya, lucu juga ya!",
+        "Warcraft sebelumnya film, Halo sebelumnya serial.",
+        "Produser eksekutif serial Warcraft: Jonathan Nolan, Lisa Joy, dan Athena Wickham.",
+        "Pemeran dan jadwal tayang belum diumumkan.",
+        "Tempat tayang serial Warcraft juga belum ada.",
+        "Tag temen fans Halo, film dan serial TV lagi dibikin!"
+      ],
+      "subtitle": [
+        "Halo jadi film, Warcraft jadi serial TV!",
+        "Skydance dan Xbox memperluas kerja sama mereka.",
+        "Tujuannya, mengembangkan film layar lebar Halo.",
+        "Dan serial TV Warcraft.",
+        "Formatnya ketuker dari sebelumnya, lucu juga ya!",
+        "Warcraft sebelumnya film, Halo sebelumnya serial.",
+        "Produser eksekutif serial Warcraft: Jonathan Nolan, Lisa Joy, dan Athena Wickham.",
+        "Pemeran dan jadwal tayang belum diumumkan.",
+        "Tempat tayang serial Warcraft juga belum ada.",
+        "Tag temen fans Halo, film dan serial TV lagi dibikin!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "HALO FILM, WARCRAFT SERIAL!",
+          "visual": "poster"
+        },
+        {
+          "t": "0:04",
+          "teks": "SKYDANCE x XBOX",
+          "visual": "logo"
+        },
+        {
+          "t": "0:08",
+          "teks": "FILM LAYAR LEBAR HALO",
+          "visual": "halo"
+        },
+        {
+          "t": "0:12",
+          "teks": "SERIAL TV WARCRAFT",
+          "visual": "warcraft"
+        },
+        {
+          "t": "0:18",
+          "teks": "FORMATNYA KETUKER!",
+          "visual": "perbandingan"
+        },
+        {
+          "t": "0:23",
+          "teks": "BELUM ADA JADWAL TAYANG",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG FANS HALO",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Halo: The Master Chief Collection",
+          "prompt": "A lone armored space soldier standing on a ringworld horizon, cinematic sci-fi, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A cinema screen glowing in a dark theater with an audience silhouette, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "World of Warcraft",
+          "prompt": "A fantasy orc warrior in front of a stone fortress at sunset, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A film clapperboard on a desk next to a gaming controller, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A film studio with cameras and lights on a set, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends excitedly watching a trailer on a laptop together, no text"
+        }
+      ],
+      "caption": "Halo jadi film, Warcraft jadi serial TV! 🎬 Skydance dan Xbox memperluas kerja sama untuk mengembangkan film layar lebar Halo dan serial TV Warcraft. Formatnya bertukar dari adaptasi sebelumnya: Halo dulu serial TV, Warcraft dulu film. Serial Warcraft akan punya produser eksekutif Jonathan Nolan, Lisa Joy, dan Athena Wickham. Pemeran dan jadwal rilis belum diumumkan, dan serial Warcraft belum punya tempat tayang. Tag temen fans Halo, kamu paling nunggu yang mana?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#halo",
+        "#warcraft",
+        "#xbox",
+        "#skydance",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Variety",
+          "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+        },
+        {
+          "nama": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+        },
+        {
+          "nama": "GameSpot",
+          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
+        },
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/halo-movie-warcraft-tv-series-skydance-jonathan-nolan/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX True",
+          "alasan": "Headset bluetooth bikin suara game dan streaming lebih jelas dan imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Holiday Sale PlayStation mulai 21 Desember, diskon game sampai 75 persen",
+      "ringkasan": "PlayStation Store Holiday Sale dimulai 21 Desember dengan diskon hingga 75 persen untuk game pilihan PS4 dan PS5, antara lain Battlefield 6 dan 007 First Light (harga AS).",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "PlayStation lagi obral, diskon sampai 75 persen",
+        "tiga_detik": "Diskon PlayStation sampai tujuh puluh lima persen!",
+        "layar": "OBRAL PS5 DIMULAI!",
+        "visual": "halaman PlayStation Store"
+      },
+      "hook_layar": "OBRAL PS5 DIMULAI!",
+      "judul_cover": "*DISKON PLAYSTATION* SAMPAI *75 PERSEN*, GAME PS5 LAGI MURAH BANGET!",
+      "skor_viral": 9,
+      "jam_posting": "16:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Diskon PlayStation sampai tujuh puluh lima persen!",
+        "Holiday Sale PlayStation resmi mulai dua puluh satu Desember.",
+        "Berlaku buat game pilihan PS4 dan PS5.",
+        "Battlefield enam kena potongan tujuh puluh lima persen.",
+        "Di toko Amerika, harganya jadi sekitar tujuh belas dolar.",
+        "Nol nol tujuh First Light harganya tinggal separuh.",
+        "Red Dead Redemption dua juga turun jadi sekitar lima belas dolar.",
+        "Harga di Indonesia bisa beda, cek dulu di toko kamu.",
+        "Tanggal berakhir tiap game juga beda-beda.",
+        "Tag temen yang dompetnya siap jebol, diskon PlayStation lagi gila!"
+      ],
+      "subtitle": [
+        "Diskon PlayStation sampai 75 persen!",
+        "Holiday Sale PlayStation resmi mulai 21 Desember.",
+        "Berlaku buat game pilihan PS4 dan PS5.",
+        "Battlefield 6 kena potongan 75 persen.",
+        "Di toko Amerika, harganya jadi sekitar 17 dolar.",
+        "007 First Light harganya tinggal separuh.",
+        "Red Dead Redemption 2 juga turun jadi sekitar 15 dolar.",
+        "Harga di Indonesia bisa beda, cek dulu di toko kamu.",
+        "Tanggal berakhir tiap game juga beda-beda.",
+        "Tag temen yang dompetnya siap jebol, diskon PlayStation lagi gila!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "OBRAL PS5 DIMULAI!",
+          "visual": "store"
+        },
+        {
+          "t": "0:04",
+          "teks": "MULAI 21 DESEMBER",
+          "visual": "tanggal"
+        },
+        {
+          "t": "0:08",
+          "teks": "DISKON SAMPAI 75%",
+          "visual": "diskon"
+        },
+        {
+          "t": "0:12",
+          "teks": "BATTLEFIELD 6: -75%",
+          "visual": "game"
+        },
+        {
+          "t": "0:17",
+          "teks": "007 FIRST LIGHT: 50%",
+          "visual": "game"
+        },
+        {
+          "t": "0:22",
+          "teks": "CEK HARGA DI INDONESIA",
+          "visual": "catatan"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A person holding a PS5 controller in front of a TV showing a colorful game store with discount tags, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Battlefield 6",
+          "prompt": "Soldiers advancing through a smoky urban battlefield at dusk, cinematic, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "007 First Light",
+          "prompt": "A secret agent in a tuxedo walking through a neon city at night, cinematic, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Red Dead Redemption 2",
+          "prompt": "A cowboy riding a horse across a sunset prairie, cinematic, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A shopper comparing prices on a smartphone with a game console beside them, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Two friends on a couch excitedly picking games on a console, warm lighting, no text"
+        }
+      ],
+      "caption": "Diskon PlayStation sampai 75 persen, dompet siap-siap! 🎮 Holiday Sale PlayStation resmi mulai 21 Desember untuk game pilihan PS4 dan PS5. Di toko Amerika, Battlefield 6 kena potongan 75 persen jadi sekitar 17 dolar dan 007 First Light turun separuh harga. Red Dead Redemption 2 juga ikut turun ke sekitar 15 dolar. Harga di Indonesia bisa berbeda dan tanggal berakhir tiap game beda-beda, jadi cek dulu halaman game-nya. Tag temen yang lagi nunggu diskon PS5, kamu incar game yang mana?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#playstation",
+        "#ps5",
+        "#diskongame",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/playstation-store-holiday-sale-2026-deals-revealed/"
+        },
+        {
+          "nama": "TalkEsport",
+          "url": "https://www.talkesport.com/news/gaming/ps-store-holiday-sale-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX True",
+          "alasan": "Headset bluetooth bikin suara game dan streaming lebih jelas dan imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Kreator BioShock puji GTA VI: game pertama yang terasa benar-benar next-gen",
+      "ringkasan": "Ken Levine, kreator BioShock, menilai GTA VI sebagai game pertama generasi ini yang terasa benar-benar next-gen dan memberi percikan semangat bagi industri.",
+      "status_fakta": "resmi",
+      "hook_formula": "Contrarian Flip",
+      "hook": {
+        "judul": "Kreator BioShock: GTA 6 baru terasa benar-benar next-gen",
+        "tiga_detik": "Kreator BioShock bilang GTA enam itu next-gen sejati!",
+        "layar": "BOSS BIOSHOCK PUJI GTA 6!",
+        "visual": "cuplikan GTA VI"
+      },
+      "hook_layar": "BOSS BIOSHOCK PUJI GTA 6!",
+      "judul_cover": "KREATOR *BIOSHOCK* BILANG *GTA 6* GAME NEXT-GEN PERTAMA YANG DIA RASAKAN!",
+      "skor_viral": 8,
+      "jam_posting": "21:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Kreator BioShock bilang GTA enam itu next-gen sejati!",
+        "Dia Ken Levine, otak di balik BioShock.",
+        "Menurut dia, generasi konsol ini susah terasa next-gen.",
+        "Sampai GTA enam datang.",
+        "Dia memuji Rockstar yang berani ambil risiko.",
+        "Katanya, GTA enam memberi percikan semangat ke seluruh industri.",
+        "Dia juga bilang, bikin game AAA yang inovatif itu susah.",
+        "Soalnya biaya produksinya raksasa.",
+        "Judas, game Levine berikutnya, disebut rilis tahun dua ribu dua puluh tujuh.",
+        "Setuju GTA enam itu next-gen sejati? Komen ya!"
+      ],
+      "subtitle": [
+        "Kreator BioShock bilang GTA 6 itu next-gen sejati!",
+        "Dia Ken Levine, otak di balik BioShock.",
+        "Menurut dia, generasi konsol ini susah terasa next-gen.",
+        "Sampai GTA 6 datang.",
+        "Dia memuji Rockstar yang berani ambil risiko.",
+        "Katanya, GTA 6 memberi percikan semangat ke seluruh industri.",
+        "Dia juga bilang, bikin game AAA yang inovatif itu susah.",
+        "Soalnya biaya produksinya raksasa.",
+        "Judas, game Levine berikutnya, disebut rilis tahun 2027.",
+        "Setuju GTA 6 itu next-gen sejati? Komen ya!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BOS BIOSHOCK PUJI GTA 6",
+          "visual": "gta"
+        },
+        {
+          "t": "0:05",
+          "teks": "KEN LEVINE BILANG...",
+          "visual": "wawancara"
+        },
+        {
+          "t": "0:09",
+          "teks": "GENERASI INI SUSAH NEXT-GEN",
+          "visual": "konsol"
+        },
+        {
+          "t": "0:13",
+          "teks": "ROCKSTAR BERANI RISIKO",
+          "visual": "gta"
+        },
+        {
+          "t": "0:18",
+          "teks": "AAA INOVATIF ITU SUSAH",
+          "visual": "studio"
+        },
+        {
+          "t": "0:24",
+          "teks": "JUDAS: DISEBUT 2027",
+          "visual": "game"
+        },
+        {
+          "t": "0:28",
+          "teks": "SETUJU? KOMEN!",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Grand Theft Auto VI",
+          "trailer": true,
+          "prompt": "A neon-lit tropical coastal city at sunset with sports cars on the road, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A next-generation game console glowing on a dark shelf next to a TV, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Grand Theft Auto VI",
+          "prompt": "A busy palm tree lined boulevard at golden hour, cinematic, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A large game studio office with developers at multiple monitors, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A mysterious dark corridor lit by a single red light, cinematic game atmosphere, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends debating game consoles in a living room, warm lighting, no text"
+        }
+      ],
+      "caption": "Bos BioShock sendiri yang bilang GTA 6 itu next-gen sejati! 👀 Ken Levine bilang generasi konsol ini susah terasa next-gen, sampai GTA 6 hadir. Dia memuji Rockstar yang berani ambil risiko dan menyebut GTA 6 memberi percikan semangat ke seluruh industri. Levine juga mengakui bikin game AAA yang inovatif itu susah karena biaya produksinya raksasa. Game Levine berikutnya, Judas, disebut ada di jadwal rilis Take-Two tahun 2027. Kamu setuju GTA 6 itu next-gen sejati? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#gta6",
+        "#grandtheftautovi",
+        "#bioshock",
+        "#rockstargames",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/"
+        },
+        {
+          "nama": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/bioshock-creator-praises-gta-6-development/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop True",
+          "alasan": "Mouse wireless nyaman buat push rank dan main game di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Pembuat Megabonk akhirnya terungkap: YouTuber DaniDev",
+      "ringkasan": "Pembuat game roguelike Megabonk yang selama ini anonim (vedinad) mengaku sebagai YouTuber DaniDev lewat video 18 Desember. Megabonk pernah tembus sekitar 117 ribu pemain serentak di Steam.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Pembuat Megabonk ternyata YouTuber DaniDev",
+        "tiga_detik": "Pembuat Megabonk akhirnya buka topeng, ternyata YouTuber!",
+        "layar": "IDENTITAS MEGABONK TERBONGKAR!",
+        "visual": "Megabonk gameplay"
+      },
+      "hook_layar": "IDENTITAS MEGABONK TERBONGKAR!",
+      "judul_cover": "PEMBUAT *MEGABONK* AKHIRNYA BUKA TOPENG, TERNYATA YOUTUBER *DANIDEV*!",
+      "skor_viral": 8,
+      "jam_posting": "08:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Pembuat Megabonk akhirnya buka topeng, ternyata YouTuber!",
+        "Namanya DaniDev, YouTuber asal Norwegia.",
+        "Dulu dia main rahasia dengan nama vedinad.",
+        "Nama itu cuma DaniDev ditulis terbalik.",
+        "Dia mengaku lewat video berjudul I Secretly Made a Viral Game.",
+        "Videonya tayang delapan belas Desember, durasi sekitar empat puluh menit.",
+        "Itu unggahan pertamanya setelah lebih dari empat tahun.",
+        "Megabonk pernah tembus sekitar seratus tujuh belas ribu pemain serentak di Steam.",
+        "Katanya dia mau terus kembangkan game ini, mungkin ada multiplayer.",
+        "Tag temen yang main Megabonk, pembuatnya ternyata YouTuber!"
+      ],
+      "subtitle": [
+        "Pembuat Megabonk akhirnya buka topeng, ternyata YouTuber!",
+        "Namanya DaniDev, YouTuber asal Norwegia.",
+        "Dulu dia main rahasia dengan nama vedinad.",
+        "Nama itu cuma DaniDev ditulis terbalik.",
+        "Dia mengaku lewat video berjudul \"I Secretly Made a Viral Game\".",
+        "Videonya tayang 18 Desember, durasi sekitar 40 menit.",
+        "Itu unggahan pertamanya setelah lebih dari 4 tahun.",
+        "Megabonk pernah tembus sekitar 117 ribu pemain serentak di Steam.",
+        "Katanya dia mau terus kembangkan game ini, mungkin ada multiplayer.",
+        "Tag temen yang main Megabonk, pembuatnya ternyata YouTuber!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "IDENTITAS MEGABONK TERBONGKAR!",
+          "visual": "game"
+        },
+        {
+          "t": "0:04",
+          "teks": "DANIDEV, YOUTUBER NORWEGIA",
+          "visual": "orang"
+        },
+        {
+          "t": "0:09",
+          "teks": "VEDINAD = DANIDEV TERBALIK",
+          "visual": "nama"
+        },
+        {
+          "t": "0:14",
+          "teks": "VIDEO 18 DESEMBER",
+          "visual": "video"
+        },
+        {
+          "t": "0:19",
+          "teks": "UNGGAHAN PERTAMA 4 TAHUN",
+          "visual": "video"
+        },
+        {
+          "t": "0:23",
+          "teks": "PUNCAK ±117 RIBU PEMAIN",
+          "visual": "steam"
+        },
+        {
+          "t": "0:28",
+          "teks": "TAG TEMEN KAMU",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Megabonk",
+          "prompt": "A masked silhouette on a computer screen glowing in a dark room, mystery vibe, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Megabonk",
+          "prompt": "A mysterious hooded figure in front of a monitor with code, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A YouTuber setup with a camera, microphone and a monitor in a cozy room, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A calendar page with a red circle and a camera on a desk, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Megabonk",
+          "prompt": "A glowing graph of player numbers rising on a dark screen, abstract, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends gaming on PC together laughing, evening light, no text"
+        }
+      ],
+      "caption": "Pembuat Megabonk akhirnya buka topeng! 👀 Developer anonim bernama vedinad ternyata YouTuber asal Norwegia, DaniDev. Nama itu cuma DaniDev yang ditulis terbalik. Dia mengaku lewat video berjudul I Secretly Made a Viral Game yang tayang 18 Desember, unggahan pertamanya setelah lebih dari empat tahun. Megabonk, game roguelike rilisan 2025, pernah tembus sekitar 117 ribu pemain serentak di Steam. Dani bilang dia mau terus mengembangkan game ini dan mungkin menambah multiplayer. Kamu udah main Megabonk? Tag temen yang suka game roguelike!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#megabonk",
+        "#roguelike",
+        "#danidev",
+        "#steam",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Kotaku",
+          "url": "https://kotaku.com/mysterious-creator-behind-2025-steam-hit-megabonk-finally-reveals-himself-and-tells-people-to-pirate-the-game-2001011729"
+        },
+        {
+          "nama": "GosuGamers",
+          "url": "https://www.gosugamers.net/entertainment/news/79628-megabonk-developer-s-identity-revealed-to-be-youtuber-danidev"
+        },
+        {
+          "nama": "GamesBeat",
+          "url": "https://gamesbeat.com/megabonks-mystery-developer-turns-out-to-be-youtuber-danidev/"
+        },
+        {
+          "nama": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/megabonks-secretive-creator-revealed-youtuber-124158108.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop True",
+          "alasan": "Mouse wireless nyaman buat push rank dan main game di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Palworld hilang dari toko pembuat Fortnite dua hari setelah rilis, kolaborasi batal",
+      "ringkasan": "Palworld dirilis di Epic Games Store 15 Desember lalu ditarik kurang dari tiga hari kemudian, dan kolaborasi Fortnite dibatalkan. Pembeli di Epic dijanjikan refund dan game gratis; pemilik di Steam, Xbox, PlayStation, dan Mac tidak terdampak.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PALWORLD* DITARIK DARI EPIC GAMES STORE, KOLABORASI FORTNITE IKUT BATAL!",
+      "hook_layar": "PALWORLD DITARIK EPIC!",
+      "skor_viral": 7,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "Palworld",
+          "n": 0,
+          "prompt": "Cute fantasy creatures roaming a green open world with a survival base, no text"
+        },
+        "lingkaran": {
+          "game": "Palworld",
+          "n": 1,
+          "prompt": "A trainer standing with fantasy creatures on a hill at sunset, no text"
+        }
+      },
+      "caption": "Baru rilis di Epic, langsung ditarik! 😮 Palworld debut di Epic Games Store pada 15 Desember, lalu dihapus dari toko kurang dari tiga hari kemudian. Kolaborasi Fortnite dengan skin Depresso yang sudah direncanakan juga dibatalkan. Epic hanya bilang \"We messed something up on our end\" tanpa menjelaskan masalahnya. Semua yang sempat membeli Palworld di Epic akan mendapat refund dan tetap dapat game-nya sebagai hadiah gratis. Pemilik di Steam, Xbox, PlayStation, dan Mac tidak terdampak. Epic bilang Palworld akan kembali segera, tapi belum ada tanggal. Menurut kamu apa yang sebenarnya terjadi? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#palworld",
+        "#epicgames",
+        "#fortnite",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "TheGamer",
+          "url": "https://www.thegamer.com/palworld-fortnite-crossover-depresso-skin-canceled-removed-epic-games-store/"
+        },
+        {
+          "nama": "MMORPG.com",
+          "url": "https://www.mmorpg.com/news/palworld-pulled-from-epic-games-store-days-after-launch-epic-cannot-deliver-promised-fortnite-collab-2000139528"
+        },
+        {
+          "nama": "Games.gg",
+          "url": "https://games.gg/news/palworld-epic-games-store-removal-cancels-fortnite-crossover/"
+        },
+        {
+          "nama": "HappyGamer",
+          "url": "https://happygamer.com/palworld-removed-epic-games-store-fortnite-collab-198906/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX True",
+          "alasan": "Headset bluetooth bikin suara game dan streaming lebih jelas dan imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Penjualan Switch 2 di Jepang turun sekitar 57 persen dari tahun lalu, tapi masih nomor satu",
+      "ringkasan": "Data Famitsu 7-13 Desember: Switch 2 terjual 81.532 unit di Jepang, masih konsol terlaris, tapi turun sekitar 57 persen dari minggu yang sama tahun lalu (sekitar 190.944 unit) dan naik sekitar 19 persen dari minggu sebelumnya.",
+      "status_fakta": "resmi",
+      "judul_cover": "*SWITCH 2* LESU DI JEPANG, TURUN *57 PERSEN* TAPI MASIH KONSOL TERLARIS!",
+      "hook_layar": "SWITCH 2 TURUN 57%!",
+      "skor_viral": 7,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Mario Kart World",
+          "n": 0,
+          "prompt": "A hybrid handheld game console glowing on a table in a Japanese electronics store, no text"
+        },
+        "lingkaran": {
+          "game": "Mario Kart World",
+          "n": 1,
+          "prompt": "Hands holding a hybrid game console in a cozy room, no text"
+        }
+      },
+      "caption": "Switch 2 lagi lesu di Jepang? 👀 Menurut data Famitsu 7 sampai 13 Desember, Switch 2 terjual 81.532 unit di Jepang dan masih jadi konsol terlaris minggu itu. Angka itu turun sekitar 57 persen dibanding minggu yang sama tahun lalu, yang sekitar 190.944 unit. Tapi dibanding minggu sebelumnya, penjualannya naik sekitar 19 persen. Jadi turunnya tajam, tapi arah minggu ke minggu mulai membaik. Data ini dilaporkan Gematsu dan sejumlah situs lain berdasarkan Famitsu. Menurut kamu Switch 2 masih layak dibeli? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#nintendo",
+        "#switch2",
+        "#famitsu",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-7-26-12-13-26"
+        },
+        {
+          "nama": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23693-the-switch-2-sales-plummet-in-japan"
+        },
+        {
+          "nama": "GameTrader",
+          "url": "https://www.gametrader.sg/blog/famitsu-sales-7-13-december-2026-layton-128786-attack-on-titan-3/"
+        },
+        {
+          "nama": "Tech4Gamers",
+          "url": "https://tech4gamers.com/nintendo-switch-2-nosedive-year-on-year-sales-japan/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop True",
+          "alasan": "Mouse wireless nyaman buat push rank dan main game di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "S8UL juarai Google Play Arena Free Fire 2026 di Mumbai dengan 293 poin",
+      "ringkasan": "S8UL Esports juara Google Play Arena Free Fire 2026 di Mukesh Mills, Mumbai, dengan 293 poin (189 elim, 1 Booyah), unggul 3 poin dari GodLike Esports (290). Orangutan X Elite ketiga dengan 287.",
+      "status_fakta": "resmi",
+      "judul_cover": "*S8UL* JUARA GOOGLE PLAY ARENA FREE FIRE, MENANG TIPIS CUMA *3 POIN*!",
+      "hook_layar": "MENANG TIPIS 3 POIN!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Free Fire",
+          "n": 0,
+          "prompt": "An esports team celebrating on stage with a trophy, blue and orange stage lights, no text"
+        },
+        "lingkaran": {
+          "game": "Free Fire",
+          "n": 1,
+          "prompt": "A mobile battle royale player holding a smartphone in a dark room, no text"
+        }
+      },
+      "caption": "Menang tipis cuma 3 poin! 🔥 S8UL Esports dinobatkan sebagai juara Google Play Arena Free Fire 2026 di Mukesh Mills, Mumbai. Mereka menutup final dengan 293 poin, hasil dari 189 eliminasi dan satu Booyah dalam 18 match Grand Finals. GodLike Esports finis kedua dengan 290 poin, disusul Orangutan X Elite di posisi ketiga dengan 287 poin. Total hadiah 21 lakh rupee dibagi ke 12 finalis, dengan juara membawa pulang 6,5 lakh rupee. Final berlangsung 12 sampai 19 Desember, dan hari ketiganya digelar offline di Mumbai. Kemenangan ini datang sembilan hari setelah S8UL juara JioBLAST Free Fire India Breakthrough. Kamu jagoin tim mana di Free Fire? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#freefire",
+        "#freefiremax",
+        "#s8ul",
+        "#esports",
+        "#infoesports"
+      ],
+      "sumber": [
+        {
+          "nama": "TalkEsport",
+          "url": "https://www.talkesport.com/mobile-gaming/free-fire-max/s8ul-google-play-arena-free-fire-champions/"
+        },
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/free-fire/news-s8ul-esports-wins-google-play-arena-free-fire-2026"
+        },
+        {
+          "nama": "Gizbot",
+          "url": "https://www.gizbot.com/gaming/news/free-fire-max-redeem-codes-today-december-21-s8ul-wins-google-play-arena-championship-130547.html"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX True",
+          "alasan": "Headset bluetooth bikin suara game dan streaming lebih jelas dan imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Queen's Domain, game buatan dua orang, laku 500 ribu kopi dalam kurang dari dua bulan",
+      "ringkasan": "Queen's Domain dari studio dua orang Freshly Baked Games menembus 500 ribu kopi terjual, diumumkan 17 Desember. Game dirilis 30 Oktober 2026 untuk PC, PS5, Xbox Series X/S, dan Switch 2.",
+      "status_fakta": "resmi",
+      "judul_cover": "GAME BUATAN *DUA ORANG* INI LAKU *500 RIBU KOPI* DALAM KURANG DARI 2 BULAN!",
+      "hook_layar": "LAKU 500 RIBU KOPI!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Queen's Domain",
+          "n": 0,
+          "prompt": "A retro-style fantasy castle at dusk in pixel-inspired art, no text"
+        },
+        "lingkaran": {
+          "game": "Queen's Domain",
+          "n": 1,
+          "prompt": "A retro fantasy knight exploring a dark dungeon, no text"
+        }
+      },
+      "caption": "Cuma dua orang yang bikin, lakunya 500 ribu kopi! 🔥 Queen's Domain dari studio Freshly Baked Games diumumkan telah terjual lebih dari 500 ribu kopi pada 17 Desember. Game ini baru rilis 30 Oktober 2026, jadi pencapaian itu datang dalam kurang dari dua bulan. Rinciannya, 100 ribu kopi tercapai dalam waktu kurang dari lima hari dan 300 ribu pada November. Game aksi RPG bergaya retro ini tersedia untuk PC, PS5, Xbox Series X/S, dan Switch 2. Studionya hanya diisi dua orang, Eric dan Bradley, dan publisher Future Friends Games ikut mengonfirmasi angkanya. Developer belum membuka rincian penjualan per platform. Kamu tertarik main? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#queensdomain",
+        "#indiegame",
+        "#gameindie",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/"
+        },
+        {
+          "nama": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/queens-domain-sales-surpass-500000/"
+        },
+        {
+          "nama": "Playday",
+          "url": "https://playday.one/2026/12/17/retro-rpg-queens-domain-crosses-500000-copies-sold/"
+        },
+        {
+          "nama": "AllKeyShop",
+          "url": "https://www.allkeyshop.com/blog/queens-domain-500000-sales-two-devs-news-r/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop True",
+          "alasan": "Mouse wireless nyaman buat push rank dan main game di PC atau laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Resident Evil Requiem Anniversary Edition fisik hadir 19 Maret 2027 bareng DLC Echoes of Spencer",
+      "ringkasan": "Resident Evil Requiem Anniversary Edition (versi fisik PS5 dan Switch 2) dan DLC cerita Echoes of Spencer dijadwalkan 19 Maret 2027. Pre-order disebut dibuka akhir Desember; harga di Jepang 7.990 yen.",
+      "status_fakta": "resmi",
+      "judul_cover": "*RESIDENT EVIL REQUIEM* ANNIVERSARY EDITION FISIK RILIS 19 MARET, ADA DLC CHRIS!",
+      "hook_layar": "REQUIEM DAPAT DLC CHRIS!",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Resident Evil Requiem",
+          "n": 0,
+          "prompt": "A dark abandoned hotel corridor with flickering lights, survival horror mood, no text"
+        },
+        "lingkaran": {
+          "game": "Resident Evil Requiem",
+          "n": 2,
+          "prompt": "A flashlight beam in a dark mansion hallway, no text"
+        }
+      },
+      "caption": "Resident Evil Requiem bakal punya edisi fisik lengkap! 📀 Capcom menyiapkan Anniversary Edition untuk PS5 dan Switch 2 yang rilis 19 Maret 2027, bersamaan dengan DLC cerita Echoes of Spencer. Di DLC itu, Chris Redfield memburu Oswald E. Spencer. Paketnya berisi game dasar, Anniversary Kit (Echoes of Spencer, Resident Evil Fragments episode 0 sampai 2, dan dua kostum kolaborasi), serta Deluxe Kit. Harga di Jepang 7.990 yen, atau sekitar 49 dolar, sedangkan harga untuk wilayah lain belum dikonfirmasi. Pre-order disebut dibuka akhir Desember. Kamu bakal beli edisi fisiknya? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#residentevil",
+        "#residentevilrequiem",
+        "#capcom",
+        "#ps5",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "HappyGamer",
+          "url": "https://happygamer.com/resident-evil-requiem-anniversary-edition-196347/"
+        },
+        {
+          "nama": "GameGPU",
+          "url": "https://en.gamegpu.com/news/igry/resident-evil-requiem-anniversary-edition-s-syuzhetnym-dopolneniem-vyjdet-za-usd50"
+        },
+        {
+          "nama": "TheFPSReview",
+          "url": "https://www.thefpsreview.com/2026/12/11/new-release-highlights-from-the-game-awards-2026-the-witcher-iv-resident-evil-requiem-dlc-007-first-light-dlc-and-more/"
+        }
+      ],
+      "format": "foto",
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX True",
+          "alasan": "Headset bluetooth bikin suara game dan streaming lebih jelas dan imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}

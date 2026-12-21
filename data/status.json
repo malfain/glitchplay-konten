@@ -32,9 +32,9 @@
       "t": "2026-12-22T06:10:09+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "5 naskah reel siap",
+      "t": "2026-12-22T06:14:13+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T06:14:13+07:00",
+      "agen": "narator",
+      "pesan": "5 naskah reel siap"
+    },
+    {
+      "t": "2026-12-22T06:14:13+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah dan hook 5 reel"
+    },
     {
       "t": "2026-12-22T06:10:12+07:00",
       "agen": "strategist",
@@ -452,18 +462,8 @@
       "t": "2026-12-21T07:37:24+07:00",
       "agen": "gk_editor",
       "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "yt_editor",
-      "pesan": "Pagi 21 Des: selesai"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "editor",
-      "pesan": "Pagi 21 Des: selesai"
     }
   ],
-  "updated_at": "2026-12-22T06:10:12+07:00",
+  "updated_at": "2026-12-22T06:14:13+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
