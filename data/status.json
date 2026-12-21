@@ -47,9 +47,9 @@
       "t": "2026-12-22T06:14:19+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-22",
-      "t": "2026-12-22T06:16:13+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-22T06:28:21+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T06:28:21+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-22T06:28:15+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Resident Evil Requiem Anniversary "
+    },
+    {
+      "t": "2026-12-22T06:28:08+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Queen's Domain, game buatan dua or"
+    },
+    {
+      "t": "2026-12-22T06:27:58+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: S8UL juarai Google Play Arena Free"
+    },
+    {
+      "t": "2026-12-22T06:27:46+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Penjualan Switch 2 di Jepang turun"
+    },
+    {
+      "t": "2026-12-22T06:27:39+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Palworld hilang dari toko pembuat "
+    },
+    {
+      "t": "2026-12-22T06:25:19+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Pembuat Megabonk akhirnya terungka"
+    },
+    {
+      "t": "2026-12-22T06:22:56+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Kreator BioShock puji GTA VI: game"
+    },
+    {
+      "t": "2026-12-22T06:20:45+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Holiday Sale PlayStation mulai 21 "
+    },
+    {
+      "t": "2026-12-22T06:18:40+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Skydance garap film Halo dan seria"
+    },
+    {
+      "t": "2026-12-22T06:16:15+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Timnas esports Indonesia tutup kej"
+    },
     {
       "t": "2026-12-22T06:16:13+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-21T12:09:53+07:00",
       "agen": "gk_bahasa",
       "pesan": "Cek bahasa lolos: Short 22 Des + Episode 26 Des"
-    },
-    {
-      "t": "2026-12-21T12:09:53+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Short 22 Des (How Do Penguins Stay Warm?) + Episode 3 Polar Adventure"
-    },
-    {
-      "t": "2026-12-21T12:08:20+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Riset penguin & kutub (Short 22 Des + Episode 26 Des)"
-    },
-    {
-      "t": "2026-12-21T11:00:27+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Sumur Penjaga Kota"
-    },
-    {
-      "t": "2026-12-21T10:13:34+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Sumur Penjaga Kota"
-    },
-    {
-      "t": "2026-12-21T10:11:45+07:00",
-      "agen": "mh_editor",
-      "pesan": "Cek lolos: kasus 2026-12-22 & episode 2026-12-24"
-    },
-    {
-      "t": "2026-12-21T10:11:45+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #07 Sumur Penjaga Kota + cerita panjang Klakson Tiga Kali di Jembatan Tua"
-    },
-    {
-      "t": "2026-12-21T10:11:45+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset 2026-12-21: 3 ide (Sumur Bandung, vila tepi danau, klakson jembatan)"
-    },
-    {
-      "t": "2026-12-21T10:09:16+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset tren horor & legenda 2026-12-21"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "an_strategi",
-      "pesan": "Rekomendasi ditulis"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "analis",
-      "pesan": "Analisa 21 Des: data views kosong"
-    },
-    {
-      "t": "2026-12-21T07:37:24+07:00",
-      "agen": "tt_editor",
-      "pesan": "TikTok dijeda"
     }
   ],
-  "updated_at": "2026-12-22T06:16:13+07:00",
+  "updated_at": "2026-12-22T06:28:21+07:00",
   "kesimpulan_t": "2026-12-22T06:14:19+07:00"
 }
