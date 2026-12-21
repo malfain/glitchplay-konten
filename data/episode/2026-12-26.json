@@ -1,493 +1,499 @@
 {
-  "id": "2026-12-26",
-  "episode": 3,
-  "tema": "kutub",
-  "komposisi": "Cerita3DWide",
-  "judul": "Polar Adventure",
-  "seri": "Glitchy's Adventures · Episode 3",
-  "tayang": "2026-12-26T21:00:00+07:00",
-  "penutup": {
-    "besar": "A new adventure is coming soon!",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more adventures ⭐"
-  },
-  "youtube": {
-    "judul": "Polar Adventure 🐧❄️🦊 | Glitchy's Adventures Episode 3 | Learning Cartoon for Kids",
-    "deskripsi": "Glitchy and Bubbles zoom across the snow on a sled for a Polar Adventure! ❄️\n\nFrom Antarctica to the Arctic, they find out:\n🥶 The coldest air ever recorded on Earth was about -128°F, in Antarctica\n🧊 Antarctica's ice is more than a mile thick on average\n🐧 Emperor penguins are about 4 feet tall, and they huddle together and take turns to stay warm\n🦊 Arctic foxes can handle cold as low as about -58°F\n🐋 A narwhal's tusk is really a tooth, and it can grow nearly 10 feet long\n🌍 Near the poles, the Sun can stay hidden for months in winter\n\nA new Glitchy's Adventures episode every Saturday!\n#kids #learning #polar #cartoon #penguins #glitchplaykids",
-    "tags": [
-      "kids cartoon",
-      "polar animals for kids",
-      "penguins for kids",
-      "arctic fox",
-      "narwhal",
-      "antarctica for kids",
-      "learning video for kids",
-      "winter for kids",
-      "glitchplay kids"
-    ],
-    "made_for_kids": true
-  },
-  "sumber": [
-    {
-      "nama": "Library of Congress: The Coldest Place on Earth",
-      "url": "https://blogs.loc.gov/maps/2026/05/extremities-of-the-earth-the-coldest-place-on-earth/"
-    },
-    {
-      "nama": "NASA SVS: Coldest Place on Earth",
-      "url": "https://svs.gsfc.nasa.gov/4126/"
-    },
-    {
-      "nama": "Live Science: Where is the coldest place on Earth?",
-      "url": "https://www.livescience.com/planet-earth/antarctica/where-is-the-coldest-place-on-earth"
-    },
-    {
-      "nama": "USAP: About the Continent",
-      "url": "https://www.usap.gov/aboutthecontinent/"
-    },
-    {
-      "nama": "New World Encyclopedia: Antarctica",
-      "url": "https://www.newworldencyclopedia.org/entry/Antarctica"
-    },
-    {
-      "nama": "National Geographic Kids: Emperor Penguin",
-      "url": "https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin"
-    },
-    {
-      "nama": "Australian Antarctic Division: Emperor penguin",
-      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
-    },
-    {
-      "nama": "Physics World: Huddling emperor penguins",
-      "url": "https://physicsworld.com/a/huddling-emperor-penguins-undergo-phase-transition/"
-    },
-    {
-      "nama": "National Geographic: Arctic Fox",
-      "url": "https://www.nationalgeographic.com/animals/mammals/facts/arctic-fox"
-    },
-    {
-      "nama": "Wikipedia: Arctic fox",
-      "url": "https://en.wikipedia.org/wiki/Arctic_fox"
-    },
-    {
-      "nama": "NOAA Fisheries: Narwhal",
-      "url": "https://www.fisheries.noaa.gov/species/narwhal"
-    },
-    {
-      "nama": "One Earth: Narwhal",
-      "url": "https://www.oneearth.org/species-of-the-week-narwhal/"
-    },
-    {
-      "nama": "Discover Wildlife: Narwhal guide",
-      "url": "https://www.discoverwildlife.com/animal-facts/mammals/narwhal-guide"
-    },
-    {
-      "nama": "Wikipedia: Polar night",
-      "url": "https://en.wikipedia.org/wiki/Polar_night"
-    },
-    {
-      "nama": "Wikipedia: Midnight sun",
-      "url": "https://en.wikipedia.org/wiki/Midnight_sun"
-    },
-    {
-      "nama": "Polar Frontiers: Midnight Sun and Polar Night",
-      "url": "https://polarfrontiers.com/articles/midnight-sun-polar-night/"
-    }
+ "id": "2026-12-26",
+ "episode": 3,
+ "tema": "kutub",
+ "komposisi": "Cerita3DWide",
+ "judul": "Polar Adventure",
+ "seri": "Glitchy's Adventures · Episode 3",
+ "tayang": "2026-12-26T21:00:00+07:00",
+ "penutup": {
+  "besar": "A new adventure is coming soon!",
+  "pil": "See you next time! 👋",
+  "kecil": "Subscribe for more adventures ⭐"
+ },
+ "youtube": {
+  "judul": "Polar Adventure 🐧❄️🦊 | Glitchy's Adventures Episode 3 | Learning Cartoon for Kids",
+  "deskripsi": "Glitchy and Bubbles zoom across the snow on a sled for a Polar Adventure! ❄️\n\nFrom Antarctica to the Arctic, they find out:\n🥶 The coldest air ever recorded on Earth was about -128°F, in Antarctica\n🧊 Antarctica's ice is more than a mile thick on average\n🐧 Emperor penguins are about 4 feet tall, and they huddle together and take turns to stay warm\n🦊 Arctic foxes can handle cold as low as about -58°F\n🐋 A narwhal's tusk is really a tooth, and it can grow nearly 10 feet long\n🌍 Near the poles, the Sun can stay hidden for months in winter\n\nA new Glitchy's Adventures episode every Saturday!\n#kids #learning #polar #cartoon #penguins #glitchplaykids",
+  "tags": [
+   "kids cartoon",
+   "polar animals for kids",
+   "penguins for kids",
+   "arctic fox",
+   "narwhal",
+   "antarctica for kids",
+   "learning video for kids",
+   "winter for kids",
+   "glitchplay kids"
   ],
-  "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-      "American English; simple sentences for ages 4-10; -128°F, 98%/1+ mile, 4 feet, -58°F, 10 feet consistent across lines, cards and description",
-      "No comment prompts and no subscribe call inside the story; no brands",
-      "Aurora lines are scene color only, no numeric claims; huddle heat-saving percentages left out because sources disagree"
-    ]
+  "made_for_kids": true
+ },
+ "sumber": [
+  {
+   "nama": "Library of Congress: The Coldest Place on Earth",
+   "url": "https://blogs.loc.gov/maps/2026/05/extremities-of-the-earth-the-coldest-place-on-earth/"
   },
-  "baris": [
-    {
-      "adegan": "bumi",
-      "siapa": "narrator",
-      "teks": "At the very top and bottom of our planet, there are two giant frozen lands. They are called the Arctic and Antarctica."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "Bubbles, I just made hot cocoa and packed my warmest hat. I feel like today is going to be chilly!"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "You guessed it, Glitchy! Today is a Polar Adventure. I built us a super fast snow sled!"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "A snow sled? Yay! Let me zip up my coat to my nose.",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "Hold on tight. Our first stop is Antarctica, the very bottom of the world!"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "Whoosh! The sled slides across the sparkling snow. Everything is white, as far as they can see."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "glitchy",
-      "teks": "Brrr! My nose feels like an ice cube already!",
-      "ekspresi": "pucker"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "That is because Antarctica is the coldest place on Earth. Let me tell you something amazing."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "In 1983, a station in Antarctica measured the coldest air ever recorded on Earth. It was about -128 degrees Fahrenheit!",
-      "kartu": {
-        "besar": "-128°F",
-        "kecil": "the coldest temperature ever recorded on Earth 🥶"
-      }
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "Minus one hundred twenty-eight? My hot cocoa would turn into a cocoa popsicle!",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "Look down, Glitchy. The ground under your boots is not ground at all. It is thick, thick ice."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "About 98 percent of Antarctica is covered with ice. On average, that ice is more than a mile thick!",
-      "kartu": {
-        "besar": "1+ mile",
-        "kecil": "the average thickness of Antarctica's ice 🧊"
-      }
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "A mile of ice? That is like stacking a thousand freezers on top of each other!"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "Even more, Glitchy! Now let's play a game. It's time for a mystery box!"
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "glitchy",
-      "teks": "Mystery box time! Bubbles, I hear little flipper sounds inside. Flap, flap, flap!"
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "bubbles",
-      "teks": "Ooh, give us a clue, Narrator!",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "narrator",
-      "teks": "Clue one. I am a bird, but I cannot fly in the sky.",
-      "kartu": {
-        "besar": "Clue 1",
-        "kecil": "A bird that cannot fly 🐦"
-      }
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "narrator",
-      "teks": "Clue two. I swim like a rocket and slide on my belly across the snow.",
-      "kartu": {
-        "besar": "Clue 2",
-        "kecil": "I slide on my belly ❄️"
-      }
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "glitchy",
-      "teks": "A bird that swims and slides? That is the silliest bird ever!",
-      "ekspresi": "pucker"
-    },
-    {
-      "adegan": "tebak",
-      "siapa": "narrator",
-      "teks": "Clue three. I wear a black and white suit, and my dad keeps my egg warm on his feet.",
-      "kartu": {
-        "besar": "Clue 3",
-        "kecil": "Dad keeps my egg warm 🥚"
-      }
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "narrator",
-      "teks": "It's an emperor penguin!",
-      "ekspresi": "wow",
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "Emperor penguins are the biggest penguins. They are about 4 feet tall, like a six-year-old kid!",
-      "kartu": {
-        "besar": "4 feet",
-        "kecil": "how tall an emperor penguin is 🐧"
-      },
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "glitchy",
-      "teks": "Hello, penguin! Aren't you cold in all this snow?",
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "They have a secret. Penguins stand close together in a huddle, and they take turns standing in the warm middle.",
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "narrator",
-      "teks": "The penguins on the cold edge slowly move toward the middle. Then somebody else takes a turn on the edge. Everybody stays warm!",
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "glitchy",
-      "teks": "That is the best teamwork ever. I want to join the huddle!",
-      "ekspresi": "wow",
-      "hewan": "penguin"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "Good idea, because look at the sky. The wind is starting to blow."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "Whooosh! A snowstorm swirls around them. White snow is flying everywhere, and the sled spins in a circle."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "glitchy",
-      "teks": "Bubbles! I can't see anything! It's all white!",
-      "ekspresi": "pucker"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "Don't worry, Glitchy. Let's do what the penguins do. Stand close to me, and we'll stay warm together."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "Glitchy and Bubbles snuggle up tight. Soon the wind gets quieter, and the snow stops swirling."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "It worked! Huddling really is magic. Thank you, penguins!",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "Great job, Glitchy. Now let's zoom to the other end of the world. Next stop, the Arctic!"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "The sled zooms and zooms, and the snow here looks different. This is the Arctic, at the very top of the world."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "glitchy",
-      "teks": "Look, Bubbles! Something fluffy and white is hiding in the snow. Can you see it?"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "narrator",
-      "teks": "It's an Arctic fox! Its thick white fur makes it almost invisible in the snow.",
-      "ekspresi": "wow",
-      "hewan": "rubahArktik"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "An Arctic fox can stay warm in cold as low as about -58 degrees Fahrenheit!",
-      "kartu": {
-        "besar": "-58°F",
-        "kecil": "how cold an Arctic fox can handle ❄️"
-      },
-      "hewan": "rubahArktik"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "glitchy",
-      "teks": "Wow! Its fur is like the fluffiest blanket ever!",
-      "hewan": "rubahArktik"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "Its winter fur is thick and long. In summer the fox changes to brown-gray fur, so it can hide in the rocks.",
-      "hewan": "rubahArktik"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "narrator",
-      "teks": "The fox curls up and tucks its fluffy tail around its face, like a cozy scarf.",
-      "hewan": "rubahArktik"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "A tail scarf! Bubbles, can you make me one of those?"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "Maybe later. Now, hop on the sled! There is a very special animal under the water."
-    },
-    {
-      "adegan": "bawahlaut",
-      "siapa": "narrator",
-      "teks": "Splash! Under the icy water, a whale swims slowly past with a long, spiral spike on its head."
-    },
-    {
-      "adegan": "bawahlaut",
-      "siapa": "glitchy",
-      "teks": "A unicorn whale! I knew unicorns were real!",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "That is a narwhal, Glitchy! The spike is called a tusk. It is really a very long tooth.",
-      "hewan": "narwhal"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "narrator",
-      "teks": "A narwhal's tusk can grow to nearly 10 feet long. That is almost as tall as a basketball hoop!",
-      "kartu": {
-        "besar": "10 feet",
-        "kecil": "a narwhal's longest tusks are nearly this long 📏"
-      },
-      "hewan": "narwhal"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "glitchy",
-      "teks": "A tooth as tall as a basketball hoop? I will never complain about brushing again!",
-      "hewan": "narwhal"
-    },
-    {
-      "adegan": "hewan",
-      "siapa": "bubbles",
-      "teks": "Narwhals live in the cold Arctic sea, so keeping the ocean clean helps them stay safe.",
-      "hewan": "narwhal"
-    },
-    {
-      "adegan": "luarangkasa",
-      "siapa": "narrator",
-      "teks": "Back on the sled, the sky turns dark. But it is not nighttime. It is the long polar night."
-    },
-    {
-      "adegan": "tatasurya",
-      "siapa": "bubbles",
-      "teks": "Earth is tilted a little bit as it goes around the Sun. Near the North Pole, that means the Sun stays hidden for months in winter.",
-      "kartu": {
-        "besar": "Months",
-        "kecil": "the Sun can stay hidden near the poles 🌍"
-      }
-    },
-    {
-      "adegan": "bumi",
-      "siapa": "narrator",
-      "teks": "Near the poles, the Sun can stay hidden for a very long time. In summer, it does the opposite. The Sun doesn't set for weeks!"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "No sunset for weeks? When do the animals go to sleep?"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "bubbles",
-      "teks": "They sleep whenever they feel sleepy, Glitchy. The sky glows with soft, colorful lights up here."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "Green and pink lights dance in the sky above the snow. It is a beautiful way to end the day."
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "glitchy",
-      "teks": "This is the prettiest sky I have ever seen. I never want to go home!",
-      "ekspresi": "wow"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "But your hot cocoa is waiting at home, Glitchy. And our sled is almost out of energy."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "Okay! Let's go home. But first, thank you, Arctic and Antarctica, for the best adventure!"
-    },
-    {
-      "adegan": "kutub",
-      "siapa": "narrator",
-      "teks": "With a big whoosh, the snow sled zooms away. Soon the icy land shrinks behind them."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "Let's remember what we learned. Antarctica is the coldest place on Earth, and its ice is more than a mile thick."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "Penguins huddle and take turns to stay warm. Arctic foxes have fluffy white fur, and narwhals have giant tusks."
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "And near the poles, the Sun can hide for months. All of these animals are experts at living in the cold!"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "glitchy",
-      "teks": "Brrr, I am home. Now it's time for my hot cocoa. Wait, it's cold! It turned into a cocoa popsicle!",
-      "ekspresi": "pucker"
-    },
-    {
-      "adegan": "dekat",
-      "siapa": "bubbles",
-      "teks": "Hee hee! Let's warm it up. And let's always take good care of the snow and ice, so polar animals stay safe."
-    },
-    {
-      "adegan": "bumi",
-      "siapa": "narrator",
-      "teks": "The polar lands may be far away, but we can take care of them. Turning off lights we don't need helps our planet stay cool."
-    }
-  ],
-  "poster": "video/episode/2026-12-26.jpg",
-  "video_durasi": 470.22,
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2026-12-26/glitchplay-kids-2026-12-26.mp4"
+  {
+   "nama": "NASA SVS: Coldest Place on Earth",
+   "url": "https://svs.gsfc.nasa.gov/4126/"
+  },
+  {
+   "nama": "Live Science: Where is the coldest place on Earth?",
+   "url": "https://www.livescience.com/planet-earth/antarctica/where-is-the-coldest-place-on-earth"
+  },
+  {
+   "nama": "USAP: About the Continent",
+   "url": "https://www.usap.gov/aboutthecontinent/"
+  },
+  {
+   "nama": "New World Encyclopedia: Antarctica",
+   "url": "https://www.newworldencyclopedia.org/entry/Antarctica"
+  },
+  {
+   "nama": "National Geographic Kids: Emperor Penguin",
+   "url": "https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin"
+  },
+  {
+   "nama": "Australian Antarctic Division: Emperor penguin",
+   "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+  },
+  {
+   "nama": "Physics World: Huddling emperor penguins",
+   "url": "https://physicsworld.com/a/huddling-emperor-penguins-undergo-phase-transition/"
+  },
+  {
+   "nama": "National Geographic: Arctic Fox",
+   "url": "https://www.nationalgeographic.com/animals/mammals/facts/arctic-fox"
+  },
+  {
+   "nama": "Wikipedia: Arctic fox",
+   "url": "https://en.wikipedia.org/wiki/Arctic_fox"
+  },
+  {
+   "nama": "NOAA Fisheries: Narwhal",
+   "url": "https://www.fisheries.noaa.gov/species/narwhal"
+  },
+  {
+   "nama": "One Earth: Narwhal",
+   "url": "https://www.oneearth.org/species-of-the-week-narwhal/"
+  },
+  {
+   "nama": "Discover Wildlife: Narwhal guide",
+   "url": "https://www.discoverwildlife.com/animal-facts/mammals/narwhal-guide"
+  },
+  {
+   "nama": "Wikipedia: Polar night",
+   "url": "https://en.wikipedia.org/wiki/Polar_night"
+  },
+  {
+   "nama": "Wikipedia: Midnight sun",
+   "url": "https://en.wikipedia.org/wiki/Midnight_sun"
+  },
+  {
+   "nama": "Polar Frontiers: Midnight Sun and Polar Night",
+   "url": "https://polarfrontiers.com/articles/midnight-sun-polar-night/"
+  }
+ ],
+ "cek_bahasa": {
+  "status": "lolos",
+  "catatan": [
+   "American English; simple sentences for ages 4-10; -128°F, 98%/1+ mile, 4 feet, -58°F, 10 feet consistent across lines, cards and description",
+   "No comment prompts and no subscribe call inside the story; no brands",
+   "Aurora lines are scene color only, no numeric claims; huddle heat-saving percentages left out because sources disagree"
+  ]
+ },
+ "baris": [
+  {
+   "adegan": "bumi",
+   "siapa": "narrator",
+   "teks": "At the very top and bottom of our planet, there are two giant frozen lands. They are called the Arctic and Antarctica."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "Bubbles, I just made hot cocoa and packed my warmest hat. I feel like today is going to be chilly!"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "You guessed it, Glitchy! Today is a Polar Adventure. I built us a super fast snow sled!"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "A snow sled? Yay! Let me zip up my coat to my nose.",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "Hold on tight. Our first stop is Antarctica, the very bottom of the world!"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "Whoosh! The sled slides across the sparkling snow. Everything is white, as far as they can see."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "glitchy",
+   "teks": "Brrr! My nose feels like an ice cube already!",
+   "ekspresi": "pucker"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "That is because Antarctica is the coldest place on Earth. Let me tell you something amazing."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "In 1983, a station in Antarctica measured the coldest air ever recorded on Earth. It was about -128 degrees Fahrenheit!",
+   "kartu": {
+    "besar": "-128°F",
+    "kecil": "the coldest temperature ever recorded on Earth 🥶"
+   }
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "Minus one hundred twenty-eight? My hot cocoa would turn into a cocoa popsicle!",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "Look down, Glitchy. The ground under your boots is not ground at all. It is thick, thick ice."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "About 98 percent of Antarctica is covered with ice. On average, that ice is more than a mile thick!",
+   "kartu": {
+    "besar": "1+ mile",
+    "kecil": "the average thickness of Antarctica's ice 🧊"
+   }
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "A mile of ice? That is like stacking a thousand freezers on top of each other!"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "Even more, Glitchy! Now let's play a game. It's time for a mystery box!"
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "glitchy",
+   "teks": "Mystery box time! Bubbles, I hear little flipper sounds inside. Flap, flap, flap!"
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "bubbles",
+   "teks": "Ooh, give us a clue, Narrator!",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "narrator",
+   "teks": "Clue one. I am a bird, but I cannot fly in the sky.",
+   "kartu": {
+    "besar": "Clue 1",
+    "kecil": "A bird that cannot fly 🐦"
+   }
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "narrator",
+   "teks": "Clue two. I swim like a rocket and slide on my belly across the snow.",
+   "kartu": {
+    "besar": "Clue 2",
+    "kecil": "I slide on my belly ❄️"
+   }
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "glitchy",
+   "teks": "A bird that swims and slides? That is the silliest bird ever!",
+   "ekspresi": "pucker"
+  },
+  {
+   "adegan": "tebak",
+   "siapa": "narrator",
+   "teks": "Clue three. I wear a black and white suit, and my dad keeps my egg warm on his feet.",
+   "kartu": {
+    "besar": "Clue 3",
+    "kecil": "Dad keeps my egg warm 🥚"
+   }
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "narrator",
+   "teks": "It's an emperor penguin!",
+   "ekspresi": "wow",
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "Emperor penguins are the biggest penguins. They are about 4 feet tall, like a six-year-old kid!",
+   "kartu": {
+    "besar": "4 feet",
+    "kecil": "how tall an emperor penguin is 🐧"
+   },
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "glitchy",
+   "teks": "Hello, penguin! Aren't you cold in all this snow?",
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "They have a secret. Penguins stand close together in a huddle, and they take turns standing in the warm middle.",
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "narrator",
+   "teks": "The penguins on the cold edge slowly move toward the middle. Then somebody else takes a turn on the edge. Everybody stays warm!",
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "glitchy",
+   "teks": "That is the best teamwork ever. I want to join the huddle!",
+   "ekspresi": "wow",
+   "hewan": "penguin"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "Good idea, because look at the sky. The wind is starting to blow."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "Whooosh! A snowstorm swirls around them. White snow is flying everywhere, and the sled spins in a circle."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "glitchy",
+   "teks": "Bubbles! I can't see anything! It's all white!",
+   "ekspresi": "pucker"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "Don't worry, Glitchy. Let's do what the penguins do. Stand close to me, and we'll stay warm together."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "Glitchy and Bubbles snuggle up tight. Soon the wind gets quieter, and the snow stops swirling."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "It worked! Huddling really is magic. Thank you, penguins!",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "Great job, Glitchy. Now let's zoom to the other end of the world. Next stop, the Arctic!"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "The sled zooms and zooms, and the snow here looks different. This is the Arctic, at the very top of the world."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "glitchy",
+   "teks": "Look, Bubbles! Something fluffy and white is hiding in the snow. Can you see it?"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "narrator",
+   "teks": "It's an Arctic fox! Its thick white fur makes it almost invisible in the snow.",
+   "ekspresi": "wow",
+   "hewan": "rubahArktik"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "An Arctic fox can stay warm in cold as low as about -58 degrees Fahrenheit!",
+   "kartu": {
+    "besar": "-58°F",
+    "kecil": "how cold an Arctic fox can handle ❄️"
+   },
+   "hewan": "rubahArktik"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "glitchy",
+   "teks": "Wow! Its fur is like the fluffiest blanket ever!",
+   "hewan": "rubahArktik"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "Its winter fur is thick and long. In summer the fox changes to brown-gray fur, so it can hide in the rocks.",
+   "hewan": "rubahArktik"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "narrator",
+   "teks": "The fox curls up and tucks its fluffy tail around its face, like a cozy scarf.",
+   "hewan": "rubahArktik"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "A tail scarf! Bubbles, can you make me one of those?"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "Maybe later. Now, hop on the sled! There is a very special animal under the water."
+  },
+  {
+   "adegan": "bawahlaut",
+   "siapa": "narrator",
+   "teks": "Splash! Under the icy water, a whale swims slowly past with a long, spiral spike on its head."
+  },
+  {
+   "adegan": "bawahlaut",
+   "siapa": "glitchy",
+   "teks": "A unicorn whale! I knew unicorns were real!",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "That is a narwhal, Glitchy! The spike is called a tusk. It is really a very long tooth.",
+   "hewan": "narwhal"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "narrator",
+   "teks": "A narwhal's tusk can grow to nearly 10 feet long. That is almost as tall as a basketball hoop!",
+   "kartu": {
+    "besar": "10 feet",
+    "kecil": "a narwhal's longest tusks are nearly this long 📏"
+   },
+   "hewan": "narwhal"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "glitchy",
+   "teks": "A tooth as tall as a basketball hoop? I will never complain about brushing again!",
+   "hewan": "narwhal"
+  },
+  {
+   "adegan": "hewan",
+   "siapa": "bubbles",
+   "teks": "Narwhals live in the cold Arctic sea, so keeping the ocean clean helps them stay safe.",
+   "hewan": "narwhal"
+  },
+  {
+   "adegan": "luarangkasa",
+   "siapa": "narrator",
+   "teks": "Back on the sled, the sky turns dark. But it is not nighttime. It is the long polar night."
+  },
+  {
+   "adegan": "tatasurya",
+   "siapa": "bubbles",
+   "teks": "Earth is tilted a little bit as it goes around the Sun. Near the North Pole, that means the Sun stays hidden for months in winter.",
+   "kartu": {
+    "besar": "Months",
+    "kecil": "the Sun can stay hidden near the poles 🌍"
+   }
+  },
+  {
+   "adegan": "bumi",
+   "siapa": "narrator",
+   "teks": "Near the poles, the Sun can stay hidden for a very long time. In summer, it does the opposite. The Sun doesn't set for weeks!"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "No sunset for weeks? When do the animals go to sleep?"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "bubbles",
+   "teks": "They sleep whenever they feel sleepy, Glitchy. The sky glows with soft, colorful lights up here."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "Green and pink lights dance in the sky above the snow. It is a beautiful way to end the day."
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "glitchy",
+   "teks": "This is the prettiest sky I have ever seen. I never want to go home!",
+   "ekspresi": "wow"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "But your hot cocoa is waiting at home, Glitchy. And our sled is almost out of energy."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "Okay! Let's go home. But first, thank you, Arctic and Antarctica, for the best adventure!"
+  },
+  {
+   "adegan": "kutub",
+   "siapa": "narrator",
+   "teks": "With a big whoosh, the snow sled zooms away. Soon the icy land shrinks behind them."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "Let's remember what we learned. Antarctica is the coldest place on Earth, and its ice is more than a mile thick."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "Penguins huddle and take turns to stay warm. Arctic foxes have fluffy white fur, and narwhals have giant tusks."
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "And near the poles, the Sun can hide for months. All of these animals are experts at living in the cold!"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "glitchy",
+   "teks": "Brrr, I am home. Now it's time for my hot cocoa. Wait, it's cold! It turned into a cocoa popsicle!",
+   "ekspresi": "pucker"
+  },
+  {
+   "adegan": "dekat",
+   "siapa": "bubbles",
+   "teks": "Hee hee! Let's warm it up. And let's always take good care of the snow and ice, so polar animals stay safe."
+  },
+  {
+   "adegan": "bumi",
+   "siapa": "narrator",
+   "teks": "The polar lands may be far away, but we can take care of them. Turning off lights we don't need helps our planet stay cool."
+  }
+ ],
+ "poster": "video/episode/2026-12-26.jpg",
+ "video_durasi": 470.22,
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2026-12-26/glitchplay-kids-2026-12-26.mp4",
+ "postdun": {
+  "post": "c348d07b-1886-42a2-85d7-f66b3bbb1f7f",
+  "t": "2026-12-21T13:33:00+07:00",
+  "status": "terjadwal",
+  "jam": "2026-12-26T21:00:00+07:00"
+ }
 }

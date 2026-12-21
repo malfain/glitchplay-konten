@@ -1,151 +1,157 @@
 {
-  "tanggal": "2026-12-22",
-  "items": [
+ "tanggal": "2026-12-22",
+ "items": [
+  {
+   "id": "how-penguins-stay-warm",
+   "format": "musiman",
+   "seri": "Glitchy's Big Questions",
+   "judul": "How Do Penguins Stay Warm?",
+   "baris": [
     {
-      "id": "how-penguins-stay-warm",
-      "format": "musiman",
-      "seri": "Glitchy's Big Questions",
-      "judul": "How Do Penguins Stay Warm?",
-      "baris": [
-        {
-          "adegan": "dekat",
-          "siapa": "glitchy",
-          "teks": "Brrr! It is so cold! Bubbles, how do penguins stay warm in the snow?"
-        },
-        {
-          "adegan": "kutub",
-          "siapa": "narrator",
-          "teks": "Emperor penguins live in Antarctica. It can get as cold as about -76°F there!",
-          "kartu": {
-            "besar": "-76°F",
-            "kecil": "how cold it can get for emperor penguins ❄️"
-          }
-        },
-        {
-          "adegan": "hewan",
-          "siapa": "bubbles",
-          "teks": "An emperor penguin is about 4 feet tall. It has some clever tricks to stay cozy.",
-          "kartu": {
-            "besar": "4 feet",
-            "kecil": "how tall an emperor penguin is 🐧"
-          },
-          "hewan": "penguin"
-        },
-        {
-          "adegan": "kutub",
-          "siapa": "bubbles",
-          "teks": "Trick one: thick feathers that overlap like roof tiles. Penguins also spread oil on them to keep water out."
-        },
-        {
-          "adegan": "dekat",
-          "siapa": "glitchy",
-          "teks": "So its feathers are a puffy winter coat with a raincoat on top!",
-          "ekspresi": "wow"
-        },
-        {
-          "adegan": "kutub",
-          "siapa": "narrator",
-          "teks": "Trick two: a big huddle! Penguins stand close together in a cozy group."
-        },
-        {
-          "adegan": "hewan",
-          "siapa": "bubbles",
-          "teks": "And they take turns! Penguins on the cold edge slowly move to the warm middle.",
-          "hewan": "penguin"
-        },
-        {
-          "adegan": "hewan",
-          "siapa": "narrator",
-          "teks": "Penguin dads also keep one egg warm on top of their feet, under a soft flap of feathery skin.",
-          "kartu": {
-            "besar": "1 egg",
-            "kecil": "kept warm on dad's feet 🥚"
-          },
-          "hewan": "penguin"
-        },
-        {
-          "adegan": "dekat",
-          "siapa": "glitchy",
-          "teks": "Penguin dads are so brave! I only have one scarf!",
-          "ekspresi": "wow"
-        },
-        {
-          "adegan": "kutub",
-          "siapa": "bubbles",
-          "teks": "Teamwork keeps them toasty. Glitchy, why are you hugging that snowman?"
-        },
-        {
-          "adegan": "dekat",
-          "siapa": "glitchy",
-          "teks": "He looked cold! Let's keep snow and ice safe, so penguins always have a warm home."
-        }
-      ],
-      "penutup": {
-        "besar": "Which snowy animal should Glitchy meet next?",
-        "pil": "See you next time! 👋",
-        "kecil": "Subscribe for more fun facts ⭐"
-      },
-      "youtube": {
-        "judul": "How Do Penguins Stay Warm in the Snow? 🐧❄️ | Glitchy's Big Questions #Shorts",
-        "deskripsi": "Glitchy and Bubbles find out how emperor penguins stay cozy in the freezing snow.\n\n❄️ It can get as cold as about -76°F where emperor penguins live\n🐧 An emperor penguin is about 4 feet tall\n🪶 Thick, oily feathers keep out the cold and the water\n🤝 Penguins huddle together and take turns in the warm middle\n🥚 Dads keep one egg warm on top of their feet\n\nFind out next time! 👋\n#kids #learning #funfacts #penguins #winter #glitchplaykids",
-        "tags": [
-          "how do penguins stay warm",
-          "penguins for kids",
-          "emperor penguin",
-          "winter for kids",
-          "animals for kids",
-          "fun facts for kids",
-          "learning for kids",
-          "glitchplay kids"
-        ],
-        "made_for_kids": true,
-        "channel": "Glitchplay Kids"
-      },
-      "sumber": [
-        {
-          "nama": "National Geographic Kids: Emperor Penguin",
-          "url": "https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin"
-        },
-        {
-          "nama": "National Geographic Kids UK: 10 facts about emperor penguins",
-          "url": "https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/"
-        },
-        {
-          "nama": "Australian Antarctic Division: Emperor penguin",
-          "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
-        },
-        {
-          "nama": "Smithsonian Magazine: 14 Fun Facts About Penguins",
-          "url": "https://www.smithsonianmag.com/science-nature/14-fun-facts-about-penguins-41774295/"
-        },
-        {
-          "nama": "Physics World: Huddling emperor penguins",
-          "url": "https://physicsworld.com/a/huddling-emperor-penguins-undergo-phase-transition/"
-        }
-      ],
-      "cek_bahasa": {
-        "status": "lolos",
-        "catatan": [
-          "American English; simple sentences for ages 4-10; -76°F, 4 feet, 1 egg consistent across lines, cards and description; no comment prompts; no brands",
-          "Removed exact huddle heat-saving percentages because sources disagree"
-        ]
-      },
-      "poster": "video/cerita/2026-12-22/01-how-penguins-stay-warm.jpg",
-      "video_durasi": 84.14,
-      "naskah_vo": [
-        "Glitchy: Brrr! It is so cold! Bubbles, how do penguins stay warm in the snow?",
-        "Narrator: Emperor penguins live in Antarctica. It can get as cold as about -76°F there!",
-        "Bubbles: An emperor penguin is about 4 feet tall. It has some clever tricks to stay cozy.",
-        "Bubbles: Trick one: thick feathers that overlap like roof tiles. Penguins also spread oil on them to keep water out.",
-        "Glitchy: So its feathers are a puffy winter coat with a raincoat on top!",
-        "Narrator: Trick two: a big huddle! Penguins stand close together in a cozy group.",
-        "Bubbles: And they take turns! Penguins on the cold edge slowly move to the warm middle.",
-        "Narrator: Penguin dads also keep one egg warm on top of their feet, under a soft flap of feathery skin.",
-        "Glitchy: Penguin dads are so brave! I only have one scarf!",
-        "Bubbles: Teamwork keeps them toasty. Glitchy, why are you hugging that snowman?",
-        "Glitchy: He looked cold! Let's keep snow and ice safe, so penguins always have a warm home."
-      ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-22/kids-2026-12-22-01-how-penguins-stay-warm.mp4"
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Brrr! It is so cold! Bubbles, how do penguins stay warm in the snow?"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "narrator",
+     "teks": "Emperor penguins live in Antarctica. It can get as cold as about -76°F there!",
+     "kartu": {
+      "besar": "-76°F",
+      "kecil": "how cold it can get for emperor penguins ❄️"
+     }
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "bubbles",
+     "teks": "An emperor penguin is about 4 feet tall. It has some clever tricks to stay cozy.",
+     "kartu": {
+      "besar": "4 feet",
+      "kecil": "how tall an emperor penguin is 🐧"
+     },
+     "hewan": "penguin"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "Trick one: thick feathers that overlap like roof tiles. Penguins also spread oil on them to keep water out."
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "So its feathers are a puffy winter coat with a raincoat on top!",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "narrator",
+     "teks": "Trick two: a big huddle! Penguins stand close together in a cozy group."
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "bubbles",
+     "teks": "And they take turns! Penguins on the cold edge slowly move to the warm middle.",
+     "hewan": "penguin"
+    },
+    {
+     "adegan": "hewan",
+     "siapa": "narrator",
+     "teks": "Penguin dads also keep one egg warm on top of their feet, under a soft flap of feathery skin.",
+     "kartu": {
+      "besar": "1 egg",
+      "kecil": "kept warm on dad's feet 🥚"
+     },
+     "hewan": "penguin"
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "Penguin dads are so brave! I only have one scarf!",
+     "ekspresi": "wow"
+    },
+    {
+     "adegan": "kutub",
+     "siapa": "bubbles",
+     "teks": "Teamwork keeps them toasty. Glitchy, why are you hugging that snowman?"
+    },
+    {
+     "adegan": "dekat",
+     "siapa": "glitchy",
+     "teks": "He looked cold! Let's keep snow and ice safe, so penguins always have a warm home."
     }
-  ]
+   ],
+   "penutup": {
+    "besar": "Which snowy animal should Glitchy meet next?",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more fun facts ⭐"
+   },
+   "youtube": {
+    "judul": "How Do Penguins Stay Warm in the Snow? 🐧❄️ | Glitchy's Big Questions #Shorts",
+    "deskripsi": "Glitchy and Bubbles find out how emperor penguins stay cozy in the freezing snow.\n\n❄️ It can get as cold as about -76°F where emperor penguins live\n🐧 An emperor penguin is about 4 feet tall\n🪶 Thick, oily feathers keep out the cold and the water\n🤝 Penguins huddle together and take turns in the warm middle\n🥚 Dads keep one egg warm on top of their feet\n\nFind out next time! 👋\n#kids #learning #funfacts #penguins #winter #glitchplaykids",
+    "tags": [
+     "how do penguins stay warm",
+     "penguins for kids",
+     "emperor penguin",
+     "winter for kids",
+     "animals for kids",
+     "fun facts for kids",
+     "learning for kids",
+     "glitchplay kids"
+    ],
+    "made_for_kids": true,
+    "channel": "Glitchplay Kids"
+   },
+   "sumber": [
+    {
+     "nama": "National Geographic Kids: Emperor Penguin",
+     "url": "https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin"
+    },
+    {
+     "nama": "National Geographic Kids UK: 10 facts about emperor penguins",
+     "url": "https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/"
+    },
+    {
+     "nama": "Australian Antarctic Division: Emperor penguin",
+     "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    },
+    {
+     "nama": "Smithsonian Magazine: 14 Fun Facts About Penguins",
+     "url": "https://www.smithsonianmag.com/science-nature/14-fun-facts-about-penguins-41774295/"
+    },
+    {
+     "nama": "Physics World: Huddling emperor penguins",
+     "url": "https://physicsworld.com/a/huddling-emperor-penguins-undergo-phase-transition/"
+    }
+   ],
+   "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+     "American English; simple sentences for ages 4-10; -76°F, 4 feet, 1 egg consistent across lines, cards and description; no comment prompts; no brands",
+     "Removed exact huddle heat-saving percentages because sources disagree"
+    ]
+   },
+   "poster": "video/cerita/2026-12-22/01-how-penguins-stay-warm.jpg",
+   "video_durasi": 84.14,
+   "naskah_vo": [
+    "Glitchy: Brrr! It is so cold! Bubbles, how do penguins stay warm in the snow?",
+    "Narrator: Emperor penguins live in Antarctica. It can get as cold as about -76°F there!",
+    "Bubbles: An emperor penguin is about 4 feet tall. It has some clever tricks to stay cozy.",
+    "Bubbles: Trick one: thick feathers that overlap like roof tiles. Penguins also spread oil on them to keep water out.",
+    "Glitchy: So its feathers are a puffy winter coat with a raincoat on top!",
+    "Narrator: Trick two: a big huddle! Penguins stand close together in a cozy group.",
+    "Bubbles: And they take turns! Penguins on the cold edge slowly move to the warm middle.",
+    "Narrator: Penguin dads also keep one egg warm on top of their feet, under a soft flap of feathery skin.",
+    "Glitchy: Penguin dads are so brave! I only have one scarf!",
+    "Bubbles: Teamwork keeps them toasty. Glitchy, why are you hugging that snowman?",
+    "Glitchy: He looked cold! Let's keep snow and ice safe, so penguins always have a warm home."
+   ],
+   "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-22/kids-2026-12-22-01-how-penguins-stay-warm.mp4",
+   "postdun": {
+    "post": "0a9cb417-1d11-4483-ba61-cff4432ef35b",
+    "t": "2026-12-21T13:33:00+07:00",
+    "status": "terjadwal",
+    "jam": "2026-12-24T07:00:00+07:00"
+   }
+  }
+ ]
 }

@@ -1,244 +1,250 @@
 {
-  "jenis": "kasus",
-  "seri": "Berkas Kasus",
-  "nomor": 7,
-  "dasar": "legenda",
-  "judul": "Sumur Penjaga Kota",
-  "tanggal": "2026-12-22",
-  "dari_riset": 1,
-  "catatan": "Berkas Kasus #07: legenda Sumur Bandung. Klaim hanya dari ringkasan hasil WebSearch; bupati hanya siluet tanpa nama; tanpa korban nyata/orang pribadi.",
-  "suara": {
-    "voice": "Enceladus",
-    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+ "jenis": "kasus",
+ "seri": "Berkas Kasus",
+ "nomor": 7,
+ "dasar": "legenda",
+ "judul": "Sumur Penjaga Kota",
+ "tanggal": "2026-12-22",
+ "dari_riset": 1,
+ "catatan": "Berkas Kasus #07: legenda Sumur Bandung. Klaim hanya dari ringkasan hasil WebSearch; bupati hanya siluet tanpa nama; tanpa korban nyata/orang pribadi.",
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "panel": "sumur_tua",
+   "teks": "Di balik gedung perkantoran di tengah kota, ada sebuah sumur. Airnya katanya tidak pernah kering. Dan katanya, ada yang menjaganya.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.6,
+    "lampu": 0.4
+   }
   },
-  "baris": [
-    {
-      "panel": "sumur_tua",
-      "teks": "Di balik gedung perkantoran di tengah kota, ada sebuah sumur. Airnya katanya tidak pernah kering. Dan katanya, ada yang menjaganya.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.6,
-        "lampu": 0.4
-      }
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Kalau malam sudah sepi, orang bilang ada yang memperhatikan dari dalam sumur.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8,
-        "sekilas": "dalam"
-      }
-    },
-    {
-      "panel": "judul_berkas",
-      "teks": "Berkas kasus nomor tujuh. Sumur penjaga kota.",
-      "kartu": "BERKAS KASUS #07"
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Ini legenda Sumur Bandung, di Jalan Asia Afrika, Kota Bandung, Jawa Barat.",
-      "kartu": "SUMUR BANDUNG",
-      "kartu_sub": "JAWA BARAT",
-      "param": {
-        "waktu": "senja",
-        "kabut": 0.4,
-        "label": "Sumur Bandung"
-      }
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Menurut satu versi cerita, seorang bupati menancapkan lidi ke tanah. Dari lubang bekas lidi itu, memancar air yang sangat jernih.",
-      "param": {
-        "waktu": "senja",
-        "kabut": 0.3,
-        "sosok": "siluet"
-      }
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Di titik itu, ia memerintahkan dibuatkan sumur. Katanya, airnya tidak pernah kering sejak lebih dari dua abad lalu.",
-      "kartu": "SEJAK 1811",
-      "param": {
-        "waktu": "pagi",
-        "kabut": 0.2,
-        "sosok": "siluet"
-      }
-    },
-    {
-      "panel": "papan_saksi",
-      "teks": "Para penutur menyebut, sumur ini dijaga seorang putri dari alam gaib. Namanya Nyimas Dewi Kentring Manik.",
-      "kartu": "LEGENDA",
-      "legenda": {
-        "judul": "PENJAGA SUMUR",
-        "catatan": [
-          "putri penguasa alam gaib",
-          "bertahta di Sumur Bandung",
-          "dikawal Eyang Dipayasa"
-        ]
-      }
-    },
-    {
-      "panel": "papan_saksi",
-      "teks": "Ia ditemani seorang pengawal, Eyang Dipayasa. Sosok serupa juga diceritakan di Situ Cisanti.",
-      "legenda": {
-        "judul": "SOSOK SERUPA",
-        "catatan": [
-          "juga dikenal di Situ Cisanti",
-          "sebagian warga percaya makamnya di kawasan Buniwangi"
-        ]
-      }
-    },
-    {
-      "panel": "papan_bukti",
-      "teks": "Bukti satu. Sumurnya memang ada, di teras belakang sebuah gedung. Bukti dua. Ceritanya hidup dalam tutur warga. Bukti tiga. Sosok serupa disebut di tempat lain, di Situ Cisanti.",
-      "kartu": "BUKTI",
-      "bukti": [
-        {
-          "n": 1,
-          "ikon": "sumur",
-          "label": "SUMUR MASIH ADA"
-        },
-        {
-          "n": 2,
-          "ikon": "buku",
-          "label": "TUTUR WARGA"
-        },
-        {
-          "n": 3,
-          "ikon": "peta",
-          "label": "SITU CISANTI"
-        }
-      ]
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Katanya, kalau malam sunyi, sumur itu terasa seperti sedang menunggu seseorang.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.9,
-        "lampu": 0.3
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori satu: penjaga gaib itu nyata, dan masih berjaga di sana.",
-      "kartu": "TEORI 1",
-      "teori": {
-        "label": "PENJAGA GAIB",
-        "ikon": "hantu",
-        "catatan": "putri alam gaib"
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Tapi tidak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
-      "stempel": "TIDAK TERBUKTI"
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori dua: cerita yang bercabang. Bahkan asal nama Bandung punya banyak versi. Ada yang bilang dari bendung, banding, atau dua perahu yang disatukan.",
-      "kartu": "TEORI 2",
-      "teori": {
-        "label": "BANYAK VERSI",
-        "ikon": "buku",
-        "catatan": "bendung, banding, perahu",
-        "sorot": true
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori tiga: sebatas kepercayaan. Sebagian orang meyakininya, sebagian lagi menganggapnya dongeng.",
-      "kartu": "TEORI 3",
-      "teori": {
-        "label": "KEPERCAYAAN",
-        "ikon": "siluet",
-        "catatan": "tidak semua percaya"
-      }
-    },
-    {
-      "panel": "rekonstruksi_papan",
-      "teks": "Rekonstruksi. Lidi, mata air, sumur, lalu sang penjaga. Kisahnya tumbuh berlapis dari satu penutur ke penutur lain.",
-      "kartu": "REKONSTRUKSI",
-      "riset": {
-        "judul": "Cerita berlapis",
-        "isi": "Versi berbeda-beda. Sumber tidak sepakat soal asal-usulnya."
-      },
-      "peta": {
-        "judul": "Asia Afrika & Cisanti",
-        "titik": "KISAH PENJAGA"
-      }
-    },
-    {
-      "panel": "kesimpulan",
-      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
-      "stempel": "BELUM TERPECAHKAN",
-      "label": "LEGENDA, BUKAN FAKTA"
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Bayangkan kamu berdiri di dekat sumur itu. Lewat tengah malam, kota sudah sunyi.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8
-      }
-    },
-    {
-      "panel": "sumur_tua",
-      "teks": "Lalu dari dalam sumur, ada yang berbisik... sudah lama aku menunggumu.",
-      "bisik": true,
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.9,
-        "lampu": 0.2,
-        "sekilas": "menunggumu"
-      }
-    }
-  ],
-  "sumber": [
-    {
-      "nama": "Legenda Sumur Bandung dan Sosok Nyimas Kentring Manik (iNews)",
-      "url": "https://www.inews.id/regional/jabar/legenda-sumur-bandung-dan-sosok-nyimas-kentring-manik"
-    },
-    {
-      "nama": "Misteri Sumur Bandung di Gedung PLN, Sumber Air Tak Pernah Kering sejak 1811 (Good News From Indonesia)",
-      "url": "https://www.goodnewsfromindonesia.id/indonesiana/sejarah/misteri-sumur-bandung-di-gedung-pln-sumber-air-tak-pernah-kering-sejak-1811"
-    },
-    {
-      "nama": "Sejarah dan Asal-usul Nama Bandung (detikJabar)",
-      "url": "https://www.detik.com/jabar/budaya/d-6302191/sejarah-dan-asal-usul-nama-bandung"
-    },
-    {
-      "nama": "Legenda Asal Usul Nama Kota Bandung (Good News From Indonesia)",
-      "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/legenda-asal-usul-nama-kota-bandung-berasal-dari-bekas-area-lava-panas-di-masa-lalu"
-    }
-  ],
-  "akhir": {
-    "big": "Kalau sumur itu memanggilmu... *kamu mendekat?*",
-    "channel": "Glitchplay Mistis",
-    "tagline": "Berkas kasus berikutnya segera dibuka",
-    "sub": "Glitchplay Mistis"
+  {
+   "panel": "sumur_tua",
+   "teks": "Kalau malam sudah sepi, orang bilang ada yang memperhatikan dari dalam sumur.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8,
+    "sekilas": "dalam"
+   }
   },
-  "youtube": {
-    "judul": "Sumur Penjaga Kota 🔎 Berkas Kasus #07 | Legenda Sumur Bandung",
-    "made_for_kids": false,
-    "channel": "Glitchplay Mistis",
-    "deskripsi": "Di tengah kota Bandung ada sebuah sumur yang katanya tidak pernah kering dan dijaga sosok dari alam gaib. Berkas Kasus #07 menelusuri legenda Sumur Bandung dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Sumur Bandung dan Sosok Nyimas Kentring Manik (iNews)\n- Misteri Sumur Bandung di Gedung PLN, Sumber Air Tak Pernah Kering sejak 1811 (Good News From Indonesia)\n- Sejarah dan Asal-usul Nama Bandung (detikJabar)\n- Legenda Asal Usul Nama Kota Bandung (Good News From Indonesia)\n\n#legenda #mitos #sumurbandung #berkaskasus #misteri #glitchplaymistis"
+  {
+   "panel": "judul_berkas",
+   "teks": "Berkas kasus nomor tujuh. Sumur penjaga kota.",
+   "kartu": "BERKAS KASUS #07"
   },
-  "tiktok": {
-    "caption": "Di tengah kota ada sumur yang katanya tak pernah kering, dan dijaga sesuatu. 🔎 Berkas Kasus #07: Legenda Sumur Bandung.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #sumurbandung #berkaskasus #ceritahoror #fyp"
+  {
+   "panel": "sumur_tua",
+   "teks": "Ini legenda Sumur Bandung, di Jalan Asia Afrika, Kota Bandung, Jawa Barat.",
+   "kartu": "SUMUR BANDUNG",
+   "kartu_sub": "JAWA BARAT",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.4,
+    "label": "Sumur Bandung"
+   }
   },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
+  {
+   "panel": "sumur_tua",
+   "teks": "Menurut satu versi cerita, seorang bupati menancapkan lidi ke tanah. Dari lubang bekas lidi itu, memancar air yang sangat jernih.",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.3,
+    "sosok": "siluet"
+   }
+  },
+  {
+   "panel": "sumur_tua",
+   "teks": "Di titik itu, ia memerintahkan dibuatkan sumur. Katanya, airnya tidak pernah kering sejak lebih dari dua abad lalu.",
+   "kartu": "SEJAK 1811",
+   "param": {
+    "waktu": "pagi",
+    "kabut": 0.2,
+    "sosok": "siluet"
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Para penutur menyebut, sumur ini dijaga seorang putri dari alam gaib. Namanya Nyimas Dewi Kentring Manik.",
+   "kartu": "LEGENDA",
+   "legenda": {
+    "judul": "PENJAGA SUMUR",
     "catatan": [
-      "dasar legenda; 4 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
-      "Klaim: Sumur Bandung di Jl. Asia Afrika; versi bupati menancapkan lidi lalu memancar air jernih; sumur dibuat atas perintah bupati; air tak kering sejak 1811/lebih dari dua abad; dijaga Nyimas Dewi Kentring Manik dengan pengawal Eyang Dipayasa; sosok serupa di Situ Cisanti; sebagian warga percaya makamnya di Buniwangi; asal nama Bandung (bendung/banding/dua perahu) tidak disepakati.",
-      "Bupati hanya siluet tanpa nama; tanpa korban nyata/orang pribadi; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; 18 baris, 268 kata; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (legenda sumur baru)."
+     "putri penguasa alam gaib",
+     "bertahta di Sumur Bandung",
+     "dikawal Eyang Dipayasa"
     ]
+   }
   },
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-22/mistis-kasus-2026-12-22-youtube.mp4",
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-22/mistis-kasus-2026-12-22-tiktok.mp4",
-  "thumb": "video/horor/kasus-2026-12-22.png",
-  "video_durasi": 172.91
+  {
+   "panel": "papan_saksi",
+   "teks": "Ia ditemani seorang pengawal, Eyang Dipayasa. Sosok serupa juga diceritakan di Situ Cisanti.",
+   "legenda": {
+    "judul": "SOSOK SERUPA",
+    "catatan": [
+     "juga dikenal di Situ Cisanti",
+     "sebagian warga percaya makamnya di kawasan Buniwangi"
+    ]
+   }
+  },
+  {
+   "panel": "papan_bukti",
+   "teks": "Bukti satu. Sumurnya memang ada, di teras belakang sebuah gedung. Bukti dua. Ceritanya hidup dalam tutur warga. Bukti tiga. Sosok serupa disebut di tempat lain, di Situ Cisanti.",
+   "kartu": "BUKTI",
+   "bukti": [
+    {
+     "n": 1,
+     "ikon": "sumur",
+     "label": "SUMUR MASIH ADA"
+    },
+    {
+     "n": 2,
+     "ikon": "buku",
+     "label": "TUTUR WARGA"
+    },
+    {
+     "n": 3,
+     "ikon": "peta",
+     "label": "SITU CISANTI"
+    }
+   ]
+  },
+  {
+   "panel": "sumur_tua",
+   "teks": "Katanya, kalau malam sunyi, sumur itu terasa seperti sedang menunggu seseorang.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.9,
+    "lampu": 0.3
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori satu: penjaga gaib itu nyata, dan masih berjaga di sana.",
+   "kartu": "TEORI 1",
+   "teori": {
+    "label": "PENJAGA GAIB",
+    "ikon": "hantu",
+    "catatan": "putri alam gaib"
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Tapi tidak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
+   "stempel": "TIDAK TERBUKTI"
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori dua: cerita yang bercabang. Bahkan asal nama Bandung punya banyak versi. Ada yang bilang dari bendung, banding, atau dua perahu yang disatukan.",
+   "kartu": "TEORI 2",
+   "teori": {
+    "label": "BANYAK VERSI",
+    "ikon": "buku",
+    "catatan": "bendung, banding, perahu",
+    "sorot": true
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori tiga: sebatas kepercayaan. Sebagian orang meyakininya, sebagian lagi menganggapnya dongeng.",
+   "kartu": "TEORI 3",
+   "teori": {
+    "label": "KEPERCAYAAN",
+    "ikon": "siluet",
+    "catatan": "tidak semua percaya"
+   }
+  },
+  {
+   "panel": "rekonstruksi_papan",
+   "teks": "Rekonstruksi. Lidi, mata air, sumur, lalu sang penjaga. Kisahnya tumbuh berlapis dari satu penutur ke penutur lain.",
+   "kartu": "REKONSTRUKSI",
+   "riset": {
+    "judul": "Cerita berlapis",
+    "isi": "Versi berbeda-beda. Sumber tidak sepakat soal asal-usulnya."
+   },
+   "peta": {
+    "judul": "Asia Afrika & Cisanti",
+    "titik": "KISAH PENJAGA"
+   }
+  },
+  {
+   "panel": "kesimpulan",
+   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+   "stempel": "BELUM TERPECAHKAN",
+   "label": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "panel": "sumur_tua",
+   "teks": "Bayangkan kamu berdiri di dekat sumur itu. Lewat tengah malam, kota sudah sunyi.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8
+   }
+  },
+  {
+   "panel": "sumur_tua",
+   "teks": "Lalu dari dalam sumur, ada yang berbisik... sudah lama aku menunggumu.",
+   "bisik": true,
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.9,
+    "lampu": 0.2,
+    "sekilas": "menunggumu"
+   }
+  }
+ ],
+ "sumber": [
+  {
+   "nama": "Legenda Sumur Bandung dan Sosok Nyimas Kentring Manik (iNews)",
+   "url": "https://www.inews.id/regional/jabar/legenda-sumur-bandung-dan-sosok-nyimas-kentring-manik"
+  },
+  {
+   "nama": "Misteri Sumur Bandung di Gedung PLN, Sumber Air Tak Pernah Kering sejak 1811 (Good News From Indonesia)",
+   "url": "https://www.goodnewsfromindonesia.id/indonesiana/sejarah/misteri-sumur-bandung-di-gedung-pln-sumber-air-tak-pernah-kering-sejak-1811"
+  },
+  {
+   "nama": "Sejarah dan Asal-usul Nama Bandung (detikJabar)",
+   "url": "https://www.detik.com/jabar/budaya/d-6302191/sejarah-dan-asal-usul-nama-bandung"
+  },
+  {
+   "nama": "Legenda Asal Usul Nama Kota Bandung (Good News From Indonesia)",
+   "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/legenda-asal-usul-nama-kota-bandung-berasal-dari-bekas-area-lava-panas-di-masa-lalu"
+  }
+ ],
+ "akhir": {
+  "big": "Kalau sumur itu memanggilmu... *kamu mendekat?*",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Berkas kasus berikutnya segera dibuka",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Sumur Penjaga Kota 🔎 Berkas Kasus #07 | Legenda Sumur Bandung",
+  "made_for_kids": false,
+  "channel": "Glitchplay Mistis",
+  "deskripsi": "Di tengah kota Bandung ada sebuah sumur yang katanya tidak pernah kering dan dijaga sosok dari alam gaib. Berkas Kasus #07 menelusuri legenda Sumur Bandung dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Sumur Bandung dan Sosok Nyimas Kentring Manik (iNews)\n- Misteri Sumur Bandung di Gedung PLN, Sumber Air Tak Pernah Kering sejak 1811 (Good News From Indonesia)\n- Sejarah dan Asal-usul Nama Bandung (detikJabar)\n- Legenda Asal Usul Nama Kota Bandung (Good News From Indonesia)\n\n#legenda #mitos #sumurbandung #berkaskasus #misteri #glitchplaymistis"
+ },
+ "tiktok": {
+  "caption": "Di tengah kota ada sumur yang katanya tak pernah kering, dan dijaga sesuatu. 🔎 Berkas Kasus #07: Legenda Sumur Bandung.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #sumurbandung #berkaskasus #ceritahoror #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "dasar legenda; 4 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+   "Klaim: Sumur Bandung di Jl. Asia Afrika; versi bupati menancapkan lidi lalu memancar air jernih; sumur dibuat atas perintah bupati; air tak kering sejak 1811/lebih dari dua abad; dijaga Nyimas Dewi Kentring Manik dengan pengawal Eyang Dipayasa; sosok serupa di Situ Cisanti; sebagian warga percaya makamnya di Buniwangi; asal nama Bandung (bendung/banding/dua perahu) tidak disepakati.",
+   "Bupati hanya siluet tanpa nama; tanpa korban nyata/orang pribadi; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; 18 baris, 268 kata; judul <100; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (legenda sumur baru)."
+  ]
+ },
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-22/mistis-kasus-2026-12-22-youtube.mp4",
+ "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-22/mistis-kasus-2026-12-22-tiktok.mp4",
+ "thumb": "video/horor/kasus-2026-12-22.png",
+ "video_durasi": 172.91,
+ "postdun": {
+  "post": "1b9222b9-b199-4812-9757-45aaeccdc245",
+  "t": "2026-12-21T13:33:00+07:00",
+  "status": "terjadwal",
+  "jam": "2026-12-22T19:00:00+07:00"
+ }
 }
