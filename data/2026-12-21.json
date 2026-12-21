@@ -143,7 +143,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-01-pedoman-baru-eshop-game-asal-jadi-dan-ti.mp4",
       "poster": "video/2026-12-21/01-pedoman-baru-eshop-game-asal-jadi-dan-ti.jpg",
       "video_durasi": 32.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "e29bd209-b5c1-458b-ac75-30ea57f2f83b",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -287,7 +293,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-02-laufey-sekuel-kratos-dikabarkan-paling-b.mp4",
       "poster": "video/2026-12-21/02-laufey-sekuel-kratos-dikabarkan-paling-b.jpg",
       "video_durasi": 31.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "6df879b3-e39f-4098-82a2-19d784a43e5d",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T19:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -435,7 +447,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-03-s1mple-dan-bc-game-juara-zowie-extremesl.mp4",
       "poster": "video/2026-12-21/03-s1mple-dan-bc-game-juara-zowie-extremesl.jpg",
       "video_durasi": 28.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "aee2d073-bc74-4165-8d8e-7b1a3d5c0e71",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T21:15:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -584,7 +602,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-04-cast-n-chill-warhounds-dan-die-in-the-du.mp4",
       "poster": "video/2026-12-21/04-cast-n-chill-warhounds-dan-die-in-the-du.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "529392d2-649e-42b0-a153-42a8cbb4ca06",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -733,7 +757,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/glitch-05-wuthering-waves-4-0-rilis-22-desember-ba.mp4",
       "poster": "video/2026-12-21/05-wuthering-waves-4-0-rilis-22-desember-ba.jpg",
       "video_durasi": 29.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a7a2e67b-6ca4-4b0a-a98e-626887d8e92c",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -792,7 +822,13 @@
       "foto_slides": [
         "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta.jpg",
         "video/2026-12-21/06-lego-party-marvel-cosmic-invasion-dan-ta-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "01cb8a28-c3ef-4fc6-87d3-c5acca3f5110",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T11:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -848,7 +884,13 @@
       "foto_slides": [
         "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di.jpg",
         "video/2026-12-21/07-line-up-evos-musim-depan-bocor-skylar-di-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "1ebd509d-59e5-4121-bb0a-fea48c5de6b5",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T13:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -907,7 +949,13 @@
       "foto_slides": [
         "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k.jpg",
         "video/2026-12-21/08-remake-bioshock-tembus-1-juta-wishlist-k-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "42f44501-3c41-402d-963c-9429dc77e814",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T15:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -958,7 +1006,13 @@
       "foto_slides": [
         "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset.jpg",
         "video/2026-12-21/09-bocoran-pearl-dikabarkan-gantikan-sunset-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "da3b85f2-518f-48a1-a7dc-0f70f0baef89",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T18:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1017,7 +1071,13 @@
       "foto_slides": [
         "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6.jpg",
         "video/2026-12-21/10-bos-sony-belum-perlu-agresif-dorong-ps6-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "e441b09e-40f9-4422-95a7-2e72f6442e52",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T22:00:00+07:00"
+      }
     }
   ]
 }

@@ -442,7 +442,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-01-para-nabi-eps-22-nabi-syu-aib-a-s-dan-ka.mp4",
       "poster": "video/sirah/2026-12-21/01-para-nabi-eps-22-nabi-syu-aib-a-s-dan-ka.jpg",
       "video_durasi": 106.7,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ab0497d3-969c-44c3-a8f4-1db9c7a51a71",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T09:00:00+07:00"
+      }
     },
     {
       "episode": 23,
@@ -917,7 +923,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-02-para-nabi-eps-23-bayi-nabi-musa-a-s-diha.mp4",
       "poster": "video/sirah/2026-12-21/02-para-nabi-eps-23-bayi-nabi-musa-a-s-diha.jpg",
       "video_durasi": 110.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "fd8d8f6b-d94a-4b24-8851-dd70b02d5141",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T12:30:00+07:00"
+      }
     },
     {
       "episode": 24,
@@ -1433,7 +1445,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-21/sirah-03-para-nabi-eps-24-nabi-musa-a-s-ke-madyan.mp4",
       "poster": "video/sirah/2026-12-21/03-para-nabi-eps-24-nabi-musa-a-s-ke-madyan.jpg",
       "video_durasi": 137.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "3bd5e925-74a2-4951-bc3f-89fd6baa4ace",
+        "t": "2026-12-21T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-21T18:30:00+07:00"
+      }
     }
   ]
 }
