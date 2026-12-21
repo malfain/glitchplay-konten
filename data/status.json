@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-21",
-    "status": "selesai",
-    "started_at": "2026-12-21T06:05:52+07:00",
-    "finished_at": "2026-12-21T06:14:03+07:00"
+    "date": "2026-12-22",
+    "status": "berjalan",
+    "started_at": "2026-12-22T06:05:47+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "5 reel + 5 postingan gambar terbit: eShop Nintendo, Laufey, juara CS2 s1mple, game baru akhir Desember, Wuthering Waves 4.0.",
@@ -17,152 +17,167 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Anak] Shift anak selesai (2 item)",
-      "t": "2026-12-22T05:10:00+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "24 kandidat ditemukan",
-      "t": "2026-12-21T06:07:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-22T06:05:52+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "12 lolos, 12 dibuang",
-      "t": "2026-12-21T06:07:46+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel siap",
-      "t": "2026-12-21T06:13:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2026-12-21T06:13:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-21T06:14:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-21T06:26:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-21T06:10:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-22T05:21:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-21T06:13:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "10 terjadwal (5 reel, 5 gambar)",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 tema, fakta terverifikasi",
-      "t": "2026-12-22T05:09:00+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 naskah siap",
-      "t": "2026-12-22T05:09:53+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Anak] 2 konten anak terbit",
-      "t": "2026-12-22T05:10:00+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "3 kisah nabi + 2 fakta anak terjadwal",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-21T06:05:52+07:00"
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-21T06:05:52+07:00"
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "tt_editor": {
-      "status": "selesai",
-      "aktivitas": "TikTok dijeda",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "Analisa 21 Des: data views kosong",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "Rekomendasi ditulis",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 22 Des (How Do Penguins Stay Warm?) + Episode 3 Polar Adventure",
-      "t": "2026-12-21T12:09:53+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Cek bahasa lolos: Short 22 Des + Episode 26 Des",
-      "t": "2026-12-21T12:09:53+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 episode panjang jadi",
-      "t": "2026-12-21T12:43:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "gk_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek: tidak ada Short baru (narwhal dobel)",
-      "t": "2026-12-21T07:37:24+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus #07 Sumur Penjaga Kota + cerita panjang Klakson Tiga Kali di Jembatan Tua",
-      "t": "2026-12-21T10:11:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus jadi: Sumur Penjaga Kota",
-      "t": "2026-12-21T11:00:27+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek lolos: kasus 2026-12-22 & episode 2026-12-24",
-      "t": "2026-12-21T10:11:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset 2026-12-21: 3 ide (Sumur Bandung, vila tepi danau, klakson jembatan)",
-      "t": "2026-12-21T10:11:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T06:05:47+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-21T06:05:52+07:00"
+      "t": "2026-12-22T06:05:47+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T06:05:52+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2026-12-22T06:05:47+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2026-12-22T06:05:47+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-22T05:21:02+07:00",
       "agen": "asisten",
@@ -447,23 +462,8 @@
       "t": "2026-12-21T06:26:04+07:00",
       "agen": "studio",
       "pesan": "Render video 7/10: Line up EVOS musim depan bocor, Sk"
-    },
-    {
-      "t": "2026-12-21T06:25:59+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: LEGO Party!, Marvel Cosmic Invasio"
-    },
-    {
-      "t": "2026-12-21T06:24:03+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Wuthering Waves 4.0 rilis 22 Desem"
-    },
-    {
-      "t": "2026-12-21T06:22:01+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Cast n Chill, Warhounds, dan Die i"
     }
   ],
-  "updated_at": "2026-12-22T05:21:02+07:00",
+  "updated_at": "2026-12-22T06:05:52+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
