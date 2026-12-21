@@ -496,7 +496,11 @@
           "nama": "Tafsir Thaha ayat 56-76",
           "url": "https://www.spiritualmedicine.my.id/2023/09/tafsir-thaha-ayat-56-76.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-01-para-nabi-eps-25-nabi-musa-dan-harun-a-s.mp4",
+      "poster": "video/sirah/2026-12-22/01-para-nabi-eps-25-nabi-musa-dan-harun-a-s.jpg",
+      "video_durasi": 117.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 26,
@@ -987,7 +991,11 @@
           "nama": "Sejarah Pensyariatan Puasa Asyura - Shahihfiqih",
           "url": "https://shahihfiqih.com/sejarah-pensyariatan-puasa-asyura-10-muharram/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-02-para-nabi-eps-26-laut-terbelah-dan-fir-a.mp4",
+      "poster": "video/sirah/2026-12-22/02-para-nabi-eps-26-laut-terbelah-dan-fir-a.jpg",
+      "video_durasi": 142.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 27,
@@ -1369,7 +1377,11 @@
           "nama": "Surat Az-Zumar Ayat 10 - tafsirweb",
           "url": "https://tafsirweb.com/8672-surat-az-zumar-ayat-10.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-03-para-nabi-eps-27-nabi-dzulkifli-a-s-term.mp4",
+      "poster": "video/sirah/2026-12-22/03-para-nabi-eps-27-nabi-dzulkifli-a-s-term.jpg",
+      "video_durasi": 106.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }

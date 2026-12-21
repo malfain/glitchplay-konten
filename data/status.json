@@ -57,9 +57,9 @@
       "t": "2026-12-21T06:10:03+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 3 video untuk 2026-12-22",
-      "t": "2026-12-22T04:11:59+07:00"
+      "status": "selesai",
+      "aktivitas": "3/3 video jadi, siap di Hasil",
+      "t": "2026-12-22T04:33:40+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -163,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T04:33:40+07:00",
+      "agen": "asisten",
+      "pesan": "3/3 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-22T04:27:28+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 3/3: Para Nabi Eps 27: Nabi Dzulkifli a"
+    },
+    {
+      "t": "2026-12-22T04:19:31+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/3: Para Nabi Eps 26: Laut terbelah da"
+    },
+    {
+      "t": "2026-12-22T04:12:01+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/3: Para Nabi Eps 25: Nabi Musa dan Ha"
+    },
     {
       "t": "2026-12-22T04:11:59+07:00",
       "agen": "asisten",
@@ -442,28 +462,8 @@
       "t": "2026-12-21T06:10:03+07:00",
       "agen": "narator",
       "pesan": "Tulis naskah reel"
-    },
-    {
-      "t": "2026-12-21T06:10:03+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-21T06:07:46+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral, hook, jam posting"
-    },
-    {
-      "t": "2026-12-21T06:07:46+07:00",
-      "agen": "detektif",
-      "pesan": "12 lolos, 12 dibuang"
-    },
-    {
-      "t": "2026-12-21T06:07:44+07:00",
-      "agen": "detektif",
-      "pesan": "Cek fakta 2 sumber tiap kandidat"
     }
   ],
-  "updated_at": "2026-12-22T04:11:59+07:00",
+  "updated_at": "2026-12-22T04:33:40+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
