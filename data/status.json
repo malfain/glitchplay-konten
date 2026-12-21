@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-21T06:14:03+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift Eps 25-27",
+      "t": "2026-12-22T04:05:37+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-21T07:37:24+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-21T06:05:52+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset Eps 25-27 (Musa-Fir'aun)",
+      "t": "2026-12-22T04:05:37+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T04:05:37+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Eps 25-27 (Musa-Fir'aun)"
+    },
+    {
+      "t": "2026-12-22T04:05:37+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift Eps 25-27"
+    },
     {
       "t": "2026-12-21T12:43:24+07:00",
       "agen": "gk_animator",
@@ -452,18 +462,8 @@
       "t": "2026-12-21T05:12:01+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 5 fakta seru unta: punuk berisi le"
-    },
-    {
-      "t": "2026-12-21T05:11:59+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-21"
-    },
-    {
-      "t": "2026-12-21T05:10:06+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai"
     }
   ],
-  "updated_at": "2026-12-21T12:43:24+07:00",
+  "updated_at": "2026-12-22T04:05:37+07:00",
   "kesimpulan_t": "2026-12-21T06:14:03+07:00"
 }
