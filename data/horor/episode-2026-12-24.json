@@ -1,0 +1,341 @@
+{
+ "jenis": "panjang",
+ "versi": 2,
+ "tanggal": "2026-12-24",
+ "tayang": "2026-12-24T21:00:00+07:00",
+ "judul": "Klakson Tiga Kali di Jembatan Tua",
+ "dari_riset": 3,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara Eyang dibacakan tenang dan lirih. Bunyi klakson dibacakan pendek dan dingin. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "bagian": [
+  {
+   "nama": "Pulang kampung",
+   "baris": [
+    {
+     "adegan": "jalan_desa",
+     "teks": "Libur akhir tahun kemarin, aku pulang ke rumah Eyang di kaki bukit. Sampai sekarang aku nggak berani membunyikan klakson tiga kali.",
+     "param": {
+      "hujan": true
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Aku berangkat bareng adikku, Naya. Dua jam naik motor, dan hujan turun rintik-rintik sejak kami keluar dari kota.",
+     "param": {
+      "hujan": true
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Menjelang desa ada jembatan kayu tua di atas sungai. Bentuknya sempit, pagarnya sudah lapuk, dan lampunya cuma satu.",
+     "param": {
+      "hujan": true,
+      "jalan": false
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Naya tiba-tiba menepuk punggungku. Kak, kata Eyang, di jembatan itu klakson dulu sekali. Tanda permisi."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Aku ketawa. Mana ada yang begituan. Tapi biar cepat, aku pencet sekali. Pelan saja."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Rumah Eyang masih sama. Lampu minyak di ruang tamu, dipan ukir, dan jam dinding yang berdetak terlalu keras.",
+     "param": {
+      "jam": [
+       8,
+       10
+      ]
+     }
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Eyang menyambut kami dengan teh hangat. Begitu aku cerita soal jembatan, senyumnya hilang."
+    }
+   ]
+  },
+  {
+   "nama": "Klakson pertama",
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Sekali itu cukup, Nduk, kata Eyang pelan. Jangan pernah tiga kali. Tiga kali itu artinya mengajak."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku mengangguk saja, padahal dalam hati aku sudah memikirkan hal lain. Tadi di jembatan aku memang menekan klakson. Tapi bunyinya terdengar dua kali."
+    },
+    {
+     "adegan": "kamar",
+     "teks": "Malam itu aku tidur sekamar dengan Naya. Hujan masih turun, dan kipas angin tua berderit di langit-langit.",
+     "param": {
+      "mode": "tidur"
+     }
+    },
+    {
+     "adegan": "kamar",
+     "teks": "Jam satu lewat, aku terbangun karena bunyi tin. Jauh sekali, dari arah jembatan.",
+     "beat": [
+      "kaget"
+     ],
+     "param": {
+      "mode": "tidur",
+      "jam": [
+       1,
+       10
+      ]
+     }
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Tin. Tin. Lalu jeda. Lalu tin lagi. Tiga kali, pelan dan teratur, seperti seseorang yang sedang mencoba motor orang lain.",
+     "beat": [
+      "ketuk"
+     ]
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Naya sudah duduk di sampingku. Kak, kamu dengar juga? bisiknya. Aku menutup mulutnya dan kami menunggu sampai subuh."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Aku coba meyakinkan diri sendiri bahwa itu cuma suara motor orang desa yang lewat. Tapi nggak ada satu pun motor yang melintas malam itu."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Pagi harinya, motor kami di halaman basah, padahal terparkir di bawah atap. Ada jejak telapak kaki basah di jok belakang."
+    }
+   ]
+  },
+  {
+   "nama": "Makin dekat",
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku ceritakan semuanya ke Eyang. Beliau cuma menatap cangkirnya lama sekali."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Dulu jembatan itu penuh orang menyeberang, katanya. Ada yang menunggu tumpangan di ujungnya, tapi nggak ada yang pernah lihat siapa."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kalau ada yang membunyikan klakson tiga kali, yang menunggu itu merasa diajak. Dan yang sudah diajak, ikut pulang."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Eyang menambahkan, hampir seperti bergumam sendiri. Yang menunggu itu nggak marah, Nduk. Dia cuma kesepian, dan orang kesepian bisa sangat nekat."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Malam kedua, aku keluar ke teras untuk mengecek motor. Hujan mereda, dan jalan desa kosong sampai ke ujung.",
+     "param": {
+      "hujan": false,
+      "jalan": false
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Di kejauhan, di jembatan itu, satu lampu menyala. Di bawahnya ada seseorang berdiri membelakangi kami, dengan rambut panjang sampai ke pinggang.",
+     "beat": [
+      "muncul"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Aku mengedip, dan sosok itu hilang. Yang tersisa cuma lampu, dan bunyi tin yang pelan, sekali."
+    },
+    {
+     "adegan": "kamar_gelap",
+     "teks": "Aku kembali ke kamar dengan kaki gemetar. Naya sedang tidur, dan di jendela ada embun berbentuk telapak tangan dari luar."
+    }
+   ]
+  },
+  {
+   "nama": "Yang menumpang",
+   "pisah": true,
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Hari ketiga, Naya demam. Dia nggak mau makan, dan terus menatap ke arah jendela dengan mata kosong."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kak, kata Naya lirih, dari kemarin ada yang duduk di belakangku kalau aku boncengan sama kamu. Berat banget."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku merinding. Waktu berangkat aku memang merasa motor lebih berat, tapi kupikir karena tas kami banyak."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Eyang duduk di tepi dipan, memegang tangan Naya. Matanya berkaca-kaca, tapi suaranya tetap tenang."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kalian bukan yang pertama, Nduk. Dulu ibumu juga membunyikan tiga kali. Dia ikut pulang sampai kota, dan baru pergi setelah kami bawa dia kembali."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Kenapa baru bilang sekarang? tanyaku. Eyang menggeleng. Karena kalau kuberitahu, kalian nggak mau datang."
+    }
+   ]
+  },
+  {
+   "nama": "Malam keempat",
+   "baris": [
+    {
+     "adegan": "jalan_desa",
+     "teks": "Malam keempat, kami bertiga berjalan ke jembatan. Eyang membawa lampu minyak, dan Naya kugandeng di sampingku.",
+     "param": {
+      "hujan": true,
+      "jalan": false
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Jembatan itu terasa lebih panjang dari yang kuingat. Kayunya berderit setiap kali kami melangkah."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Di tengah jembatan, lampunya berkedip. Bunyi tin terdengar tepat di belakang telingaku.",
+     "beat": [
+      "kedip"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Eyang menyuruhku maju ke ujung dan membunyikan klakson motor dengan tangan. Cukup satu kali, lalu bilang terima kasih sudah ikut, sampai sini saja."
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Tanganku gemetar, tapi aku menekan klakson. Tin. Satu kali saja.",
+     "beat": [
+      "langkah"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Dari belakangku terdengar napas, sangat dekat, seperti seseorang yang sudah lama berdiri di sana. Lalu terdengar langkah telanjang yang turun dari jok.",
+     "beat": [
+      "langkah"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Terima kasih sudah ikut, kataku dengan suara pecah. Sampai sini saja.",
+     "beat": [
+      "muncul"
+     ]
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Lampu jembatan padam. Di sela hujan, sekilas ada sosok berbaju putih berjalan menjauh ke tengah sungai.",
+     "beat": [
+      "padam",
+      "muncul"
+     ]
+    }
+   ]
+  },
+  {
+   "nama": "Fajar di rumah Eyang",
+   "baris": [
+    {
+     "adegan": "jalan_desa",
+     "teks": "Kami pulang dengan lampu minyak yang masih menyala. Sepanjang jalan nggak ada yang bicara, dan Eyang menggenggam tanganku erat sekali.",
+     "param": {
+      "hujan": false,
+      "jalan": false
+     }
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Subuhnya Naya sembuh. Dia makan dua piring nasi dan tertawa seperti biasa."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Eyang duduk di teras sambil memandang jalan. Wajahnya tampak lega, seperti beban yang lama sudah dilepas."
+    },
+    {
+     "adegan": "kamar",
+     "teks": "Kami pamit pulang ke kota hari itu juga. Aku menyalakan motor, dan kali ini nggak ada beban di jok belakang.",
+     "param": {
+      "mode": "begadang"
+     }
+    },
+    {
+     "adegan": "jalan_desa",
+     "teks": "Waktu melewati jembatan, aku nggak menekan klakson sama sekali. Aku cuma menunduk dan mengucap permisi dalam hati."
+    }
+   ]
+  },
+  {
+   "nama": "Yang ikut pulang",
+   "baris": [
+    {
+     "adegan": "rumah_tua",
+     "teks": "Sebelum berangkat, aku melambaikan tangan ke Eyang. Beliau melambai balik dan berbisik sesuatu yang nggak kudengar."
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Aku berhenti dan bertanya. Eyang menatap ke belakangku, lalu bilang dengan suara sangat pelan.",
+     "beat": [
+      "bisik"
+     ]
+    },
+    {
+     "adegan": "rumah_tua",
+     "teks": "Yang tadi turun dari motormu cuma satu, Nduk. Tapi dulu jumlahnya selalu dua. Yang satunya masih duduk di belakangmu, dan dia belum mau pulang.",
+     "beat": [
+      "bisik",
+      {
+       "jenis": "muncul",
+       "kata": "belakangmu"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "teks": "JANGAN KLAKSON *TIGA KALI!*",
+  "kutipan": "ikut pulang..."
+ },
+ "akhir": {
+  "big": "Kamu bakal *klakson* nggak?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap Kamis malam",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Klakson Tiga Kali di Jembatan Tua 😨 Cerita Horor Malam Jumat",
+  "deskripsi": "Pulang kampung saat libur akhir tahun, dua kakak beradik melewati jembatan kayu tua di dekat desa. Ada satu pantangan kecil yang mereka anggap sepele.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n🔔 Subscribe Glitchplay Mistis, cerita baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #malamjumat #jembatanangker #glitchplaymistis",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "jembatan angker",
+   "malam jumat",
+   "cerita seram",
+   "glitchplay mistis"
+  ],
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Jangan pernah membunyikan klakson tiga kali di jembatan itu. 😨 Cerita fiksi, bukan kisah nyata.\n\n#ceritahoror #horor #ceritaseram #jembatanangker #malamjumat #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "Fiksi orisinal, latar desa Indonesia tanpa nama tempat nyata; plot baru dari nol (bukan kompilasi Short).",
+   "45 baris, 779 kata, 7 bagian, tepat satu 'pisah' (Yang menumpang); adegan/beat/param sesuai tabel; narator tak pernah close-up; hantu hanya sekilas; tanpa gore/agama/SARA.",
+   "Deskripsi & caption menyebut cerita fiksi; judul <100; thumb ada; made_for_kids false."
+  ]
+ }
+}

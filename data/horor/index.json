@@ -1,6 +1,46 @@
 {
   "videos": [
     {
+      "id": "episode-2026-12-24",
+      "file": "data/horor/episode-2026-12-24.json",
+      "jenis": "panjang",
+      "tanggal": "2026-12-24",
+      "judul": "Klakson Tiga Kali di Jembatan Tua",
+      "tayang": "2026-12-24T21:00:00+07:00",
+      "youtube": {
+        "judul": "Klakson Tiga Kali di Jembatan Tua 😨 Cerita Horor Malam Jumat",
+        "deskripsi": "Pulang kampung saat libur akhir tahun, dua kakak beradik melewati jembatan kayu tua di dekat desa. Ada satu pantangan kecil yang mereka anggap sepele.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n🔔 Subscribe Glitchplay Mistis, cerita baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #malamjumat #jembatanangker #glitchplaymistis",
+        "tags": [
+          "cerita horor",
+          "horor indonesia",
+          "jembatan angker",
+          "malam jumat",
+          "cerita seram",
+          "glitchplay mistis"
+        ],
+        "made_for_kids": false
+      },
+      "tiktok": {
+        "caption": "Jangan pernah membunyikan klakson tiga kali di jembatan itu. 😨 Cerita fiksi, bukan kisah nyata.\n\n#ceritahoror #horor #ceritaseram #jembatanangker #malamjumat #fyp"
+      }
+    },
+    {
+      "id": "kasus-2026-12-22",
+      "file": "data/horor/kasus-2026-12-22.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-22",
+      "judul": "Sumur Penjaga Kota",
+      "youtube": {
+        "judul": "Sumur Penjaga Kota 🔎 Berkas Kasus #07 | Legenda Sumur Bandung",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis",
+        "deskripsi": "Di tengah kota Bandung ada sebuah sumur yang katanya tidak pernah kering dan dijaga sosok dari alam gaib. Berkas Kasus #07 menelusuri legenda Sumur Bandung dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Sumur Bandung dan Sosok Nyimas Kentring Manik (iNews)\n- Misteri Sumur Bandung di Gedung PLN, Sumber Air Tak Pernah Kering sejak 1811 (Good News From Indonesia)\n- Sejarah dan Asal-usul Nama Bandung (detikJabar)\n- Legenda Asal Usul Nama Kota Bandung (Good News From Indonesia)\n\n#legenda #mitos #sumurbandung #berkaskasus #misteri #glitchplaymistis"
+      },
+      "tiktok": {
+        "caption": "Di tengah kota ada sumur yang katanya tak pernah kering, dan dijaga sesuatu. 🔎 Berkas Kasus #07: Legenda Sumur Bandung.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #sumurbandung #berkaskasus #ceritahoror #fyp"
+      }
+    },
+    {
       "id": "2026-12-21",
       "file": "data/horor/2026-12-21.json",
       "jenis": "short",
