@@ -1,0 +1,48 @@
+{
+ "tanggal": "2026-12-22",
+ "t": "2026-12-22T07:40:00+07:00",
+ "youtube": {
+  "sirah": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "kids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "gkids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": [],
+   "per_format": {
+    "whatif": null,
+    "animal": null,
+    "versus": null
+   }
+  }
+ },
+ "temuan": [
+  "Berkas data/analisa/youtube.json (pembacaan 22 Desember 06:16 WIB) masih berisi subscriber dan views kosong untuk ketiga channel; kondisi ini sudah berlanjut beberapa hari, sehingga belum ada angka baru.",
+  "Daftar judul tayang tercatat tanpa angka views, sehingga video terlaris dan perbandingan format whatif, animal, dan versus belum dapat ditentukan.",
+  "Belum ada data untuk menilai jam tayang atau topik yang paling diminati penonton."
+ ],
+ "rekomendasi": [
+  {
+   "untuk": "kisah_nabi",
+   "isi": "Pertahankan tiga episode per hari; catat views Para Nabi Eps 1 sampai 27 begitu job pengambil data kembali terisi."
+  },
+  {
+   "untuk": "fakta_anak",
+   "isi": "Pertahankan topik hewan dan tubuh manusia yang gambarnya jelas memuat objek topiknya; hindari gambar pengisi yang tidak berkaitan dengan topik."
+  },
+  {
+   "untuk": "glitchplay_kids",
+   "isi": "Pertahankan satu Short per hari pukul 07:00 WIB dan bandingkan tiga format setelah data views tersedia."
+  }
+ ]
+}

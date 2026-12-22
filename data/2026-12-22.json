@@ -144,7 +144,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/glitch-01-timnas-esports-indonesia-tutup-kejuaraan.mp4",
       "poster": "video/2026-12-22/01-timnas-esports-indonesia-tutup-kejuaraan.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "dbd310cf-e9ba-4976-bc0c-794e8b7d4073",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -290,7 +296,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/glitch-02-skydance-garap-film-halo-dan-serial-tv-w.mp4",
       "poster": "video/2026-12-22/02-skydance-garap-film-halo-dan-serial-tv-w.jpg",
       "video_durasi": 30.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d421280d-b314-449a-8ea1-28986c7e711c",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -432,7 +444,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/glitch-03-holiday-sale-playstation-mulai-21-desemb.mp4",
       "poster": "video/2026-12-22/03-holiday-sale-playstation-mulai-21-desemb.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "971b7c98-2e6c-4f03-b174-87b76d19843a",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -575,7 +593,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/glitch-04-kreator-bioshock-puji-gta-vi-game-pertam.mp4",
       "poster": "video/2026-12-22/04-kreator-bioshock-puji-gta-vi-game-pertam.jpg",
       "video_durasi": 35.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "2c4d56bd-3a31-45cc-8ce4-b494a125573c",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -722,7 +746,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/glitch-05-pembuat-megabonk-akhirnya-terungkap-yout.mp4",
       "poster": "video/2026-12-22/05-pembuat-megabonk-akhirnya-terungkap-yout.jpg",
       "video_durasi": 35.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "6b22bc70-e133-473b-9b59-93e1490f3ba9",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -785,7 +815,13 @@
       "foto_slides": [
         "video/2026-12-22/06-palworld-hilang-dari-toko-pembuat-fortni.jpg",
         "video/2026-12-22/06-palworld-hilang-dari-toko-pembuat-fortni-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "2303e534-8834-4018-a9d4-9a245ca81b5c",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -848,7 +884,13 @@
       "foto_slides": [
         "video/2026-12-22/07-penjualan-switch-2-di-jepang-turun-sekit.jpg",
         "video/2026-12-22/07-penjualan-switch-2-di-jepang-turun-sekit-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "4ae5640b-fa5f-49f2-930d-467cfb8938f2",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T10:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -908,7 +950,13 @@
       "foto_slides": [
         "video/2026-12-22/08-s8ul-juarai-google-play-arena-free-fire.jpg",
         "video/2026-12-22/08-s8ul-juarai-google-play-arena-free-fire-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "373e6744-9277-4f5c-9413-5b696a543cf3",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T14:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -971,7 +1019,13 @@
       "foto_slides": [
         "video/2026-12-22/09-queen-s-domain-game-buatan-dua-orang-lak.jpg",
         "video/2026-12-22/09-queen-s-domain-game-buatan-dua-orang-lak-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "470487d5-533b-4fdd-a1c9-77b2c0cd2955",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T18:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1031,7 +1085,13 @@
       "foto_slides": [
         "video/2026-12-22/10-resident-evil-requiem-anniversary-editio.jpg",
         "video/2026-12-22/10-resident-evil-requiem-anniversary-editio-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "56b14ac0-4d16-4e47-b391-f5ad02949e63",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T22:00:00+07:00"
+      }
     }
   ]
 }

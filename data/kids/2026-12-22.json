@@ -208,7 +208,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/kids-01-5-fakta-seru-pari-manta-sayap-7-meter-sa.mp4",
       "poster": "video/kids/2026-12-22/01-5-fakta-seru-pari-manta-sayap-7-meter-sa.jpg",
       "video_durasi": 89.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "9afdff61-0dc4-4981-938f-373e696ce19f",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -423,7 +429,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/kids-02-5-fakta-seru-darah-sekitar-5-liter-plasm.mp4",
       "poster": "video/kids/2026-12-22/02-5-fakta-seru-darah-sekitar-5-liter-plasm.jpg",
       "video_durasi": 95.4,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "a8a820f0-478d-44d9-962b-c61f40b849b9",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T18:45:00+07:00"
+      }
     }
   ]
 }

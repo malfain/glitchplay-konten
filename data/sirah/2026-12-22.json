@@ -500,7 +500,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-01-para-nabi-eps-25-nabi-musa-dan-harun-a-s.mp4",
       "poster": "video/sirah/2026-12-22/01-para-nabi-eps-25-nabi-musa-dan-harun-a-s.jpg",
       "video_durasi": 117.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "1c08d0b5-5bbc-44ff-be20-43dceb6b494c",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T09:00:00+07:00"
+      }
     },
     {
       "episode": 26,
@@ -995,7 +1001,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-02-para-nabi-eps-26-laut-terbelah-dan-fir-a.mp4",
       "poster": "video/sirah/2026-12-22/02-para-nabi-eps-26-laut-terbelah-dan-fir-a.jpg",
       "video_durasi": 142.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ce91b97d-d27b-4d13-8172-ed15f92905ba",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T12:30:00+07:00"
+      }
     },
     {
       "episode": 27,
@@ -1381,7 +1393,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-22/sirah-03-para-nabi-eps-27-nabi-dzulkifli-a-s-term.mp4",
       "poster": "video/sirah/2026-12-22/03-para-nabi-eps-27-nabi-dzulkifli-a-s-term.jpg",
       "video_durasi": 106.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "949b3b70-24d9-4f61-8f33-a62806a66fe7",
+        "t": "2026-12-22T07:37:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-22T18:30:00+07:00"
+      }
     }
   ]
 }
