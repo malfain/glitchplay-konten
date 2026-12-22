@@ -1,0 +1,63 @@
+{
+ "tanggal": "2026-12-22",
+ "t": "2026-12-22T10:10:16+07:00",
+ "oleh": "mh_riset",
+ "ide": [
+  {
+   "tema": "Pantangan menyisir rambut tengah malam",
+   "kenapa_ramai": "Mitos larangan menyisir rambut tengah malam sedang ramai karena film horor komedi Jungkat Ndalu mulai pra-produksi (berita 17 Desember 2026).",
+   "sudut_hook": "JANGAN MENYISIR MALAM — sisirnya terasa ditarik dari belakang",
+   "latar": ["kamar_gelap", "kamar_mandi", "kamar"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Film Horor Komedi Jungkat Ndalu Segera Syuting, Angkat Mitos Sisir Rambut Tengah Malam (JawaPos)", "url": "https://www.jawapos.com/entertainment/2612170077/film-horor-komedi-jungkat-ndalu-segera-syuting-angkat-mitos-sisir-rambut-tengah-malam"},
+    {"nama": "Jungkat Ndalu Angkat Mitos Sisir Rambut Jadi Teror Horor (Limapagi)", "url": "https://www.limapagi.id/jungkat-ndalu-film-horor-komedi"}
+   ]
+  },
+  {
+   "tema": "Sekolah malam: tulisan kapur yang muncul sendiri di papan tulis",
+   "kenapa_ramai": "Cerita sekolah angker (lorong sepi, derap langkah, legenda urban toilet dan kelas) terus dibahas media dan jadi bahan horor remaja akhir tahun.",
+   "sudut_hook": "JANGAN HAPUS PAPAN — tulisannya muncul lagi sendiri",
+   "latar": ["lorong_sekolah", "pintu_kamar", "kamar_gelap"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "10 Sekolah Angker di Indonesia, Ada Sekolahmu? (Bobobox)", "url": "https://bobobox.com/blog/id/sekolah-angker-di-indonesia/"},
+    {"nama": "Mitos Cerita Seram Sekolah Angker yang Ada di Jogja (Mojok.co)", "url": "https://mojok.co/liputan/mitos-cerita-seram-sekolah-angker-yang-ada-di-jogja/"}
+   ]
+  },
+  {
+   "tema": "Horor hutan dan rasa bersalah menjelang Natal",
+   "kenapa_ramai": "Film Datang Akan Pergi (tayang 24 Desember 2026) memadukan horor hutan dengan tema kehilangan dan rasa bersalah; masuk daftar horor bioskop Desember.",
+   "sudut_hook": "JANGAN IKUTI SUARANYA — dia memanggil pakai suara orang yang kamu rindukan",
+   "latar": ["jalan_desa", "rumah_tua", "kamar_gelap"],
+   "cocok_untuk": "panjang",
+   "sumber": [
+    {"nama": "5 Film Horor Indonesia Terbaru Tayang di Bioskop Desember 2026 (Medcom)", "url": "https://www.medcom.id/hiburan/film/gNQrDLab-5-film-horor-indonesia-terbaru-tayang-di-bioskop-desember-2026"},
+    {"nama": "5 Film Horor Tayang di Bioskop Desember 2026 dan Jadwalnya (IDN Times)", "url": "https://www.idntimes.com/hype/entertainment/film-horor-tayang-di-bioskop-desember-2026-q9t01-00-6sxgf-8fy4nd"}
+   ]
+  },
+  {
+   "tema": "Larangan masuk hutan: penjaga hutan Singa Barong, Burangrang, Alas Purwo",
+   "kenapa_ramai": "Mitos hutan larangan dan penjaga gaib hutan di Jawa terus ditulis media daerah; cocok untuk Berkas Kasus legenda berikutnya.",
+   "sudut_hook": "HUTAN YANG TIDAK BOLEH DIMASUKI — katanya yang masuk tanpa izin pasti tersesat",
+   "latar": ["jalan_desa", "rumah_tua"],
+   "cocok_untuk": "kasus",
+   "sumber": [
+    {"nama": "Legenda Singa Barong, Makhluk Mistis Penjaga Hutan Jawa Timur (Storydiup)", "url": "https://storydiup.com/legenda-singa-barong-makhluk-mistis-penjaga-hutan-jawa-timur/"},
+    {"nama": "Mitos Hutan Burangrang, Cerita Aneh yang Masih Diyakini hingga Kini (Kumparan)", "url": "https://kumparan.com/sejarah-dan-sosial/mitos-hutan-burangrang-cerita-aneh-yang-masih-diyakini-hingga-kini-25CSPEnALtC"},
+    {"nama": "Cerita Alas Purwo Banyuwangi: Misteri, Mitos dan Sejarah (Hinusantara)", "url": "https://hinusantara.com/cerita-rakyat/cerita-alas-purwo-banyuwangi-misteri-mitos-dan-sejarah-penuh-misteri-di-hutan-tertua-jawa/"}
+   ]
+  },
+  {
+   "tema": "Memotong kuku malam hari",
+   "kenapa_ramai": "Pantangan memotong kuku malam masih ramai di TikTok dengan banyak versi cerita.",
+   "sudut_hook": "JANGAN POTONG KUKU MALAM — bunyi klik-nya dibalas dari bawah kasur",
+   "latar": ["kamar", "kamar_gelap", "bawah_kasur"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Maksud Jika Ada Bunyi Orang Ketip Kuku Waktu Malam (TikTok)", "url": "https://www.tiktok.com/discover/maksud-jika-ada-bunyi-orang-ketip-kuku-waktu-malam"}
+   ]
+  }
+ ],
+ "catatan": "Brief inspirasi saja. Dipakai besok (Short 23 Des): ide 2 (sekolah malam, giliran tema setelah rumah tua). Berkas Kasus 24 Des: ide 4 (legenda hutan, pilih yang belum dipakai). Hindari menyapu, siulan, sumur, Bandung, Lawu, Rawa Pening, Pontianak, Lampor, kos/kamar mandi minggu ini."
+}

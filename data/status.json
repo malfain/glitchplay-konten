@@ -1,14 +1,14 @@
 {
   "run": {
     "date": "2026-12-22",
-    "status": "selesai",
-    "started_at": "2026-12-22T06:05:47+07:00",
-    "finished_at": "2026-12-22T06:14:19+07:00"
+    "status": "berjalan",
+    "started_at": "2026-12-22T10:10:16+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Reel: Indonesia juara umum WEC, film Halo + serial Warcraft, diskon PlayStation, Ken Levine puji GTA 6, pembuat Megabonk terungkap. Foto: 5 berita pendamping.",
@@ -17,152 +17,182 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-22T06:14:19+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "24 kandidat ditemukan",
-      "t": "2026-12-22T06:10:06+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 14 dibuang",
-      "t": "2026-12-22T06:10:09+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel siap",
-      "t": "2026-12-22T06:14:13+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2026-12-22T06:14:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-22T06:14:19+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-22T06:28:21+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-22T06:10:12+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "asisten": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-22T06:14:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "yt_riset": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "yt_naskah": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "yt_qc": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "yt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "analis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "an_strategi": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "gk_penulis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "gk_bahasa": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "gk_animator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 23 Des siap",
+      "t": "2026-12-22T10:10:34+07:00"
     },
     "mh_studio": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 23 Des lolos cek",
+      "t": "2026-12-22T10:10:34+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "status": "selesai",
+      "aktivitas": "4-5 ide riset 22 Des",
+      "t": "2026-12-22T10:10:27+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-22T06:05:47+07:00"
+      "t": "2026-12-22T10:10:16+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-22T10:10:34+07:00",
+      "agen": "mh_editor",
+      "pesan": "Short 23 Des lolos cek"
+    },
+    {
+      "t": "2026-12-22T10:10:34+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 23 Des siap"
+    },
+    {
+      "t": "2026-12-22T10:10:27+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Menulis Short 23 Des"
+    },
+    {
+      "t": "2026-12-22T10:10:27+07:00",
+      "agen": "mh_riset",
+      "pesan": "4-5 ide riset 22 Des"
+    },
+    {
+      "t": "2026-12-22T10:10:16+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tema horor 22 Des"
+    },
+    {
+      "t": "2026-12-22T10:10:16+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-22T06:28:21+07:00",
       "agen": "studio",
@@ -432,38 +462,8 @@
       "t": "2026-12-22T04:05:37+07:00",
       "agen": "yt_riset",
       "pesan": "[Sirah] Riset Eps 25-27 (Musa-Fir'aun)"
-    },
-    {
-      "t": "2026-12-22T04:05:37+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift Eps 25-27"
-    },
-    {
-      "t": "2026-12-21T12:43:24+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 episode panjang jadi"
-    },
-    {
-      "t": "2026-12-21T12:16:52+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render episode panjang: Polar Adventure"
-    },
-    {
-      "t": "2026-12-21T12:16:52+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-22 jadi"
-    },
-    {
-      "t": "2026-12-21T12:11:27+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: How Do Penguins Stay Warm?"
-    },
-    {
-      "t": "2026-12-21T12:09:53+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Cek bahasa lolos: Short 22 Des + Episode 26 Des"
     }
   ],
-  "updated_at": "2026-12-22T06:28:21+07:00",
+  "updated_at": "2026-12-22T10:10:34+07:00",
   "kesimpulan_t": "2026-12-22T06:14:19+07:00"
 }
