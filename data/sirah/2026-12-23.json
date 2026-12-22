@@ -1,0 +1,1210 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "episode": 28,
+   "musim": 3,
+   "judul_episode": "Nabi Dawud a.s. mengalahkan Jalut (QS Al-Baqarah: 246-251)",
+   "judul": "Para Nabi Eps 28: Nabi Dawud a.s. mengalahkan Jalut (QS Al-Baqarah: 246-251)",
+   "hook": {
+    "judul": "Pasukan Kecil Mengalahkan Pasukan Besar: Dawud a.s. dan Jalut",
+    "tiga_detik": "Pasukan besar kalah oleh pasukan yang sedikit.",
+    "layar": "PASUKAN KECIL MENANG ATAS PASUKAN BESAR",
+    "visual": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+   },
+   "judul_alternatif": [
+    "Dawud a.s. dan Jalut: Ketika yang Sedikit Mengalahkan yang Banyak",
+    "Hanya Sedikit yang Lolos Ujian Sungai Ini | Kisah Thalut",
+    "Doa Para Pejuang yang Diabadikan dalam Al-Qur'an",
+    "Kemenangan Bukan Soal Jumlah: Kisah Thalut dan Jalut"
+   ],
+   "hook_alternatif": [
+    "Sungai itu menjadi ujian, dan kebanyakan orang gagal.",
+    "Doa singkat ini diabadikan Allah dalam Al-Qur'an.",
+    "Mereka kalah jumlah, tapi tidak kalah yakin.",
+    "Siapa sangka seorang raja pilihan Allah ditolak karena kurang kaya?"
+   ],
+   "hook_layar": "PASUKAN KECIL MENANG ATAS PASUKAN BESAR",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook: pasukan besar kalah",
+     "visual": "Kerumunan jauh",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "PASUKAN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:40",
+     "narasi": "Sambungan Eps 27; Bani Israil meminta raja; Thalut diangkat (QS. Al-Baqarah: 246-247)",
+     "visual": "Gurun, kerajaan, mihrab",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "RAJA",
+      "THALUT"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:40-1:15",
+     "narasi": "Ujian sungai; sebagian kecil tetap yakin (QS. Al-Baqarah: 249)",
+     "visual": "Air, kerumunan jauh",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "SUNGAI",
+      "UJIAN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:15-1:45",
+     "narasi": "Doa kesabaran dan kemenangan; Dawud a.s. mengalahkan Jalut (QS. Al-Baqarah: 250-251)",
+     "visual": "Sujud, gurun, kerajaan",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "DOA",
+      "SABAR"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:45-end",
+     "narasi": "Hikmah; teaser Eps 29 Dawud: gunung dan burung",
+     "visual": "Bintang, gurun",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "HIKMAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "PASUKAN",
+    "RAJA",
+    "SUNGAI",
+    "SABAR",
+    "KEMENANGAN",
+    "HIKMAH"
+   ],
+   "alasan_menarik": "Hook berupa kontras pasukan besar yang kalah oleh yang sedikit, lalu menelusuri ayat demi ayat: permintaan raja, ujian sungai, doa kesabaran, dan kemenangan dengan izin Allah; seluruh isi hanya dari QS. Al-Baqarah 246-251.",
+   "catatan_verifikasi": "Dalil: QS. Al-Baqarah 246, 247, 249, 250, 251 (terjemah Kemenag; kartu ayat otomatis). Dicocokkan lewat hasil pencarian di Suara Muhammadiyah (tafsir 246-252), tafsirweb.com, rumahfiqih.com, learn-quran.co, binbaz.or.id (Tafsir Al-Muyassar 246-250). Akses halaman langsung diblokir jaringan, jadi hanya ringkasan hasil pencarian yang terbaca; redaksi terjemah ayat ditulis mengikuti makna terjemah Kemenag dan perlu dicek ulang di quran.kemenag.go.id. Tidak ada hadits. Nama nabi pada masa Thalut tidak disebut Al-Qur'an (hanya 'nabi mereka'), sehingga tidak disebut namanya. Detail israiliyat dibuang: nama nabi tersebut, tinggi Jalut, ketapel dan batu, jumlah pasukan, isi tabut, usia Dawud saat itu. Kalimat hikmah adalah refleksi penulis.",
+   "skor_viral": 8,
+   "jam_posting": "04:45",
+   "komentar_pin": "Menurutmu, apa yang membuat sekelompok kecil orang tetap yakin ketika yang lain menyerah? Tulis di kolom komentar.",
+   "naskah_vo": [
+    "Pasukan besar kalah oleh pasukan yang sedikit.",
+    "Ini kisah Nabi Dawud 'alaihissalam.",
+    "Di episode sebelumnya, kita mengenal Nabi Dzulkifli 'alaihissalam, yang dipuji Allah sebagai orang sabar.",
+    "Sebelum Nabi Dawud 'alaihissalam menjadi raja, Bani Israil meminta kepada nabi mereka seorang pemimpin.",
+    "Mereka berkata: angkatlah seorang raja untuk kami, agar kami berperang di jalan Allah.",
+    "Kisah ini ada dalam Surat Al-Baqarah ayat dua ratus empat puluh enam.",
+    "Allah mengangkat Thalut sebagai raja mereka.",
+    "Sebagian dari mereka keberatan, karena Thalut tidak diberi kekayaan yang banyak.",
+    "Nabi mereka menjawab: Allah telah memilihnya, dan melebihkannya dalam ilmu dan tubuh.",
+    "Tapi ujian yang sesungguhnya baru datang di tepi sungai.",
+    "Thalut berkata: Allah akan menguji kalian dengan sebuah sungai.",
+    "Siapa yang minum darinya, bukan pengikutku, kecuali yang menciduk seciduk tangan.",
+    "Ternyata kebanyakan dari mereka minum, kecuali sebagian kecil.",
+    "Ketika melihat pasukan Jalut, sebagian berkata: hari ini kami tidak sanggup melawannya.",
+    "Tapi mereka yang yakin akan bertemu Allah berkata: banyak kelompok kecil menang dengan izin Allah.",
+    "Dan Allah beserta orang-orang yang sabar.",
+    "Lalu mereka berdoa: Ya Tuhan kami, limpahkanlah kesabaran kepada kami, kokohkanlah langkah kami, dan menangkanlah kami.",
+    "Dengan izin Allah, mereka mengalahkan pasukan Jalut, dan Dawud 'alaihissalam membunuh Jalut.",
+    "Allah memberinya kerajaan dan hikmah, dan mengajarkan apa yang Dia kehendaki.",
+    "Detail populer lain di luar ayat dan hadits shahih tidak kita pakai.",
+    "Hikmah: kemenangan datang dari iman, kesabaran, dan pertolongan Allah, bukan dari jumlah.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Dawud 'alaihissalam, gunung dan burung bertasbih bersamanya."
+   ],
+   "subtitle": [
+    "Pasukan besar kalah oleh pasukan yang sedikit.",
+    "Ini kisah Nabi Dawud a.s.",
+    "Di episode sebelumnya, kita mengenal Nabi Dzulkifli a.s., yang dipuji Allah sebagai orang sabar.",
+    "Sebelum Nabi Dawud a.s. menjadi raja, Bani Israil meminta kepada nabi mereka seorang pemimpin.",
+    "Mereka berkata: angkatlah seorang raja untuk kami, agar kami berperang di jalan Allah.",
+    "Kisah ini ada dalam Surat Al-Baqarah ayat 246.",
+    "Allah mengangkat Thalut sebagai raja mereka.",
+    "Sebagian dari mereka keberatan, karena Thalut tidak diberi kekayaan yang banyak.",
+    "Nabi mereka menjawab: Allah telah memilihnya, dan melebihkannya dalam ilmu dan tubuh.",
+    "Tapi ujian yang sesungguhnya baru datang di tepi sungai.",
+    "Thalut berkata: Allah akan menguji kalian dengan sebuah sungai.",
+    "Siapa yang minum darinya, bukan pengikutku, kecuali yang menciduk seciduk tangan.",
+    "Ternyata kebanyakan dari mereka minum, kecuali sebagian kecil.",
+    "Ketika melihat pasukan Jalut, sebagian berkata: hari ini kami tidak sanggup melawannya.",
+    "Tapi mereka yang yakin akan bertemu Allah berkata: banyak kelompok kecil menang dengan izin Allah.",
+    "Dan Allah beserta orang-orang yang sabar.",
+    "Lalu mereka berdoa: Ya Tuhan kami, limpahkanlah kesabaran kepada kami, kokohkanlah langkah kami, dan menangkanlah kami.",
+    "Dengan izin Allah, mereka mengalahkan pasukan Jalut, dan Dawud a.s. membunuh Jalut.",
+    "Allah memberinya kerajaan dan hikmah, dan mengajarkan apa yang Dia kehendaki.",
+    "Detail populer lain di luar ayat dan hadits shahih tidak kita pakai.",
+    "Hikmah: kemenangan datang dari iman, kesabaran, dan pertolongan Allah, bukan dari jumlah.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Dawud a.s., gunung dan burung bertasbih bersamanya."
+   ],
+   "durasi_detik": 103,
+   "teks_layar": [
+    {
+     "t": "0:17",
+     "teks": "QS. Al-Baqarah: 246",
+     "visual": "quran"
+    },
+    {
+     "t": "0:30",
+     "teks": "QS. Al-Baqarah: 247",
+     "visual": "quran"
+    },
+    {
+     "t": "0:40",
+     "teks": "Ujian di tepi sungai",
+     "visual": "wadah"
+    },
+    {
+     "t": "0:44",
+     "teks": "QS. Al-Baqarah: 249",
+     "visual": "quran"
+    },
+    {
+     "t": "1:10",
+     "teks": "QS. Al-Baqarah: 250",
+     "visual": "quran"
+    },
+    {
+     "t": "1:17",
+     "teks": "QS. Al-Baqarah: 251",
+     "visual": "quran"
+    },
+    {
+     "t": "1:32",
+     "teks": "Kemenangan dari iman dan sabar",
+     "visual": "bintang"
+    }
+   ],
+   "ayat_layar": [
+    {
+     "kalimat": 4,
+     "sampai_kalimat": 5,
+     "surah": 2,
+     "ayat": 246,
+     "rujukan": "QS. Al-Baqarah: 246"
+    },
+    {
+     "kalimat": 7,
+     "sampai_kalimat": 8,
+     "surah": 2,
+     "ayat": 247,
+     "rujukan": "QS. Al-Baqarah: 247"
+    },
+    {
+     "kalimat": 10,
+     "sampai_kalimat": 14,
+     "surah": 2,
+     "ayat": 249,
+     "rujukan": "QS. Al-Baqarah: 249"
+    },
+    {
+     "kalimat": 16,
+     "surah": 2,
+     "ayat": 250,
+     "rujukan": "QS. Al-Baqarah: 250"
+    },
+    {
+     "kalimat": 17,
+     "sampai_kalimat": 18,
+     "surah": 2,
+     "ayat": 251,
+     "rujukan": "QS. Al-Baqarah: 251"
+    }
+   ],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 1,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 2,
+     "3d": "malam",
+     "prompt": "A calm night sky over a quiet valley with a crescent moon, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 3,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 4,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 5,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly"
+    },
+    {
+     "kalimat": 6,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground"
+    },
+    {
+     "kalimat": 7,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 8,
+     "3d": "mihrab",
+     "prompt": "A prayer niche with hanging lanterns, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 9,
+     "3d": "wadah",
+     "prompt": "A water jar with ripples and falling drops by a stream"
+    },
+    {
+     "kalimat": 10,
+     "3d": "wadah",
+     "prompt": "A water jar with ripples and falling drops by a stream"
+    },
+    {
+     "kalimat": 12,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 13,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 14,
+     "3d": "manusia",
+     "prompt": "A small distant crowd of people in dark brown and indigo robes on a wide plain"
+    },
+    {
+     "kalimat": 15,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly"
+    },
+    {
+     "kalimat": 16,
+     "3d": "sujud",
+     "prompt": "People in dark robes praying on prayer mats near a window"
+    },
+    {
+     "kalimat": 17,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 18,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 19,
+     "3d": "kitab",
+     "prompt": "A stack of old hadith books beside an oil lamp"
+    },
+    {
+     "kalimat": 20,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars over a quiet valley"
+    },
+    {
+     "kalimat": 21,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Pasukan Kecil Mengalahkan Pasukan Besar: Dawud a.s. dan Jalut | Kisah Para Nabi Eps 28 #Shorts",
+    "deskripsi": "Pasukan yang kecil menang atas pasukan besar dengan izin Allah, dan Nabi Dawud a.s. membunuh Jalut (QS. Al-Baqarah: 246-251). Allah memberinya kerajaan dan hikmah. Hikmah: kemenangan datang dari iman, kesabaran, dan pertolongan Allah, bukan dari jumlah.\n\nEpisode sebelumnya: Nabi Dzulkifli a.s. Berikutnya: Nabi Dawud a.s., gunung dan burung bertasbih bersamanya.\n\nDalil: QS. Al-Baqarah 246, 247, 249, 250, 251 (terjemah Kemenag).\nSumber: Tafsir Suara Muhammadiyah, tafsirweb, Tafsir Al-Muyassar. Israiliyat tidak dipakai.",
+    "tags": [
+     "kisah para nabi",
+     "kisah nabi dawud",
+     "dawud dan jalut",
+     "thalut dan jalut",
+     "surat al-baqarah",
+     "kisah nabi",
+     "sabar",
+     "sejarah islam",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Pasukan kecil mengalahkan pasukan besar dengan izin Allah, dan Nabi Dawud a.s. membunuh Jalut, QS. Al-Baqarah: 246-251. Kisah Para Nabi episode 28.",
+   "hashtags": [
+    "#kisahnabi",
+    "#kisahparanabi",
+    "#islam",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Pelajaran dari Kisah Thalut dan Jalut; Tafsir QS. Al-Baqarah 246-252 - Suara Muhammadiyah",
+     "url": "https://web.suaramuhammadiyah.id/2021/02/08/pelajaran-dari-kisah-thalut-dan-jalut-tafsir-surat-al-baqarah-ayat-246-252/"
+    },
+    {
+     "nama": "Surat Al-Baqarah Ayat 251 - tafsirweb",
+     "url": "https://tafsirweb.com/991-surat-al-baqarah-ayat-251.html"
+    },
+    {
+     "nama": "Al-Baqarah 2:251 - Rumah Fiqih",
+     "url": "https://www.rumahfiqih.com/quran/2/251"
+    },
+    {
+     "nama": "Tafsir Al-Muyassar Al-Baqarah 246-250 - binbaz.or.id",
+     "url": "https://www.binbaz.or.id/category/tafsir/tafsir-al-muyasar-surat-al-baqoroh-246-250"
+    },
+    {
+     "nama": "Tafsir Surat Al-Baqarah ayat 251 - Learn Quran Tafsir",
+     "url": "https://tafsir.learn-quran.co/id/surat-2-al-baqarah/ayat-251"
+    }
+   ]
+  },
+  {
+   "episode": 29,
+   "musim": 3,
+   "judul_episode": "Nabi Dawud a.s.: gunung dan burung bertasbih bersamanya, besi dilunakkan (QS Saba': 10-11 & QS Al-Anbiya: 79-80; HR Bukhari no. 1131 & Muslim no. 1159 tentang puasa Dawud)",
+   "judul": "Para Nabi Eps 29: Nabi Dawud a.s.: gunung dan burung bertasbih bersamanya, besi dilunakkan (QS Saba': 10-11 & QS Al-Anbiya: 79-80; HR Bukhari no. 1131 & Muslim no. 1159 tentang puasa Dawud)",
+   "hook": {
+    "judul": "Gunung dan Burung Bertasbih Bersama Nabi Dawud a.s.",
+    "tiga_detik": "Gunung dan burung bertasbih bersama seorang hamba Allah.",
+    "layar": "GUNUNG DAN BURUNG BERTASBIH BERSAMA DAWUD A.S.",
+    "visual": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light"
+   },
+   "judul_alternatif": [
+    "Besi Menjadi Lunak di Tangan Nabi Dawud a.s.",
+    "Puasa dan Shalat yang Paling Dicintai Allah: Teladan Dawud a.s.",
+    "Ayat Ini Menyebut Gunung dan Burung Bertasbih",
+    "Karunia untuk Dawud a.s.: Besi, Baju Besi, dan Syukur"
+   ],
+   "hook_alternatif": [
+    "Besi itu menjadi lunak, dan Allah menyebut alasannya.",
+    "Hadits shahih menyebut ibadah beliau paling dicintai Allah.",
+    "Gunung dan burung ikut bertasbih, menurut firman Allah.",
+    "Allah bertanya kepada kita: apakah kamu bersyukur?"
+   ],
+   "hook_layar": "GUNUNG DAN BURUNG BERTASBIH BERSAMA DAWUD A.S.",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook: gunung dan burung bertasbih",
+     "visual": "Istana di bukit, burung berputar",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "GUNUNG",
+      "BURUNG"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:35",
+     "narasi": "Sambungan Eps 28; karunia dan besi dilunakkan (QS. Saba': 10)",
+     "visual": "Mushaf, malam",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "BESI",
+      "LUNAK"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:35-1:10",
+     "narasi": "Baju besi, perintah beramal saleh (QS. Saba': 11; QS. Al-Anbiya: 79-80)",
+     "visual": "Mushaf, tasbih",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "BAJU",
+      "BESI"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:10-1:45",
+     "narasi": "Puasa dan shalat Dawud (HR. Bukhari no. 1131, Muslim no. 1159)",
+     "visual": "Madinah, mihrab, malam",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "IBADAH",
+      "DAWUD"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:45-end",
+     "narasi": "Hikmah; teaser Eps 30 Sulaiman dan semut",
+     "visual": "Malam, istana",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "HIKMAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "GUNUNG",
+    "BURUNG",
+    "BESI",
+    "BAJU BESI",
+    "IBADAH",
+    "HIKMAH"
+   ],
+   "alasan_menarik": "Hook berupa pemandangan yang tidak biasa (gunung dan burung bertasbih) lalu dijelaskan dari ayat dan hadits shahih: karunia, baju besi, dan ibadah Nabi Dawud a.s. yang diteladani.",
+   "catatan_verifikasi": "Dalil: QS. Saba' 10-11 dan QS. Al-Anbiya 79-80 (terjemah Kemenag; kartu ayat otomatis; kartu Saba' 10 hanya memuat ayat 10, ayat 11 kartu terpisah). Hadits: HR. Bukhari no. 1131 dan HR. Muslim no. 1159 (shahih, diriwayatkan Bukhari dan Muslim) tentang puasa dan shalat Dawud a.s. dari 'Abdullah bin 'Amr bin Al-'Ash radhiyallahu 'anhuma. Nomor hadits dicocokkan lewat hasil pencarian di muslim.or.id, alhadiths.com (terjemah sunnah.com, Bukhari 1131), dan dailymuslim.id; sebagian situs menulis redaksi puasa dengan nomor lain (Bukhari 1979/6277), jadi hanya nomor 1131 dan Muslim 1159 yang dipakai di sini dan perlu dicek ulang di sunnah.com. Akses halaman langsung diblokir jaringan; hanya ringkasan hasil pencarian yang terbaca. Tafsir Ibnu Katsir (via tafsirweb, ibnukatsironline, quran.com): besi dilunakkan (menurut sebagian salaf tanpa dipanaskan). Israiliyat dibuang: nada suara Dawud a.s., cara tasbih gunung dan burung, kisah-kisah kesalahannya, dan rincian pembuatan baju besi di luar nash. Kalimat hikmah adalah refleksi penulis.",
+   "skor_viral": 8,
+   "jam_posting": "12:30",
+   "komentar_pin": "Menurutmu, nikmat apa yang paling ingin kamu syukuri hari ini? Tulis di kolom komentar.",
+   "naskah_vo": [
+    "Gunung dan burung bertasbih bersama seorang hamba Allah.",
+    "Ini kisah Nabi Dawud 'alaihissalam.",
+    "Di episode sebelumnya, Nabi Dawud 'alaihissalam mengalahkan Jalut, dan Allah memberinya kerajaan dan hikmah.",
+    "Ternyata Allah masih memberi beliau karunia yang lebih besar.",
+    "Dalam Surat Saba, Allah berfirman: sungguh Kami telah memberi karunia kepada Dawud 'alaihissalam.",
+    "Wahai gunung-gunung dan burung-burung, bertasbihlah berulang-ulang bersama Dawud 'alaihissalam.",
+    "Dan Kami telah melunakkan besi untuknya.",
+    "Menurut Tafsir Ibnu Katsir, sebagian ulama menjelaskan bahwa besi itu menjadi lunak di tangan beliau.",
+    "Tapi untuk apa besi itu dilunakkan?",
+    "Allah menjelaskan: buatlah baju besi yang besar-besar, dan ukurlah anyamannya.",
+    "Dan kerjakanlah kebajikan, sungguh Aku Maha Melihat apa yang kamu kerjakan.",
+    "Dalam Surat Al-Anbiya, Allah berfirman: Kami ajarkan kepada Dawud 'alaihissalam membuat baju besi untuk melindungi kamu dalam peperangan.",
+    "Maka apakah kamu bersyukur?",
+    "Dan Kami tundukkan gunung-gunung dan burung-burung, semuanya bertasbih bersama Dawud 'alaihissalam.",
+    "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang ibadah Nabi Dawud 'alaihissalam.",
+    "Puasa yang paling dicintai Allah adalah puasa Dawud 'alaihissalam: sehari berpuasa, sehari berbuka.",
+    "Dan shalat yang paling dicintai Allah adalah shalat Dawud 'alaihissalam.",
+    "Beliau tidur separuh malam, bangun sepertiganya, lalu tidur lagi seperenamnya.",
+    "Hadits ini diriwayatkan Imam Bukhari nomor seribu seratus tiga puluh satu, dan Imam Muslim nomor seribu seratus lima puluh sembilan.",
+    "Hikmah: kekuatan dan nikmat paling indah dipakai untuk bersyukur dan beribadah.",
+    "Kisah populer lain tentang beliau di luar ayat dan hadits shahih tidak kita pakai.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Sulaiman 'alaihissalam dan semut yang berbicara."
+   ],
+   "subtitle": [
+    "Gunung dan burung bertasbih bersama seorang hamba Allah.",
+    "Ini kisah Nabi Dawud a.s.",
+    "Di episode sebelumnya, Nabi Dawud a.s. mengalahkan Jalut, dan Allah memberinya kerajaan dan hikmah.",
+    "Ternyata Allah masih memberi beliau karunia yang lebih besar.",
+    "Dalam Surat Saba, Allah berfirman: sungguh Kami telah memberi karunia kepada Dawud a.s.",
+    "Wahai gunung-gunung dan burung-burung, bertasbihlah berulang-ulang bersama Dawud a.s.",
+    "Dan Kami telah melunakkan besi untuknya.",
+    "Menurut Tafsir Ibnu Katsir, sebagian ulama menjelaskan bahwa besi itu menjadi lunak di tangan beliau.",
+    "Tapi untuk apa besi itu dilunakkan?",
+    "Allah menjelaskan: buatlah baju besi yang besar-besar, dan ukurlah anyamannya.",
+    "Dan kerjakanlah kebajikan, sungguh Aku Maha Melihat apa yang kamu kerjakan.",
+    "Dalam Surat Al-Anbiya, Allah berfirman: Kami ajarkan kepada Dawud a.s. membuat baju besi untuk melindungi kamu dalam peperangan.",
+    "Maka apakah kamu bersyukur?",
+    "Dan Kami tundukkan gunung-gunung dan burung-burung, semuanya bertasbih bersama Dawud a.s.",
+    "Nabi Muhammad ﷺ bersabda tentang ibadah Nabi Dawud a.s.",
+    "Puasa yang paling dicintai Allah adalah puasa Dawud a.s.: sehari berpuasa, sehari berbuka.",
+    "Dan shalat yang paling dicintai Allah adalah shalat Dawud a.s.",
+    "Beliau tidur separuh malam, bangun sepertiganya, lalu tidur lagi seperenamnya.",
+    "Hadits ini diriwayatkan Imam Bukhari nomor 1131, dan Imam Muslim nomor 1159.",
+    "Hikmah: kekuatan dan nikmat paling indah dipakai untuk bersyukur dan beribadah.",
+    "Kisah populer lain tentang beliau di luar ayat dan hadits shahih tidak kita pakai.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Sulaiman a.s. dan semut yang berbicara."
+   ],
+   "durasi_detik": 104,
+   "teks_layar": [
+    {
+     "t": "0:15",
+     "teks": "QS. Saba': 10",
+     "visual": "quran"
+    },
+    {
+     "t": "0:36",
+     "teks": "QS. Saba': 11",
+     "visual": "quran"
+    },
+    {
+     "t": "0:45",
+     "teks": "QS. Al-Anbiya: 80",
+     "visual": "quran"
+    },
+    {
+     "t": "0:54",
+     "teks": "QS. Al-Anbiya: 79",
+     "visual": "quran"
+    },
+    {
+     "t": "0:59",
+     "teks": "HR. Bukhari no. 1131",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:18",
+     "teks": "HR. Muslim no. 1159",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:27",
+     "teks": "Syukur dan ibadah",
+     "visual": "mihrab"
+    }
+   ],
+   "ayat_layar": [
+    {
+     "kalimat": 4,
+     "sampai_kalimat": 6,
+     "surah": 34,
+     "ayat": 10,
+     "rujukan": "QS. Saba': 10"
+    },
+    {
+     "kalimat": 9,
+     "sampai_kalimat": 10,
+     "surah": 34,
+     "ayat": 11,
+     "rujukan": "QS. Saba': 11"
+    },
+    {
+     "kalimat": 11,
+     "sampai_kalimat": 12,
+     "surah": 21,
+     "ayat": 80,
+     "rujukan": "QS. Al-Anbiya: 80"
+    },
+    {
+     "kalimat": 13,
+     "surah": 21,
+     "ayat": 79,
+     "rujukan": "QS. Al-Anbiya: 79"
+    }
+   ],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 1,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars over a quiet valley, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 2,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 3,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 4,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 5,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 6,
+     "3d": "malam",
+     "prompt": "A calm night sky over a quiet valley with a crescent moon, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 7,
+     "3d": "kitab",
+     "prompt": "A stack of old hadith books beside an oil lamp"
+    },
+    {
+     "kalimat": 8,
+     "3d": "jam",
+     "prompt": "An hourglass with sand flowing steadily"
+    },
+    {
+     "kalimat": 9,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly"
+    },
+    {
+     "kalimat": 10,
+     "3d": "tasbih",
+     "prompt": "Prayer beads turning slowly beside a small lamp"
+    },
+    {
+     "kalimat": 11,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 12,
+     "3d": "sujud",
+     "prompt": "People in dark robes praying on prayer mats near a window"
+    },
+    {
+     "kalimat": 13,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 14,
+     "3d": "madinah",
+     "prompt": "The early city of Madinah at night with a simple palm-frond mosque, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 15,
+     "3d": "mihrab",
+     "prompt": "A prayer niche with hanging lanterns, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 16,
+     "3d": "malam",
+     "prompt": "A calm night sky over a quiet valley with a crescent moon, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 17,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars over a quiet valley, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 18,
+     "3d": "kitab",
+     "prompt": "A stack of old hadith books beside an oil lamp"
+    },
+    {
+     "kalimat": 19,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels"
+    },
+    {
+     "kalimat": 20,
+     "3d": "malam",
+     "prompt": "A calm night sky over a quiet valley with a crescent moon"
+    },
+    {
+     "kalimat": 21,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Gunung dan Burung Bertasbih Bersama Nabi Dawud a.s. | Kisah Para Nabi Eps 29 #Shorts",
+    "deskripsi": "Allah menundukkan gunung dan burung untuk bertasbih bersama Nabi Dawud a.s. dan melunakkan besi untuknya (QS. Saba': 10-11; QS. Al-Anbiya: 79-80). Puasa dan shalat Dawud a.s. juga disebut dalam hadits shahih (HR. Bukhari no. 1131, HR. Muslim no. 1159). Hikmah: nikmat dipakai untuk bersyukur dan beribadah.\n\nEpisode sebelumnya: Nabi Dawud a.s. mengalahkan Jalut. Berikutnya: Nabi Sulaiman a.s. dan semut yang berbicara.\n\nDalil: QS. Saba' 10-11; QS. Al-Anbiya 79-80; HR. Bukhari no. 1131 (shahih); HR. Muslim no. 1159 (shahih).\nSumber: tafsirweb, Tafsir Ibnu Katsir, Muslim.or.id. Israiliyat tidak dipakai.",
+    "tags": [
+     "kisah para nabi",
+     "kisah nabi dawud",
+     "nabi dawud",
+     "puasa daud",
+     "surat saba",
+     "surat al-anbiya",
+     "tafsir ibnu katsir",
+     "sejarah islam",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Allah menundukkan gunung dan burung bertasbih bersama Nabi Dawud a.s. dan melunakkan besi untuknya, QS. Saba': 10-11. Kisah Para Nabi episode 29.",
+   "hashtags": [
+    "#kisahnabi",
+    "#kisahparanabi",
+    "#islam",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Surat Saba Ayat 10 - tafsirweb",
+     "url": "https://tafsirweb.com/7768-surat-saba-ayat-10.html"
+    },
+    {
+     "nama": "Surat Saba Ayat 11 - tafsirweb",
+     "url": "https://tafsirweb.com/7769-surat-saba-ayat-11.html"
+    },
+    {
+     "nama": "Tafsir Surat Saba ayat 10-11 (Ibnu Katsir) - ibnukatsironline",
+     "url": "http://www.ibnukatsironline.com/2015/09/tafsir-surat-saba-ayat-10-11.html"
+    },
+    {
+     "nama": "Surat Al-Anbiya Ayat 80 - tafsirweb",
+     "url": "https://tafsirweb.com/5592-surat-al-anbiya-ayat-80.html"
+    },
+    {
+     "nama": "Al-Anbiya 80 - Qur'an NU Online",
+     "url": "https://quran.nu.or.id/al-anbiya/80"
+    },
+    {
+     "nama": "Puasa Daud: Sebaik-baik Puasa (HR. Bukhari 1131, Muslim 1159) - Muslim.or.id",
+     "url": "https://muslim.or.id/17877-puasa-daud-sebaik-baiknya-puasa.html"
+    },
+    {
+     "nama": "The Fast of Dawud (Bukhari 1131) - alhadiths",
+     "url": "https://alhadiths.com/best-type-of-fasting/"
+    }
+   ]
+  },
+  {
+   "episode": 30,
+   "musim": 3,
+   "judul_episode": "Nabi Sulaiman a.s. dan semut yang berbicara (QS An-Naml: 15-19 & QS Shad: 30-35)",
+   "judul": "Para Nabi Eps 30: Nabi Sulaiman a.s. dan semut yang berbicara (QS An-Naml: 15-19 & QS Shad: 30-35)",
+   "hook": {
+    "judul": "Semut Berbicara, Nabi Sulaiman a.s. Tersenyum",
+    "tiga_detik": "Seekor semut berbicara, dan seorang nabi memahaminya.",
+    "layar": "SEEKOR SEMUT BERBICARA DI LEMBAH",
+    "visual": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light"
+   },
+   "judul_alternatif": [
+    "Doa Nabi Sulaiman a.s. Setelah Mendengar Semut Berbicara",
+    "Lembah Semut: Apa yang Terjadi Saat Pasukan Sulaiman a.s. Lewat?",
+    "Sebaik-baik Hamba yang Sangat Taat: Nabi Sulaiman a.s.",
+    "Ilmu, Kerajaan, dan Syukur: Kisah Nabi Sulaiman a.s."
+   ],
+   "hook_alternatif": [
+    "Satu ayat merekam ucapan seekor semut yang didengar seorang nabi.",
+    "Seorang raja terbesar berhenti, tersenyum, lalu berdoa.",
+    "Pasukan jin, manusia, dan burung berhenti di sebuah lembah.",
+    "Yang ia minta setelah semua nikmat itu hanyalah ilham untuk bersyukur."
+   ],
+   "hook_layar": "SEEKOR SEMUT BERBICARA DI LEMBAH",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook: semut berbicara, nabi memahaminya",
+     "visual": "Kerajaan, burung, semut",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "SEMUT"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:35",
+     "narasi": "Sambungan Eps 29; mewarisi kenabian dan kerajaan; ilmu dan bahasa burung (QS. An-Naml: 15-17)",
+     "visual": "Mushaf, istana",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "ILMU"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "pan"
+    },
+    {
+     "waktu": "0:35-1:10",
+     "narasi": "Lembah semut; Sulaiman a.s. tersenyum (QS. An-Naml: 18)",
+     "visual": "Gurun, kerajaan",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "LEMBAH",
+      "SEMUT"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "push in"
+    },
+    {
+     "waktu": "1:10-1:50",
+     "narasi": "Doa syukur; pujian dan doa (QS. An-Naml: 19; QS. Shad: 30, 35)",
+     "visual": "Mihrab, bintang, istana",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "DOA",
+      "SYUKUR"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:50-end",
+     "narasi": "Hikmah; teaser Eps 31 Hud-hud dan Ratu Saba'",
+     "visual": "Tasbih, kerajaan",
+     "ganti_scene": "cut",
+     "subtitle_besar": [
+      "HIKMAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk",
+     "efek": "zoom out"
+    }
+   ],
+   "kata_penting": [
+    "SEMUT",
+    "LEMBAH SEMUT",
+    "SYUKUR",
+    "DOA",
+    "HIKMAH"
+   ],
+   "alasan_menarik": "Hook berupa peristiwa menakjubkan (semut berbicara dan dipahami seorang nabi), lalu menampilkan doa syukur Nabi Sulaiman a.s. yang diabadikan dalam Al-Qur'an; seluruh isi dari QS. An-Naml 15-19 dan QS. Shad 30 dan 35.",
+   "catatan_verifikasi": "Dalil: QS. An-Naml 15-19 dan QS. Shad 30, 35 (terjemah Kemenag; kartu ayat otomatis). Dicocokkan lewat hasil pencarian di alim.org (Tafsir Ibnu Katsir An-Naml 15-19), ibnukatsironline.com (An-Naml 15-19; Shad 30-33), tafsirweb.com (An-Naml 15, Shad 30, Shad 35), pecihitam.org, detik.com/hikmah (Shad 35, mengutip Tafsir Kemenag dan Ibnu Katsir). Akses halaman langsung diblokir jaringan; hanya ringkasan hasil pencarian yang terbaca; redaksi terjemah ditulis mengikuti makna terjemah Kemenag dan perlu dicek ulang di quran.kemenag.go.id. Tidak ada hadits. Menurut Ibnu Katsir, warisan di ayat 16 adalah kenabian dan kerajaan, bukan harta. Israiliyat dibuang: nama ratu semut, ukuran semut (riwayat Nauf Al-Bakkali), cincin Sulaiman, kisah 'jasad di atas kursi' (Shad 34) dan penafsiran populernya, dan rincian angin atau jin yang tidak disebut ayat di episode ini. Makna doa 'kerajaan yang tidak dimiliki siapa pun setelahku' diperselisihkan ulama (Wahbah az-Zuhaili, Ibnu Katsir), jadi hanya ayatnya yang dibacakan tanpa penafsiran. Kalimat hikmah adalah refleksi penulis.",
+   "skor_viral": 9,
+   "jam_posting": "18:30",
+   "komentar_pin": "Apa doa syukur yang ingin kamu ucapkan hari ini untuk nikmat yang sering terlupa? Tulis di kolom komentar.",
+   "naskah_vo": [
+    "Seekor semut berbicara, dan seorang nabi memahaminya.",
+    "Ini kisah Nabi Sulaiman 'alaihissalam.",
+    "Di episode sebelumnya, gunung dan burung bertasbih bersama Nabi Dawud 'alaihissalam.",
+    "Menurut Tafsir Ibnu Katsir, Sulaiman 'alaihissalam mewarisi dari ayahnya kenabian dan kerajaan, bukan harta.",
+    "Dalam Surat An-Naml ayat lima belas, Allah memberi ilmu kepada Dawud dan Sulaiman 'alaihimassalam.",
+    "Keduanya berkata: segala puji bagi Allah yang melebihkan kami atas banyak hamba-Nya yang beriman.",
+    "Sulaiman 'alaihissalam berkata: wahai manusia, kami diajari bahasa burung dan diberi segala sesuatu.",
+    "Sungguh, inilah karunia yang nyata.",
+    "Beliau memiliki pasukan dari jin, manusia, dan burung, yang dibagi dalam barisan-barisan.",
+    "Suatu hari, pasukan itu sampai di sebuah lembah semut.",
+    "Lalu terdengar suara yang tidak biasa.",
+    "Seekor semut berkata: wahai semut-semut, masuklah ke sarang-sarangmu.",
+    "Agar kamu tidak diinjak oleh Sulaiman 'alaihissalam dan bala tentaranya, sedangkan mereka tidak menyadari.",
+    "Mendengar itu, Sulaiman 'alaihissalam tersenyum dan tertawa karena ucapannya.",
+    "Lalu beliau berdoa: Ya Tuhanku, berilah aku ilham untuk mensyukuri nikmat-Mu kepadaku dan kepada kedua orang tuaku.",
+    "Dan agar aku mengerjakan kebajikan yang Engkau ridai.",
+    "Dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh.",
+    "Dalam Surat Shad, Allah memuji Sulaiman 'alaihissalam sebagai sebaik-baik hamba, yang sangat taat.",
+    "Beliau juga berdoa: Ya Tuhanku, ampunilah aku dan anugerahkanlah kepadaku kerajaan yang tidak dimiliki siapa pun setelahku.",
+    "Sungguh, Engkaulah Yang Maha Pemberi.",
+    "Hikmah: semakin besar nikmat, semakin besar pula syukur dan kerendahan hati.",
+    "Kisah populer lain tentang beliau di luar ayat dan hadits shahih tidak kita pakai.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Sulaiman 'alaihissalam, burung Hud-hud, dan Ratu Saba'."
+   ],
+   "subtitle": [
+    "Seekor semut berbicara, dan seorang nabi memahaminya.",
+    "Ini kisah Nabi Sulaiman a.s.",
+    "Di episode sebelumnya, gunung dan burung bertasbih bersama Nabi Dawud a.s.",
+    "Menurut Tafsir Ibnu Katsir, Sulaiman a.s. mewarisi dari ayahnya kenabian dan kerajaan, bukan harta.",
+    "Dalam Surat An-Naml ayat 15, Allah memberi ilmu kepada Dawud dan Sulaiman a.s.",
+    "Keduanya berkata: segala puji bagi Allah yang melebihkan kami atas banyak hamba-Nya yang beriman.",
+    "Sulaiman a.s. berkata: wahai manusia, kami diajari bahasa burung dan diberi segala sesuatu.",
+    "Sungguh, inilah karunia yang nyata.",
+    "Beliau memiliki pasukan dari jin, manusia, dan burung, yang dibagi dalam barisan-barisan.",
+    "Suatu hari, pasukan itu sampai di sebuah lembah semut.",
+    "Lalu terdengar suara yang tidak biasa.",
+    "Seekor semut berkata: wahai semut-semut, masuklah ke sarang-sarangmu.",
+    "Agar kamu tidak diinjak oleh Sulaiman a.s. dan bala tentaranya, sedangkan mereka tidak menyadari.",
+    "Mendengar itu, Sulaiman a.s. tersenyum dan tertawa karena ucapannya.",
+    "Lalu beliau berdoa: Ya Tuhanku, berilah aku ilham untuk mensyukuri nikmat-Mu kepadaku dan kepada kedua orang tuaku.",
+    "Dan agar aku mengerjakan kebajikan yang Engkau ridai.",
+    "Dan masukkanlah aku dengan rahmat-Mu ke dalam golongan hamba-hamba-Mu yang saleh.",
+    "Dalam Surat Shad, Allah memuji Sulaiman a.s. sebagai sebaik-baik hamba, yang sangat taat.",
+    "Beliau juga berdoa: Ya Tuhanku, ampunilah aku dan anugerahkanlah kepadaku kerajaan yang tidak dimiliki siapa pun setelahku.",
+    "Sungguh, Engkaulah Yang Maha Pemberi.",
+    "Hikmah: semakin besar nikmat, semakin besar pula syukur dan kerendahan hati.",
+    "Kisah populer lain tentang beliau di luar ayat dan hadits shahih tidak kita pakai.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Sulaiman a.s., burung Hud-hud, dan Ratu Saba'."
+   ],
+   "durasi_detik": 108,
+   "teks_layar": [
+    {
+     "t": "0:09",
+     "teks": "Mewarisi kenabian dan kerajaan",
+     "visual": "kerajaan"
+    },
+    {
+     "t": "0:15",
+     "teks": "QS. An-Naml: 15",
+     "visual": "quran"
+    },
+    {
+     "t": "0:27",
+     "teks": "QS. An-Naml: 16-17",
+     "visual": "quran"
+    },
+    {
+     "t": "0:47",
+     "teks": "QS. An-Naml: 18",
+     "visual": "quran"
+    },
+    {
+     "t": "0:56",
+     "teks": "QS. An-Naml: 19",
+     "visual": "quran"
+    },
+    {
+     "t": "1:15",
+     "teks": "QS. Shad: 30",
+     "visual": "quran"
+    },
+    {
+     "t": "1:21",
+     "teks": "QS. Shad: 35",
+     "visual": "quran"
+    },
+    {
+     "t": "1:30",
+     "teks": "Syukur dan rendah hati",
+     "visual": "tasbih"
+    }
+   ],
+   "ayat_layar": [
+    {
+     "kalimat": 4,
+     "sampai_kalimat": 5,
+     "surah": 27,
+     "ayat": 15,
+     "rujukan": "QS. An-Naml: 15"
+    },
+    {
+     "kalimat": 6,
+     "sampai_kalimat": 8,
+     "surah": 27,
+     "ayat": [
+      16,
+      17
+     ],
+     "rujukan": "QS. An-Naml: 16-17"
+    },
+    {
+     "kalimat": 11,
+     "sampai_kalimat": 12,
+     "surah": 27,
+     "ayat": 18,
+     "rujukan": "QS. An-Naml: 18"
+    },
+    {
+     "kalimat": 13,
+     "sampai_kalimat": 16,
+     "surah": 27,
+     "ayat": 19,
+     "rujukan": "QS. An-Naml: 19"
+    },
+    {
+     "kalimat": 17,
+     "surah": 38,
+     "ayat": 30,
+     "rujukan": "QS. Shad: 30"
+    },
+    {
+     "kalimat": 18,
+     "sampai_kalimat": 19,
+     "surah": 38,
+     "ayat": 35,
+     "rujukan": "QS. Shad: 35"
+    }
+   ],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 2,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 3,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 4,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 5,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 6,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 7,
+     "3d": "istana",
+     "prompt": "A grand palace with tall columns and gardens at golden hour, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 8,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 9,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 10,
+     "3d": "gurun",
+     "prompt": "A quiet desert at dusk with rolling dunes and a caravan of camels"
+    },
+    {
+     "kalimat": 11,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground"
+    },
+    {
+     "kalimat": 12,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 13,
+     "3d": "istana",
+     "prompt": "A grand palace with tall columns and gardens at golden hour, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 14,
+     "3d": "mihrab",
+     "prompt": "A prayer niche with hanging lanterns, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 15,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars over a quiet valley, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 17,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 18,
+     "3d": "istana",
+     "prompt": "A grand palace with tall columns and gardens at golden hour, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 19,
+     "3d": "mihrab",
+     "prompt": "A prayer niche with hanging lanterns, a soft golden glow of light",
+     "nabi": true
+    },
+    {
+     "kalimat": 20,
+     "3d": "tasbih",
+     "prompt": "Prayer beads turning slowly beside a small lamp"
+    },
+    {
+     "kalimat": 21,
+     "3d": "kitab",
+     "prompt": "A stack of old hadith books beside an oil lamp"
+    },
+    {
+     "kalimat": 22,
+     "3d": "kerajaan",
+     "prompt": "A hilltop palace with birds circling in the sky and a line of ants on the ground, a soft golden glow of light",
+     "nabi": true
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Semut Berbicara, Nabi Sulaiman a.s. Tersenyum | Kisah Para Nabi Eps 30 #Shorts",
+    "deskripsi": "Nabi Sulaiman a.s. memahami ucapan seekor semut di lembah, lalu tersenyum dan berdoa memohon ilham untuk bersyukur (QS. An-Naml: 15-19). Allah memujinya sebagai sebaik-baik hamba yang sangat taat (QS. Shad: 30). Hikmah: semakin besar nikmat, semakin besar syukur dan kerendahan hati.\n\nEpisode sebelumnya: gunung dan burung bertasbih bersama Nabi Dawud a.s. Berikutnya: Nabi Sulaiman a.s., burung Hud-hud, dan Ratu Saba'.\n\nDalil: QS. An-Naml 15-19; QS. Shad 30 dan 35 (terjemah Kemenag).\nSumber: Tafsir Ibnu Katsir, tafsirweb, Tafsir Kemenag. Israiliyat tidak dipakai.",
+    "tags": [
+     "kisah para nabi",
+     "kisah nabi sulaiman",
+     "nabi sulaiman",
+     "semut sulaiman",
+     "surat an-naml",
+     "surat shad",
+     "tafsir ibnu katsir",
+     "sejarah islam",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Nabi Sulaiman a.s. memahami ucapan seekor semut di lembah lalu berdoa memohon ilham untuk bersyukur, QS. An-Naml: 15-19. Kisah Para Nabi episode 30.",
+   "hashtags": [
+    "#kisahnabi",
+    "#kisahparanabi",
+    "#islam",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Tafsir Ibnu Katsir An-Naml 15-19 - Alim.org",
+     "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/27/15/"
+    },
+    {
+     "nama": "Tafsir Surat An-Naml ayat 15-19 - ibnukatsironline",
+     "url": "http://www.ibnukatsironline.com/2015/07/tafsir-surat-naml-ayat-15-19.html"
+    },
+    {
+     "nama": "Surat An-Naml Ayat 15 - tafsirweb",
+     "url": "https://tafsirweb.com/6879-surat-an-naml-ayat-15.html"
+    },
+    {
+     "nama": "Surah An-Naml Ayat 15-19 - Pecihitam.org",
+     "url": "https://pecihitam.org/surah-an-naml-ayat-15-19-terjemahan-dan-tafsir-al-quran/"
+    },
+    {
+     "nama": "Surat Shad Ayat 30 - tafsirweb",
+     "url": "https://tafsirweb.com/8516-surat-shad-ayat-30.html"
+    },
+    {
+     "nama": "Surat Shad Ayat 35 - tafsirweb",
+     "url": "https://tafsirweb.com/8521-surat-shad-ayat-35.html"
+    },
+    {
+     "nama": "Tafsir Surat Shad ayat 30-33 - ibnukatsironline",
+     "url": "http://www.ibnukatsironline.com/2015/10/tafsir-surat-shad-ayat-30-33.html"
+    }
+   ]
+  }
+ ]
+}
