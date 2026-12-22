@@ -26,9 +26,9 @@
       "t": "2026-12-23T06:11:09+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "Verifikasi kandidat di 2+ situs",
+      "t": "2026-12-23T06:11:13+07:00"
     },
     "narator": {
       "status": "idle",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-23T06:11:13+07:00",
+      "agen": "detektif",
+      "pesan": "Verifikasi kandidat di 2+ situs"
+    },
     {
       "t": "2026-12-23T06:11:09+07:00",
       "agen": "radar",
@@ -456,13 +461,8 @@
       "t": "2026-12-22T06:05:47+07:00",
       "agen": "bos",
       "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-22T06:05:47+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
     }
   ],
-  "updated_at": "2026-12-23T06:11:09+07:00",
+  "updated_at": "2026-12-23T06:11:13+07:00",
   "kesimpulan_t": "2026-12-23T05:10:24+07:00"
 }
