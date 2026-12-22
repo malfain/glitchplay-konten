@@ -222,7 +222,11 @@
           "3d": "bumi",
           "prompt": "Planet Earth floating far away in space, seen from a distance"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-23/kids-01-5-fakta-seru-lubang-hitam-gravitasi-kuat.mp4",
+      "poster": "video/kids/2026-12-23/01-5-fakta-seru-lubang-hitam-gravitasi-kuat.jpg",
+      "video_durasi": 107.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -429,7 +433,11 @@
           "3d": "laut",
           "prompt": "A research submersible exploring the deep dark sea with a squid nearby"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-23/kids-02-5-fakta-seru-cumi-cumi-13-meter-mata-27.mp4",
+      "poster": "video/kids/2026-12-23/02-5-fakta-seru-cumi-cumi-13-meter-mata-27.jpg",
+      "video_durasi": 95.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
