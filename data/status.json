@@ -6,18 +6,19 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 2,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 2
   },
   "kesimpulan_bos": [
-    "Season 3 Eps 28-30 (Dawud & Jalut, Dawud gunung/burung, Sulaiman & semut) terbit"
+    "Anak: lubang hitam & cumi-cumi raksasa terbit",
+    "Posting 15:30 dan 19:00 WIB"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
-      "t": "2026-12-23T05:08:22+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-23T05:10:24+07:00"
     },
     "radar": {
       "status": "idle",
@@ -75,14 +76,14 @@
       "t": "2026-12-23T05:09:58+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Tulis naskah lubang hitam & cumi",
-      "t": "2026-12-23T05:09:58+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Naskah 2 video siap",
+      "t": "2026-12-23T05:10:24+07:00"
     },
     "yt_qc": {
       "status": "selesai",
-      "aktivitas": "[Sirah] QC Eps 28-30 lolos",
-      "t": "2026-12-23T04:09:16+07:00"
+      "aktivitas": "[Anak] 2 konten anak terbit",
+      "t": "2026-12-23T05:10:24+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -161,6 +162,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-23T05:10:24+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-23T05:10:24+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten anak terbit"
+    },
+    {
+      "t": "2026-12-23T05:10:24+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] Cek aturan & validasi"
+    },
+    {
+      "t": "2026-12-23T05:10:24+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] Naskah 2 video siap"
+    },
     {
       "t": "2026-12-23T05:09:58+07:00",
       "agen": "yt_naskah",
@@ -440,28 +461,8 @@
       "t": "2026-12-22T05:11:28+07:00",
       "agen": "asisten",
       "pesan": "Render 2 video untuk 2026-12-22"
-    },
-    {
-      "t": "2026-12-22T05:10:00+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift anak selesai (2 item)"
-    },
-    {
-      "t": "2026-12-22T05:10:00+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] 2 konten anak terbit"
-    },
-    {
-      "t": "2026-12-22T05:09:53+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Anak] QC dan validasi JSON"
-    },
-    {
-      "t": "2026-12-22T05:09:53+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah siap"
     }
   ],
-  "updated_at": "2026-12-23T05:09:58+07:00",
-  "kesimpulan_t": "2026-12-23T04:09:16+07:00"
+  "updated_at": "2026-12-23T05:10:24+07:00",
+  "kesimpulan_t": "2026-12-23T05:10:24+07:00"
 }
