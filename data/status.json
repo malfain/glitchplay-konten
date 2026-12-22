@@ -61,9 +61,9 @@
       "t": "2026-12-23T06:05:45+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten diberi produk",
+      "t": "2026-12-23T06:16:50+07:00"
     },
     "editor": {
       "status": "idle",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-23T06:16:50+07:00",
+      "agen": "affiliate",
+      "pesan": "10 konten diberi produk"
+    },
+    {
+      "t": "2026-12-23T06:16:50+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog tiap konten"
+    },
     {
       "t": "2026-12-23T06:16:47+07:00",
       "agen": "copywriter",
@@ -451,18 +461,8 @@
       "t": "2026-12-22T06:14:16+07:00",
       "agen": "copywriter",
       "pesan": "Caption dan hashtag 10 konten"
-    },
-    {
-      "t": "2026-12-22T06:14:13+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah reel siap"
-    },
-    {
-      "t": "2026-12-22T06:14:13+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah dan hook 5 reel"
     }
   ],
-  "updated_at": "2026-12-23T06:16:47+07:00",
+  "updated_at": "2026-12-23T06:16:50+07:00",
   "kesimpulan_t": "2026-12-23T05:10:24+07:00"
 }
