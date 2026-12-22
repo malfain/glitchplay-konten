@@ -1,110 +1,114 @@
 {
- "jenis": "short",
- "versi": 2,
- "tanggal": "2026-12-23",
- "judul": "Jangan Hapus Tulisan di Papan Tulis Waktu Piket Malam",
- "hook": "JANGAN *HAPUS* PAPAN",
- "dari_riset": 2,
- "suara": {
-  "voice": "Enceladus",
-  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara anak kecil di papan dibaca lirih dan datar. Kalimat terakhir dibisikkan sangat pelan."
- },
- "baris": [
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Kalau kamu piket malam sendirian, jangan pernah menghapus tulisan yang muncul sendiri di papan tulis."
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-23",
+  "judul": "Jangan Hapus Tulisan di Papan Tulis Waktu Piket Malam",
+  "hook": "JANGAN *HAPUS* PAPAN",
+  "dari_riset": 2,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara anak kecil di papan dibaca lirih dan datar. Kalimat terakhir dibisikkan sangat pelan."
   },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Hari itu giliranku piket terakhir. Teman-teman sudah pulang, dan di luar hujan deras. Aku tinggal sendirian di kelas."
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Aku mulai menghapus papan tulis sampai bersih. Lalu terdengar kapur menggores pelan, tepat di belakangku."
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Di papan sudah tertulis dua kata, dengan tulisan tangan anak kecil. Jangan dihapus.",
-   "param": {
-    "papan_ujung": "PIKET"
-   }
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Kupikir itu cuma iseng, jadi kuhapus lagi. Kapurnya menggores makin cepat. Jangan dihapus. Jangan dihapus. Jangan dihapus.",
-   "beat": [
-    "kedip"
-   ]
-  },
-  {
-   "adegan": "pintu_kamar",
-   "teks": "Lampu kelas berkedip. Ada yang mengetuk jendela dari luar. Tiga kali. Padahal kelasku di lantai dua.",
-   "beat": [
-    "ketuk"
-   ]
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Aku lari ke lorong. Langkah kaki telanjang mengikutiku, pelan, tapi nggak pernah ketinggalan.",
-   "beat": [
-    "langkah"
-   ]
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Di pos gerbang, Pak Satpam menatapku lama. Kamu hapus tulisan di papan itu, ya?"
-  },
-  {
-   "adegan": "lorong_sekolah",
-   "teks": "Itu bukan peringatan, Nak. Itu daftar anak yang belum bisa pulang. Siapa yang menghapusnya, namanya yang ditulis berikutnya."
-  },
-  {
-   "adegan": "kamar_gelap",
-   "teks": "Malamnya aku nggak bisa tidur. Dari dinding kamar terdengar bunyi kapur menggores. Kres, kres, kres. Pelan sekali."
-  },
-  {
-   "adegan": "kamar_gelap",
-   "teks": "Lalu ada yang berbisik tepat di telingaku. Namamu sudah selesai kutulis. Sekarang kamu nggak boleh pulang, ya.",
-   "beat": [
-    "bisik",
+  "baris": [
     {
-     "jenis": "muncul",
-     "kata": "pulang",
-     "akhir": true,
-     "detik": 0.7
+      "adegan": "lorong_sekolah",
+      "teks": "Kalau kamu piket malam sendirian, jangan pernah menghapus tulisan yang muncul sendiri di papan tulis."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Hari itu giliranku piket terakhir. Teman-teman sudah pulang, dan di luar hujan deras. Aku tinggal sendirian di kelas."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Aku mulai menghapus papan tulis sampai bersih. Lalu terdengar kapur menggores pelan, tepat di belakangku."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Di papan sudah tertulis dua kata, dengan tulisan tangan anak kecil. Jangan dihapus.",
+      "param": {
+        "papan_ujung": "PIKET"
+      }
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Kupikir itu cuma iseng, jadi kuhapus lagi. Kapurnya menggores makin cepat. Jangan dihapus. Jangan dihapus. Jangan dihapus.",
+      "beat": [
+        "kedip"
+      ]
+    },
+    {
+      "adegan": "pintu_kamar",
+      "teks": "Lampu kelas berkedip. Ada yang mengetuk jendela dari luar. Tiga kali. Padahal kelasku di lantai dua.",
+      "beat": [
+        "ketuk"
+      ]
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Aku lari ke lorong. Langkah kaki telanjang mengikutiku, pelan, tapi nggak pernah ketinggalan.",
+      "beat": [
+        "langkah"
+      ]
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Di pos gerbang, Pak Satpam menatapku lama. Kamu hapus tulisan di papan itu, ya?"
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "teks": "Itu bukan peringatan, Nak. Itu daftar anak yang belum bisa pulang. Siapa yang menghapusnya, namanya yang ditulis berikutnya."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Malamnya aku nggak bisa tidur. Dari dinding kamar terdengar bunyi kapur menggores. Kres, kres, kres. Pelan sekali."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Lalu ada yang berbisik tepat di telingaku. Namamu sudah selesai kutulis. Sekarang kamu nggak boleh pulang, ya.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "pulang",
+          "akhir": true,
+          "detik": 0.7
+        }
+      ]
     }
-   ]
-  }
- ],
- "akhir": {
-  "big": "Kamu berani *piket* malam sendirian?",
-  "channel": "Glitchplay Mistis",
-  "tagline": "Cerita baru setiap hari",
-  "sub": "Glitchplay Mistis"
- },
- "youtube": {
-  "judul": "Jangan Hapus Tulisan di Papan Tulis Waktu Piket Malam! 😨 #shorts #horor",
-  "deskripsi": "Piket malam sendirian di sekolah yang sepi. Tulisan kapur muncul di papan, dan aku menghapusnya. Seharusnya jangan.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #sekolahangker #fiksi",
-  "tags": [
-   "cerita horor",
-   "horor indonesia",
-   "horor sekolah",
-   "piket malam",
-   "cerita fiksi",
-   "cerita seram"
   ],
-  "made_for_kids": false
- },
- "tiktok": {
-  "caption": "Piket malam sendirian, lalu tulisan kapur muncul sendiri di papan tulis. Jangan dihapus. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani piket malam?\n\n#ceritahoror #horor #ceritaseram #sekolahangker #horor #fiksi #fyp"
- },
- "cek": {
-  "status": "lolos",
-  "oleh": "mh_editor",
-  "catatan": [
-   "Sekar: fiksi orisinal, giliran sekolah malam setelah rumah tua; tema papan tulis/daftar anak berbeda dari 9B (absen) dalam 30 hari.",
-   "Adegan, beat, param ada di tabel; hook 3 kata; narator tanpa close-up; hantu hanya sekilas di kata terakhir; tanpa gore/agama/SARA/nama nyata.",
-   "Deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf; jumlah kata dicek 140-200; tidak mengaku kisah nyata."
-  ]
- }
+  "akhir": {
+    "big": "Kamu berani *piket* malam sendirian?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Hapus Tulisan di Papan Tulis Waktu Piket Malam! 😨 #shorts #horor",
+    "deskripsi": "Piket malam sendirian di sekolah yang sepi. Tulisan kapur muncul di papan, dan aku menghapusnya. Seharusnya jangan.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #sekolahangker #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "horor sekolah",
+      "piket malam",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Piket malam sendirian, lalu tulisan kapur muncul sendiri di papan tulis. Jangan dihapus. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani piket malam?\n\n#ceritahoror #horor #ceritaseram #sekolahangker #horor #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "Sekar: fiksi orisinal, giliran sekolah malam setelah rumah tua; tema papan tulis/daftar anak berbeda dari 9B (absen) dalam 30 hari.",
+      "Adegan, beat, param ada di tabel; hook 3 kata; narator tanpa close-up; hantu hanya sekilas di kata terakhir; tanpa gore/agama/SARA/nama nyata.",
+      "Deskripsi & caption menyebut cerita fiksi; judul YT < 100 huruf; jumlah kata dicek 140-200; tidak mengaku kisah nyata."
+    ]
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-23/mistis-2026-12-23-youtube.mp4",
+  "thumb": "video/horor/2026-12-23.png",
+  "video_durasi": 104.72,
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-2026-12-23/mistis-2026-12-23-tiktok.mp4"
 }
