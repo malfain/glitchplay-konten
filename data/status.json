@@ -6,8 +6,8 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
-    "jalan": 0,
+    "antri": 10,
+    "jalan": 1,
     "kelar": 0
   },
   "kesimpulan_bos": [
@@ -21,9 +21,9 @@
       "t": "2026-12-23T06:05:45+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer, IGN SEA",
+      "t": "2026-12-23T06:05:52+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-23T06:05:52+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer, IGN SEA"
+    },
     {
       "t": "2026-12-23T06:05:45+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-22T05:21:02+07:00",
       "agen": "asisten",
       "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-22T05:16:29+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru darah: sekitar 5 lite"
     }
   ],
-  "updated_at": "2026-12-23T06:05:45+07:00",
+  "updated_at": "2026-12-23T06:05:52+07:00",
   "kesimpulan_t": "2026-12-23T05:10:24+07:00"
 }
