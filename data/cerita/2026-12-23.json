@@ -1,159 +1,176 @@
 {
- "tanggal": "2026-12-23",
- "items": [
-  {
-   "id": "guess-octopus-ink-escape",
-   "format": "animal",
-   "seri": "Guess the Animal",
-   "judul": "Guess the Animal!",
-   "baris": [
+  "tanggal": "2026-12-23",
+  "items": [
     {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Mystery box time! Bubbles, today's animal is a master of hide and seek!"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Ooh, a hiding expert! Give me a clue!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue one. I have no bones in my body. I am soft and squishy!",
-     "kartu": {
-      "besar": "Clue 1",
-      "kecil": "I have no bones at all 🫧"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue two. I can squeeze through a tiny crack, much smaller than my body.",
-     "kartu": {
-      "besar": "Clue 2",
-      "kecil": "I fit through tiny cracks 🔍"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "A squishy squeezer? Is it a jelly sandwich?",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue three. When I need to hide, I squirt a cloud of dark ink!",
-     "kartu": {
-      "besar": "Clue 3",
-      "kecil": "I squirt a dark ink cloud 🌫️"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It's an octopus!",
-     "hewan": "gurita",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "An octopus has no bones, so it can slip into tiny spaces. Its only hard part is a little beak.",
-     "hewan": "gurita",
-     "kartu": {
-      "besar": "0 bones",
-      "kecil": "Soft body, squeezes through cracks 🐙"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "If a hungry fish comes close, the octopus squirts ink. The dark cloud helps it swim away.",
-     "hewan": "gurita",
-     "kartu": {
-      "besar": "Ink cloud!",
-      "kecil": "A dark cloud helps it escape 💨"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "And most of an octopus's brain cells are in its arms. Its arms can even do some thinking!",
-     "hewan": "gurita",
-     "kartu": {
-      "besar": "Smart arms",
-      "kecil": "Most brain cells are in the arms 🧠"
-     }
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "Arms that think? Mine just wave hello! Hello, octopus!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "bubbles",
-     "teks": "Octopuses live in the ocean, so let's keep the water clean and their homes safe."
+      "id": "guess-octopus-ink-escape",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, today's animal is a master of hide and seek!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Ooh, a hiding expert! Give me a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I have no bones in my body. I am soft and squishy!",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I have no bones at all 🫧"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I can squeeze through a tiny crack, much smaller than my body.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "I fit through tiny cracks 🔍"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A squishy squeezer? Is it a jelly sandwich?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. When I need to hide, I squirt a cloud of dark ink!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I squirt a dark ink cloud 🌫️"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an octopus!",
+          "hewan": "gurita",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "An octopus has no bones, so it can slip into tiny spaces. Its only hard part is a little beak.",
+          "hewan": "gurita",
+          "kartu": {
+            "besar": "0 bones",
+            "kecil": "Soft body, squeezes through cracks 🐙"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "If a hungry fish comes close, the octopus squirts ink. The dark cloud helps it swim away.",
+          "hewan": "gurita",
+          "kartu": {
+            "besar": "Ink cloud!",
+            "kecil": "A dark cloud helps it escape 💨"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "And most of an octopus's brain cells are in its arms. Its arms can even do some thinking!",
+          "hewan": "gurita",
+          "kartu": {
+            "besar": "Smart arms",
+            "kecil": "Most brain cells are in the arms 🧠"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Arms that think? Mine just wave hello! Hello, octopus!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "Octopuses live in the ocean, so let's keep the water clean and their homes safe."
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🐙 The Squishy Ink Squirter | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the squishy hide-and-seek expert from three clues?\n\n🐙 The octopus has no bones, so it can squeeze through tiny cracks\n🌫️ It squirts a dark ink cloud to escape\n🧠 Most of its brain cells are in its arms\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #octopus #glitchplaykids",
+        "tags": [
+          "octopus",
+          "guess the animal",
+          "animals for kids",
+          "octopus facts for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Smithsonian Magazine: Octopuses squeeze through tiny holes",
+          "url": "https://www.smithsonianmag.com/smart-news/octopuses-are-the-ultimate-escape-artists-now-scientists-know-how-the-creatures-contort-themselves-to-squeeze-through-tiny-holes-180989846/"
+        },
+        {
+          "nama": "Science News: How octopuses squeeze through tiny openings",
+          "url": "https://sciencenews.org/article/octopuses-squeeze-escape-steps-video"
+        },
+        {
+          "nama": "National Geographic: Octopuses 101",
+          "url": "https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts"
+        },
+        {
+          "nama": "Smithsonian Magazine: Ten wild facts about octopuses",
+          "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+        },
+        {
+          "nama": "National Aquarium: An Ode to the Octopus",
+          "url": "https://aqua.org/stories/2020-10-08-an-ode-to-the-octopus"
+        },
+        {
+          "nama": "Oceana: The common octopus",
+          "url": "https://usa.oceana.org/blog/creature-feature-most-uncommon-common-octopus/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English; simple words for ages 4-10; checked grammar and spelling",
+          "Numbers consistent: 0 bones in text, card and description; replaced exact brain-cell fraction with 'most' because sources differ (two-thirds vs three-fifths)",
+          "Ink fact kept simple and not scary; no comment prompts; no brands; ending uses 'See you next time!'"
+        ]
+      },
+      "poster": "video/cerita/2026-12-23/01-guess-octopus-ink-escape.jpg",
+      "video_durasi": 75.1,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, today's animal is a master of hide and seek!",
+        "Bubbles: Ooh, a hiding expert! Give me a clue!",
+        "Narrator: Clue one. I have no bones in my body. I am soft and squishy!",
+        "Narrator: Clue two. I can squeeze through a tiny crack, much smaller than my body.",
+        "Glitchy: A squishy squeezer? Is it a jelly sandwich?",
+        "Narrator: Clue three. When I need to hide, I squirt a cloud of dark ink!",
+        "Narrator: It's an octopus!",
+        "Bubbles: An octopus has no bones, so it can slip into tiny spaces. Its only hard part is a little beak.",
+        "Narrator: If a hungry fish comes close, the octopus squirts ink. The dark cloud helps it swim away.",
+        "Bubbles: And most of an octopus's brain cells are in its arms. Its arms can even do some thinking!",
+        "Glitchy: Arms that think? Mine just wave hello! Hello, octopus!",
+        "Bubbles: Octopuses live in the ocean, so let's keep the water clean and their homes safe."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-23/kids-2026-12-23-01-guess-octopus-ink-escape.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "Who is the next mystery animal?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Guess the Animal! 🐙 The Squishy Ink Squirter | Guess the Animal #Shorts",
-    "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the squishy hide-and-seek expert from three clues?\n\n🐙 The octopus has no bones, so it can squeeze through tiny cracks\n🌫️ It squirts a dark ink cloud to escape\n🧠 Most of its brain cells are in its arms\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #octopus #glitchplaykids",
-    "tags": [
-     "octopus",
-     "guess the animal",
-     "animals for kids",
-     "octopus facts for kids",
-     "kids facts",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "Smithsonian Magazine: Octopuses squeeze through tiny holes",
-     "url": "https://www.smithsonianmag.com/smart-news/octopuses-are-the-ultimate-escape-artists-now-scientists-know-how-the-creatures-contort-themselves-to-squeeze-through-tiny-holes-180989846/"
-    },
-    {
-     "nama": "Science News: How octopuses squeeze through tiny openings",
-     "url": "https://sciencenews.org/article/octopuses-squeeze-escape-steps-video"
-    },
-    {
-     "nama": "National Geographic: Octopuses 101",
-     "url": "https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts"
-    },
-    {
-     "nama": "Smithsonian Magazine: Ten wild facts about octopuses",
-     "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
-    },
-    {
-     "nama": "National Aquarium: An Ode to the Octopus",
-     "url": "https://aqua.org/stories/2020-10-08-an-ode-to-the-octopus"
-    },
-    {
-     "nama": "Oceana: The common octopus",
-     "url": "https://usa.oceana.org/blog/creature-feature-most-uncommon-common-octopus/"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "American English; simple words for ages 4-10; checked grammar and spelling",
-     "Numbers consistent: 0 bones in text, card and description; replaced exact brain-cell fraction with 'most' because sources differ (two-thirds vs three-fifths)",
-     "Ink fact kept simple and not scary; no comment prompts; no brands; ending uses 'See you next time!'"
-    ]
-   }
-  }
- ]
+  ]
 }
