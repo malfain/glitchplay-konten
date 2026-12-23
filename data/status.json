@@ -47,9 +47,9 @@
       "t": "2026-12-24T06:17:25+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-24",
-      "t": "2026-12-24T06:19:07+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-24T06:29:16+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-24T06:29:16+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-24T06:29:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Ace Combat 8 gelar konser band per"
+    },
+    {
+      "t": "2026-12-24T06:29:04+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Street Outlaws dan sekuelnya dicab"
+    },
+    {
+      "t": "2026-12-24T06:28:58+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Farmer Pug Dash dan Escape Initiat"
+    },
+    {
+      "t": "2026-12-24T06:28:50+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Lima Teen Titans mendarat di Item "
+    },
+    {
+      "t": "2026-12-24T06:28:44+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Marvel Rivals bawa kostum salju Ir"
+    },
+    {
+      "t": "2026-12-24T06:27:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Mantan developer Rockstar tebak Re"
+    },
+    {
+      "t": "2026-12-24T06:25:11+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Vimm's Lair dibobol, unduhan ROM d"
+    },
+    {
+      "t": "2026-12-24T06:23:28+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Team Cherry umumkan Steelslayer, e"
+    },
+    {
+      "t": "2026-12-24T06:21:24+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: IShowSpeed muncul di konser BTS Si"
+    },
+    {
+      "t": "2026-12-24T06:19:09+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Pemerintah AS gugat Roblox lewat F"
+    },
     {
       "t": "2026-12-24T06:19:07+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-23T10:10:54+07:00",
       "agen": "mh_penulis",
       "pesan": "Berkas Kasus #08 Baju Hijau (24 Des)"
-    },
-    {
-      "t": "2026-12-23T10:10:15+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #08 Baju Hijau"
-    },
-    {
-      "t": "2026-12-23T10:10:15+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset 23 Des: 5 ide"
-    },
-    {
-      "t": "2026-12-23T10:09:21+07:00",
-      "agen": "mh_riset",
-      "pesan": "x"
-    },
-    {
-      "t": "2026-12-23T10:09:21+07:00",
-      "agen": "mh_riset",
-      "pesan": "Mencari tren horor & legenda"
-    },
-    {
-      "t": "2026-12-23T07:37:45+07:00",
-      "agen": "gk_editor",
-      "pesan": "23 Des: dijadwalkan"
-    },
-    {
-      "t": "2026-12-23T07:37:45+07:00",
-      "agen": "yt_editor",
-      "pesan": "23 Des: dijadwalkan"
-    },
-    {
-      "t": "2026-12-23T07:37:45+07:00",
-      "agen": "editor",
-      "pesan": "23 Des: dijadwalkan"
-    },
-    {
-      "t": "2026-12-23T07:03:12+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 animasi 2026-12-23 jadi"
-    },
-    {
-      "t": "2026-12-23T06:58:29+07:00",
-      "agen": "gk_animator",
-      "pesan": "Render animasi 3D: Guess the Animal!"
-    },
-    {
-      "t": "2026-12-23T06:58:28+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-23T06:51:03+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 30: Nabi Sulaiman a."
     }
   ],
-  "updated_at": "2026-12-24T06:19:07+07:00",
+  "updated_at": "2026-12-24T06:29:16+07:00",
   "kesimpulan_t": "2026-12-24T06:17:26+07:00"
 }
