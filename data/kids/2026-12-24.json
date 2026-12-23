@@ -192,7 +192,11 @@
           "3d": "bumi",
           "prompt": "Sunrise over a snowy Antarctic landscape with pink and golden sky"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/kids-01-5-fakta-seru-antartika-minus-89-derajat.mp4",
+      "poster": "video/kids/2026-12-24/01-5-fakta-seru-antartika-minus-89-derajat.jpg",
+      "video_durasi": 90.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -395,7 +399,11 @@
           "3d": "alam",
           "prompt": "A sleepy sloth resting in the fork of a tree in a sunny rainforest"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/kids-02-5-fakta-seru-kungkang-ganggang-di-bulu-t.mp4",
+      "poster": "video/kids/2026-12-24/02-5-fakta-seru-kungkang-ganggang-di-bulu-t.jpg",
+      "video_durasi": 89.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
