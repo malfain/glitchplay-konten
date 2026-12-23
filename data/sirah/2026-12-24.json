@@ -1,0 +1,1333 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "episode": 31,
+      "musim": 3,
+      "judul_episode": "Nabi Sulaiman a.s., burung Hud-hud, dan Ratu Saba' (QS An-Naml: 20-44)",
+      "judul": "Para Nabi Eps 31: Nabi Sulaiman a.s., burung Hud-hud, dan Ratu Saba' (QS An-Naml: 20-44)",
+      "hook": {
+        "judul": "Burung Kecil Membawa Kabar Besar bagi Sulaiman a.s.",
+        "tiga_detik": "Seekor burung kecil menghilang, dan seorang nabi menyadarinya.",
+        "layar": "BURUNG KECIL, KABAR BESAR DARI SABA'",
+        "visual": "A hilltop palace with birds circling in the sky, a soft golden glow of light"
+      },
+      "judul_alternatif": [
+        "Hud-hud Menghilang: Apa yang Dilaporkan Burung Itu kepada Sulaiman a.s.?",
+        "Surat dari Nabi Sulaiman a.s. untuk Ratu Saba'",
+        "Singgasana Ratu Saba' Sebelum Mata Berkedip",
+        "Lantai Kaca di Istana Sulaiman a.s., dan Doa Sang Ratu"
+      ],
+      "hook_alternatif": [
+        "Satu burung tidak hadir, dan seorang nabi bertanya mengapa.",
+        "Seekor burung berkata: aku tahu sesuatu yang belum engkau ketahui.",
+        "Sebuah surat dijatuhkan, dibuka dengan nama Allah.",
+        "Sebuah lantai yang tampak seperti air mengubah hati seorang ratu."
+      ],
+      "hook_layar": "BURUNG KECIL, KABAR BESAR DARI SABA'",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: burung menghilang",
+          "visual": "Kerajaan, burung",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HUD-HUD"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:30",
+          "narasi": "Sambungan Eps 30; Hud-hud tidak hadir (QS. An-Naml: 20-21)",
+          "visual": "Mushaf, kerajaan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HUD-HUD"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:30-1:05",
+          "narasi": "Berita dari Saba' dan surat Sulaiman a.s. (QS. An-Naml: 22-31)",
+          "visual": "Istana, mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SABA'",
+            "SURAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:05-1:50",
+          "narasi": "Hadiah, singgasana, karunia dan syukur (QS. An-Naml: 35-40)",
+          "visual": "Istana, mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SYUKUR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:50-end",
+          "narasi": "Lantai kaca, doa sang ratu; teaser Eps 32",
+          "visual": "Istana, tasbih",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BERSERAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "HUD-HUD",
+        "SABA'",
+        "SURAT",
+        "SYUKUR",
+        "BERSERAH"
+      ],
+      "alasan_menarik": "Hook berupa misteri kecil (burung yang menghilang) yang berujung pada surat, singgasana, dan doa seorang ratu; seluruh isi langsung dari QS. An-Naml 20-44 dan berakhir dengan pelajaran syukur dan keterbukaan hati.",
+      "catatan_verifikasi": "Dalil: QS. An-Naml 20-44 (terjemah Kemenag; kartu ayat otomatis), dicocokkan lewat hasil pencarian Tafsir Ibnu Katsir (enjoyquran.org), Tafsir Al-Furqan PERSIS, dan quranhadits.com; halaman langsung tidak bisa dibuka, hanya ringkasan hasil pencarian, jadi redaksi terjemah perlu dicek ulang di quran.kemenag.go.id. Tidak ada hadits. Israiliyat dibuang: nama Ratu Saba' (nama 'Balqis' tidak disebut Al-Qur'an), nasab ibunya, bentuk hukuman Hud-hud, cara surat dijatuhkan, nama orang yang berilmu dari Kitab, dan rincian hadiah. Ayat 33-34, 37-39 tidak dikutip (diringkas lewat ayat 40); Sulaiman a.s. memahami hadiah sebagai ujian bukan tujuan, sesuai ayat 36. Kalimat hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "04:45",
+      "komentar_pin": "Kabar baik apa yang pernah sampai kepadamu dari sumber yang tidak kamu sangka? Tulis di kolom komentar.",
+      "naskah_vo": [
+        "Seekor burung kecil menghilang, dan seorang nabi menyadarinya.",
+        "Ini kisah Nabi Sulaiman 'alaihissalam.",
+        "Di episode sebelumnya, seekor semut berbicara dan Nabi Sulaiman 'alaihissalam tersenyum lalu bersyukur.",
+        "Suatu hari, beliau memeriksa barisan burung.",
+        "Dalam Surat An-Naml ayat dua puluh, beliau berkata: mengapa aku tidak melihat Hud-hud?",
+        "Apakah ia termasuk yang tidak hadir?",
+        "Beliau akan menghukumnya dengan keras, kecuali ia datang membawa alasan yang jelas.",
+        "Tidak lama kemudian, Hud-hud datang.",
+        "Ia berkata: aku mengetahui sesuatu yang belum engkau ketahui.",
+        "Aku datang dari negeri Saba' membawa berita yang meyakinkan.",
+        "Aku mendapati seorang perempuan memerintah mereka; ia diberi segala sesuatu dan memiliki singgasana yang besar.",
+        "Aku mendapati ia dan kaumnya menyembah matahari, bukan Allah.",
+        "Sulaiman 'alaihissalam menjawab: akan kami lihat, apakah engkau benar atau termasuk para pendusta.",
+        "Lalu beliau menyerahkan suratnya kepada Hud-hud untuk dijatuhkan kepada mereka.",
+        "Sang ratu berkata kepada para pembesarnya: sungguh, telah disampaikan kepadaku sebuah surat yang mulia.",
+        "Surat itu dari Sulaiman 'alaihissalam, dibuka dengan: dengan nama Allah Yang Maha Pengasih, Maha Penyayang.",
+        "Isinya: janganlah kamu berlaku sombong terhadapku, dan datanglah kepadaku sebagai orang-orang yang berserah diri.",
+        "Sang ratu bermusyawarah, lalu berkata: aku tidak pernah memutuskan suatu urusan sebelum kalian hadir.",
+        "Ia memutuskan untuk mengirim hadiah kepada Sulaiman 'alaihissalam.",
+        "Beliau berkata: apakah kamu hendak memberiku harta? Apa yang Allah berikan kepadaku lebih baik daripada yang diberikan kepadamu.",
+        "Lalu seseorang yang memiliki ilmu dari Kitab berkata: aku akan membawa singgasana itu sebelum matamu berkedip.",
+        "Ketika melihatnya, Sulaiman 'alaihissalam berkata: ini karunia Tuhanku, untuk menguji apakah aku bersyukur atau kufur.",
+        "Ketika sang ratu datang, ia dipersilakan masuk ke istana dan mengira lantainya kolam air.",
+        "Sulaiman 'alaihissalam berkata: sesungguhnya ini lantai istana yang dilapisi kaca.",
+        "Sang ratu berdoa: Ya Tuhanku, aku telah menzalimi diriku, dan aku berserah diri bersama Sulaiman 'alaihissalam kepada Allah, Tuhan semesta alam.",
+        "Hikmah: kabar yang benar bisa datang dari makhluk sekecil apa pun, dan hati yang terbuka akan menemukan jalan kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ilyas dan Ilyasa' 'alaihimassalam, yang mengajak kaumnya meninggalkan Ba'l."
+      ],
+      "subtitle": [
+        "Seekor burung kecil menghilang, dan seorang nabi menyadarinya.",
+        "Ini kisah Nabi Sulaiman a.s..",
+        "Di episode sebelumnya, seekor semut berbicara dan Nabi Sulaiman a.s. tersenyum lalu bersyukur.",
+        "Suatu hari, beliau memeriksa barisan burung.",
+        "Dalam Surat An-Naml ayat 20, beliau berkata: mengapa aku tidak melihat Hud-hud?",
+        "Apakah ia termasuk yang tidak hadir?",
+        "Beliau akan menghukumnya dengan keras, kecuali ia datang membawa alasan yang jelas.",
+        "Tidak lama kemudian, Hud-hud datang.",
+        "Ia berkata: aku mengetahui sesuatu yang belum engkau ketahui.",
+        "Aku datang dari negeri Saba' membawa berita yang meyakinkan.",
+        "Aku mendapati seorang perempuan memerintah mereka; ia diberi segala sesuatu dan memiliki singgasana yang besar.",
+        "Aku mendapati ia dan kaumnya menyembah matahari, bukan Allah.",
+        "Sulaiman a.s. menjawab: akan kami lihat, apakah engkau benar atau termasuk para pendusta.",
+        "Lalu beliau menyerahkan suratnya kepada Hud-hud untuk dijatuhkan kepada mereka.",
+        "Sang ratu berkata kepada para pembesarnya: sungguh, telah disampaikan kepadaku sebuah surat yang mulia.",
+        "Surat itu dari Sulaiman a.s., dibuka dengan: dengan nama Allah Yang Maha Pengasih, Maha Penyayang.",
+        "Isinya: janganlah kamu berlaku sombong terhadapku, dan datanglah kepadaku sebagai orang-orang yang berserah diri.",
+        "Sang ratu bermusyawarah, lalu berkata: aku tidak pernah memutuskan suatu urusan sebelum kalian hadir.",
+        "Ia memutuskan untuk mengirim hadiah kepada Sulaiman a.s..",
+        "Beliau berkata: apakah kamu hendak memberiku harta? Apa yang Allah berikan kepadaku lebih baik daripada yang diberikan kepadamu.",
+        "Lalu seseorang yang memiliki ilmu dari Kitab berkata: aku akan membawa singgasana itu sebelum matamu berkedip.",
+        "Ketika melihatnya, Sulaiman a.s. berkata: ini karunia Tuhanku, untuk menguji apakah aku bersyukur atau kufur.",
+        "Ketika sang ratu datang, ia dipersilakan masuk ke istana dan mengira lantainya kolam air.",
+        "Sulaiman a.s. berkata: sesungguhnya ini lantai istana yang dilapisi kaca.",
+        "Sang ratu berdoa: Ya Tuhanku, aku telah menzalimi diriku, dan aku berserah diri bersama Sulaiman a.s. kepada Allah, Tuhan semesta alam.",
+        "Hikmah: kabar yang benar bisa datang dari makhluk sekecil apa pun, dan hati yang terbuka akan menemukan jalan kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Ilyas dan Ilyasa' a.s., yang mengajak kaumnya meninggalkan Ba'l."
+      ],
+      "durasi_detik": 141,
+      "teks_layar": [
+        {
+          "t": "0:13",
+          "teks": "QS. An-Naml: 20-21",
+          "visual": "quran"
+        },
+        {
+          "t": "0:29",
+          "teks": "QS. An-Naml: 22-24",
+          "visual": "quran"
+        },
+        {
+          "t": "0:47",
+          "teks": "QS. An-Naml: 27-28",
+          "visual": "quran"
+        },
+        {
+          "t": "1:03",
+          "teks": "QS. An-Naml: 30-31",
+          "visual": "quran"
+        },
+        {
+          "t": "1:24",
+          "teks": "QS. An-Naml: 36",
+          "visual": "quran"
+        },
+        {
+          "t": "1:32",
+          "teks": "QS. An-Naml: 40",
+          "visual": "quran"
+        },
+        {
+          "t": "1:45",
+          "teks": "QS. An-Naml: 44",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 6,
+          "surah": 27,
+          "ayat": [
+            20,
+            21
+          ],
+          "rujukan": "QS. An-Naml: 20-21"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 9,
+          "surah": 27,
+          "ayat": 22,
+          "rujukan": "QS. An-Naml: 22"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 11,
+          "surah": 27,
+          "ayat": [
+            23,
+            24
+          ],
+          "rujukan": "QS. An-Naml: 23-24"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 12,
+          "surah": 27,
+          "ayat": 27,
+          "rujukan": "QS. An-Naml: 27"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 13,
+          "surah": 27,
+          "ayat": 28,
+          "rujukan": "QS. An-Naml: 28"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 14,
+          "surah": 27,
+          "ayat": 29,
+          "rujukan": "QS. An-Naml: 29"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 27,
+          "ayat": 30,
+          "rujukan": "QS. An-Naml: 30"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 16,
+          "surah": 27,
+          "ayat": 31,
+          "rujukan": "QS. An-Naml: 31"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 27,
+          "ayat": 32,
+          "rujukan": "QS. An-Naml: 32"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 27,
+          "ayat": 35,
+          "rujukan": "QS. An-Naml: 35"
+        },
+        {
+          "kalimat": 19,
+          "sampai_kalimat": 19,
+          "surah": 27,
+          "ayat": 36,
+          "rujukan": "QS. An-Naml: 36"
+        },
+        {
+          "kalimat": 20,
+          "sampai_kalimat": 21,
+          "surah": 27,
+          "ayat": 40,
+          "rujukan": "QS. An-Naml: 40"
+        },
+        {
+          "kalimat": 22,
+          "sampai_kalimat": 24,
+          "surah": 27,
+          "ayat": 44,
+          "rujukan": "QS. An-Naml: 44"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "kerajaan",
+          "prompt": "A hilltop palace with birds circling in the sky, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 2,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "3d": "kerajaan",
+          "prompt": "A hilltop palace with birds circling in the sky, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "kerajaan",
+          "prompt": "A hilltop palace with birds circling in the sky"
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour"
+        },
+        {
+          "kalimat": 11,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes"
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "kerajaan",
+          "prompt": "A hilltop palace with birds circling in the sky, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 14,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour"
+        },
+        {
+          "kalimat": 18,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 20,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour"
+        },
+        {
+          "kalimat": 21,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 22,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour"
+        },
+        {
+          "kalimat": 23,
+          "3d": "istana",
+          "prompt": "A grand palace with tall columns and gardens at golden hour, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 24,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 25,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 26,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a quiet land, a soft golden glow of light",
+          "nabi": true
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Burung Kecil Membawa Kabar Besar bagi Sulaiman a.s. | Kisah Para Nabi Eps 31 #Shorts",
+        "deskripsi": "Seekor burung bernama Hud-hud membawa kabar dari negeri Saba' kepada Nabi Sulaiman a.s. (QS. An-Naml: 20-31). Kisah berlanjut dengan surat, hadiah, singgasana, dan doa sang ratu yang berserah diri kepada Allah (QS. An-Naml: 36-44). Hikmah: hati yang terbuka akan menemukan jalan kepada Allah.\n\nEpisode sebelumnya: semut berbicara, Nabi Sulaiman a.s. bersyukur. Berikutnya: Nabi Ilyas dan Ilyasa' a.s.\n\nDalil: QS. An-Naml 20-44 (terjemah Kemenag). Sumber: Tafsir Ibnu Katsir, Tafsir Al-Furqan. Israiliyat tidak dipakai.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi sulaiman",
+          "hud-hud",
+          "ratu saba",
+          "surat an-naml",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Hud-hud membawa kabar dari Saba' kepada Nabi Sulaiman a.s., lalu sang ratu berserah diri kepada Allah, QS. An-Naml: 20-44. Kisah Para Nabi episode 31.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Ibnu Katsir An-Naml (Enjoy Quran)",
+          "url": "https://enjoyquran.org/tafsir-ibnukatsir/3186"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir An-Naml (Enjoy Quran) 2",
+          "url": "https://enjoyquran.org/tafsir-ibnukatsir/3200"
+        },
+        {
+          "nama": "Tafsir Al-Furqan An-Naml 20-44 - PERSIS",
+          "url": "https://persis.or.id/kajian/read/tafsir-al-furqan-surat-an-naml-ayat-20-44"
+        },
+        {
+          "nama": "An-Naml ayat 23 - quranhadits.com",
+          "url": "https://quranhadits.com/quran/27-an-naml/an-naml-ayat-23/"
+        },
+        {
+          "nama": "Tafsir An-Naml ayat 44 - Learn Quran",
+          "url": "https://tafsir.learn-quran.co/id/surat-27-an-naml/ayat-44"
+        }
+      ]
+    },
+    {
+      "episode": 32,
+      "musim": 3,
+      "judul_episode": "Nabi Ilyas dan Ilyasa' a.s.: mengajak kaumnya meninggalkan Ba'l (QS Ash-Shaffat: 123-132 & QS Al-An'am: 85-86)",
+      "judul": "Para Nabi Eps 32: Nabi Ilyas dan Ilyasa' a.s.: mengajak kaumnya meninggalkan Ba'l (QS Ash-Shaffat: 123-132 & QS Al-An'am: 85-86)",
+      "hook": {
+        "judul": "Nabi Ilyas a.s. Bertanya: Mengapa Kamu Tidak Bertakwa?",
+        "tiga_detik": "Seorang rasul bertanya kepada kaumnya: mengapa kamu tidak bertakwa?",
+        "layar": "MENGAPA KAMU TIDAK BERTAKWA?",
+        "visual": "A quiet desert at dusk with rolling dunes, a soft golden glow of light"
+      },
+      "judul_alternatif": [
+        "Ba'l Disebut di Al-Qur'an: Pertanyaan Nabi Ilyas a.s. kepada Kaumnya",
+        "Pujian yang Diabadikan Allah untuk Nabi Ilyas a.s.",
+        "Siapa Ilyas dan Ilyasa' a.s. dalam Al-Qur'an?",
+        "Kesejahteraan atas Ilyas a.s.: Apa Maknanya?"
+      ],
+      "hook_alternatif": [
+        "Satu pertanyaan sederhana menguji hati sebuah kaum.",
+        "Ada seorang rasul yang pujiannya diabadikan sepanjang zaman.",
+        "Ba'l: nama yang disebut Al-Qur'an dalam satu pertanyaan tegas.",
+        "Dua nama nabi yang jarang kita dengar, tetapi disebut Allah dengan mulia."
+      ],
+      "hook_layar": "MENGAPA KAMU TIDAK BERTAKWA?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: pertanyaan Nabi Ilyas a.s.",
+          "visual": "Gurun",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BERTAKWA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:35",
+          "narasi": "Sambungan Eps 31; Ilyas a.s. termasuk para rasul; pertanyaan kepada kaumnya (QS. Ash-Shaffat: 123-126)",
+          "visual": "Mushaf, gurun",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BA'L"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:35-1:10",
+          "narasi": "Kaum mendustakan; pujian untuk Ilyas a.s. (QS. Ash-Shaffat: 127-132)",
+          "visual": "Mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "PUJIAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:10-1:45",
+          "narasi": "Ilyas dan Ilyasa' a.s. dalam Al-An'am (QS. Al-An'am: 85-86)",
+          "visual": "Bintang, mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ILYASA'"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:45-end",
+          "narasi": "Hikmah; teaser Eps 33 Nabi Yunus a.s.",
+          "visual": "Malam, ikan",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "BERTAKWA",
+        "BA'L",
+        "PUJIAN",
+        "ILYASA'",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Hook berupa pertanyaan langsung seorang rasul kepada kaumnya, lalu memperkenalkan dua nabi yang jarang dikenal lewat ayat-ayat yang ringkas dan terang, dengan nada tenang dan penuh hormat; isi hanya dari QS. Ash-Shaffat 123-132 dan QS. Al-An'am 85-86.",
+      "catatan_verifikasi": "Dalil: QS. Ash-Shaffat 123-132 dan QS. Al-An'am 85-86 (terjemah Kemenag; kartu ayat otomatis). Dicocokkan lewat hasil pencarian Tafsir Ibnu Katsir (alim.org, ibnukatsironline.com), tafsirweb.com, learn-quran, dan daaralatsarindonesia.com; halaman langsung tidak bisa dibuka, hanya ringkasan hasil pencarian, jadi redaksi terjemah perlu dicek ulang di quran.kemenag.go.id. Tidak ada hadits. Menurut Ibnu Katsir (riwayat Ibnu Abbas, Mujahid, Ikrimah, Qatadah, As-Suddi) Ba'l adalah berhala. Israiliyat dibuang: nasab dan tempat Nabi Ilyas a.s., kisah diangkatnya beliau, hubungan Ilyas dengan Khidir, dan seluruh riwayat panjang tentang Ilyasa'. Bacaan 'Ilyasin' pada ayat 130 mengikuti qira'ah yang diterjemahkan Kemenag sebagai 'kesejahteraan atas Ilyas'. Kalimat hikmah adalah refleksi penulis.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Pertanyaan sederhana apa yang pernah menyadarkanmu pada sesuatu yang lama kamu abaikan? Tulis di kolom komentar.",
+      "naskah_vo": [
+        "Seorang rasul bertanya kepada kaumnya: mengapa kamu tidak bertakwa?",
+        "Ini kisah Nabi Ilyas 'alaihissalam.",
+        "Di episode sebelumnya, seekor burung membawa kabar dari Saba' kepada Nabi Sulaiman 'alaihissalam.",
+        "Dalam Surat Ash-Shaffat ayat seratus dua puluh tiga, Allah berfirman bahwa Ilyas 'alaihissalam benar-benar termasuk para rasul.",
+        "Beliau berkata kepada kaumnya: mengapa kamu tidak bertakwa?",
+        "Patutkah kamu menyeru Ba'l, dan meninggalkan sebaik-baik pencipta?",
+        "Menurut Tafsir Ibnu Katsir, Ba'l adalah berhala yang disembah kaum itu.",
+        "Allah itulah Tuhanmu, dan Tuhan nenek moyangmu yang terdahulu.",
+        "Namun mereka mendustakannya.",
+        "Maka mereka pasti akan diseret ke neraka, kecuali hamba-hamba Allah yang dibersihkan dari dosa.",
+        "Lalu Allah mengabadikan pujian bagi Ilyas 'alaihissalam di kalangan orang-orang yang datang kemudian.",
+        "Kesejahteraan atas Ilyas 'alaihissalam.",
+        "Sungguh, demikianlah Allah memberi balasan kepada orang-orang yang berbuat baik.",
+        "Sungguh, beliau termasuk hamba-hamba Allah yang beriman.",
+        "Nama beliau disebut lagi dalam Surat Al-An'am ayat delapan puluh lima.",
+        "Di sana beliau disebut bersama Zakariya, Yahya, dan 'Isa 'alaihimussalam, semuanya termasuk orang-orang yang saleh.",
+        "Ayat berikutnya menyebut Ilyasa', Isma'il, Yunus, dan Lut 'alaihimussalam.",
+        "Masing-masing dilebihkan derajatnya di atas umat lain pada masanya.",
+        "Rincian lain tentang Ilyas dan Ilyasa' 'alaihimassalam di luar ayat dan hadits shahih tidak kita pakai.",
+        "Hikmah: mengajak kepada kebaikan bisa dimulai dengan pertanyaan yang tenang, dan hasilnya kita serahkan kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yunus 'alaihissalam dan doa di dalam perut ikan."
+      ],
+      "subtitle": [
+        "Seorang rasul bertanya kepada kaumnya: mengapa kamu tidak bertakwa?",
+        "Ini kisah Nabi Ilyas a.s..",
+        "Di episode sebelumnya, seekor burung membawa kabar dari Saba' kepada Nabi Sulaiman a.s..",
+        "Dalam Surat Ash-Shaffat ayat 123, Allah berfirman bahwa Ilyas a.s. benar-benar termasuk para rasul.",
+        "Beliau berkata kepada kaumnya: mengapa kamu tidak bertakwa?",
+        "Patutkah kamu menyeru Ba'l, dan meninggalkan sebaik-baik pencipta?",
+        "Menurut Tafsir Ibnu Katsir, Ba'l adalah berhala yang disembah kaum itu.",
+        "Allah itulah Tuhanmu, dan Tuhan nenek moyangmu yang terdahulu.",
+        "Namun mereka mendustakannya.",
+        "Maka mereka pasti akan diseret ke neraka, kecuali hamba-hamba Allah yang dibersihkan dari dosa.",
+        "Lalu Allah mengabadikan pujian bagi Ilyas a.s. di kalangan orang-orang yang datang kemudian.",
+        "Kesejahteraan atas Ilyas a.s..",
+        "Sungguh, demikianlah Allah memberi balasan kepada orang-orang yang berbuat baik.",
+        "Sungguh, beliau termasuk hamba-hamba Allah yang beriman.",
+        "Nama beliau disebut lagi dalam Surat Al-An'am ayat 85.",
+        "Di sana beliau disebut bersama Zakariya, Yahya, dan 'Isa a.s., semuanya termasuk orang-orang yang saleh.",
+        "Ayat berikutnya menyebut Ilyasa', Isma'il, Yunus, dan Lut a.s..",
+        "Masing-masing dilebihkan derajatnya di atas umat lain pada masanya.",
+        "Rincian lain tentang Ilyas dan Ilyasa' a.s. di luar ayat dan hadits shahih tidak kita pakai.",
+        "Hikmah: mengajak kepada kebaikan bisa dimulai dengan pertanyaan yang tenang, dan hasilnya kita serahkan kepada Allah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Yunus a.s. dan doa di dalam perut ikan."
+      ],
+      "durasi_detik": 95,
+      "teks_layar": [
+        {
+          "t": "0:11",
+          "teks": "QS. Ash-Shaffat: 123",
+          "visual": "quran"
+        },
+        {
+          "t": "0:22",
+          "teks": "QS. Ash-Shaffat: 124-126",
+          "visual": "quran"
+        },
+        {
+          "t": "0:35",
+          "teks": "QS. Ash-Shaffat: 127-128",
+          "visual": "quran"
+        },
+        {
+          "t": "0:41",
+          "teks": "QS. Ash-Shaffat: 129-132",
+          "visual": "quran"
+        },
+        {
+          "t": "1:00",
+          "teks": "QS. Al-An'am: 85",
+          "visual": "quran"
+        },
+        {
+          "t": "1:07",
+          "teks": "QS. Al-An'am: 86",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 3,
+          "surah": 37,
+          "ayat": 123,
+          "rujukan": "QS. Ash-Shaffat: 123"
+        },
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 5,
+          "surah": 37,
+          "ayat": [
+            124,
+            125
+          ],
+          "rujukan": "QS. Ash-Shaffat: 124-125"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 7,
+          "surah": 37,
+          "ayat": 126,
+          "rujukan": "QS. Ash-Shaffat: 126"
+        },
+        {
+          "kalimat": 8,
+          "sampai_kalimat": 9,
+          "surah": 37,
+          "ayat": [
+            127,
+            128
+          ],
+          "rujukan": "QS. Ash-Shaffat: 127-128"
+        },
+        {
+          "kalimat": 10,
+          "sampai_kalimat": 10,
+          "surah": 37,
+          "ayat": 129,
+          "rujukan": "QS. Ash-Shaffat: 129"
+        },
+        {
+          "kalimat": 11,
+          "sampai_kalimat": 11,
+          "surah": 37,
+          "ayat": 130,
+          "rujukan": "QS. Ash-Shaffat: 130"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 12,
+          "surah": 37,
+          "ayat": 131,
+          "rujukan": "QS. Ash-Shaffat: 131"
+        },
+        {
+          "kalimat": 13,
+          "sampai_kalimat": 13,
+          "surah": 37,
+          "ayat": 132,
+          "rujukan": "QS. Ash-Shaffat: 132"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 15,
+          "surah": 6,
+          "ayat": 85,
+          "rujukan": "QS. Al-An'am: 85"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 17,
+          "surah": 6,
+          "ayat": 86,
+          "rujukan": "QS. Al-An'am: 86"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 1,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 2,
+          "3d": "kerajaan",
+          "prompt": "A hilltop palace with birds circling in the sky, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 5,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 6,
+          "3d": "kitab",
+          "prompt": "A stack of old books and a small oil lamp"
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 8,
+          "3d": "manusia",
+          "prompt": "A distant crowd of small dark silhouettes in a wide valley"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 11,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 14,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a crescent moon, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 16,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a crescent moon, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 18,
+          "3d": "kitab",
+          "prompt": "A stack of old books and a small oil lamp, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a quiet land"
+        },
+        {
+          "kalimat": 20,
+          "3d": "ikan",
+          "prompt": "A dark night sea with a great fish and a soft golden glow, a soft golden glow of light",
+          "nabi": true
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Nabi Ilyas a.s. Bertanya: Mengapa Kamu Tidak Bertakwa? | Kisah Para Nabi Eps 32 #Shorts",
+        "deskripsi": "Nabi Ilyas a.s. bertanya kepada kaumnya mengapa mereka tidak bertakwa dan menyeru Ba'l (QS. Ash-Shaffat: 123-126). Allah mengabadikan pujian untuknya dan menyebutnya hamba yang beriman (QS. Ash-Shaffat: 129-132). Nama Ilyas dan Ilyasa' a.s. juga disebut sebagai orang-orang saleh (QS. Al-An'am: 85-86).\n\nEpisode sebelumnya: Nabi Sulaiman a.s., Hud-hud, dan Ratu Saba'. Berikutnya: Nabi Yunus a.s.\n\nDalil: QS. Ash-Shaffat 123-132; QS. Al-An'am 85-86 (terjemah Kemenag). Sumber: Tafsir Ibnu Katsir. Israiliyat tidak dipakai.",
+        "tags": [
+          "kisah para nabi",
+          "nabi ilyas",
+          "nabi ilyasa",
+          "surat ash-shaffat",
+          "surat al-an'am",
+          "tafsir ibnu katsir",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Nabi Ilyas a.s. bertanya kepada kaumnya: mengapa kamu tidak bertakwa? QS. Ash-Shaffat: 123-132 dan Al-An'am: 85-86. Kisah Para Nabi episode 32.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Tafsir Ibnu Katsir Ash-Shaffat 123-132 - Alim.org",
+          "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/37/132/"
+        },
+        {
+          "nama": "Tafsir Surat Ash-Shaffat 123-132 - ibnukatsironline",
+          "url": "http://www.ibnukatsironline.com/2015/10/tafsir-surat-ash-shaffat-ayat-123-132.html"
+        },
+        {
+          "nama": "Ash-Shaffat ayat 132 - tafsirweb",
+          "url": "https://tafsirweb.com/8254-surat-as-saffat-ayat-132.html"
+        },
+        {
+          "nama": "Tafsir Ash-Shaffat ayat 123 - Learn Quran",
+          "url": "https://tafsir.learn-quran.co/en/surah-37-as-saffat/ayah-123"
+        },
+        {
+          "nama": "Tafsir Ash-Shaffat 129 - Daar Al Atsar",
+          "url": "https://daaralatsarindonesia.com/tafsir-037-129/"
+        }
+      ]
+    },
+    {
+      "episode": 33,
+      "musim": 3,
+      "judul_episode": "Nabi Yunus a.s. dalam perut ikan: doa di tiga kegelapan (QS Al-Anbiya: 87-88 & QS Ash-Shaffat: 139-148; HR Tirmidzi no. 3505)",
+      "judul": "Para Nabi Eps 33: Nabi Yunus a.s. dalam perut ikan: doa di tiga kegelapan (QS Al-Anbiya: 87-88 & QS Ash-Shaffat: 139-148; HR Tirmidzi no. 3505)",
+      "hook": {
+        "judul": "Doa Nabi Yunus a.s. dari Gelap yang Berlapis",
+        "tiga_detik": "Dari dalam perut ikan, sebuah doa naik ke langit.",
+        "layar": "DOA DARI GELAP YANG BERLAPIS",
+        "visual": "A dark night sea with a great fish and a soft golden glow, a soft golden glow of light"
+      },
+      "judul_alternatif": [
+        "Doa Dzun Nun: Doa Nabi Yunus a.s. di Perut Ikan Besar",
+        "Nabi Yunus a.s. Ditelan Ikan, Lalu Apa yang Beliau Ucapkan?",
+        "Kalimat Pendek yang Dikabulkan Allah dari Gelap Gulita",
+        "Tasbih Nabi Yunus a.s. Menyelamatkannya dari Perut Ikan"
+      ],
+      "hook_alternatif": [
+        "Ia pergi dalam keadaan marah, lalu berada di tempat tergelap.",
+        "Satu kalimat doa diucapkan dari dalam gelap yang berlapis.",
+        "Seorang rasul ditelan ikan besar, dan doanya dikabulkan.",
+        "Doa yang diajarkan Nabi ﷺ ini berasal dari perut seekor ikan."
+      ],
+      "hook_layar": "DOA DARI GELAP YANG BERLAPIS",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: doa dari perut ikan",
+          "visual": "Ikan, laut",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DOA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:35",
+          "narasi": "Sambungan Eps 32; kapal, undian, ikan besar (QS. Ash-Shaffat: 139-142)",
+          "visual": "Laut, mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "IKAN BESAR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "pan"
+        },
+        {
+          "waktu": "0:35-1:10",
+          "narasi": "Doa Dzun Nun dan dikabulkan (QS. Al-Anbiya: 87-88)",
+          "visual": "Malam, mushaf",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DOA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "push in"
+        },
+        {
+          "waktu": "1:10-1:45",
+          "narasi": "Tasbih, daerah tandus, diutus kembali (QS. Ash-Shaffat: 143-148)",
+          "visual": "Gurun, bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TASBIH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:45-end",
+          "narasi": "HR. Tirmidzi 3505; hikmah; teaser Eps 34",
+          "visual": "Kitab, mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "zoom out"
+        }
+      ],
+      "kata_penting": [
+        "DOA",
+        "IKAN BESAR",
+        "TASBIH",
+        "DZUN NUN",
+        "HIKMAH"
+      ],
+      "alasan_menarik": "Hook berupa gambaran paling menyentuh (doa dari perut ikan), lalu menampilkan doa pendek yang bisa langsung diamalkan penonton, lengkap dengan ayat dan hadits bernomor; seluruh isi dari QS. Al-Anbiya 87-88, QS. Ash-Shaffat 139-148, dan HR. Tirmidzi no. 3505.",
+      "catatan_verifikasi": "Dalil: QS. Al-Anbiya 87-88 dan QS. Ash-Shaffat 139-148 (terjemah Kemenag; kartu ayat otomatis); HR. Tirmidzi no. 3505 (dari Sa'd bin Abi Waqqash radhiyallahu 'anhu), dinilai shahih oleh Al-Albani (Shahih At-Tirmidzi no. 3505, As-Silsilah Ash-Shahihah). Dicocokkan lewat hasil pencarian di rumaysho.com, asysyariah.com, dan pontren.com; halaman langsung tidak bisa dibuka, hanya ringkasan hasil pencarian, jadi redaksi terjemah dan matan perlu dicek ulang di sunnah.com dan quran.kemenag.go.id. Tafsir klasik (Ibnu Katsir) untuk kisah ini belum terbaca lewat pencarian. Frasa 'tiga kegelapan' pada judul tema tidak dipakai di naskah karena rinciannya (malam, laut, perut ikan) tidak terkonfirmasi; naskah memakai redaksi ayat 'gelap yang berlapis-lapis'. Israiliyat dibuang: lama waktu di perut ikan, nama kaum dan kotanya, jenis ikan, dan rincian undian. Makna 'menduga tidak akan menyulitkannya' dikutip sesuai terjemah ayat tanpa tafsir tambahan. Kalimat hikmah adalah refleksi penulis.",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Dalam kesulitan apa kamu paling merasa dekat dengan Allah? Tulis di kolom komentar.",
+      "naskah_vo": [
+        "Dari dalam perut ikan, sebuah doa naik ke langit.",
+        "Ini kisah Nabi Yunus 'alaihissalam.",
+        "Di episode sebelumnya, Allah menyebut Ilyas dan Ilyasa' 'alaihimassalam sebagai hamba-hamba yang saleh.",
+        "Dalam Surat Ash-Shaffat ayat seratus tiga puluh sembilan, Allah menyebut Yunus 'alaihissalam termasuk para rasul.",
+        "Beliau lari ke sebuah kapal yang penuh muatan.",
+        "Lalu diadakan undian, dan beliau termasuk yang kalah.",
+        "Maka beliau ditelan oleh ikan besar, dalam keadaan tercela.",
+        "Dalam Surat Al-Anbiya ayat delapan puluh tujuh, Allah menyebut beliau Dzun Nun, yang berarti pemilik ikan besar.",
+        "Beliau pergi dalam keadaan marah, lalu menduga Allah tidak akan menyulitkannya.",
+        "Maka beliau berdoa dalam gelap yang berlapis-lapis.",
+        "Tidak ada tuhan selain Engkau, Maha Suci Engkau.",
+        "Sungguh, aku termasuk orang-orang yang zalim.",
+        "Maka Allah mengabulkan doanya dan menyelamatkannya dari kedukaan.",
+        "Dan demikianlah Allah menyelamatkan orang-orang yang beriman.",
+        "Seandainya Yunus 'alaihissalam tidak termasuk orang yang banyak bertasbih, beliau akan tetap tinggal di perut ikan hingga hari kebangkitan.",
+        "Kemudian beliau dilemparkan ke daerah tandus dalam keadaan sakit.",
+        "Allah menumbuhkan untuk beliau sebatang pohon dari jenis labu.",
+        "Lalu beliau diutus kepada seratus ribu orang atau lebih.",
+        "Mereka pun beriman, dan Allah memberi mereka kenikmatan hidup hingga waktu tertentu.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda tentang doa Dzun Nun 'alaihissalam saat berdoa dalam perut ikan.",
+        "Tidaklah seorang muslim berdoa dengan doa itu untuk suatu perkara, kecuali Allah mengabulkannya.",
+        "Itu HR. Tirmidzi nomor tiga ribu lima ratus lima, dishahihkan Al-Albani.",
+        "Hikmah: sesulit apa pun keadaan, kembali kepada Allah dengan tasbih dan pengakuan adalah jalan keluar.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Zakariya 'alaihissalam dan doa lirih di mihrab."
+      ],
+      "subtitle": [
+        "Dari dalam perut ikan, sebuah doa naik ke langit.",
+        "Ini kisah Nabi Yunus a.s..",
+        "Di episode sebelumnya, Allah menyebut Ilyas dan Ilyasa' a.s. sebagai hamba-hamba yang saleh.",
+        "Dalam Surat Ash-Shaffat ayat 139, Allah menyebut Yunus a.s. termasuk para rasul.",
+        "Beliau lari ke sebuah kapal yang penuh muatan.",
+        "Lalu diadakan undian, dan beliau termasuk yang kalah.",
+        "Maka beliau ditelan oleh ikan besar, dalam keadaan tercela.",
+        "Dalam Surat Al-Anbiya ayat 87, Allah menyebut beliau Dzun Nun, yang berarti pemilik ikan besar.",
+        "Beliau pergi dalam keadaan marah, lalu menduga Allah tidak akan menyulitkannya.",
+        "Maka beliau berdoa dalam gelap yang berlapis-lapis.",
+        "Tidak ada tuhan selain Engkau, Maha Suci Engkau.",
+        "Sungguh, aku termasuk orang-orang yang zalim.",
+        "Maka Allah mengabulkan doanya dan menyelamatkannya dari kedukaan.",
+        "Dan demikianlah Allah menyelamatkan orang-orang yang beriman.",
+        "Seandainya Yunus a.s. tidak termasuk orang yang banyak bertasbih, beliau akan tetap tinggal di perut ikan hingga hari kebangkitan.",
+        "Kemudian beliau dilemparkan ke daerah tandus dalam keadaan sakit.",
+        "Allah menumbuhkan untuk beliau sebatang pohon dari jenis labu.",
+        "Lalu beliau diutus kepada seratus ribu orang atau lebih.",
+        "Mereka pun beriman, dan Allah memberi mereka kenikmatan hidup hingga waktu tertentu.",
+        "Nabi Muhammad ﷺ bersabda tentang doa Dzun Nun a.s. saat berdoa dalam perut ikan.",
+        "Tidaklah seorang muslim berdoa dengan doa itu untuk suatu perkara, kecuali Allah mengabulkannya.",
+        "Itu HR. Tirmidzi nomor 3505, dishahihkan Al-Albani.",
+        "Hikmah: sesulit apa pun keadaan, kembali kepada Allah dengan tasbih dan pengakuan adalah jalan keluar.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi Zakariya a.s. dan doa lirih di mihrab."
+      ],
+      "durasi_detik": 111,
+      "teks_layar": [
+        {
+          "t": "0:11",
+          "teks": "QS. Ash-Shaffat: 139-142",
+          "visual": "quran"
+        },
+        {
+          "t": "0:28",
+          "teks": "QS. Al-Anbiya: 87",
+          "visual": "quran"
+        },
+        {
+          "t": "0:49",
+          "teks": "QS. Al-Anbiya: 88",
+          "visual": "quran"
+        },
+        {
+          "t": "0:56",
+          "teks": "QS. Ash-Shaffat: 143-148",
+          "visual": "quran"
+        },
+        {
+          "t": "1:21",
+          "teks": "HR. Tirmidzi no. 3505",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 3,
+          "sampai_kalimat": 3,
+          "surah": 37,
+          "ayat": 139,
+          "rujukan": "QS. Ash-Shaffat: 139"
+        },
+        {
+          "kalimat": 4,
+          "sampai_kalimat": 4,
+          "surah": 37,
+          "ayat": 140,
+          "rujukan": "QS. Ash-Shaffat: 140"
+        },
+        {
+          "kalimat": 5,
+          "sampai_kalimat": 5,
+          "surah": 37,
+          "ayat": 141,
+          "rujukan": "QS. Ash-Shaffat: 141"
+        },
+        {
+          "kalimat": 6,
+          "sampai_kalimat": 6,
+          "surah": 37,
+          "ayat": 142,
+          "rujukan": "QS. Ash-Shaffat: 142"
+        },
+        {
+          "kalimat": 7,
+          "sampai_kalimat": 8,
+          "surah": 21,
+          "ayat": 87,
+          "rujukan": "QS. Al-Anbiya: 87"
+        },
+        {
+          "kalimat": 9,
+          "sampai_kalimat": 11,
+          "surah": 21,
+          "ayat": 87,
+          "rujukan": "QS. Al-Anbiya: 87"
+        },
+        {
+          "kalimat": 12,
+          "sampai_kalimat": 13,
+          "surah": 21,
+          "ayat": 88,
+          "rujukan": "QS. Al-Anbiya: 88"
+        },
+        {
+          "kalimat": 14,
+          "sampai_kalimat": 14,
+          "surah": 37,
+          "ayat": [
+            143,
+            144
+          ],
+          "rujukan": "QS. Ash-Shaffat: 143-144"
+        },
+        {
+          "kalimat": 15,
+          "sampai_kalimat": 15,
+          "surah": 37,
+          "ayat": 145,
+          "rujukan": "QS. Ash-Shaffat: 145"
+        },
+        {
+          "kalimat": 16,
+          "sampai_kalimat": 16,
+          "surah": 37,
+          "ayat": 146,
+          "rujukan": "QS. Ash-Shaffat: 146"
+        },
+        {
+          "kalimat": 17,
+          "sampai_kalimat": 17,
+          "surah": 37,
+          "ayat": 147,
+          "rujukan": "QS. Ash-Shaffat: 147"
+        },
+        {
+          "kalimat": 18,
+          "sampai_kalimat": 18,
+          "surah": 37,
+          "ayat": 148,
+          "rujukan": "QS. Ash-Shaffat: 148"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "ikan",
+          "prompt": "A dark night sea with a great fish and a soft golden glow, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 2,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a quiet land, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 4,
+          "3d": "banjir",
+          "prompt": "A stormy sea at night with rolling waves, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 6,
+          "3d": "ikan",
+          "prompt": "A dark night sea with a great fish and a soft golden glow, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 7,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 8,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A calm night sky full of stars over a quiet land, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 10,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 11,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 12,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 14,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 15,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 16,
+          "3d": "gurun",
+          "prompt": "A quiet desert at dusk with rolling dunes, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 17,
+          "3d": "bintang",
+          "prompt": "A night sky with bright stars and a crescent moon, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 18,
+          "3d": "manusia",
+          "prompt": "A distant crowd of small dark silhouettes in a wide valley"
+        },
+        {
+          "kalimat": 19,
+          "3d": "kitab",
+          "prompt": "A stack of old books and a small oil lamp, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 20,
+          "3d": "kitab",
+          "prompt": "A stack of old books and a small oil lamp, a soft golden glow of light",
+          "nabi": true
+        },
+        {
+          "kalimat": 21,
+          "3d": "kitab",
+          "prompt": "A stack of old books and a small oil lamp"
+        },
+        {
+          "kalimat": 22,
+          "3d": "tasbih",
+          "prompt": "Prayer beads turning slowly in warm light"
+        },
+        {
+          "kalimat": 23,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and fruits, a soft golden glow of light",
+          "nabi": true
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Doa Nabi Yunus a.s. dari Gelap yang Berlapis | Kisah Para Nabi Eps 33 #Shorts",
+        "deskripsi": "Nabi Yunus a.s. ditelan ikan besar, lalu berdoa dalam gelap yang berlapis-lapis: tidak ada tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang-orang yang zalim. Allah mengabulkan doanya dan menyelamatkannya dari kedukaan (QS. Al-Anbiya: 87-88; QS. Ash-Shaffat: 139-148). Hikmah: kembali kepada Allah dengan tasbih dan pengakuan adalah jalan keluar.\n\nEpisode sebelumnya: Nabi Ilyas dan Ilyasa' a.s. Berikutnya: Nabi Zakariya a.s.\n\nDalil: QS. Al-Anbiya 87-88; QS. Ash-Shaffat 139-148; HR. Tirmidzi no. 3505 (dishahihkan Al-Albani). Israiliyat tidak dipakai.",
+        "tags": [
+          "kisah para nabi",
+          "kisah nabi yunus",
+          "nabi yunus",
+          "doa nabi yunus",
+          "doa dzun nun",
+          "surat al-anbiya",
+          "hadits tirmidzi",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Doa Nabi Yunus a.s. dari perut ikan dikabulkan Allah, QS. Al-Anbiya: 87-88 dan HR. Tirmidzi no. 3505. Kisah Para Nabi episode 33.",
+      "hashtags": [
+        "#kisahnabi",
+        "#kisahparanabi",
+        "#islam",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Doa Dzun Nun, HR. Tirmidzi no. 3505 - Rumaysho",
+          "url": "https://rumaysho.com/wp-content/uploads/2017/11/Buletin-Rumaysho-Al-Azhar-Wonosari-Edisi-16.pdf"
+        },
+        {
+          "nama": "Doa-doa ketika tertimpa kesempitan - Asy-Syariah",
+          "url": "https://asysyariah.com/doa-doa-ketika-tertimpa-kesempitan-dan-kesedihan/"
+        },
+        {
+          "nama": "Doa Nabi Yunus - Pontren.com",
+          "url": "https://pontren.com/2020/03/12/doa-nabi-yunus/"
+        }
+      ]
+    }
+  ]
+}
