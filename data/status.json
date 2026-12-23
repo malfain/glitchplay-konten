@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Para Nabi Eps 31-33 terbit",
-      "t": "2026-12-24T04:09:13+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift, bagi tugas ke Divisi YouTube",
+      "t": "2026-12-24T05:08:18+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-23T07:37:45+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset Eps 31-33 selesai",
-      "t": "2026-12-24T04:09:06+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari tema fakta seru hari ini",
+      "t": "2026-12-24T05:08:18+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-24T05:08:18+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari tema fakta seru hari ini"
+    },
+    {
+      "t": "2026-12-24T05:08:18+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift, bagi tugas ke Divisi YouTube"
+    },
     {
       "t": "2026-12-24T04:30:41+07:00",
       "agen": "asisten",
@@ -452,18 +462,8 @@
       "t": "2026-12-23T06:16:47+07:00",
       "agen": "copywriter",
       "pesan": "10 caption siap"
-    },
-    {
-      "t": "2026-12-23T06:16:47+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption & hashtag 10 konten"
-    },
-    {
-      "t": "2026-12-23T06:16:45+07:00",
-      "agen": "narator",
-      "pesan": "Naskah 5 reel siap"
     }
   ],
-  "updated_at": "2026-12-24T04:30:41+07:00",
+  "updated_at": "2026-12-24T05:08:18+07:00",
   "kesimpulan_t": "2026-12-23T06:16:53+07:00"
 }
