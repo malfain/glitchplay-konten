@@ -1,0 +1,238 @@
+{
+ "jenis": "kasus",
+ "seri": "Berkas Kasus",
+ "nomor": 8,
+ "dasar": "legenda",
+ "judul": "Baju Hijau di Pantai Selatan",
+ "tanggal": "2026-12-24",
+ "dari_riset": 1,
+ "catatan": "Berkas Kasus #08: legenda larangan baju hijau di pantai selatan (Nyi Roro Kidul). Klaim hanya dari ringkasan hasil WebSearch; sang ratu hanya siluet; tanpa tokoh sejarah, korban nyata, atau orang pribadi.",
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "panel": "pantai_malam",
+   "teks": "Ada satu warna yang katanya jangan dipakai di pantai selatan. Bukan merah. Bukan hitam. Hijau.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.6,
+    "lampu": 0.3
+   }
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Kata orang, yang memakainya bisa dipanggil dari dalam ombak.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8,
+    "sekilas": "ombak"
+   }
+  },
+  {
+   "panel": "judul_berkas",
+   "teks": "Berkas kasus nomor delapan. Baju hijau di pantai selatan.",
+   "kartu": "BERKAS KASUS #08"
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Ini kepercayaan yang diyakini sepanjang pantai selatan Pulau Jawa, termasuk di Parangtritis, Yogyakarta.",
+   "kartu": "PANTAI SELATAN",
+   "kartu_sub": "PULAU JAWA",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.4,
+    "label": "Pantai selatan"
+   }
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Menurut kepercayaan itu, hijau adalah warna kesukaan Nyi Roro Kidul, penguasa laut selatan. Konon, ia mengambil orang berbaju hijau untuk dijadikan pasukan atau pelayannya.",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.5,
+    "sosok": "siluet"
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Ia dikenal sebagai ratu penguasa pantai selatan Jawa. Kisahnya punya banyak versi, tergantung siapa yang bercerita.",
+   "kartu": "LEGENDA",
+   "legenda": {
+    "judul": "PENGUASA LAUT SELATAN",
+    "catatan": [
+     "dikenal sebagai Nyi Roro Kidul",
+     "kisahnya punya banyak versi",
+     "hijau, warna kesukaannya"
+    ]
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Karena itu, di banyak pantai selatan, pengunjung sering diingatkan: jangan memakai baju hijau.",
+   "legenda": {
+    "judul": "PANTANGAN",
+    "catatan": [
+     "berlaku di sepanjang pantai selatan",
+     "bukan hanya di Parangtritis"
+    ]
+   }
+  },
+  {
+   "panel": "papan_bukti",
+   "teks": "Bukti satu. Larangannya dikenal di berbagai pantai selatan. Bukti dua. Hijau disebut warna kesukaan sang ratu. Bukti tiga. Kepercayaannya diteruskan turun-temurun.",
+   "kartu": "BUKTI",
+   "bukti": [
+    {
+     "n": 1,
+     "ikon": "peta",
+     "label": "PANTAI SELATAN"
+    },
+    {
+     "n": 2,
+     "ikon": "siluet",
+     "label": "WARNA KESUKAAN"
+    },
+    {
+     "n": 3,
+     "ikon": "buku",
+     "label": "TURUN-TEMURUN"
+    }
+   ]
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Bayangkan kamu berdiri di tepi laut, malam hari. Ombak datang dan pergi, terdengar seperti bisikan.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8,
+    "lampu": 0.3
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori satu: sang ratu memang memanggil mereka yang berbaju hijau.",
+   "kartu": "TEORI 1",
+   "teori": {
+    "label": "PANGGILAN GAIB",
+    "ikon": "hantu",
+    "catatan": "diambil jadi pasukan"
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Tapi tidak ada bukti yang bisa diuji. Hanya kepercayaan yang diwariskan.",
+   "stempel": "TIDAK TERBUKTI"
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori dua: soal warna laut. Air laut selatan cenderung kehijauan. Orang berbaju hijau yang terseret ombak jadi sulit terlihat dari pantai.",
+   "kartu": "TEORI 2",
+   "teori": {
+    "label": "SULIT TERLIHAT",
+    "ikon": "ombak",
+    "catatan": "hijau menyatu dengan air laut",
+    "sorot": true
+   }
+  },
+  {
+   "panel": "teori",
+   "teks": "Penjelasan ini masuk akal. Tapi tidak ada catatan pasti kapan larangan itu bermula."
+  },
+  {
+   "panel": "teori",
+   "teks": "Teori tiga: pesan keselamatan. Pantangan ini bisa jadi cara untuk membuat pengunjung tetap berhati-hati di laut yang berbahaya.",
+   "kartu": "TEORI 3",
+   "teori": {
+    "label": "PESAN KEHATI-HATIAN",
+    "ikon": "gembok",
+    "catatan": "laut selatan berbahaya"
+   }
+  },
+  {
+   "panel": "rekonstruksi_papan",
+   "teks": "Rekonstruksi. Hijau, ombak, lalu kisah sang ratu. Kepercayaan dan kehati-hatian menyatu dalam satu pantangan.",
+   "kartu": "REKONSTRUKSI",
+   "riset": {
+    "judul": "Satu pantangan, dua alasan",
+    "isi": "Kepercayaan: warna kesukaan sang ratu. Penjelasan logis: hijau sulit terlihat di air laut."
+   },
+   "peta": {
+    "judul": "Pantai selatan Jawa",
+    "titik": "PANTANGAN BAJU HIJAU"
+   }
+  },
+  {
+   "panel": "kesimpulan",
+   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+   "stempel": "BELUM TERPECAHKAN",
+   "label": "LEGENDA, BUKAN FAKTA"
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Sekarang, lewat tengah malam. Pantai sudah sunyi. Hanya ada suara ombak yang datang dan pergi.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.8
+   }
+  },
+  {
+   "panel": "pantai_malam",
+   "teks": "Lalu dari dalam ombak, ada yang berbisik... bajumu bagus. Itu warna kesukaanku.",
+   "bisik": true,
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.9,
+    "lampu": 0.2,
+    "sekilas": "kesukaanku"
+   }
+  }
+ ],
+ "sumber": [
+  {
+   "nama": "Ke Pantai Parangtritis Tidak Boleh Pakai Baju Warna Apa? Ini Mitosnya (detikJogja)",
+   "url": "https://www.detik.com/jogja/plesir/d-8283861/ke-pantai-parangtritis-tidak-boleh-pakai-baju-warna-apa-ini-mitosnya"
+  },
+  {
+   "nama": "Penjelasan Ilmiah Mitos Larangan Memakai Baju Hijau di Pantai Selatan (Good News From Indonesia)",
+   "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/penjelasan-ilmiah-mitos-larangan-memakai-baju-hijau-di-pantai-selatan-apakah-berbahaya"
+  },
+  {
+   "nama": "Legenda Nyi Roro Kidul yang Diyakini Sebagai Ratu Penguasa Pantai Selatan Jawa (Good News From Indonesia)",
+   "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/legenda-nyi-roro-kidul-yang-diyakini-sebagai-ratu-penguasa-pantai-selatan-jawa"
+  },
+  {
+   "nama": "Legenda Nyi Roro Kidul, Penguasa Laut Selatan (detikJogja)",
+   "url": "https://www.detik.com/jogja/budaya/d-7070732/legenda-nyi-roro-kidul-penguasa-laut-selatan"
+  },
+  {
+   "nama": "3 Mitos Mengerikan di Pantai Selatan Jawa, Ternyata Ini Fakta Sainsnya (iNews)",
+   "url": "https://www.inews.id/regional/jatim/3-mitos-mengerikan-di-pantai-selatan-jawa-ternyata-ini-fakta-sainsnya/all"
+  }
+ ],
+ "akhir": {
+  "big": "Kalau ombak memanggilmu... *kamu menoleh?*",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Berkas kasus berikutnya segera dibuka",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Baju Hijau di Pantai Selatan 🔎 Berkas Kasus #08 | Legenda Pantai Selatan",
+  "made_for_kids": false,
+  "channel": "Glitchplay Mistis",
+  "deskripsi": "Kenapa orang dilarang memakai baju hijau di pantai selatan Jawa? Berkas Kasus #08 menelusuri legenda Nyi Roro Kidul dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Ke Pantai Parangtritis Tidak Boleh Pakai Baju Warna Apa? Ini Mitosnya (detikJogja)\n- Penjelasan Ilmiah Mitos Larangan Memakai Baju Hijau di Pantai Selatan (Good News From Indonesia)\n- Legenda Nyi Roro Kidul yang Diyakini Sebagai Ratu Penguasa Pantai Selatan Jawa (Good News From Indonesia)\n- Legenda Nyi Roro Kidul, Penguasa Laut Selatan (detikJogja)\n- 3 Mitos Mengerikan di Pantai Selatan Jawa, Ternyata Ini Fakta Sainsnya (iNews)\n\n#legenda #mitos #pantaiselatan #berkaskasus #misteri #glitchplaymistis"
+ },
+ "tiktok": {
+  "caption": "Kenapa baju hijau dilarang di pantai selatan? 🔎 Berkas Kasus #08: legenda Nyi Roro Kidul.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar pantangannya?\n\n#legenda #mitos #pantaiselatan #berkaskasus #ceritahoror #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+   "Klaim: larangan baju hijau di sepanjang pantai selatan Jawa termasuk Parangtritis; hijau warna kesukaan Nyi Roro Kidul yang konon mengambil pemakainya jadi pasukan/pelayan; kisahnya banyak versi; air laut selatan cenderung kehijauan sehingga korban terseret berbaju hijau sulit terlihat; larangan dikaitkan keselamatan pengunjung; asal larangan tidak tercatat sebagai satu peristiwa.",
+   "Sang ratu hanya siluet; tanpa tokoh sejarah/orang pribadi/korban nyata; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; deskripsi & caption memuat baris dasar; tidak mengulang 60 hari (legenda pantai baru)."
+  ]
+ }
+}

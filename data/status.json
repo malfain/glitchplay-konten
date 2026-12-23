@@ -137,9 +137,9 @@
       "t": "2026-12-23T07:37:45+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #08 Baju Hijau (24 Des)",
+      "t": "2026-12-23T10:10:54+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-23T06:05:45+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos kasus 24 Des",
+      "t": "2026-12-23T10:10:54+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-23T06:05:45+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 23 Des: 5 ide",
+      "t": "2026-12-23T10:10:15+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-23T10:10:54+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos kasus 24 Des"
+    },
+    {
+      "t": "2026-12-23T10:10:54+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #08 Baju Hijau (24 Des)"
+    },
+    {
+      "t": "2026-12-23T10:10:15+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #08 Baju Hijau"
+    },
+    {
+      "t": "2026-12-23T10:10:15+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 23 Des: 5 ide"
+    },
+    {
+      "t": "2026-12-23T10:09:21+07:00",
+      "agen": "mh_riset",
+      "pesan": "x"
+    },
+    {
+      "t": "2026-12-23T10:09:21+07:00",
+      "agen": "mh_riset",
+      "pesan": "Mencari tren horor & legenda"
+    },
     {
       "t": "2026-12-23T07:37:45+07:00",
       "agen": "gk_editor",
@@ -432,38 +462,8 @@
       "t": "2026-12-23T04:09:16+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 28-30 lolos"
-    },
-    {
-      "t": "2026-12-23T04:09:15+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 28-30 selesai"
-    },
-    {
-      "t": "2026-12-23T04:09:15+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 28-30 selesai"
-    },
-    {
-      "t": "2026-12-23T04:05:39+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 28-30 (Dawud, Sulaiman)"
-    },
-    {
-      "t": "2026-12-23T04:05:39+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift Season 3 Eps 28-30"
-    },
-    {
-      "t": "2026-12-22T18:31:59+07:00",
-      "agen": "yt_editor",
-      "pesan": "0 terjadwal; channel Glitchplay token_expired, Eps 27 gagal"
-    },
-    {
-      "t": "2026-12-22T12:08:42+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Cek bahasa lolos"
     }
   ],
-  "updated_at": "2026-12-23T07:37:45+07:00",
+  "updated_at": "2026-12-23T10:10:54+07:00",
   "kesimpulan_t": "2026-12-23T06:16:53+07:00"
 }
