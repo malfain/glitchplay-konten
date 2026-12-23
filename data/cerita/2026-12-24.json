@@ -149,7 +149,13 @@
         "Glitchy: Okay, okay! Tonight I'm sleeping. My brain has important work to do!",
         "Bubbles: Good night, everyone! Cozy sleep makes tomorrow's adventures even more fun."
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-24/kids-2026-12-24-01-what-if-you-never-slept.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-24/kids-2026-12-24-01-what-if-you-never-slept.mp4",
+      "postdun": {
+        "post": "341008f6-2bb0-438d-835f-6840a019b08e",
+        "t": "2026-12-23T13:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T07:00:00+07:00"
+      }
     }
   ]
 }
