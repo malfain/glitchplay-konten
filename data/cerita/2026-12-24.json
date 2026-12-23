@@ -1,138 +1,155 @@
 {
- "tanggal": "2026-12-24",
- "items": [
-  {
-   "id": "what-if-you-never-slept",
-   "format": "whatif",
-   "seri": "Glitchy's Big Questions",
-   "judul": "What If You Never Slept?",
-   "baris": [
+  "tanggal": "2026-12-24",
+  "items": [
     {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "Bubbles, I have a big idea! What if I never went to sleep? I could play all night!"
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "bubbles",
-     "teks": "Whoa, Glitchy! Let's ask science what happens when we skip sleep.",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "sains",
-     "siapa": "narrator",
-     "teks": "First, how much sleep do kids need? Kids ages 6 to 12 need about 9 to 12 hours every day.",
-     "kartu": {
-      "besar": "9–12 hours",
-      "kecil": "of sleep for kids ages 6 to 12 🌙"
-     }
-    },
-    {
-     "adegan": "lab",
-     "siapa": "bubbles",
-     "teks": "While you sleep, your brain is busy. It sorts what you learned and stores it away."
-    },
-    {
-     "adegan": "lab",
-     "siapa": "narrator",
-     "teks": "Your brain is like a tidy backpack. Sleep puts every new thing in the right pocket.",
-     "kartu": {
-      "besar": "Brain tidy-up",
-      "kecil": "Sleep helps store what you learned 🧠"
-     }
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "So my brain is doing homework while I snore? That's the best job ever!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bakmandi",
-     "siapa": "bubbles",
-     "teks": "Deep sleep also helps you grow. Your body makes growth hormone while you rest.",
-     "kartu": {
-      "besar": "Grow time!",
-      "kecil": "Deep sleep helps kids grow 🌱"
-     }
-    },
-    {
-     "adegan": "bakmandi",
-     "siapa": "narrator",
-     "teks": "Sleep also helps your body fight germs, so you stay healthy and strong.",
-     "kartu": {
-      "besar": "Germ fighters",
-      "kecil": "Sleep helps your body stay healthy 💪"
-     }
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "And if I skip sleep? Hmm... I feel a big yawn coming.",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "bubbles",
-     "teks": "Without enough sleep, kids can feel cranky and tired. It is hard to pay attention, too."
-    },
-    {
-     "adegan": "pantai",
-     "siapa": "glitchy",
-     "teks": "Okay, okay! Tonight I'm sleeping. My brain has important work to do!"
-    },
-    {
-     "adegan": "pantai",
-     "siapa": "bubbles",
-     "teks": "Good night, everyone! Cozy sleep makes tomorrow's adventures even more fun."
+      "id": "what-if-you-never-slept",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "What If You Never Slept?",
+      "baris": [
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Bubbles, I have a big idea! What if I never went to sleep? I could play all night!"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "bubbles",
+          "teks": "Whoa, Glitchy! Let's ask science what happens when we skip sleep.",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "sains",
+          "siapa": "narrator",
+          "teks": "First, how much sleep do kids need? Kids ages 6 to 12 need about 9 to 12 hours every day.",
+          "kartu": {
+            "besar": "9–12 hours",
+            "kecil": "of sleep for kids ages 6 to 12 🌙"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "While you sleep, your brain is busy. It sorts what you learned and stores it away."
+        },
+        {
+          "adegan": "lab",
+          "siapa": "narrator",
+          "teks": "Your brain is like a tidy backpack. Sleep puts every new thing in the right pocket.",
+          "kartu": {
+            "besar": "Brain tidy-up",
+            "kecil": "Sleep helps store what you learned 🧠"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So my brain is doing homework while I snore? That's the best job ever!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bakmandi",
+          "siapa": "bubbles",
+          "teks": "Deep sleep also helps you grow. Your body makes growth hormone while you rest.",
+          "kartu": {
+            "besar": "Grow time!",
+            "kecil": "Deep sleep helps kids grow 🌱"
+          }
+        },
+        {
+          "adegan": "bakmandi",
+          "siapa": "narrator",
+          "teks": "Sleep also helps your body fight germs, so you stay healthy and strong.",
+          "kartu": {
+            "besar": "Germ fighters",
+            "kecil": "Sleep helps your body stay healthy 💪"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "And if I skip sleep? Hmm... I feel a big yawn coming.",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "bubbles",
+          "teks": "Without enough sleep, kids can feel cranky and tired. It is hard to pay attention, too."
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "Okay, okay! Tonight I'm sleeping. My brain has important work to do!"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Good night, everyone! Cozy sleep makes tomorrow's adventures even more fun."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy try next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If You Never Slept? 😴 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy wants to stay up all night! Bubbles shows him why sleep is so important for kids.\n\n🌙 Kids ages 6 to 12 need about 9 to 12 hours of sleep\n🧠 Your brain sorts and stores what you learned while you sleep\n🌱 Deep sleep helps kids grow\n💪 Sleep helps your body fight germs\n\nFind out next time! 👋\n#kids #learning #funfacts #sleep #science #glitchplaykids",
+        "tags": [
+          "what if you never slept",
+          "why do we sleep",
+          "sleep for kids",
+          "kids facts",
+          "learning for kids",
+          "science for kids",
+          "glitchplay kids",
+          "funfacts"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "KidsHealth: What Sleep Is and Why All Kids Need It",
+          "url": "https://kidshealth.org/RadyChildrens/en/kids/not-tired.html"
+        },
+        {
+          "nama": "UPMC HealthBeat: How much sleep do kids need",
+          "url": "https://www.upmc.com/healthbeat/pediatrics/how-much-sleep-do-kids-need"
+        },
+        {
+          "nama": "CDC: Sleep and students",
+          "url": "https://www.cdc.gov/physical-activity-education/staying-healthy/sleep.html"
+        },
+        {
+          "nama": "HealthyChildren.org (AAP): How many hours does your child need",
+          "url": "https://www.healthychildren.org/English/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Semua teks diperiksa: American English, kalimat pendek, angka 9–12 hours konsisten di teks/kartu/deskripsi, tanpa ajakan berkomentar.",
+          "'Good night, everyone!' dipertahankan sebagai penutup hangat; 'yaaawn' diganti ejaan ramah-anak."
+        ]
+      },
+      "poster": "video/cerita/2026-12-24/01-what-if-you-never-slept.jpg",
+      "video_durasi": 86.77,
+      "naskah_vo": [
+        "Glitchy: Bubbles, I have a big idea! What if I never went to sleep? I could play all night!",
+        "Bubbles: Whoa, Glitchy! Let's ask science what happens when we skip sleep.",
+        "Narrator: First, how much sleep do kids need? Kids ages 6 to 12 need about 9 to 12 hours every day.",
+        "Bubbles: While you sleep, your brain is busy. It sorts what you learned and stores it away.",
+        "Narrator: Your brain is like a tidy backpack. Sleep puts every new thing in the right pocket.",
+        "Glitchy: So my brain is doing homework while I snore? That's the best job ever!",
+        "Bubbles: Deep sleep also helps you grow. Your body makes growth hormone while you rest.",
+        "Narrator: Sleep also helps your body fight germs, so you stay healthy and strong.",
+        "Glitchy: And if I skip sleep? Hmm... I feel a big yawn coming.",
+        "Bubbles: Without enough sleep, kids can feel cranky and tired. It is hard to pay attention, too.",
+        "Glitchy: Okay, okay! Tonight I'm sleeping. My brain has important work to do!",
+        "Bubbles: Good night, everyone! Cozy sleep makes tomorrow's adventures even more fun."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-24/kids-2026-12-24-01-what-if-you-never-slept.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "What should Glitchy try next?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "What If You Never Slept? 😴 | Glitchy's Big Questions #Shorts",
-    "deskripsi": "Glitchy wants to stay up all night! Bubbles shows him why sleep is so important for kids.\n\n🌙 Kids ages 6 to 12 need about 9 to 12 hours of sleep\n🧠 Your brain sorts and stores what you learned while you sleep\n🌱 Deep sleep helps kids grow\n💪 Sleep helps your body fight germs\n\nFind out next time! 👋\n#kids #learning #funfacts #sleep #science #glitchplaykids",
-    "tags": [
-     "what if you never slept",
-     "why do we sleep",
-     "sleep for kids",
-     "kids facts",
-     "learning for kids",
-     "science for kids",
-     "glitchplay kids",
-     "funfacts"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "KidsHealth: What Sleep Is and Why All Kids Need It",
-     "url": "https://kidshealth.org/RadyChildrens/en/kids/not-tired.html"
-    },
-    {
-     "nama": "UPMC HealthBeat: How much sleep do kids need",
-     "url": "https://www.upmc.com/healthbeat/pediatrics/how-much-sleep-do-kids-need"
-    },
-    {
-     "nama": "CDC: Sleep and students",
-     "url": "https://www.cdc.gov/physical-activity-education/staying-healthy/sleep.html"
-    },
-    {
-     "nama": "HealthyChildren.org (AAP): How many hours does your child need",
-     "url": "https://www.healthychildren.org/English/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "Semua teks diperiksa: American English, kalimat pendek, angka 9–12 hours konsisten di teks/kartu/deskripsi, tanpa ajakan berkomentar.",
-     "'Good night, everyone!' dipertahankan sebagai penutup hangat; 'yaaawn' diganti ejaan ramah-anak."
-    ]
-   }
-  }
- ]
+  ]
 }
