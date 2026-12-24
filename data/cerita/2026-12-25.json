@@ -1,166 +1,184 @@
 {
- "tanggal": "2026-12-25",
- "items": [
-  {
-   "id": "guess-sea-turtle-warm-sand",
-   "format": "animal",
-   "seri": "Guess the Animal",
-   "judul": "Guess the Animal!",
-   "baris": [
+  "tanggal": "2026-12-25",
+  "items": [
     {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Mystery box time! Bubbles, today's animal is older than any grandma you know!"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Older than grandma? Wow! Give me a clue!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue one. I carry my home on my back, and it is a strong, hard shell.",
-     "kartu": {
-      "besar": "Clue 1",
-      "kecil": "I carry my home on my back 🏠"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue two. I have flippers, and I swim all around the big blue ocean.",
-     "kartu": {
-      "besar": "Clue 2",
-      "kecil": "I swim with flippers 🌊"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "A swimmer with a house on its back? Is it a snail with a snorkel?",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue three. My mom dug a nest in the warm sand, and I hatched from an egg!",
-     "kartu": {
-      "besar": "Clue 3",
-      "kecil": "I hatched from an egg in the sand 🥚"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It's a sea turtle!",
-     "hewan": "penyu",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Sea turtles lived at the same time as the dinosaurs! The oldest one we know about is about 120 million years old.",
-     "hewan": "penyu",
-     "kartu": {
-      "besar": "120 million",
-      "kecil": "years old: the oldest sea turtle fossil 🦕"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "Here is a surprise. The warmth of the sand helps decide if a baby turtle is a boy or a girl!",
-     "hewan": "penyu",
-     "kartu": {
-      "besar": "Warm sand",
-      "kecil": "More girl turtles hatch from warm sand ☀️"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Cooler sand makes more boys. Warmer sand makes more girls!",
-     "hewan": "penyu"
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "So the sand picks! I'd better not sit on the nest. I might make it too warm!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "When a girl turtle grows up, she swims back to the beach area where she hatched, to lay her own eggs.",
-     "hewan": "penyu",
-     "kartu": {
-      "besar": "Back home",
-      "kecil": "Mothers return to where they hatched 🏖️"
-     }
-    },
-    {
-     "adegan": "pantai",
-     "siapa": "bubbles",
-     "teks": "Sea turtles need clean beaches and a cool, calm nest. Let's keep our beaches tidy for them!"
+      "id": "guess-sea-turtle-warm-sand",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, today's animal is older than any grandma you know!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Older than grandma? Wow! Give me a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I carry my home on my back, and it is a strong, hard shell.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I carry my home on my back 🏠"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I have flippers, and I swim all around the big blue ocean.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "I swim with flippers 🌊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A swimmer with a house on its back? Is it a snail with a snorkel?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. My mom dug a nest in the warm sand, and I hatched from an egg!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I hatched from an egg in the sand 🥚"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a sea turtle!",
+          "hewan": "penyu",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Sea turtles lived at the same time as the dinosaurs! The oldest one we know about is about 120 million years old.",
+          "hewan": "penyu",
+          "kartu": {
+            "besar": "120 million",
+            "kecil": "years old: the oldest sea turtle fossil 🦕"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "Here is a surprise. The warmth of the sand helps decide if a baby turtle is a boy or a girl!",
+          "hewan": "penyu",
+          "kartu": {
+            "besar": "Warm sand",
+            "kecil": "More girl turtles hatch from warm sand ☀️"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Cooler sand makes more boys. Warmer sand makes more girls!",
+          "hewan": "penyu"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So the sand picks! I'd better not sit on the nest. I might make it too warm!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "When a girl turtle grows up, she swims back to the beach area where she hatched, to lay her own eggs.",
+          "hewan": "penyu",
+          "kartu": {
+            "besar": "Back home",
+            "kecil": "Mothers return to where they hatched 🏖️"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Sea turtles need clean beaches and a cool, calm nest. Let's keep our beaches tidy for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🐢 Older Than the Dinosaurs? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the swimmer that carries its home on its back?\n\n🦕 Sea turtles lived at the same time as the dinosaurs\n📏 The oldest sea turtle fossil is about 120 million years old\n☀️ Warm sand makes more girl turtles, and cooler sand makes more boys\n🏖️ Mother turtles return to the beach area where they hatched\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #seaturtle #glitchplaykids",
+        "tags": [
+          "sea turtle",
+          "guess the animal",
+          "animals for kids",
+          "sea turtle facts for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NOAA Fisheries: Sea Turtles",
+          "url": "https://www.fisheries.noaa.gov/sea-turtles"
+        },
+        {
+          "nama": "NOAA Fisheries: Loggerhead Turtle",
+          "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle"
+        },
+        {
+          "nama": "FAU: sea turtle sex ratios",
+          "url": "https://www.fau.edu/science/research/labs/marine/projects/sexratios/"
+        },
+        {
+          "nama": "University of Western Australia: how temperature determines hatchling sex",
+          "url": "https://www.uwa.edu.au/news/article/2020/august/how-temperature-determines-the-sex-of-hatchling-sea-turtles"
+        },
+        {
+          "nama": "Live Science: World's oldest sea turtle fossil",
+          "url": "https://www.livescience.com/52224-oldest-sea-turtle-fossil.html"
+        },
+        {
+          "nama": "CBS News: World's oldest sea turtle fossil",
+          "url": "https://www.cbsnews.com/news/worlds-oldest-sea-turtle-fossil-discovered"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English, simple words for ages 4-10; grammar and spelling checked",
+          "'about 120 million years' matches the card and the description",
+          "Said 'beach area where they hatched' (sources: general area, not the exact beach)",
+          "Fixed 'mom/girl/boy' wording to be simple; no comment prompts; ending uses 'See you next time!'"
+        ]
+      },
+      "poster": "video/cerita/2026-12-25/01-guess-sea-turtle-warm-sand.jpg",
+      "video_durasi": 86.15,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, today's animal is older than any grandma you know!",
+        "Bubbles: Older than grandma? Wow! Give me a clue!",
+        "Narrator: Clue one. I carry my home on my back, and it is a strong, hard shell.",
+        "Narrator: Clue two. I have flippers, and I swim all around the big blue ocean.",
+        "Glitchy: A swimmer with a house on its back? Is it a snail with a snorkel?",
+        "Narrator: Clue three. My mom dug a nest in the warm sand, and I hatched from an egg!",
+        "Narrator: It's a sea turtle!",
+        "Bubbles: Sea turtles lived at the same time as the dinosaurs! The oldest one we know about is about 120 million years old.",
+        "Narrator: Here is a surprise. The warmth of the sand helps decide if a baby turtle is a boy or a girl!",
+        "Bubbles: Cooler sand makes more boys. Warmer sand makes more girls!",
+        "Glitchy: So the sand picks! I'd better not sit on the nest. I might make it too warm!",
+        "Narrator: When a girl turtle grows up, she swims back to the beach area where she hatched, to lay her own eggs.",
+        "Bubbles: Sea turtles need clean beaches and a cool, calm nest. Let's keep our beaches tidy for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-25/kids-2026-12-25-01-guess-sea-turtle-warm-sand.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "Who is the next mystery animal?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Guess the Animal! 🐢 Older Than the Dinosaurs? | Guess the Animal #Shorts",
-    "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the swimmer that carries its home on its back?\n\n🦕 Sea turtles lived at the same time as the dinosaurs\n📏 The oldest sea turtle fossil is about 120 million years old\n☀️ Warm sand makes more girl turtles, and cooler sand makes more boys\n🏖️ Mother turtles return to the beach area where they hatched\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #seaturtle #glitchplaykids",
-    "tags": [
-     "sea turtle",
-     "guess the animal",
-     "animals for kids",
-     "sea turtle facts for kids",
-     "kids facts",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "NOAA Fisheries: Sea Turtles",
-     "url": "https://www.fisheries.noaa.gov/sea-turtles"
-    },
-    {
-     "nama": "NOAA Fisheries: Loggerhead Turtle",
-     "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle"
-    },
-    {
-     "nama": "FAU: sea turtle sex ratios",
-     "url": "https://www.fau.edu/science/research/labs/marine/projects/sexratios/"
-    },
-    {
-     "nama": "University of Western Australia: how temperature determines hatchling sex",
-     "url": "https://www.uwa.edu.au/news/article/2020/august/how-temperature-determines-the-sex-of-hatchling-sea-turtles"
-    },
-    {
-     "nama": "Live Science: World's oldest sea turtle fossil",
-     "url": "https://www.livescience.com/52224-oldest-sea-turtle-fossil.html"
-    },
-    {
-     "nama": "CBS News: World's oldest sea turtle fossil",
-     "url": "https://www.cbsnews.com/news/worlds-oldest-sea-turtle-fossil-discovered"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "American English, simple words for ages 4-10; grammar and spelling checked",
-     "'about 120 million years' matches the card and the description",
-     "Said 'beach area where they hatched' (sources: general area, not the exact beach)",
-     "Fixed 'mom/girl/boy' wording to be simple; no comment prompts; ending uses 'See you next time!'"
-    ]
-   }
-  }
- ]
+  ]
 }
