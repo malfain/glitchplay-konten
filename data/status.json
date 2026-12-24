@@ -1,24 +1,25 @@
 {
   "run": {
     "date": "2026-12-25",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2026-12-25T06:05:59+07:00",
-    "finished_at": null
+    "finished_at": "2026-12-25T06:14:15+07:00"
   },
   "tasks": {
-    "antri": 10,
+    "antri": 0,
     "jalan": 0,
-    "kelar": 0
+    "kelar": 10
   },
   "kesimpulan_bos": [
-    "selesai",
-    "[Anak] Shift anak selesai (2 item)"
+    "10 konten siap: 5 reel + 5 gambar, topik baru semua lolos cek_topik.",
+    "Urutan posting: Destiny 12:00, Rimba 19:30; berita game lain 08:00-21:00.",
+    "Catatan: libur Natal, berita esports/streamer segar sepi; sebagian topik 5-15 hari lalu (Destiny, Fallout: 1-5 hari). IGN SEA tidak bisa diakses, jadi 5 gambar tidak bersumber IGN."
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2026-12-25T06:05:59+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2026-12-25T06:14:15+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -41,9 +42,9 @@
       "t": "2026-12-25T06:14:08+07:00"
     },
     "qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-25T06:05:59+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten terbit di Hasil",
+      "t": "2026-12-25T06:14:15+07:00"
     },
     "studio": {
       "status": "idle",
@@ -162,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-25T06:14:15+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2026-12-25T06:14:15+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
+    {
+      "t": "2026-12-25T06:14:15+07:00",
+      "agen": "qc",
+      "pesan": "10 konten terbit di Hasil"
+    },
+    {
+      "t": "2026-12-25T06:14:11+07:00",
+      "agen": "qc",
+      "pesan": "Cek aturan dan topik"
+    },
     {
       "t": "2026-12-25T06:14:08+07:00",
       "agen": "affiliate",
@@ -441,28 +462,8 @@
       "t": "2026-12-24T06:28:58+07:00",
       "agen": "studio",
       "pesan": "Render video 8/10: Farmer Pug Dash dan Escape Initiat"
-    },
-    {
-      "t": "2026-12-24T06:28:50+07:00",
-      "agen": "studio",
-      "pesan": "Render video 7/10: Lima Teen Titans mendarat di Item "
-    },
-    {
-      "t": "2026-12-24T06:28:44+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: Marvel Rivals bawa kostum salju Ir"
-    },
-    {
-      "t": "2026-12-24T06:27:00+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: Mantan developer Rockstar tebak Re"
-    },
-    {
-      "t": "2026-12-24T06:25:11+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: Vimm's Lair dibobol, unduhan ROM d"
     }
   ],
-  "updated_at": "2026-12-25T06:14:08+07:00",
-  "kesimpulan_t": "2026-12-25T05:10:29+07:00"
+  "updated_at": "2026-12-25T06:14:15+07:00",
+  "kesimpulan_t": "2026-12-25T06:14:15+07:00"
 }
