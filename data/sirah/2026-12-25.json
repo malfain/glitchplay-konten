@@ -468,7 +468,11 @@
           "nama": "Surat Maryam terjemah Kemenag - quran.nu.or.id",
           "url": "https://quran.nu.or.id/maryam"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-01-para-nabi-eps-34-nabi-zakariya-a-s-doa-l.mp4",
+      "poster": "video/sirah/2026-12-25/01-para-nabi-eps-34-nabi-zakariya-a-s-doa-l.jpg",
+      "video_durasi": 108.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 35,
@@ -991,7 +995,11 @@
           "nama": "Surat Maryam ayat 23 - Qur'an Tafsir Perkata",
           "url": "https://quranhadits.com/quran/19-maryam/maryam-ayat-23/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-02-para-nabi-eps-35-maryam-dan-kelahiran-na.mp4",
+      "poster": "video/sirah/2026-12-25/02-para-nabi-eps-35-maryam-dan-kelahiran-na.jpg",
+      "video_durasi": 124.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 36,
@@ -1407,7 +1415,11 @@
           "nama": "Turunnya Nabi Isa di akhir zaman - Rumaysho",
           "url": "https://rumaysho.com/785-turunnya-nabi-isa-di-akhir-zaman.html"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-03-para-nabi-eps-36-nabi-isa-a-s-mukjizat-d.mp4",
+      "poster": "video/sirah/2026-12-25/03-para-nabi-eps-36-nabi-isa-a-s-mukjizat-d.jpg",
+      "video_durasi": 114.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
