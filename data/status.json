@@ -144,7 +144,7 @@
     "mh_studio": {
       "status": "selesai",
       "aktivitas": "Short jadi: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya",
-      "t": "2026-12-24T11:24:40+07:00"
+      "t": "2026-12-24T12:36:06+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-24T12:36:06+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya"
+    },
     {
       "t": "2026-12-24T12:16:29+07:00",
       "agen": "gk_animator",
@@ -187,6 +192,11 @@
       "t": "2026-12-24T12:08:07+07:00",
       "agen": "gk_penulis",
       "pesan": "Menulis cerita Guess the Animal 2026-12-25"
+    },
+    {
+      "t": "2026-12-24T11:26:47+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya"
     },
     {
       "t": "2026-12-24T11:24:40+07:00",
@@ -452,18 +462,8 @@
       "t": "2026-12-24T04:09:06+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] QC Eps 31-33"
-    },
-    {
-      "t": "2026-12-24T04:09:06+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 31-33 selesai"
-    },
-    {
-      "t": "2026-12-24T04:09:06+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 31-33 selesai"
     }
   ],
-  "updated_at": "2026-12-24T12:16:29+07:00",
+  "updated_at": "2026-12-24T12:36:06+07:00",
   "kesimpulan_t": "2026-12-24T06:17:26+07:00"
 }
