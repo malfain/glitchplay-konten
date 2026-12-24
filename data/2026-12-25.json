@@ -1,0 +1,936 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Game Lokal",
+      "judul": "Rimba: Keeper of Borneo, game Indonesia soal padamin kebakaran hutan, buka playtest",
+      "ringkasan": "Studio Indonesia Arsanesia merilis trailer gameplay baru Rimba: Keeper of Borneo pada 24 Desember 2026 dan membuka playtest publik sampai 4 Januari 2027. Game survival santai ini bertema memadamkan kebakaran hutan Borneo; rilis dan harga belum ada.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Game Indonesia soal selamatkan hutan Borneo dari api",
+        "tiga_detik": "Game Indonesia ini ngajak kamu padamin kebakaran hutan!",
+        "layar": "GAME LOKAL, ADA PLAYTEST!",
+        "visual": "trailer gameplay hutan tropis dengan api dan air"
+      },
+      "hook_layar": "GAME LOKAL, ADA PLAYTEST!",
+      "judul_cover": "GAME LOKAL *RIMBA: KEEPER OF BORNEO* BUKA PLAYTEST, PADAMIN API HUTAN KALIMANTAN!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 29,
+      "naskah_vo": [
+        "Game Indonesia ini ngajak kamu padamin kebakaran hutan!",
+        "Namanya Rimba, Keeper of Borneo.",
+        "Dibuat studio Indonesia bernama Arsanesia.",
+        "Kamu jadi Sarah, agen RIMBA.",
+        "Senjatamu pistol air buat matiin api.",
+        "Kamu juga harus nyelamatin Momo, orangutan temanmu.",
+        "Oksigen dan rasa lapar harus dijaga, malam ada predator!",
+        "Trailer gameplay baru rilis dua puluh empat Desember.",
+        "Playtest publik bisa daftar sampai empat Januari.",
+        "Tanggal rilis dan harga belum diumumkan.",
+        "Kirim ke squad, ayo selamatkan hutan bareng!"
+      ],
+      "subtitle": [
+        "Game Indonesia ini ngajak kamu padamin kebakaran hutan!",
+        "Namanya Rimba: Keeper of Borneo.",
+        "Dibuat studio Indonesia bernama Arsanesia.",
+        "Kamu jadi Sarah, agen RIMBA.",
+        "Senjatamu pistol air buat matiin api.",
+        "Kamu juga harus nyelamatin Momo, orangutan temanmu.",
+        "Oksigen dan rasa lapar harus dijaga, malam ada predator!",
+        "Trailer gameplay baru rilis 24 Desember.",
+        "Playtest publik bisa daftar sampai 4 Januari.",
+        "Tanggal rilis dan harga belum diumumkan.",
+        "Kirim ke squad, ayo selamatkan hutan bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "GAME LOKAL: RIMBA",
+          "visual": "hutan Borneo"
+        },
+        {
+          "t": "0:05",
+          "teks": "DIBUAT ARSANESIA",
+          "visual": "studio"
+        },
+        {
+          "t": "0:10",
+          "teks": "PISTOL AIR VS API",
+          "visual": "gameplay"
+        },
+        {
+          "t": "0:17",
+          "teks": "SELAMATKAN MOMO",
+          "visual": "orangutan"
+        },
+        {
+          "t": "0:23",
+          "teks": "PLAYTEST SAMPAI 4 JAN",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:29",
+          "teks": "RILIS & HARGA: BELUM ADA",
+          "visual": "tanda tanya"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Rimba: Keeper of Borneo",
+          "prompt": "A tropical Borneo rainforest with glowing fires in the distance and thick smoke, cinematic, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Rimba: Keeper of Borneo",
+          "trailer": true,
+          "prompt": "A young female ranger with a water gun in a burning jungle, no real person likeness, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A cute orangutan sitting on a jungle branch, warm sunset light, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Rimba: Keeper of Borneo",
+          "prompt": "A dark jungle at night with glowing eyes between trees, tense mood, no text"
+        },
+        {
+          "kalimat": 8,
+          "game": "Rimba: Keeper of Borneo",
+          "prompt": "A PC monitor showing a green forest game with a sign-up button, cozy desk, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends planting trees together in a green forest at sunrise, hopeful mood, no text"
+        }
+      ],
+      "caption": "Game Indonesia ini ngajak kamu padamin kebakaran hutan! 🌳 Rimba: Keeper of Borneo dari studio Arsanesia rilis trailer gameplay baru pada 24 Desember 2026. Kamu jadi Sarah, agen RIMBA yang memadamkan api pakai pistol air dan menyelamatkan Momo, sahabat orangutan. Game survival santai ini juga mengatur oksigen dan rasa lapar, plus ada predator saat malam. Dibuat bareng lembaga konservasi YIARI. Playtest publik terbuka sampai 4 Januari 2027, tanggal rilis dan harga belum diumumkan. Mau coba playtest-nya? Komen \"RIMBA\" dan tag temen survival-mu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#rimba",
+        "#gamelokal",
+        "#gameindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "COGconnected",
+          "url": "https://cogconnected.com/2026/12/rimba-keeper-of-borneo-reveals-new-gameplay-trailer-and-opens-public-playtest/"
+        },
+        {
+          "nama": "Games Press",
+          "url": "https://www.gamespress.com/en-US/Arsanesia-releases-new-gameplay-trailer-for-Rimba-Keeper-of-Borneo-a-C"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/5450400/Rimba_Keeper_of_Borneo"
+        },
+        {
+          "nama": "Geekiki",
+          "url": "https://geekiki.com/blog/rimba-keeper-of-borneo-abre-playtest-publico-na-steam-ate-4-de-janeiro?lang=en"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bikin suasana hutan dan suara api di game survival makin imersif.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Destiny: Rising resmi ditutup 21 Februari 2027, belum genap dua tahun rilis",
+      "ringkasan": "NetEase mengumumkan Destiny: Rising, game mobile spin-off Destiny garapan bareng Bungie, berhenti layanan pada 21 Februari 2027 (pukul 23.00 PST). Pendaftaran baru dan pembelian dalam game berhenti 20 Desember 2026 dan game dicabut dari toko aplikasi; alasan penutupan belum diungkap.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Destiny: Rising resmi ditutup, ini tanggalnya",
+        "tiga_detik": "Game Destiny di HP ini resmi tamat!",
+        "layar": "DESTINY: RISING DITUTUP!",
+        "visual": "logo-less layar game shooter sci-fi mobile yang meredup"
+      },
+      "hook_layar": "DESTINY: RISING DITUTUP!",
+      "judul_cover": "*DESTINY: RISING RESMI DITUTUP* 21 FEBRUARI, BELUM GENAP DUA TAHUN RILIS!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 33,
+      "naskah_vo": [
+        "Game Destiny di HP ini resmi tamat!",
+        "Namanya Destiny Rising, garapan NetEase bareng Bungie.",
+        "Server resmi ditutup dua puluh satu Februari dua ribu dua puluh tujuh.",
+        "Jamnya sebelas malam waktu Pasifik.",
+        "Game ini rilis Agustus dua ribu dua puluh lima.",
+        "Jadi umurnya belum sampai dua tahun.",
+        "Pendaftaran baru dan beli item sudah berhenti dua puluh Desember.",
+        "Game ini juga sudah dicabut dari toko aplikasi.",
+        "Pemain lama masih bisa main sampai server mati.",
+        "NetEase belum cerita alasan penutupannya.",
+        "Tag temen yang main Destiny, kasih tahu sebelum tamat!"
+      ],
+      "subtitle": [
+        "Game Destiny di HP ini resmi tamat!",
+        "Namanya Destiny: Rising, garapan NetEase bareng Bungie.",
+        "Server resmi ditutup 21 Februari 2027.",
+        "Jamnya 23.00 waktu Pasifik.",
+        "Game ini rilis Agustus 2025.",
+        "Jadi umurnya belum sampai dua tahun.",
+        "Pendaftaran baru dan beli item sudah berhenti 20 Desember.",
+        "Game ini juga sudah dicabut dari toko aplikasi.",
+        "Pemain lama masih bisa main sampai server mati.",
+        "NetEase belum cerita alasan penutupannya.",
+        "Tag temen yang main Destiny, kasih tahu sebelum tamat!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DESTINY: RISING TAMAT",
+          "visual": "game mobile"
+        },
+        {
+          "t": "0:05",
+          "teks": "NETEASE x BUNGIE",
+          "visual": "dua studio"
+        },
+        {
+          "t": "0:10",
+          "teks": "SERVER MATI 21 FEB 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:17",
+          "teks": "RILIS AGUSTUS 2025",
+          "visual": "timeline"
+        },
+        {
+          "t": "0:23",
+          "teks": "TOP UP & DAFTAR DITUTUP",
+          "visual": "pembelian"
+        },
+        {
+          "t": "0:29",
+          "teks": "ALASAN: BELUM DIUNGKAP",
+          "visual": "tanda tanya"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Destiny 2",
+          "prompt": "A futuristic sci-fi shooter scene on a smartphone with a fading glow, dark room, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A wall calendar page for February with a red circle and a power-off symbol, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A mobile phone showing a sci-fi battle scene with a countdown timer, cinematic, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A shopping cart icon crossed out on a smartphone screen in a dim room, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A lonely gamer in a dark room looking at a glowing phone, sad mood, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends talking together over smartphones in a cafe, warm light, no text"
+        }
+      ],
+      "caption": "Game Destiny di HP ini resmi tamat! 😢 NetEase mengumumkan Destiny: Rising, game mobile spin-off Destiny garapan bareng Bungie, bakal berhenti layanan pada 21 Februari 2027 pukul 23.00 waktu Pasifik. Game ini baru rilis Agustus 2025, jadi umurnya belum sampai dua tahun. Pendaftaran baru dan pembelian dalam game sudah berhenti sejak 20 Desember 2026, dan game dicabut dari toko aplikasi. Pemain lama masih bisa main sampai server ditutup. NetEase belum menyebut alasan penutupannya. Kamu sempat main Destiny: Rising? Tulis di komentar dan tag temen yang main!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#destinyrising",
+        "#destiny",
+        "#netease",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/destiny-rising-to-shut-down-in-february-2027/"
+        },
+        {
+          "nama": "Beebom",
+          "url": "https://beebom.com/destiny-rising-shutting-down-in-february-2027/"
+        },
+        {
+          "nama": "God is a Geek",
+          "url": "https://godisageek.com/2026/12/destiny-rising-shutting-down/"
+        },
+        {
+          "nama": "Comicbook",
+          "url": "https://comicbook.com/gaming/news/destiny-game-confirms-2027-shutdown/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset nyaman buat lanjut main game shooter favorit sebelum servernya tutup.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Sea of Stars: Sunset Edition gratis, klaim sebelum 25 Desember pukul 23.00 WIB",
+      "ringkasan": "Sea of Stars: Sunset Edition jadi game gratis Natal di Epic, bisa diklaim sampai 25 Desember pukul 11.00 ET (sekitar 23.00 WIB). Harga normal 34,99 dolar AS.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Game RPG pixel ini gratis cuma sampai Natal",
+        "tiga_detik": "RPG seharga tiga puluh lima dolar ini gratis!",
+        "layar": "GRATIS SAMPAI 23.00 WIB!",
+        "visual": "RPG pixel penuh warna di layar PC"
+      },
+      "hook_layar": "GRATIS SAMPAI 23.00 WIB!",
+      "judul_cover": "*SEA OF STARS SUNSET EDITION* GRATIS SAMPAI 23.00 WIB, KLAIM SEBELUM TELAT!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 29,
+      "naskah_vo": [
+        "RPG seharga tiga puluh lima dolar ini gratis!",
+        "Namanya Sea of Stars, edisi Sunset Edition.",
+        "Dibagi gratis lewat Epic Games Store.",
+        "Harga normalnya tiga puluh empat koma sembilan puluh sembilan dolar.",
+        "Klaim paling lambat Natal, jam sebelas waktu Timur Amerika.",
+        "Itu sekitar jam sebelas malam waktu Indonesia barat.",
+        "Sekali klaim, game masuk library kamu.",
+        "Besoknya ada game misteri baru lagi.",
+        "Judulnya belum diumumkan, penasaran nggak?",
+        "Kirim ke squad biar nggak ada yang ketinggalan klaim!"
+      ],
+      "subtitle": [
+        "RPG seharga 35 dolar ini gratis!",
+        "Namanya Sea of Stars: Sunset Edition.",
+        "Dibagi gratis lewat Epic Games Store.",
+        "Harga normalnya 34,99 dolar.",
+        "Klaim paling lambat Natal, pukul 11.00 waktu Timur AS.",
+        "Itu sekitar pukul 23.00 WIB.",
+        "Sekali klaim, game masuk library kamu.",
+        "Besoknya ada game misteri baru lagi.",
+        "Judulnya belum diumumkan, penasaran nggak?",
+        "Kirim ke squad biar nggak ada yang ketinggalan klaim!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SEA OF STARS GRATIS",
+          "visual": "RPG pixel"
+        },
+        {
+          "t": "0:05",
+          "teks": "NORMAL: $34,99",
+          "visual": "harga"
+        },
+        {
+          "t": "0:11",
+          "teks": "KLAIM: 23.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:17",
+          "teks": "MASUK LIBRARY",
+          "visual": "akun"
+        },
+        {
+          "t": "0:23",
+          "teks": "GAME MISTERI BERIKUTNYA",
+          "visual": "kotak misteri"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Sea of Stars",
+          "prompt": "A colorful pixel-art fantasy RPG sunset over the sea, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Sea of Stars",
+          "trailer": true,
+          "prompt": "A pixel-art hero walking along a seaside cliff, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A digital clock showing late evening with a glowing gift box, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Sea of Stars",
+          "prompt": "A pixel-art game library shelf full of glowing games, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A mysterious glowing gift box with a question mark on a desk, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends sharing a laptop screen and cheering together, warm light, no text"
+        }
+      ],
+      "caption": "RPG seharga 35 dolar ini gratis! 🎁 Epic Games Store membagikan Sea of Stars: Sunset Edition sebagai game gratis Natal. Kamu bisa klaim sampai 25 Desember pukul 11.00 waktu Timur AS, sekitar 23.00 WIB. Harga normalnya 34,99 dolar AS di toko lain seperti Steam dan GOG. Sekali diklaim, game masuk library akunmu. Epic juga menyiapkan game misteri berikutnya untuk 25 sampai 26 Desember, tapi judulnya belum diumumkan. Sudah klaim belum? Tulis di komentar dan tag temen gamer-mu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#seaofstars",
+        "#epicgames",
+        "#gamegratis",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Neowin",
+          "url": "https://www.neowin.net/news/sea-of-stars-sunset-edition-is-free-to-claim-on-epic-games-store-today/"
+        },
+        {
+          "nama": "Yestogame",
+          "url": "https://www.yestogame.com/news/free-christmas-gifts-in-games-2026-list-times/"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/1244090/Sea_of_Stars_Sunset_Edition/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat main RPG koleksi gratisan di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Fallout 76 bagi Double XP selama liburan Natal, 24 sampai 28 Desember",
+      "ringkasan": "Fallout 76 menggelar Holiday Double XP Weekend pada 24 sampai 28 Desember 2026 (sekitar 05.00 UTC ke 05.00 UTC, atau 12.00 WIB ke 12.00 WIB). Double XP menaikkan level karakter, beda dengan Double S.C.O.R.E. yang hanya mempercepat rank season. Double XP berikutnya dijadwalkan 11 sampai 15 Februari 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Fallout 76 bagi XP dua kali lipat selama libur Natal",
+        "tiga_detik": "Libur Natal, XP Fallout 76 jadi dobel!",
+        "layar": "XP DOBEL SAMPAI 28 DES!",
+        "visual": "karakter Fallout bersantai di wasteland bersalju"
+      },
+      "hook_layar": "XP DOBEL SAMPAI 28 DES!",
+      "judul_cover": "*FALLOUT 76 DOUBLE XP* LIBUR NATAL 24 SAMPAI 28 DESEMBER, GAS LEVELING!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 31,
+      "naskah_vo": [
+        "Libur Natal, XP Fallout 76 jadi dobel!",
+        "Namanya Holiday Double XP Weekend.",
+        "Mulai dua puluh empat Desember dua ribu dua puluh enam.",
+        "Berakhir dua puluh delapan Desember.",
+        "Jamnya kira kira dua belas siang WIB.",
+        "Double XP bikin level karakter naik lebih cepat.",
+        "Beda sama Double Score yang cuma buat rank season.",
+        "Double Score sendiri sudah lewat tanggal dua puluh satu Desember.",
+        "Double XP berikutnya baru sebelas sampai lima belas Februari.",
+        "Tag temen Vault Dweller kamu, gas leveling bareng!"
+      ],
+      "subtitle": [
+        "Libur Natal, XP Fallout 76 jadi dobel!",
+        "Namanya Holiday Double XP Weekend.",
+        "Mulai 24 Desember 2026.",
+        "Berakhir 28 Desember.",
+        "Jamnya kira-kira 12.00 WIB.",
+        "Double XP bikin level karakter naik lebih cepat.",
+        "Beda sama Double SCORE yang cuma buat rank season.",
+        "Double SCORE sendiri sudah lewat tanggal 21 Desember.",
+        "Double XP berikutnya baru 11 sampai 15 Februari.",
+        "Tag temen Vault Dweller kamu, gas leveling bareng!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FALLOUT 76: XP DOBEL",
+          "visual": "wasteland"
+        },
+        {
+          "t": "0:05",
+          "teks": "24-28 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:11",
+          "teks": "SEKITAR 12.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:17",
+          "teks": "LEVEL KARAKTER NAIK CEPAT",
+          "visual": "level"
+        },
+        {
+          "t": "0:23",
+          "teks": "BEDA DARI DOUBLE SCORE",
+          "visual": "perbandingan"
+        },
+        {
+          "t": "0:29",
+          "teks": "BERIKUTNYA: 11-15 FEB",
+          "visual": "kalender"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Fallout 76",
+          "prompt": "A post-apocalyptic snowy wasteland with a lone survivor and a glowing campfire, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A wall calendar with December 24 to 28 highlighted, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Fallout 76",
+          "prompt": "A wasteland survivor looking at a glowing level-up meter, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Fallout 76",
+          "prompt": "A big season rank ladder glowing in a dark vault, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A February calendar page with a gift ribbon, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends in a cozy room playing a multiplayer game together, warm light, no text"
+        }
+      ],
+      "caption": "Libur Natal, XP Fallout 76 jadi dobel! 🎄 Holiday Double XP Weekend berlangsung 24 sampai 28 Desember 2026, kira-kira mulai 12.00 WIB tanggal 24 dan berakhir 12.00 WIB tanggal 28. Double XP membuat level karakter naik lebih cepat, berbeda dengan Double S.C.O.R.E. yang hanya mempercepat rank season dan sudah berakhir 21 Desember. Double XP berikutnya dijadwalkan 11 sampai 15 Februari 2027. Jadwal ini dari panduan komunitas yang merujuk kalender Fallout 76, jadi cek lagi di game kalau mau pasti. Kamu mau leveling karakter yang mana? Tulis di komentar dan tag temen Vault Dweller-mu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fallout76",
+        "#fallout",
+        "#doublexp",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Timesaver",
+          "url": "https://timesaver.gg/blog/fallout-76-double-xp-weekend"
+        },
+        {
+          "nama": "Good Game Pass",
+          "url": "https://www.goodgamepass.com/dossier/fallout-76-community-calendar-roadmap-season-26-27"
+        },
+        {
+          "nama": "Nuka Knights",
+          "url": "https://nukaknights.com/events-calendar.html"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat grinding level panjang di Fallout 76 versi PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Streamer",
+      "judul": "Windah Basudara dan MiawAug jadi wajah parfum kolaborasi Velixir, edisi spesial sampai 25 Desember",
+      "ringkasan": "Velixir Parfums menggandeng empat streamer gaming (Windah Basudara, MiawAug, DEANKT, Luthfi Halimawan) untuk koleksi Poiema of Triumph, termasuk Icarus Extrait Special Edition yang hanya tersedia sampai 25 Desember 2026. Live shopping bareng para kreator digelar 12 Desember.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Empat streamer gaming Indonesia ikut kolaborasi parfum",
+        "tiga_detik": "Empat streamer gaming Indonesia bikin parfum bareng!",
+        "layar": "PARFUM STREAMER, SAMPAI 25 DES!",
+        "visual": "empat kreator berdiri di depan botol parfum bergaya epik"
+      },
+      "hook_layar": "PARFUM STREAMER, SAMPAI 25 DES!",
+      "judul_cover": "*WINDAH DAN MIAWAUG* JADI WAJAH PARFUM VELIXIR, EDISI SPESIAL SAMPAI 25 DESEMBER",
+      "skor_viral": 6,
+      "jam_posting": "21:00",
+      "durasi_detik": 27,
+      "naskah_vo": [
+        "Empat streamer gaming Indonesia bikin parfum bareng!",
+        "Mereka Windah Basudara, MiawAug, DEANKT, dan Luthfi Halimawan.",
+        "Brand-nya Velixir Parfums.",
+        "Koleksinya bernama Poiema of Triumph.",
+        "Salah satunya Icarus Extrait Special Edition.",
+        "Edisi spesial ini cuma tersedia sampai dua puluh lima Desember.",
+        "Setelah itu tidak dijual resmi lagi.",
+        "Live shopping bareng kreator sudah digelar dua belas Desember.",
+        "Warganet bilang Windah dan MiawAug kayak sesi prewedding.",
+        "Tag temen yang ngefans sama streamer favoritnya!"
+      ],
+      "subtitle": [
+        "Empat streamer gaming Indonesia bikin parfum bareng!",
+        "Mereka Windah Basudara, MiawAug, DEANKT, dan Luthfi Halimawan.",
+        "Brand-nya Velixir Parfums.",
+        "Koleksinya bernama Poiema of Triumph.",
+        "Salah satunya Icarus Extrait Special Edition.",
+        "Edisi spesial ini cuma tersedia sampai 25 Desember.",
+        "Setelah itu tidak dijual resmi lagi.",
+        "Live shopping bareng kreator sudah digelar 12 Desember.",
+        "Warganet bilang Windah dan MiawAug kayak sesi prewedding.",
+        "Tag temen yang ngefans sama streamer favoritnya!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "STREAMER x PARFUM",
+          "visual": "kolaborasi"
+        },
+        {
+          "t": "0:05",
+          "teks": "WINDAH, MIAWAUG, DEANKT, LUTHFI",
+          "visual": "empat nama"
+        },
+        {
+          "t": "0:11",
+          "teks": "VELIXIR: POIEMA OF TRIUMPH",
+          "visual": "koleksi"
+        },
+        {
+          "t": "0:17",
+          "teks": "ICARUS EXTRAIT SPECIAL",
+          "visual": "edisi spesial"
+        },
+        {
+          "t": "0:23",
+          "teks": "SAMPAI 25 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:29",
+          "teks": "WARGANET: ADA ADA AJA",
+          "visual": "komentar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "Four silhouetted content creators standing in front of a glowing perfume bottle backdrop, no real person likeness, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A luxury perfume bottle with golden light on a dark stage, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A limited edition perfume box with a gold ribbon on a pedestal, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A wall calendar with December 25 circled in red, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A livestream shopping setup with a ring light and a phone on a tripod, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends laughing while looking at a phone screen together, warm light, no text"
+        }
+      ],
+      "caption": "Empat streamer gaming Indonesia bikin parfum bareng! ✨ Velixir Parfums menggandeng Windah Basudara, MiawAug, DEANKT, dan Luthfi Halimawan untuk koleksi Poiema of Triumph. Salah satunya Icarus Extrait Special Edition, yang disebut hanya tersedia sampai 25 Desember 2026 dan setelah itu tidak dijual resmi lagi. Live shopping bareng para kreator sudah digelar 12 Desember. Warganet pun ramai menyebut Windah dan MiawAug seperti sesi prewedding di kampanyenya. Ini kolaborasi komersial, jadi pertimbangkan sendiri sebelum beli. Kamu tim streamer yang mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#windahbasudara",
+        "#miawaug",
+        "#streamerindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "KEKER Fajar",
+          "url": "https://keker.fajar.co.id/2026/12/01/windah-basudara-dan-miawaug-disebut-bak-prewedding-di-kampanye-parfum-velixir/"
+        },
+        {
+          "nama": "IDN Times",
+          "url": "https://www.idntimes.com/men/grooming/poiema-of-triumph-kolaborasi-velixir-4-streamer-gaming-02-4rhw2-579l2j"
+        },
+        {
+          "nama": "Purwakarta Update",
+          "url": "https://purwakartaupdate.com/lifestyle/gandeng-windah-basudara-hingga-miawaug-velixir-rilis-parfum-kolektor-icarus-edisi-spesial/"
+        },
+        {
+          "nama": "Beloud",
+          "url": "https://www.beloud.com/news/151678223"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset nyaman buat nonton live streamer favorit tanpa ganggu sekitar.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Deep Sweep, game simulasi bersih-bersih laut untuk delapan pemain, diumumkan",
+      "ringkasan": "Zentium Studio mengumumkan Deep Sweep, simulator membersihkan sampah laut dari sudut pandang orang pertama untuk satu sampai delapan pemain. Pemain memasang pipa dan menaruh robot untuk mengumpulkan sampah; tanggal rilis belum ada.",
+      "status_fakta": "resmi",
+      "judul_cover": "*DEEP SWEEP* SIMULATOR BERSIHIN LAUT BISA MAIN BARENG 8 ORANG!",
+      "hook_layar": "BERSIHIN LAUT BARENG!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Deep Sweep",
+          "n": 0,
+          "prompt": "A first-person underwater coral reef with floating trash and a cleanup robot, bright blue water, no text"
+        },
+        "lingkaran": {
+          "game": "Deep Sweep",
+          "n": 1,
+          "prompt": "A small underwater cleaning robot collecting plastic near a reef, no text"
+        }
+      },
+      "caption": "Game bersih-bersih laut ini bisa dimainkan sampai delapan orang! 🌊 Zentium Studio mengumumkan Deep Sweep, simulator membersihkan sampah laut dari sudut pandang orang pertama. Kamu bisa main sendiri atau bareng sampai delapan pemain. Di dalam game, kamu memasang pipa untuk mengalirkan sampah ke markas dan menaruh robot supaya pengumpulan berjalan otomatis seiring terumbu karang pulih. Halaman Steam-nya sudah dibuka, tapi tanggal rilis, harga, dan detail platform belum dikonfirmasi. Kamu bakal betah main game santai bertema lingkungan begini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#deepsweep",
+        "#gamesimulasi",
+        "#steam",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Kotaku",
+          "url": "https://kotaku.com/games/deep-sweep"
+        },
+        {
+          "nama": "GameMeca",
+          "url": "https://www.gamemeca.com/view.php?gid=1786132"
+        },
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/3757070"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bikin suasana bawah laut dan kerja tim bareng teman terdengar jelas.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Daftar awal Xbox Game Pass Januari 2027: Armatus sampai Tropico 7",
+      "ringkasan": "Xbox Game Pass Januari 2027 sejauh ini mengonfirmasi enam game: Armatus (7 Januari), Nubby's Number Factory (14 Januari), Stranger Than Heaven (15 Januari), Frostrail (21 Januari, PC), serta Tropico 7 dan Witchbrook (28 Januari).",
+      "status_fakta": "resmi",
+      "judul_cover": "*GAME PASS JANUARI 2027* BARU ENAM GAME, DARI ARMATUS SAMPAI TROPICO 7!",
+      "hook_layar": "ENAM GAME PERTAMA!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "trailer": "Tropico 7",
+          "n": 0,
+          "prompt": "A sunny tropical island city with colorful buildings and a palace, no text"
+        },
+        "lingkaran": {
+          "game": "Tropico 7",
+          "n": 1,
+          "prompt": "A game controller on a table with a tropical backdrop, no text"
+        }
+      },
+      "caption": "Game Pass Januari 2027 sudah ketahuan enam game pertamanya! 🎮 Menurut daftar sementara, Armatus masuk 7 Januari, Nubby's Number Factory 14 Januari, dan Stranger Than Heaven 15 Januari. Frostrail menyusul 21 Januari (satu sumber menyebut khusus PC). Lalu Tropico 7 dan Witchbrook sama-sama 28 Januari, dengan Tropico 7 hadir Day One. Detail tier untuk beberapa game masih beda antarmedia, dan daftar ini diperkirakan bertambah. Game mana yang paling kamu tunggu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#xboxgamepass",
+        "#gamepass",
+        "#tropico7",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far"
+        },
+        {
+          "nama": "The Click",
+          "url": "https://www.theclick.gg/xbox-game-pass-january-2027-games/"
+        },
+        {
+          "nama": "Xboxygen",
+          "url": "https://www.xboxygen.com/en/News-en/378695-xbox-game-pass-january-2027-first-games"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat main game Game Pass di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Mobile Legends Desember 2026: skin gratis Festival Teman dan Suyou Frostblade Duelist",
+      "ringkasan": "MLBB Desember 2026 menghadirkan skin gratis Festival Teman (Zilong Aang, Faramis Starseer Bishop, Natan Tempus Admiral) dan skin Starlight Suyou Frostblade Duelist; skin M7 Lapu-Lapu dan Granger Finals MVP tertunda ke Januari 2027.",
+      "status_fakta": "resmi",
+      "judul_cover": "*SKIN GRATIS MLBB* DESEMBER: ZILONG AANG, FARAMIS, DAN NATAN, SUDAH AMBIL?",
+      "hook_layar": "SKIN GRATIS MLBB!",
+      "skor_viral": 7,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "Mobile Legends: Bang Bang",
+          "n": 0,
+          "prompt": "A fantasy MOBA battlefield with glowing heroes in winter colors, no text"
+        },
+        "lingkaran": {
+          "game": "Mobile Legends: Bang Bang",
+          "n": 1,
+          "prompt": "A glowing frost-blade warrior in an icy arena, no text"
+        }
+      },
+      "caption": "Skin gratis MLBB Desember ini jangan sampai kelewat! ❄️ Lewat event Festival Teman, tiga skin gratis tercatat: Zilong \"Aang\", Faramis \"Starseer Bishop\", dan Natan \"Tempus Admiral\" (kolaborasi Avatar). Starlight bulan ini membawa skin Suyou \"Frostblade Duelist\". Sementara skin M7 Lapu-Lapu \"Aurora Gaming PH\" dan skin Granger Finals MVP ditunda ke Januari 2027. Bocoran soal event Natal dan Lucky Flip Kadita \"Katara\" belum diumumkan Moonton, jadi anggap rumor dulu. Kamu ambil skin yang mana duluan? Tulis di komentar dan tag temen mabarmu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mlbb",
+        "#mobilelegends",
+        "#skinmlbb",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "LapakGaming",
+          "url": "https://www.lapakgaming.com/blog/id-id/moba-event-mlbb-desember-2026/"
+        },
+        {
+          "nama": "Esports.gg",
+          "url": "https://esports.gg/guides/mobile-legends-bang-bang/mlbb-december-2026-starlight-pass-suyou-skin-rewards/"
+        },
+        {
+          "nama": "Esports.gg Friend Fest",
+          "url": "https://esports.gg/guides/mobile-legends-bang-bang/mlbb-friend-fest-2026-events-free-skins-avatar-collab/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset bantu komunikasi tim saat push rank MLBB pakai skin baru.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "esports",
+      "kategori": "Streamer",
+      "judul": "IShowSpeed mulai Asia Tour Part II ke 13 negara, Indonesia masuk rute",
+      "ringkasan": "IShowSpeed memulai Asia Tour Part II pada 7 Desember 2026 dengan 13 negara tujuan, termasuk Indonesia. Jadwal pasti kedatangannya di Indonesia belum diumumkan; video IRL-nya di Yogyakarta sudah ditonton sekitar 12 juta kali per 10 Desember menurut detikINET.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ISHOWSPEED BALIK KE ASIA*, TUR 13 NEGARA, INDONESIA MASUK RUTE!",
+      "hook_layar": "INDONESIA MASUK RUTE!",
+      "skor_viral": 7,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A crowded Asian night street with glowing signs and a livestreaming camera crew silhouette, no real person likeness, no text"
+        },
+        "lingkaran": {
+          "prompt": "A smartphone livestream with a cheering crowd, no real person likeness, no text"
+        }
+      },
+      "caption": "IShowSpeed balik ke Asia dan Indonesia masuk rute! 🌏 Streamer YouTube itu memulai Asia Tour Part II pada 7 Desember 2026 dengan 13 negara tujuan. Daftarnya mencakup Brunei, Kamboja, China, Jepang, Laos, Malaysia, Filipina, Singapura, Korea Selatan, Thailand, Timor-Leste, Vietnam, dan Indonesia. Jadwal pasti kedatangannya di Indonesia belum diumumkan di sumber yang kami cek. Kunjungan sebelumnya masih ramai: video IRL-nya di Yogyakarta ditonton sekitar 12 juta kali per 10 Desember 2026 menurut detikINET. Kamu mau dia mampir ke kota mana? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ishowspeed",
+        "#streamer",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "detikINET",
+          "url": "https://inet.detik.com/cyberlife/d-8791134/ishowspeed-kembali-ke-asia-peluang-pecah-rekor-penonton-lagi-di-indonesia"
+        },
+        {
+          "nama": "Solo Balapan (Jawa Pos)",
+          "url": "https://solobalapan.jawapos.com/entertainment/2612070053/kapan-ishowspeed-kembali-ke-indonesia-resmi-umumkan-tur-ke-13-negara-asia-part-2"
+        },
+        {
+          "nama": "Oppal",
+          "url": "https://oppal.co.id/news/detail/ishowspeed-bakal-balik-ke-indonesia-ini-daftar-13-negara-asia-tour-part-2-dan-kilas-balik-kunjungan-pertamanya"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse praktis buat nonton dan edit klip momen streamer favorit di laptop.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Adopt Me! Natal 2026: pet gratis di Hari Natal dikabarkan, detail belum resmi",
+      "ringkasan": "Panduan komunitas menyebut Adopt Me! Natal 2026 punya pet gratis pada 25 Desember (pintu ke-25 advent calendar / event Santa 17.00 UTC), tetapi nama, rarity, dan jam pastinya belum dikonfirmasi Uplift Games.",
+      "status_fakta": "rumor",
+      "judul_cover": "PET GRATIS NATAL *ADOPT ME!* DIKABARKAN, TAPI BELUM RESMI, CEK DI GAME!",
+      "hook_layar": "KATANYA ADA PET GRATIS!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A cozy snowy Christmas town with cute cartoon pets and a decorated tree, bright colors, no text"
+        },
+        "lingkaran": {
+          "prompt": "A cute cartoon pet wearing a Santa hat, no text"
+        }
+      },
+      "caption": "Katanya ada pet gratis di Hari Natal Adopt Me! 🎄 Beberapa panduan komunitas menyebut event Natal 2026 punya hadiah pet gratis pada 25 Desember. Satu sumber bilang ada admin abuse Santa pukul 17.00 UTC (sekitar 00.00 WIB tanggal 26), sumber lain bilang pet kecil ada di pintu ke-25 advent calendar. Nama dan rarity pet-nya belum diumumkan, dan tanggal mulai event pun masih beda-beda antarpanduan. Karena belum ada pengumuman resmi dari Uplift Games, anggap ini rumor dan cek langsung berita di dalam game. Jangan pernah kasih password Roblox ke situs yang menjanjikan pet gratis. Kamu bakal ikutan? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#adoptme",
+        "#roblox",
+        "#robloxindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Gamsgo",
+          "url": "https://www.gamsgo.com/blog/adopt-me-christmas-2026"
+        },
+        {
+          "nama": "Z2U",
+          "url": "https://www.z2u.com/detail/adopt-me-christmas-2026-update-release-date-new-pets-advent-calendar-and-gingerbread-rewards.html"
+        },
+        {
+          "nama": "The Click",
+          "url": "https://www.theclick.gg/adopt-me-christmas-2026-pets/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset nyaman buat main Roblox bareng keluarga selama libur Natal.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ]
+    }
+  ]
+}
