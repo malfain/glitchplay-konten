@@ -47,9 +47,9 @@
       "t": "2026-12-25T06:14:15+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2026-12-25",
-      "t": "2026-12-25T06:16:03+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2026-12-25T06:26:38+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,61 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-25T06:26:38+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-25T06:26:28+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Adopt Me! Natal 2026: pet gratis d"
+    },
+    {
+      "t": "2026-12-25T06:26:17+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: IShowSpeed mulai Asia Tour Part II"
+    },
+    {
+      "t": "2026-12-25T06:26:07+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Mobile Legends Desember 2026: skin"
+    },
+    {
+      "t": "2026-12-25T06:25:57+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Daftar awal Xbox Game Pass Januari"
+    },
+    {
+      "t": "2026-12-25T06:25:51+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Deep Sweep, game simulasi bersih-b"
+    },
+    {
+      "t": "2026-12-25T06:23:58+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: Windah Basudara dan MiawAug jadi w"
+    },
+    {
+      "t": "2026-12-25T06:22:11+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Fallout 76 bagi Double XP selama l"
+    },
+    {
+      "t": "2026-12-25T06:20:12+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Sea of Stars: Sunset Edition grati"
+    },
+    {
+      "t": "2026-12-25T06:18:23+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Destiny: Rising resmi ditutup 21 F"
+    },
+    {
+      "t": "2026-12-25T06:16:05+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Rimba: Keeper of Borneo, game Indo"
+    },
     {
       "t": "2026-12-25T06:16:03+07:00",
       "agen": "studio",
@@ -407,63 +462,8 @@
       "t": "2026-12-24T12:08:45+07:00",
       "agen": "gk_penulis",
       "pesan": "Cerita 2026-12-25 ditulis"
-    },
-    {
-      "t": "2026-12-24T12:08:07+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis cerita Guess the Animal 2026-12-25"
-    },
-    {
-      "t": "2026-12-24T11:26:47+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya"
-    },
-    {
-      "t": "2026-12-24T11:24:40+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya"
-    },
-    {
-      "t": "2026-12-24T10:12:19+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya"
-    },
-    {
-      "t": "2026-12-24T10:10:23+07:00",
-      "agen": "mh_editor",
-      "pesan": "Short 25 Des lolos cek"
-    },
-    {
-      "t": "2026-12-24T10:10:23+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 25 Des: Jangan Potong Kuku Malam-Malam"
-    },
-    {
-      "t": "2026-12-24T10:10:23+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset 24 Des: 4 ide"
-    },
-    {
-      "t": "2026-12-24T10:09:28+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset tren horor 24 Des"
-    },
-    {
-      "t": "2026-12-24T06:29:16+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-24T06:29:10+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Ace Combat 8 gelar konser band per"
-    },
-    {
-      "t": "2026-12-24T06:29:04+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Street Outlaws dan sekuelnya dicab"
     }
   ],
-  "updated_at": "2026-12-25T06:16:03+07:00",
+  "updated_at": "2026-12-25T06:26:38+07:00",
   "kesimpulan_t": "2026-12-25T06:14:15+07:00"
 }
