@@ -6,9 +6,9 @@
     "finished_at": "2026-12-24T06:17:26+07:00"
   },
   "tasks": {
-    "antri": 0,
+    "antri": 2,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "[Sirah] Season 3 Eps 34-36 terbit (25 Des)",
@@ -16,9 +16,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Eps 34-36 selesai, Season 3 tamat",
-      "t": "2026-12-25T04:11:18+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-25T05:08:04+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -71,9 +71,9 @@
       "t": "2026-12-24T18:33:34+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset Eps 34-36 selesai",
-      "t": "2026-12-25T04:08:49+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta gerhana & paru-paru",
+      "t": "2026-12-25T05:08:04+07:00"
     },
     "yt_naskah": {
       "status": "selesai",
@@ -162,6 +162,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-25T05:08:04+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta gerhana & paru-paru"
+    },
+    {
+      "t": "2026-12-25T05:08:04+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-25T04:29:30+07:00",
       "agen": "asisten",
@@ -451,18 +461,8 @@
       "t": "2026-12-24T06:05:53+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-24T05:21:35+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-24T05:17:00+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru kungkang: ganggang di"
     }
   ],
-  "updated_at": "2026-12-25T04:29:30+07:00",
+  "updated_at": "2026-12-25T05:08:04+07:00",
   "kesimpulan_t": "2026-12-25T04:11:18+07:00"
 }
