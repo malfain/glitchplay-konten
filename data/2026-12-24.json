@@ -827,7 +827,13 @@
       "foto_slides": [
         "video/2026-12-24/06-marvel-rivals-bawa-kostum-salju-iron-man.jpg",
         "video/2026-12-24/06-marvel-rivals-bawa-kostum-salju-iron-man-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "91ab5cb6-d1ec-48d1-b46b-a98bca1dddfc",
+        "t": "2026-12-24T18:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T22:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -844,12 +850,12 @@
         "utama": {
           "game": "Fortnite",
           "n": 0,
-          "prompt": "A snowy island with festive lights and five colorful hero silhouettes, no text"
+          "prompt": "A cinematic wide shot of a colorful snowy winter-festival arena with five bright hero costumes on display stands in blue, green, purple, orange and red, glowing Christmas lights, no people, no text"
         },
         "lingkaran": {
           "game": "Fortnite",
           "n": 1,
-          "prompt": "A dark purple hooded hero silhouette with glowing eyes in snow, no text"
+          "prompt": "A close-up of a colorful superhero team emblem badge glowing on a snowy background, bright and friendly, no text"
         }
       },
       "caption": "Lima Teen Titans datang ke Fortnite! 🎄 Robin, Cyborg, Raven, Starfire, dan Beast Boy dijadwalkan masuk Item Shop pada 24 Desember pukul 7 malam ET, alias 25 Desember pukul 07.00 WIB. Kolaborasi ini dibagi dalam dua bundle. Menurut laporan, tiap skin dihargai sekitar 1.500 V-Bucks, tapi cek harga resmi di Item Shop. Raven sendiri bukan wajah baru karena pernah hadir sebagai skin Battle Pass di Chapter 2 Season 6 pada Maret 2021. Siapa Titan favorit kamu? Tulis di komentar dan tag temen mabar Fortnite!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -881,12 +887,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "foto": "video/2026-12-24/07-lima-teen-titans-mendarat-di-item-shop-f.jpg",
-      "poster": "video/2026-12-24/07-lima-teen-titans-mendarat-di-item-shop-f.jpg",
-      "foto_slides": [
-        "video/2026-12-24/07-lima-teen-titans-mendarat-di-item-shop-f.jpg",
-        "video/2026-12-24/07-lima-teen-titans-mendarat-di-item-shop-f-produk.jpg"
-      ]
+      "postdun": {
+        "status": "render ulang",
+        "ulang": 1,
+        "t": "2026-12-24T18:40:00+07:00",
+        "alasan": "Gambar tidak nyambung dengan Fortnite/Teen Titans (gunung salju AI, sosok berkerudung seram)"
+      }
     },
     {
       "format": "foto",
@@ -945,7 +951,13 @@
       "foto_slides": [
         "video/2026-12-24/08-farmer-pug-dash-dan-escape-initiative-gr.jpg",
         "video/2026-12-24/08-farmer-pug-dash-dan-escape-initiative-gr-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "4dd850f6-1f6e-4c4f-bb6c-78177bee5cfc",
+        "t": "2026-12-24T18:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T20:15:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -1008,7 +1020,13 @@
       "foto_slides": [
         "video/2026-12-24/09-street-outlaws-dan-sekuelnya-dicabut-dar.jpg",
         "video/2026-12-24/09-street-outlaws-dan-sekuelnya-dicabut-dar-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "2649fc0c-45bf-4923-83f8-1e2baf62ef4b",
+        "t": "2026-12-24T18:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -1067,7 +1085,13 @@
       "foto_slides": [
         "video/2026-12-24/10-ace-combat-8-gelar-konser-band-pertama-d.jpg",
         "video/2026-12-24/10-ace-combat-8-gelar-konser-band-pertama-d-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "9e5f9a71-e8fb-4e20-b6c7-e48a42f68016",
+        "t": "2026-12-24T18:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T07:00:00+07:00"
+      }
     }
   ]
 }
