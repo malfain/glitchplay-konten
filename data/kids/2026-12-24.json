@@ -196,7 +196,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/kids-01-5-fakta-seru-antartika-minus-89-derajat.mp4",
       "poster": "video/kids/2026-12-24/01-5-fakta-seru-antartika-minus-89-derajat.jpg",
       "video_durasi": 90.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "5e62acc3-f76f-4387-9a8a-59c5832c67a1",
+        "t": "2026-12-24T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Hewan",
@@ -403,7 +409,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/kids-02-5-fakta-seru-kungkang-ganggang-di-bulu-t.mp4",
       "poster": "video/kids/2026-12-24/02-5-fakta-seru-kungkang-ganggang-di-bulu-t.jpg",
       "video_durasi": 89.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "c0d78e88-b83c-46ea-b50d-bae88a7dc043",
+        "t": "2026-12-24T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T19:00:00+07:00"
+      }
     }
   ]
 }

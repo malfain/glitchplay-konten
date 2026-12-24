@@ -469,7 +469,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/sirah-01-para-nabi-eps-31-nabi-sulaiman-a-s-burun.mp4",
       "poster": "video/sirah/2026-12-24/01-para-nabi-eps-31-nabi-sulaiman-a-s-burun.jpg",
       "video_durasi": 143.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "29f78f13-c624-44bc-9442-ae0a23e37492",
+        "t": "2026-12-24T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T09:00:00+07:00"
+      }
     },
     {
       "episode": 32,
@@ -898,7 +904,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/sirah-02-para-nabi-eps-32-nabi-ilyas-dan-ilyasa-a.mp4",
       "poster": "video/sirah/2026-12-24/02-para-nabi-eps-32-nabi-ilyas-dan-ilyasa-a.jpg",
       "video_durasi": 102.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "ffdf938b-501d-4153-8086-08573c4dc047",
+        "t": "2026-12-24T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T12:30:00+07:00"
+      }
     },
     {
       "episode": 33,
@@ -1339,7 +1351,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-24/sirah-03-para-nabi-eps-33-nabi-yunus-a-s-dalam-pe.mp4",
       "poster": "video/sirah/2026-12-24/03-para-nabi-eps-33-nabi-yunus-a-s-dalam-pe.jpg",
       "video_durasi": 103.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "0c79fcfa-c84b-464c-945b-38f1799481db",
+        "t": "2026-12-24T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-24T18:30:00+07:00"
+      }
     }
   ]
 }
