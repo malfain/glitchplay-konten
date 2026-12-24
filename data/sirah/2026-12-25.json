@@ -51,7 +51,7 @@
           "efek": "pan"
         },
         {
-          "waktu": "0:32-1:04",
+          "waktu": "0:32-1:05",
           "narasi": "Doa Zakariya a.s., kabar gembira Yahya a.s. (QS. Maryam: 3-9)",
           "visual": "Malam, mushaf",
           "ganti_scene": "cut",
@@ -63,7 +63,7 @@
           "efek": "push in"
         },
         {
-          "waktu": "1:04-1:18",
+          "waktu": "1:05-1:19",
           "narasi": "Tanda tiga malam dan tasbih pagi petang (QS. Maryam: 10-11)",
           "visual": "Jam pasir, mihrab",
           "ganti_scene": "cut",
@@ -75,7 +75,7 @@
           "efek": "slow zoom"
         },
         {
-          "waktu": "1:18-end",
+          "waktu": "1:19-end",
           "narasi": "Yahya a.s. diberi hikmah; hikmah; teaser Eps 35 (QS. Maryam: 12-15)",
           "visual": "Mushaf, bintang",
           "ganti_scene": "cut",
@@ -103,7 +103,7 @@
         "Seorang tua berdoa lirih, memohon anak yang saleh.",
         "Ini kisah Nabi Zakariya 'alaihissalam.",
         "Di episode sebelumnya, Nabi Yunus 'alaihissalam berdoa dari gelap yang berlapis-lapis, dan Allah mengabulkannya.",
-        "Dalam Surat Ali 'Imran ayat tiga puluh tujuh, Maryam dipelihara oleh Zakariya 'alaihissalam.",
+        "Dalam Surat Ali 'Imran ayat tiga puluh tujuh, Maryam 'alaihassalam dipelihara oleh Zakariya 'alaihissalam.",
         "Setiap kali beliau masuk menemui Maryam di mihrab, beliau mendapati makanan di sisinya.",
         "Beliau bertanya, dari mana ini? Maryam menjawab, itu dari sisi Allah.",
         "Sungguh, Allah memberi rezeki kepada siapa yang Dia kehendaki tanpa perhitungan.",
@@ -112,7 +112,7 @@
         "Tulangku telah lemah, dan kepalaku telah dipenuhi uban.",
         "Namun aku tidak pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.",
         "Maka para malaikat memanggilnya ketika beliau berdiri shalat di mihrab.",
-        "Mereka memberi kabar gembira tentang Yahya, nama yang belum pernah Allah berikan sebelumnya.",
+        "Mereka memberi kabar gembira tentang Yahya 'alaihissalam, nama yang belum pernah Allah berikan sebelumnya.",
         "Zakariya 'alaihissalam heran, sebab istrinya mandul dan beliau sudah sangat tua.",
         "Allah berfirman, demikianlah, hal itu mudah bagi-Ku.",
         "Beliau meminta sebuah tanda, yaitu tidak berbicara kepada manusia selama tiga malam.",
@@ -128,7 +128,7 @@
         "Seorang tua berdoa lirih, memohon anak yang saleh.",
         "Ini kisah Nabi Zakariya a.s.",
         "Di episode sebelumnya, Nabi Yunus a.s. berdoa dari gelap yang berlapis-lapis, dan Allah mengabulkannya.",
-        "Dalam Surat Ali 'Imran ayat 37, Maryam dipelihara oleh Zakariya a.s.",
+        "Dalam Surat Ali 'Imran ayat 37, Maryam a.s. dipelihara oleh Zakariya a.s.",
         "Setiap kali beliau masuk menemui Maryam di mihrab, beliau mendapati makanan di sisinya.",
         "Beliau bertanya, dari mana ini? Maryam menjawab, itu dari sisi Allah.",
         "Sungguh, Allah memberi rezeki kepada siapa yang Dia kehendaki tanpa perhitungan.",
@@ -137,7 +137,7 @@
         "Tulangku telah lemah, dan kepalaku telah dipenuhi uban.",
         "Namun aku tidak pernah kecewa dalam berdoa kepada-Mu, ya Tuhanku.",
         "Maka para malaikat memanggilnya ketika beliau berdiri shalat di mihrab.",
-        "Mereka memberi kabar gembira tentang Yahya, nama yang belum pernah Allah berikan sebelumnya.",
+        "Mereka memberi kabar gembira tentang Yahya a.s., nama yang belum pernah Allah berikan sebelumnya.",
         "Zakariya a.s. heran, sebab istrinya mandul dan beliau sudah sangat tua.",
         "Allah berfirman, demikianlah, hal itu mudah bagi-Ku.",
         "Beliau meminta sebuah tanda, yaitu tidak berbicara kepada manusia selama tiga malam.",
@@ -149,7 +149,7 @@
         "Hikmah: doa lirih dari hati yang tulus tidak pernah sia-sia di sisi Allah.",
         "Subscribe Glitchplay dan nantikan episode berikutnya: Maryam dan kelahiran Nabi 'Isa a.s. di bawah pohon kurma."
       ],
-      "durasi_detik": 108,
+      "durasi_detik": 109,
       "teks_layar": [
         {
           "t": "0:11",
@@ -162,7 +162,7 @@
           "visual": "quran"
         },
         {
-          "t": "0:36",
+          "t": "0:37",
           "teks": "QS. Maryam: 3",
           "visual": "quran"
         },
@@ -172,7 +172,7 @@
           "visual": "quran"
         },
         {
-          "t": "0:49",
+          "t": "0:50",
           "teks": "QS. Ali 'Imran: 39",
           "visual": "quran"
         },
@@ -182,37 +182,37 @@
           "visual": "quran"
         },
         {
-          "t": "0:59",
+          "t": "1:00",
           "teks": "QS. Ali 'Imran: 40",
           "visual": "quran"
         },
         {
-          "t": "1:04",
+          "t": "1:05",
           "teks": "QS. Maryam: 9",
           "visual": "quran"
         },
         {
-          "t": "1:07",
+          "t": "1:08",
           "teks": "QS. Maryam: 10",
           "visual": "quran"
         },
         {
-          "t": "1:12",
+          "t": "1:13",
           "teks": "QS. Maryam: 11",
           "visual": "quran"
         },
         {
-          "t": "1:18",
+          "t": "1:19",
           "teks": "QS. Maryam: 12",
           "visual": "quran"
         },
         {
-          "t": "1:26",
+          "t": "1:27",
           "teks": "QS. Maryam: 13-14",
           "visual": "quran"
         },
         {
-          "t": "1:31",
+          "t": "1:32",
           "teks": "QS. Maryam: 15",
           "visual": "quran"
         }
@@ -220,8 +220,8 @@
       "ayat_layar": [
         {
           "kalimat": 3,
-          "sampai_kalimat": 3,
-          "surah": 6,
+          "sampai_kalimat": 6,
+          "surah": 3,
           "ayat": 37,
           "rujukan": "QS. Ali 'Imran: 37"
         },
@@ -377,7 +377,8 @@
         {
           "kalimat": 14,
           "3d": "quran",
-          "prompt": "An open Quran glowing softly"
+          "prompt": "An open Quran glowing softly, soft golden glow of light",
+          "nabi": true
         },
         {
           "kalimat": 15,
@@ -417,7 +418,8 @@
         {
           "kalimat": 22,
           "3d": "kurma",
-          "prompt": "A date palm at dusk with fallen dates and a small stream"
+          "prompt": "A date palm at dusk with a small stream, soft golden glow of light",
+          "nabi": true
         }
       ],
       "youtube": {
@@ -588,7 +590,7 @@
         "Bayi itu berkata, sesungguhnya aku hamba Allah, Dia memberiku Kitab dan menjadikan aku seorang nabi.",
         "Dan menjadikan aku diberkahi di mana pun aku berada, serta memerintahkan shalat dan zakat selama aku hidup.",
         "Salam sejahtera atasku pada hari lahir, hari wafat, dan hari dibangkitkan.",
-        "Itulah 'Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.",
+        "Itulah 'Isa 'alaihissalam putra Maryam, perkataan yang benar, yang mereka perselisihkan.",
         "Hikmah: bagi Allah tidak ada yang sulit, dan kepada-Nya kita berserah saat tak ada jalan.",
         "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi 'Isa 'alaihissalam, mukjizat dengan izin Allah, diangkat, dan kabar turunnya kembali."
       ],
@@ -614,7 +616,7 @@
         "Bayi itu berkata, sesungguhnya aku hamba Allah, Dia memberiku Kitab dan menjadikan aku seorang nabi.",
         "Dan menjadikan aku diberkahi di mana pun aku berada, serta memerintahkan shalat dan zakat selama aku hidup.",
         "Salam sejahtera atasku pada hari lahir, hari wafat, dan hari dibangkitkan.",
-        "Itulah 'Isa putra Maryam, perkataan yang benar, yang mereka perselisihkan.",
+        "Itulah 'Isa a.s. putra Maryam, perkataan yang benar, yang mereka perselisihkan.",
         "Hikmah: bagi Allah tidak ada yang sulit, dan kepada-Nya kita berserah saat tak ada jalan.",
         "Subscribe Glitchplay dan nantikan episode berikutnya: Nabi 'Isa a.s., mukjizat dengan izin Allah, diangkat, dan kabar turunnya kembali."
       ],
@@ -878,7 +880,8 @@
         {
           "kalimat": 9,
           "3d": "quran",
-          "prompt": "An open Quran glowing softly"
+          "prompt": "An open Quran glowing softly, soft golden glow of light",
+          "nabi": true
         },
         {
           "kalimat": 10,
@@ -1052,7 +1055,7 @@
           "efek": "push in"
         },
         {
-          "waktu": "1:09-1:31",
+          "waktu": "1:09-1:32",
           "narasi": "Tidak dibunuh, tidak disalib, diangkat (QS. An-Nisa': 157-158; QS. Ali 'Imran: 55)",
           "visual": "Mushaf, bintang",
           "ganti_scene": "cut",
@@ -1064,7 +1067,7 @@
           "efek": "slow zoom"
         },
         {
-          "waktu": "1:31-end",
+          "waktu": "1:32-end",
           "narasi": "HR. Bukhari 3448 / Muslim 155; hikmah; penutup season",
           "visual": "Kitab, renungan",
           "ganti_scene": "cut",
@@ -1092,7 +1095,7 @@
         "Nabi ini diangkat Allah, bukan dibunuh, bukan disalib.",
         "Ini kisah Nabi 'Isa 'alaihissalam.",
         "Di episode sebelumnya, Maryam 'alaihassalam melahirkan 'Isa 'alaihissalam, dan bayi itu berbicara dalam buaian.",
-        "Dalam Surat Ali 'Imran ayat empat puluh lima, para malaikat memberi kabar tentang kalimat dari Allah, namanya al-Masih 'Isa putra Maryam.",
+        "Dalam Surat Ali 'Imran ayat empat puluh lima, para malaikat memberi kabar tentang kalimat dari Allah, namanya al-Masih 'Isa 'alaihissalam putra Maryam.",
         "Beliau terkemuka di dunia dan akhirat, serta termasuk orang yang didekatkan kepada Allah.",
         "Beliau berbicara kepada manusia dalam buaian dan ketika dewasa, dan termasuk orang-orang saleh.",
         "Allah mengutus beliau kepada Bani Israil.",
@@ -1108,7 +1111,8 @@
         "Mereka tidak yakin telah membunuhnya, bahkan Allah mengangkatnya kepada-Nya.",
         "Allah Maha Perkasa, Maha Bijaksana.",
         "Di Surat Ali 'Imran ayat lima puluh lima, Allah berfirman kepada 'Isa 'alaihissalam, Aku akan mengangkatmu kepada-Ku.",
-        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, demi Dzat yang jiwaku di tangan-Nya, hampir tiba masanya putra Maryam turun di tengah kalian sebagai hakim yang adil.",
+        "Nabi Muhammad shallallahu 'alaihi wa sallam bersabda, demi Dzat yang jiwaku di tangan-Nya,",
+        "Hampir tiba masanya putra Maryam 'alaihissalam turun di tengah kalian sebagai hakim yang adil.",
         "Dalam riwayat itu disebut pula, harta akan melimpah hingga tak ada yang mau menerimanya.",
         "Itu HR. Bukhari nomor tiga ribu empat ratus empat puluh delapan dan Muslim nomor seratus lima puluh lima.",
         "Hikmah: segala kuasa milik Allah, dan para nabi adalah hamba yang taat kepada-Nya.",
@@ -1118,7 +1122,7 @@
         "Nabi ini diangkat Allah, bukan dibunuh, bukan disalib.",
         "Ini kisah Nabi 'Isa a.s.",
         "Di episode sebelumnya, Maryam a.s. melahirkan 'Isa a.s., dan bayi itu berbicara dalam buaian.",
-        "Dalam Surat Ali 'Imran ayat 45, para malaikat memberi kabar tentang kalimat dari Allah, namanya al-Masih 'Isa putra Maryam.",
+        "Dalam Surat Ali 'Imran ayat 45, para malaikat memberi kabar tentang kalimat dari Allah, namanya al-Masih 'Isa a.s. putra Maryam.",
         "Beliau terkemuka di dunia dan akhirat, serta termasuk orang yang didekatkan kepada Allah.",
         "Beliau berbicara kepada manusia dalam buaian dan ketika dewasa, dan termasuk orang-orang saleh.",
         "Allah mengutus beliau kepada Bani Israil.",
@@ -1134,13 +1138,14 @@
         "Mereka tidak yakin telah membunuhnya, bahkan Allah mengangkatnya kepada-Nya.",
         "Allah Maha Perkasa, Maha Bijaksana.",
         "Di Surat Ali 'Imran ayat 55, Allah berfirman kepada 'Isa a.s., Aku akan mengangkatmu kepada-Ku.",
-        "Nabi Muhammad ﷺ bersabda, demi Dzat yang jiwaku di tangan-Nya, hampir tiba masanya putra Maryam turun di tengah kalian sebagai hakim yang adil.",
+        "Nabi Muhammad ﷺ bersabda, demi Dzat yang jiwaku di tangan-Nya,",
+        "Hampir tiba masanya putra Maryam a.s. turun di tengah kalian sebagai hakim yang adil.",
         "Dalam riwayat itu disebut pula, harta akan melimpah hingga tak ada yang mau menerimanya.",
         "Itu HR. Bukhari nomor 3448 dan Muslim nomor 155.",
         "Hikmah: segala kuasa milik Allah, dan para nabi adalah hamba yang taat kepada-Nya.",
         "Subscribe Glitchplay dan nantikan season berikutnya."
       ],
-      "durasi_detik": 125,
+      "durasi_detik": 126,
       "teks_layar": [
         {
           "t": "0:11",
@@ -1153,7 +1158,7 @@
           "visual": "quran"
         },
         {
-          "t": "0:31",
+          "t": "0:32",
           "teks": "QS. Ali 'Imran: 49",
           "visual": "quran"
         },
@@ -1183,12 +1188,12 @@
           "visual": "quran"
         },
         {
-          "t": "1:48",
+          "t": "1:49",
           "teks": "HR. Bukhari no. 3448",
           "visual": "kitab"
         },
         {
-          "t": "1:48",
+          "t": "1:54",
           "teks": "HR. Muslim no. 155",
           "visual": "kitab"
         }
@@ -1272,8 +1277,8 @@
         },
         {
           "kalimat": 5,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with lantern, soft golden glow of light",
+          "3d": "malam",
+          "prompt": "A calm night sky with stars, soft golden glow of light",
           "nabi": true
         },
         {
@@ -1341,17 +1346,17 @@
           "nabi": true
         },
         {
-          "kalimat": 21,
+          "kalimat": 22,
           "3d": "kitab",
           "prompt": "A stack of hadith books with a glowing lamp"
         },
         {
-          "kalimat": 22,
-          "3d": "renungan",
-          "prompt": "A single contemplative silhouette with floating light particles"
+          "kalimat": 23,
+          "3d": "tasbih",
+          "prompt": "Prayer beads slowly rotating"
         },
         {
-          "kalimat": 23,
+          "kalimat": 24,
           "3d": "bintang",
           "prompt": "A night sky full of stars"
         }
