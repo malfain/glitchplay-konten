@@ -1,0 +1,113 @@
+{
+ "jenis": "short",
+ "versi": 2,
+ "tanggal": "2026-12-25",
+ "judul": "Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya",
+ "hook": "JANGAN POTONG *KUKU*",
+ "dari_riset": 3,
+ "suara": {
+  "voice": "Enceladus",
+  "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Ucapan ibu kos dibaca tenang dan pelan. Kalimat terakhir dibisikkan sangat pelan."
+ },
+ "baris": [
+  {
+   "adegan": "kamar",
+   "param": {
+    "mode": "begadang"
+   },
+   "teks": "Jangan potong kuku malam-malam. Kata ibu kos, kuku yang dibuang malam hari itu dipungut sama yang nggak kelihatan."
+  },
+  {
+   "adegan": "kamar",
+   "teks": "Malam itu aku nggak peduli. Jam sebelas, aku duduk di tepi kasur, memotong kuku, lalu membuang potongannya ke lantai."
+  },
+  {
+   "adegan": "kamar",
+   "teks": "Klik. Klik. Sepuluh jari selesai. Baru aku sadar, kipas di kamarku sudah mati sendiri."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "param": {
+    "lampu": true
+   },
+   "teks": "Aku matiin lampu dan meringkuk di balik selimut. Dari lantai terdengar bunyi kecil. Tik. Tik. Tik. Seperti ada yang memungut sesuatu satu per satu.",
+   "beat": [
+    "lampu_mati"
+   ]
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Kupikir itu tikus. Lalu bunyinya berhenti, dan ada langkah kaki telanjang yang pelan, mengitari kasurku.",
+   "beat": [
+    "langkah"
+   ]
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "HP-ku bergetar dan menyala. Cahayanya jatuh ke lantai. Potongan kukuku nggak berserakan lagi. Semuanya tersusun rapi, membentuk garis putih kecil dari pintu sampai ke kolong kasur.",
+   "beat": [
+    "hp_getar"
+   ]
+  },
+  {
+   "adegan": "bawah_kasur",
+   "teks": "Garis itu berhenti tepat di bawah kasur. Dan di ujung garisnya, dua mata menyala menatapku.",
+   "beat": [
+    "mata"
+   ]
+  },
+  {
+   "adegan": "ibu_kos",
+   "teks": "Paginya aku cerita ke ibu kos. Beliau nggak kaget. Nak, kuku itu bukan dipungut. Itu dipakai buat menunjukkan jalan."
+  },
+  {
+   "adegan": "ibu_kos",
+   "teks": "Kalau ada yang sudah tahu jalan ke kamarmu, dia nggak akan pernah salah kamar lagi."
+  },
+  {
+   "adegan": "kamar_gelap",
+   "teks": "Malam ini aku sudah nggak berani potong kuku. Tapi lampu kamar mati lagi, dan ada yang berbisik tepat di telingaku. Makasih ya, petanya. Aku nggak bakal tersesat lagi.",
+   "beat": [
+    "bisik",
+    {
+     "jenis": "muncul",
+     "kata": "tersesat",
+     "akhir": true,
+     "detik": 0.7
+    }
+   ]
+  }
+ ],
+ "akhir": {
+  "big": "Kamu masih potong kuku *malam-malam*?",
+  "channel": "Glitchplay Mistis",
+  "tagline": "Cerita baru setiap hari",
+  "sub": "Glitchplay Mistis"
+ },
+ "youtube": {
+  "judul": "Jangan Potong Kuku Malam-Malam, Ada yang Memungutnya! 😨 #shorts #horor",
+  "deskripsi": "Satu kebiasaan kecil di malam hari, dan potongan kuku di lantai mulai berubah letaknya. Ibu kos sudah memperingatkan.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #mitos #fiksi",
+  "tags": [
+   "cerita horor",
+   "horor indonesia",
+   "horor kos",
+   "mitos potong kuku",
+   "cerita fiksi",
+   "cerita seram"
+  ],
+  "made_for_kids": false
+ },
+ "tiktok": {
+  "caption": "Potong kuku malam-malam, lalu potongannya tersusun sendiri di lantai. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu masih berani?\n\n#ceritahoror #horor #ceritaseram #mitos #horor #fiksi #fyp"
+ },
+ "cek": {
+  "status": "lolos",
+  "oleh": "mh_editor",
+  "catatan": [
+   "193 kata, 10 baris, hook 3 kata, semua adegan/param/beat ada di tabel",
+   "Tanpa gore, tanpa SARA/agama, tanpa nama/tempat nyata, tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi",
+   "Tema kuku/kamar-ibu kos tidak mengulang 30 hari terakhir; twist (kuku jadi peta) baru; twist di baris terakhir dengan bisik+muncul",
+   "Judul YouTube <100 huruf, made_for_kids false"
+  ]
+ }
+}

@@ -137,9 +137,9 @@
       "t": "2026-12-24T06:05:53+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-24T06:05:53+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 25 Des: Jangan Potong Kuku Malam-Malam",
+      "t": "2026-12-24T10:10:23+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-24T06:05:53+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-24T06:05:53+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 25 Des lolos cek",
+      "t": "2026-12-24T10:10:23+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-24T06:05:53+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 24 Des: 4 ide",
+      "t": "2026-12-24T10:10:23+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-24T10:10:23+07:00",
+      "agen": "mh_editor",
+      "pesan": "Short 25 Des lolos cek"
+    },
+    {
+      "t": "2026-12-24T10:10:23+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 25 Des: Jangan Potong Kuku Malam-Malam"
+    },
+    {
+      "t": "2026-12-24T10:10:23+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 24 Des: 4 ide"
+    },
+    {
+      "t": "2026-12-24T10:09:28+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tren horor 24 Des"
+    },
     {
       "t": "2026-12-24T06:29:16+07:00",
       "agen": "studio",
@@ -442,28 +462,8 @@
       "t": "2026-12-23T12:08:35+07:00",
       "agen": "gk_penulis",
       "pesan": "Menulis cerita 2026-12-24 (whatif: sleep)"
-    },
-    {
-      "t": "2026-12-23T10:56:27+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Baju Hijau di Pantai Selatan"
-    },
-    {
-      "t": "2026-12-23T10:13:00+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Baju Hijau di Pantai Selatan"
-    },
-    {
-      "t": "2026-12-23T10:10:54+07:00",
-      "agen": "mh_editor",
-      "pesan": "Cek lolos kasus 24 Des"
-    },
-    {
-      "t": "2026-12-23T10:10:54+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #08 Baju Hijau (24 Des)"
     }
   ],
-  "updated_at": "2026-12-24T06:29:16+07:00",
+  "updated_at": "2026-12-24T10:10:23+07:00",
   "kesimpulan_t": "2026-12-24T06:17:26+07:00"
 }

@@ -1,0 +1,78 @@
+{
+ "tanggal": "2026-12-24",
+ "t": "2026-12-24T10:10:14+07:00",
+ "oleh": "mh_riset",
+ "ide": [
+  {
+   "tema": "Vila terpencil di tepi danau saat liburan akhir tahun",
+   "kenapa_ramai": "Film horor lokal tentang tiga bersaudara berlibur ke vila terpencil di tepi danau masuk daftar film horor yang akan tayang, bertepatan dengan musim liburan.",
+   "sudut_hook": "JANGAN KE LANTAI ATAS — vila itu selalu menyisakan satu kamar terkunci",
+   "latar": [
+    "rumah_tua",
+    "kamar_gelap",
+    "lorong"
+   ],
+   "cocok_untuk": "short",
+   "sumber": [
+    {
+     "nama": "10 Film Indonesia Terbaru di Bioskop Desember 2026 (Katadata)",
+     "url": "https://katadata.co.id/lifestyle/varia/6b0e5ad49a37b/10-film-indonesia-terbaru-di-bioskop-desember-2026"
+    }
+   ]
+  },
+  {
+   "tema": "Sekolah bekas rumah sakit dan kelas yang dulu kamar mayat",
+   "kenapa_ramai": "Mojok mengulas mitos sekolah angker di Jogja, termasuk pola sekolah bekas rumah sakit dan hantu suster.",
+   "sudut_hook": "JANGAN PINDAH BANGKU — kelas ini dulu ruang yang lain",
+   "latar": [
+    "lorong_sekolah",
+    "lorong_rs"
+   ],
+   "cocok_untuk": "short",
+   "sumber": [
+    {
+     "nama": "Mitos Cerita Seram Sekolah Angker yang Ada di Jogja (Mojok)",
+     "url": "https://mojok.co/liputan/mitos-cerita-seram-sekolah-angker-yang-ada-di-jogja/"
+    },
+    {
+     "nama": "Menelusuri Jejak Suster Yani, Penghuni Sekolah Angker Bekas Rumah Sakit (Mojok)",
+     "url": "https://mojok.co/liputan/menelusuri-jejak-suster-yani-penghuni-sekolah-angker-bekas-rumah-sakit/"
+    }
+   ]
+  },
+  {
+   "tema": "Larangan memotong kuku di malam hari",
+   "kenapa_ramai": "Good News From Indonesia mengulas mitos larangan potong kuku malam hari, dari musibah hingga alasan keselamatan.",
+   "sudut_hook": "JANGAN POTONG KUKU — malam hari ada yang memungutnya",
+   "latar": [
+    "kamar",
+    "kamar_gelap",
+    "bawah_kasur"
+   ],
+   "cocok_untuk": "short",
+   "sumber": [
+    {
+     "nama": "Mitos Larangan Potong Kuku saat Malam Hari (Good News From Indonesia)",
+     "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
+    }
+   ]
+  },
+  {
+   "tema": "Malam Satu Suro dan pantangan pindahan/hajatan",
+   "kenapa_ramai": "Mitos malam Satu Suro (pintu alam gaib terbuka, pantangan pindahan dan hajatan) terus beredar di media sebagai bahan tema horor musiman.",
+   "sudut_hook": "JANGAN PINDAHAN MALAM INI — rumahnya sudah ada yang menempati",
+   "latar": [
+    "rumah_tua",
+    "jalan_desa"
+   ],
+   "cocok_untuk": "panjang",
+   "sumber": [
+    {
+     "nama": "Mitos Malam Satu Suro: Larangan, Pantangan, dan Kepercayaan Orang Jawa (ITERA)",
+     "url": "https://blog.itera.ac.id/?p=4504"
+    }
+   ]
+  }
+ ],
+ "catatan": "Brief inspirasi saja. Hindari tema baju hijau pantai selatan (dipakai Berkas Kasus 24 Des), suster ngesot (terlalu umum), rumah sakit ranjang (dipakai 15 Des), papan tulis piket (23 Des)."
+}
