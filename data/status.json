@@ -47,9 +47,9 @@
       "t": "2026-12-25T06:14:15+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-25T06:05:59+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-25",
+      "t": "2026-12-25T06:16:03+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-25T06:16:03+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-25"
+    },
     {
       "t": "2026-12-25T06:14:15+07:00",
       "agen": "bos",
@@ -457,13 +462,8 @@
       "t": "2026-12-24T06:29:04+07:00",
       "agen": "studio",
       "pesan": "Render video 9/10: Street Outlaws dan sekuelnya dicab"
-    },
-    {
-      "t": "2026-12-24T06:28:58+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: Farmer Pug Dash dan Escape Initiat"
     }
   ],
-  "updated_at": "2026-12-25T06:14:15+07:00",
+  "updated_at": "2026-12-25T06:16:03+07:00",
   "kesimpulan_t": "2026-12-25T06:14:15+07:00"
 }
