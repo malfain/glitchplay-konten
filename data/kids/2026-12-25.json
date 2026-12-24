@@ -1,411 +1,419 @@
 {
- "date": "2026-12-25",
- "items": [
-  {
-   "kategori": "Hewan Laut",
-   "judul": "5 fakta seru ikan: insang, gurat sisi, sisik, gelembung renang, tanpa kelopak mata",
-   "ringkasan": "Ikan bernapas dengan insang yang mengambil oksigen dari air; gurat sisi merasakan getaran dan arus; banyak ikan bersisik tetapi tidak semua (lele tak bersisik); banyak ikan bertulang punya gelembung renang untuk mengatur naik-turun; kebanyakan ikan tak punya kelopak mata.",
-   "status_fakta": "resmi",
-   "hook_formula": "Kontras",
-   "hook": {
-    "judul": "Bagaimana ikan bisa bernapas tanpa paru-paru?",
-    "tiga_detik": "Ikan bisa bernapas di dalam air tanpa paru-paru!",
-    "layar": "IKAN TANPA PARU-PARU!",
-    "visual": "Ikan berwarna-warni berenang di dekat terumbu karang dengan gelembung naik",
-    "emoji_judul": "🐟 Bagaimana ikan bisa bernapas tanpa paru-paru?"
-   },
-   "hook_layar": "IKAN TANPA PARU-PARU!",
-   "skor_viral": 8,
-   "jam_posting": "15:30",
-   "teks_layar": [
+  "date": "2026-12-25",
+  "items": [
     {
-     "t": "0:00",
-     "teks": "IKAN TANPA PARU-PARU!",
-     "visual": "ikan berenang"
+      "kategori": "Hewan Laut",
+      "judul": "5 fakta seru ikan: insang, gurat sisi, sisik, gelembung renang, tanpa kelopak mata",
+      "ringkasan": "Ikan bernapas dengan insang yang mengambil oksigen dari air; gurat sisi merasakan getaran dan arus; banyak ikan bersisik tetapi tidak semua (lele tak bersisik); banyak ikan bertulang punya gelembung renang untuk mengatur naik-turun; kebanyakan ikan tak punya kelopak mata.",
+      "status_fakta": "resmi",
+      "hook_formula": "Kontras",
+      "hook": {
+        "judul": "Bagaimana ikan bisa bernapas tanpa paru-paru?",
+        "tiga_detik": "Ikan bisa bernapas di dalam air tanpa paru-paru!",
+        "layar": "IKAN TANPA PARU-PARU!",
+        "visual": "Ikan berwarna-warni berenang di dekat terumbu karang dengan gelembung naik",
+        "emoji_judul": "🐟 Bagaimana ikan bisa bernapas tanpa paru-paru?"
+      },
+      "hook_layar": "IKAN TANPA PARU-PARU!",
+      "skor_viral": 8,
+      "jam_posting": "15:30",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "IKAN TANPA PARU-PARU!",
+          "visual": "ikan berenang"
+        },
+        {
+          "t": "0:12",
+          "teks": "#1 BERNAPAS PAKAI INSANG",
+          "visual": "insang"
+        },
+        {
+          "t": "0:28",
+          "teks": "#2 GARIS PERASA GETARAN",
+          "visual": "gurat sisi"
+        },
+        {
+          "t": "0:42",
+          "teks": "#3 SISIK PELINDUNG",
+          "visual": "sisik"
+        },
+        {
+          "t": "0:56",
+          "teks": "#4 GELEMBUNG RENANG",
+          "visual": "ikan melayang"
+        },
+        {
+          "t": "1:12",
+          "teks": "#5 TANPA KELOPAK MATA",
+          "visual": "mata ikan"
+        },
+        {
+          "t": "1:25",
+          "teks": "KUIS IKAN!",
+          "visual": "tanda tanya"
+        }
+      ],
+      "hashtags": [
+        "#faktaseru",
+        "#ikan",
+        "#sainsanak"
+      ],
+      "sumber": [
+        {
+          "nama": "English News for Kids: What makes a fish a fish?",
+          "url": "https://englishnewsforkids.com/what-makes-a-fish-a-fish/"
+        },
+        {
+          "nama": "Learning Corner: Fish body parts (gills, fins, scales)",
+          "url": "https://learningcorner.co/lesson/1770"
+        },
+        {
+          "nama": "Wikipedia: Lateral line",
+          "url": "https://en.wikipedia.org/wiki/Lateral_line"
+        },
+        {
+          "nama": "Merck Veterinary Manual: Description and Physical Characteristics of Fish",
+          "url": "https://www.merckvetmanual.com/all-other-pets/fish/description-and-physical-characteristics-of-fish"
+        },
+        {
+          "nama": "Science Buddies: How Fish Sink and Float",
+          "url": "https://www.sciencebuddies.org/stem-activities/swim-bladder"
+        },
+        {
+          "nama": "Wikipedia: Swim bladder",
+          "url": "https://en.wikipedia.org/wiki/Swim_bladder"
+        }
+      ],
+      "youtube": {
+        "judul": "🐟 Bagaimana ikan bisa bernapas tanpa paru-paru? #Shorts",
+        "deskripsi": "Bagaimana ikan bisa bernapas tanpa paru-paru? Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Ikan bernapas dengan insang yang mengambil oksigen dari air.\n2. Gurat sisi merasakan getaran dan arus air.\n3. Banyak ikan bersisik, tapi tidak semuanya.\n4. Banyak ikan punya gelembung renang untuk naik dan turun.\n5. Kebanyakan ikan tidak punya kelopak mata.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: English News for Kids, Learning Corner, Merck Veterinary Manual, Science Buddies, Wikipedia",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "ikan",
+          "insang",
+          "hewan laut",
+          "sains anak",
+          "belajar anak",
+          "fakta ikan",
+          "gelembung renang"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 93,
+      "naskah_vo": [
+        "Ikan bisa bernapas di dalam air tanpa paru-paru!",
+        "Bagaimana caranya? Yuk, cari tahu!",
+        "Ini lima fakta seru tentang ikan!",
+        "Fakta pertama. Ikan bernapas memakai insang.",
+        "Air masuk lewat mulut, lalu mengalir melewati insang.",
+        "Insang mengambil oksigen yang larut di dalam air.",
+        "Jadi ikan tidak perlu muncul ke permukaan untuk menghirup udara.",
+        "Tapi fakta kedua bikin penasaran!",
+        "Fakta kedua. Ikan punya garis perasa di sisi tubuhnya.",
+        "Namanya gurat sisi atau lateral line.",
+        "Garis ini merasakan getaran dan arus air di sekitarnya.",
+        "Ikan jadi tahu ada benda bergerak, bahkan saat air keruh!",
+        "Itu cara ikan merasakan dunia bawah air!",
+        "Fakta ketiga. Banyak ikan dilindungi sisik.",
+        "Sisik itu seperti baju pelindung yang ringan.",
+        "Tapi tidak semua ikan bersisik, lho.",
+        "Contohnya, kebanyakan ikan lele tidak punya sisik.",
+        "Fakta keempat. Banyak ikan punya kantong udara di dalam tubuh.",
+        "Namanya gelembung renang.",
+        "Kalau isinya bertambah, ikan naik. Kalau berkurang, ikan turun.",
+        "Jadi ikan bisa diam di kedalaman tertentu dengan hemat tenaga!",
+        "Fakta kelima. Kebanyakan ikan tidak punya kelopak mata.",
+        "Mata mereka tidak berkedip karena selalu basah oleh air.",
+        "Ikan tetap bisa istirahat dengan mata terbuka.",
+        "Unik sekali, ya?",
+        "Hebat, kan?",
+        "Sekarang kuis! Ikan bernapas memakai apa?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, ikan bernapas di air tanpa paru-paru!"
+      ],
+      "subtitle": [
+        "Ikan bisa bernapas di dalam air tanpa paru-paru!",
+        "Bagaimana caranya? Yuk, cari tahu!",
+        "Ini 5 fakta seru tentang ikan!",
+        "Fakta pertama. Ikan bernapas memakai insang.",
+        "Air masuk lewat mulut, lalu mengalir melewati insang.",
+        "Insang mengambil oksigen yang larut di dalam air.",
+        "Jadi ikan tidak perlu muncul ke permukaan untuk menghirup udara.",
+        "Tapi fakta kedua bikin penasaran!",
+        "Fakta kedua. Ikan punya garis perasa di sisi tubuhnya.",
+        "Namanya gurat sisi atau lateral line.",
+        "Garis ini merasakan getaran dan arus air di sekitarnya.",
+        "Ikan jadi tahu ada benda bergerak, bahkan saat air keruh!",
+        "Itu cara ikan merasakan dunia bawah air!",
+        "Fakta ketiga. Banyak ikan dilindungi sisik.",
+        "Sisik itu seperti baju pelindung yang ringan.",
+        "Tapi tidak semua ikan bersisik, lho.",
+        "Contohnya, kebanyakan ikan lele tidak punya sisik.",
+        "Fakta keempat. Banyak ikan punya kantong udara di dalam tubuh.",
+        "Namanya gelembung renang.",
+        "Kalau isinya bertambah, ikan naik. Kalau berkurang, ikan turun.",
+        "Jadi ikan bisa diam di kedalaman tertentu dengan hemat tenaga!",
+        "Fakta kelima. Kebanyakan ikan tidak punya kelopak mata.",
+        "Mata mereka tidak berkedip karena selalu basah oleh air.",
+        "Ikan tetap bisa istirahat dengan mata terbuka.",
+        "Unik sekali, ya?",
+        "Hebat, kan?",
+        "Sekarang kuis! Ikan bernapas memakai apa?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, ikan bernapas di air tanpa paru-paru!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "laut",
+          "prompt": "A colorful fish swimming near coral in clear blue water, close-up"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Close-up of a fish with its gill cover visible, water flowing, underwater macro photo"
+        },
+        {
+          "kalimat": 5,
+          "3d": "laut",
+          "prompt": "Fish swimming with bubbles of oxygen rising in clear water"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A fish swimming with a visible faint line along its side in murky water, side view"
+        },
+        {
+          "kalimat": 13,
+          "prompt": "Close-up macro photo of shiny fish scales on a silver fish"
+        },
+        {
+          "kalimat": 17,
+          "3d": "laut",
+          "prompt": "A fish floating calmly at mid-depth in blue water, side view"
+        },
+        {
+          "kalimat": 19,
+          "3d": "laut",
+          "prompt": "Fish rising and sinking in a deep blue aquarium tank, with bubbles"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "Close-up of a fish eye, open and round, underwater macro photo"
+        }
+      ],
+      "caption": "Bagaimana ikan bisa bernapas tanpa paru-paru? Ini 5 fakta seru ikan. 🐟",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/kids-01-5-fakta-seru-ikan-insang-gurat-sisi-sisi.mp4",
+      "poster": "video/kids/2026-12-25/01-5-fakta-seru-ikan-insang-gurat-sisi-sisi.jpg",
+      "video_durasi": 93.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
-     "t": "0:12",
-     "teks": "#1 BERNAPAS PAKAI INSANG",
-     "visual": "insang"
-    },
-    {
-     "t": "0:28",
-     "teks": "#2 GARIS PERASA GETARAN",
-     "visual": "gurat sisi"
-    },
-    {
-     "t": "0:42",
-     "teks": "#3 SISIK PELINDUNG",
-     "visual": "sisik"
-    },
-    {
-     "t": "0:56",
-     "teks": "#4 GELEMBUNG RENANG",
-     "visual": "ikan melayang"
-    },
-    {
-     "t": "1:12",
-     "teks": "#5 TANPA KELOPAK MATA",
-     "visual": "mata ikan"
-    },
-    {
-     "t": "1:25",
-     "teks": "KUIS IKAN!",
-     "visual": "tanda tanya"
+      "kategori": "Tubuh Manusia",
+      "judul": "5 fakta seru paru-paru: 20.000 napas sehari, diafragma, paru kiri lebih kecil, mengapung, alveolus",
+      "ringkasan": "Manusia bernapas sekitar 20.000 kali sehari; paru-paru digerakkan diafragma karena tak punya otot sendiri; paru kiri sedikit lebih kecil karena ada jantung (kiri 2 bagian, kanan 3); paru-paru empuk dan mengapung di air; berisi ratusan juta alveolus yang luas permukaannya puluhan meter persegi.",
+      "status_fakta": "resmi",
+      "hook_formula": "Angka spesifik",
+      "hook": {
+        "judul": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget",
+        "tiga_detik": "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
+        "layar": "NAPAS 20.000 KALI!",
+        "visual": "Anak menarik napas dalam di taman, paru-paru bersinar di dadanya",
+        "emoji_judul": "🫁 Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget"
+      },
+      "hook_layar": "NAPAS 20.000 KALI!",
+      "skor_viral": 7,
+      "jam_posting": "18:45",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "NAPAS 20.000 KALI!",
+          "visual": "anak menarik napas"
+        },
+        {
+          "t": "0:12",
+          "teks": "#1 PINTU UDARA MASUK",
+          "visual": "paru-paru"
+        },
+        {
+          "t": "0:26",
+          "teks": "#2 DIAFRAGMA PEMOMPA",
+          "visual": "diafragma"
+        },
+        {
+          "t": "0:42",
+          "teks": "#3 KIRI LEBIH KECIL",
+          "visual": "paru dan jantung"
+        },
+        {
+          "t": "0:56",
+          "teks": "#4 EMPUK, BISA MENGAPUNG",
+          "visual": "spons"
+        },
+        {
+          "t": "1:10",
+          "teks": "#5 RATUSAN JUTA ALVEOLUS",
+          "visual": "kantong udara"
+        },
+        {
+          "t": "1:25",
+          "teks": "KUIS PARU-PARU!",
+          "visual": "tanda tanya"
+        }
+      ],
+      "hashtags": [
+        "#faktaseru",
+        "#paruparu",
+        "#sainsanak"
+      ],
+      "sumber": [
+        {
+          "nama": "Live Science: Lungs Facts, Function and Diseases",
+          "url": "https://www.livescience.com/52250-lung.html"
+        },
+        {
+          "nama": "American Lung Association: How Your Lungs Work",
+          "url": "https://www.lung.org/blog/how-your-lungs-work"
+        },
+        {
+          "nama": "NHLBI (NIH): How the Lungs Work",
+          "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system"
+        },
+        {
+          "nama": "Scientific American: Breathe Deep",
+          "url": "https://www.scientificamerican.com/article/breathe-deep/"
+        },
+        {
+          "nama": "Encyclopedia.com: Lungs",
+          "url": "https://www.encyclopedia.com/medicine/anatomy-and-physiology/anatomy-and-physiology/lungs"
+        }
+      ],
+      "youtube": {
+        "judul": "🫁 Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget #Shorts",
+        "deskripsi": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget. Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Kita bernapas sekitar 20.000 kali sehari.\n2. Paru-paru digerakkan otot diafragma.\n3. Paru-paru kiri sedikit lebih kecil karena ada jantung.\n4. Paru-paru empuk seperti spons dan bisa mengapung di air.\n5. Di dalamnya ada ratusan juta kantong udara kecil bernama alveolus.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Live Science, American Lung Association, NHLBI, Scientific American",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "paru-paru",
+          "tubuh manusia",
+          "pernapasan",
+          "sains anak",
+          "belajar anak",
+          "fakta tubuh",
+          "diafragma"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 92,
+      "naskah_vo": [
+        "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
+        "Semua itu dikerjakan oleh dua organ bernama paru-paru!",
+        "Yuk, kenalan dengan lima fakta seru paru-paru!",
+        "Fakta pertama. Paru-paru adalah pintu udara masuk ke tubuh.",
+        "Udara yang kamu hirup berisi oksigen.",
+        "Oksigen itu dibawa darah ke seluruh tubuh.",
+        "Tanpa oksigen, tubuhmu tak punya tenaga.",
+        "Kamu bernapas otomatis, bahkan saat tidur.",
+        "Bayangkan, paru-paru bekerja tanpa pernah kamu suruh!",
+        "Tapi fakta kedua agak mengejutkan!",
+        "Fakta kedua. Paru-paru tidak punya otot untuk memompa sendiri.",
+        "Yang bekerja adalah otot berbentuk kubah bernama diafragma.",
+        "Saat kamu menarik napas, diafragma mendatar dan dada mengembang.",
+        "Fakta ketiga. Paru-paru kiri sedikit lebih kecil dari yang kanan.",
+        "Soalnya, di sebelah kiri ada jantung yang butuh tempat.",
+        "Paru-paru kanan punya tiga bagian, yang kiri hanya dua.",
+        "Fakta keempat. Paru-paru itu empuk seperti spons.",
+        "Karena penuh udara, paru-paru ringan dan bisa mengapung di air!",
+        "Ringan sekali, ya?",
+        "Fakta kelima. Di dalamnya ada kantong udara kecil bernama alveolus.",
+        "Jumlahnya ratusan juta!",
+        "Kantong-kantong itu bertukar gas dengan darah.",
+        "Kalau dibentangkan, luasnya puluhan meter persegi.",
+        "Itu seluas separuh lapangan tenis atau lebih!",
+        "Hebat, kan?",
+        "Sekarang kuis! Otot apa yang membantu kita menarik napas?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, kamu bernapas sekitar dua puluh ribu kali sehari!"
+      ],
+      "subtitle": [
+        "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
+        "Semua itu dikerjakan oleh dua organ bernama paru-paru!",
+        "Yuk, kenalan dengan 5 fakta seru paru-paru!",
+        "Fakta pertama. Paru-paru adalah pintu udara masuk ke tubuh.",
+        "Udara yang kamu hirup berisi oksigen.",
+        "Oksigen itu dibawa darah ke seluruh tubuh.",
+        "Tanpa oksigen, tubuhmu tak punya tenaga.",
+        "Kamu bernapas otomatis, bahkan saat tidur.",
+        "Bayangkan, paru-paru bekerja tanpa pernah kamu suruh!",
+        "Tapi fakta kedua agak mengejutkan!",
+        "Fakta kedua. Paru-paru tidak punya otot untuk memompa sendiri.",
+        "Yang bekerja adalah otot berbentuk kubah bernama diafragma.",
+        "Saat kamu menarik napas, diafragma mendatar dan dada mengembang.",
+        "Fakta ketiga. Paru-paru kiri sedikit lebih kecil dari yang kanan.",
+        "Soalnya, di sebelah kiri ada jantung yang butuh tempat.",
+        "Paru-paru kanan punya tiga bagian, yang kiri hanya dua.",
+        "Fakta keempat. Paru-paru itu empuk seperti spons.",
+        "Karena penuh udara, paru-paru ringan dan bisa mengapung di air!",
+        "Ringan sekali, ya?",
+        "Fakta kelima. Di dalamnya ada kantong udara kecil bernama alveolus.",
+        "Jumlahnya ratusan juta!",
+        "Kantong-kantong itu bertukar gas dengan darah.",
+        "Kalau dibentangkan, luasnya puluhan meter persegi.",
+        "Itu seluas separuh lapangan tenis atau lebih!",
+        "Hebat, kan?",
+        "Sekarang kuis! Otot apa yang membantu kita menarik napas?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, kamu bernapas sekitar dua puluh ribu kali sehari!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "sains",
+          "prompt": "Illustration-like photo of human lungs inside a child's chest, soft light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A happy child taking a deep breath outdoors in a green park, sunlight"
+        },
+        {
+          "kalimat": 10,
+          "3d": "sains",
+          "prompt": "Anatomical model of the diaphragm muscle and lungs in a human torso"
+        },
+        {
+          "kalimat": 13,
+          "3d": "sains",
+          "prompt": "Anatomical model of the human lungs and heart, left lung smaller with heart beside it"
+        },
+        {
+          "kalimat": 15,
+          "prompt": "Close-up of anatomical model of lungs showing three lobes on the right and two on the left"
+        },
+        {
+          "kalimat": 16,
+          "prompt": "A soft natural sponge floating on the surface of clear water, close-up"
+        },
+        {
+          "kalimat": 19,
+          "3d": "sains",
+          "prompt": "Macro illustration of tiny air sacs of the lungs clustered like grapes with blood vessels"
+        },
+        {
+          "kalimat": 24,
+          "prompt": "A child blowing up a colorful balloon with a big smile, bright room"
+        }
+      ],
+      "caption": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget. Ini 5 fakta seru paru-paru. 🫁",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/kids-02-5-fakta-seru-paru-paru-20-000-napas-seha.mp4",
+      "poster": "video/kids/2026-12-25/02-5-fakta-seru-paru-paru-20-000-napas-seha.jpg",
+      "video_durasi": 92.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
-   ],
-   "hashtags": [
-    "#faktaseru",
-    "#ikan",
-    "#sainsanak"
-   ],
-   "sumber": [
-    {
-     "nama": "English News for Kids: What makes a fish a fish?",
-     "url": "https://englishnewsforkids.com/what-makes-a-fish-a-fish/"
-    },
-    {
-     "nama": "Learning Corner: Fish body parts (gills, fins, scales)",
-     "url": "https://learningcorner.co/lesson/1770"
-    },
-    {
-     "nama": "Wikipedia: Lateral line",
-     "url": "https://en.wikipedia.org/wiki/Lateral_line"
-    },
-    {
-     "nama": "Merck Veterinary Manual: Description and Physical Characteristics of Fish",
-     "url": "https://www.merckvetmanual.com/all-other-pets/fish/description-and-physical-characteristics-of-fish"
-    },
-    {
-     "nama": "Science Buddies: How Fish Sink and Float",
-     "url": "https://www.sciencebuddies.org/stem-activities/swim-bladder"
-    },
-    {
-     "nama": "Wikipedia: Swim bladder",
-     "url": "https://en.wikipedia.org/wiki/Swim_bladder"
-    }
-   ],
-   "youtube": {
-    "judul": "🐟 Bagaimana ikan bisa bernapas tanpa paru-paru? #Shorts",
-    "deskripsi": "Bagaimana ikan bisa bernapas tanpa paru-paru? Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Ikan bernapas dengan insang yang mengambil oksigen dari air.\n2. Gurat sisi merasakan getaran dan arus air.\n3. Banyak ikan bersisik, tapi tidak semuanya.\n4. Banyak ikan punya gelembung renang untuk naik dan turun.\n5. Kebanyakan ikan tidak punya kelopak mata.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: English News for Kids, Learning Corner, Merck Veterinary Manual, Science Buddies, Wikipedia",
-    "tags": [
-     "fakta seru",
-     "edukasi anak",
-     "shorts",
-     "ikan",
-     "insang",
-     "hewan laut",
-     "sains anak",
-     "belajar anak",
-     "fakta ikan",
-     "gelembung renang"
-    ],
-    "made_for_kids": true
-   },
-   "durasi_detik": 93,
-   "naskah_vo": [
-    "Ikan bisa bernapas di dalam air tanpa paru-paru!",
-    "Bagaimana caranya? Yuk, cari tahu!",
-    "Ini lima fakta seru tentang ikan!",
-    "Fakta pertama. Ikan bernapas memakai insang.",
-    "Air masuk lewat mulut, lalu mengalir melewati insang.",
-    "Insang mengambil oksigen yang larut di dalam air.",
-    "Jadi ikan tidak perlu muncul ke permukaan untuk menghirup udara.",
-    "Tapi fakta kedua bikin penasaran!",
-    "Fakta kedua. Ikan punya garis perasa di sisi tubuhnya.",
-    "Namanya gurat sisi atau lateral line.",
-    "Garis ini merasakan getaran dan arus air di sekitarnya.",
-    "Ikan jadi tahu ada benda bergerak, bahkan saat air keruh!",
-    "Itu cara ikan merasakan dunia bawah air!",
-    "Fakta ketiga. Banyak ikan dilindungi sisik.",
-    "Sisik itu seperti baju pelindung yang ringan.",
-    "Tapi tidak semua ikan bersisik, lho.",
-    "Contohnya, kebanyakan ikan lele tidak punya sisik.",
-    "Fakta keempat. Banyak ikan punya kantong udara di dalam tubuh.",
-    "Namanya gelembung renang.",
-    "Kalau isinya bertambah, ikan naik. Kalau berkurang, ikan turun.",
-    "Jadi ikan bisa diam di kedalaman tertentu dengan hemat tenaga!",
-    "Fakta kelima. Kebanyakan ikan tidak punya kelopak mata.",
-    "Mata mereka tidak berkedip karena selalu basah oleh air.",
-    "Ikan tetap bisa istirahat dengan mata terbuka.",
-    "Unik sekali, ya?",
-    "Hebat, kan?",
-    "Sekarang kuis! Ikan bernapas memakai apa?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, ikan bernapas di air tanpa paru-paru!"
-   ],
-   "subtitle": [
-    "Ikan bisa bernapas di dalam air tanpa paru-paru!",
-    "Bagaimana caranya? Yuk, cari tahu!",
-    "Ini 5 fakta seru tentang ikan!",
-    "Fakta pertama. Ikan bernapas memakai insang.",
-    "Air masuk lewat mulut, lalu mengalir melewati insang.",
-    "Insang mengambil oksigen yang larut di dalam air.",
-    "Jadi ikan tidak perlu muncul ke permukaan untuk menghirup udara.",
-    "Tapi fakta kedua bikin penasaran!",
-    "Fakta kedua. Ikan punya garis perasa di sisi tubuhnya.",
-    "Namanya gurat sisi atau lateral line.",
-    "Garis ini merasakan getaran dan arus air di sekitarnya.",
-    "Ikan jadi tahu ada benda bergerak, bahkan saat air keruh!",
-    "Itu cara ikan merasakan dunia bawah air!",
-    "Fakta ketiga. Banyak ikan dilindungi sisik.",
-    "Sisik itu seperti baju pelindung yang ringan.",
-    "Tapi tidak semua ikan bersisik, lho.",
-    "Contohnya, kebanyakan ikan lele tidak punya sisik.",
-    "Fakta keempat. Banyak ikan punya kantong udara di dalam tubuh.",
-    "Namanya gelembung renang.",
-    "Kalau isinya bertambah, ikan naik. Kalau berkurang, ikan turun.",
-    "Jadi ikan bisa diam di kedalaman tertentu dengan hemat tenaga!",
-    "Fakta kelima. Kebanyakan ikan tidak punya kelopak mata.",
-    "Mata mereka tidak berkedip karena selalu basah oleh air.",
-    "Ikan tetap bisa istirahat dengan mata terbuka.",
-    "Unik sekali, ya?",
-    "Hebat, kan?",
-    "Sekarang kuis! Ikan bernapas memakai apa?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, ikan bernapas di air tanpa paru-paru!"
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "laut",
-     "prompt": "A colorful fish swimming near coral in clear blue water, close-up"
-    },
-    {
-     "kalimat": 3,
-     "prompt": "Close-up of a fish with its gill cover visible, water flowing, underwater macro photo"
-    },
-    {
-     "kalimat": 5,
-     "3d": "laut",
-     "prompt": "Fish swimming with bubbles of oxygen rising in clear water"
-    },
-    {
-     "kalimat": 8,
-     "prompt": "A fish swimming with a visible faint line along its side in murky water, side view"
-    },
-    {
-     "kalimat": 13,
-     "prompt": "Close-up macro photo of shiny fish scales on a silver fish"
-    },
-    {
-     "kalimat": 17,
-     "3d": "laut",
-     "prompt": "A fish floating calmly at mid-depth in blue water, side view"
-    },
-    {
-     "kalimat": 19,
-     "3d": "laut",
-     "prompt": "Fish rising and sinking in a deep blue aquarium tank, with bubbles"
-    },
-    {
-     "kalimat": 21,
-     "prompt": "Close-up of a fish eye, open and round, underwater macro photo"
-    }
-   ],
-   "caption": "Bagaimana ikan bisa bernapas tanpa paru-paru? Ini 5 fakta seru ikan. 🐟"
-  },
-  {
-   "kategori": "Tubuh Manusia",
-   "judul": "5 fakta seru paru-paru: 20.000 napas sehari, diafragma, paru kiri lebih kecil, mengapung, alveolus",
-   "ringkasan": "Manusia bernapas sekitar 20.000 kali sehari; paru-paru digerakkan diafragma karena tak punya otot sendiri; paru kiri sedikit lebih kecil karena ada jantung (kiri 2 bagian, kanan 3); paru-paru empuk dan mengapung di air; berisi ratusan juta alveolus yang luas permukaannya puluhan meter persegi.",
-   "status_fakta": "resmi",
-   "hook_formula": "Angka spesifik",
-   "hook": {
-    "judul": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget",
-    "tiga_detik": "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
-    "layar": "NAPAS 20.000 KALI!",
-    "visual": "Anak menarik napas dalam di taman, paru-paru bersinar di dadanya",
-    "emoji_judul": "🫁 Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget"
-   },
-   "hook_layar": "NAPAS 20.000 KALI!",
-   "skor_viral": 7,
-   "jam_posting": "18:45",
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "NAPAS 20.000 KALI!",
-     "visual": "anak menarik napas"
-    },
-    {
-     "t": "0:12",
-     "teks": "#1 PINTU UDARA MASUK",
-     "visual": "paru-paru"
-    },
-    {
-     "t": "0:26",
-     "teks": "#2 DIAFRAGMA PEMOMPA",
-     "visual": "diafragma"
-    },
-    {
-     "t": "0:42",
-     "teks": "#3 KIRI LEBIH KECIL",
-     "visual": "paru dan jantung"
-    },
-    {
-     "t": "0:56",
-     "teks": "#4 EMPUK, BISA MENGAPUNG",
-     "visual": "spons"
-    },
-    {
-     "t": "1:10",
-     "teks": "#5 RATUSAN JUTA ALVEOLUS",
-     "visual": "kantong udara"
-    },
-    {
-     "t": "1:25",
-     "teks": "KUIS PARU-PARU!",
-     "visual": "tanda tanya"
-    }
-   ],
-   "hashtags": [
-    "#faktaseru",
-    "#paruparu",
-    "#sainsanak"
-   ],
-   "sumber": [
-    {
-     "nama": "Live Science: Lungs Facts, Function and Diseases",
-     "url": "https://www.livescience.com/52250-lung.html"
-    },
-    {
-     "nama": "American Lung Association: How Your Lungs Work",
-     "url": "https://www.lung.org/blog/how-your-lungs-work"
-    },
-    {
-     "nama": "NHLBI (NIH): How the Lungs Work",
-     "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system"
-    },
-    {
-     "nama": "Scientific American: Breathe Deep",
-     "url": "https://www.scientificamerican.com/article/breathe-deep/"
-    },
-    {
-     "nama": "Encyclopedia.com: Lungs",
-     "url": "https://www.encyclopedia.com/medicine/anatomy-and-physiology/anatomy-and-physiology/lungs"
-    }
-   ],
-   "youtube": {
-    "judul": "🫁 Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget #Shorts",
-    "deskripsi": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget. Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Kita bernapas sekitar 20.000 kali sehari.\n2. Paru-paru digerakkan otot diafragma.\n3. Paru-paru kiri sedikit lebih kecil karena ada jantung.\n4. Paru-paru empuk seperti spons dan bisa mengapung di air.\n5. Di dalamnya ada ratusan juta kantong udara kecil bernama alveolus.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Live Science, American Lung Association, NHLBI, Scientific American",
-    "tags": [
-     "fakta seru",
-     "edukasi anak",
-     "shorts",
-     "paru-paru",
-     "tubuh manusia",
-     "pernapasan",
-     "sains anak",
-     "belajar anak",
-     "fakta tubuh",
-     "diafragma"
-    ],
-    "made_for_kids": true
-   },
-   "durasi_detik": 92,
-   "naskah_vo": [
-    "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
-    "Semua itu dikerjakan oleh dua organ bernama paru-paru!",
-    "Yuk, kenalan dengan lima fakta seru paru-paru!",
-    "Fakta pertama. Paru-paru adalah pintu udara masuk ke tubuh.",
-    "Udara yang kamu hirup berisi oksigen.",
-    "Oksigen itu dibawa darah ke seluruh tubuh.",
-    "Tanpa oksigen, tubuhmu tak punya tenaga.",
-    "Kamu bernapas otomatis, bahkan saat tidur.",
-    "Bayangkan, paru-paru bekerja tanpa pernah kamu suruh!",
-    "Tapi fakta kedua agak mengejutkan!",
-    "Fakta kedua. Paru-paru tidak punya otot untuk memompa sendiri.",
-    "Yang bekerja adalah otot berbentuk kubah bernama diafragma.",
-    "Saat kamu menarik napas, diafragma mendatar dan dada mengembang.",
-    "Fakta ketiga. Paru-paru kiri sedikit lebih kecil dari yang kanan.",
-    "Soalnya, di sebelah kiri ada jantung yang butuh tempat.",
-    "Paru-paru kanan punya tiga bagian, yang kiri hanya dua.",
-    "Fakta keempat. Paru-paru itu empuk seperti spons.",
-    "Karena penuh udara, paru-paru ringan dan bisa mengapung di air!",
-    "Ringan sekali, ya?",
-    "Fakta kelima. Di dalamnya ada kantong udara kecil bernama alveolus.",
-    "Jumlahnya ratusan juta!",
-    "Kantong-kantong itu bertukar gas dengan darah.",
-    "Kalau dibentangkan, luasnya puluhan meter persegi.",
-    "Itu seluas separuh lapangan tenis atau lebih!",
-    "Hebat, kan?",
-    "Sekarang kuis! Otot apa yang membantu kita menarik napas?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, kamu bernapas sekitar dua puluh ribu kali sehari!"
-   ],
-   "subtitle": [
-    "Kamu menarik napas sekitar dua puluh ribu kali sehari!",
-    "Semua itu dikerjakan oleh dua organ bernama paru-paru!",
-    "Yuk, kenalan dengan 5 fakta seru paru-paru!",
-    "Fakta pertama. Paru-paru adalah pintu udara masuk ke tubuh.",
-    "Udara yang kamu hirup berisi oksigen.",
-    "Oksigen itu dibawa darah ke seluruh tubuh.",
-    "Tanpa oksigen, tubuhmu tak punya tenaga.",
-    "Kamu bernapas otomatis, bahkan saat tidur.",
-    "Bayangkan, paru-paru bekerja tanpa pernah kamu suruh!",
-    "Tapi fakta kedua agak mengejutkan!",
-    "Fakta kedua. Paru-paru tidak punya otot untuk memompa sendiri.",
-    "Yang bekerja adalah otot berbentuk kubah bernama diafragma.",
-    "Saat kamu menarik napas, diafragma mendatar dan dada mengembang.",
-    "Fakta ketiga. Paru-paru kiri sedikit lebih kecil dari yang kanan.",
-    "Soalnya, di sebelah kiri ada jantung yang butuh tempat.",
-    "Paru-paru kanan punya tiga bagian, yang kiri hanya dua.",
-    "Fakta keempat. Paru-paru itu empuk seperti spons.",
-    "Karena penuh udara, paru-paru ringan dan bisa mengapung di air!",
-    "Ringan sekali, ya?",
-    "Fakta kelima. Di dalamnya ada kantong udara kecil bernama alveolus.",
-    "Jumlahnya ratusan juta!",
-    "Kantong-kantong itu bertukar gas dengan darah.",
-    "Kalau dibentangkan, luasnya puluhan meter persegi.",
-    "Itu seluas separuh lapangan tenis atau lebih!",
-    "Hebat, kan?",
-    "Sekarang kuis! Otot apa yang membantu kita menarik napas?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, kamu bernapas sekitar dua puluh ribu kali sehari!"
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "sains",
-     "prompt": "Illustration-like photo of human lungs inside a child's chest, soft light"
-    },
-    {
-     "kalimat": 3,
-     "prompt": "A happy child taking a deep breath outdoors in a green park, sunlight"
-    },
-    {
-     "kalimat": 10,
-     "3d": "sains",
-     "prompt": "Anatomical model of the diaphragm muscle and lungs in a human torso"
-    },
-    {
-     "kalimat": 13,
-     "3d": "sains",
-     "prompt": "Anatomical model of the human lungs and heart, left lung smaller with heart beside it"
-    },
-    {
-     "kalimat": 15,
-     "prompt": "Close-up of anatomical model of lungs showing three lobes on the right and two on the left"
-    },
-    {
-     "kalimat": 16,
-     "prompt": "A soft natural sponge floating on the surface of clear water, close-up"
-    },
-    {
-     "kalimat": 19,
-     "3d": "sains",
-     "prompt": "Macro illustration of tiny air sacs of the lungs clustered like grapes with blood vessels"
-    },
-    {
-     "kalimat": 24,
-     "prompt": "A child blowing up a colorful balloon with a big smile, bright room"
-    }
-   ],
-   "caption": "Berapa kali kamu bernapas dalam sehari? Jawabannya bikin kaget. Ini 5 fakta seru paru-paru. 🫁"
-  }
- ]
+  ]
 }
