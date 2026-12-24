@@ -47,9 +47,9 @@
       "t": "2026-12-24T06:17:25+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-24T06:29:16+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-24",
+      "t": "2026-12-24T18:35:40+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-24T18:35:40+07:00",
+      "agen": "studio",
+      "pesan": "Render 1 video untuk 2026-12-24"
+    },
     {
       "t": "2026-12-24T18:33:34+07:00",
       "agen": "editor",
@@ -457,13 +462,8 @@
       "t": "2026-12-24T04:09:13+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Para Nabi Eps 31-33 terbit"
-    },
-    {
-      "t": "2026-12-24T04:09:13+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Sirah] QC Eps 31-33 lolos"
     }
   ],
-  "updated_at": "2026-12-24T18:33:34+07:00",
+  "updated_at": "2026-12-24T18:35:40+07:00",
   "kesimpulan_t": "2026-12-24T06:17:26+07:00"
 }
