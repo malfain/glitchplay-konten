@@ -135,7 +135,23 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; 66 million, 40 ft match lines, cards and description; 'about' used for rounded numbers; no comment prompts; no scary wording"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-26/01-dinosaurs-still-alive.jpg",
+      "video_durasi": 84.96,
+      "naskah_vo": [
+        "Glitchy: Big question time! What if dinosaurs were still alive today? Let's find out, Bubbles!",
+        "Glitchy: Could we play with a dinosaur? Could it ride the school bus?",
+        "Narrator: Dinosaurs lived long, long ago. Most of them died out about 66 million years ago.",
+        "Bubbles: That is so long ago! People were not even here yet. So we cannot play with a big T. rex.",
+        "Glitchy: Aw, no dino friends? That is a little sad.",
+        "Bubbles: But wait, Glitchy! Many dinosaurs had feathers, just like a bird!",
+        "Narrator: Scientists say birds are living dinosaurs. Birds came from small dinosaurs with feathers.",
+        "Glitchy: Wow! So a little bird is a tiny dinosaur? That is amazing!",
+        "Narrator: A T. rex was about 40 feet long. That is longer than a school bus!",
+        "Bubbles: So dinosaurs are still here. They just got much smaller, and they can sing!",
+        "Glitchy: Next time you see a bird, say hello to a dinosaur! Let's keep birds safe and their homes clean."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-26/kids-2026-12-26-01-dinosaurs-still-alive.mp4"
     }
   ]
 }
