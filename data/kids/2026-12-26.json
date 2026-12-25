@@ -1,424 +1,432 @@
 {
- "date": "2026-12-26",
- "items": [
-  {
-   "kategori": "Hewan",
-   "judul": "5 fakta seru flamingo: susu merah, pink dari makanan, bayi abu-abu, makan terbalik, jutaan di satu danau",
-   "ringkasan": "Orang tua flamingo memberi anak 'susu' merah dari saluran pencernaan; warna pink berasal dari pigmen karotenoid di makanan; bayi menetas berbulu abu-abu; flamingo menyaring makanan dengan kepala terbalik; sekitar 1,5-2,5 juta flamingo kecil bertelur di Danau Natron.",
-   "status_fakta": "resmi",
-   "hook_formula": "Rasa penasaran",
-   "hook": {
-    "judul": "Susu flamingo ternyata berwarna merah! Kok bisa?",
-    "tiga_detik": "Flamingo bisa membuat susu berwarna merah!",
-    "layar": "SUSU FLAMINGO MERAH!",
-    "visual": "Flamingo dewasa memberi makan anak abu-abu di tepi danau, susu merah terang",
-    "emoji_judul": "🦩 Susu flamingo ternyata berwarna merah! Kok bisa?"
-   },
-   "hook_layar": "SUSU FLAMINGO MERAH!",
-   "skor_viral": 7,
-   "jam_posting": "16:30",
-   "teks_layar": [
+  "date": "2026-12-26",
+  "items": [
     {
-     "t": "0:00",
-     "teks": "SUSU FLAMINGO MERAH!",
-     "visual": "Flamingo dewasa memberi makan anak abu-abu di tepi danau, susu merah terang"
+      "kategori": "Hewan",
+      "judul": "5 fakta seru flamingo: susu merah, pink dari makanan, bayi abu-abu, makan terbalik, jutaan di satu danau",
+      "ringkasan": "Orang tua flamingo memberi anak 'susu' merah dari saluran pencernaan; warna pink berasal dari pigmen karotenoid di makanan; bayi menetas berbulu abu-abu; flamingo menyaring makanan dengan kepala terbalik; sekitar 1,5-2,5 juta flamingo kecil bertelur di Danau Natron.",
+      "status_fakta": "resmi",
+      "hook_formula": "Rasa penasaran",
+      "hook": {
+        "judul": "Susu flamingo ternyata berwarna merah! Kok bisa?",
+        "tiga_detik": "Flamingo bisa membuat susu berwarna merah!",
+        "layar": "SUSU FLAMINGO MERAH!",
+        "visual": "Flamingo dewasa memberi makan anak abu-abu di tepi danau, susu merah terang",
+        "emoji_judul": "🦩 Susu flamingo ternyata berwarna merah! Kok bisa?"
+      },
+      "hook_layar": "SUSU FLAMINGO MERAH!",
+      "skor_viral": 7,
+      "jam_posting": "16:30",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SUSU FLAMINGO MERAH!",
+          "visual": "Flamingo dewasa memberi makan anak abu-abu di tepi danau, susu merah terang"
+        },
+        {
+          "t": "0:06",
+          "teks": "5 FAKTA SERU FLAMINGO",
+          "visual": "flamingo"
+        },
+        {
+          "t": "0:09",
+          "teks": "#1 SUSU BERWARNA MERAH",
+          "visual": "anak minum susu merah"
+        },
+        {
+          "t": "0:29",
+          "teks": "#2 PINK DARI MAKANAN",
+          "visual": "udang dan ganggang"
+        },
+        {
+          "t": "0:45",
+          "teks": "#3 BAYI BERBULU ABU-ABU",
+          "visual": "anak flamingo"
+        },
+        {
+          "t": "0:55",
+          "teks": "#4 MAKAN KEPALA TERBALIK",
+          "visual": "paruh menyaring air"
+        },
+        {
+          "t": "1:07",
+          "teks": "#5 JUTAAN DI SATU DANAU",
+          "visual": "koloni besar"
+        },
+        {
+          "t": "1:20",
+          "teks": "KUIS FLAMINGO!",
+          "visual": "tanda tanya"
+        }
+      ],
+      "hashtags": [
+        "#faktaseru",
+        "#flamingo",
+        "#edukasianak"
+      ],
+      "sumber": [
+        {
+          "nama": "Smithsonian National Zoo: Why are flamingos pink",
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+        },
+        {
+          "nama": "Live Science: Flamingos",
+          "url": "https://www.livescience.com/27322-flamingos.html"
+        },
+        {
+          "nama": "San Diego Zoo: Flamingo",
+          "url": "https://animals.sandiegozoo.org/animals/flamingo"
+        },
+        {
+          "nama": "National Geographic: Greater flamingo",
+          "url": "https://www.nationalgeographic.com/animals/birds/facts/greater-flamingo"
+        },
+        {
+          "nama": "NASA Earth Observatory: Lake Natron",
+          "url": "https://science.nasa.gov/earth/earth-observatory/lake-natron-tanzania-6446/"
+        },
+        {
+          "nama": "Natural History Museum: Lesser flamingo",
+          "url": "https://www.nhm.ac.uk/discover/news/2024/april/rising-water-levels-threaten-survival-lesser-flamingo.html"
+        }
+      ],
+      "youtube": {
+        "judul": "🦩 Susu flamingo ternyata berwarna merah! Kok bisa? #Shorts",
+        "deskripsi": "Susu flamingo ternyata berwarna merah! Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Ayah dan ibu flamingo membuat susu merah untuk anaknya.\n2. Warna pink berasal dari zat karotenoid di makanan.\n3. Bayi flamingo menetas berbulu abu-abu.\n4. Flamingo makan dengan kepala terbalik.\n5. Sekitar 1,5 sampai 2,5 juta flamingo kecil bertelur di Danau Natron.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Smithsonian National Zoo, Live Science, San Diego Zoo, NASA, Natural History Museum",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "flamingo",
+          "hewan",
+          "burung",
+          "sains anak",
+          "belajar anak",
+          "fakta hewan",
+          "burung pink"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 95,
+      "naskah_vo": [
+        "Flamingo bisa membuat susu berwarna merah!",
+        "Ya, merah terang, bukan putih seperti susu sapi!",
+        "Yuk, kenalan dengan lima fakta seru flamingo!",
+        "Fakta pertama. Ayah dan ibu flamingo membuat susu untuk anaknya.",
+        "Susu itu keluar dari saluran pencernaan bagian atas.",
+        "Isinya kaya lemak dan protein.",
+        "Warnanya merah karena mengandung zat warna alami.",
+        "Bulu orang tuanya pun jadi lebih pucat, lho!",
+        "Tapi fakta kedua menjelaskan dari mana warna itu datang!",
+        "Fakta kedua. Flamingo berwarna pink karena makanannya.",
+        "Mereka makan ganggang dan udang kecil.",
+        "Makanan itu punya zat warna merah-oranye bernama karotenoid.",
+        "Tubuh flamingo menyimpannya di bulu, paruh, dan kaki.",
+        "Jadi, kamu adalah apa yang kamu makan!",
+        "Fakta ketiga. Bayi flamingo tidak berwarna pink.",
+        "Mereka menetas dengan bulu halus berwarna abu-abu.",
+        "Warna pink muncul pelan-pelan sampai sekitar dua atau tiga tahun.",
+        "Fakta keempat. Flamingo makan dengan kepala terbalik!",
+        "Paruhnya dibenamkan ke air, menghadap ke kaki.",
+        "Lidahnya memompa air masuk dan keluar.",
+        "Paruhnya punya lempeng seperti sisir untuk menyaring makanan kecil.",
+        "Fakta kelima. Flamingo suka tinggal ramai-ramai.",
+        "Di Danau Natron, Tanzania, hidup banyak flamingo kecil.",
+        "Jumlahnya sekitar satu koma lima sampai dua koma lima juta!",
+        "Banyak sekali, ya?",
+        "Hebat, kan?",
+        "Sekarang kuis! Zat warna apa yang membuat flamingo jadi pink?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, flamingo bisa membuat susu berwarna merah!"
+      ],
+      "subtitle": [
+        "Flamingo bisa membuat susu berwarna merah!",
+        "Ya, merah terang, bukan putih seperti susu sapi!",
+        "Yuk, kenalan dengan 5 fakta seru flamingo!",
+        "Fakta pertama. Ayah dan ibu flamingo membuat susu untuk anaknya.",
+        "Susu itu keluar dari saluran pencernaan bagian atas.",
+        "Isinya kaya lemak dan protein.",
+        "Warnanya merah karena mengandung zat warna alami.",
+        "Bulu orang tuanya pun jadi lebih pucat, lho!",
+        "Tapi fakta kedua menjelaskan dari mana warna itu datang!",
+        "Fakta kedua. Flamingo berwarna pink karena makanannya.",
+        "Mereka makan ganggang dan udang kecil.",
+        "Makanan itu punya zat warna merah-oranye bernama karotenoid.",
+        "Tubuh flamingo menyimpannya di bulu, paruh, dan kaki.",
+        "Jadi, kamu adalah apa yang kamu makan!",
+        "Fakta ketiga. Bayi flamingo tidak berwarna pink.",
+        "Mereka menetas dengan bulu halus berwarna abu-abu.",
+        "Warna pink muncul pelan-pelan sampai sekitar 2 atau 3 tahun.",
+        "Fakta keempat. Flamingo makan dengan kepala terbalik!",
+        "Paruhnya dibenamkan ke air, menghadap ke kaki.",
+        "Lidahnya memompa air masuk dan keluar.",
+        "Paruhnya punya lempeng seperti sisir untuk menyaring makanan kecil.",
+        "Fakta kelima. Flamingo suka tinggal ramai-ramai.",
+        "Di Danau Natron, Tanzania, hidup banyak flamingo kecil.",
+        "Jumlahnya sekitar 1,5 sampai 2,5 juta!",
+        "Banyak sekali, ya?",
+        "Hebat, kan?",
+        "Sekarang kuis! Zat warna apa yang membuat flamingo jadi pink?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, flamingo bisa membuat susu berwarna merah!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "prompt": "A flamingo parent feeding a fluffy grey chick at the edge of a calm lake, soft golden light"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "Close-up of an adult flamingo bending its neck gently toward a grey chick, warm light"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "A shallow salty lake with tiny shrimp and green algae in the water, macro photo"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "Close-up of bright pink flamingo feathers and beak, soft light"
+        },
+        {
+          "kalimat": 14,
+          "prompt": "A fluffy grey baby flamingo standing next to its pink parent, sunny day"
+        },
+        {
+          "kalimat": 17,
+          "prompt": "A flamingo feeding with its head upside down in shallow water, side view"
+        },
+        {
+          "kalimat": 20,
+          "prompt": "Macro photo of a flamingo beak showing comb-like filter edges, soft light"
+        },
+        {
+          "kalimat": 22,
+          "prompt": "A huge flock of pink flamingos standing in a shallow lake at sunrise, wide shot"
+        }
+      ],
+      "caption": "Susu flamingo ternyata berwarna merah! Kok bisa?. Ini 5 fakta seru flamingo. 🦩",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/kids-01-5-fakta-seru-flamingo-susu-merah-pink-da.mp4",
+      "poster": "video/kids/2026-12-26/01-5-fakta-seru-flamingo-susu-merah-pink-da.jpg",
+      "video_durasi": 99.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
-     "t": "0:06",
-     "teks": "5 FAKTA SERU FLAMINGO",
-     "visual": "flamingo"
-    },
-    {
-     "t": "0:09",
-     "teks": "#1 SUSU BERWARNA MERAH",
-     "visual": "anak minum susu merah"
-    },
-    {
-     "t": "0:29",
-     "teks": "#2 PINK DARI MAKANAN",
-     "visual": "udang dan ganggang"
-    },
-    {
-     "t": "0:45",
-     "teks": "#3 BAYI BERBULU ABU-ABU",
-     "visual": "anak flamingo"
-    },
-    {
-     "t": "0:55",
-     "teks": "#4 MAKAN KEPALA TERBALIK",
-     "visual": "paruh menyaring air"
-    },
-    {
-     "t": "1:07",
-     "teks": "#5 JUTAAN DI SATU DANAU",
-     "visual": "koloni besar"
-    },
-    {
-     "t": "1:20",
-     "teks": "KUIS FLAMINGO!",
-     "visual": "tanda tanya"
+      "kategori": "Bumi & Cuaca",
+      "judul": "5 fakta seru gurun Sahara: debu ke Amazon, dulu hijau, luas 9 juta km², malam dingin, bukit pasir raksasa",
+      "ringkasan": "Sekitar 182 juta ton debu Sahara terbang melintasi Atlantik tiap tahun dan sebagian memupuk hutan Amazon; Sahara dulu hijau sekitar 11.000-5.000 tahun lalu; luasnya sekitar 9 juta km²; malam bisa jauh lebih dingin karena udara kering; bukit pasirnya ada yang lebih dari 100 meter.",
+      "status_fakta": "resmi",
+      "hook_formula": "Rasa penasaran",
+      "hook": {
+        "judul": "Debu gurun Sahara terbang sampai ke hutan Amazon!",
+        "tiga_detik": "Debu dari gurun Sahara terbang menyeberangi samudra!",
+        "layar": "DEBU SAHARA KE AMAZON!",
+        "visual": "Awan debu dari gurun Sahara terbang melintasi samudra menuju hutan hijau",
+        "emoji_judul": "🏜️ Debu gurun Sahara terbang sampai ke hutan Amazon!"
+      },
+      "hook_layar": "DEBU SAHARA KE AMAZON!",
+      "skor_viral": 8,
+      "jam_posting": "19:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DEBU SAHARA KE AMAZON!",
+          "visual": "Awan debu dari gurun Sahara terbang melintasi samudra menuju hutan hijau"
+        },
+        {
+          "t": "0:06",
+          "teks": "5 FAKTA SERU SAHARA",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:10",
+          "teks": "#1 DEBU TERBANG KE AMAZON",
+          "visual": "debu melintasi Atlantik"
+        },
+        {
+          "t": "0:29",
+          "teks": "#2 DULU SAHARA HIJAU",
+          "visual": "sabana dan danau"
+        },
+        {
+          "t": "0:45",
+          "teks": "#3 LUAS 9 JUTA KM²",
+          "visual": "peta gurun"
+        },
+        {
+          "t": "0:56",
+          "teks": "#4 MALAM BISA DINGIN",
+          "visual": "gurun malam hari"
+        },
+        {
+          "t": "1:09",
+          "teks": "#5 BUKIT PASIR RAKSASA",
+          "visual": "bukit pasir tinggi"
+        },
+        {
+          "t": "1:22",
+          "teks": "KUIS SAHARA!",
+          "visual": "tanda tanya"
+        }
+      ],
+      "hashtags": [
+        "#faktaseru",
+        "#sahara",
+        "#sainsanak"
+      ],
+      "sumber": [
+        {
+          "nama": "NASA Goddard: Saharan dust feeds Amazon",
+          "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants/"
+        },
+        {
+          "nama": "National Geographic: Saharan dust plume",
+          "url": "https://www.nationalgeographic.com/science/article/concerned-saharan-dust-plume-crucial-to-ecosystem"
+        },
+        {
+          "nama": "Smithsonian: What turned the Sahara green",
+          "url": "https://www.smithsonianmag.com/science-nature/what-really-turned-sahara-desert-green-oasis-wasteland-180962668/"
+        },
+        {
+          "nama": "Live Science: Sahara Desert",
+          "url": "https://www.livescience.com/23140-sahara-desert.html"
+        },
+        {
+          "nama": "NASA Visible Earth: Dust storm over Libya",
+          "url": "https://visibleearth.nasa.gov/images/72815/dust-storm-over-libya/72815t"
+        },
+        {
+          "nama": "NASA Earth Observatory: Issaouane Erg dunes",
+          "url": "https://www.earthobservatory.nasa.gov/images/6910/dune-types-in-the-issaouane-erg-eastern-algeria"
+        }
+      ],
+      "youtube": {
+        "judul": "🏜️ Debu gurun Sahara terbang sampai ke hutan Amazon! #Shorts",
+        "deskripsi": "Debu gurun Sahara ternyata terbang sampai ke hutan Amazon! Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Sekitar 182 juta ton debu Sahara terbang melintasi Atlantik tiap tahun.\n2. Dulu Sahara hijau dengan sungai dan danau.\n3. Luasnya sekitar 9 juta km persegi.\n4. Malam di gurun bisa dingin sekali karena udaranya kering.\n5. Sebagian bukit pasirnya lebih tinggi dari 100 meter.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA, National Geographic, Smithsonian, Live Science",
+        "tags": [
+          "fakta seru",
+          "edukasi anak",
+          "shorts",
+          "gurun",
+          "sahara",
+          "bumi",
+          "sains anak",
+          "belajar anak",
+          "fakta alam",
+          "hutan amazon"
+        ],
+        "made_for_kids": true
+      },
+      "durasi_detik": 97,
+      "naskah_vo": [
+        "Debu dari gurun Sahara terbang menyeberangi samudra!",
+        "Debu itu mendarat di hutan Amazon, jauh sekali!",
+        "Yuk, kenalan dengan lima fakta seru gurun Sahara!",
+        "Fakta pertama. Angin membawa sekitar 182 juta ton debu Sahara tiap tahun.",
+        "Debu itu terbang melintasi Samudra Atlantik.",
+        "Sebagian jatuh di hutan Amazon di Amerika Selatan.",
+        "Debu itu membawa zat fosfor yang menyuburkan tanaman.",
+        "Satelit NASA yang menghitungnya, lho!",
+        "Tapi fakta kedua lebih mengejutkan lagi!",
+        "Fakta kedua. Dulu Sahara itu hijau!",
+        "Sekitar enam ribu tahun lalu, di sana ada sabana, sungai, dan danau.",
+        "Para ilmuwan menemukan lukisan batu bergambar kuda nil dan jerapah.",
+        "Penyebabnya, kemiringan Bumi berubah pelan-pelan, dan hujan pun berkurang.",
+        "Fakta ketiga. Sahara luas sekali!",
+        "Luasnya sekitar sembilan juta kilometer persegi.",
+        "Itu hampir seukuran seluruh negara Amerika Serikat!",
+        "Bayangkan, hampir sepertiga benua Afrika adalah Sahara!",
+        "Fakta keempat. Siang di gurun panas, malam bisa dingin sekali.",
+        "Udara gurun sangat kering, jadi panas cepat hilang saat malam.",
+        "Suhunya bisa turun puluhan derajat!",
+        "Kalau tidak pakai jaket, kamu pasti menggigil!",
+        "Fakta kelima. Sahara punya bukit pasir raksasa.",
+        "Sebagian bukit pasirnya lebih tinggi dari seratus meter.",
+        "Itu setinggi gedung puluhan lantai!",
+        "Angin yang bertiup membentuk bukit-bukit pasir itu.",
+        "Hebat, kan?",
+        "Sekarang kuis! Dulu, Sahara berwarna apa karena tumbuhan?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, debu Sahara terbang sampai ke hutan Amazon!"
+      ],
+      "subtitle": [
+        "Debu dari gurun Sahara terbang menyeberangi samudra!",
+        "Debu itu mendarat di hutan Amazon, jauh sekali!",
+        "Yuk, kenalan dengan 5 fakta seru gurun Sahara!",
+        "Fakta pertama. Angin membawa sekitar 182 juta ton debu Sahara tiap tahun.",
+        "Debu itu terbang melintasi Samudra Atlantik.",
+        "Sebagian jatuh di hutan Amazon di Amerika Selatan.",
+        "Debu itu membawa zat fosfor yang menyuburkan tanaman.",
+        "Satelit NASA yang menghitungnya, lho!",
+        "Tapi fakta kedua lebih mengejutkan lagi!",
+        "Fakta kedua. Dulu Sahara itu hijau!",
+        "Sekitar 6.000 tahun lalu, di sana ada sabana, sungai, dan danau.",
+        "Para ilmuwan menemukan lukisan batu bergambar kuda nil dan jerapah.",
+        "Penyebabnya, kemiringan Bumi berubah pelan-pelan, dan hujan pun berkurang.",
+        "Fakta ketiga. Sahara luas sekali!",
+        "Luasnya sekitar 9 juta kilometer persegi.",
+        "Itu hampir seukuran seluruh negara Amerika Serikat!",
+        "Bayangkan, hampir sepertiga benua Afrika adalah Sahara!",
+        "Fakta keempat. Siang di gurun panas, malam bisa dingin sekali.",
+        "Udara gurun sangat kering, jadi panas cepat hilang saat malam.",
+        "Suhunya bisa turun puluhan derajat!",
+        "Kalau tidak pakai jaket, kamu pasti menggigil!",
+        "Fakta kelima. Sahara punya bukit pasir raksasa.",
+        "Sebagian bukit pasirnya lebih tinggi dari 100 meter.",
+        "Itu setinggi gedung puluhan lantai!",
+        "Angin yang bertiup membentuk bukit-bukit pasir itu.",
+        "Hebat, kan?",
+        "Sekarang kuis! Dulu, Sahara berwarna apa karena tumbuhan?",
+        "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
+        "Subscribe GlitchPlayClips buat fakta seru lainnya!",
+        "Sampai jumpa, dan ingat, debu Sahara terbang sampai ke hutan Amazon!"
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "bumi",
+          "prompt": "Dust cloud drifting from a desert across the ocean toward a green rainforest, seen from space"
+        },
+        {
+          "kalimat": 3,
+          "3d": "bumi",
+          "prompt": "Satellite view of Africa with a dust plume crossing the Atlantic Ocean"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "Aerial view of the lush green Amazon rainforest canopy with morning mist"
+        },
+        {
+          "kalimat": 9,
+          "3d": "alam",
+          "prompt": "Green savanna with a river, trees and animals under a blue sky"
+        },
+        {
+          "kalimat": 11,
+          "prompt": "Ancient rock painting of hippos and giraffes on a sandstone cave wall in the desert"
+        },
+        {
+          "kalimat": 13,
+          "3d": "bumi",
+          "prompt": "Globe showing the continent of Africa with the Sahara desert highlighted"
+        },
+        {
+          "kalimat": 17,
+          "3d": "alam",
+          "prompt": "Desert at sunset with the sun low over the sand, orange sky"
+        },
+        {
+          "kalimat": 21,
+          "prompt": "Huge golden sand dunes in the Sahara desert at sunrise, wide shot, long shadows"
+        }
+      ],
+      "caption": "Debu gurun Sahara terbang sampai ke hutan Amazon!. Ini 5 fakta seru gurun Sahara. 🏜️",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/kids-02-5-fakta-seru-gurun-sahara-debu-ke-amazon.mp4",
+      "poster": "video/kids/2026-12-26/02-5-fakta-seru-gurun-sahara-debu-ke-amazon.jpg",
+      "video_durasi": 100.4,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
-   ],
-   "hashtags": [
-    "#faktaseru",
-    "#flamingo",
-    "#edukasianak"
-   ],
-   "sumber": [
-    {
-     "nama": "Smithsonian National Zoo: Why are flamingos pink",
-     "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
-    },
-    {
-     "nama": "Live Science: Flamingos",
-     "url": "https://www.livescience.com/27322-flamingos.html"
-    },
-    {
-     "nama": "San Diego Zoo: Flamingo",
-     "url": "https://animals.sandiegozoo.org/animals/flamingo"
-    },
-    {
-     "nama": "National Geographic: Greater flamingo",
-     "url": "https://www.nationalgeographic.com/animals/birds/facts/greater-flamingo"
-    },
-    {
-     "nama": "NASA Earth Observatory: Lake Natron",
-     "url": "https://science.nasa.gov/earth/earth-observatory/lake-natron-tanzania-6446/"
-    },
-    {
-     "nama": "Natural History Museum: Lesser flamingo",
-     "url": "https://www.nhm.ac.uk/discover/news/2024/april/rising-water-levels-threaten-survival-lesser-flamingo.html"
-    }
-   ],
-   "youtube": {
-    "judul": "🦩 Susu flamingo ternyata berwarna merah! Kok bisa? #Shorts",
-    "deskripsi": "Susu flamingo ternyata berwarna merah! Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Ayah dan ibu flamingo membuat susu merah untuk anaknya.\n2. Warna pink berasal dari zat karotenoid di makanan.\n3. Bayi flamingo menetas berbulu abu-abu.\n4. Flamingo makan dengan kepala terbalik.\n5. Sekitar 1,5 sampai 2,5 juta flamingo kecil bertelur di Danau Natron.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: Smithsonian National Zoo, Live Science, San Diego Zoo, NASA, Natural History Museum",
-    "tags": [
-     "fakta seru",
-     "edukasi anak",
-     "shorts",
-     "flamingo",
-     "hewan",
-     "burung",
-     "sains anak",
-     "belajar anak",
-     "fakta hewan",
-     "burung pink"
-    ],
-    "made_for_kids": true
-   },
-   "durasi_detik": 95,
-   "naskah_vo": [
-    "Flamingo bisa membuat susu berwarna merah!",
-    "Ya, merah terang, bukan putih seperti susu sapi!",
-    "Yuk, kenalan dengan lima fakta seru flamingo!",
-    "Fakta pertama. Ayah dan ibu flamingo membuat susu untuk anaknya.",
-    "Susu itu keluar dari saluran pencernaan bagian atas.",
-    "Isinya kaya lemak dan protein.",
-    "Warnanya merah karena mengandung zat warna alami.",
-    "Bulu orang tuanya pun jadi lebih pucat, lho!",
-    "Tapi fakta kedua menjelaskan dari mana warna itu datang!",
-    "Fakta kedua. Flamingo berwarna pink karena makanannya.",
-    "Mereka makan ganggang dan udang kecil.",
-    "Makanan itu punya zat warna merah-oranye bernama karotenoid.",
-    "Tubuh flamingo menyimpannya di bulu, paruh, dan kaki.",
-    "Jadi, kamu adalah apa yang kamu makan!",
-    "Fakta ketiga. Bayi flamingo tidak berwarna pink.",
-    "Mereka menetas dengan bulu halus berwarna abu-abu.",
-    "Warna pink muncul pelan-pelan sampai sekitar dua atau tiga tahun.",
-    "Fakta keempat. Flamingo makan dengan kepala terbalik!",
-    "Paruhnya dibenamkan ke air, menghadap ke kaki.",
-    "Lidahnya memompa air masuk dan keluar.",
-    "Paruhnya punya lempeng seperti sisir untuk menyaring makanan kecil.",
-    "Fakta kelima. Flamingo suka tinggal ramai-ramai.",
-    "Di Danau Natron, Tanzania, hidup banyak flamingo kecil.",
-    "Jumlahnya sekitar satu koma lima sampai dua koma lima juta!",
-    "Banyak sekali, ya?",
-    "Hebat, kan?",
-    "Sekarang kuis! Zat warna apa yang membuat flamingo jadi pink?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, flamingo bisa membuat susu berwarna merah!"
-   ],
-   "subtitle": [
-    "Flamingo bisa membuat susu berwarna merah!",
-    "Ya, merah terang, bukan putih seperti susu sapi!",
-    "Yuk, kenalan dengan 5 fakta seru flamingo!",
-    "Fakta pertama. Ayah dan ibu flamingo membuat susu untuk anaknya.",
-    "Susu itu keluar dari saluran pencernaan bagian atas.",
-    "Isinya kaya lemak dan protein.",
-    "Warnanya merah karena mengandung zat warna alami.",
-    "Bulu orang tuanya pun jadi lebih pucat, lho!",
-    "Tapi fakta kedua menjelaskan dari mana warna itu datang!",
-    "Fakta kedua. Flamingo berwarna pink karena makanannya.",
-    "Mereka makan ganggang dan udang kecil.",
-    "Makanan itu punya zat warna merah-oranye bernama karotenoid.",
-    "Tubuh flamingo menyimpannya di bulu, paruh, dan kaki.",
-    "Jadi, kamu adalah apa yang kamu makan!",
-    "Fakta ketiga. Bayi flamingo tidak berwarna pink.",
-    "Mereka menetas dengan bulu halus berwarna abu-abu.",
-    "Warna pink muncul pelan-pelan sampai sekitar 2 atau 3 tahun.",
-    "Fakta keempat. Flamingo makan dengan kepala terbalik!",
-    "Paruhnya dibenamkan ke air, menghadap ke kaki.",
-    "Lidahnya memompa air masuk dan keluar.",
-    "Paruhnya punya lempeng seperti sisir untuk menyaring makanan kecil.",
-    "Fakta kelima. Flamingo suka tinggal ramai-ramai.",
-    "Di Danau Natron, Tanzania, hidup banyak flamingo kecil.",
-    "Jumlahnya sekitar 1,5 sampai 2,5 juta!",
-    "Banyak sekali, ya?",
-    "Hebat, kan?",
-    "Sekarang kuis! Zat warna apa yang membuat flamingo jadi pink?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, flamingo bisa membuat susu berwarna merah!"
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "prompt": "A flamingo parent feeding a fluffy grey chick at the edge of a calm lake, soft golden light"
-    },
-    {
-     "kalimat": 3,
-     "prompt": "Close-up of an adult flamingo bending its neck gently toward a grey chick, warm light"
-    },
-    {
-     "kalimat": 9,
-     "prompt": "A shallow salty lake with tiny shrimp and green algae in the water, macro photo"
-    },
-    {
-     "kalimat": 11,
-     "prompt": "Close-up of bright pink flamingo feathers and beak, soft light"
-    },
-    {
-     "kalimat": 14,
-     "prompt": "A fluffy grey baby flamingo standing next to its pink parent, sunny day"
-    },
-    {
-     "kalimat": 17,
-     "prompt": "A flamingo feeding with its head upside down in shallow water, side view"
-    },
-    {
-     "kalimat": 20,
-     "prompt": "Macro photo of a flamingo beak showing comb-like filter edges, soft light"
-    },
-    {
-     "kalimat": 22,
-     "prompt": "A huge flock of pink flamingos standing in a shallow lake at sunrise, wide shot"
-    }
-   ],
-   "caption": "Susu flamingo ternyata berwarna merah! Kok bisa?. Ini 5 fakta seru flamingo. 🦩"
-  },
-  {
-   "kategori": "Bumi & Cuaca",
-   "judul": "5 fakta seru gurun Sahara: debu ke Amazon, dulu hijau, luas 9 juta km², malam dingin, bukit pasir raksasa",
-   "ringkasan": "Sekitar 182 juta ton debu Sahara terbang melintasi Atlantik tiap tahun dan sebagian memupuk hutan Amazon; Sahara dulu hijau sekitar 11.000-5.000 tahun lalu; luasnya sekitar 9 juta km²; malam bisa jauh lebih dingin karena udara kering; bukit pasirnya ada yang lebih dari 100 meter.",
-   "status_fakta": "resmi",
-   "hook_formula": "Rasa penasaran",
-   "hook": {
-    "judul": "Debu gurun Sahara terbang sampai ke hutan Amazon!",
-    "tiga_detik": "Debu dari gurun Sahara terbang menyeberangi samudra!",
-    "layar": "DEBU SAHARA KE AMAZON!",
-    "visual": "Awan debu dari gurun Sahara terbang melintasi samudra menuju hutan hijau",
-    "emoji_judul": "🏜️ Debu gurun Sahara terbang sampai ke hutan Amazon!"
-   },
-   "hook_layar": "DEBU SAHARA KE AMAZON!",
-   "skor_viral": 8,
-   "jam_posting": "19:00",
-   "teks_layar": [
-    {
-     "t": "0:00",
-     "teks": "DEBU SAHARA KE AMAZON!",
-     "visual": "Awan debu dari gurun Sahara terbang melintasi samudra menuju hutan hijau"
-    },
-    {
-     "t": "0:06",
-     "teks": "5 FAKTA SERU SAHARA",
-     "visual": "gurun"
-    },
-    {
-     "t": "0:10",
-     "teks": "#1 DEBU TERBANG KE AMAZON",
-     "visual": "debu melintasi Atlantik"
-    },
-    {
-     "t": "0:29",
-     "teks": "#2 DULU SAHARA HIJAU",
-     "visual": "sabana dan danau"
-    },
-    {
-     "t": "0:45",
-     "teks": "#3 LUAS 9 JUTA KM²",
-     "visual": "peta gurun"
-    },
-    {
-     "t": "0:56",
-     "teks": "#4 MALAM BISA DINGIN",
-     "visual": "gurun malam hari"
-    },
-    {
-     "t": "1:09",
-     "teks": "#5 BUKIT PASIR RAKSASA",
-     "visual": "bukit pasir tinggi"
-    },
-    {
-     "t": "1:22",
-     "teks": "KUIS SAHARA!",
-     "visual": "tanda tanya"
-    }
-   ],
-   "hashtags": [
-    "#faktaseru",
-    "#sahara",
-    "#sainsanak"
-   ],
-   "sumber": [
-    {
-     "nama": "NASA Goddard: Saharan dust feeds Amazon",
-     "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants/"
-    },
-    {
-     "nama": "National Geographic: Saharan dust plume",
-     "url": "https://www.nationalgeographic.com/science/article/concerned-saharan-dust-plume-crucial-to-ecosystem"
-    },
-    {
-     "nama": "Smithsonian: What turned the Sahara green",
-     "url": "https://www.smithsonianmag.com/science-nature/what-really-turned-sahara-desert-green-oasis-wasteland-180962668/"
-    },
-    {
-     "nama": "Live Science: Sahara Desert",
-     "url": "https://www.livescience.com/23140-sahara-desert.html"
-    },
-    {
-     "nama": "NASA Visible Earth: Dust storm over Libya",
-     "url": "https://visibleearth.nasa.gov/images/72815/dust-storm-over-libya/72815t"
-    },
-    {
-     "nama": "NASA Earth Observatory: Issaouane Erg dunes",
-     "url": "https://www.earthobservatory.nasa.gov/images/6910/dune-types-in-the-issaouane-erg-eastern-algeria"
-    }
-   ],
-   "youtube": {
-    "judul": "🏜️ Debu gurun Sahara terbang sampai ke hutan Amazon! #Shorts",
-    "deskripsi": "Debu gurun Sahara ternyata terbang sampai ke hutan Amazon! Yuk, kenalan dengan fakta serunya bersama GlitchPlayClips.\n\nFakta serunya:\n1. Sekitar 182 juta ton debu Sahara terbang melintasi Atlantik tiap tahun.\n2. Dulu Sahara hijau dengan sungai dan danau.\n3. Luasnya sekitar 9 juta km persegi.\n4. Malam di gurun bisa dingin sekali karena udaranya kering.\n5. Sebagian bukit pasirnya lebih tinggi dari 100 meter.\n\nSubscribe GlitchPlayClips buat fakta seru lainnya!\n\nSumber: NASA, National Geographic, Smithsonian, Live Science",
-    "tags": [
-     "fakta seru",
-     "edukasi anak",
-     "shorts",
-     "gurun",
-     "sahara",
-     "bumi",
-     "sains anak",
-     "belajar anak",
-     "fakta alam",
-     "hutan amazon"
-    ],
-    "made_for_kids": true
-   },
-   "durasi_detik": 97,
-   "naskah_vo": [
-    "Debu dari gurun Sahara terbang menyeberangi samudra!",
-    "Debu itu mendarat di hutan Amazon, jauh sekali!",
-    "Yuk, kenalan dengan lima fakta seru gurun Sahara!",
-    "Fakta pertama. Angin membawa sekitar 182 juta ton debu Sahara tiap tahun.",
-    "Debu itu terbang melintasi Samudra Atlantik.",
-    "Sebagian jatuh di hutan Amazon di Amerika Selatan.",
-    "Debu itu membawa zat fosfor yang menyuburkan tanaman.",
-    "Satelit NASA yang menghitungnya, lho!",
-    "Tapi fakta kedua lebih mengejutkan lagi!",
-    "Fakta kedua. Dulu Sahara itu hijau!",
-    "Sekitar enam ribu tahun lalu, di sana ada sabana, sungai, dan danau.",
-    "Para ilmuwan menemukan lukisan batu bergambar kuda nil dan jerapah.",
-    "Penyebabnya, kemiringan Bumi berubah pelan-pelan, dan hujan pun berkurang.",
-    "Fakta ketiga. Sahara luas sekali!",
-    "Luasnya sekitar sembilan juta kilometer persegi.",
-    "Itu hampir seukuran seluruh negara Amerika Serikat!",
-    "Bayangkan, hampir sepertiga benua Afrika adalah Sahara!",
-    "Fakta keempat. Siang di gurun panas, malam bisa dingin sekali.",
-    "Udara gurun sangat kering, jadi panas cepat hilang saat malam.",
-    "Suhunya bisa turun puluhan derajat!",
-    "Kalau tidak pakai jaket, kamu pasti menggigil!",
-    "Fakta kelima. Sahara punya bukit pasir raksasa.",
-    "Sebagian bukit pasirnya lebih tinggi dari seratus meter.",
-    "Itu setinggi gedung puluhan lantai!",
-    "Angin yang bertiup membentuk bukit-bukit pasir itu.",
-    "Hebat, kan?",
-    "Sekarang kuis! Dulu, Sahara berwarna apa karena tumbuhan?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, debu Sahara terbang sampai ke hutan Amazon!"
-   ],
-   "subtitle": [
-    "Debu dari gurun Sahara terbang menyeberangi samudra!",
-    "Debu itu mendarat di hutan Amazon, jauh sekali!",
-    "Yuk, kenalan dengan 5 fakta seru gurun Sahara!",
-    "Fakta pertama. Angin membawa sekitar 182 juta ton debu Sahara tiap tahun.",
-    "Debu itu terbang melintasi Samudra Atlantik.",
-    "Sebagian jatuh di hutan Amazon di Amerika Selatan.",
-    "Debu itu membawa zat fosfor yang menyuburkan tanaman.",
-    "Satelit NASA yang menghitungnya, lho!",
-    "Tapi fakta kedua lebih mengejutkan lagi!",
-    "Fakta kedua. Dulu Sahara itu hijau!",
-    "Sekitar 6.000 tahun lalu, di sana ada sabana, sungai, dan danau.",
-    "Para ilmuwan menemukan lukisan batu bergambar kuda nil dan jerapah.",
-    "Penyebabnya, kemiringan Bumi berubah pelan-pelan, dan hujan pun berkurang.",
-    "Fakta ketiga. Sahara luas sekali!",
-    "Luasnya sekitar 9 juta kilometer persegi.",
-    "Itu hampir seukuran seluruh negara Amerika Serikat!",
-    "Bayangkan, hampir sepertiga benua Afrika adalah Sahara!",
-    "Fakta keempat. Siang di gurun panas, malam bisa dingin sekali.",
-    "Udara gurun sangat kering, jadi panas cepat hilang saat malam.",
-    "Suhunya bisa turun puluhan derajat!",
-    "Kalau tidak pakai jaket, kamu pasti menggigil!",
-    "Fakta kelima. Sahara punya bukit pasir raksasa.",
-    "Sebagian bukit pasirnya lebih tinggi dari 100 meter.",
-    "Itu setinggi gedung puluhan lantai!",
-    "Angin yang bertiup membentuk bukit-bukit pasir itu.",
-    "Hebat, kan?",
-    "Sekarang kuis! Dulu, Sahara berwarna apa karena tumbuhan?",
-    "Jawab dalam hati, atau tanya ke ayah dan ibu ya!",
-    "Subscribe GlitchPlayClips buat fakta seru lainnya!",
-    "Sampai jumpa, dan ingat, debu Sahara terbang sampai ke hutan Amazon!"
-   ],
-   "adegan": [
-    {
-     "kalimat": 0,
-     "3d": "bumi",
-     "prompt": "Dust cloud drifting from a desert across the ocean toward a green rainforest, seen from space"
-    },
-    {
-     "kalimat": 3,
-     "3d": "bumi",
-     "prompt": "Satellite view of Africa with a dust plume crossing the Atlantic Ocean"
-    },
-    {
-     "kalimat": 5,
-     "prompt": "Aerial view of the lush green Amazon rainforest canopy with morning mist"
-    },
-    {
-     "kalimat": 9,
-     "3d": "alam",
-     "prompt": "Green savanna with a river, trees and animals under a blue sky"
-    },
-    {
-     "kalimat": 11,
-     "prompt": "Ancient rock painting of hippos and giraffes on a sandstone cave wall in the desert"
-    },
-    {
-     "kalimat": 13,
-     "3d": "bumi",
-     "prompt": "Globe showing the continent of Africa with the Sahara desert highlighted"
-    },
-    {
-     "kalimat": 17,
-     "3d": "alam",
-     "prompt": "Desert at sunset with the sun low over the sand, orange sky"
-    },
-    {
-     "kalimat": 21,
-     "prompt": "Huge golden sand dunes in the Sahara desert at sunrise, wide shot, long shadows"
-    }
-   ],
-   "caption": "Debu gurun Sahara terbang sampai ke hutan Amazon!. Ini 5 fakta seru gurun Sahara. 🏜️"
-  }
- ]
+  ]
 }

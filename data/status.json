@@ -56,9 +56,9 @@
       "t": "2026-12-25T06:14:05+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-26",
-      "t": "2026-12-26T05:12:41+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-26T05:26:00+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T05:26:00+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-26T05:18:30+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru gurun Sahara: debu ke"
+    },
+    {
+      "t": "2026-12-26T05:12:44+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru flamingo: susu merah,"
+    },
     {
       "t": "2026-12-26T05:12:41+07:00",
       "agen": "asisten",
@@ -446,23 +461,8 @@
       "t": "2026-12-25T06:05:59+07:00",
       "agen": "bos",
       "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-25T05:23:21+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-25T05:18:15+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru paru-paru: 20.000 nap"
-    },
-    {
-      "t": "2026-12-25T05:12:27+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru ikan: insang, gurat s"
     }
   ],
-  "updated_at": "2026-12-26T05:12:41+07:00",
+  "updated_at": "2026-12-26T05:26:00+07:00",
   "kesimpulan_t": "2026-12-26T05:10:40+07:00"
 }
