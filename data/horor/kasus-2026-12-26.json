@@ -1,0 +1,240 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 9,
+  "dasar": "legenda",
+  "judul": "Dua Naga Penjaga Telaga",
+  "tanggal": "2026-12-26",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #09: legenda Telaga Sarangan (Kyai & Nyai Pasir). Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata/orang pribadi.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "gunung_hutan",
+      "teks": "Ada telaga di lereng gunung. Konon, dua penjaganya masih ada di bawah airnya.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Dan katanya, jangan sampai kamu membuat mereka terbangun.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "sekilas": "terbangun"
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor sembilan. Dua naga penjaga telaga.",
+      "kartu": "BERKAS KASUS #09"
+    },
+    {
+      "panel": "desa",
+      "teks": "Ini legenda Telaga Sarangan, di Magetan, Jawa Timur. Letaknya di lereng Gunung Lawu.",
+      "kartu": "MAGETAN",
+      "kartu_sub": "JAWA TIMUR",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.4,
+        "label": "Lereng Lawu"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Kisahnya dimulai dari sepasang suami istri, Kyai Pasir dan Nyai Pasir. Mereka menemukan sebuah telur besar.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.5,
+        "lampu": 0.6
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Telur itu mereka makan. Setelahnya, tubuh keduanya berubah menjadi naga.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "KYAI & NYAI PASIR",
+        "catatan": [
+          "menemukan telur besar",
+          "tubuh berubah jadi naga",
+          "gerak mereka membentuk cekungan"
+        ]
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Anak mereka, Joko Lelung, mencari ke mana-mana. Lalu orang tuanya hadir lewat mimpi.",
+      "legenda": {
+        "judul": "JOKO LELUNG",
+        "catatan": [
+          "mencari orang tuanya",
+          "dikabari lewat mimpi",
+          "jangan dicari lagi"
+        ]
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Mereka minta telaga ini dijaga sebagai warisan. Bukti satu. Cekungan itu jadi telaga. Bukti dua. Tempat itu dinamai Telaga Pasir. Bukti tiga. Ada tradisi sesaji di telaga.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "sumur",
+          "label": "CEKUNGAN JADI TELAGA"
+        },
+        {
+          "n": 2,
+          "ikon": "nisan",
+          "label": "NAMA: TELAGA PASIR"
+        },
+        {
+          "n": 3,
+          "ikon": "lilin",
+          "label": "TRADISI SESAJI"
+        }
+      ]
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Sejak itu orang percaya, roh dua naga itu masih menjaga telaga.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: kedua naga memang masih menjaga telaga.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "PENJAGA GAIB",
+        "ikon": "hantu",
+        "catatan": "roh dua naga"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: ini cara orang dulu menjelaskan asal-usul telaga. Cekungan besar di lereng, dijelaskan lewat kisah dua naga.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "ASAL-USUL TELAGA",
+        "ikon": "sumur",
+        "catatan": "kisah untuk menjelaskan telaga",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Masuk akal. Tapi ceritanya sendiri punya banyak versi. Ada yang bilang mereka petani, ada yang bilang sedang mencari kayu.",
+      "stempel": "GUGUR"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori tiga: pesan menjaga telaga. Permintaan merawat warisan, supaya telaga tetap dihormati.",
+      "kartu": "TEORI 3",
+      "teori": {
+        "label": "PESAN MERAWAT",
+        "ikon": "buku",
+        "catatan": "telaga adalah warisan"
+      }
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Telur, naga, cekungan, telaga. Satu cerita yang menjelaskan sekaligus menjaga tempat itu.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Satu telaga, banyak versi",
+        "isi": "Inti sama: pasangan berubah jadi naga, telaga jadi warisan yang dijaga. Detailnya berbeda tiap penutur."
+      },
+      "peta": {
+        "judul": "Lereng Gunung Lawu",
+        "titik": "TELAGA SARANGAN"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Sekarang, lewat tengah malam. Telaga sunyi. Airnya tenang, terlalu tenang.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Lalu dari bawah air, terdengar bisikan... jangan cari kami. Cukup jaga rumah kami.",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.2,
+        "sekilas": "rumah"
+      }
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "Legenda Telaga Sarangan, Kisah Kyai dan Nyai Pasir (Good News From Indonesia)",
+      "url": "https://www.goodnewsfromindonesia.id/2025/02/12/legenda-telaga-sarangan-kisah-kyai-dan-nyai-pasir"
+    },
+    {
+      "nama": "Mitos Legenda Asal Usul Telaga Sarangan di Magetan (Good News From Indonesia)",
+      "url": "https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-legenda-asal-usul-telaga-sarangan-di-magetan-cerita-rakyat-dari-jawa-timur"
+    },
+    {
+      "nama": "Wisata Telaga Sarangan: Legenda, Mitos, Daya Tarik (detikJatim)",
+      "url": "https://www.detik.com/jatim/wisata/d-7163096/wisata-telaga-sarangan-legenda-mitos-daya-tarik-dan-harga-tiket/amp"
+    },
+    {
+      "nama": "Mitos Telaga Sarangan, Cerita Dua Naga (iNews)",
+      "url": "https://www.inews.id/news/nasional/mitos-telaga-sarangan-cerita-dua-naga-sampai-bisa-buat-hubungan-asmara-kandas"
+    },
+    {
+      "nama": "Kisah Legenda Naga di Telaga Sarangan (JatimTimes)",
+      "url": "https://jatimtimes.com/amp/baca/315302/20240629/165900/privacy"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau telaga memanggil... *kamu mencari?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Dua Naga Penjaga Telaga 🔎 Berkas Kasus #09 | Legenda Telaga Sarangan",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Benarkah dua naga masih menjaga sebuah telaga di lereng Gunung Lawu? Berkas Kasus #09 menelusuri legenda Telaga Sarangan dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Telaga Sarangan, Kisah Kyai dan Nyai Pasir (Good News From Indonesia)\n- Mitos Legenda Asal Usul Telaga Sarangan di Magetan (Good News From Indonesia)\n- Wisata Telaga Sarangan: Legenda, Mitos, Daya Tarik (detikJatim)\n- Mitos Telaga Sarangan, Cerita Dua Naga (iNews)\n- Kisah Legenda Naga di Telaga Sarangan (JatimTimes)\n\n#legenda #mitos #telagasarangan #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Dua naga penjaga telaga? 🔎 Berkas Kasus #09: legenda Telaga Sarangan.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu tahu ceritanya?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+      "Klaim: Kyai & Nyai Pasir makan telur besar lalu jadi naga; gerak mereka membentuk cekungan jadi telaga; nama Telaga Pasir; anak Joko Lelung mencari, orang tua hadir lewat mimpi minta telaga dijaga sebagai warisan; roh dua naga diyakini menjaga; ada tradisi sesaji/larung; versi berbeda (petani / mencari kayu).",
+      "Tanpa korban nyata/orang pribadi/tokoh agama; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; deskripsi & caption memuat baris dasar; Lawu pernah muncul di Pasar Setan (#06) tapi legenda dan tempat berbeda; 60 hari tanpa ulang terpenuhi."
+    ]
+  }
+}
