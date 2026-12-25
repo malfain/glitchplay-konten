@@ -1,0 +1,915 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Bigetron lawan Team Rey dan NAVI hadapi DreamMax di laga pembuka M8, 3 Januari",
+      "ringkasan": "Dua wakil Indonesia, Bigetron by Vitality (juara MPL ID S18) dan NAVI (runner-up), tampil di Swiss Stage M8 World Championship di Istanbul mulai 3 Januari 2027. Bigetron lawan Team Rey pukul 19.00 WIB, NAVI lawan DreamMax pukul 21.00 WIB; grand final 23 Januari.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Dua tim Indonesia ke M8 Istanbul, ini jadwal lawannya",
+        "tiga_detik": "Bigetron dan NAVI siap bikin Indonesia bangga!",
+        "layar": "WAKIL INDONESIA SIAP TEMPUR!",
+        "visual": "poster M8 dan logo Bigetron serta NAVI"
+      },
+      "hook_layar": "WAKIL INDONESIA SIAP TEMPUR!",
+      "judul_cover": "*BIGETRON* DAN *NAVI* SIAP BAWA INDONESIA JUARA DUNIA DI M8 ISTANBUL!",
+      "skor_viral": 9,
+      "jam_posting": "19:30",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Bigetron dan NAVI siap bikin Indonesia bangga!",
+        "M delapan World Championship digelar di Istanbul, Turki.",
+        "Swiss Stage jalan tanggal tiga sampai sepuluh Januari.",
+        "Bigetron juara MPL ID Season delapan belas, NAVI runner up.",
+        "Hari pertama, Bigetron lawan Team Rey dari Malaysia.",
+        "Mainnya tanggal tiga Januari jam tujuh malam WIB.",
+        "NAVI nyusul jam sembilan malam lawan DreamMax dari Amerika.",
+        "Knockout Stage empat belas sampai sembilan belas Januari.",
+        "Grand final dua puluh tiga Januari di Ora Arena.",
+        "Siapin cemilan dan tag squad kamu yang jago MLBB!",
+        "Dukung terus, biar Indonesia bangga lagi!"
+      ],
+      "subtitle": [
+        "Bigetron dan NAVI siap bikin Indonesia bangga!",
+        "M8 World Championship digelar di Istanbul, Turki.",
+        "Swiss Stage jalan tanggal 3 sampai 10 Januari.",
+        "Bigetron juara MPL ID Season 18, NAVI runner-up.",
+        "Hari pertama, Bigetron lawan Team Rey dari Malaysia.",
+        "Mainnya tanggal 3 Januari jam 19.00 WIB.",
+        "NAVI nyusul jam 21.00 lawan DreamMax dari Amerika.",
+        "Knockout Stage 14 sampai 19 Januari.",
+        "Grand final 23 Januari di Ora Arena.",
+        "Siapin cemilan dan tag squad kamu yang jago MLBB!",
+        "Dukung terus, biar Indonesia bangga lagi!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BTR & NAVI KE M8!",
+          "visual": "logo tim"
+        },
+        {
+          "t": "0:06",
+          "teks": "ISTANBUL, 3-10 JAN",
+          "visual": "peta Turki"
+        },
+        {
+          "t": "0:13",
+          "teks": "BTR VS TEAM REY",
+          "visual": "versus"
+        },
+        {
+          "t": "0:19",
+          "teks": "NAVI VS DREAMMAX",
+          "visual": "versus"
+        },
+        {
+          "t": "0:25",
+          "teks": "GRAND FINAL 23 JAN",
+          "visual": "piala"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A packed esports arena with blue and pink stage lights and a huge screen, cheering fans waving flags, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "Istanbul skyline at dusk with the Bosphorus and glowing mosques, travel photo, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "Two teams of young gamers facing each other on a stage with gaming laptops, dramatic lights, no real person likeness, no text"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "Close-up of a gamer's hands on a smartphone playing a MOBA, neon lighting, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A golden trophy on a pedestal under spotlights in a dark arena, smoke effects, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends gathered on a sofa watching an esports match on TV with snacks, cozy room, no text"
+        }
+      ],
+      "caption": "Bigetron dan NAVI siap bikin Indonesia bangga! 🇮🇩 M8 World Championship Mobile Legends MLBB digelar di Istanbul, Turki. Swiss Stage berlangsung 3 sampai 10 Januari 2027. Bigetron by Vitality, juara MPL ID Season 18, buka langkah lawan Team Rey dari Malaysia pada 3 Januari pukul 19.00 WIB. NAVI, runner-up MPL ID, menyusul pukul 21.00 WIB lawan DreamMax dari Amerika. Knockout Stage 14 sampai 19 Januari dan grand final 23 Januari. Kamu jagoin siapa? Tag temen nobar kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mlbb",
+        "#m8worldchampionship",
+        "#bigetron",
+        "#navi",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "esports.id",
+          "url": "https://www.esports.id/read/m8-world-championship-jadwal-bigetron-dan-navi-di-swiss-stage-serta-cara-nonton-20265"
+        },
+        {
+          "nama": "Katadata",
+          "url": "https://katadata.co.id/lifestyle/varia/6b2b53c87f966/jadwal-m8-mlbb-2027-jam-main-btr-dan-navi-link-live-streaming"
+        },
+        {
+          "nama": "Berita Nasional",
+          "url": "https://beritanasional.com/detail/162671/jadwal-m8-world-championship-2027-bigetron-hadapi-team-rey-navi-lawan-dreammax-esports"
+        },
+        {
+          "nama": "Bigetron",
+          "url": "https://www.bigetron.gg/news/road-to-m8-bigetron-by-vitality-buka-langkah-lawan-team-rey-di-istanbul--cmxylrw083px8nu1zzt469u7t"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset bantu nobar M8 dengar teriakan caster dan suara pertandingan lebih jelas."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "Deathloop jadi game misteri ke-10 dari Epic, boleh diklaim sampai 26 Desember",
+      "ringkasan": "Deathloop jadi game misteri hari ke-10 Epic Games Store dan gratis diklaim sampai Sabtu 26 Desember pukul 11 pagi waktu Timur AS (23.00 WIB). Harga normalnya 59,99 dolar, dan Epic pernah membagikannya Juni 2025.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Deathloop gratis di Epic, klaim sebelum malam ini",
+        "tiga_detik": "Deathloop gratis hari ini, tapi cuma sebentar!",
+        "layar": "GRATIS SAMPAI MALAM INI!",
+        "visual": "logo Epic dan keyart Deathloop"
+      },
+      "hook_layar": "GRATIS SAMPAI MALAM INI!",
+      "judul_cover": "*DEATHLOOP GRATIS* DI EPIC GAMES STORE, KLAIM SEBELUM LEWAT, GAMER WAJIB SIKAT!",
+      "skor_viral": 8,
+      "jam_posting": "12:00",
+      "durasi_detik": 28,
+      "naskah_vo": [
+        "Deathloop gratis hari ini, tapi cuma sebentar!",
+        "Epic Games Store lagi bagi game misteri tiap hari.",
+        "Hadiah hari kesepuluh jatuh ke Deathloop.",
+        "Batas klaim Sabtu dua puluh enam Desember, jam sebelas malam WIB.",
+        "Sekali klaim, game-nya jadi milikmu selamanya.",
+        "Harga normalnya sekitar enam puluh dolar, lumayan banget!",
+        "Epic pernah bagi game ini di Juni dua ribu dua puluh lima.",
+        "Jadi cek perpustakaan kamu dulu ya!",
+        "Tag temen yang hobi game gratisan!",
+        "Jangan sampai Deathloop lewat, klaim sekarang!"
+      ],
+      "subtitle": [
+        "Deathloop gratis hari ini, tapi cuma sebentar!",
+        "Epic Games Store lagi bagi game misteri tiap hari.",
+        "Hadiah hari kesepuluh jatuh ke Deathloop.",
+        "Batas klaim Sabtu 26 Desember, jam 23.00 WIB.",
+        "Sekali klaim, game-nya jadi milikmu selamanya.",
+        "Harga normalnya sekitar 60 dolar, lumayan banget!",
+        "Epic pernah bagi game ini di Juni 2025.",
+        "Jadi cek perpustakaan kamu dulu ya!",
+        "Tag temen yang hobi game gratisan!",
+        "Jangan sampai Deathloop lewat, klaim sekarang!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DEATHLOOP GRATIS!",
+          "visual": "keyart"
+        },
+        {
+          "t": "0:07",
+          "teks": "GAME MISTERI #10",
+          "visual": "kotak misteri"
+        },
+        {
+          "t": "0:12",
+          "teks": "BATAS 23.00 WIB",
+          "visual": "jam"
+        },
+        {
+          "t": "0:17",
+          "teks": "MILIK SELAMANYA",
+          "visual": "perpustakaan game"
+        },
+        {
+          "t": "0:22",
+          "teks": "CEK DULU PUNYA ATAU BELUM",
+          "visual": "daftar game"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Deathloop",
+          "prompt": "A stylish retro-futuristic 1960s spy shooter scene on a foggy island, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A glowing wrapped gift box on a gaming PC desk with RGB lights, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Deathloop",
+          "trailer": true,
+          "prompt": "A stylish gunman in a retro suit in a neon-lit alley, no real person likeness, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Deathloop",
+          "prompt": "A gamer smiling at a PC monitor showing a game library, evening room, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A clock showing late evening next to a laptop with a download progress bar, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Deathloop",
+          "prompt": "Two friends high-fiving at a gaming desk, bright mood, no text"
+        }
+      ],
+      "caption": "Deathloop gratis hari ini, tapi cuma sebentar! 🎁 Epic Games Store membagikan Deathloop sebagai game misteri hari ke-10 holiday sale. Klaim sampai Sabtu 26 Desember pukul 23.00 WIB, dan game-nya jadi milikmu selamanya. Harga normalnya sekitar 60 dolar. Catatan: Epic pernah membagikan game ini di Juni 2025, jadi cek dulu perpustakaan kamu. Kamu sudah klaim belum? Tag temen yang hobi game gratisan!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#deathloop",
+        "#epicgames",
+        "#gamegratis",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/10th-Epic-Games-Store-mystery-free-game-for-Christmas-Day-2026-may-be-an-AAA-hit.1488076.0.html"
+        },
+        {
+          "nama": "SavePoint",
+          "url": "https://savepointmag.com/2026/12/25/epic-games-store-free-game-deathloop-december-26/"
+        },
+        {
+          "nama": "GameBeacon",
+          "url": "https://gamebeacon.co/deathloop-free-epic-games-store-christmas-mystery-game-how-to-claim/"
+        },
+        {
+          "nama": "Happy Gamer",
+          "url": "https://happygamer.com/deathloop-free-epic-games-store-december-26-201112/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse wireless nyaman buat main shooter PC seperti Deathloop."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Valve rilis 67 item liburan di Deadlock, mode ranked jadi kacau",
+      "ringkasan": "Valve merilis 67 item bertema liburan gratis di Deadlock lewat Broker, masing-masing dengan debuff acak. Beberapa item, seperti Christmas Truce yang mengubah peluru jadi bola salju tanpa damage, disebut mengacaukan mode ranked.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Callout",
+      "hook": {
+        "judul": "Item liburan Deadlock bikin ranked auto chaos",
+        "tiga_detik": "Valve bikin ranked Deadlock jadi kacau gara-gara item liburan!",
+        "layar": "RANKED DEADLOCK KACAU?!",
+        "visual": "cuplikan Deadlock dengan efek salju"
+      },
+      "hook_layar": "RANKED DEADLOCK KACAU?!",
+      "judul_cover": "VALVE BAGI *67 ITEM LIBURAN* DI DEADLOCK, MODE *RANKED* AUTO KACAU BALAU!",
+      "skor_viral": 7,
+      "jam_posting": "16:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Valve bikin ranked Deadlock jadi kacau gara-gara item liburan!",
+        "Mereka rilis enam puluh tujuh item bertema liburan.",
+        "Item ini dijual si Broker yang balik lagi.",
+        "Setiap item punya debuff acak, makin seru makin chaos.",
+        "Ada item Christmas Truce, peluru berubah jadi bola salju.",
+        "Bola salju itu nggak kasih damage dan nggak menerima damage.",
+        "Itemnya ada di match biasa dan ranked.",
+        "Banyak pemain bilang keseimbangan ranked jadi berantakan.",
+        "Valve bilang Broker bisa balik akhir pekan kalau peminatnya tinggi.",
+        "Menurut kamu, kacau atau malah seru?",
+        "Tag squad kamu, siapa yang bikin ranked makin kacau?"
+      ],
+      "subtitle": [
+        "Valve bikin ranked Deadlock jadi kacau gara-gara item liburan!",
+        "Mereka rilis 67 item bertema liburan.",
+        "Item ini dijual si Broker yang balik lagi.",
+        "Setiap item punya debuff acak, makin seru makin chaos.",
+        "Ada item Christmas Truce, peluru berubah jadi bola salju.",
+        "Bola salju itu nggak kasih damage dan nggak menerima damage.",
+        "Itemnya ada di match biasa dan ranked.",
+        "Banyak pemain bilang keseimbangan ranked jadi berantakan.",
+        "Valve bilang Broker bisa balik akhir pekan kalau peminatnya tinggi.",
+        "Menurut kamu, kacau atau malah seru?",
+        "Tag squad kamu, siapa yang bikin ranked makin kacau?"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DEADLOCK NATALAN",
+          "visual": "salju"
+        },
+        {
+          "t": "0:06",
+          "teks": "67 ITEM GRATIS",
+          "visual": "daftar item"
+        },
+        {
+          "t": "0:13",
+          "teks": "DEBUFF ACAK",
+          "visual": "efek"
+        },
+        {
+          "t": "0:19",
+          "teks": "PELURU JADI BOLA SALJU",
+          "visual": "bola salju"
+        },
+        {
+          "t": "0:26",
+          "teks": "RANKED KACAU?",
+          "visual": "tanda tanya"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Deadlock",
+          "prompt": "A snowy futuristic city street with colorful holiday lights and a chaotic hero shooter battle, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Deadlock",
+          "prompt": "A mysterious merchant stall glowing in a dark alley with Christmas decorations, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "Snowballs flying across a snowy battlefield like bullets, playful cinematic scene, no text"
+        },
+        {
+          "kalimat": 6,
+          "game": "Deadlock",
+          "trailer": true,
+          "prompt": "A competitive match scoreboard on a PC monitor in a dark room, tense mood, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A frustrated gamer with hands on head in front of a gaming PC, no real person likeness, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends laughing together in a gaming room with a Christmas tree, no text"
+        }
+      ],
+      "caption": "Valve bikin ranked Deadlock jadi kacau gara-gara item liburan! ❄️ Update liburan Deadlock menghadirkan 67 item bertema liburan lewat Broker, masing-masing dengan debuff acak. Salah satunya Christmas Truce yang mengubah peluru jadi bola salju tanpa damage. Item itu tersedia di match biasa dan ranked, jadi banyak pemain bilang keseimbangan ranked berantakan. Valve disebut membuka peluang Broker kembali di akhir pekan kalau peminatnya tinggi. Kamu tim kacau-tapi-seru atau tim ranked serius? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#deadlock",
+        "#valve",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Kotaku (via NewsBreak)",
+          "url": "https://www.newsbreak.com/kotaku-399763957/5088181825529-valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-game-s-ranked-mode"
+        },
+        {
+          "nama": "TLDR Daily News",
+          "url": "https://tldrdailynews.com/news/technology/gaming/valve-launches-67-item-christmas-update-in-deadlock-disrupting-ranked-play-wh1kvvx9l4"
+        },
+        {
+          "nama": "News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/valves-67-christmas-items-wreak-havoc-on-deadlocks-ranked-mode-62f36ff9"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Mouse responsif membantu aim lebih presisi saat main Deadlock di PC."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Genshin Impact 7.4 diperkirakan rilis 27 Januari, bocoran sebut Lantern Rite",
+      "ringkasan": "Bocoran menyebut Genshin Impact Versi 7.4 diperkirakan rilis 27 Januari 2027 dengan festival Liyue Lantern Rite, karakter bintang lima Pingmo, dan buff untuk karakter Liyue. HoYoverse belum mengumumkan resmi.",
+      "status_fakta": "rumor",
+      "hook_formula": "If This Then Watch",
+      "hook": {
+        "judul": "Bocoran Genshin 7.4: Lantern Rite balik, tapi belum resmi",
+        "tiga_detik": "Bocoran Genshin Impact tujuh koma empat sudah beredar!",
+        "layar": "BOCORAN 7.4, BELUM RESMI!",
+        "visual": "poster Lantern Rite Liyue"
+      },
+      "hook_layar": "BOCORAN 7.4, BELUM RESMI!",
+      "judul_cover": "BOCORAN *GENSHIN 7.4* SEBUT *LANTERN RITE* BALIK LAGI, TAPI MASIH RUMOR!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "durasi_detik": 29,
+      "naskah_vo": [
+        "Bocoran Genshin Impact tujuh koma empat sudah beredar!",
+        "Ingat, ini masih rumor dan belum resmi.",
+        "Versi tujuh koma empat diperkirakan rilis dua puluh tujuh Januari.",
+        "Katanya festival Lantern Rite Liyue balik lagi.",
+        "Karakter bintang lima baru dikabarkan bernama Pingmo.",
+        "Dia disebut berelemen Hydro dan berasal dari Liyue.",
+        "Ada juga bocoran buff untuk karakter Liyue.",
+        "Skin baru Xiao dan Yanfei ikut dikabarkan hadir.",
+        "Semua ini belum dikonfirmasi HoYoverse.",
+        "Tunggu livestream resmi buat kepastiannya.",
+        "Tag temen Traveler kamu, siapkan primogem buat bocoran ini!"
+      ],
+      "subtitle": [
+        "Bocoran Genshin Impact 7.4 sudah beredar!",
+        "Ingat, ini masih rumor dan belum resmi.",
+        "Versi 7.4 diperkirakan rilis 27 Januari.",
+        "Katanya festival Lantern Rite Liyue balik lagi.",
+        "Karakter bintang lima baru dikabarkan bernama Pingmo.",
+        "Dia disebut berelemen Hydro dan berasal dari Liyue.",
+        "Ada juga bocoran buff untuk karakter Liyue.",
+        "Skin baru Xiao dan Yanfei ikut dikabarkan hadir.",
+        "Semua ini belum dikonfirmasi HoYoverse.",
+        "Tunggu livestream resmi buat kepastiannya.",
+        "Tag temen Traveler kamu, siapkan primogem buat bocoran ini!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "BOCORAN GENSHIN 7.4",
+          "visual": "Liyue"
+        },
+        {
+          "t": "0:06",
+          "teks": "MASIH RUMOR!",
+          "visual": "tanda peringatan"
+        },
+        {
+          "t": "0:11",
+          "teks": "RILIS ±27 JANUARI",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:17",
+          "teks": "KARAKTER BARU: PINGMO",
+          "visual": "karakter"
+        },
+        {
+          "t": "0:25",
+          "teks": "TUNGGU LIVESTREAM",
+          "visual": "layar"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Genshin Impact",
+          "prompt": "A glowing paper lantern festival over a harbor at night in a fantasy Chinese-inspired port, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A calendar page with a circled late-January date next to a floating lantern, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Genshin Impact",
+          "trailer": true,
+          "prompt": "Hundreds of red lanterns rising into a starry sky above mountains, no text"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A mysterious fantasy figure with water magic silhouetted by a blue glow, no real person likeness, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Two stylish festival outfits on mannequins under warm lantern light, no text"
+        },
+        {
+          "kalimat": 10,
+          "prompt": "Friends gaming on phones and a laptop together at night, cozy mood, no text"
+        }
+      ],
+      "caption": "Bocoran Genshin Impact 7.4 sudah beredar! 🏮 Ingat, semua ini masih rumor dari kebocoran dan belum diumumkan HoYoverse. Versi 7.4 diperkirakan rilis 27 Januari 2027 dan dikaitkan dengan festival Liyue Lantern Rite. Karakter bintang lima baru dikabarkan bernama Pingmo (Madame Ping), disebut berelemen Hydro. Bocoran lain menyebut buff untuk karakter Liyue seperti Hu Tao, Ganyu, Yelan, dan Keqing, serta skin baru Xiao dan Yanfei. Tanggal, karakter, dan detail bisa berubah, jadi tunggu livestream resmi. Kamu pengin siapa di banner nanti? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#genshinimpact",
+        "#genshin74",
+        "#lanternrite",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/esports/genshin-impact-7-4-lantern-rite-new-characters-skins-leaked"
+        },
+        {
+          "nama": "GuruGamer",
+          "url": "https://gurugamer.com/pc-console/genshin-impact-version-7-4-leak-roundup-nine-liyue-characters-rumored-for-buffs-27687"
+        },
+        {
+          "nama": "ShowGamer",
+          "url": "https://showgamer.com/en/guides/9728-bannery-genshin-impact-7-4-novye-personazhi-rerany-i-slivy"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset bikin musik Lantern Rite dan voice line karakter makin terasa."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Fable punya tanggal rilis 23 Februari 2027, akses awal mulai 18 Februari",
+      "ringkasan": "Fable dari Playground Games dijadwalkan rilis 23 Februari 2027, dengan akses awal 18 Februari untuk edisi premium dan tersedia di Game Pass hari pertama.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Fable akhirnya punya tanggal rilis, ini detailnya",
+        "tiga_detik": "Fable akhirnya punya tanggal rilis resmi!",
+        "layar": "FABLE PUNYA TANGGAL!",
+        "visual": "trailer Fable"
+      },
+      "hook_layar": "FABLE PUNYA TANGGAL!",
+      "judul_cover": "*FABLE* AKHIRNYA PUNYA TANGGAL RILIS, TINGGAL HITUNG MINGGU LAGI!",
+      "skor_viral": 7,
+      "jam_posting": "08:00",
+      "durasi_detik": 29,
+      "naskah_vo": [
+        "Fable akhirnya punya tanggal rilis resmi!",
+        "Rilisnya dua puluh tiga Februari dua ribu dua puluh tujuh.",
+        "Sebelumnya, Fable sempat ditargetkan akhir dua ribu dua puluh enam.",
+        "Jadwalnya akhirnya didorong ke tahun depan.",
+        "Platformnya Xbox Series, PC, dan PS lima.",
+        "Edisi premium dapat akses awal mulai delapan belas Februari.",
+        "Buat pelanggan Game Pass, game ini tersedia di hari pertama.",
+        "Halaman pre purchase juga sudah ada di Steam.",
+        "Kamu beli langsung atau tunggu Game Pass?",
+        "Tag temen yang nungguin Fable dari dulu!"
+      ],
+      "subtitle": [
+        "Fable akhirnya punya tanggal rilis resmi!",
+        "Rilisnya 23 Februari 2027.",
+        "Sebelumnya, Fable sempat ditargetkan akhir 2026.",
+        "Jadwalnya akhirnya didorong ke tahun depan.",
+        "Platformnya Xbox Series, PC, dan PS5.",
+        "Edisi premium dapat akses awal mulai 18 Februari.",
+        "Buat pelanggan Game Pass, game ini tersedia di hari pertama.",
+        "Halaman pre-purchase juga sudah ada di Steam.",
+        "Kamu beli langsung atau tunggu Game Pass?",
+        "Tag temen yang nungguin Fable dari dulu!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FABLE: 23 FEB 2027",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:06",
+          "teks": "SEMPAT DITUNDA",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:13",
+          "teks": "XBOX, PC, PS5",
+          "visual": "logo platform"
+        },
+        {
+          "t": "0:19",
+          "teks": "AKSES AWAL 18 FEB",
+          "visual": "edisi premium"
+        },
+        {
+          "t": "0:25",
+          "teks": "DAY ONE GAME PASS",
+          "visual": "logo"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Fable",
+          "prompt": "A storybook fantasy village on a green hill with a glowing castle at sunrise, cinematic, no text"
+        },
+        {
+          "kalimat": 1,
+          "game": "Fable",
+          "trailer": true,
+          "prompt": "A magical fairytale forest path with glowing flowers, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A calendar with pages flipping toward February, soft light, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Fable",
+          "prompt": "A hero in a fantasy cloak looking over a vast kingdom, no real person likeness, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Fable",
+          "prompt": "A gamer in a cozy room with a game library on a monitor, no text"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Friends excitedly pointing at a screen together, bright mood, no text"
+        }
+      ],
+      "caption": "Fable akhirnya punya tanggal rilis resmi! 🗡️ Game RPG fantasi dari Playground Games ini dijadwalkan rilis 23 Februari 2027 untuk Xbox Series X|S, PC, dan PS5. Edisi premium mendapat akses awal mulai 18 Februari 2027, dan Fable tersedia di Game Pass sejak hari pertama. Sebelumnya game ini sempat ditargetkan akhir 2026 lalu didorong ke 2027. Halaman pre-purchase sudah ada di Steam. Kamu beli langsung atau tunggu Game Pass? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fable",
+        "#playgroundgames",
+        "#xboxgamepass",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam",
+          "url": "https://store.steampowered.com/app/2769570/Fable/"
+        },
+        {
+          "nama": "Push Square",
+          "url": "https://www.pushsquare.com/games/ps5/fable"
+        },
+        {
+          "nama": "Zero1 Gaming",
+          "url": "https://zero1gaming.io/games/fable-2027"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset bikin musik dan dunia fantasi Fable lebih imersif."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "PlatinumGames hentikan sementara Project G.G. milik Hideki Kamiya",
+      "ringkasan": "PlatinumGames mengonfirmasi lewat roundtable 23 Desember 2026 bahwa Project G.G. ditangguhkan, bukan dibatalkan. Studio menyebut kesulitan menaikkan skala produksi dan proyek lain yang jadi prioritas.",
+      "status_fakta": "resmi",
+      "judul_cover": "PROJECT G.G. KAMIYA *RESMI DITANGGUHKAN*, BELUM DIBATALKAN!",
+      "hook_layar": "NASIB GAME KAMIYA!",
+      "skor_viral": 6,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A lone superhero silhouette standing on a rooftop at dusk with a paused hourglass-like glow in the sky, comic book style, no text"
+        },
+        "lingkaran": {
+          "prompt": "A game developer studio desk with concept art sketches and a pause symbol glow, no real person likeness, no text"
+        }
+      },
+      "caption": "Nasib game terakhir Hideki Kamiya di PlatinumGames akhirnya jelas! 🦸 Lewat roundtable studio yang terbit 23 Desember 2026, PlatinumGames mengonfirmasi Project G.G. ditangguhkan. Statusnya ditangguhkan, bukan dibatalkan. CEO Atsushi Inaba menyebut proyek ini dibangun dengan cara kerja lama studio dan kewalahan saat banyak tantangan baru datang bersamaan. Wakil presiden Takao Yamane menambahkan ada proyek lain yang muncul di waktu hampir sama dan jadi prioritas. Yamane juga tidak menutup kemungkinan Project G.G. dilanjutkan suatu hari nanti, tapi belum ada rencana pasti. Buat fans, ini kabar pahit karena game superhero ini sudah diumumkan sejak 2020. Kamu masih berharap Project G.G. hidup lagi? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#projectgg",
+        "#platinumgames",
+        "#hidekikamiya",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "GamesRadar",
+          "url": "https://www.gamesradar.com/games/action/after-6-years-of-silence-development-has-been-paused-on-devil-may-cry-creator-hideki-kamiyas-final-project-at-platinumgames-but-devs-say-never-say-never-on-its-completion/"
+        },
+        {
+          "nama": "TheGamer",
+          "url": "https://www.thegamer.com/hideki-kamiyas-final-platinum-games-project-is-on-hold/"
+        },
+        {
+          "nama": "KitGuru",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/platinumgames-confirms-project-gg-has-been-put-on-hold-after-years-of-silence/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset nyaman buat nostalgia main game action buatan Platinum."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Limited Run Games batalkan rilis fisik Castlevania: Rondo of Blood dan Hellblade 2",
+      "ringkasan": "Limited Run Games lewat pembaruan produk 21 Desember 2026 membatalkan edisi fisik Castlevania: Rondo of Blood TurboDuo, dan menyatakan tidak ada rencana merilis fisik Hellblade 2 maupun G.I. Joe: Wrath of Cobra.",
+      "status_fakta": "resmi",
+      "judul_cover": "RILIS FISIK *RONDO OF BLOOD* DAN *HELLBLADE 2* RESMI BATAL!",
+      "hook_layar": "KOLEKTOR KECEWA BERAT!",
+      "skor_viral": 6,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Senua's Saga: Hellblade II",
+          "n": 0,
+          "prompt": "A dark misty Nordic landscape with a lone warrior silhouette, cinematic, no text"
+        },
+        "lingkaran": {
+          "prompt": "A shelf of physical video game cases with one empty slot, collector room, no text"
+        }
+      },
+      "caption": "Kolektor game fisik, siapin hati! 💔 Limited Run Games lewat pembaruan produk 21 Desember 2026 mengonfirmasi pembatalan edisi fisik Castlevania: Rondo of Blood untuk TurboDuo, proyek yang diumumkan sejak 2021. Perusahaan menyebut tidak punya cukup kapasitas untuk pengujian ekstensif yang dibutuhkan. Untuk Senua's Saga: Hellblade II dan G.I. Joe: Wrath of Cobra, mereka menyatakan tidak ada rencana menerbitkan salinan fisik. Alasan khusus untuk dua judul itu tidak dijelaskan. Pembatalan Rondo of Blood hanya menyangkut edisi fisik TurboDuo, dan gamenya sebelumnya sudah ada di koleksi Castlevania Requiem untuk PlayStation 4. Kamu tim fisik atau digital? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#limitedrungames",
+        "#castlevania",
+        "#hellblade2",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Siliconera",
+          "url": "https://www.siliconera.com/limited-run-games-cancels-castlevania-rondo-of-blood-hellblade-2/"
+        },
+        {
+          "nama": "KitGuru",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/previously-announced-hellblade-2-physical-release-has-officially-been-cancelled/"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/limited-run-games-castlevania-rondo-of-blood-hellblade-2-physical-release-cancellations/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Headset nyaman buat main ulang game klasik koleksi digital."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Microsoft batasi Gamerscore game pendek di 250 dan siapkan achievement senyap",
+      "ringkasan": "Aturan achievement baru Xbox, menurut laporan TrueAchievements dan Pure Xbox, membatasi game berformat pendek di 250 Gamerscore tetap dan memperkenalkan silent achievements untuk game dari studio yang belum dikenal atau genre tertentu.",
+      "status_fakta": "resmi",
+      "judul_cover": "*XBOX* BATASI GAME PENDEK *250 GAMERSCORE*, ADA ACHIEVEMENT SENYAP!",
+      "hook_layar": "AWAS GAMERSCORE ABAL-ABAL!",
+      "skor_viral": 5,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A game controller with a glowing trophy icon and floating score numbers, green and black tones, no text"
+        },
+        "lingkaran": {
+          "prompt": "A silhouette of a locked golden trophy behind frosted glass, no text"
+        }
+      },
+      "caption": "Para pemburu achievement, ada aturan baru! 🏅 Menurut laporan TrueAchievements dan Pure Xbox yang merujuk dokumen pengembang Microsoft, game berformat pendek akan dibatasi tetap di 250 Gamerscore dan tidak bisa menambah achievement setelah rilis. Game berformat panjang tetap mulai dari 1.000 Gamerscore dengan batas seumur hidup 5.000. Ada juga silent achievements: unlock tanpa notifikasi dan tanpa tambahan Gamerscore, dipakai untuk game dari studio asing atau genre yang dianggap terlalu ramai. Microsoft juga disebut menghentikan achievement ganda untuk game identik di Xbox dan PC. Detail dan alasan klasifikasinya masih berupa laporan, bukan pengumuman tunggal resmi. Kamu setuju dengan aturan ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#xbox",
+        "#gamerscore",
+        "#achievement",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "TrueAchievements",
+          "url": "https://www.trueachievements.com/news/new-xbox-achievement-rules-250-gamerscore-cap-silent-achievements"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/two-more-big-updates-are-coming-to-xbox-achievements"
+        },
+        {
+          "nama": "XboxAchievements",
+          "url": "https://www.xboxachievements.com/news/xbox-achievements-changes-new-guidelines-small-games-250g-cap/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Aksesori tambahan buat pemburu achievement di PC."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Gangguan login konsol Microsoft 22 Desember disebut karena server tidak sinkron",
+      "ringkasan": "Layanan online Xbox sempat gangguan sign-in pada 22 Desember 2026 selama sekitar enam setengah jam. Xbox Support menyebut penyebabnya syncing error di server; CTO menyebut sebagian server cloud tidak sinkron, dan tidak ada bukti peretasan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*XBOX LIVE* DOWN ENAM JAM, PENYEBABNYA *SERVER TIDAK SINKRON*!",
+      "hook_layar": "KENAPA XBOX LIVE DOWN?",
+      "skor_viral": 5,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A game console with a red error light in a dark living room, TV showing a blank screen, no text"
+        },
+        "lingkaran": {
+          "prompt": "Rows of server racks with blinking lights in a data center, blue tone, no text"
+        }
+      },
+      "caption": "Kenapa Xbox Live mendadak down 22 Desember lalu? Akhirnya ada penjelasannya. 🔌 Pemain di konsol, PC, dan Xbox Cloud Gaming sempat tidak bisa sign-in, dan gangguan berlangsung sekitar enam setengah jam sebelum layanan pulih. Xbox Support menyebut penyebabnya syncing error di server mereka. CTO Scott Van Vliet menambahkan bahwa sebagian server cloud yang menjalankan layanan Xbox tidak sinkron satu sama lain, sehingga pemain sulit sign-in atau main online. Ia juga menyebut layanan lisensi di luar Xbox sebagai pemicu. Microsoft belum menjelaskan detail teknis errornya dan jumlah pemain yang terdampak. Dari sumber yang ada, tidak ada bukti ini serangan peretasan. Kamu kena imbasnya waktu itu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#xbox",
+        "#xboxlive",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "The Next Web",
+          "url": "https://thenextweb.com/news/xbox-live-outage-sign-in-syncing-error"
+        },
+        {
+          "nama": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-beginning-to-recover-as-support-team-issues-official-statement"
+        },
+        {
+          "nama": "God Is a Geek",
+          "url": "https://godisageek.com/2026/12/xbox-live-outage-fixed-server-syncing/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Aksesori tambahan buat setup gaming PC saat konsol bermasalah."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Night Delivery, horor Chilla's Art, hadir di Switch dan Switch 2 dengan ending baru",
+      "ringkasan": "Night Delivery, game horor Chilla's Art yang awalnya rilis di Steam 2021, rilis 24 Desember 2026 untuk Switch dan Switch 2 di eShop Jepang dengan ending baru dan koleksi maskot. Harga 990 yen, diskon peluncuran 690 yen.",
+      "status_fakta": "resmi",
+      "judul_cover": "*NIGHT DELIVERY* HOROR CHILLA'S ART MENDARAT DI SWITCH, ADA ENDING BARU!",
+      "hook_layar": "HOROR BARU DI SWITCH!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Night Delivery",
+          "n": 0,
+          "prompt": "A dim empty convenience-store-like street at night with a single flickering light, Japanese horror mood, no text"
+        },
+        "lingkaran": {
+          "game": "Night Delivery",
+          "n": 1,
+          "prompt": "A small creepy delivery truck on a dark road, no text"
+        }
+      },
+      "caption": "Horor Jepang ala Chilla's Art mendarat di konsol Nintendo! 👻 Night Delivery rilis 24 Desember 2026 untuk Switch dan Switch 2. Game ini adalah port dari versi Steam tahun 2021 yang diterbitkan Regista. Versi konsol menambahkan ending baru dan koleksi maskot yang tidak ada di PC. Versi Switch 2 mendukung output video 120 Hz. Harganya 990 yen, dengan diskon peluncuran jadi 690 yen sampai 14 Februari. Untuk sekarang rilisnya baru di eShop Jepang, belum ada tanggal untuk Amerika Utara atau Eropa. Save data dan DLC tidak dibawa antara versi Switch dan Switch 2. Kamu berani main horor ini sendirian? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#nightdelivery",
+        "#chillasart",
+        "#gamehoror",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Pro-Gamer.gg",
+          "url": "https://pro-gamer.gg/night-delivery-switch-2-release/"
+        },
+        {
+          "nama": "Nintendo Blast",
+          "url": "https://www.nintendoblast.com.br/2026/12/night-delivery-lancado-switch-switch-2japao-final-inedito.html"
+        },
+        {
+          "nama": "Universo Nintendo",
+          "url": "https://universonintendo.com/night-delivery-chega-ao-switch-2-e-switch-no-japao-com-final-inedito/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Aksesori tambahan buat setup game, termasuk saat main versi Steam-nya di PC."
+        }
+      ]
+    }
+  ]
+}
