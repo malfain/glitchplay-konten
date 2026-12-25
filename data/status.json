@@ -68,8 +68,8 @@
     },
     "editor": {
       "status": "selesai",
-      "aktivitas": "5 reel terjadwal",
-      "t": "2026-12-25T07:36:00+07:00"
+      "aktivitas": "3 terjadwal, 2 dobel, 1 perlu dicek",
+      "t": "2026-12-25T18:33:21+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-25T18:33:21+07:00",
+      "agen": "editor",
+      "pesan": "3 terjadwal, 2 dobel, 1 perlu dicek"
+    },
     {
       "t": "2026-12-25T12:21:49+07:00",
       "agen": "gk_animator",
@@ -457,13 +462,8 @@
       "t": "2026-12-25T04:23:10+07:00",
       "agen": "asisten",
       "pesan": "Render video 3/3: Para Nabi Eps 36: Nabi 'Isa a.s.: "
-    },
-    {
-      "t": "2026-12-25T04:16:24+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Para Nabi Eps 35: Maryam dan kelah"
     }
   ],
-  "updated_at": "2026-12-25T12:21:49+07:00",
+  "updated_at": "2026-12-25T18:33:21+07:00",
   "kesimpulan_t": "2026-12-25T06:14:15+07:00"
 }
