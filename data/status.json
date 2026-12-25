@@ -56,9 +56,9 @@
       "t": "2026-12-25T06:14:05+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-25T06:05:59+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-26",
+      "t": "2026-12-26T05:12:41+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -162,6 +162,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T05:12:41+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-26"
+    },
     {
       "t": "2026-12-26T05:10:40+07:00",
       "agen": "bos",
@@ -456,13 +461,8 @@
       "t": "2026-12-25T05:12:27+07:00",
       "agen": "asisten",
       "pesan": "Render video 1/2: 5 fakta seru ikan: insang, gurat s"
-    },
-    {
-      "t": "2026-12-25T05:12:24+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-25"
     }
   ],
-  "updated_at": "2026-12-26T05:10:40+07:00",
+  "updated_at": "2026-12-26T05:12:41+07:00",
   "kesimpulan_t": "2026-12-26T05:10:40+07:00"
 }
