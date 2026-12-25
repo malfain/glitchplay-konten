@@ -144,7 +144,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/glitch-01-rimba-keeper-of-borneo-game-indonesia-so.mp4",
       "poster": "video/2026-12-25/01-rimba-keeper-of-borneo-game-indonesia-so.jpg",
       "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "6ba0dff7-2724-467e-87b9-7f2ba873e2bb",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -285,7 +291,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/glitch-02-destiny-rising-resmi-ditutup-21-februari.mp4",
       "poster": "video/2026-12-25/02-destiny-rising-resmi-ditutup-21-februari.jpg",
       "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "93e1f9be-305a-4b4e-864f-f81dd9163eed",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -418,7 +430,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/glitch-03-sea-of-stars-sunset-edition-gratis-klaim.mp4",
       "poster": "video/2026-12-25/03-sea-of-stars-sunset-edition-gratis-klaim.jpg",
       "video_durasi": 29.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "78089b23-e120-458e-ba7c-f6482337822a",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -555,7 +573,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/glitch-04-fallout-76-bagi-double-xp-selama-liburan.mp4",
       "poster": "video/2026-12-25/04-fallout-76-bagi-double-xp-selama-liburan.jpg",
       "video_durasi": 28.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "55cb95cd-e32f-40de-bd22-cfa350e1256c",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T16:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -693,7 +717,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/glitch-05-windah-basudara-dan-miawaug-jadi-wajah-p.mp4",
       "poster": "video/2026-12-25/05-windah-basudara-dan-miawaug-jadi-wajah-p.jpg",
       "video_durasi": 29.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "f916f8ad-1831-416f-9274-4de9ae36717f",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T21:00:00+07:00"
+      }
     },
     {
       "format": "foto",

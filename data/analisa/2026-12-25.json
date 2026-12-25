@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-25",
+  "t": "2026-12-25T07:36:00+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembacaan 25 Desember 06:38 WIB) masih memuat subscriber dan views kosong untuk ketiga channel (Glitchplay 88 video, GlitchPlayClips 88 video, Glitchplay Kids 26 video); belum ada angka yang dapat dibandingkan dengan riwayat kemarin.",
+    "Daftar judul tayang tercatat lengkap dan Eps 33 Kisah Para Nabi serta fakta anak kungkang sudah terbit, tetapi tanpa views sehingga video terlaris dan perbandingan format whatif, animal, dan versus belum dapat ditentukan.",
+    "Belum ada data untuk menilai jam tayang atau topik yang paling diminati penonton."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan tiga episode per hari; pengambilan angka views perlu diperbaiki agar efek tiap episode dapat dinilai."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pastikan setiap gambar memuat objek topiknya; hindari gambar pengisi generik."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Hindari mengulang hewan yang sudah tayang di format Guess the Animal; pertahankan satu Short per hari pukul 07:00 WIB."
+    }
+  ]
+}

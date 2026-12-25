@@ -209,7 +209,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/kids-01-5-fakta-seru-ikan-insang-gurat-sisi-sisi.mp4",
       "poster": "video/kids/2026-12-25/01-5-fakta-seru-ikan-insang-gurat-sisi-sisi.jpg",
       "video_durasi": 93.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "48011928-7e55-46f2-8c3b-c7d311e47e3e",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -413,7 +419,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/kids-02-5-fakta-seru-paru-paru-20-000-napas-seha.mp4",
       "poster": "video/kids/2026-12-25/02-5-fakta-seru-paru-paru-20-000-napas-seha.jpg",
       "video_durasi": 92.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "7ad49bd1-b496-4a5b-a4de-522d228436b9",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T18:45:00+07:00"
+      }
     }
   ]
 }

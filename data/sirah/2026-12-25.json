@@ -472,7 +472,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-01-para-nabi-eps-34-nabi-zakariya-a-s-doa-l.mp4",
       "poster": "video/sirah/2026-12-25/01-para-nabi-eps-34-nabi-zakariya-a-s-doa-l.jpg",
       "video_durasi": 108.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "c630c042-2c75-4f03-ac44-0958624dd517",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T09:00:00+07:00"
+      }
     },
     {
       "episode": 35,
@@ -999,7 +1005,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-02-para-nabi-eps-35-maryam-dan-kelahiran-na.mp4",
       "poster": "video/sirah/2026-12-25/02-para-nabi-eps-35-maryam-dan-kelahiran-na.jpg",
       "video_durasi": 124.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "aa487c8b-196b-4803-b919-680d345cc7bb",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T12:30:00+07:00"
+      }
     },
     {
       "episode": 36,
@@ -1419,7 +1431,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-25/sirah-03-para-nabi-eps-36-nabi-isa-a-s-mukjizat-d.mp4",
       "poster": "video/sirah/2026-12-25/03-para-nabi-eps-36-nabi-isa-a-s-mukjizat-d.jpg",
       "video_durasi": 114.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "5b0937de-f0c0-4805-8e05-d4264bcac472",
+        "t": "2026-12-25T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-25T18:30:00+07:00"
+      }
     }
   ]
 }
