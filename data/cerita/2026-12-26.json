@@ -1,0 +1,141 @@
+{
+  "tanggal": "2026-12-26",
+  "items": [
+    {
+      "id": "dinosaurs-still-alive",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Dinosaurs Still Alive?",
+      "baris": [
+        {
+          "adegan": "dinosaurus",
+          "siapa": "glitchy",
+          "teks": "Big question time! What if dinosaurs were still alive today? Let's find out, Bubbles!"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Could we play with a dinosaur? Could it ride the school bus?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "dinosaurus",
+          "siapa": "narrator",
+          "teks": "Dinosaurs lived long, long ago. Most of them died out about 66 million years ago.",
+          "kartu": {
+            "besar": "66 million",
+            "kecil": "years ago, most dinosaurs died out 🦕"
+          }
+        },
+        {
+          "adegan": "lab",
+          "siapa": "bubbles",
+          "teks": "That is so long ago! People were not even here yet. So we cannot play with a big T. rex."
+        },
+        {
+          "adegan": "lab",
+          "siapa": "glitchy",
+          "teks": "Aw, no dino friends? That is a little sad."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "bubbles",
+          "teks": "But wait, Glitchy! Many dinosaurs had feathers, just like a bird!",
+          "kartu": {
+            "besar": "Feathers!",
+            "kecil": "many dinosaurs had them 🪶"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "narrator",
+          "teks": "Scientists say birds are living dinosaurs. Birds came from small dinosaurs with feathers.",
+          "kartu": {
+            "besar": "Birds",
+            "kecil": "are living dinosaurs 🐦"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "glitchy",
+          "teks": "Wow! So a little bird is a tiny dinosaur? That is amazing!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "dinosaurus",
+          "siapa": "narrator",
+          "teks": "A T. rex was about 40 feet long. That is longer than a school bus!",
+          "kartu": {
+            "besar": "40 ft",
+            "kecil": "a T. rex was longer than a school bus 🚌"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "So dinosaurs are still here. They just got much smaller, and they can sing!"
+        },
+        {
+          "adegan": "alam",
+          "siapa": "glitchy",
+          "teks": "Next time you see a bird, say hello to a dinosaur! Let's keep birds safe and their homes clean."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If Dinosaurs Were Still Alive? 🦖🐦 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles ask what if dinosaurs were still alive, and find a big surprise in the trees!\n\n🦕 Most dinosaurs died out about 66 million years ago\n🪶 Many dinosaurs had feathers\n🐦 Birds are living dinosaurs\n🦖 A T. rex was about 40 feet long, longer than a school bus\n\nFind out next time! 👋\n#kids #learning #funfacts #dinosaurs #birds #science #glitchplaykids",
+        "tags": [
+          "what if dinosaurs were alive",
+          "dinosaurs for kids",
+          "birds are dinosaurs",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Natural History Museum",
+          "url": "https://www.nhm.ac.uk/discover/dinosaur-extinction"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/animals/article/160405-dinosaurs-feathers-birds-museum-new-york-science"
+        },
+        {
+          "nama": "Australian Museum",
+          "url": "https://australianmuseum.net.au/The-living-dinosaurs"
+        },
+        {
+          "nama": "AMNH",
+          "url": "https://www.amnh.org/explore/videos/dinosaurs-and-fossils/are-any-dinosaurs-still-alive-today"
+        },
+        {
+          "nama": "Science News Explores",
+          "url": "https://www.snexplores.org/article/birds-living-dinosaurs"
+        },
+        {
+          "nama": "The Dinosaurs",
+          "url": "https://thedinosaurs.org/dinosaurs/tyrannosaurus"
+        },
+        {
+          "nama": "Australian Museum (T. rex)",
+          "url": "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; 66 million, 40 ft match lines, cards and description; 'about' used for rounded numbers; no comment prompts; no scary wording"
+        ]
+      }
+    }
+  ]
+}
