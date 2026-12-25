@@ -133,7 +133,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Headset bantu nobar M8 dengar teriakan caster dan suara pertandingan lebih jelas."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-01-bigetron-lawan-team-rey-dan-navi-hadapi.mp4",
+      "poster": "video/2026-12-26/01-bigetron-lawan-team-rey-dan-navi-hadapi.jpg",
+      "video_durasi": 35.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -267,7 +271,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Mouse wireless nyaman buat main shooter PC seperti Deathloop."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-02-deathloop-jadi-game-misteri-ke-10-dari-e.mp4",
+      "poster": "video/2026-12-26/02-deathloop-jadi-game-misteri-ke-10-dari-e.jpg",
+      "video_durasi": 27.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -398,7 +406,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Mouse responsif membantu aim lebih presisi saat main Deadlock di PC."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-03-valve-rilis-67-item-liburan-di-deadlock.mp4",
+      "poster": "video/2026-12-26/03-valve-rilis-67-item-liburan-di-deadlock.jpg",
+      "video_durasi": 33.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -528,7 +540,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Headset bikin musik Lantern Rite dan voice line karakter makin terasa."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-04-genshin-impact-7-4-diperkirakan-rilis-27.mp4",
+      "poster": "video/2026-12-26/04-genshin-impact-7-4-diperkirakan-rilis-27.jpg",
+      "video_durasi": 32.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -658,7 +674,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Headset bikin musik dan dunia fantasi Fable lebih imersif."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-05-fable-punya-tanggal-rilis-23-februari-20.mp4",
+      "poster": "video/2026-12-26/05-fable-punya-tanggal-rilis-23-februari-20.jpg",
+      "video_durasi": 29.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
@@ -707,6 +727,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Headset nyaman buat nostalgia main game action buatan Platinum."
         }
+      ],
+      "foto": "video/2026-12-26/06-platinumgames-hentikan-sementara-project.jpg",
+      "poster": "video/2026-12-26/06-platinumgames-hentikan-sementara-project.jpg",
+      "foto_slides": [
+        "video/2026-12-26/06-platinumgames-hentikan-sementara-project.jpg",
+        "video/2026-12-26/06-platinumgames-hentikan-sementara-project-produk.jpg"
       ]
     },
     {
@@ -758,6 +784,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Headset nyaman buat main ulang game klasik koleksi digital."
         }
+      ],
+      "foto": "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c.jpg",
+      "poster": "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c.jpg",
+      "foto_slides": [
+        "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c.jpg",
+        "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c-produk.jpg"
       ]
     },
     {
@@ -807,6 +839,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Aksesori tambahan buat pemburu achievement di PC."
         }
+      ],
+      "foto": "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
+      "poster": "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
+      "foto_slides": [
+        "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
+        "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek-produk.jpg"
       ]
     },
     {
@@ -856,6 +894,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Aksesori tambahan buat setup gaming PC saat konsol bermasalah."
         }
+      ],
+      "foto": "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem.jpg",
+      "poster": "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem.jpg",
+      "foto_slides": [
+        "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem.jpg",
+        "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem-produk.jpg"
       ]
     },
     {
@@ -909,6 +953,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Aksesori tambahan buat setup game, termasuk saat main versi Steam-nya di PC."
         }
+      ],
+      "foto": "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir.jpg",
+      "poster": "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir.jpg",
+      "foto_slides": [
+        "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir.jpg",
+        "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir-produk.jpg"
       ]
     }
   ]
