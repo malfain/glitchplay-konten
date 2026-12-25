@@ -18,8 +18,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-25T06:14:15+07:00"
+      "aktivitas": "Season 3 tamat",
+      "t": "2026-12-26T04:05:28+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T04:05:28+07:00",
+      "agen": "bos",
+      "pesan": "Season 3 tamat"
+    },
     {
       "t": "2026-12-25T18:33:21+07:00",
       "agen": "editor",
@@ -457,13 +462,8 @@
       "t": "2026-12-25T04:29:30+07:00",
       "agen": "asisten",
       "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-25T04:23:10+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Para Nabi Eps 36: Nabi 'Isa a.s.: "
     }
   ],
-  "updated_at": "2026-12-25T18:33:21+07:00",
+  "updated_at": "2026-12-26T04:05:28+07:00",
   "kesimpulan_t": "2026-12-25T06:14:15+07:00"
 }
