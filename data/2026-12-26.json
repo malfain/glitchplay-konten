@@ -137,7 +137,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-01-bigetron-lawan-team-rey-dan-navi-hadapi.mp4",
       "poster": "video/2026-12-26/01-bigetron-lawan-team-rey-dan-navi-hadapi.jpg",
       "video_durasi": 35.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "f9a074fe-3ec1-434c-a338-405e03395874",
+        "t": "2026-12-26T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-26T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -275,7 +281,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-02-deathloop-jadi-game-misteri-ke-10-dari-e.mp4",
       "poster": "video/2026-12-26/02-deathloop-jadi-game-misteri-ke-10-dari-e.jpg",
       "video_durasi": 27.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d1fdff0e-ce1f-46e5-9723-0e0ef1298e7f",
+        "t": "2026-12-26T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-26T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -410,7 +422,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-03-valve-rilis-67-item-liburan-di-deadlock.mp4",
       "poster": "video/2026-12-26/03-valve-rilis-67-item-liburan-di-deadlock.jpg",
       "video_durasi": 33.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "62e89d3b-ccb8-476e-ad4e-3ce25c8408fb",
+        "t": "2026-12-26T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-26T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -544,7 +562,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-04-genshin-impact-7-4-diperkirakan-rilis-27.mp4",
       "poster": "video/2026-12-26/04-genshin-impact-7-4-diperkirakan-rilis-27.jpg",
       "video_durasi": 32.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "e4fd9a23-8559-4e37-b817-5b4f4d85080f",
+        "t": "2026-12-26T07:34:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-26T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -629,7 +653,7 @@
         },
         {
           "kalimat": 3,
-          "prompt": "A calendar with pages flipping toward February, soft light, no text"
+          "prompt": "An hourglass with golden sand glowing in soft morning light beside an open storybook, cinematic, no text"
         },
         {
           "kalimat": 4,
@@ -675,10 +699,12 @@
           "alasan": "Headset bikin musik dan dunia fantasi Fable lebih imersif."
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-05-fable-punya-tanggal-rilis-23-februari-20.mp4",
-      "poster": "video/2026-12-26/05-fable-punya-tanggal-rilis-23-februari-20.jpg",
-      "video_durasi": 29.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Gambar kalender memuat tulisan rusak (Februuary/Febriny)",
+        "ulang": 1,
+        "t": "2026-12-26T07:34:00+07:00"
+      }
     },
     {
       "format": "foto",

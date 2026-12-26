@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-26",
+  "t": "2026-12-26T07:34:20+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembaruan 26 Desember 06:16 WIB) masih memuat subscriber dan views kosong untuk ketiga channel, sehingga belum ada angka yang dapat dibandingkan dengan riwayat kemarin.",
+    "Daftar judul tayang di data/youtube_tayang.json mencatat Glitchplay 91 video, GlitchPlayClips 90 video, dan Glitchplay Kids 27 video; Kisah Para Nabi sudah sampai Eps 36.",
+    "Channel Glitchplay Kids berstatus token_expired di Postdun, sehingga Short pukul 07:00 WIB hari ini gagal terbit; belum ada data untuk menilai format whatif, animal, atau versus."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pertahankan tiga episode per hari; pengambilan angka views perlu diperbaiki agar efek tiap episode dapat dinilai."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pastikan setiap gambar memuat objek topiknya; topik hewan dan bumi masih dapat dipertahankan sambil menunggu data views."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Sambungkan ulang channel di Postdun lebih dulu; setelah itu tetap satu Short per hari pukul 07:00 WIB, tanpa menumpuk dua video di hari yang sama."
+    }
+  ]
+}
