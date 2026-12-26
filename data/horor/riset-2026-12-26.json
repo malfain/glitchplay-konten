@@ -1,0 +1,101 @@
+{
+  "tanggal": "2026-12-26",
+  "t": "2026-12-26T10:09:38+07:00",
+  "oleh": "mh_riset",
+  "ide": [
+    {
+      "tema": "siulan di lorong rumah sakit malam hari (pamali bersiul)",
+      "kenapa_ramai": "Pamali bersiul malam hari yang dipercaya memanggil makhluk halus masih sering dibahas di media budaya dan percakapan warganet.",
+      "sudut_hook": "JANGAN BALAS SIULAN — ada yang bersiul dari ujung lorong, dan makin dekat tiap kali dijawab",
+      "latar": [
+        "lorong_rs",
+        "kamar",
+        "kamar_gelap"
+      ],
+      "cocok_untuk": "short",
+      "sumber": [
+        {
+          "nama": "17 mitos masyarakat Jawa dan makna di baliknya (detikJatim)",
+          "url": "https://www.detik.com/jatim/budaya/d-7547717/17-mitos-masyarakat-jawa-dan-makna-di-baliknya"
+        },
+        {
+          "nama": "5 hal di Indonesia ini sering dikaitkan dengan mistis (Liputan6)",
+          "url": "https://www.liputan6.com/regional/read/5597236/5-hal-di-indonesia-ini-sering-dikaitkan-dengan-mistis"
+        }
+      ]
+    },
+    {
+      "tema": "hajatan tengah malam di bulan Suro",
+      "kenapa_ramai": "Film horor Hajatan Setan (tayang awal Desember 2026) mengangkat teror tradisi bulan Suro, sehingga tema hajatan dan Suro ramai dibahas.",
+      "sudut_hook": "JANGAN DATANG HAJATAN — undangan datang tengah malam, tamunya tidak ada yang pulang",
+      "latar": [
+        "jalan_desa",
+        "rumah_tua",
+        "kamar_gelap"
+      ],
+      "cocok_untuk": "short",
+      "sumber": [
+        {
+          "nama": "Film Indonesia rilis Desember 2026 (Popbela)",
+          "url": "https://www.popbela.com/lifestyle/news/film-indonesia-rilis-desember-2026-00-rhrd4-3qmng7"
+        },
+        {
+          "nama": "10 Film Indonesia Terbaru di Bioskop Desember 2026 (Katadata)",
+          "url": "https://katadata.co.id/amp/lifestyle/varia/6b0e5ad49a37b/10-film-indonesia-terbaru-di-bioskop-desember-2026"
+        }
+      ]
+    },
+    {
+      "tema": "larangan keluar rumah saat malam 1 Suro",
+      "kenapa_ramai": "Mitos malam 1 Suro sebagai waktu makhluk halus berkeliling terus dibahas media budaya dan kreator horor.",
+      "sudut_hook": "JANGAN KELUAR MALAM INI — ketukan di pagar, padahal semua tetangga sudah mengunci pintu",
+      "latar": [
+        "rumah_tua",
+        "jalan_desa",
+        "pintu_kamar"
+      ],
+      "cocok_untuk": "short",
+      "sumber": [
+        {
+          "nama": "Mengapa tidak boleh keluar rumah saat malam 1 Suro (detikJatim)",
+          "url": "https://www.detik.com/jatim/budaya/d-7424116/mengapa-tidak-boleh-keluar-rumah-saat-malam-1-suro-simak-penjelasannya"
+        }
+      ]
+    },
+    {
+      "tema": "vila terpencil di tepi danau saat liburan",
+      "kenapa_ramai": "Film horor Pok Ame Ame (vila terpencil tepi danau) sedang tayang di Bioskop Indonesia saat libur akhir tahun.",
+      "sudut_hook": "JANGAN SEWA VILA INI — harga murah, tapi kamar nomor tiga selalu basah",
+      "latar": [
+        "rumah_tua",
+        "kamar_gelap",
+        "kamar_mandi"
+      ],
+      "cocok_untuk": "panjang",
+      "sumber": [
+        {
+          "nama": "Film horor Indonesia terbaru di Bioskop Indonesia (Medcom)",
+          "url": "https://www.medcom.id/hiburan/film/zNAdPQ3K-film-indonesia-terbaru-di-netflix-desember-2026-dan-sinopsisnya"
+        }
+      ]
+    },
+    {
+      "tema": "live streaming berburu hantu pada malam keramat",
+      "kenapa_ramai": "Kreator TikTok live horor sengaja memilih malam Jumat Kliwon atau 1 Suro; praktiknya diperdebatkan.",
+      "sudut_hook": "JANGAN LIVE MALAM INI — penonton menulis komentar dari akun yang tidak ada",
+      "latar": [
+        "kamar_gelap",
+        "lorong",
+        "rumah_tua"
+      ],
+      "cocok_untuk": "panjang",
+      "sumber": [
+        {
+          "nama": "Terminal Mojok",
+          "url": "https://mojok.co/terminal/?p=299840"
+        }
+      ]
+    }
+  ],
+  "catatan": "Hindari kuku, menyapu, papan tulis, ranjang RS (sudah dipakai 30 hari terakhir) dan jangan menyalin plot film Hajatan Setan / Pok Ame Ame. Besok hari Short (P=0): rumah sakit giliran tema."
+}

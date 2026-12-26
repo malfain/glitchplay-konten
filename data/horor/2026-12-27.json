@@ -1,0 +1,107 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-27",
+  "judul": "Jangan Balas Siulan di Lorong Rumah Sakit",
+  "hook": "JANGAN BALAS *SIULAN*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Ucapan perawat dibaca tenang dan pelan. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "lorong_rs",
+      "teks": "Jangan balas kalau ada yang bersiul di lorong rumah sakit malam-malam. Kata perawat jaga, itu bukan pasien."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Jam sebelas malam, aku menunggu ibuku di depan bangsal. Lorongnya sepi. Lampunya cuma separuh yang menyala."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Lalu dari ujung lorong, terdengar siulan pelan. Nadanya lagu nina bobo. Aku iseng, dan bersiul membalasnya."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Siulan itu langsung berhenti. Lalu terdengar lagi, tapi lebih dekat. Seperti ada yang melangkah pelan di lantai yang dingin.",
+      "beat": [
+        "langkah"
+      ]
+    },
+    {
+      "adegan": "kamar",
+      "param": {
+        "mode": "begadang"
+      },
+      "teks": "Aku masuk ke bangsal dan duduk di samping ibu. Jantungku berdebar. Aku bilang pada diri sendiri, tadi cuma pasien yang iseng."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Tapi siulan itu terdengar lagi, kali ini tepat di balik pintu. Lampu bangsal berkedip, dan aku bersiul sekali lagi tanpa sadar.",
+      "beat": [
+        "kedip"
+      ]
+    },
+    {
+      "adegan": "pintu_kamar",
+      "teks": "Bayangan dua kaki berhenti di celah bawah pintu. Nggak ada yang mengetuk. Cuma ada siulan yang pelan sekali.",
+      "beat": [
+        "kaki_bawah_pintu"
+      ]
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Paginya perawat jaga menatapku lama. Mbak, sejak jam sembilan, nggak ada satu pun pasien yang keluar dari kamarnya."
+    },
+    {
+      "adegan": "lorong_rs",
+      "teks": "Beliau berbisik. Katanya, yang bersiul itu menghitung. Sekali dijawab, dia mendekat. Dua kali, dia sudah di depan pintu."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Malam ini aku nggak berani bersiul. Tapi tepat di belakang telingaku ada yang berbisik pelan. Kamu sudah menjawabku tiga kali. Sekarang kamu ikut pulang denganku, ya.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "pulang",
+          "akhir": true,
+          "detik": 0.7
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *balas* siulannya?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Balas Siulan di Lorong Rumah Sakit! 😨 #shorts #horor",
+    "deskripsi": "Satu siulan iseng di lorong rumah sakit malam hari, dan suaranya makin dekat setiap kali dibalas. Perawat jaga sudah memperingatkan.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #mitos #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "horor rumah sakit",
+      "mitos bersiul malam",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Ada yang bersiul di lorong rumah sakit malam-malam, dan kamu iseng membalasnya. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani balas?\n\n#ceritahoror #horor #ceritaseram #mitos #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "190 kata, 10 baris, hook 3 kata, semua adegan/param/beat ada di tabel",
+      "Tanpa gore, tanpa SARA/agama, tanpa nama/tempat nyata, tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi",
+      "Tema rumah sakit/siulan bergiliran dan tidak mengulang 30 hari terakhir (RS 15 Des = ranjang, twist berbeda); twist (menjawab tiga kali, ikut pulang) baru; twist di baris terakhir dengan bisik+muncul",
+      "Narator tidak tampil close-up, hantu hanya sekilas; judul YouTube <100 huruf, made_for_kids false"
+    ]
+  }
+}

@@ -137,9 +137,9 @@
       "t": "2026-12-26T06:05:56+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-26T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 27 Des: Jangan Balas Siulan di Lorong Rumah Sakit",
+      "t": "2026-12-26T10:09:54+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-26T06:05:56+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-26T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos Short 27 Des",
+      "t": "2026-12-26T10:09:54+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-26T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 26 Des: 5 ide (siulan lorong RS, hajatan Suro, 1 Suro, vila danau, live berburu hantu)",
+      "t": "2026-12-26T10:09:38+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -163,6 +163,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T10:09:54+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos Short 27 Des"
+    },
+    {
+      "t": "2026-12-26T10:09:54+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 27 Des: Jangan Balas Siulan di Lorong Rumah Sakit"
+    },
+    {
+      "t": "2026-12-26T10:09:38+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Menulis Short 27 Des"
+    },
+    {
+      "t": "2026-12-26T10:09:38+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 26 Des: 5 ide (siulan lorong RS, hajatan Suro, 1 Suro, vila danau, live berburu hantu)"
+    },
     {
       "t": "2026-12-26T07:39:23+07:00",
       "agen": "studio",
@@ -442,28 +462,8 @@
       "t": "2026-12-25T10:09:17+07:00",
       "agen": "mh_riset",
       "pesan": "Riset tren horor 25 Des"
-    },
-    {
-      "t": "2026-12-25T07:36:00+07:00",
-      "agen": "analis",
-      "pesan": "Analisa 25 Des: belum ada data views"
-    },
-    {
-      "t": "2026-12-25T07:36:00+07:00",
-      "agen": "yt_editor",
-      "pesan": "3 Kisah Nabi + 2 fakta anak terjadwal"
-    },
-    {
-      "t": "2026-12-25T07:36:00+07:00",
-      "agen": "editor",
-      "pesan": "5 reel terjadwal"
-    },
-    {
-      "t": "2026-12-25T07:36:00+07:00",
-      "agen": "an_strategi",
-      "pesan": "Dijadwalkan 2026-12-25"
     }
   ],
-  "updated_at": "2026-12-26T07:39:23+07:00",
+  "updated_at": "2026-12-26T10:09:54+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
