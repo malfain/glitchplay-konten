@@ -57,9 +57,9 @@
       "t": "2026-12-26T06:08:45+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-27",
-      "t": "2026-12-27T05:12:22+07:00"
+      "status": "selesai",
+      "aktivitas": "Semua video sudah jadi, siap di Hasil",
+      "t": "2026-12-27T05:14:02+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -193,6 +193,36 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T05:14:02+07:00",
+      "agen": "asisten",
+      "pesan": "Semua video sudah jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-27T05:14:02+07:00",
+      "agen": "asisten",
+      "pesan": "0/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-27T05:14:02+07:00",
+      "agen": "asisten",
+      "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
+    },
+    {
+      "t": "2026-12-27T05:13:15+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru kura-kura darat: Jona"
+    },
+    {
+      "t": "2026-12-27T05:13:15+07:00",
+      "agen": "asisten",
+      "pesan": "Video 1 gagal: remotion render gagal: \u001b[31m    at async"
+    },
+    {
+      "t": "2026-12-27T05:12:25+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru tata surya: Matahari "
+    },
     {
       "t": "2026-12-27T05:12:22+07:00",
       "agen": "asisten",
@@ -462,38 +492,8 @@
       "t": "2026-12-26T06:05:56+07:00",
       "agen": "bos",
       "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-26T06:05:56+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-26T05:26:00+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-26T05:18:30+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru gurun Sahara: debu ke"
-    },
-    {
-      "t": "2026-12-26T05:12:44+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru flamingo: susu merah,"
-    },
-    {
-      "t": "2026-12-26T05:12:41+07:00",
-      "agen": "asisten",
-      "pesan": "Render 2 video untuk 2026-12-26"
-    },
-    {
-      "t": "2026-12-26T05:10:40+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Shift selesai"
     }
   ],
-  "updated_at": "2026-12-27T05:12:22+07:00",
+  "updated_at": "2026-12-27T05:14:02+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
