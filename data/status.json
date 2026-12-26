@@ -144,7 +144,7 @@
     "mh_studio": {
       "status": "selesai",
       "aktivitas": "Short jadi: Jangan Balas Siulan di Lorong Rumah Sakit",
-      "t": "2026-12-26T11:12:17+07:00"
+      "t": "2026-12-26T12:00:28+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -163,6 +163,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T12:00:28+07:00",
+      "agen": "mh_studio",
+      "pesan": "Short jadi: Jangan Balas Siulan di Lorong Rumah Sakit"
+    },
+    {
+      "t": "2026-12-26T11:14:34+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Short: Jangan Balas Siulan di Lorong Rumah Sakit"
+    },
     {
       "t": "2026-12-26T11:12:17+07:00",
       "agen": "mh_studio",
@@ -452,18 +462,8 @@
       "t": "2026-12-25T10:12:26+07:00",
       "agen": "mh_studio",
       "pesan": "Render Berkas Kasus: Dua Naga Penjaga Telaga"
-    },
-    {
-      "t": "2026-12-25T10:10:31+07:00",
-      "agen": "mh_editor",
-      "pesan": "Cek lolos kasus 2026-12-26"
-    },
-    {
-      "t": "2026-12-25T10:10:31+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Berkas Kasus #09 Telaga Sarangan"
     }
   ],
-  "updated_at": "2026-12-26T11:12:17+07:00",
+  "updated_at": "2026-12-26T12:00:28+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
