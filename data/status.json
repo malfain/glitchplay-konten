@@ -47,9 +47,9 @@
       "t": "2026-12-26T06:14:21+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-26T06:31:05+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-26",
+      "t": "2026-12-26T07:36:29+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -163,6 +163,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-26T07:36:29+07:00",
+      "agen": "studio",
+      "pesan": "Render 1 video untuk 2026-12-26"
+    },
     {
       "t": "2026-12-26T06:31:05+07:00",
       "agen": "studio",
@@ -457,13 +462,8 @@
       "t": "2026-12-25T07:36:00+07:00",
       "agen": "yt_editor",
       "pesan": "Dijadwalkan 2026-12-25"
-    },
-    {
-      "t": "2026-12-25T07:36:00+07:00",
-      "agen": "editor",
-      "pesan": "Dijadwalkan 2026-12-25"
     }
   ],
-  "updated_at": "2026-12-26T06:31:05+07:00",
+  "updated_at": "2026-12-26T07:36:29+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
