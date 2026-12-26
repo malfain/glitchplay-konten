@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
-      "t": "2026-12-27T05:08:01+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] Shift anak selesai",
+      "t": "2026-12-27T05:10:36+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -82,8 +82,8 @@
       "t": "2026-12-27T05:10:36+07:00"
     },
     "yt_qc": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Cek aturan & validasi",
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 konten anak terbit",
       "t": "2026-12-27T05:10:36+07:00"
     },
     "yt_editor": {
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T05:10:36+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Shift anak selesai"
+    },
+    {
+      "t": "2026-12-27T05:10:36+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] 2 konten anak terbit"
+    },
     {
       "t": "2026-12-27T05:10:36+07:00",
       "agen": "yt_qc",
@@ -482,16 +492,6 @@
       "t": "2026-12-26T05:10:40+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] 2 konten lolos QC"
-    },
-    {
-      "t": "2026-12-26T05:10:40+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah, adegan, judul siap"
-    },
-    {
-      "t": "2026-12-26T05:10:40+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 tema: flamingo, gurun Sahara"
     }
   ],
   "updated_at": "2026-12-27T05:10:36+07:00",
