@@ -18,8 +18,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-26T06:14:21+07:00"
+      "aktivitas": "[Sirah] Season 3 tamat",
+      "t": "2026-12-27T04:05:24+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -160,9 +160,44 @@
       "status": "idle",
       "aktivitas": "Menunggu tugas",
       "t": "2026-12-26T06:05:56+07:00"
+    },
+    "dc_riset": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
+    },
+    "dc_penulis": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
+    },
+    "dc_suara": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
+    },
+    "dc_animator": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
+    },
+    "dc_sound": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
+    },
+    "dc_editor": {
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T04:05:24+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T04:05:24+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Season 3 tamat"
+    },
     {
       "t": "2026-12-26T12:17:07+07:00",
       "agen": "gk_animator",
@@ -457,13 +492,8 @@
       "t": "2026-12-25T12:10:34+07:00",
       "agen": "gk_animator",
       "pesan": "Render animasi 3D: Dinosaurs Still Alive?"
-    },
-    {
-      "t": "2026-12-25T12:08:34+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Cerita 2026-12-26 selesai"
     }
   ],
-  "updated_at": "2026-12-26T12:17:07+07:00",
+  "updated_at": "2026-12-27T04:05:24+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
