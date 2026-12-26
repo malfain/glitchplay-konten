@@ -13,6 +13,9 @@ import { Horor3D, horor3DSchema, HororThumb, type Horor3DProps } from "./Horor3D
 import { ParaNabiScene, type ParaNabiKind } from "./ParaNabiScene";
 import { BerkasCover, BerkasKasus, BerkasPortrait, berkasSchema, portraitSchema, type BerkasProps } from "./BerkasKasus";
 import { DokumenterThumb, DokumenterWide, dokSchema, type DokProps } from "./DokumenterWide";
+import { DramaSistem, dramaSistemSchema, type DramaSistemProps } from "./DramaSistem";
+import { DramaFlat2D, dramaFlat2DSchema, type DramaFlat2DProps } from "./DramaFlat2D";
+import { DramaDracin, dramaDracinSchema, type DramaDracinProps } from "./DramaDracin";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -28,6 +31,18 @@ const storyMetadata: CalculateMetadataFunction<OceanStoryProps> = ({ props }) =>
 });
 
 const ceritaMetadata: CalculateMetadataFunction<Cerita3DProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+const dramaMetadata: CalculateMetadataFunction<DramaSistemProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+const flatMetadata: CalculateMetadataFunction<DramaFlat2DProps> = ({ props }) => ({
+  durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
+});
+
+const dracinMetadata: CalculateMetadataFunction<DramaDracinProps> = ({ props }) => ({
   durationInFrames: Math.max(30, Math.ceil(props.total * 30)),
 });
 
@@ -130,6 +145,52 @@ export const RemotionRoot: React.FC = () => {
         audio: null, total: 10, title: "Can We Drink the Whole Ocean?",
         lines: [{ scene: "beach", who: "glitchy", text: "Today's mission... drink the WHOLE ocean! Slurp!", start: 1, end: 4 }],
         scenes: [{ id: "beach", start: 0, end: 5 }, { id: "salt", start: 5, end: 10 }],
+      }}
+    />
+    <Composition
+      id="DramaDracin"
+      component={DramaDracin}
+      durationInFrames={150}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={dramaDracinSchema}
+      calculateMetadata={dracinMetadata}
+      defaultProps={{
+        audio: null, total: 5, handle: "@glitchplay", amp: [], lines: [], subs: [], dings: [],
+        shots: [{ id: "throw", start: 0, end: 2.5 }, { id: "raka", start: 2.5, end: 5, face: "sedih" }],
+        hook: { start: 0, end: 2, part: "PART 1", title: ["DICERAIKAN DI DEPAN", "KELUARGA ISTRI"], sub: "padahal 1 jam lagi jadi TRILIUNER", key: "TRILIUNER" },
+        ending: { start: 4, part: "PART 2", big: "BERSAMBUNG...", teaser: "Siapa musuh ayah Raka?", button: "Komen LANJUT buat part 2" },
+      }}
+    />
+    <Composition
+      id="DramaFlat2D"
+      component={DramaFlat2D}
+      durationInFrames={150}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={dramaFlat2DSchema}
+      calculateMetadata={flatMetadata}
+      defaultProps={{
+        audio: null, total: 5, handle: "@glitchplay", amp: [], lines: [], subs: [],
+        shots: [{ id: "slam", start: 0, end: 2.5 }, { id: "bayu", start: 2.5, end: 5, face: "senang" }],
+        hook: { start: 0, end: 2, part: "PART 1", title: ["MENANTU DIHINA", "PUNYA SISTEM"], sub: "padahal hadiahnya selalu ZONK", key: "ZONK" },
+        ending: { start: 4, part: "PART 2", big: "BERSAMBUNG...", teaser: "Misi berikutnya: istana kaisar...", button: "Komen LANJUT buat part 2" },
+      }}
+    />
+    <Composition
+      id="DramaSistem"
+      component={DramaSistem}
+      durationInFrames={150}
+      fps={30}
+      width={1080}
+      height={1920}
+      schema={dramaSistemSchema}
+      calculateMetadata={dramaMetadata}
+      defaultProps={{
+        audio: null, total: 5, handle: "@glitchplay", card: null, lines: [], subs: [{ who: "lin", name: "SARI", color: "#FF8FC8", text: "KALAU GAGAL?", start: 0.5, end: 2 }],
+        shots: [{ id: "K_lin_mcu", loc: "kamar", start: 0, end: 2.5, faces: { lin: "sinis" } }, { id: "K_panel", loc: "kamar", start: 2.5, end: 5, text: ["HUKUMAN"] }],
       }}
     />
     <Composition

@@ -1,0 +1,414 @@
+{
+ "total": 98.56,
+ "suara": "dummy (--fake)",
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 3.7,
+   "id": "hk2_surya",
+   "start": 0.0,
+   "end": 3.7,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 2,
+   "durasi": 1.0,
+   "id": "hk2_fist",
+   "start": 3.7,
+   "end": 4.7,
+   "row": -1,
+   "desc": "hook flash-forward",
+   "text": [
+    "MUSUH DITEMUKAN"
+   ]
+  },
+  {
+   "no": 3,
+   "durasi": 1.0,
+   "id": "hk2_photo",
+   "start": 4.7,
+   "end": 5.7,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 4,
+   "durasi": 0.33,
+   "id": "hk2_flash",
+   "start": 5.7,
+   "end": 6.0333,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 5,
+   "durasi": 0.9,
+   "id": "hk2_caption",
+   "start": 6.0333,
+   "end": 6.9333,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 6,
+   "durasi": 2.8,
+   "id": "surya_walk",
+   "start": 6.9333,
+   "end": 9.7333,
+   "row": 0,
+   "desc": "wide: ballroom mulai kosong, emas meredup; tamu keluar; Pak Surya berjalan mendekat, tongkat mengetuk lantai"
+  },
+  {
+   "no": 7,
+   "durasi": 3.67,
+   "id": "surya",
+   "start": 9.7333,
+   "end": 13.4,
+   "row": 1,
+   "face": "smirk",
+   "push": true,
+   "desc": "MCU Pak Surya tersenyum dingin"
+  },
+  {
+   "no": 8,
+   "durasi": 2.37,
+   "id": "raka_dim",
+   "start": 13.4,
+   "end": 15.7667,
+   "row": 2,
+   "face": "dingin",
+   "desc": "MCU Raka dingin, waspada"
+  },
+  {
+   "no": 9,
+   "durasi": 2.0,
+   "id": "surya",
+   "start": 15.7667,
+   "end": 17.7667,
+   "row": 3,
+   "face": "dingin",
+   "desc": "MCU Pak Surya"
+  },
+  {
+   "no": 10,
+   "durasi": 2.37,
+   "id": "surya",
+   "start": 17.7667,
+   "end": 20.1333,
+   "row": 3,
+   "face": "smirk",
+   "close": true,
+   "desc": "CU Pak Surya tersenyum kejam"
+  },
+  {
+   "no": 11,
+   "durasi": 1.4,
+   "id": "raka_fist",
+   "start": 20.1333,
+   "end": 21.5333,
+   "row": 4,
+   "desc": "close-up tangan Raka mengepal gemetar"
+  },
+  {
+   "no": 12,
+   "durasi": 0.9,
+   "id": "ding_red",
+   "start": 21.5333,
+   "end": 22.4333,
+   "row": 4,
+   "desc": "DING: kilat merah, panel merah"
+  },
+  {
+   "no": 13,
+   "durasi": 2.8,
+   "id": "panel_ball",
+   "start": 22.4333,
+   "end": 25.2333,
+   "row": 5,
+   "text": [
+    "PEMINDAIAN SELESAI",
+    "SURYA DARMAWAN"
+   ],
+   "face": "warn",
+   "room": "ballDim",
+   "desc": "panel merah"
+  },
+  {
+   "no": 14,
+   "durasi": 4.87,
+   "id": "raka_panel_ball",
+   "start": 25.2333,
+   "end": 30.1,
+   "row": 5,
+   "face": "dingin",
+   "text": [
+    "MUSUH"
+   ],
+   "room": "ballDim",
+   "desc": "Raka, panel merah melayang (Sistem bicara)"
+  },
+  {
+   "no": 15,
+   "durasi": 4.07,
+   "id": "surya",
+   "start": 30.1,
+   "end": 34.1667,
+   "row": 6,
+   "face": "smirk",
+   "desc": "MCU Pak Surya meremehkan"
+  },
+  {
+   "no": 16,
+   "durasi": 1.7,
+   "id": "photo_drop",
+   "start": 34.1667,
+   "end": 35.8667,
+   "row": 7,
+   "desc": "insert: foto lama ayah Raka yang robek jatuh ke lantai"
+  },
+  {
+   "no": 17,
+   "durasi": 1.3,
+   "id": "surya_leave",
+   "start": 35.8667,
+   "end": 37.1667,
+   "row": 7,
+   "desc": "Pak Surya pergi, tongkat mengetuk"
+  },
+  {
+   "no": 18,
+   "durasi": 2.2,
+   "id": "suite_wide",
+   "start": 37.1667,
+   "end": 39.3667,
+   "row": 8,
+   "desc": "wide: suite presiden malam, lampu kota, Raka sendirian di meja"
+  },
+  {
+   "no": 19,
+   "durasi": 1.6,
+   "id": "photo_desk",
+   "start": 39.3667,
+   "end": 40.9667,
+   "row": 8,
+   "desc": "insert: foto robek disatukan di meja"
+  },
+  {
+   "no": 20,
+   "durasi": 2.8,
+   "id": "panel_suite",
+   "start": 40.9667,
+   "end": 43.7667,
+   "row": 9,
+   "text": [
+    "MISI UTAMA",
+    "KONTRAK PELABUHAN",
+    "DALAM 3 HARI"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 21,
+   "durasi": 4.7,
+   "id": "panel_suite",
+   "start": 43.7667,
+   "end": 48.4667,
+   "row": 9,
+   "text": [
+    "LAWAN:",
+    "DARMAWAN GROUP"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 22,
+   "durasi": 1.3,
+   "id": "raka_suite",
+   "start": 48.4667,
+   "end": 49.7667,
+   "row": 10,
+   "face": "dingin",
+   "desc": "MCU Raka di suite"
+  },
+  {
+   "no": 23,
+   "durasi": 3.6,
+   "id": "panel_suite",
+   "start": 49.7667,
+   "end": 53.3667,
+   "row": 11,
+   "text": [
+    "HADIAH:",
+    "REKAMAN MALAM ITU"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 24,
+   "durasi": 1.9,
+   "id": "raka_suite",
+   "start": 53.3667,
+   "end": 55.2667,
+   "row": 12,
+   "face": "sedih",
+   "desc": "MCU Raka goyah pada 'Ayah...'"
+  },
+  {
+   "no": 25,
+   "durasi": 2.97,
+   "id": "raka_suite",
+   "start": 55.2667,
+   "end": 58.2333,
+   "row": 12,
+   "face": "tegas",
+   "close": true,
+   "push": true,
+   "desc": "CU Raka dingin, tekad"
+  },
+  {
+   "no": 26,
+   "durasi": 1.9,
+   "id": "house_wide",
+   "start": 58.2333,
+   "end": 60.1333,
+   "row": 13,
+   "desc": "wide: rumah Hartono malam (hijau gelap), Bu Ratih membanting map tagihan"
+  },
+  {
+   "no": 27,
+   "durasi": 0.9,
+   "id": "bills_insert",
+   "start": 60.1333,
+   "end": 61.0333,
+   "row": 13,
+   "desc": "insert: tagihan dibanting"
+  },
+  {
+   "no": 28,
+   "durasi": 1.0,
+   "id": "kevin_leave",
+   "start": 61.0333,
+   "end": 62.0333,
+   "row": 13,
+   "desc": "Kevin pergi tanpa menoleh"
+  },
+  {
+   "no": 29,
+   "durasi": 1.4,
+   "id": "phone_contact",
+   "start": 62.0333,
+   "end": 63.4333,
+   "row": 13,
+   "desc": "insert: layar ponsel, nama 'Raka', jempol ragu"
+  },
+  {
+   "no": 30,
+   "durasi": 6.93,
+   "id": "nadia_house",
+   "start": 63.4333,
+   "end": 70.3667,
+   "row": 14,
+   "face": "sedih",
+   "desc": "MCU Nadia cemas, ponsel di telinga"
+  },
+  {
+   "no": 31,
+   "durasi": 2.4,
+   "id": "raka_phone",
+   "start": 70.3667,
+   "end": 72.7667,
+   "row": 15,
+   "face": "dingin",
+   "desc": "MCU Raka menelepon, dingin"
+  },
+  {
+   "no": 32,
+   "durasi": 4.67,
+   "id": "raka_phone",
+   "start": 72.7667,
+   "end": 77.4333,
+   "row": 15,
+   "face": "dingin",
+   "close": true,
+   "desc": "CU Raka"
+  },
+  {
+   "no": 33,
+   "durasi": 1.5,
+   "id": "phone_hangup",
+   "start": 77.4333,
+   "end": 78.9333,
+   "row": 16,
+   "desc": "insert: panggilan berakhir, air mata jatuh ke layar"
+  },
+  {
+   "no": 34,
+   "durasi": 1.1,
+   "id": "nadia_cry",
+   "start": 78.9333,
+   "end": 80.0333,
+   "row": 16,
+   "desc": "Nadia menangis"
+  },
+  {
+   "no": 35,
+   "durasi": 2.4,
+   "id": "car_drive",
+   "start": 80.0333,
+   "end": 82.4333,
+   "row": 17,
+   "desc": "interior mobil malam: Raka menyetir, lampu jalan menyapu"
+  },
+  {
+   "no": 36,
+   "durasi": 1.1,
+   "id": "headlights",
+   "start": 82.4333,
+   "end": 83.5333,
+   "row": 17,
+   "desc": "lampu sorot mobil hitam mendekat"
+  },
+  {
+   "no": 37,
+   "durasi": 5.23,
+   "id": "car_panel",
+   "start": 83.5333,
+   "end": 88.7667,
+   "row": 18,
+   "text": [
+    "PERINGATAN",
+    "DIIKUTI",
+    "50 METER"
+   ],
+   "desc": "Raka menyetir, panel merah (Sistem bicara)"
+  },
+  {
+   "no": 38,
+   "durasi": 2.3,
+   "id": "mirror",
+   "start": 88.7667,
+   "end": 91.0667,
+   "row": 19,
+   "desc": "insert: kaca spion, mobil hitam tanpa plat, silau"
+  },
+  {
+   "no": 39,
+   "durasi": 1.0,
+   "id": "glare",
+   "start": 91.0667,
+   "end": 92.0667,
+   "row": 19,
+   "desc": "silau lampu memenuhi layar"
+  },
+  {
+   "no": 40,
+   "durasi": 6.5,
+   "id": "ending2",
+   "start": 92.0667,
+   "end": 98.5667,
+   "row": 20,
+   "desc": "kartu BERSAMBUNG"
+  }
+ ]
+}

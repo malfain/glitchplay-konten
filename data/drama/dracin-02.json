@@ -4,54 +4,503 @@
   "episode": 2,
   "gaya": "drama-2d-flat-suara-hati (serius ala dracin asli, BUKAN sitkom)",
   "catatan": "Eps 2. ATURAN USER (26 Des 2026): awal video TIDAK BOLEH ada rekap 'di episode kemarin'. Langsung buka dengan hook flash-forward + kartu judul, lalu cerita. Tokoh & dialog orisinal.",
-  "kartu_judul": {"part": "EPS 2", "judul": ["MUSUH AYAHKU", "ADA DI PESTA INI"], "sub_hook": "dan dia yang membuat ayahku MATI MISKIN"},
+  "kartu_judul": {
+    "part": "EPS 2",
+    "judul": [
+      "MUSUH AYAHKU",
+      "ADA DI PESTA INI"
+    ],
+    "sub_hook": "dan dia yang membuat ayahku MATI MISKIN"
+  },
   "hook": {
-    "catatan": "flash-forward 0-4,5 dtk memakai potongan suara dari adegan di bawah, lalu kartu 'BEBERAPA MENIT SEBELUMNYA...' (BUKAN rekap episode lalu)",
+    "baris": "Tentu. Ayahmu berlutut di kakiku sebelum mati.",
+    "mulai_kata": "Ayahmu",
+    "efek": [
+      "tint_merah"
+    ],
     "shot": [
-      {"durasi": 1.6, "isi": "close-up Pak Surya tersenyum dingin, suara: 'Ayahmu berlutut di kakiku sebelum mati.'"},
-      {"durasi": 1.0, "isi": "tangan Raka mengepal gemetar, panel Sistem merah 'MUSUH DITEMUKAN'"},
-      {"durasi": 1.0, "isi": "insert foto lama ayah Raka yang robek"},
-      {"durasi": 0.9, "isi": "kilatan putih lalu 'BEBERAPA MENIT SEBELUMNYA...'"}
-    ]
+      {
+        "insert": "tangan_kepal",
+        "efek": [
+          "tint_merah"
+        ],
+        "durasi": 1.0
+      },
+      {
+        "insert": "foto",
+        "teks": [
+          "Ayah, 2004"
+        ],
+        "durasi": 1.0
+      }
+    ],
+    "caption": [
+      "BEBERAPA MENIT",
+      "SEBELUMNYA..."
+    ],
+    "catatan": "flash-forward tanpa rekap; render memakai hook() di tools/dracin_ep2.py (Surya, kepalan + panel merah, foto robek, kilat, kartu)"
   },
   "tokoh": {
-    "raka":   {"nama": "RAKA", "peran": "tokoh utama, kini pemilik Hotel Grand Arunika", "suara": "pria muda, dingin, terkendali; sekali goyah saat soal ayahnya"},
-    "sistem": {"nama": "SISTEM", "peran": "suara yang hanya Raka dengar", "suara": "wanita, datar, tegas, seperti AI"},
-    "surya":  {"nama": "PAK SURYA", "peran": "Surya Darmawan, pemilik Darmawan Group, musuh lama ayah Raka", "siluet": "rambut putih disisir ke belakang, kumis tipis", "pakaian": "jas hitam, syal abu, tongkat berkepala naga emas", "suara": "pria tua, tenang, berwibawa, kejam"},
-    "nadia":  {"nama": "NADIA", "peran": "mantan istri Raka", "suara": "wanita muda, kini ragu dan cemas, tidak lagi angkuh"},
-    "ratih":  {"nama": "BU RATIH", "peran": "mantan ibu mertua (tidak bersuara di episode ini)"},
-    "kevin":  {"nama": "KEVIN", "peran": "pacar Nadia (tidak bersuara)"}
+    "raka": {
+      "nama": "RAKA",
+      "peran": "tokoh utama, kini pemilik Hotel Grand Arunika",
+      "suara": "pria muda, dingin, terkendali; sekali goyah saat soal ayahnya"
+    },
+    "sistem": {
+      "nama": "SISTEM",
+      "peran": "suara yang hanya Raka dengar",
+      "suara": "wanita, datar, tegas, seperti AI"
+    },
+    "surya": {
+      "nama": "PAK SURYA",
+      "peran": "Surya Darmawan, pemilik Darmawan Group, musuh lama ayah Raka",
+      "siluet": "rambut putih disisir ke belakang, kumis tipis",
+      "pakaian": "jas hitam, syal abu, tongkat berkepala naga emas",
+      "suara": "pria tua, tenang, berwibawa, kejam"
+    },
+    "nadia": {
+      "nama": "NADIA",
+      "peran": "mantan istri Raka",
+      "suara": "wanita muda, kini ragu dan cemas, tidak lagi angkuh"
+    },
+    "ratih": {
+      "nama": "BU RATIH",
+      "peran": "mantan ibu mertua (tidak bersuara di episode ini)"
+    },
+    "kevin": {
+      "nama": "KEVIN",
+      "peran": "pacar Nadia (tidak bersuara)"
+    }
   },
-  "suara_gemini": "2 request multi-speaker: (A) Raka + Sistem, (B) Pak Surya + Nadia",
+  "suara": {
+    "A": [
+      "raka",
+      "sistem"
+    ],
+    "B": [
+      "surya",
+      "nadia"
+    ]
+  },
+  "suara_gemini": "2 request multi-speaker gemini-3.8-flash-tts: (A) Raka=Orus + Sistem=Kore, (B) Pak Surya=Algenib + Nadia=Leda",
+  "kata_kunci": {
+    "merah": [
+      "ayahmu",
+      "berlutut",
+      "mati",
+      "menjebak",
+      "peringatan",
+      "diikuti",
+      "disita",
+      "utang",
+      "surya darmawan",
+      "darmawan group",
+      "lima puluh meter",
+      "membuat dia berlutut"
+    ],
+    "kuning": [
+      "hotel",
+      "hadiahnya",
+      "menunggu",
+      "rekaman",
+      "dua puluh tahun",
+      "tiga hari",
+      "proyek pelabuhan",
+      "rekaman asli",
+      "satu hotel",
+      "giliran kalian"
+    ],
+    "biru": [
+      "ayah"
+    ]
+  },
   "adegan": [
-    {"lokasi": "ballroom hotel yang mulai kosong (emas meredup)", "baris": [
-      {"siapa": "aksi", "teks": "Para tamu keluarga Hartono keluar. Suara tongkat mengetuk lantai. Seorang pria tua berjalan mendekati Raka."},
-      {"siapa": "surya", "teks": "Matamu mirip sekali dengan ayahmu, Nak."},
-      {"siapa": "raka", "teks": "Anda kenal ayah saya?"},
-      {"siapa": "surya", "teks": "Tentu. Ayahmu berlutut di kakiku sebelum mati."},
-      {"siapa": "aksi", "teks": "Close-up tangan Raka mengepal gemetar. DING, panel merah."},
-      {"siapa": "sistem", "teks": "Pemindaian selesai. Surya Darmawan. Orang yang menjebak ayah Tuan dua puluh tahun lalu."},
-      {"siapa": "surya", "teks": "Satu hotel tidak akan cukup untuk melawanku."},
-      {"siapa": "aksi", "teks": "Surya menjatuhkan foto lama ayah Raka yang robek ke lantai, lalu pergi."}
-    ]},
-    {"lokasi": "suite presiden hotel, malam (biru gelap, lampu kota)", "baris": [
-      {"siapa": "aksi", "teks": "Raka sendirian memungut dan menyatukan foto robek ayahnya di meja."},
-      {"siapa": "sistem", "teks": "Misi utama terbuka. Rebut kontrak proyek pelabuhan dari Darmawan Group dalam tiga hari."},
-      {"siapa": "raka", "teks": "Hadiahnya?"},
-      {"siapa": "sistem", "teks": "Rekaman asli malam kematian ayah Tuan."},
-      {"siapa": "raka", "teks": "Ayah... kali ini aku yang akan membuat dia berlutut."}
-    ]},
-    {"lokasi": "rumah keluarga Hartono, malam (hijau gelap, cemas)", "baris": [
-      {"siapa": "aksi", "teks": "Bu Ratih membanting map tagihan. Kevin pergi tanpa menoleh. Nadia menatap layar ponsel, ragu menekan nama 'Raka'."},
-      {"siapa": "nadia", "teks": "Raka... perusahaan Papa punya utang ke Darmawan Group. Besok kami bisa disita."},
-      {"siapa": "raka", "teks": "Tiga tahun aku minta kalian percaya padaku. Sekarang giliran kalian yang menunggu."},
-      {"siapa": "aksi", "teks": "Telepon terputus. Air mata Nadia jatuh ke layar."}
-    ]},
-    {"lokasi": "jalan tol malam, mobil Raka (biru, lampu jalan)", "baris": [
-      {"siapa": "aksi", "teks": "Raka menyetir. Lampu sorot mobil hitam di belakang mendekat."},
-      {"siapa": "sistem", "teks": "Peringatan. Tuan sedang diikuti. Jarak lima puluh meter."},
-      {"siapa": "aksi", "teks": "Kaca spion: mobil hitam tanpa plat. Silau lampu. Kartu BERSAMBUNG."}
-    ]}
+    {
+      "lokasi": "ballroom hotel yang mulai kosong (emas meredup)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Para tamu keluarga Hartono keluar. Suara tongkat mengetuk lantai. Seorang pria tua berjalan mendekati Raka.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "tamu"
+                },
+                {
+                  "id": "surya",
+                  "ekspresi": "smirk"
+                },
+                {
+                  "id": "tamu"
+                }
+              ],
+              "durasi": 2.8
+            }
+          ]
+        },
+        {
+          "siapa": "surya",
+          "teks": "Matamu mirip sekali dengan ayahmu, Nak.",
+          "ekspresi": "smirk"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Anda kenal ayah saya?",
+          "ekspresi": "dingin"
+        },
+        {
+          "siapa": "surya",
+          "teks": "Tentu. Ayahmu berlutut di kakiku sebelum mati.",
+          "ekspresi": "dingin"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Close-up tangan Raka mengepal gemetar. DING, panel merah.",
+          "shot": [
+            {
+              "insert": "tangan_kepal",
+              "efek": [
+                "tint_merah"
+              ],
+              "durasi": 1.4
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "ding_merah"
+              ],
+              "panel": [
+                "MUSUH"
+              ],
+              "durasi": 0.9
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Pemindaian selesai. Surya Darmawan. Orang yang menjebak ayah Tuan dua puluh tahun lalu.",
+          "panel": [
+            "PEMINDAIAN SELESAI",
+            "SURYA DARMAWAN"
+          ],
+          "warn": true
+        },
+        {
+          "siapa": "surya",
+          "teks": "Satu hotel tidak akan cukup untuk melawanku.",
+          "ekspresi": "smirk"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Surya menjatuhkan foto lama ayah Raka yang robek ke lantai, lalu pergi.",
+          "shot": [
+            {
+              "insert": "foto",
+              "robek": true,
+              "durasi": 1.7
+            },
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "surya",
+                  "ekspresi": "smirk"
+                }
+              ],
+              "durasi": 1.3
+            }
+          ]
+        }
+      ],
+      "set": "ballroom_redup",
+      "mood": "tegang",
+      "tokoh": [
+        "raka",
+        "surya"
+      ]
+    },
+    {
+      "lokasi": "suite presiden hotel, malam (biru gelap, lampu kota)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Raka sendirian memungut dan menyatukan foto robek ayahnya di meja.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih",
+                  "pose": "diam"
+                }
+              ],
+              "durasi": 2.2
+            },
+            {
+              "insert": "foto",
+              "teks": [
+                "Ayah, 2004"
+              ],
+              "durasi": 1.6
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi utama terbuka. Rebut kontrak proyek pelabuhan dari Darmawan Group dalam tiga hari.",
+          "panel": [
+            "MISI UTAMA",
+            "KONTRAK PELABUHAN",
+            "DALAM 3 HARI"
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Hadiahnya?",
+          "ekspresi": "dingin"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Rekaman asli malam kematian ayah Tuan.",
+          "panel": [
+            "HADIAH:",
+            "REKAMAN MALAM ITU"
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Ayah... kali ini aku yang akan membuat dia berlutut.",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "durasi": 1.9
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        }
+      ],
+      "set": "suite_malam",
+      "mood": "haru",
+      "tokoh": [
+        "raka"
+      ]
+    },
+    {
+      "lokasi": "rumah keluarga Hartono, malam (hijau gelap, cemas)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Bu Ratih membanting map tagihan. Kevin pergi tanpa menoleh. Nadia menatap layar ponsel, ragu menekan nama 'Raka'.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "ratih",
+                  "ekspresi": "panik"
+                },
+                {
+                  "id": "nadia",
+                  "ekspresi": "sedih",
+                  "pose": "telepon"
+                },
+                {
+                  "id": "kevin",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.9
+            },
+            {
+              "insert": "tagihan",
+              "durasi": 0.9
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.0
+            },
+            {
+              "insert": "ponsel_panggilan",
+              "teks": [
+                "Raka"
+              ],
+              "durasi": 1.4
+            }
+          ]
+        },
+        {
+          "siapa": "nadia",
+          "teks": "Raka... perusahaan Papa punya utang ke Darmawan Group. Besok kami bisa disita.",
+          "ekspresi": "sedih",
+          "pose": "telepon"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Tiga tahun aku minta kalian percaya padaku. Sekarang giliran kalian yang menunggu.",
+          "shot": [
+            {
+              "set": "suite_malam",
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin",
+                  "pose": "telepon"
+                }
+              ],
+              "durasi": 2.4
+            },
+            {
+              "set": "suite_malam",
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin",
+                  "pose": "telepon"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Telepon terputus. Air mata Nadia jatuh ke layar.",
+          "shot": [
+            {
+              "insert": "ponsel_berakhir",
+              "teks": [
+                "Raka"
+              ],
+              "durasi": 1.5
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "nadia",
+                  "ekspresi": "nangis"
+                }
+              ],
+              "durasi": 1.1
+            }
+          ]
+        }
+      ],
+      "set": "rumah_hartono",
+      "mood": "haru",
+      "tokoh": [
+        "ratih",
+        "nadia",
+        "kevin"
+      ]
+    },
+    {
+      "lokasi": "jalan tol malam, mobil Raka (biru, lampu jalan)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Raka menyetir. Lampu sorot mobil hitam di belakang mendekat.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 2.4
+            },
+            {
+              "insert": "lampu_mobil",
+              "durasi": 1.1
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Peringatan. Tuan sedang diikuti. Jarak lima puluh meter.",
+          "panel": [
+            "PERINGATAN",
+            "DIIKUTI",
+            "50 METER"
+          ],
+          "warn": true
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Kaca spion: mobil hitam tanpa plat. Silau lampu. Kartu BERSAMBUNG.",
+          "shot": [
+            {
+              "insert": "spion",
+              "durasi": 2.3
+            },
+            {
+              "insert": "spion",
+              "efek": [
+                "silau"
+              ],
+              "durasi": 1.0
+            }
+          ]
+        }
+      ],
+      "set": "mobil_malam",
+      "mood": "cliffhanger",
+      "tokoh": [
+        "raka"
+      ]
+    }
   ],
-  "penutup": {"part": "EPS 3", "teks": "BERSAMBUNG...", "teaser": "Siapa yang mengikuti Raka?", "ajakan": "Komen LANJUT buat Eps 3"}
+  "penutup": {
+    "part": "EPS 3",
+    "teks": "BERSAMBUNG...",
+    "teaser": "Siapa yang mengikuti Raka?",
+    "ajakan": "Komen LANJUT buat Eps 3"
+  },
+  "youtube": {
+    "judul": "Musuh Ayahnya Muncul di Pesta, Raka Bersumpah Membalas | Eps 2 #dracin",
+    "deskripsi": "Pesta usai, tapi seorang pria tua bertongkat naga mendekati Raka dan mengaku ayahnya pernah berlutut di kakinya. Sistem memberi misi baru: rebut kontrak pelabuhan dari Darmawan Group dalam tiga hari. Hadiahnya? Rekaman malam kematian sang ayah.\n\nSiapa yang membuntuti Raka? Komen LANJUT buat Eps 3!\n\nSistem Triliuner, episode baru setiap Jumat, Sabtu, dan Minggu pukul 20:00 WIB di Glitchplay Dracin.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\nMusik:\n\"Impact Prelude\", \"Long Note Four\", \"Heartbreaking\", \"Dark Times\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nEfek suara: BigSoundBank (CC0); OpenGameArt, rubberduck (CC0).\n\n#dracin #dramachina #sistem #ceritasistem #balasdendam #glitchplaydracin"
+  },
+  "cek": {
+    "status": "lolos",
+    "t": "2026-12-26T19:58:53+07:00",
+    "oleh": "tools/dracin_check.py",
+    "peringatan": [
+      "12 baris bicara (aturan: 14–20)"
+    ]
+  }
 }

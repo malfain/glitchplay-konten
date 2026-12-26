@@ -1,0 +1,271 @@
+{
+  "judul": "Ding! Sistem Selir Tingkat Sembilan",
+  "catatan": "Contoh pertama drama China 'Sistem' gaya sitkom 3D cel-shaded (skill sitkom-3d-cel-shaded dari user, 25 Des 2026). Tokoh & dialog orisinal. Suara Edge TTS (tanpa kuota Gemini). Nama tokoh nama Indonesia (user, 25 Des 2026).",
+  "tokoh": {
+    "lin": {
+      "nama": "SARI",
+      "warna_sub": "#FF8FC8",
+      "peran": "karyawan kantoran yang terbangun sebagai selir tingkat 9",
+      "siluet": "sanggul besar bulat dua (double bun) hitam",
+      "pakaian": "hanfu merah muda pucat",
+      "ciri": "kantung mata gelap (kurang tidur)",
+      "sifat": "capek, datar, berpikir seperti akuntan"
+    },
+    "sistem": {
+      "nama": "SISTEM",
+      "warna_sub": "#FFE45C",
+      "peran": "panel hologram melayang",
+      "siluet": "panel persegi tipis biru-cyan bercahaya dengan dua titik mata dan garis mulut",
+      "ciri": "selalu muncul dengan bunyi DING",
+      "sifat": "sopan, kaku, tidak membantu"
+    },
+    "wen": {
+      "nama": "PERMAISURI RATNA",
+      "warna_sub": "#B98CFF",
+      "peran": "permaisuri galak",
+      "siluet": "mahkota tinggi bercabang emas",
+      "pakaian": "jubah ungu tua dengan kerah emas",
+      "ciri": "kipas lipat",
+      "sifat": "angkuh, tapi gampang terkesan"
+    },
+    "fu": {
+      "nama": "KASIM BUDI",
+      "warna_sub": "#FF9A3C",
+      "peran": "kasim istana",
+      "siluet": "topi hitam tinggi bersayap kecil",
+      "pakaian": "jubah oranye",
+      "ciri": "kacamata bulat",
+      "sifat": "selalu menjelaskan yang sudah jelas"
+    },
+    "kaisar": {
+      "nama": "KAISAR",
+      "warna_sub": "#FFFFFF",
+      "peran": "kaisar",
+      "siluet": "mahkota papan datar (mianguan) dengan untaian manik",
+      "pakaian": "jubah kuning keemasan",
+      "ciri": "jenggot tipis",
+      "sifat": "serius, sangat suka laporan rapi"
+    }
+  },
+  "lokasi": {
+    "kamar": {
+      "nama": "kamar selir",
+      "palet": [
+        "#E9C9C0",
+        "#C97B63",
+        "#8E3B3B",
+        "#2A1A1A"
+      ],
+      "ambience": "kamar sunyi, angin tipis"
+    },
+    "taman": {
+      "nama": "taman istana siang",
+      "palet": [
+        "#9FC4A0",
+        "#E8D8B0",
+        "#B8322E",
+        "#2B3A2E"
+      ],
+      "ambience": "burung, air kolam"
+    },
+    "aula": {
+      "nama": "aula kerja malam",
+      "palet": [
+        "#2F3552",
+        "#6B6F8E",
+        "#F2B544",
+        "#15172A"
+      ],
+      "ambience": "jangkrik, lilin"
+    },
+    "kartu": {
+      "palet": [
+        "#2C2335",
+        "#FBE78A"
+      ]
+    }
+  },
+  "adegan": [
+    {
+      "lokasi": "kamar",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Sari terbangun di ranjang istana. DING! Panel Sistem muncul di depan wajahnya."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Selamat. Anda terpilih menjadi Selir Tingkat Sembilan."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Tingkat paling atas berapa?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Satu."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "lin",
+          "teks": "Sari menatap datar, diam 1,5 detik."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi pertama. Menangkan hati Kaisar dalam tiga hari."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Kalau gagal?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Hukuman. Lembur."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "lin",
+          "teks": "Insert: panel bertuliskan LEMBUR. Sari pasrah, mata terpejam."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Pindah dunia pun tetap lembur."
+        }
+      ]
+    },
+    {
+      "lokasi": "taman",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Wide: Permaisuri Ratna dan Kasim Budi menghadang Sari di jembatan taman."
+        },
+        {
+          "siapa": "wen",
+          "teks": "Selir baru. Berlutut."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Pilih. A, berlutut. B, melawan. C, pingsan dengan elegan."
+        },
+        {
+          "siapa": "lin",
+          "teks": "C."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Sari jatuh kaku ke belakang seperti papan. BUK."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "wen",
+          "teks": "Ratna menatap datar sambil berkipas, diam."
+        },
+        {
+          "siapa": "fu",
+          "teks": "Beliau pingsan sebelum disentuh, Yang Mulia."
+        },
+        {
+          "siapa": "wen",
+          "teks": "Berbakat."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Hadiah. Sepuluh poin akting."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Bisa ditukar uang?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Tidak."
+        }
+      ]
+    },
+    {
+      "lokasi": "aula",
+      "baris": [
+        {
+          "siapa": "fu",
+          "teks": "Malam ini Kaisar lewat. Lakukan sesuatu yang berkesan."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Insert: tumpukan gulungan laporan keuangan istana yang berantakan dan sempoa."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Sari menghitung cepat dengan sempoa. Tek tek tek tek."
+        },
+        {
+          "siapa": "kaisar",
+          "teks": "Siapa yang merapikan laporan ini?"
+        },
+        {
+          "siapa": "lin",
+          "teks": "Saya. Pakai rumus."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "kaisar",
+          "teks": "Kaisar diam lama, menatap laporan."
+        },
+        {
+          "siapa": "kaisar",
+          "teks": "Kau kuangkat."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Jadi permaisuri?"
+        },
+        {
+          "siapa": "kaisar",
+          "teks": "Jadi bendahara."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "lin",
+          "teks": "Sari menatap datar."
+        }
+      ]
+    },
+    {
+      "lokasi": "kartu",
+      "kartu": {
+        "besar": "MISI SELESAI",
+        "kecil": [
+          "Hati Kaisar: tidak didapat",
+          "Jabatan: Bendahara Istana",
+          "Hadiah: meja kerja baru"
+        ]
+      }
+    },
+    {
+      "lokasi": "aula",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Sari di meja kerja dengan gunungan gulungan, lilin hampir habis. DING!"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi baru. Tutup buku akhir tahun."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "lin",
+          "teks": "Sari menatap datar 2 detik."
+        },
+        {
+          "siapa": "lin",
+          "teks": "Sistem. Ada fitur resign?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Ding. Fitur tidak ditemukan."
+        }
+      ]
+    }
+  ]
+}

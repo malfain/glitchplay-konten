@@ -1,0 +1,562 @@
+{
+ "judul": "Ding! Sistem Selir Tingkat Sembilan",
+ "total": 99.843,
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 1.7,
+   "id": "K_wake",
+   "loc": "kamar",
+   "start": 0.0,
+   "end": 1.7,
+   "faces": {
+    "lin": "netral"
+   },
+   "desc": "wide: ranjang berkelambu, Sari bangun tegak"
+  },
+  {
+   "no": 2,
+   "durasi": 1.6,
+   "id": "K_lin_panel",
+   "loc": "kamar",
+   "start": 1.7,
+   "end": 3.3,
+   "faces": {
+    "lin": "kaget"
+   },
+   "pop": 1.9,
+   "text": [
+    "SISTEM",
+    "AKTIF"
+   ],
+   "desc": "MCU 3/4: panel muncul di depan wajah Sari (DING)"
+  },
+  {
+   "no": 3,
+   "durasi": 2.1,
+   "id": "K_panel",
+   "loc": "kamar",
+   "start": 3.3,
+   "end": 5.4,
+   "text": [
+    "SELIR",
+    "TINGKAT 9"
+   ],
+   "desc": "CU panel Sistem"
+  },
+  {
+   "no": 4,
+   "durasi": 4.3,
+   "id": "K_lin_mcu",
+   "loc": "kamar",
+   "start": 5.4,
+   "end": 9.7,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "MCU Sari mendengar / MCU Sari bertanya",
+   "faceAt": [
+    [
+     7.255,
+     {
+      "lin": "netral"
+     }
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "durasi": 1.3,
+   "id": "K_panel",
+   "loc": "kamar",
+   "start": 9.7,
+   "end": 11.0,
+   "text": [
+    "PERINGKAT",
+    "9 DARI 9"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 6,
+   "durasi": 1.6,
+   "id": "K_lin_cu",
+   "loc": "kamar",
+   "start": 11.0,
+   "end": 12.6,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "CU reaksi datar Sari, diam"
+  },
+  {
+   "no": 7,
+   "durasi": 2.6,
+   "id": "K_ots",
+   "loc": "kamar",
+   "start": 12.6,
+   "end": 15.2,
+   "text": [
+    "MISI 1",
+    "HATI KAISAR",
+    "3 HARI"
+   ],
+   "desc": "OTS dari belakang sanggul Sari ke panel"
+  },
+  {
+   "no": 8,
+   "durasi": 2.93,
+   "id": "K_lin_mcu",
+   "loc": "kamar",
+   "start": 15.2,
+   "end": 18.1333,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "MCU Sari mendengar / MCU Sari",
+   "faceAt": [
+    [
+     16.512,
+     {
+      "lin": "netral"
+     }
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "durasi": 2.37,
+   "id": "K_panel",
+   "loc": "kamar",
+   "start": 18.1333,
+   "end": 20.5,
+   "text": [
+    "HUKUMAN"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 10,
+   "durasi": 1.3,
+   "id": "K_lembur",
+   "loc": "kamar",
+   "start": 20.5,
+   "end": 21.8,
+   "desc": "insert: panel penuh bertuliskan LEMBUR"
+  },
+  {
+   "no": 11,
+   "durasi": 4.37,
+   "id": "K_lin_cu",
+   "loc": "kamar",
+   "start": 21.8,
+   "end": 26.1667,
+   "faces": {
+    "lin": "pasrah"
+   },
+   "desc": "CU Sari pasrah, mata terpejam / CU Sari pasrah"
+  },
+  {
+   "no": 12,
+   "durasi": 2.5,
+   "id": "T_wide",
+   "loc": "taman",
+   "start": 26.1667,
+   "end": 28.6667,
+   "faces": {
+    "lin": "netral",
+    "wen": "sinis",
+    "fu": "netral"
+   },
+   "fan": 1.2,
+   "desc": "wide: Ratna & Budi menghadang Sari di jembatan"
+  },
+  {
+   "no": 13,
+   "durasi": 3.03,
+   "id": "T_wen_mcu",
+   "loc": "taman",
+   "start": 28.6667,
+   "end": 31.7,
+   "faces": {
+    "wen": "sinis"
+   },
+   "desc": "MCU Permaisuri Ratna, sedikit low angle"
+  },
+  {
+   "no": 14,
+   "durasi": 3.4,
+   "id": "T_panel",
+   "loc": "taman",
+   "start": 31.7,
+   "end": 35.1,
+   "text": [
+    "A. BERLUTUT",
+    "B. MELAWAN",
+    "C. PINGSAN",
+    "   DENGAN ELEGAN"
+   ],
+   "pop": 31.699,
+   "desc": "CU panel pilihan (DING)"
+  },
+  {
+   "no": 15,
+   "durasi": 1.6,
+   "id": "T_ots_wen",
+   "loc": "taman",
+   "start": 35.1,
+   "end": 36.7,
+   "faces": {
+    "wen": "sinis"
+   },
+   "desc": "OTS dari belakang Sari ke Ratna yang menunggu"
+  },
+  {
+   "no": 16,
+   "durasi": 3.13,
+   "id": "T_lin_mcu",
+   "loc": "taman",
+   "start": 36.7,
+   "end": 39.8333,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "MCU Sari menimbang / MCU Sari memilih",
+   "faceAt": [
+    [
+     38.634,
+     {
+      "lin": "netral"
+     }
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "durasi": 2.1,
+   "id": "T_fall",
+   "loc": "taman",
+   "start": 39.8333,
+   "end": 41.9333,
+   "faces": {
+    "lin": "pasrah",
+    "wen": "netral",
+    "fu": "kaget"
+   },
+   "desc": "medium samping: Sari jatuh kaku seperti papan (BUK)"
+  },
+  {
+   "no": 18,
+   "durasi": 1.8,
+   "id": "T_wen_mcu",
+   "loc": "taman",
+   "start": 41.9333,
+   "end": 43.7333,
+   "faces": {
+    "wen": "sinis"
+   },
+   "fanning": true,
+   "fan": 0.25,
+   "desc": "MCU Ratna menatap datar sambil berkipas"
+  },
+  {
+   "no": 19,
+   "durasi": 1.9,
+   "id": "T_fu_mcu",
+   "loc": "taman",
+   "start": 43.7333,
+   "end": 45.6333,
+   "faces": {
+    "fu": "netral"
+   },
+   "desc": "MCU Kasim Budi menjelaskan"
+  },
+  {
+   "no": 20,
+   "durasi": 1.13,
+   "id": "T_lin_ground",
+   "loc": "taman",
+   "start": 45.6333,
+   "end": 46.7667,
+   "faces": {
+    "lin": "pasrah"
+   },
+   "desc": "top shot: Sari terbaring kaku di jembatan"
+  },
+  {
+   "no": 21,
+   "durasi": 1.47,
+   "id": "T_wen_mcu",
+   "loc": "taman",
+   "start": 46.7667,
+   "end": 48.2333,
+   "faces": {
+    "wen": "bangga"
+   },
+   "desc": "MCU Ratna terkesan"
+  },
+  {
+   "no": 22,
+   "durasi": 5.07,
+   "id": "T_ground_panel",
+   "loc": "taman",
+   "start": 48.2333,
+   "end": 53.3,
+   "faces": {
+    "lin": "pasrah"
+   },
+   "text": [
+    "+10",
+    "POIN AKTING"
+   ],
+   "pop": 48.232,
+   "desc": "top shot: panel melayang di atas Sari (DING) / top shot: Sari membuka mata, bertanya",
+   "faceAt": [
+    [
+     51.244,
+     {
+      "lin": "netral"
+     }
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "durasi": 1.77,
+   "id": "T_panel",
+   "loc": "taman",
+   "start": 53.3,
+   "end": 55.0667,
+   "text": [
+    "TIDAK"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 24,
+   "durasi": 2.3,
+   "id": "A_wide",
+   "loc": "aula",
+   "start": 55.0667,
+   "end": 57.3667,
+   "faces": {
+    "fu": "netral",
+    "lin": "netral"
+   },
+   "desc": "wide: aula malam, lentera kuning, Budi di depan meja Sari"
+  },
+  {
+   "no": 25,
+   "durasi": 1.43,
+   "id": "A_fu_mcu",
+   "loc": "aula",
+   "start": 57.3667,
+   "end": 58.8,
+   "faces": {
+    "fu": "netral"
+   },
+   "desc": "MCU Kasim Budi"
+  },
+  {
+   "no": 26,
+   "durasi": 1.6,
+   "id": "A_scrolls",
+   "loc": "aula",
+   "start": 58.8,
+   "end": 60.4,
+   "desc": "insert: gulungan laporan berantakan + sempoa"
+  },
+  {
+   "no": 27,
+   "durasi": 2.1,
+   "id": "A_abacus",
+   "loc": "aula",
+   "start": 60.4,
+   "end": 62.5,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "MCU Sari menghitung cepat dengan sempoa (tek tek tek)"
+  },
+  {
+   "no": 28,
+   "durasi": 2.47,
+   "id": "A_kaisar_mcu",
+   "loc": "aula",
+   "start": 62.5,
+   "end": 64.9667,
+   "faces": {
+    "kaisar": "netral"
+   },
+   "desc": "MCU Kaisar memegang laporan"
+  },
+  {
+   "no": 29,
+   "durasi": 3.1,
+   "id": "A_lin_mcu",
+   "loc": "aula",
+   "start": 64.9667,
+   "end": 68.0667,
+   "faces": {
+    "lin": "netral"
+   },
+   "desc": "MCU Sari di meja"
+  },
+  {
+   "no": 30,
+   "durasi": 1.3,
+   "id": "A_kaisar_report",
+   "loc": "aula",
+   "start": 68.0667,
+   "end": 69.3667,
+   "faces": {
+    "kaisar": "bawah"
+   },
+   "desc": "MCU Kaisar diam menatap laporan"
+  },
+  {
+   "no": 31,
+   "durasi": 1.1,
+   "id": "A_report",
+   "loc": "aula",
+   "start": 69.3667,
+   "end": 70.4667,
+   "desc": "insert: laporan rapi dengan grafik"
+  },
+  {
+   "no": 32,
+   "durasi": 1.87,
+   "id": "A_ots_lin",
+   "loc": "aula",
+   "start": 70.4667,
+   "end": 72.3333,
+   "faces": {
+    "kaisar": "netral",
+    "lin": "netral"
+   },
+   "desc": "OTS dari belakang Sari ke Kaisar"
+  },
+  {
+   "no": 33,
+   "durasi": 2.0,
+   "id": "A_lin_mcu",
+   "loc": "aula",
+   "start": 72.3333,
+   "end": 74.3333,
+   "faces": {
+    "lin": "harap"
+   },
+   "desc": "MCU Sari berharap"
+  },
+  {
+   "no": 34,
+   "durasi": 2.0,
+   "id": "A_kaisar_mcu",
+   "loc": "aula",
+   "start": 74.3333,
+   "end": 76.3333,
+   "faces": {
+    "kaisar": "netral"
+   },
+   "desc": "MCU Kaisar"
+  },
+  {
+   "no": 35,
+   "durasi": 1.7,
+   "id": "A_lin_cu",
+   "loc": "aula",
+   "start": 76.3333,
+   "end": 78.0333,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "CU reaksi datar Sari"
+  },
+  {
+   "no": 36,
+   "durasi": 6.0,
+   "id": "CARD",
+   "loc": "kartu",
+   "start": 78.0333,
+   "end": 84.0333,
+   "desc": "kartu teks"
+  },
+  {
+   "no": 37,
+   "durasi": 2.4,
+   "id": "A_end_wide",
+   "loc": "aula",
+   "start": 84.0333,
+   "end": 86.4333,
+   "faces": {
+    "lin": "pasrah"
+   },
+   "pop": 85.531,
+   "text": [
+    "DING!"
+   ],
+   "desc": "wide: Sari di meja, gunungan gulungan, lilin hampir habis (DING)"
+  },
+  {
+   "no": 38,
+   "durasi": 3.1,
+   "id": "A_end_panel",
+   "loc": "aula",
+   "start": 86.4333,
+   "end": 89.5333,
+   "text": [
+    "MISI BARU",
+    "TUTUP BUKU",
+    "AKHIR TAHUN"
+   ],
+   "desc": "CU panel di aula gelap"
+  },
+  {
+   "no": 39,
+   "durasi": 5.13,
+   "id": "A_end_lin",
+   "loc": "aula",
+   "start": 89.5333,
+   "end": 94.6667,
+   "faces": {
+    "lin": "sinis"
+   },
+   "desc": "MCU Sari menatap datar 2 detik / MCU Sari bertanya",
+   "faceAt": [
+    [
+     91.537,
+     {
+      "lin": "netral"
+     }
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "durasi": 2.97,
+   "id": "A_end_panel",
+   "loc": "aula",
+   "start": 94.6667,
+   "end": 97.6333,
+   "text": [
+    "404",
+    "FITUR TIDAK",
+    "DITEMUKAN"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 41,
+   "durasi": 2.2,
+   "id": "A_end_lin",
+   "loc": "aula",
+   "start": 97.6333,
+   "end": 99.8333,
+   "faces": {
+    "lin": "pasrah"
+   },
+   "out": 0.5,
+   "desc": "penutup: Sari pasrah, lilin padam"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "catatan": "Registri suara Glitchplay Dracin: SATU suara Gemini tetap per tokoh supaya pemeran selalu terdengar sama di semua episode. Tokoh baru yang bersuara: tambahkan di sini dengan voice yang BELUM dipakai tokoh lain (jangan ubah yang sudah ada). Dibaca tools/dracin.py (episode generik).",
+ "model": "gemini-3.8-flash-tts",
+ "gaya_dasar": "Bahasa Indonesia, drama serius ala drama China (dracin), BUKAN komedi; ",
+ "tokoh": {
+  "raka": {
+   "speaker": "Raka",
+   "voice": "Orus",
+   "gaya": "pria muda, dingin, tenang, terkendali, berwibawa"
+  },
+  "sistem": {
+   "speaker": "Sistem",
+   "voice": "Kore",
+   "gaya": "suara wanita seperti AI, datar, tegas, jernih, tanpa emosi"
+  },
+  "nadia": {
+   "speaker": "Nadia",
+   "voice": "Leda",
+   "gaya": "wanita muda; dulu angkuh, kini ragu dan menyesal"
+  },
+  "ratih": {
+   "speaker": "Ratih",
+   "voice": "Gacrux",
+   "gaya": "wanita paruh baya, tajam, sinis, merendahkan, berwibawa"
+  },
+  "surya": {
+   "speaker": "Surya",
+   "voice": "Algenib",
+   "gaya": "pria tua, tenang, berwibawa, kejam, suara rendah dan pelan"
+  },
+  "kevin": {
+   "speaker": "Kevin",
+   "voice": "Fenrir",
+   "gaya": "pria muda kaya, sombong, meremehkan"
+  },
+  "manajer": {
+   "speaker": "Manajer",
+   "voice": "Iapetus",
+   "gaya": "pria paruh baya, sopan, hormat, sedikit gugup"
+  },
+  "asisten_pria": {
+   "speaker": "AsistenPria",
+   "voice": "Achird",
+   "gaya": "pria muda, sigap, sopan, setia"
+  },
+  "asisten_wanita": {
+   "speaker": "AsistenWanita",
+   "voice": "Despina",
+   "gaya": "wanita muda, cekatan, profesional, tenang"
+  },
+  "preman": {
+   "speaker": "Preman",
+   "voice": "Alnilam",
+   "gaya": "pria kasar, mengancam, suara berat"
+  },
+  "dokter": {
+   "speaker": "Dokter",
+   "voice": "Schedar",
+   "gaya": "pria tenang, serius, hati-hati menyampaikan kabar"
+  },
+  "polisi": {
+   "speaker": "Polisi",
+   "voice": "Rasalgethi",
+   "gaya": "pria tegas, resmi, berwibawa"
+  },
+  "pengacara": {
+   "speaker": "Pengacara",
+   "voice": "Sadaltager",
+   "gaya": "pria licin, fasih, percaya diri"
+  },
+  "ayah": {
+   "speaker": "Ayah",
+   "voice": "Charon",
+   "gaya": "pria paruh baya, hangat, lelah, penuh kasih (kilas balik)"
+  },
+  "laksmi": {
+   "speaker": "Laksmi",
+   "voice": "Erinome",
+   "gaya": "wanita muda, dingin, elegan, cerdas, mengancam dengan tenang"
+  },
+  "hadi": {
+   "speaker": "Hadi",
+   "voice": "Sadachbia",
+   "gaya": "pria tua, lemah, jujur, ragu"
+  }
+ }
+}

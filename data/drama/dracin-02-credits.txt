@@ -1,0 +1,39 @@
+Sistem Triliuner Eps 2 — Musuh Ayahku Ada di Pesta Ini — kredit aset
+=====================================================================
+
+Tokoh, cerita, dialog, desain karakter (puppet vektor), latar: orisinal (tools/remotion/src/DramaDracin.tsx, tools/dracin_ep2.py).
+
+Suara tokoh (direncanakan 27 Des 2026, TEPAT 2 request Gemini TTS multi-speaker, model gemini-3.8-flash-tts)
+- A: Raka = "Orus", Sistem = "Kore" (sama dengan Eps 1).
+- B: Pak Surya = "Algenib" (gravelly, pria tua), Nadia = "Leda" (sama dengan Eps 1).
+- Bu Ratih dan Kevin tidak bersuara. Render ulang hanya memakai cache ~/.cache/glitchplay-drama/dracin-02-{A,B}.gemini-raw.wav.
+
+Musik (Kevin MacLeod, incompetech.com — Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+Kalimat kredit (wajib di deskripsi video):
+- "Impact Prelude" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — hook
+- "Long Note Four" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — Pak Surya di ballroom
+- "Heartbreaking" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — suite & rumah Hartono
+- "Dark Times" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — jalan tol / dibuntuti
+  https://incompetech.com/music/royalty-free/mp3-royaltyfree/<judul>.mp3
+
+Efek suara — semua rekaman asli
+BigSoundBank (https://bigsoundbank.com), CC0. File: https://bigsoundbank.com/UPLOAD/bwf-en/<nomor>.wav
+- Baru di Eps 2:
+  #1025 3 Blows at the Theater — tongkat Pak Surya mengetuk lantai marmer
+  #3099 Car interior, 50 km/h — dengung kabin mobil
+  #1021 Car turn signals — lampu sein
+  #2987 Car passing 50km/h — mobil hitam mendekat
+  #0680 Paris by Night — suasana kota malam di balik kaca suite
+  #0621 Night after rain — suasana malam rumah Hartono
+  #1410 Closed book (+ #0785 Paper) — map tagihan dibanting
+  #3239 Torn paper — foto robek
+  #1614 Tone, Ringback Tone — nada sambung telepon
+  #3355 Phone hung up + #1610 Tone, busy — telepon diputus
+- Dipakai ulang dari Eps 1: #3515 + #0684 (gumam tamu), #0606 (langkah di marmer), #1689 + #2553 (DING), #1796 (whoosh),
+  #1806 (hantaman, diperlambat), #0243 (detak jantung), #0785 (kertas)
+OpenGameArt (CC0): door_open_01.ogg — pintu saat Kevin pergi (~/.glitchplay/assets/sfx/oga)
+
+Pengolahan (tools/dracin_ep2.py): potong, fade, EQ, reverb ruang (ballroom / suite / rumah / mobil), level di bawah dialog;
+musik di-duck ±9 dB di bawah tiap kalimat, tidak pernah sunyi.
+
+Font: Baloo 2 (SIL Open Font License) via @remotion/google-fonts.

@@ -711,6 +711,12 @@ const AGENTS = {
   mh_studio:  { orang: "Reza", nama: "Studio 3D Horor", peran: "Render Glitchplay Mistis", emoji: "🎥", tugas: "Menyuarakan cerita (1 request Gemini per Short, 2 per cerita panjang), merender adegan 3D realistis, lalu mengecek adegan, suara asli (ketukan, langkah, hujan), dan teks layar." },
   mh_thumb:   { orang: "Bagas", nama: "Desainer Thumbnail", peran: "Pembuat Thumbnail Mistis", emoji: "🖼️", tugas: "Membuat thumbnail hook untuk setiap cerita panjang dan cover untuk setiap Short (tools/horor_3d.py --thumb): satu frasa hook pendek huruf Anton putih-merah, frame paling seram (mata hantu / sosok sekilas) dengan lingkaran atau panah merah bila perlu, tag kutipan kuning, tetap terbaca di ukuran kecil, tanpa membocorkan twist. Hasilnya bisa di-download user di aplikasi." },
   mh_editor:  { orang: "Sekar", nama: "Editor & Publikasi Mistis", peran: "Cek & Jadwal Glitchplay Mistis", emoji: "🌙", tugas: "Memeriksa aturan (fiksi, tanpa gore, tanpa klaim kisah nyata, tidak menyinggung agama) lalu menjadwalkan ke YouTube Glitchplay Mistis; video & caption TikTok disiapkan untuk diunggah manual oleh user." },
+  dc_riset:   { orang: "Kirana", nama: "Peneliti Tren Dracin", peran: "Riset Cerita Dracin", emoji: "🔍", tugas: "Memantau trope drama China 'Sistem' yang sedang ramai (menantu dihina, balas dendam, sistem triliuner) dan menyiapkan bahan alur per arc tanpa menjiplak cerita orang." },
+  dc_penulis: { orang: "Dafa", nama: "Penulis Naskah Dracin", peran: "Naskah Sistem Triliuner", emoji: "✍️", tugas: "Menulis naskah tiap episode (±90–110 detik) dengan hook flash-forward di detik pertama, TANPA rekap 'di episode kemarin', dialog serius ala dracin asli, dan cliffhanger 'BERSAMBUNG'." },
+  dc_suara:   { orang: "Nanda", nama: "Sutradara Suara", peran: "Suara Gemini Dracin", emoji: "🎙️", tugas: "Menyuarakan tiap episode secara otomatis dengan TEPAT 2 request Gemini Flash multi-speaker (Raka+Sistem, lawan bicara), hanya Jumat–Minggu sekitar 13:50 WIB dari sisa kuota setelah konten harian beres; suara di-cache sehingga render ulang tidak memakai kuota." },
+  dc_animator:{ orang: "Bayu", nama: "Animator 2D Dracin", peran: "Animasi & Render Dracin", emoji: "🎨", tugas: "Menggerakkan tokoh vektor 2D flat (Raka, Nadia, Bu Ratih, Pak Surya, dll.), latar blur, kartu judul hook, gelembung suara Sistem, lalu merender 9:16." },
+  dc_sound:   { orang: "Gilang", nama: "Penata Suara Dracin", peran: "Backsound & SFX Dracin", emoji: "🎧", tugas: "Mencari backsound dan efek suara rekaman asli yang legal (CC0/CC BY/Pixabay) untuk tiap episode sesuai adegan dan suasana, menjaga pustaka suara, memastikan musik tidak diulang di episode berturut-turut, dan menulis kredit musik di deskripsi." },
+  dc_editor:  { orang: "Mira", nama: "Editor & Publikasi Dracin", peran: "Cek & Jadwal Glitchplay Dracin", emoji: "🎬", tugas: "Memeriksa sendiri setiap frame (wajah cocok dengan suara, tidak ada teks menutupi wajah), sound rekaman asli, dan kredit musik CC BY di deskripsi, lalu otomatis menjadwalkan Short ke YouTube Glitchplay Dracin lewat Postdun setiap Jumat, Sabtu, dan Minggu pukul 20:00 WIB (maks 1 per hari) tanpa menunggu persetujuan user." },
   qc:         { orang: "Agus", nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { orang: "Wulan", nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { orang: "Eko", nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
@@ -723,6 +729,7 @@ const DIVISI = [
   { id: "gk", nama: "🌍 Divisi Glitchplay Kids", sub: "YouTube @glitchplaykids · animasi 3D (EN)", ids: ["gk_penulis", "gk_bahasa", "gk_animator", "gk_editor"] },
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
   { id: "mh", nama: "🕯️ Divisi Mistis", sub: "YouTube @glitchplaymistis · horor fiksi 3D", ids: ["mh_riset", "mh_penulis", "mh_studio", "mh_thumb", "mh_editor"] },
+  { id: "dc", nama: "🎬 Divisi Dracin", sub: "YouTube @glitchplaydracin · drama Sistem 2D", ids: ["dc_riset", "dc_penulis", "dc_suara", "dc_animator", "dc_sound", "dc_editor"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
 
@@ -840,7 +847,8 @@ async function ensureHQ() {
   const host = $("#hq3d");
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
     yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0",
-    mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48", mh_riset: "#f59e0b", mh_thumb: "#facc15" };
+    mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48", mh_riset: "#f59e0b", mh_thumb: "#facc15",
+    dc_riset: "#d4a017", dc_penulis: "#ffb340", dc_suara: "#ff8c42", dc_animator: "#ffd27a", dc_sound: "#c9822b", dc_editor: "#ff9f0a" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -1093,7 +1101,7 @@ async function renderHasilHarian(date) {
 
 /* ---------- Glitchplay Dracin (data/drama/index.json from tools/drama_index.py: one entry per episode, newest first) ---------- */
 async function renderDracin() {
-  $("#hasilSub").textContent = "Channel Glitchplay Dracin: drama Sistem 2D berseri (Sistem Triliuner). YouTube Shorts dijadwalkan lewat Postdun setelah kamu cek videonya.";
+  $("#hasilSub").textContent = "Channel Glitchplay Dracin: drama Sistem 2D berseri (Sistem Triliuner). YouTube Shorts dicek dan dijadwalkan otomatis lewat Postdun, tayang Jumat–Minggu pukul 20:00 WIB.";
   const sel = $("#day"), list = $("#list");
   $("#delAll").hidden = true;
   let idx = null;
@@ -1110,7 +1118,10 @@ async function renderDracin() {
     const pd = v.postdun || {};
     const st = pd.status === "tayang" ? `<a class="t2" style="color:var(--green)" href="${esc(pd.url || "#")}" target="_blank" rel="noopener">▶️ Sudah tayang ${esc(fmtTime(pd.jam))} WIB ✓</a>`
       : pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
-      : v.video ? '<span class="t2">👀 Menunggu dicek user</span>' : '<span class="t2">✍️ Naskah · sedang diproduksi</span>';
+      : v.status === "perlu dicek" ? `<span class="t2" style="color:var(--red)">⚠️ Perlu dicek${v.alasan ? ": " + esc(v.alasan) : ""}</span>`
+      : v.video ? '<span class="t2">📤 Siap · tayang Jumat–Minggu 20:00 WIB</span>'
+      : v.status === "dirender" ? '<span class="t2">🎬 Suara jadi · sedang dirender</span>'
+      : `<span class="t2">✍️ Naskah${v.cek === "lolos" ? " lolos cek · menunggu jadwal suara (Jumat–Minggu)" : " · sedang ditulis"}</span>`;
     el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Dracin</span><span class="t2">🎬 ${esc(v.seri || "Drama")} · Eps ${esc(v.episode ?? "?")}</span>${st}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul || "")}</h4><p class="muted small">Short 9:16 · cerita fiksi</p></div>`;
     const box = document.createElement("div");
     const thumb = typeof v.thumb === "string" ? v.thumb : "";
@@ -1663,7 +1674,7 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
 }));
 /* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
    that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
-const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"], ["div_mh", "🕯️ Divisi Mistis"],
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"], ["div_mh", "🕯️ Divisi Mistis"], ["div_dc", "🎬 Divisi Dracin"],
   ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
 const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
 const rapat = { items: [], poll: null };
@@ -1748,7 +1759,7 @@ $("#rapatForm").onsubmit = async (e) => {
 };
 
 /* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
-const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor", div_mh: "mh_editor" }[id] || id);
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor", div_mh: "mh_editor", div_dc: "dc_editor" }[id] || id);
 const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
 let pagi = null;
 async function loadPagi() {

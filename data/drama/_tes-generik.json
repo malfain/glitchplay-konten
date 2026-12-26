@@ -1,0 +1,78 @@
+{
+  "catatan": "FILE UJI pipeline generik (tools/dracin.py --ep _tes-generik --fake --cek ...). Bukan episode tayang; nama file tidak cocok pola dracin-NN sehingga tidak pernah dirender job.",
+  "seri": "Sistem Triliuner",
+  "episode": 3,
+  "judul": "Siapa yang Mengikuti Raka?",
+  "kartu_judul": {"part": "EPS 3", "judul": ["SIAPA YANG", "MENGIKUTI RAKA?"], "sub_hook": "jawabannya ada di PELABUHAN"},
+  "hook": {
+    "baris": "Kontrak pelabuhan itu milik kami. Mundur, atau rekaman itu hilang selamanya.",
+    "mulai_kata": "Mundur",
+    "shot": [
+      {"insert": "flashdisk", "teks": ["REKAMAN 2004"], "durasi": 1.0},
+      {"set": "pelabuhan", "framing": "wide", "tokoh": [{"id": "preman", "ekspresi": "dingin"}, {"id": "preman", "ekspresi": "sinis"}], "efek": ["tint_merah"], "durasi": 1.0}
+    ],
+    "caption": ["SEHARI", "SEBELUMNYA..."]
+  },
+  "tokoh": {
+    "raka": {"nama": "RAKA"},
+    "sistem": {"nama": "SISTEM"},
+    "pengacara": {"nama": "PENGACARA DARMAWAN", "ekspresi": "smirk"},
+    "asisten_wanita": {"nama": "LARAS", "ekspresi": "netral"},
+    "preman": {"nama": "ANAK BUAH"},
+    "ayah": {"nama": "AYAH"}
+  },
+  "suara": {"A": ["raka", "sistem"], "B": ["pengacara", "asisten_wanita"]},
+  "kata_kunci": {"merah": ["mundur", "hilang", "diikuti", "darmawan group", "selamanya"], "kuning": ["kontrak pelabuhan", "rekaman", "tiga hari", "51 persen"], "biru": ["ayah"]},
+  "adegan": [
+    {"lokasi": "kantor direktur Hotel Grand Arunika, pagi", "set": "kantor", "mood": "tegang", "tokoh": ["raka", "asisten_wanita"], "baris": [
+      {"siapa": "aksi", "teks": "Laras meletakkan map di meja. Raka mengetik di laptop.", "shot": [
+        {"framing": "wide", "tokoh": [{"id": "raka", "ekspresi": "dingin"}, {"id": "asisten_wanita", "pose": "map"}], "durasi": 2.0},
+        {"insert": "dokumen", "teks": ["TENDER PELABUHAN TANJUNG ARU", "RAHASIA"], "durasi": 1.6}
+      ]},
+      {"siapa": "asisten_wanita", "teks": "Pak Raka, tender pelabuhan ditutup lusa. Darmawan Group sudah pegang lima puluh satu persen suara.", "arah": "cepat, cemas, profesional"},
+      {"siapa": "raka", "teks": "Berarti kita cari empat puluh sembilan sisanya.", "ekspresi": "dingin", "reaksi": {"tokoh": "asisten_wanita", "ekspresi": "kaget"}},
+      {"siapa": "aksi", "teks": "Lift berbunyi. Seorang pengacara masuk tanpa diundang.", "shot": [
+        {"set": "kantor", "framing": "wide", "tokoh": [{"id": "pengacara", "ekspresi": "smirk", "pose": "map"}], "efek": ["push"], "durasi": 1.8},
+        {"insert": "kartu_nama", "teks": ["Hendra Wijaya, S.H.", "Kuasa Hukum Darmawan Group"], "durasi": 1.4}
+      ]},
+      {"siapa": "pengacara", "teks": "Kontrak pelabuhan itu milik kami. Mundur, atau rekaman itu hilang selamanya.", "arah": "licin, pelan, mengancam", "shot": [
+        {"framing": "ots", "tokoh": [{"id": "pengacara", "ekspresi": "smirk"}, {"id": "raka"}], "durasi": 2.2},
+        {"framing": "cu", "tokoh": [{"id": "pengacara", "ekspresi": "sinis"}], "efek": ["tint_merah"]}
+      ]},
+      {"siapa": "sistem", "teks": "Peringatan. Pria ini tahu tentang hadiah misi Tuan.", "panel": ["PERINGATAN", "DIA TAHU", "HADIAH MISI"], "warn": true}
+    ]},
+    {"lokasi": "rumah sederhana Raka kecil (kilas balik, sepia)", "set": "rumah_sederhana", "mood": "haru", "tokoh": ["ayah"], "baris": [
+      {"siapa": "aksi", "teks": "Kilas balik: ayah Raka menyembunyikan flashdisk di balik foto keluarga.", "shot": [
+        {"framing": "wide", "tokoh": [{"id": "ayah", "ekspresi": "sedih", "pose": "diam"}], "durasi": 2.2},
+        {"insert": "foto", "teks": ["Raka & Ayah, 2004"], "durasi": 1.4},
+        {"insert": "flashdisk", "teks": ["JANGAN DIBUKA"], "durasi": 1.2}
+      ]},
+      {"siapa": "raka", "teks": "Ayah... jadi Ayah sudah tahu malam itu akan datang.", "ekspresi": "sedih", "shot": {"set": "suite_malam", "framing": "mcu", "efek": ["push"]}}
+    ]},
+    {"lokasi": "lorong rumah sakit", "set": "rs_lorong", "mood": "sistem", "tokoh": ["raka", "asisten_wanita"], "baris": [
+      {"siapa": "aksi", "teks": "Ponsel bergetar. Notifikasi dari Sistem.", "shot": [
+        {"insert": "ponsel_notif", "teks": ["Sistem", "MISI SAMPINGAN", "Dapatkan 49% suara dalam 24 jam"], "durasi": 1.6},
+        {"framing": "mcu", "tokoh": [{"id": "raka", "ekspresi": "kaget"}], "efek": ["ding"], "durasi": 1.0}
+      ]},
+      {"siapa": "sistem", "teks": "Misi sampingan. Dapatkan empat puluh sembilan persen suara dalam dua puluh empat jam.", "panel": ["MISI SAMPINGAN", "49% SUARA", "24 JAM"]},
+      {"siapa": "asisten_wanita", "teks": "Pemegang suara terbesar dirawat di sini. Tapi anak buah Darmawan sudah menjaga pintunya.", "arah": "berbisik, tegang", "reaksi": {"tokoh": "raka", "ekspresi": "tegas", "durasi": 0.8}},
+      {"siapa": "raka", "teks": "Biar mereka berjaga. Aku masuk lewat pintu depan.", "ekspresi": "tegas", "shot": [{"framing": "low", "tokoh": [{"id": "raka", "ekspresi": "tegas"}]}]}
+    ]},
+    {"lokasi": "pelabuhan, tumpukan kontainer, malam", "set": "pelabuhan", "mood": "cliffhanger", "tokoh": ["raka"], "baris": [
+      {"siapa": "aksi", "teks": "Malam. Raka berjalan di antara kontainer. Lampu sorot mobil hitam mendekat, rem berdecit.", "shot": [
+        {"framing": "wide", "tokoh": [{"id": "raka", "ekspresi": "dingin"}], "durasi": 2.0},
+        {"insert": "lampu_mobil", "durasi": 1.2}
+      ]},
+      {"siapa": "sistem", "teks": "Peringatan. Tuan sedang diikuti. Lagi.", "panel": ["PERINGATAN", "DIIKUTI"], "warn": true},
+      {"siapa": "raka", "teks": "Kali ini, aku yang menunggu kalian.", "ekspresi": "dingin", "shot": {"framing": "cu", "efek": ["push"]}},
+      {"siapa": "aksi", "teks": "Seorang pria tua turun dari mobil. Wajahnya tertutup bayangan. Kartu BERSAMBUNG.", "shot": [
+        {"framing": "mcu", "tokoh": [{"id": "surya"}], "efek": ["siluet"], "durasi": 2.4}
+      ]}
+    ]}
+  ],
+  "penutup": {"part": "EPS 4", "teks": "BERSAMBUNG...", "teaser": "Siapa pria di balik bayangan?", "ajakan": "Komen LANJUT buat Eps 4"},
+  "youtube": {
+    "judul": "Diancam Pengacara Musuh, Raka Malah Masuk Lewat Pintu Depan | Eps 3 #dracin",
+    "deskripsi": "Pengacara Darmawan Group datang dengan ancaman: mundur dari tender pelabuhan, atau rekaman malam kematian ayah Raka hilang selamanya.\n\nKomen LANJUT buat Eps 4!\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\n[KREDIT]\n\n#dracin #dramachina #sistem #ceritasistem #balasdendam #glitchplaydracin"
+  }
+}

@@ -1,0 +1,496 @@
+{
+ "judul": "Ding! Sistem Menantu Super",
+ "total": 102.874,
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 1.2,
+   "id": "HK_slam",
+   "loc": "hook",
+   "start": 0.0,
+   "end": 1.2,
+   "desc": "hook: CU Nyonya Wijaya membanting kipas (BRAK), tatapan jijik"
+  },
+  {
+   "no": 2,
+   "durasi": 1.3,
+   "id": "HK_ding",
+   "loc": "hook",
+   "start": 1.2,
+   "end": 2.5,
+   "desc": "hook: DING! panel meledak muncul dengan kembang api di depan Bayu yang kaget",
+   "pop": 1.3,
+   "text": [
+    "DING!"
+   ]
+  },
+  {
+   "no": 3,
+   "durasi": 1.5,
+   "id": "HK_kick",
+   "loc": "hook",
+   "start": 2.5,
+   "end": 4.0,
+   "desc": "hook: tendangan peti KRAK, batu bercat beterbangan, Hendra melongo, gerak lambat sebentar"
+  },
+  {
+   "no": 4,
+   "durasi": 0.4,
+   "id": "HK_flash",
+   "loc": "hook",
+   "start": 4.0,
+   "end": 4.4,
+   "desc": "hook: flash putih/glitch lalu hard cut ke awal cerita"
+  },
+  {
+   "no": 5,
+   "durasi": 1.5,
+   "id": "W_sweep_wide",
+   "loc": "aula",
+   "start": 4.4,
+   "end": 5.9,
+   "faces": {
+    "bayu": "bangga",
+    "mertua": "sinis"
+   },
+   "desc": "wide: Bayu menyapu aula, Nyonya Wijaya di meja"
+  },
+  {
+   "no": 6,
+   "durasi": 1.0,
+   "id": "W_mertua_slam",
+   "loc": "aula",
+   "start": 5.9,
+   "end": 6.9,
+   "desc": "MCU Nyonya Wijaya membanting kipas ke meja (BRAK)"
+  },
+  {
+   "no": 7,
+   "durasi": 0.9,
+   "id": "W_bayu_jump",
+   "loc": "aula",
+   "start": 6.9,
+   "end": 7.8,
+   "desc": "MCU Bayu terlonjak kaget (squash & stretch)"
+  },
+  {
+   "no": 8,
+   "durasi": 1.6,
+   "id": "W_bayu_panel",
+   "loc": "aula",
+   "start": 7.8,
+   "end": 9.4,
+   "pop": 7.95,
+   "text": [
+    "DING!"
+   ],
+   "desc": "panel Sistem muncul di depan wajah Bayu + kembang api kecil (DING)"
+  },
+  {
+   "no": 9,
+   "durasi": 4.43,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 9.4,
+   "end": 13.8333,
+   "text": [
+    "SISTEM",
+    "MENANTU SUPER",
+    "AKTIF!"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 10,
+   "durasi": 3.3,
+   "id": "W_bayu_mcu",
+   "loc": "aula",
+   "start": 13.8333,
+   "end": 17.1333,
+   "faces": {
+    "bayu": "bangga"
+   },
+   "jump": 0.1,
+   "desc": "MCU Bayu heboh"
+  },
+  {
+   "no": 11,
+   "durasi": 3.63,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 17.1333,
+   "end": 20.7667,
+   "text": [
+    "KEMAMPUAN BARU",
+    "MENYAPU x2"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 12,
+   "durasi": 3.9,
+   "id": "W_bayu_cu",
+   "loc": "aula",
+   "start": 20.7667,
+   "end": 24.6667,
+   "faces": {
+    "bayu": "sinis"
+   },
+   "mute": true,
+   "sting": "trombone",
+   "desc": "CU Bayu menatap datar memegang sapu (musik berhenti) / CU Bayu"
+  },
+  {
+   "no": 13,
+   "durasi": 2.2,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 24.6667,
+   "end": 26.8667,
+   "text": [
+    "EFISIENSI!"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 14,
+   "durasi": 2.8,
+   "id": "W_hendra_enter",
+   "loc": "aula",
+   "start": 26.8667,
+   "end": 29.6667,
+   "faces": {
+    "hendra": "grin"
+   },
+   "desc": "wide: Tuan Muda Hendra masuk lewat pintu bulan, pelayan membawa peti emas, Nyonya Wijaya tersenyum"
+  },
+  {
+   "no": 15,
+   "durasi": 2.6,
+   "id": "W_scan",
+   "loc": "aula",
+   "start": 29.6667,
+   "end": 32.2667,
+   "text": [
+    "PEMINDAIAN..."
+   ],
+   "pop": 29.7,
+   "desc": "MCU Hendra tersenyum berkilau, garis pindai"
+  },
+  {
+   "no": 16,
+   "durasi": 4.03,
+   "id": "W_chest_xray",
+   "loc": "aula",
+   "start": 32.2667,
+   "end": 36.3,
+   "text": [
+    "ISI ASLI:",
+    "BATU DICAT!"
+   ],
+   "desc": "insert: peti emas tembus pandang, isinya batu"
+  },
+  {
+   "no": 17,
+   "durasi": 1.03,
+   "id": "W_bayu_cu",
+   "loc": "aula",
+   "start": 36.3,
+   "end": 37.3333,
+   "faces": {
+    "bayu": "kaget"
+   },
+   "punch": 0.05,
+   "desc": "CU Bayu kaget (punch-in)"
+  },
+  {
+   "no": 18,
+   "durasi": 5.33,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 37.3333,
+   "end": 42.6667,
+   "text": [
+    "MISI KILAT!",
+    "10 DETIK",
+    "HADIAH 1000 TAEL"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 19,
+   "durasi": 1.2,
+   "id": "W_countdown",
+   "loc": "aula",
+   "start": 42.6667,
+   "end": 43.8667,
+   "desc": "insert: hitung mundur 10 di panel (tik tik)"
+  },
+  {
+   "no": 20,
+   "durasi": 1.7,
+   "id": "W_kick",
+   "loc": "aula",
+   "start": 43.8667,
+   "end": 45.5667,
+   "desc": "medium: Bayu menendang peti (KRAK), batu bercat menggelinding"
+  },
+  {
+   "no": 21,
+   "durasi": 1.4,
+   "id": "W_mertua_shock",
+   "loc": "aula",
+   "start": 45.5667,
+   "end": 46.9667,
+   "desc": "MCU Nyonya Wijaya kaget, kipas jatuh"
+  },
+  {
+   "no": 22,
+   "durasi": 1.0,
+   "id": "W_hendra_sweat",
+   "loc": "aula",
+   "start": 46.9667,
+   "end": 47.9667,
+   "desc": "MCU Hendra berkeringat"
+  },
+  {
+   "no": 23,
+   "durasi": 1.1,
+   "id": "W_flee",
+   "loc": "aula",
+   "start": 47.9667,
+   "end": 49.0667,
+   "desc": "medium: Hendra kabur lewat pintu bulan (WUSH), debu"
+  },
+  {
+   "no": 24,
+   "durasi": 1.97,
+   "id": "W_bayu_mcu",
+   "loc": "aula",
+   "start": 49.0667,
+   "end": 51.0333,
+   "faces": {
+    "bayu": "bangga"
+   },
+   "desc": "MCU Bayu menagih hadiah"
+  },
+  {
+   "no": 25,
+   "durasi": 2.6,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 51.0333,
+   "end": 53.6333,
+   "text": [
+    "1000 TAEL EMAS",
+    "PAJAK SISTEM",
+    "99%"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 26,
+   "durasi": 3.47,
+   "id": "W_bayu_cu",
+   "loc": "aula",
+   "start": 53.6333,
+   "end": 57.1,
+   "faces": {
+    "bayu": "sinis"
+   },
+   "desc": "CU Bayu mendengar / CU Bayu"
+  },
+  {
+   "no": 27,
+   "durasi": 3.17,
+   "id": "W_panel",
+   "loc": "aula",
+   "start": 57.1,
+   "end": 60.2667,
+   "text": [
+    "10 TAEL",
+    "+ 1 SAPU BARU!"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 28,
+   "durasi": 1.3,
+   "id": "W_broom_insert",
+   "loc": "aula",
+   "start": 60.2667,
+   "end": 61.5667,
+   "mute": true,
+   "sting": "trombone",
+   "desc": "insert: sapu baru berpita muncul di tangan Bayu (kilau)"
+  },
+  {
+   "no": 29,
+   "durasi": 1.3,
+   "id": "W_bayu_cu",
+   "loc": "aula",
+   "start": 61.5667,
+   "end": 62.8667,
+   "faces": {
+    "bayu": "sinis"
+   },
+   "fresh": true,
+   "mute": true,
+   "desc": "CU Bayu menatap datar"
+  },
+  {
+   "no": 30,
+   "durasi": 2.6,
+   "id": "D_wide",
+   "loc": "dapur",
+   "start": 62.8667,
+   "end": 65.4667,
+   "faces": {
+    "bayu": "netral"
+   },
+   "desc": "wide: Bayu makan nasi putih; Nyonya Wijaya meletakkan paha ayam lalu pergi"
+  },
+  {
+   "no": 31,
+   "durasi": 1.1,
+   "id": "D_bowl",
+   "loc": "dapur",
+   "start": 65.4667,
+   "end": 66.5667,
+   "desc": "insert: paha ayam di mangkuk nasi"
+  },
+  {
+   "no": 32,
+   "durasi": 1.1,
+   "id": "D_mertua_back",
+   "loc": "dapur",
+   "start": 66.5667,
+   "end": 67.6667,
+   "desc": "Nyonya Wijaya pergi tanpa menoleh"
+  },
+  {
+   "no": 33,
+   "durasi": 4.27,
+   "id": "D_panel",
+   "loc": "dapur",
+   "start": 67.6667,
+   "end": 71.9333,
+   "text": [
+    "PEMINDAIAN:",
+    "IBU MERTUA",
+    "KEBENCIAN TURUN..."
+   ],
+   "pop": 67.721,
+   "desc": "CU panel (DING)"
+  },
+  {
+   "no": 34,
+   "durasi": 3.77,
+   "id": "D_panel",
+   "loc": "dapur",
+   "start": 71.9333,
+   "end": 75.7,
+   "text": [
+    "KEBENCIAN",
+    "99% > 98%"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 35,
+   "durasi": 3.57,
+   "id": "D_bayu_cu",
+   "loc": "dapur",
+   "start": 75.7,
+   "end": 79.2667,
+   "faces": {
+    "bayu": "nangis"
+   },
+   "mute": true,
+   "desc": "CU Bayu menatap paha ayam, mata berkaca-kaca / CU Bayu terharu"
+  },
+  {
+   "no": 36,
+   "durasi": 6.0,
+   "id": "CARD",
+   "loc": "kartu",
+   "start": 79.2667,
+   "end": 85.2667,
+   "desc": "kartu teks"
+  },
+  {
+   "no": 37,
+   "durasi": 2.6,
+   "id": "H_sweep_wide",
+   "loc": "halaman",
+   "start": 85.2667,
+   "end": 87.8667,
+   "pop": 87.465,
+   "text": [
+    "DING!"
+   ],
+   "desc": "wide: Bayu menyapu super cepat, debu berputar, kilau (ayam berkokok, DING)"
+  },
+  {
+   "no": 38,
+   "durasi": 3.47,
+   "id": "H_panel",
+   "loc": "halaman",
+   "start": 87.8667,
+   "end": 91.3333,
+   "text": [
+    "MISI BARU!",
+    "SAPU SELURUH",
+    "ISTANA KEKAISARAN"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 39,
+   "durasi": 1.9,
+   "id": "H_bayu_stop",
+   "loc": "halaman",
+   "start": 91.3333,
+   "end": 93.2333,
+   "faces": {
+    "bayu": "kaget"
+   },
+   "mute": true,
+   "desc": "Bayu berhenti mendadak, debu turun pelan, diam"
+  },
+  {
+   "no": 40,
+   "durasi": 2.47,
+   "id": "H_bayu_mcu",
+   "loc": "halaman",
+   "start": 93.2333,
+   "end": 95.7,
+   "faces": {
+    "bayu": "sinis"
+   },
+   "desc": "MCU Bayu datar"
+  },
+  {
+   "no": 41,
+   "durasi": 4.77,
+   "id": "H_panel",
+   "loc": "halaman",
+   "start": 95.7,
+   "end": 100.4667,
+   "text": [
+    "SISTEM",
+    "KEBERSIHAN ISTANA"
+   ],
+   "desc": "CU panel"
+  },
+  {
+   "no": 42,
+   "durasi": 2.4,
+   "id": "H_fall",
+   "loc": "halaman",
+   "start": 100.4667,
+   "end": 102.8667,
+   "desc": "Bayu jatuh tertelungkup kaku seperti papan (BUK)"
+  }
+ ]
+}

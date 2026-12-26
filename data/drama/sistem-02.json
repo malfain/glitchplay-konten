@@ -1,0 +1,272 @@
+{
+  "judul": "Ding! Sistem Menantu Super",
+  "catatan": "Drama China 'Sistem' ke-2, tokoh utama cowok (user, 25 Des 2026: versi 1 terlalu sepi). Gaya sitkom 3D cel-shaded tapi lebih ramai: musik latar, SFX lebih banyak, gerakan lebih hidup. Suara: Gemini TTS multi-speaker, TEPAT 1 request (Bayu + Sistem); tokoh lain tidak bersuara, isi hatinya dibacakan Sistem lewat 'pemindaian'. Tokoh & dialog orisinal.",
+  "tokoh": {
+    "bayu": {
+      "nama": "BAYU",
+      "warna_sub": "#FFFFFF",
+      "peran": "menantu miskin keluarga Wijaya, tokoh utama",
+      "siluet": "rambut hitam berantakan dengan kuncir kecil ke atas dan ikat kepala biru",
+      "pakaian": "baju kain biru pudar bertambal",
+      "ciri": "selalu memegang sapu",
+      "sifat": "optimis berlebihan, gampang terharu",
+      "suara": "Gemini, pria muda, ceria dan penuh semangat, mudah heboh"
+    },
+    "sistem": {
+      "nama": "SISTEM",
+      "warna_sub": "#FFE45C",
+      "peran": "panel hologram melayang",
+      "siluet": "panel persegi tipis cyan bercahaya dengan dua titik mata dan garis mulut",
+      "ciri": "selalu muncul dengan bunyi DING",
+      "sifat": "ceria seperti pembawa acara, tapi hadiahnya selalu mengecewakan",
+      "suara": "Gemini, wanita, ceria seperti host kuis, sedikit robotik"
+    },
+    "mertua": {
+      "nama": "NYONYA WIJAYA",
+      "warna_sub": "#B98CFF",
+      "peran": "ibu mertua galak (tidak bersuara)",
+      "siluet": "sanggul tinggi dengan tusuk konde emas besar",
+      "pakaian": "jubah ungu tua bersulam emas",
+      "ciri": "kipas lipat yang dibanting",
+      "sifat": "galak, diam-diam sayang"
+    },
+    "hendra": {
+      "nama": "TUAN MUDA HENDRA",
+      "warna_sub": "#FF9A3C",
+      "peran": "saingan kaya (tidak bersuara)",
+      "siluet": "topi giok tinggi",
+      "pakaian": "jubah oranye mencolok penuh hiasan",
+      "ciri": "senyum lebar bergigi berkilau",
+      "sifat": "sombong, penipu"
+    }
+  },
+  "lokasi": {
+    "aula": {
+      "nama": "aula keluarga Wijaya, siang",
+      "palet": [
+        "#C8A46A",
+        "#8E2F2A",
+        "#E9D9B6",
+        "#2A1A14"
+      ],
+      "ambience": "rumah besar siang, burung di luar"
+    },
+    "dapur": {
+      "nama": "dapur malam",
+      "palet": [
+        "#3B4A3F",
+        "#7A8C6E",
+        "#F0A64A",
+        "#161C17"
+      ],
+      "ambience": "api tungku, jangkrik"
+    },
+    "halaman": {
+      "nama": "halaman istana fajar",
+      "palet": [
+        "#F2C6A0",
+        "#D9886A",
+        "#6E7FA8",
+        "#2E2A3A"
+      ],
+      "ambience": "fajar, ayam berkokok jauh"
+    },
+    "kartu": {
+      "palet": [
+        "#2C2335",
+        "#FBE78A"
+      ]
+    }
+  },
+  "adegan": [
+    {
+      "lokasi": "aula",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Bayu menyapu lantai aula. Nyonya Wijaya membanting kipas ke meja. BRAK. Bayu terlonjak."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "DING! Panel Sistem muncul di depan wajah Bayu, ada kembang api kecil."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Ding! Sistem Menantu Super aktif! Selamat, Tuan Bayu!"
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Akhirnya! Aku dapat kekuatan apa?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Kemampuan baru: menyapu dua kali lebih cepat!"
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "bayu",
+          "teks": "Bayu menatap datar, sapu masih di tangan, diam 1,5 detik."
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Itu... kekuatan?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Itu efisiensi."
+        }
+      ]
+    },
+    {
+      "lokasi": "aula",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Wide: Tuan Muda Hendra masuk dengan senyum berkilau, dua pelayan membawa peti emas besar. Nyonya Wijaya tersenyum lebar padanya."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Pemindaian! Tuan Muda Hendra. Hadiah, peti emas. Isi asli, batu dicat!"
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Serius?!"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi kilat! Bongkar dalam sepuluh detik. Hadiah, seribu tael emas!"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Insert: hitungan mundur 10 di panel. Bayu menendang peti. KRAK! Batu-batu bercat emas menggelinding keluar."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "mertua",
+          "teks": "Nyonya Wijaya kaget, mata putih bulat, kipas jatuh."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Hendra berkeringat, lalu kabur terbirit-birit keluar pintu. WUSH."
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Sistem! Mana hadiahku?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Seribu tael emas. Dipotong pajak sistem sembilan puluh sembilan persen."
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Jadi?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Sepuluh tael. Dan satu sapu baru!"
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "bayu",
+          "teks": "Insert: sapu baru berpita muncul di tangan Bayu. Bayu menatap datar."
+        }
+      ]
+    },
+    {
+      "lokasi": "dapur",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Malam. Bayu makan nasi putih sendirian. Nyonya Wijaya diam-diam meletakkan paha ayam di mangkuknya, lalu pergi tanpa menoleh."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Pemindaian. Ibu mertua. Tingkat kebencian turun..."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Dari sembilan puluh sembilan, ke sembilan puluh delapan."
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "bayu",
+          "teks": "Bayu menatap paha ayam, mata berkaca-kaca."
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Kemajuan!"
+        }
+      ]
+    },
+    {
+      "lokasi": "kartu",
+      "kartu": {
+        "besar": "LEVEL UP!",
+        "kecil": [
+          "Kekuatan: menyapu x2",
+          "Emas: 10 tael",
+          "Kebencian mertua: 98%"
+        ]
+      }
+    },
+    {
+      "lokasi": "halaman",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Fajar. Bayu menyapu halaman super cepat, debu berputar, kilau di mana-mana. DING!"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi baru! Sapu seluruh istana kekaisaran!"
+        },
+        {
+          "siapa": "reaksi",
+          "tokoh": "bayu",
+          "teks": "Bayu berhenti mendadak, debu turun pelan. Diam."
+        },
+        {
+          "siapa": "bayu",
+          "teks": "Sistem. Kamu sebenarnya sistem apa?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Sistem... Kebersihan Istana. Ding!"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Bayu jatuh tertelungkup kaku seperti papan. BUK."
+        }
+      ]
+    }
+  ],
+  "hook": {
+    "catatan": "user 25 Des 2026: 'di awal ada hook nya'. Cold open flash-forward 0–4 dtk sebelum cerita mulai, memakai suara Gemini yang SUDAH ada di cache (0 request baru).",
+    "teks_atas": [
+      "DIHINA MERTUA TIAP HARI...",
+      "SAMPAI SISTEM INI AKTIF"
+    ],
+    "shot": [
+      {
+        "durasi": 1.2,
+        "isi": "close-up Nyonya Wijaya membanting kipas BRAK, menatap jijik ke kamera/Bayu",
+        "teks": "DIHINA MERTUA TIAP HARI..."
+      },
+      {
+        "durasi": 1.3,
+        "isi": "DING! panel Sistem meledak muncul dengan kembang api di depan wajah Bayu yang kaget",
+        "teks": "SAMPAI SISTEM INI AKTIF",
+        "suara": "potongan 'Ding!' dari baris Sistem pertama"
+      },
+      {
+        "durasi": 1.5,
+        "isi": "tendangan peti KRAK, batu bercat emas beterbangan, Hendra melongo, gerak lambat sebentar lalu cepat",
+        "suara": "potongan 'Isi asli, batu dicat!' dari cache"
+      },
+      {
+        "durasi": 0.4,
+        "isi": "flash putih / glitch singkat lalu hard cut ke awal cerita"
+      }
+    ]
+  }
+}

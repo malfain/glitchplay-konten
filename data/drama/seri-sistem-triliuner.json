@@ -1,0 +1,205 @@
+{
+ "seri": "Sistem Triliuner",
+ "musim": 1,
+ "jumlah_episode": 30,
+ "jadwal": "Jumat, Sabtu, Minggu pukul 20:00 WIB (±10 minggu); naskah ditulis Kamis–Sabtu untuk hari berikutnya",
+ "catatan": "Peta Season 1 untuk Penulis Naskah Dracin (ROUTINE_DRACIN.md). Satu kalimat beat per episode; boleh diperkaya, jangan dilompati. Setiap episode melanjutkan cliffhanger episode sebelumnya. Cerita, nama, dan tokoh orisinal; tanpa orang/merek nyata.",
+ "arc": [
+  {
+   "eps": "1–5",
+   "nama": "Dihina → hotel → kontrak pelabuhan",
+   "inti": "Raka bangkit dari menantu yang dihina menjadi pemilik hotel dan merebut tender pelabuhan pertama dari Darmawan Group."
+  },
+  {
+   "eps": "6–12",
+   "nama": "Misi membesar, Kevin membalas, Nadia menyesal",
+   "inti": "Sistem naik level; keluarga Hartono butuh Raka; Kevin menyerang lewat fitnah dan api, lalu jatuh; Nadia mulai menyesal."
+  },
+  {
+   "eps": "13–20",
+   "nama": "Rahasia ayah, musuh muncul",
+   "inti": "Jejak kematian ayah dan ibu yang hilang; Laksmi Darmawan masuk sebagai musuh baru; mata-mata di dekat Raka."
+  },
+  {
+   "eps": "21–27",
+   "nama": "Perang bisnis, dijebak, pilihan berat",
+   "inti": "Darmawan Group menyerang penuh; Raka dijebak dan ditahan; Sistem menawarkan jalan pintas yang mahal."
+  },
+  {
+   "eps": "28–30",
+   "nama": "Klimaks melawan Surya + cliffhanger Season 2",
+   "inti": "Bukti 2004 ditemukan, Surya berlutut, Level 2 terbuka: ibu Raka masih hidup."
+  }
+ ],
+ "tokoh_tetap": {
+  "raka": "tokoh utama",
+  "sistem": "suara yang hanya Raka dengar",
+  "nadia": "mantan istri, kelak menyesal",
+  "ratih": "mantan ibu mertua",
+  "kevin": "pacar Nadia, antagonis kecil (eps 1–12)",
+  "surya": "Surya Darmawan, musuh utama",
+  "manajer": "manajer Hotel Grand Arunika",
+  "asisten_wanita": "Laras, asisten Raka (rahasia di eps 18–19)",
+  "pengacara": "Hendra Wijaya, pengacara Darmawan (berbalik di eps 24)",
+  "laksmi": "Laksmi Darmawan, putri Surya (eps 16+)",
+  "hadi": "Pak Hadi, pemegang suara tender (eps 4–5)",
+  "ayah": "ayah Raka (kilas balik)",
+  "dokter": "dokter tua (eps 15)",
+  "polisi": "polisi",
+  "preman": "anak buah Darmawan / suruhan Kevin"
+ },
+ "episode": [
+  {
+   "eps": 1,
+   "arc": "dihina",
+   "beat": "Raka diceraikan Nadia di pesta ulang tahun Bu Ratih; Sistem Pewaris Triliuner aktif di bawah hujan; satu jam kemudian Hotel Grand Arunika jadi miliknya; peringatan: musuh lama ayahnya ada di ruangan.",
+   "status": "TAYANG"
+  },
+  {
+   "eps": 2,
+   "arc": "dihina",
+   "beat": "Pak Surya Darmawan muncul dan mengaku ayah Raka berlutut di kakinya; misi: rebut kontrak pelabuhan dari Darmawan Group dalam 3 hari, hadiah rekaman malam kematian ayah; Nadia menelepon soal utang Papa ke Darmawan; Raka dibuntuti mobil tanpa plat.",
+   "status": "naskah"
+  },
+  {
+   "eps": 3,
+   "arc": "dihina",
+   "beat": "Yang membuntuti ternyata anak buah Darmawan; pengacara Darmawan (Hendra Wijaya) datang ke kantor hotel: mundur dari tender atau rekaman hilang selamanya; Raka menolak. Cliff: Sistem memindai, pengacara itu tahu soal hadiah misi."
+  },
+  {
+   "eps": 4,
+   "arc": "dihina",
+   "beat": "Pemegang suara penentu tender, Pak Hadi, dirawat di rumah sakit dan dijaga anak buah Darmawan; Raka masuk lewat pintu depan dengan misi sampingan Sistem; Kevin menyabotase reservasi besar di lobi hotel."
+  },
+  {
+   "eps": 5,
+   "arc": "dihina",
+   "beat": "Hari tender di ruang rapat: Raka menang tipis 51% berkat suara Pak Hadi; hadiah potongan pertama rekaman (hanya suara ayah menyebut 'Surya' dan 'pelabuhan'). Cliff: Surya tersenyum, 'Kau baru membuka pintu neraka.'"
+  },
+  {
+   "eps": 6,
+   "arc": "misi membesar",
+   "beat": "Sistem naik level; misi baru: selamatkan Hartono Group (perusahaan keluarga Nadia) yang besok disita Darmawan; Bu Ratih datang memohon ke hotel yang dulu mengusir Raka."
+  },
+  {
+   "eps": 7,
+   "arc": "misi membesar",
+   "beat": "Kevin membalas: menyebar fitnah ke wartawan, 'menantu benalu jadi penipu'; wartawan mengepung lobi hotel; saham klien goyah."
+  },
+  {
+   "eps": 8,
+   "arc": "misi membesar",
+   "beat": "Raka membalik fitnah di ruang rapat dengan bukti transfer dari Kevin ke Darmawan Group; Kevin dipermalukan di depan investor. Cliff: Kevin bersumpah membalas."
+  },
+  {
+   "eps": 9,
+   "arc": "Nadia menyesal",
+   "beat": "Nadia datang ke kafe dengan kotak kue yang dulu ia jatuhkan; ia menyesal; Raka dingin tapi goyah; Sistem: 'Emosi Tuan tidak stabil.'"
+  },
+  {
+   "eps": 10,
+   "arc": "Kevin membalas",
+   "beat": "Kevin menyuap preman untuk membakar gudang hotel di pelabuhan; api kecil di antara kontainer; seorang staf terluka."
+  },
+  {
+   "eps": 11,
+   "arc": "Kevin membalas",
+   "beat": "Dengan pemindaian Sistem, Raka menangkap basah para preman; polisi datang; preman mengaku dibayar Kevin."
+  },
+  {
+   "eps": 12,
+   "arc": "Kevin membalas",
+   "beat": "Kevin diborgol di kantor polisi; sebelum dibawa ia berbisik: 'Surya yang menyuruhku... dan dia tahu siapa ibumu.' Cliff."
+  },
+  {
+   "eps": 13,
+   "arc": "rahasia ayah",
+   "beat": "Raka mencari jejak ibunya; Sistem menolak menjawab: 'Akses terkunci. Butuh Level 5.'"
+  },
+  {
+   "eps": 14,
+   "arc": "rahasia ayah",
+   "beat": "Kilas balik sepia: ayah Raka dan Surya dulu rekan di pelabuhan; ayah menolak ikut penyelundupan dan menyembunyikan sebuah flashdisk di balik foto keluarga."
+  },
+  {
+   "eps": 15,
+   "arc": "rahasia ayah",
+   "beat": "Raka menemui dokter tua yang dulu merawat ayahnya: ayahnya tidak meninggal karena sakit jantung. Cliff: catatan medis asli hilang."
+  },
+  {
+   "eps": 16,
+   "arc": "musuh muncul",
+   "beat": "Musuh baru: Laksmi Darmawan, putri Surya, CEO dingin, menawarkan aliansi di lobi hotel dengan senyum yang tidak sampai ke mata."
+  },
+  {
+   "eps": 17,
+   "arc": "musuh muncul",
+   "beat": "Laksmi menjebak Raka dalam rapat investor; seluruh dana operasional hotel dibekukan bank."
+  },
+  {
+   "eps": 18,
+   "arc": "musuh muncul",
+   "beat": "Misi darurat Sistem: kembalikan likuiditas 500 miliar dalam 48 jam; asisten Raka, Laras, tampak menyembunyikan sesuatu."
+  },
+  {
+   "eps": 19,
+   "arc": "musuh muncul",
+   "beat": "Raka menyelamatkan dana; Laras mengaku dulu dipaksa memata-matai untuk Darmawan karena adiknya disandera utang."
+  },
+  {
+   "eps": 20,
+   "arc": "rahasia ayah",
+   "beat": "Potongan kedua rekaman: suara Surya, 'Pastikan dia tidak bangun lagi.' Cliff: rekaman terhapus sendiri, ada penyusup di Sistem?"
+  },
+  {
+   "eps": 21,
+   "arc": "perang bisnis",
+   "beat": "Perang harga: Darmawan Group membanting tarif sewa pelabuhan; klien besar Raka pindah satu per satu."
+  },
+  {
+   "eps": 22,
+   "arc": "dijebak",
+   "beat": "Raka dijebak dengan dokumen palsu suap pejabat pelabuhan; polisi datang ke kantornya di depan semua staf."
+  },
+  {
+   "eps": 23,
+   "arc": "dijebak",
+   "beat": "Raka ditahan semalam di kantor polisi; Nadia menjadi saksi meringankan dan melawan ibunya sendiri."
+  },
+  {
+   "eps": 24,
+   "arc": "dijebak",
+   "beat": "Pengacara Hendra berbalik membantu Raka dengan imbalan rahasia sumber kekayaannya; Raka harus memilih siapa yang dipercaya."
+  },
+  {
+   "eps": 25,
+   "arc": "pilihan berat",
+   "beat": "Sistem menawarkan menghapus semua masalah dengan satu syarat: ingatan Raka tentang ayahnya ikut dihapus; Raka menolak."
+  },
+  {
+   "eps": 26,
+   "arc": "pilihan berat",
+   "beat": "Sidang di pengadilan: Raka bebas berkat rekaman CCTV yang ditemukan Laras; Surya mulai panik."
+  },
+  {
+   "eps": 27,
+   "arc": "pilihan berat",
+   "beat": "Laksmi tahu ayahnya juga menipunya; ia memberi Raka kunci gudang kontainer nomor 2004. Cliff: mobil Surya sudah menunggu di gerbang."
+  },
+  {
+   "eps": 28,
+   "arc": "klimaks",
+   "beat": "Di gudang kontainer 2004 Raka menemukan rekaman utuh dan bukti penyelundupan; anak buah Surya mengepung pelabuhan."
+  },
+  {
+   "eps": 29,
+   "arc": "klimaks",
+   "beat": "Konfrontasi malam di pelabuhan: rekaman diputar, polisi datang, Surya berlutut; Raka: 'Kali ini Anda yang berlutut.'"
+  },
+  {
+   "eps": 30,
+   "arc": "klimaks",
+   "beat": "Kemenangan; Sistem: 'Misi Pewaris selesai. Membuka Level 2: Keluarga Pewaris.' Pesan masuk tanpa nama: 'Ibumu masih hidup.' Cliff Season 2."
+  }
+ ]
+}

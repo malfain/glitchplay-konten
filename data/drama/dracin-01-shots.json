@@ -1,0 +1,534 @@
+{
+ "total": 110.662,
+ "suara": "Gemini cache",
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 1.6,
+   "id": "hk_raka",
+   "start": 0.0,
+   "end": 1.6,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 2,
+   "durasi": 0.93,
+   "id": "hk_bow",
+   "start": 1.6,
+   "end": 2.5333,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 3,
+   "durasi": 0.97,
+   "id": "hk_bank",
+   "start": 2.5333,
+   "end": 3.5,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 4,
+   "durasi": 0.37,
+   "id": "hk_flash",
+   "start": 3.5,
+   "end": 3.8667,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 5,
+   "durasi": 0.8,
+   "id": "hk_caption",
+   "start": 3.8667,
+   "end": 4.6667,
+   "row": -1,
+   "desc": "hook flash-forward"
+  },
+  {
+   "no": 6,
+   "durasi": 2.4,
+   "id": "throw",
+   "start": 4.6667,
+   "end": 7.0667,
+   "row": 0,
+   "desc": "HOOK: Nadia melempar map surat cerai ke dada Raka; kartu judul"
+  },
+  {
+   "no": 7,
+   "durasi": 3.67,
+   "id": "nadia",
+   "start": 7.0667,
+   "end": 10.7333,
+   "row": 1,
+   "face": "dingin",
+   "push": true,
+   "desc": "MCU Nadia dingin, push-in pelan, ballroom blur"
+  },
+  {
+   "no": 8,
+   "durasi": 2.4,
+   "id": "ratih",
+   "start": 10.7333,
+   "end": 13.1333,
+   "row": 2,
+   "face": "sinis",
+   "desc": "MCU Bu Ratih sinis"
+  },
+  {
+   "no": 9,
+   "durasi": 2.87,
+   "id": "ratih",
+   "start": 13.1333,
+   "end": 16.0,
+   "row": 2,
+   "face": "sinis",
+   "close": true,
+   "desc": "CU Bu Ratih"
+  },
+  {
+   "no": 10,
+   "durasi": 0.8,
+   "id": "kevin",
+   "start": 16.0,
+   "end": 16.8,
+   "row": 2,
+   "face": "smirk",
+   "desc": "reaksi: Kevin senyum sinis"
+  },
+  {
+   "no": 11,
+   "durasi": 1.6,
+   "id": "cake_drop",
+   "start": 16.8,
+   "end": 18.4,
+   "row": 3,
+   "desc": "insert: kotak kue buatan tangan jatuh ke lantai"
+  },
+  {
+   "no": 12,
+   "durasi": 1.4,
+   "id": "guests_laugh",
+   "start": 18.4,
+   "end": 19.8,
+   "row": 3,
+   "desc": "wide tajam: tamu tertawa"
+  },
+  {
+   "no": 13,
+   "durasi": 0.9,
+   "id": "kevin",
+   "start": 19.8,
+   "end": 20.7,
+   "row": 3,
+   "face": "smirk",
+   "desc": "Kevin senyum"
+  },
+  {
+   "no": 14,
+   "durasi": 4.27,
+   "id": "raka",
+   "start": 20.7,
+   "end": 24.9667,
+   "row": 4,
+   "face": "sedih",
+   "push": true,
+   "desc": "MCU Raka terluka, push-in"
+  },
+  {
+   "no": 15,
+   "durasi": 4.37,
+   "id": "ratih",
+   "start": 24.9667,
+   "end": 29.3333,
+   "row": 5,
+   "face": "sinis",
+   "desc": "MCU Bu Ratih"
+  },
+  {
+   "no": 16,
+   "durasi": 2.4,
+   "id": "hand_sign",
+   "start": 29.3333,
+   "end": 31.7333,
+   "row": 6,
+   "desc": "close-up tangan Raka gemetar menandatangani"
+  },
+  {
+   "no": 17,
+   "durasi": 2.3,
+   "id": "raka",
+   "start": 31.7333,
+   "end": 34.0333,
+   "row": 7,
+   "face": "dingin",
+   "push": true,
+   "desc": "MCU Raka dingin, final"
+  },
+  {
+   "no": 18,
+   "durasi": 2.27,
+   "id": "raka",
+   "start": 34.0333,
+   "end": 36.3,
+   "row": 7,
+   "face": "dingin",
+   "close": true,
+   "desc": "CU Raka"
+  },
+  {
+   "no": 19,
+   "durasi": 0.9,
+   "id": "nadia",
+   "start": 36.3,
+   "end": 37.2,
+   "row": 7,
+   "face": "smirk",
+   "desc": "reaksi: Nadia tersenyum puas"
+  },
+  {
+   "no": 20,
+   "durasi": 2.4,
+   "id": "rain_wide",
+   "start": 37.2,
+   "end": 39.6,
+   "row": 8,
+   "desc": "wide: Raka diusir satpam, berdiri di bawah hujan"
+  },
+  {
+   "no": 21,
+   "durasi": 1.0,
+   "id": "phone_buzz",
+   "start": 39.6,
+   "end": 40.6,
+   "row": 8,
+   "desc": "insert: ponsel bergetar"
+  },
+  {
+   "no": 22,
+   "durasi": 1.0,
+   "id": "ding_flash",
+   "start": 40.6,
+   "end": 41.6,
+   "row": 8,
+   "desc": "DING: kilat putih + panel biru"
+  },
+  {
+   "no": 23,
+   "durasi": 2.7,
+   "id": "panel_rain",
+   "start": 41.6,
+   "end": 44.3,
+   "row": 9,
+   "text": [
+    "SISTEM PEWARIS",
+    "TRILIUNER",
+    "AKTIF"
+   ],
+   "desc": "panel Sistem di tengah hujan"
+  },
+  {
+   "no": 24,
+   "durasi": 2.6,
+   "id": "raka_panel",
+   "start": 44.3,
+   "end": 46.9,
+   "row": 9,
+   "face": "kaget",
+   "text": [
+    "AKTIF"
+   ],
+   "desc": "Raka terpana, panel Sistem melayang di atasnya (Sistem bicara)"
+  },
+  {
+   "no": 25,
+   "durasi": 2.57,
+   "id": "raka_rain",
+   "start": 46.9,
+   "end": 49.4667,
+   "row": 10,
+   "face": "kaget",
+   "desc": "MCU Raka basah kuyup, bingung"
+  },
+  {
+   "no": 26,
+   "durasi": 2.8,
+   "id": "panel_rain",
+   "start": 49.4667,
+   "end": 52.2667,
+   "row": 11,
+   "text": [
+    "SALDO AWAL",
+    "Rp 1 TRILIUN"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 27,
+   "durasi": 4.4,
+   "id": "panel_rain",
+   "start": 52.2667,
+   "end": 56.6667,
+   "row": 11,
+   "text": [
+    "MISI 1",
+    "HABISKAN 100 MILIAR",
+    "DALAM 1 JAM"
+   ],
+   "desc": "panel misi"
+  },
+  {
+   "no": 28,
+   "durasi": 1.8,
+   "id": "bank_insert",
+   "start": 56.6667,
+   "end": 58.4667,
+   "row": 12,
+   "desc": "insert: notifikasi m-banking saldo Rp 1.000.000.000.000"
+  },
+  {
+   "no": 29,
+   "durasi": 0.9,
+   "id": "raka_eyes",
+   "start": 58.4667,
+   "end": 59.3667,
+   "row": 12,
+   "desc": "close-up mata Raka membesar"
+  },
+  {
+   "no": 30,
+   "durasi": 5.03,
+   "id": "raka_rain",
+   "start": 59.3667,
+   "end": 64.4,
+   "row": 13,
+   "face": "netral",
+   "desc": "MCU Raka, masih terpana, mulai tenang"
+  },
+  {
+   "no": 31,
+   "durasi": 3.33,
+   "id": "panel_hotel",
+   "start": 64.4,
+   "end": 67.7333,
+   "row": 14,
+   "text": [
+    "HADIAH:",
+    "HOTEL GRAND ARUNIKA"
+   ],
+   "desc": "panel: kepemilikan hotel"
+  },
+  {
+   "no": 32,
+   "durasi": 1.0,
+   "id": "raka_rain",
+   "start": 67.7333,
+   "end": 68.7333,
+   "row": 14,
+   "face": "tegas",
+   "desc": "reaksi: Raka mengangkat kepala, tekad"
+  },
+  {
+   "no": 33,
+   "durasi": 2.6,
+   "id": "door_open",
+   "start": 68.7333,
+   "end": 71.3333,
+   "row": 15,
+   "desc": "wide: pintu ballroom terbuka, Raka masuk basah kuyup, musik turun"
+  },
+  {
+   "no": 34,
+   "durasi": 1.77,
+   "id": "nadia",
+   "start": 71.3333,
+   "end": 73.1,
+   "row": 16,
+   "face": "sinis",
+   "desc": "MCU Nadia mengejek"
+  },
+  {
+   "no": 35,
+   "durasi": 2.0,
+   "id": "manager_bow",
+   "start": 73.1,
+   "end": 75.1,
+   "row": 17,
+   "desc": "manajer hotel membungkuk dalam-dalam"
+  },
+  {
+   "no": 36,
+   "durasi": 1.2,
+   "id": "guests_shock",
+   "start": 75.1,
+   "end": 76.3,
+   "row": 17,
+   "desc": "wide: semua terdiam, terkesiap"
+  },
+  {
+   "no": 37,
+   "durasi": 4.77,
+   "id": "panel_ball",
+   "start": 76.3,
+   "end": 81.0667,
+   "row": 18,
+   "text": [
+    "MISI SELESAI",
+    "HOTEL GRAND ARUNIKA",
+    "MILIK TUAN"
+   ],
+   "desc": "panel di ballroom"
+  },
+  {
+   "no": 38,
+   "durasi": 2.1,
+   "id": "raka_wet",
+   "start": 81.0667,
+   "end": 83.1667,
+   "row": 19,
+   "face": "dingin",
+   "push": true,
+   "desc": "MCU Raka dingin, tenang"
+  },
+  {
+   "no": 39,
+   "durasi": 0.5,
+   "id": "raka_wet",
+   "start": 83.1667,
+   "end": 83.6667,
+   "row": 19,
+   "face": "dingin",
+   "close": true,
+   "desc": "CU Raka dingin"
+  },
+  {
+   "no": 40,
+   "durasi": 0.8,
+   "id": "ratih",
+   "start": 83.6667,
+   "end": 84.4667,
+   "row": 19,
+   "face": "kaget",
+   "desc": "reaksi: Bu Ratih terkejut"
+  },
+  {
+   "no": 41,
+   "durasi": 2.47,
+   "id": "ratih",
+   "start": 84.4667,
+   "end": 86.9333,
+   "row": 20,
+   "face": "panik",
+   "desc": "MCU Bu Ratih panik",
+   "close": true
+  },
+  {
+   "no": 42,
+   "durasi": 2.6,
+   "id": "raka_wet",
+   "start": 86.9333,
+   "end": 89.5333,
+   "row": 21,
+   "face": "tegas",
+   "push": true,
+   "desc": "MCU Raka dingin percaya diri, push-in"
+  },
+  {
+   "no": 43,
+   "durasi": 1.0,
+   "id": "raka_wet",
+   "start": 89.5333,
+   "end": 90.5333,
+   "row": 21,
+   "face": "tegas",
+   "close": true,
+   "low": true,
+   "desc": "CU Raka sudut sedikit rendah (hit musik)"
+  },
+  {
+   "no": 44,
+   "durasi": 1.0,
+   "id": "guests_shock",
+   "start": 90.5333,
+   "end": 91.5333,
+   "row": 21,
+   "desc": "reaksi: tamu membeku"
+  },
+  {
+   "no": 45,
+   "durasi": 1.1,
+   "id": "kevin",
+   "start": 91.5333,
+   "end": 92.6333,
+   "row": 22,
+   "face": "kaget",
+   "desc": "Kevin pucat"
+  },
+  {
+   "no": 46,
+   "durasi": 2.0,
+   "id": "nadia_cake",
+   "start": 92.6333,
+   "end": 94.6333,
+   "row": 22,
+   "desc": "Nadia memungut kotak kue, tangan gemetar"
+  },
+  {
+   "no": 47,
+   "durasi": 2.8,
+   "id": "panel_ball",
+   "start": 94.6333,
+   "end": 97.4333,
+   "row": 23,
+   "text": [
+    "PERINGATAN",
+    "MUSUH LAMA AYAH TUAN",
+    "ADA DI RUANGAN INI"
+   ],
+   "face": "warn",
+   "desc": "panel peringatan merah"
+  },
+  {
+   "no": 48,
+   "durasi": 2.03,
+   "id": "raka_panel_ball",
+   "start": 97.4333,
+   "end": 99.4667,
+   "row": 23,
+   "face": "dingin",
+   "text": [
+    "PERINGATAN"
+   ],
+   "desc": "Raka waspada, panel merah melayang (Sistem bicara)"
+  },
+  {
+   "no": 49,
+   "durasi": 2.7,
+   "id": "faces_pan",
+   "start": 99.4667,
+   "end": 102.1667,
+   "row": 24,
+   "desc": "wajah-wajah tamu satu per satu"
+  },
+  {
+   "no": 50,
+   "durasi": 2.0,
+   "id": "villain",
+   "start": 102.1667,
+   "end": 104.1667,
+   "row": 24,
+   "desc": "bayangan pria tua tersenyum, merah"
+  },
+  {
+   "no": 51,
+   "durasi": 6.5,
+   "id": "ending",
+   "start": 104.1667,
+   "end": 110.6667,
+   "row": 25,
+   "desc": "kartu BERSAMBUNG"
+  }
+ ]
+}

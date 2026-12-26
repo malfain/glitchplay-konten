@@ -73,7 +73,9 @@
           "siapa": "raka",
           "teks": "Mulai hari ini, aku bukan siapa-siapa kalian lagi."
         }
-      ]
+      ],
+      "set": "ballroom",
+      "mood": "hina"
     },
     {
       "lokasi": "lorong hotel / luar hotel, hujan malam (biru)",
@@ -106,7 +108,9 @@
           "siapa": "sistem",
           "teks": "Hadiah: hotel tempat Tuan diusir tadi."
         }
-      ]
+      ],
+      "set": "jalan_hujan",
+      "mood": "sistem"
     },
     {
       "lokasi": "ballroom hotel (emas, lalu tegang)",
@@ -139,7 +143,9 @@
           "siapa": "raka",
           "teks": "Tolong semua tamu keluarga Hartono, keluar dari hotel saya."
         }
-      ]
+      ],
+      "set": "ballroom",
+      "mood": "menang"
     },
     {
       "lokasi": "ballroom, close-up (dingin)",
@@ -156,7 +162,9 @@
           "siapa": "aksi",
           "teks": "Kamera ke wajah-wajah tamu satu per satu, berhenti di bayangan pria tua yang tersenyum. Kartu BERSAMBUNG."
         }
-      ]
+      ],
+      "set": "ballroom",
+      "mood": "cliffhanger"
     }
   ],
   "penutup": {
@@ -181,5 +189,55 @@
   "youtube": {
     "judul": "Diceraikan di Depan Keluarga, Ternyata Sistem Triliuner Aktif! | Eps 1 #dracin",
     "deskripsi": "Tiga tahun dihina keluarga istri, Raka diceraikan di depan semua tamu pesta. Satu jam kemudian, sebuah Sistem aktif dan memberinya satu triliun rupiah... dengan satu misi.\n\nSiapa musuh lama ayah Raka? Komen LANJUT buat Eps 2!\n\nSistem Triliuner, episode baru setiap hari di Glitchplay Dracin. Subscribe biar nggak ketinggalan.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\nMusik:\n\"Heartbreaking\", \"Impact Prelude\", \"Long Note Four\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nEfek suara: BigSoundBank (CC0); \"approx-800-laughter-only-1\" oleh lonemonk (freesound.org), CC BY 3.0.\n\n#dracin #dramachina #sistem #ceritasistem #menantu #balasdendam #glitchplaydracin"
-  }
+  },
+  "suara": {
+    "A": [
+      "raka",
+      "sistem"
+    ],
+    "B": [
+      "nadia",
+      "ratih"
+    ]
+  },
+  "hook": {
+    "baris": "Tolong semua tamu keluarga Hartono, keluar dari hotel saya.",
+    "mulai_kata": "keluar",
+    "catatan": "dibuat oleh hook_01 di tools/dracin.py (flash-forward: Raka, manajer membungkuk, saldo, kilat, '1 JAM SEBELUMNYA...')"
+  },
+  "kata_kunci": {
+    "merah": [
+      "pengangguran",
+      "sampah",
+      "murahan",
+      "ngemis",
+      "malu",
+      "peringatan",
+      "keluar",
+      "gemetar",
+      "musuh lama",
+      "bukan siapa-siapa"
+    ],
+    "kuning": [
+      "kevin",
+      "triliuner",
+      "hotel",
+      "satu triliun",
+      "seratus miliar",
+      "hotel saya",
+      "grand arunika",
+      "tanda tangan",
+      "sistem pewaris triliuner",
+      "uang hotel saya"
+    ],
+    "biru": [
+      "semalaman"
+    ]
+  },
+  "musik_dipakai": [
+    "kevin-heartbreaking",
+    "kevin-impact-prelude",
+    "kevin-long-note-four"
+  ],
+  "status": "siap"
 }

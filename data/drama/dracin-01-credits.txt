@@ -1,0 +1,48 @@
+Diceraikan di Depan Keluarga, Sistem Triliuner Aktif — kredit aset
+==================================================================
+
+Tokoh, cerita, dialog, desain karakter (puppet vektor), latar: orisinal (tools/remotion/src/DramaDracin.tsx).
+
+Suara tokoh
+- Google Gemini TTS, model gemini-3.8-flash-tts, TEPAT 2 request multi-speaker (26 Des 2026):
+  A: Raka = "Orus", Sistem = "Kore"; B: Nadia = "Leda", Bu Ratih = "Gacrux". Kevin dan manajer hotel tidak bersuara.
+  Audio mentah di ~/.cache/glitchplay-drama/dracin-01-{A,B}.gemini-raw.wav; render ulang hanya memakai cache.
+
+Musik (Kevin MacLeod, incompetech.com — Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+- "Heartbreaking" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License
+  https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3 — adegan penghinaan.
+- "Impact Prelude" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License
+  https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3 — Sistem aktif + Raka kembali.
+- "Long Note Four" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License
+  https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3 — cliffhanger.
+  (Kalimat kredit di atas wajib dicantumkan di deskripsi video saat tayang.)
+
+Efek suara — semua rekaman asli, tidak ada yang sintetis
+BigSoundBank (https://bigsoundbank.com), lisensi CC0 (domain publik). File: https://bigsoundbank.com/UPLOAD/bwf-en/<nomor>.wav
+- #3515 Crowd of 50-60 People + #0684 Walla Group: Averages Discussions — suasana pesta di ballroom
+- #0490 Laughter — lapisan tawa tamu
+- #0785 Paper — map/kertas dilempar ke dada, kertas kotak kue
+- #3236 Pencil, signature — tanda tangan
+- #0606 Step, Shoe on Stone Staircase — langkah Raka di lantai marmer
+- #1318 Fast Steps on Concrete — manajer berlari
+- #3211 Creaking Door #8 + #1703 Apartment Door, Opening — pintu ballroom yang berat (diperlambat, low-pass)
+- #1289 Rain on concrete + #1290 Rain on Puddle — hujan di luar hotel
+- #2718 Thunder #1 — guntur
+- #0023 Mobile phone vibrator — getar ponsel
+- #2066 Notification "LaSoLisa" — notifikasi m-banking (generik, bukan nada merek ponsel)
+- #1689 Triangle + #2553 Tibetan bowl struck — DING Sistem
+- #1796 Whoosh #4, #1797 Whoosh #5 — whoosh
+- #1806 Explosion far away (diperlambat, low-pass) — hantaman sinematik
+- #0243 Heartbeat #1 — detak jantung
+- #3534 Surprise Exclamation + #1345 Breathless Woman + #1103 Breathless Man — tamu terkesiap
+Wikimedia Commons
+- "72843 lonemonk approx-800-laughter-only-1.wav" oleh lonemonk (via freesound.org), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:72843_lonemonk_approx-800-laughter-only-1.wav — tawa tamu
+OpenGameArt
+- wood_hit_02.ogg dari paket "wood & metal" (CC0), ~/.glitchplay/assets/sfx/oga — kotak kue jatuh ke lantai
+
+Pengolahan (tools/dracin.py): dipotong, fade, EQ (low/high-pass), reverb ruang (ballroom besar vs luar ruangan),
+level di bawah dialog; musik di-duck ±9 dB di bawah setiap kalimat dan tidak pernah sunyi.
+
+Font
+- Baloo 2 (SIL Open Font License) via @remotion/google-fonts.

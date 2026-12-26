@@ -1,0 +1,1571 @@
+{
+ "catatan": "Katalog suara Glitchplay Dracin (Penata Suara, tools/dracin_suara.py). 'file' relatif ke ~/.glitchplay/assets dan ada di release dracin-assets. Hanya rekaman asli berlisensi jelas.",
+ "suara": [
+  {
+   "id": "bsb-0312",
+   "file": "sfx/dracin/bsb-0312.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kantor-polisi"
+   ],
+   "mood": [],
+   "judul": "#0312",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0312 \"#0312\" (CC0)"
+  },
+  {
+   "id": "bsb-0621",
+   "file": "sfx/dracin/bsb-0621.wav",
+   "jenis": "ambience",
+   "tag": [
+    "rumah-sepi"
+   ],
+   "mood": [],
+   "judul": "Night after rain",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0621.wav",
+   "kredit": "BigSoundBank #0621 \"Night after rain\" (CC0)"
+  },
+  {
+   "id": "bsb-0680",
+   "file": "sfx/dracin/bsb-0680.wav",
+   "jenis": "ambience",
+   "tag": [
+    "kota-malam"
+   ],
+   "mood": [],
+   "judul": "Paris by Night",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0680.wav",
+   "kredit": "BigSoundBank #0680 \"Paris by Night\" (CC0)"
+  },
+  {
+   "id": "bsb-0684",
+   "file": "sfx/dracin/bsb-0684.wav",
+   "jenis": "ambience",
+   "tag": [
+    "kerumunan",
+    "kerumunan-tipis",
+    "lobi",
+    "pesta"
+   ],
+   "mood": [],
+   "judul": "Walla Group: Averages Discussions",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0684.wav",
+   "kredit": "BigSoundBank #0684 \"Walla Group: Averages Discussions\" (CC0)"
+  },
+  {
+   "id": "bsb-0874",
+   "file": "sfx/dracin/bsb-0874.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "rumah-sakit"
+   ],
+   "mood": [],
+   "judul": "#0874",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0874 \"#0874\" (CC0)"
+  },
+  {
+   "id": "bsb-1046",
+   "file": "sfx/dracin/bsb-1046.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "pelabuhan"
+   ],
+   "mood": [],
+   "judul": "#1046",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1046 \"#1046\" (CC0)"
+  },
+  {
+   "id": "bsb-1289",
+   "file": "sfx/dracin/bsb-1289.wav",
+   "jenis": "ambience",
+   "tag": [
+    "hujan"
+   ],
+   "mood": [],
+   "judul": "Rain on concrete",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1289.wav",
+   "kredit": "BigSoundBank #1289 \"Rain on concrete\" (CC0)"
+  },
+  {
+   "id": "bsb-1290",
+   "file": "sfx/dracin/bsb-1290.wav",
+   "jenis": "ambience",
+   "tag": [
+    "hujan"
+   ],
+   "mood": [],
+   "judul": "Rain on Puddle",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1290.wav",
+   "kredit": "BigSoundBank #1290 \"Rain on Puddle\" (CC0)"
+  },
+  {
+   "id": "bsb-1295",
+   "file": "sfx/dracin/bsb-1295.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "mobil-hujan",
+    "mobil-kabin"
+   ],
+   "mood": [],
+   "judul": "#1295",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1295 \"#1295\" (CC0)"
+  },
+  {
+   "id": "bsb-1471",
+   "file": "sfx/dracin/bsb-1471.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kantor",
+    "kantor-polisi",
+    "ruang-sidang"
+   ],
+   "mood": [],
+   "judul": "#1471",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1471 \"#1471\" (CC0)"
+  },
+  {
+   "id": "bsb-1567",
+   "file": "sfx/dracin/bsb-1567.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "rumah-sepi"
+   ],
+   "mood": [],
+   "judul": "#1567",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1567 \"#1567\" (CC0)"
+  },
+  {
+   "id": "bsb-2118",
+   "file": "sfx/dracin/bsb-2118.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kantor-polisi",
+    "rumah-sakit"
+   ],
+   "mood": [],
+   "judul": "#2118",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2118 \"#2118\" (CC0)"
+  },
+  {
+   "id": "bsb-2561",
+   "file": "sfx/dracin/bsb-2561.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kafe"
+   ],
+   "mood": [],
+   "judul": "#2561",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2561 \"#2561\" (CC0)"
+  },
+  {
+   "id": "bsb-2571",
+   "file": "sfx/dracin/bsb-2571.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "pelabuhan"
+   ],
+   "mood": [],
+   "judul": "#2571",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2571 \"#2571\" (CC0)"
+  },
+  {
+   "id": "bsb-2573",
+   "file": "sfx/dracin/bsb-2573.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "pelabuhan"
+   ],
+   "mood": [],
+   "judul": "#2573",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2573 \"#2573\" (CC0)"
+  },
+  {
+   "id": "bsb-3099",
+   "file": "sfx/dracin/bsb-3099.wav",
+   "jenis": "ambience",
+   "tag": [
+    "mobil-kabin"
+   ],
+   "mood": [],
+   "judul": "Car interior, 50 km/h",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3099.wav",
+   "kredit": "BigSoundBank #3099 \"Car interior, 50 km/h\" (CC0)"
+  },
+  {
+   "id": "bsb-3515",
+   "file": "sfx/dracin/bsb-3515.wav",
+   "jenis": "ambience",
+   "tag": [
+    "kerumunan",
+    "pesta"
+   ],
+   "mood": [],
+   "judul": "Crowd of 50-60 People",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3515.wav",
+   "kredit": "BigSoundBank #3515 \"Crowd of 50-60 People\" (CC0)"
+  },
+  {
+   "id": "bsb-3542",
+   "file": "sfx/dracin/bsb-3542.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kafe",
+    "lobi"
+   ],
+   "mood": [],
+   "judul": "#3542",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #3542 \"#3542\" (CC0)"
+  },
+  {
+   "id": "bsb-3598",
+   "file": "sfx/dracin/bsb-3598.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "kantor",
+    "ruang-sidang"
+   ],
+   "mood": [],
+   "judul": "#3598",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #3598 \"#3598\" (CC0)"
+  },
+  {
+   "id": "kevin-ascending-the-vale",
+   "file": "music/Ascending-the-Vale.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "epik"
+   ],
+   "judul": "Ascending the Vale",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+   "kredit": "\"Ascending the Vale\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-bittersweet",
+   "file": "music/Bittersweet.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "romantis",
+    "sedih"
+   ],
+   "judul": "Bittersweet",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+   "kredit": "\"Bittersweet\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-crusade",
+   "file": "music/Crusade.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "epik"
+   ],
+   "judul": "Crusade",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+   "kredit": "\"Crusade\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-dark-times",
+   "file": "music/Dark-Times.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "misteri",
+    "tegang"
+   ],
+   "judul": "Dark Times",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
+   "kredit": "\"Dark Times\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-darkest-child",
+   "file": "music/Darkest-Child.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "misteri"
+   ],
+   "judul": "Darkest Child",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+   "kredit": "\"Darkest Child\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-despair-and-triumph",
+   "file": "music/Despair-and-Triumph.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "epik",
+    "haru"
+   ],
+   "judul": "Despair and Triumph",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Despair%20and%20Triumph.mp3",
+   "kredit": "\"Despair and Triumph\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-echoes-of-time",
+   "file": "music/Echoes-of-Time.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "misteri"
+   ],
+   "judul": "Echoes of Time",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3",
+   "kredit": "\"Echoes of Time\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-five-armies",
+   "file": "music/Five-Armies.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "epik"
+   ],
+   "judul": "Five Armies",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+   "kredit": "\"Five Armies\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-gathering-darkness",
+   "file": "music/Gathering-Darkness.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "tegang"
+   ],
+   "judul": "Gathering Darkness",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+   "kredit": "\"Gathering Darkness\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-heartbreaking",
+   "file": "music/Heartbreaking.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "haru",
+    "sedih"
+   ],
+   "judul": "Heartbreaking",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3",
+   "kredit": "\"Heartbreaking\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-heartwarming",
+   "file": "music/Heartwarming.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "haru",
+    "romantis"
+   ],
+   "judul": "Heartwarming",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartwarming.mp3",
+   "kredit": "\"Heartwarming\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-impact-andante",
+   "file": "music/Impact-Andante.mp3",
+   "jenis": "musik",
+   "tag": [
+    "hook"
+   ],
+   "mood": [
+    "epik-bangun",
+    "hook"
+   ],
+   "judul": "Impact Andante",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3",
+   "kredit": "\"Impact Andante\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-impact-moderato",
+   "file": "music/Impact-Moderato.mp3",
+   "jenis": "musik",
+   "tag": [
+    "hook"
+   ],
+   "mood": [
+    "epik-bangun",
+    "hook"
+   ],
+   "judul": "Impact Moderato",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3",
+   "kredit": "\"Impact Moderato\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-impact-prelude",
+   "file": "music/Impact-Prelude.mp3",
+   "jenis": "musik",
+   "tag": [
+    "hook"
+   ],
+   "mood": [
+    "epik-bangun",
+    "hook"
+   ],
+   "judul": "Impact Prelude",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
+   "kredit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License",
+   "hit": 96.0
+  },
+  {
+   "id": "kevin-inner-light",
+   "file": "music/Inner-Light.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "romantis"
+   ],
+   "judul": "Inner Light",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inner%20Light.mp3",
+   "kredit": "\"Inner Light\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-long-note-four",
+   "file": "music/Long-Note-Four.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "misteri",
+    "tegang"
+   ],
+   "judul": "Long Note Four",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3",
+   "kredit": "\"Long Note Four\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-sad-trio",
+   "file": "music/Sad-Trio.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "sedih"
+   ],
+   "judul": "Sad Trio",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3",
+   "kredit": "\"Sad Trio\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-touching-moments-two-higher",
+   "file": "music/Touching-Moments-Two-Higher.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "haru"
+   ],
+   "judul": "Touching Moments Two - Higher",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3",
+   "kredit": "\"Touching Moments Two - Higher\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-unanswered-questions",
+   "file": "music/Unanswered-Questions.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "misteri"
+   ],
+   "judul": "Unanswered Questions",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3",
+   "kredit": "\"Unanswered Questions\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-volatile-reaction",
+   "file": "music/Volatile-Reaction.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "tegang"
+   ],
+   "judul": "Volatile Reaction",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+   "kredit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-wounded",
+   "file": "music/Wounded.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "haru",
+    "sedih"
+   ],
+   "judul": "Wounded",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wounded.mp3",
+   "kredit": "\"Wounded\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "bsb-0013",
+   "file": "sfx/dracin/bsb-0013.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kain"
+   ],
+   "mood": [],
+   "judul": "#0013",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0013 \"#0013\" (CC0)"
+  },
+  {
+   "id": "bsb-0019",
+   "file": "sfx/dracin/bsb-0019.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "tepuk-tangan"
+   ],
+   "mood": [],
+   "judul": "#0019",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0019 \"#0019\" (CC0)"
+  },
+  {
+   "id": "bsb-0023",
+   "file": "sfx/dracin/bsb-0023.wav",
+   "jenis": "sfx",
+   "tag": [
+    "ponsel-getar"
+   ],
+   "mood": [],
+   "judul": "Mobile phone vibrator",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0023.wav",
+   "kredit": "BigSoundBank #0023 \"Mobile phone vibrator\" (CC0)"
+  },
+  {
+   "id": "bsb-0063",
+   "file": "sfx/dracin/bsb-0063.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "telepon-dering"
+   ],
+   "mood": [],
+   "judul": "#0063",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0063 \"#0063\" (CC0)"
+  },
+  {
+   "id": "bsb-0103",
+   "file": "sfx/dracin/bsb-0103.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-banting"
+   ],
+   "mood": [],
+   "judul": "#0103",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0103 \"#0103\" (CC0)"
+  },
+  {
+   "id": "bsb-0148",
+   "file": "sfx/dracin/bsb-0148.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kaca-pecah"
+   ],
+   "mood": [],
+   "judul": "#0148",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0148 \"#0148\" (CC0)"
+  },
+  {
+   "id": "bsb-0193",
+   "file": "sfx/dracin/bsb-0193.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "uang"
+   ],
+   "mood": [],
+   "judul": "#0193",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0193 \"#0193\" (CC0)"
+  },
+  {
+   "id": "bsb-0229",
+   "file": "sfx/dracin/bsb-0229.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "mengetik"
+   ],
+   "mood": [],
+   "judul": "#0229",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0229 \"#0229\" (CC0)"
+  },
+  {
+   "id": "bsb-0243",
+   "file": "sfx/dracin/bsb-0243.wav",
+   "jenis": "sfx",
+   "tag": [
+    "detak-jantung"
+   ],
+   "mood": [],
+   "judul": "Heartbeat #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0243.wav",
+   "kredit": "BigSoundBank #0243 \"Heartbeat #1\" (CC0)"
+  },
+  {
+   "id": "bsb-0253",
+   "file": "sfx/dracin/bsb-0253.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "telepon-dering"
+   ],
+   "mood": [],
+   "judul": "#0253",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0253 \"#0253\" (CC0)"
+  },
+  {
+   "id": "bsb-0258",
+   "file": "sfx/dracin/bsb-0258.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "klakson"
+   ],
+   "mood": [],
+   "judul": "#0258",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0258 \"#0258\" (CC0)"
+  },
+  {
+   "id": "bsb-0261",
+   "file": "sfx/dracin/bsb-0261.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "terompet-kapal"
+   ],
+   "mood": [],
+   "judul": "#0261",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0261 \"#0261\" (CC0)"
+  },
+  {
+   "id": "bsb-0410",
+   "file": "sfx/dracin/bsb-0410.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "cangkir"
+   ],
+   "mood": [],
+   "judul": "#0410",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0410 \"#0410\" (CC0)"
+  },
+  {
+   "id": "bsb-0457",
+   "file": "sfx/dracin/bsb-0457.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "monitor-jantung"
+   ],
+   "mood": [],
+   "judul": "#0457",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0457 \"#0457\" (CC0)"
+  },
+  {
+   "id": "bsb-0490",
+   "file": "sfx/dracin/bsb-0490.wav",
+   "jenis": "sfx",
+   "tag": [
+    "tawa-kerumunan"
+   ],
+   "mood": [],
+   "judul": "Laughter",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0490.wav",
+   "kredit": "BigSoundBank #0490 \"Laughter\" (CC0)"
+  },
+  {
+   "id": "bsb-0589",
+   "file": "sfx/dracin/bsb-0589.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "radio-polisi"
+   ],
+   "mood": [],
+   "judul": "#0589",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0589 \"#0589\" (CC0)"
+  },
+  {
+   "id": "bsb-0597",
+   "file": "sfx/dracin/bsb-0597.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "tamparan"
+   ],
+   "mood": [],
+   "judul": "#0597",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0597 \"#0597\" (CC0)"
+  },
+  {
+   "id": "bsb-0606",
+   "file": "sfx/dracin/bsb-0606.wav",
+   "jenis": "sfx",
+   "tag": [
+    "langkah-marmer"
+   ],
+   "mood": [],
+   "judul": "Step, Shoe on Stone Staircase",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0606.wav",
+   "kredit": "BigSoundBank #0606 \"Step, Shoe on Stone Staircase\" (CC0)"
+  },
+  {
+   "id": "bsb-0655",
+   "file": "sfx/dracin/bsb-0655.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-mobil"
+   ],
+   "mood": [],
+   "judul": "#0655",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0655 \"#0655\" (CC0)"
+  },
+  {
+   "id": "bsb-0785",
+   "file": "sfx/dracin/bsb-0785.wav",
+   "jenis": "sfx",
+   "tag": [
+    "kertas"
+   ],
+   "mood": [],
+   "judul": "Paper",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0785.wav",
+   "kredit": "BigSoundBank #0785 \"Paper\" (CC0)"
+  },
+  {
+   "id": "bsb-1021",
+   "file": "sfx/dracin/bsb-1021.wav",
+   "jenis": "sfx",
+   "tag": [
+    "sein-mobil"
+   ],
+   "mood": [],
+   "judul": "Car turn signals",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1021.wav",
+   "kredit": "BigSoundBank #1021 \"Car turn signals\" (CC0)"
+  },
+  {
+   "id": "bsb-1025",
+   "file": "sfx/dracin/bsb-1025.wav",
+   "jenis": "sfx",
+   "tag": [
+    "tongkat"
+   ],
+   "mood": [],
+   "judul": "3 Blows at the Theater",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1025.wav",
+   "kredit": "BigSoundBank #1025 \"3 Blows at the Theater\" (CC0)"
+  },
+  {
+   "id": "bsb-1049",
+   "file": "sfx/dracin/bsb-1049.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "terompet-kapal"
+   ],
+   "mood": [],
+   "judul": "#1049",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1049 \"#1049\" (CC0)"
+  },
+  {
+   "id": "bsb-1103",
+   "file": "sfx/dracin/bsb-1103.wav",
+   "jenis": "sfx",
+   "tag": [
+    "kerumunan-kaget"
+   ],
+   "mood": [],
+   "judul": "Breathless Man",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1103.wav",
+   "kredit": "BigSoundBank #1103 \"Breathless Man\" (CC0)"
+  },
+  {
+   "id": "bsb-1104",
+   "file": "sfx/dracin/bsb-1104.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kain"
+   ],
+   "mood": [],
+   "judul": "#1104",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1104 \"#1104\" (CC0)"
+  },
+  {
+   "id": "bsb-1111",
+   "file": "sfx/dracin/bsb-1111.wav",
+   "jenis": "sfx",
+   "tag": [
+    "notifikasi"
+   ],
+   "mood": [],
+   "judul": "#1111",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1111 \"#1111\" (CC0)"
+  },
+  {
+   "id": "bsb-1318",
+   "file": "sfx/dracin/bsb-1318.wav",
+   "jenis": "sfx",
+   "tag": [
+    "langkah-cepat"
+   ],
+   "mood": [],
+   "judul": "Fast Steps on Concrete",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1318.wav",
+   "kredit": "BigSoundBank #1318 \"Fast Steps on Concrete\" (CC0)"
+  },
+  {
+   "id": "bsb-1345",
+   "file": "sfx/dracin/bsb-1345.wav",
+   "jenis": "sfx",
+   "tag": [
+    "kerumunan-kaget"
+   ],
+   "mood": [],
+   "judul": "Breathless Woman",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1345.wav",
+   "kredit": "BigSoundBank #1345 \"Breathless Woman\" (CC0)"
+  },
+  {
+   "id": "bsb-1410",
+   "file": "sfx/dracin/bsb-1410.wav",
+   "jenis": "sfx",
+   "tag": [
+    "banting-map"
+   ],
+   "mood": [],
+   "judul": "Closed book",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1410.wav",
+   "kredit": "BigSoundBank #1410 \"Closed book\" (CC0)"
+  },
+  {
+   "id": "bsb-1501",
+   "file": "sfx/dracin/bsb-1501.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-banting"
+   ],
+   "mood": [],
+   "judul": "#1501",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1501 \"#1501\" (CC0)"
+  },
+  {
+   "id": "bsb-1526",
+   "file": "sfx/dracin/bsb-1526.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-mobil"
+   ],
+   "mood": [],
+   "judul": "#1526",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1526 \"#1526\" (CC0)"
+  },
+  {
+   "id": "bsb-1588",
+   "file": "sfx/dracin/bsb-1588.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "palu-sidang"
+   ],
+   "mood": [],
+   "judul": "#1588",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1588 \"#1588\" (CC0)"
+  },
+  {
+   "id": "bsb-1590",
+   "file": "sfx/dracin/bsb-1590.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "palu-sidang"
+   ],
+   "mood": [],
+   "judul": "#1590",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1590 \"#1590\" (CC0)"
+  },
+  {
+   "id": "bsb-1591",
+   "file": "sfx/dracin/bsb-1591.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kaca-pecah"
+   ],
+   "mood": [],
+   "judul": "#1591",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1591 \"#1591\" (CC0)"
+  },
+  {
+   "id": "bsb-1610",
+   "file": "sfx/dracin/bsb-1610.wav",
+   "jenis": "sfx",
+   "tag": [
+    "telepon-putus"
+   ],
+   "mood": [],
+   "judul": "Tone, busy",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1610.wav",
+   "kredit": "BigSoundBank #1610 \"Tone, busy\" (CC0)"
+  },
+  {
+   "id": "bsb-1614",
+   "file": "sfx/dracin/bsb-1614.wav",
+   "jenis": "sfx",
+   "tag": [
+    "telepon-sambung"
+   ],
+   "mood": [],
+   "judul": "Tone, Ringback Tone",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1614.wav",
+   "kredit": "BigSoundBank #1614 \"Tone, Ringback Tone\" (CC0)"
+  },
+  {
+   "id": "bsb-1689",
+   "file": "sfx/dracin/bsb-1689.wav",
+   "jenis": "sfx",
+   "tag": [
+    "ding-sistem"
+   ],
+   "mood": [],
+   "judul": "Triangle",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1689.wav",
+   "kredit": "BigSoundBank #1689 \"Triangle\" (CC0)"
+  },
+  {
+   "id": "bsb-1703",
+   "file": "sfx/dracin/bsb-1703.wav",
+   "jenis": "sfx",
+   "tag": [
+    "pintu",
+    "pintu-berat"
+   ],
+   "mood": [],
+   "judul": "Apartment Door, Opening",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1703.wav",
+   "kredit": "BigSoundBank #1703 \"Apartment Door, Opening\" (CC0)"
+  },
+  {
+   "id": "bsb-1711",
+   "file": "sfx/dracin/bsb-1711.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "lift-ding"
+   ],
+   "mood": [],
+   "judul": "#1711",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1711 \"#1711\" (CC0)"
+  },
+  {
+   "id": "bsb-1734",
+   "file": "sfx/dracin/bsb-1734.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "mengetik"
+   ],
+   "mood": [],
+   "judul": "#1734",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1734 \"#1734\" (CC0)"
+  },
+  {
+   "id": "bsb-1735",
+   "file": "sfx/dracin/bsb-1735.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "klik"
+   ],
+   "mood": [],
+   "judul": "#1735",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1735 \"#1735\" (CC0)"
+  },
+  {
+   "id": "bsb-1796",
+   "file": "sfx/dracin/bsb-1796.wav",
+   "jenis": "sfx",
+   "tag": [
+    "whoosh"
+   ],
+   "mood": [],
+   "judul": "Whoosh #4",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1796.wav",
+   "kredit": "BigSoundBank #1796 \"Whoosh #4\" (CC0)"
+  },
+  {
+   "id": "bsb-1797",
+   "file": "sfx/dracin/bsb-1797.wav",
+   "jenis": "sfx",
+   "tag": [
+    "whoosh"
+   ],
+   "mood": [],
+   "judul": "Whoosh #5",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1797.wav",
+   "kredit": "BigSoundBank #1797 \"Whoosh #5\" (CC0)"
+  },
+  {
+   "id": "bsb-1806",
+   "file": "sfx/dracin/bsb-1806.wav",
+   "jenis": "sfx",
+   "tag": [
+    "hantaman"
+   ],
+   "mood": [],
+   "judul": "Explosion far away",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1806.wav",
+   "kredit": "BigSoundBank #1806 \"Explosion far away\" (CC0)"
+  },
+  {
+   "id": "bsb-2029",
+   "file": "sfx/dracin/bsb-2029.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "sirene"
+   ],
+   "mood": [],
+   "judul": "#2029",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2029 \"#2029\" (CC0)"
+  },
+  {
+   "id": "bsb-2031",
+   "file": "sfx/dracin/bsb-2031.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "sirene"
+   ],
+   "mood": [],
+   "judul": "#2031",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2031 \"#2031\" (CC0)"
+  },
+  {
+   "id": "bsb-2059",
+   "file": "sfx/dracin/bsb-2059.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "notifikasi"
+   ],
+   "mood": [],
+   "judul": "#2059",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2059 \"#2059\" (CC0)"
+  },
+  {
+   "id": "bsb-2066",
+   "file": "sfx/dracin/bsb-2066.wav",
+   "jenis": "sfx",
+   "tag": [
+    "notifikasi",
+    "uang"
+   ],
+   "mood": [],
+   "judul": "Notification \"LaSoLisa\"",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/2066.wav",
+   "kredit": "BigSoundBank #2066 \"Notification \"LaSoLisa\"\" (CC0)"
+  },
+  {
+   "id": "bsb-2195",
+   "file": "sfx/dracin/bsb-2195.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kerumunan-kaget",
+    "napas"
+   ],
+   "mood": [],
+   "judul": "#2195",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2195 \"#2195\" (CC0)"
+  },
+  {
+   "id": "bsb-2371",
+   "file": "sfx/dracin/bsb-2371.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "rem-mobil"
+   ],
+   "mood": [],
+   "judul": "#2371",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2371 \"#2371\" (CC0)"
+  },
+  {
+   "id": "bsb-2390",
+   "file": "sfx/dracin/bsb-2390.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kamera-jepret"
+   ],
+   "mood": [],
+   "judul": "#2390",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2390 \"#2390\" (CC0)"
+  },
+  {
+   "id": "bsb-2394",
+   "file": "sfx/dracin/bsb-2394.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "kamera-jepret"
+   ],
+   "mood": [],
+   "judul": "#2394",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2394 \"#2394\" (CC0)"
+  },
+  {
+   "id": "bsb-2459",
+   "file": "sfx/dracin/bsb-2459.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pukulan"
+   ],
+   "mood": [],
+   "judul": "#2459",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2459 \"#2459\" (CC0)"
+  },
+  {
+   "id": "bsb-2460",
+   "file": "sfx/dracin/bsb-2460.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pukulan"
+   ],
+   "mood": [],
+   "judul": "#2460",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2460 \"#2460\" (CC0)"
+  },
+  {
+   "id": "bsb-2531",
+   "file": "sfx/dracin/bsb-2531.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "bel-meja",
+    "lift-ding"
+   ],
+   "mood": [],
+   "judul": "#2531",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2531 \"#2531\" (CC0)"
+  },
+  {
+   "id": "bsb-2553",
+   "file": "sfx/dracin/bsb-2553.wav",
+   "jenis": "sfx",
+   "tag": [
+    "ding-sistem"
+   ],
+   "mood": [],
+   "judul": "Tibetan bowl struck",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/2553.wav",
+   "kredit": "BigSoundBank #2553 \"Tibetan bowl struck\" (CC0)"
+  },
+  {
+   "id": "bsb-2556",
+   "file": "sfx/dracin/bsb-2556.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "borgol"
+   ],
+   "mood": [],
+   "judul": "#2556",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2556 \"#2556\" (CC0)"
+  },
+  {
+   "id": "bsb-2559",
+   "file": "sfx/dracin/bsb-2559.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "borgol"
+   ],
+   "mood": [],
+   "judul": "#2559",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2559 \"#2559\" (CC0)"
+  },
+  {
+   "id": "bsb-2718",
+   "file": "sfx/dracin/bsb-2718.wav",
+   "jenis": "sfx",
+   "tag": [
+    "petir"
+   ],
+   "mood": [],
+   "judul": "Thunder #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/2718.wav",
+   "kredit": "BigSoundBank #2718 \"Thunder #1\" (CC0)"
+  },
+  {
+   "id": "bsb-2987",
+   "file": "sfx/dracin/bsb-2987.wav",
+   "jenis": "sfx",
+   "tag": [
+    "mobil-lewat"
+   ],
+   "mood": [],
+   "judul": "Car passing 50km/h",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/2987.wav",
+   "kredit": "BigSoundBank #2987 \"Car passing 50km/h\" (CC0)"
+  },
+  {
+   "id": "bsb-3211",
+   "file": "sfx/dracin/bsb-3211.wav",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-berat"
+   ],
+   "mood": [],
+   "judul": "Creaking Door #8",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3211.wav",
+   "kredit": "BigSoundBank #3211 \"Creaking Door #8\" (CC0)"
+  },
+  {
+   "id": "bsb-3236",
+   "file": "sfx/dracin/bsb-3236.wav",
+   "jenis": "sfx",
+   "tag": [
+    "pena"
+   ],
+   "mood": [],
+   "judul": "Pencil, signature",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3236.wav",
+   "kredit": "BigSoundBank #3236 \"Pencil, signature\" (CC0)"
+  },
+  {
+   "id": "bsb-3239",
+   "file": "sfx/dracin/bsb-3239.wav",
+   "jenis": "sfx",
+   "tag": [
+    "kertas-robek"
+   ],
+   "mood": [],
+   "judul": "Torn paper",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3239.wav",
+   "kredit": "BigSoundBank #3239 \"Torn paper\" (CC0)"
+  },
+  {
+   "id": "bsb-3255",
+   "file": "sfx/dracin/bsb-3255.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "bisik"
+   ],
+   "mood": [],
+   "judul": "#3255",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #3255 \"#3255\" (CC0)"
+  },
+  {
+   "id": "bsb-3355",
+   "file": "sfx/dracin/bsb-3355.wav",
+   "jenis": "sfx",
+   "tag": [
+    "telepon-putus"
+   ],
+   "mood": [],
+   "judul": "Phone hung up",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3355.wav",
+   "kredit": "BigSoundBank #3355 \"Phone hung up\" (CC0)"
+  },
+  {
+   "id": "bsb-3513",
+   "file": "sfx/dracin/bsb-3513.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pager-rs"
+   ],
+   "mood": [],
+   "judul": "#3513",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #3513 \"#3513\" (CC0)"
+  },
+  {
+   "id": "bsb-3523",
+   "file": "sfx/dracin/bsb-3523.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "tepuk-tangan"
+   ],
+   "mood": [],
+   "judul": "#3523",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #3523 \"#3523\" (CC0)"
+  },
+  {
+   "id": "bsb-3534",
+   "file": "sfx/dracin/bsb-3534.wav",
+   "jenis": "sfx",
+   "tag": [
+    "kerumunan-kaget"
+   ],
+   "mood": [],
+   "judul": "Surprise Exclamation",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/3534.wav",
+   "kredit": "BigSoundBank #3534 \"Surprise Exclamation\" (CC0)"
+  },
+  {
+   "id": "commons-lonemonk-laughter",
+   "file": "sfx/dracin/commons-lonemonk-laughter-only-1.wav",
+   "jenis": "sfx",
+   "tag": [
+    "tawa-kerumunan"
+   ],
+   "mood": [],
+   "judul": "approx-800-laughter-only-1",
+   "lisensi": "CC BY 3.0",
+   "sumber": "https://commons.wikimedia.org/wiki/File:72843_lonemonk_approx-800-laughter-only-1.wav",
+   "kredit": "\"approx-800-laughter-only-1\" oleh lonemonk (freesound.org), CC BY 3.0"
+  },
+  {
+   "id": "oga-door-open-01",
+   "file": "sfx/oga/door_open_01.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "pintu"
+   ],
+   "mood": [],
+   "judul": "door_open_01.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"door_open_01.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-keys-01",
+   "file": "sfx/oga/keys_01.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "kunci"
+   ],
+   "mood": [],
+   "judul": "keys_01.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"keys_01.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-keys-03",
+   "file": "sfx/oga/keys_03.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "kunci"
+   ],
+   "mood": [],
+   "judul": "keys_03.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"keys_03.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-lock-open-01",
+   "file": "sfx/oga/lock_open_01.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "kunci",
+    "klik"
+   ],
+   "mood": [],
+   "judul": "lock_open_01.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"lock_open_01.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-metal-hit-02",
+   "file": "sfx/oga/metal_hit_02.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "borgol"
+   ],
+   "mood": [],
+   "judul": "metal_hit_02.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"metal_hit_02.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-wood-close-01",
+   "file": "sfx/oga/wood_close_01.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "pintu"
+   ],
+   "mood": [],
+   "judul": "wood_close_01.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"wood_close_01.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-wood-hit-02",
+   "file": "sfx/oga/wood_hit_02.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "jatuh-kotak"
+   ],
+   "mood": [],
+   "judul": "wood_hit_02.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"wood_hit_02.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-wood-slam-01",
+   "file": "sfx/oga/wood_slam_01.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-banting"
+   ],
+   "mood": [],
+   "judul": "wood_slam_01.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"wood_slam_01.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  },
+  {
+   "id": "oga-wood-slam-03",
+   "file": "sfx/oga/wood_slam_03.ogg",
+   "jenis": "sfx",
+   "tag": [
+    "pintu-banting"
+   ],
+   "mood": [],
+   "judul": "wood_slam_03.ogg",
+   "lisensi": "CC0",
+   "sumber": "https://opengameart.org/content/100-cc0-sfx",
+   "kredit": "\"wood_slam_03.ogg\" rubberduck, OpenGameArt \"100 CC0 SFX\" (CC0)"
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "total": 80.327,
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 1.2,
+   "id": "slam",
+   "start": 0.0,
+   "end": 1.2,
+   "desc": "MCU Nyonya Wijaya membanting kipas, BRAK! (kartu judul di atasnya)"
+  },
+  {
+   "no": 2,
+   "durasi": 0.53,
+   "id": "bayu_panel",
+   "start": 1.2,
+   "end": 1.7333,
+   "text": [
+    "DING!"
+   ],
+   "desc": "panel Sistem meledak muncul di depan Bayu, kilau"
+  },
+  {
+   "no": 3,
+   "durasi": 1.73,
+   "id": "bayu_panel",
+   "start": 1.7333,
+   "end": 3.4667,
+   "text": [
+    "SISTEM",
+    "MENANTU SUPER"
+   ],
+   "desc": "Bayu kaget, panel menyala",
+   "close": true
+  },
+  {
+   "no": 4,
+   "durasi": 2.47,
+   "id": "bayu_shock",
+   "start": 3.4667,
+   "end": 5.9333,
+   "face": "kaget",
+   "desc": "zoom kaget, garis radial latar putih"
+  },
+  {
+   "no": 5,
+   "durasi": 3.1,
+   "id": "bayu",
+   "start": 5.9333,
+   "end": 9.0333,
+   "face": "senang",
+   "desc": "MCU Bayu heboh, latar blur"
+  },
+  {
+   "no": 6,
+   "durasi": 1.7,
+   "id": "panel_hall",
+   "start": 9.0333,
+   "end": 10.7333,
+   "text": [
+    "KEMAMPUAN BARU:",
+    "MENYAPU x2"
+   ],
+   "fx": "pop",
+   "desc": "panel Sistem"
+  },
+  {
+   "no": 7,
+   "durasi": 1.77,
+   "id": "bayu",
+   "start": 10.7333,
+   "end": 12.5,
+   "face": "sinis",
+   "desc": "MCU Bayu datar"
+  },
+  {
+   "no": 8,
+   "durasi": 0.5,
+   "id": "bayu",
+   "start": 12.5,
+   "end": 13.0,
+   "face": "sinis",
+   "fx": "sweat",
+   "desc": "Bayu datar, keringat",
+   "close": true
+  },
+  {
+   "no": 9,
+   "durasi": 2.23,
+   "id": "bayu",
+   "start": 13.0,
+   "end": 15.2333,
+   "face": "sinis",
+   "desc": "MCU Bayu"
+  },
+  {
+   "no": 10,
+   "durasi": 1.67,
+   "id": "panel_hall",
+   "start": 15.2333,
+   "end": 16.9,
+   "text": [
+    "EFISIENSI!"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 11,
+   "durasi": 1.6,
+   "id": "hendra_enter",
+   "start": 16.9,
+   "end": 18.5,
+   "desc": "wide tajam: Hendra masuk, pelayan bawa peti, mertua tersenyum"
+  },
+  {
+   "no": 12,
+   "durasi": 2.3,
+   "id": "hendra",
+   "start": 18.5,
+   "end": 20.8,
+   "face": "grin",
+   "fx": "scan",
+   "desc": "MCU Hendra senyum berkilau, garis pindai"
+  },
+  {
+   "no": 13,
+   "durasi": 4.07,
+   "id": "chest_xray",
+   "start": 20.8,
+   "end": 24.8667,
+   "desc": "insert peti tembus pandang: batu dicat"
+  },
+  {
+   "no": 14,
+   "durasi": 0.9,
+   "id": "bayu_shock",
+   "start": 24.8667,
+   "end": 25.7667,
+   "face": "kaget",
+   "desc": "zoom kaget Bayu"
+  },
+  {
+   "no": 15,
+   "durasi": 2.2,
+   "id": "countdown",
+   "start": 25.7667,
+   "end": 27.9667,
+   "desc": "insert hitung mundur"
+  },
+  {
+   "no": 16,
+   "durasi": 2.97,
+   "id": "bayu",
+   "start": 27.9667,
+   "end": 30.9333,
+   "face": "senang",
+   "desc": "Bayu bersemangat"
+  },
+  {
+   "no": 17,
+   "durasi": 1.3,
+   "id": "kick",
+   "start": 30.9333,
+   "end": 32.2333,
+   "desc": "Bayu menendang peti, KRAK!, batu beterbangan"
+  },
+  {
+   "no": 18,
+   "durasi": 0.6,
+   "id": "mertua_shock",
+   "start": 32.2333,
+   "end": 32.8333,
+   "desc": "zoom kaget Nyonya Wijaya"
+  },
+  {
+   "no": 19,
+   "durasi": 0.6,
+   "id": "hendra",
+   "start": 32.8333,
+   "end": 33.4333,
+   "face": "panik",
+   "desc": "Hendra panik berkeringat"
+  },
+  {
+   "no": 20,
+   "durasi": 0.9,
+   "id": "flee",
+   "start": 33.4333,
+   "end": 34.3333,
+   "desc": "Hendra kabur, WUSH!"
+  },
+  {
+   "no": 21,
+   "durasi": 1.83,
+   "id": "bayu",
+   "start": 34.3333,
+   "end": 36.1667,
+   "face": "senang",
+   "desc": "MCU Bayu menagih"
+  },
+  {
+   "no": 22,
+   "durasi": 2.2,
+   "id": "panel_hall",
+   "start": 36.1667,
+   "end": 38.3667,
+   "text": [
+    "1000 TAEL",
+    "PAJAK 99%"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 23,
+   "durasi": 2.5,
+   "id": "bayu",
+   "start": 38.3667,
+   "end": 40.8667,
+   "face": "sinis",
+   "fx": "sweat",
+   "desc": "Bayu keringat"
+  },
+  {
+   "no": 24,
+   "durasi": 1.0,
+   "id": "bayu",
+   "start": 40.8667,
+   "end": 41.8667,
+   "face": "sinis",
+   "desc": "MCU Bayu",
+   "close": true
+  },
+  {
+   "no": 25,
+   "durasi": 3.17,
+   "id": "panel_hall",
+   "start": 41.8667,
+   "end": 45.0333,
+   "text": [
+    "10 TAEL",
+    "+ SAPU BARU!"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 26,
+   "durasi": 1.0,
+   "id": "broom_insert",
+   "start": 45.0333,
+   "end": 46.0333,
+   "desc": "insert sapu berpita"
+  },
+  {
+   "no": 27,
+   "durasi": 0.5,
+   "id": "bayu",
+   "start": 46.0333,
+   "end": 46.5333,
+   "face": "sinis",
+   "fx": "broomNew",
+   "desc": "Bayu datar"
+  },
+  {
+   "no": 28,
+   "durasi": 2.0,
+   "id": "kitchen_wide",
+   "start": 46.5333,
+   "end": 48.5333,
+   "desc": "wide dapur malam biru: mertua menaruh paha ayam"
+  },
+  {
+   "no": 29,
+   "durasi": 1.0,
+   "id": "bowl",
+   "start": 48.5333,
+   "end": 49.5333,
+   "desc": "insert mangkuk + paha ayam"
+  },
+  {
+   "no": 30,
+   "durasi": 3.87,
+   "id": "mertua_night",
+   "start": 49.5333,
+   "end": 53.4,
+   "desc": "MCU mertua (malam, biru) dipindai"
+  },
+  {
+   "no": 31,
+   "durasi": 3.63,
+   "id": "panel_kitchen",
+   "start": 53.4,
+   "end": 57.0333,
+   "text": [
+    "KEBENCIAN",
+    "99% > 98%"
+   ],
+   "desc": "panel malam"
+  },
+  {
+   "no": 32,
+   "durasi": 0.5,
+   "id": "bayu_night",
+   "start": 57.0333,
+   "end": 57.5333,
+   "face": "nangis",
+   "desc": "Bayu berkaca-kaca"
+  },
+  {
+   "no": 33,
+   "durasi": 1.67,
+   "id": "bayu_night",
+   "start": 57.5333,
+   "end": 59.2,
+   "face": "nangis",
+   "desc": "Bayu terharu",
+   "close": true
+  },
+  {
+   "no": 34,
+   "durasi": 1.8,
+   "id": "court_wide",
+   "start": 59.2,
+   "end": 61.0,
+   "fx": "pop",
+   "desc": "wide tajam halaman fajar: Bayu menyapu super cepat, debu, DING"
+  },
+  {
+   "no": 35,
+   "durasi": 3.2,
+   "id": "panel_court",
+   "start": 61.0,
+   "end": 64.2,
+   "text": [
+    "MISI BARU!",
+    "SAPU SELURUH ISTANA"
+   ],
+   "desc": "panel fajar"
+  },
+  {
+   "no": 36,
+   "durasi": 0.6,
+   "id": "bayu_shock",
+   "start": 64.2,
+   "end": 64.8,
+   "face": "kaget",
+   "desc": "zoom kaget"
+  },
+  {
+   "no": 37,
+   "durasi": 2.23,
+   "id": "bayu_court",
+   "start": 64.8,
+   "end": 67.0333,
+   "face": "sinis",
+   "desc": "MCU Bayu datar, fajar"
+  },
+  {
+   "no": 38,
+   "durasi": 4.5,
+   "id": "panel_court",
+   "start": 67.0333,
+   "end": 71.5333,
+   "text": [
+    "SISTEM",
+    "KEBERSIHAN ISTANA"
+   ],
+   "desc": "panel"
+  },
+  {
+   "no": 39,
+   "durasi": 1.8,
+   "id": "fall",
+   "start": 71.5333,
+   "end": 73.3333,
+   "desc": "Bayu jatuh kaku seperti papan, BUK!, pusing"
+  },
+  {
+   "no": 40,
+   "durasi": 7.0,
+   "id": "ending",
+   "start": 73.3333,
+   "end": 80.3333,
+   "desc": "kartu BERSAMBUNG di atas halaman blur"
+  }
+ ]
+}

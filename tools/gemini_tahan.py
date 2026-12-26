@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exit 1 while a Gemini hold is active (data/gemini_tahan.json {"sampai": ISO time, "alasan": ..., optional
 "hanya": [scopes]}), else 0. Usage: gemini_tahan.py [scope]; with "hanya" set, only those scopes are held
-(scopes: ig, sirah, kids, mistis, dokumenter).
+(scopes: ig, sirah, kids, mistis, dokumenter, dracin).
 
 User, 16 Des 2026: after extra Gemini requests were spent outside the daily renders, wait for the quota reset
 (15:00 WIB) instead of letting the daily renders fall back to Flash-Lite. Render jobs call this before any work

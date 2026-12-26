@@ -1,0 +1,113 @@
+# Glitchplay Dracin in the cloud (tools/dracin.py --auto): "Sistem Triliuner", 2D flat drama, 9:16 YouTube Shorts.
+# User, 26 Des 2026: fully automatic, Gemini FLASH (gemini-3.8-flash-tts, same voices as Eps 1), produced and aired ONLY
+# on Friday, Saturday and Sunday (the days Flash has spare requests after the dailies), 1 episode per day, 20:00 WIB.
+#   13:50 WIB Fri/Sat/Sun   pick the oldest data/drama/dracin-NN.json with cek.status "lolos", no "video" and
+#                           siap_suara != false → voice (EXACTLY 2 Gemini requests, markers in the release dracin-NN
+#                           BEFORE each request; a 429 is not permanent) only when 13:00–14:59 WIB, the day's dailies have
+#                           rendered (data/<today>.json: ≥ 5 items with a video) and tools/gemini_tahan.py dracin passes
+#                           → render 9:16 → mp4 + poster in the release dracin-NN → the episode's fields (video, thumb,
+#                           durasi, status "siap", musik_dipakai, credits) → data/drama/index.json → tools/publish.sh
+#   20:15 WIB Fri/Sat/Sun   render-only pass (voice from the release; never Gemini outside 13:00–14:59 WIB)
+# The Kurir (POSTDUN.md "Glitchplay Dracin") checks frames and schedules at 20:00 WIB on the next Fri/Sat/Sun slot.
+# Sound files come from the release dracin-assets (tools/dracin_assets.py pack / fetch).
+name: Render Dracin
+
+on:
+  schedule:
+    - cron: "50 6 * * 5,6,0"   # 13:50 WIB Fri, Sat, Sun
+    - cron: "15 13 * * 5,6,0"  # 20:15 WIB Fri, Sat, Sun (render only)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-dracin
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GP_RELEASE: "1"
+
+jobs:
+  cek:
+    runs-on: ubuntu-24.04
+    outputs:
+      file: ${{ steps.c.outputs.file }}
+      suara: ${{ steps.c.outputs.suara }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: c
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, glob, datetime as dt
+          wib = dt.datetime.utcnow() + dt.timedelta(hours=7)
+          todo = ""
+          for f in sorted(glob.glob("data/drama/dracin-[0-9][0-9].json")):
+              s = json.load(open(f))
+              if (s.get("cek") or {}).get("status") == "lolos" and not s.get("video") and s.get("siap_suara") is not False:
+                  todo = f
+                  break
+          try:
+              items = json.load(open(f"data/{wib.date()}.json")).get("items", [])
+          except (OSError, ValueError):
+              items = []
+          harian = sum(1 for i in items if i.get("video")) >= 5
+          # Gemini only Fri/Sat/Sun 13:00–14:59 WIB, after the dailies rendered, before the 15:00 quota reset
+          suara = wib.weekday() in (4, 5, 6) and 13 <= wib.hour < 15 and harian
+          if todo and not suara:  # outside the voice window: only worth a runner when both voices are already in the release
+              import subprocess, os
+              tag = os.path.basename(todo)[:-5]
+              r = subprocess.run(["gh", "release", "view", tag, "--json", "assets", "-R", os.environ["GITHUB_REPOSITORY"]], capture_output=True, text=True)
+              have = {a["name"] for a in json.loads(r.stdout)["assets"]} if r.returncode == 0 else set()
+              if not all(f"{tag}-{p}.gemini-raw.wav" in have for p in "AB"):
+                  todo = ""
+          print(f"file={todo}"); print(f"suara={int(suara)}")
+          EOF
+          cat "$GITHUB_OUTPUT"
+
+  render:
+    needs: cek
+    if: needs.cek.outputs.file != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: tools/remotion/package-lock.json }
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ github.run_id }}-dc
+          restore-keys: whisper-
+      - name: Dependencies + Dracin sound assets
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q certifi numpy pillow faster-whisper
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/dracin_assets.py fetch
+      - name: Voice (only in the voice window) + render + release
+        run: |
+          git config user.name "GlitchPlay Studio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          FLAG=""
+          if [ "${{ needs.cek.outputs.suara }}" = "1" ] && python3 tools/gemini_tahan.py dracin; then
+            mkdir -p ~/.glitchplay && printf '%s' "${{ secrets.GEMINI_KEY }}" > ~/.glitchplay/gemini_key && chmod 600 ~/.glitchplay/gemini_key
+            FLAG="--suara"
+          fi
+          .venv/bin/python tools/dracin.py --auto $FLAG
+          rm -f ~/.glitchplay/gemini_key
+          tools/publish.sh "dracin: $(basename '${{ needs.cek.outputs.file }}' .json) $(TZ=Asia/Jakarta date +%F)"
+      - name: Report the failure to the office (status error → Kurir / Rapat)
+        if: failure()
+        run: |
+          rm -f ~/.glitchplay/gemini_key
+          tools/publish.sh "dracin: status $(basename '${{ needs.cek.outputs.file }}' .json) gagal" || true
