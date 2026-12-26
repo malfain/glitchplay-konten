@@ -1,155 +1,173 @@
 {
- "tanggal": "2026-12-27",
- "items": [
-  {
-   "id": "guess-blue-whale-blowhole",
-   "format": "animal",
-   "seri": "Guess the Animal",
-   "judul": "Guess the Animal!",
-   "baris": [
+  "tanggal": "2026-12-27",
+  "items": [
     {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "Mystery box time! Bubbles, today's animal is not a fish, but it lives in the sea!"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "bubbles",
-     "teks": "Not a fish? That is a tricky one! Give me a clue!",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue one. I live in the ocean, but I am not a fish. I am a mammal, just like you!",
-     "kartu": {
-      "besar": "Clue 1",
-      "kecil": "I live in the ocean, but I am not a fish 🌊"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue two. I breathe air through a hole on top of my head. Whoosh!",
-     "kartu": {
-      "besar": "Clue 2",
-      "kecil": "I breathe through a hole on my head 💨"
-     }
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "glitchy",
-     "teks": "A hole on its head? Does it wear a very big hat? Ooh, I need one more clue!",
-     "ekspresi": "pucker"
-    },
-    {
-     "adegan": "tebak",
-     "siapa": "narrator",
-     "teks": "Clue three. I am the biggest animal that has ever lived on Earth!",
-     "kartu": {
-      "besar": "Clue 3",
-      "kecil": "I am the biggest animal ever 🌍"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "It's a blue whale!",
-     "hewan": "paus",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "glitchy",
-     "teks": "A blue whale! It is huge! Is it really bigger than a dinosaur?",
-     "hewan": "paus",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Yes! NOAA says blue whales are the largest animals ever to live on our planet. That means bigger than any dinosaur!",
-     "hewan": "paus",
-     "kartu": {
-      "besar": "Biggest ever",
-      "kecil": "the largest animal on our planet 🐋"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "narrator",
-     "teks": "Whales are mammals. They have lungs and breathe air. A blue whale has two blowholes on top of its head.",
-     "hewan": "paus",
-     "kartu": {
-      "besar": "2 blowholes",
-      "kecil": "a blue whale breathes air through them 💨"
-     }
-    },
-    {
-     "adegan": "hewan",
-     "siapa": "bubbles",
-     "teks": "Baby whales drink their mom's milk, just like human babies do! Whales are warm-blooded, too.",
-     "hewan": "paus"
-    },
-    {
-     "adegan": "dekat",
-     "siapa": "glitchy",
-     "teks": "So the hole is not for a hat. It is for breathing! I am glad I asked.",
-     "ekspresi": "wow"
-    },
-    {
-     "adegan": "bawahlaut",
-     "siapa": "bubbles",
-     "teks": "Blue whales need a clean, quiet ocean. Let's keep the sea clean for them!"
+      "id": "guess-blue-whale-blowhole",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, today's animal is not a fish, but it lives in the sea!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Not a fish? That is a tricky one! Give me a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I live in the ocean, but I am not a fish. I am a mammal, just like you!",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I live in the ocean, but I am not a fish 🌊"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I breathe air through a hole on top of my head. Whoosh!",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "I breathe through a hole on my head 💨"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A hole on its head? Does it wear a very big hat? Ooh, I need one more clue!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. I am the biggest animal that has ever lived on Earth!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I am the biggest animal ever 🌍"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a blue whale!",
+          "hewan": "paus",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "glitchy",
+          "teks": "A blue whale! It is huge! Is it really bigger than a dinosaur?",
+          "hewan": "paus",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Yes! NOAA says blue whales are the largest animals ever to live on our planet. That means bigger than any dinosaur!",
+          "hewan": "paus",
+          "kartu": {
+            "besar": "Biggest ever",
+            "kecil": "the largest animal on our planet 🐋"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "Whales are mammals. They have lungs and breathe air. A blue whale has two blowholes on top of its head.",
+          "hewan": "paus",
+          "kartu": {
+            "besar": "2 blowholes",
+            "kecil": "a blue whale breathes air through them 💨"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Baby whales drink their mom's milk, just like human babies do! Whales are warm-blooded, too.",
+          "hewan": "paus"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So the hole is not for a hat. It is for breathing! I am glad I asked.",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bawahlaut",
+          "siapa": "bubbles",
+          "teks": "Blue whales need a clean, quiet ocean. Let's keep the sea clean for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🐋 A Hole on Its Head? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the giant ocean swimmer that is not a fish?\n\n🐋 Blue whales are the largest animals ever to live on our planet\n💨 Whales are mammals that breathe air through blowholes\n🍼 Baby whales drink their mom's milk\n🌊 Blue whales need a clean, quiet ocean\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #bluewhale #glitchplaykids",
+        "tags": [
+          "blue whale",
+          "guess the animal",
+          "animals for kids",
+          "whale facts for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NOAA Fisheries: Blue Whale",
+          "url": "https://www.fisheries.noaa.gov/species/blue-whale?page=0"
+        },
+        {
+          "nama": "NOAA Ocean Today: Whale Anatomy",
+          "url": "https://oceantoday.noaa.gov/whaleanatomy/"
+        },
+        {
+          "nama": "National Geographic: Whale blowhole myths",
+          "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked"
+        },
+        {
+          "nama": "IFAW: FAQ about whales",
+          "url": "https://www.ifaw.org/au/journal/faq-about-whales?form=eoy-2X"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English; simple words for ages 4-10; grammar and spelling checked",
+          "Changed 'human babies' wording kept simple; avoided contested numbers (length, krill tons, heart size) because sources disagree",
+          "Card '2 blowholes' matches line and description; no comment prompts; ending uses 'See you next time!'",
+          "'bigger than the biggest dinosaurs' removed risk: kept claim to 'largest animal ever' per NOAA"
+        ]
+      },
+      "poster": "video/cerita/2026-12-27/01-guess-blue-whale-blowhole.jpg",
+      "video_durasi": 91.42,
+      "naskah_vo": [
+        "Glitchy: Mystery box time! Bubbles, today's animal is not a fish, but it lives in the sea!",
+        "Bubbles: Not a fish? That is a tricky one! Give me a clue!",
+        "Narrator: Clue one. I live in the ocean, but I am not a fish. I am a mammal, just like you!",
+        "Narrator: Clue two. I breathe air through a hole on top of my head. Whoosh!",
+        "Glitchy: A hole on its head? Does it wear a very big hat? Ooh, I need one more clue!",
+        "Narrator: Clue three. I am the biggest animal that has ever lived on Earth!",
+        "Narrator: It's a blue whale!",
+        "Glitchy: A blue whale! It is huge! Is it really bigger than a dinosaur?",
+        "Bubbles: Yes! NOAA says blue whales are the largest animals ever to live on our planet. That means bigger than any dinosaur!",
+        "Narrator: Whales are mammals. They have lungs and breathe air. A blue whale has two blowholes on top of its head.",
+        "Bubbles: Baby whales drink their mom's milk, just like human babies do! Whales are warm-blooded, too.",
+        "Glitchy: So the hole is not for a hat. It is for breathing! I am glad I asked.",
+        "Bubbles: Blue whales need a clean, quiet ocean. Let's keep the sea clean for them!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-27/kids-2026-12-27-01-guess-blue-whale-blowhole.mp4"
     }
-   ],
-   "penutup": {
-    "besar": "Who is the next mystery animal?",
-    "pil": "See you next time! 👋",
-    "kecil": "Subscribe for more fun facts ⭐"
-   },
-   "youtube": {
-    "judul": "Guess the Animal! 🐋 A Hole on Its Head? | Guess the Animal #Shorts",
-    "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the giant ocean swimmer that is not a fish?\n\n🐋 Blue whales are the largest animals ever to live on our planet\n💨 Whales are mammals that breathe air through blowholes\n🍼 Baby whales drink their mom's milk\n🌊 Blue whales need a clean, quiet ocean\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #bluewhale #glitchplaykids",
-    "tags": [
-     "blue whale",
-     "guess the animal",
-     "animals for kids",
-     "whale facts for kids",
-     "kids facts",
-     "learning for kids",
-     "glitchplay kids"
-    ],
-    "made_for_kids": true,
-    "channel": "Glitchplay Kids"
-   },
-   "sumber": [
-    {
-     "nama": "NOAA Fisheries: Blue Whale",
-     "url": "https://www.fisheries.noaa.gov/species/blue-whale?page=0"
-    },
-    {
-     "nama": "NOAA Ocean Today: Whale Anatomy",
-     "url": "https://oceantoday.noaa.gov/whaleanatomy/"
-    },
-    {
-     "nama": "National Geographic: Whale blowhole myths",
-     "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked"
-    },
-    {
-     "nama": "IFAW: FAQ about whales",
-     "url": "https://www.ifaw.org/au/journal/faq-about-whales?form=eoy-2X"
-    }
-   ],
-   "cek_bahasa": {
-    "status": "lolos",
-    "catatan": [
-     "American English; simple words for ages 4-10; grammar and spelling checked",
-     "Changed 'human babies' wording kept simple; avoided contested numbers (length, krill tons, heart size) because sources disagree",
-     "Card '2 blowholes' matches line and description; no comment prompts; ending uses 'See you next time!'",
-     "'bigger than the biggest dinosaurs' removed risk: kept claim to 'largest animal ever' per NOAA"
-    ]
-   }
-  }
- ]
+  ]
 }
