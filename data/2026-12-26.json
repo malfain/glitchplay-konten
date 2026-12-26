@@ -700,10 +700,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Gambar kalender memuat tulisan rusak (Februuary/Febriny)",
-        "ulang": 1,
-        "t": "2026-12-26T07:34:00+07:00"
+        "post": "02802dcd-c00d-42ec-9212-670ef7edb88a",
+        "t": "2026-12-26T13:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-26T15:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-05-fable-punya-tanggal-rilis-23-februari-20.mp4",
       "poster": "video/2026-12-26/05-fable-punya-tanggal-rilis-23-februari-20.jpg",
