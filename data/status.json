@@ -47,9 +47,9 @@
       "t": "2026-12-27T06:14:14+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-27",
+      "t": "2026-12-27T06:16:16+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -57,9 +57,9 @@
       "t": "2026-12-27T06:10:07+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-27",
+      "t": "2026-12-27T06:16:15+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T06:16:16+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-27"
+    },
+    {
+      "t": "2026-12-27T06:16:15+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-27"
+    },
     {
       "t": "2026-12-27T06:14:17+07:00",
       "agen": "bos",
@@ -482,18 +492,8 @@
       "t": "2026-12-26T06:21:54+07:00",
       "agen": "studio",
       "pesan": "Render video 3/10: Valve rilis 67 item liburan di Dea"
-    },
-    {
-      "t": "2026-12-26T06:19:35+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: Deathloop jadi game misteri ke-10 "
-    },
-    {
-      "t": "2026-12-26T06:16:34+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: Bigetron lawan Team Rey dan NAVI h"
     }
   ],
-  "updated_at": "2026-12-27T06:14:17+07:00",
+  "updated_at": "2026-12-27T06:16:16+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
