@@ -8,7 +8,7 @@
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 2
   },
   "kesimpulan_bos": [
     "Reel: M8 (Bigetron & NAVI), Deathloop gratis, Deadlock, Genshin 7.4 (rumor), Fable. Gambar: Project G.G., Limited Run, Gamerscore, Xbox Live, Night Delivery.",
@@ -77,14 +77,14 @@
       "t": "2026-12-27T05:09:33+07:00"
     },
     "yt_naskah": {
-      "status": "kerja",
-      "aktivitas": "[Anak] Tulis naskah tata surya & kura-kura",
-      "t": "2026-12-27T05:09:33+07:00"
+      "status": "selesai",
+      "aktivitas": "[Anak] 2 naskah siap",
+      "t": "2026-12-27T05:10:36+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-26T06:05:56+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cek aturan & validasi",
+      "t": "2026-12-27T05:10:36+07:00"
     },
     "yt_editor": {
       "status": "idle",
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T05:10:36+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Anak] Cek aturan & validasi"
+    },
+    {
+      "t": "2026-12-27T05:10:36+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Anak] 2 naskah siap"
+    },
     {
       "t": "2026-12-27T05:09:33+07:00",
       "agen": "yt_naskah",
@@ -482,18 +492,8 @@
       "t": "2026-12-26T05:10:40+07:00",
       "agen": "yt_riset",
       "pesan": "[Anak] 2 tema: flamingo, gurun Sahara"
-    },
-    {
-      "t": "2026-12-26T05:08:10+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] Cari fakta flamingo dan gurun"
-    },
-    {
-      "t": "2026-12-26T05:08:10+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift, bagi tugas ke Divisi YT"
     }
   ],
-  "updated_at": "2026-12-27T05:09:33+07:00",
+  "updated_at": "2026-12-27T05:10:36+07:00",
   "kesimpulan_t": "2026-12-26T06:14:21+07:00"
 }
