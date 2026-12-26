@@ -297,6 +297,31 @@ aplikasi `data/horor/index.json` (`videos`, satu entri per video, `id` = nama fi
   (supaya aplikasi menampilkan "YouTube terjadwal"). Kalau user sudah mengunggah ke TikTok dan memberi tahu, isi
   `tiktok.status = "diunggah"` di kedua tempat.
 
+## Glitchplay Dracin (user, 26 Des 2026; aturan cerita di ROUTINE_DRACIN.md)
+
+Channel YouTube **Glitchplay Dracin** `6487990b-3aa0-4e7f-83f3-4d18ca155425` (@glitchplaydracin, social set "Dracin"):
+drama "Sistem" berseri 2D, serial **Sistem Triliuner**. Editor: `dc_editor` (Mira). **Otomatis penuh** (user, 26 Des
+2026: "otomatis aja", diizinkan langsung oleh user): Editor mengecek sendiri lalu menjadwalkan, tanpa menunggu user.
+
+Data: `data/drama/dracin-<NN>.json`; daftar aplikasi `data/drama/index.json` (`python3 tools/drama_index.py`).
+- Ambil file yang `video`-nya URL `https://…`, `status` = `"siap"`, dan belum punya `postdun`; episode terkecil dulu.
+- **Cek** (lihat ±8 frame di seluruh durasi dengan ffmpeg): hook flash-forward ada di detik awal + kartu judul; TIDAK ada
+  rekap "episode kemarin"; wajah di layar cocok dengan suara/label nama; teks tidak menutupi wajah; kartu judul &
+  BERSAMBUNG terbaca; tidak ada gore; terasa fiksi. `youtube.judul` ≤ 100 huruf dengan `| Eps N #dracin`;
+  `youtube.deskripsi` memuat "Cerita fiksi" + baris kredit CC BY (Kevin MacLeod dll.), tidak ada `[KREDIT]` tersisa.
+  Tidak dobel: judul sama belum ada di `list-posts` channel ini.
+- **Lolos** → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `durasi` × 1000),
+  `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` = `youtube.deskripsi`,
+  `options: {title: youtube.judul, privacy: "public", made_for_kids: false}`, tags
+  `["glitchplay dracin", "sistem triliuner", "eps N"]`, **20:00 WIB** pada hari **Jumat/Sabtu/Minggu** pertama ≥ hari ini
+  yang belum punya post Dracin (maks 1 per hari, episode berurutan; video yang jadi di hari lain menunggu slot berikutnya;
+  kalau 20:00 hari itu tinggal < 20 menit, pakai slot Jumat/Sabtu/Minggu berikutnya).
+- Catat `postdun` {post, channel, status: "terjadwal", jam, media} di file episode, lalu `python3 tools/drama_index.py`.
+- **Gagal** → `status: "perlu dicek"` + `alasan`, tulis pesan Rapat dari `bos` (data/rapat/pesan/). Render ulang tanpa
+  Gemini: hapus `video/thumb/durasi/status` (maks 2×, lalu lapor). Render error (`agents.dc_animator.status` = error di
+  `data/status.json`) = kendala, lapor Rapat; 429 kuota bukan kendala (dicoba lagi otomatis).
+- JANGAN publish/queue/delete-post.
+
 ## Video panjang Glitchplay: Jejak Walisongo (user, 14 Des 2026)
 
 Seri mingguan **Jejak Walisongo** (9 episode, 16:9, tools/dokumenter.py) di channel YouTube **Glitchplay**
