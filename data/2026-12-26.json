@@ -704,7 +704,11 @@
         "alasan": "Gambar kalender memuat tulisan rusak (Februuary/Febriny)",
         "ulang": 1,
         "t": "2026-12-26T07:34:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-26/glitch-05-fable-punya-tanggal-rilis-23-februari-20.mp4",
+      "poster": "video/2026-12-26/05-fable-punya-tanggal-rilis-23-februari-20.jpg",
+      "video_durasi": 29.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
