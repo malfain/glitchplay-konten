@@ -1,0 +1,36 @@
+{
+ "videos": [
+  {
+   "episode": 2,
+   "seri": "Sistem Triliuner",
+   "judul": "Musuh Ayahku Ada di Pesta Ini",
+   "video": null,
+   "thumb": null,
+   "durasi": null,
+   "postdun": null,
+   "youtube": null,
+   "file": "dracin-02.json"
+  },
+  {
+   "episode": 1,
+   "seri": "Sistem Triliuner",
+   "judul": "Diceraikan di Depan Keluarga, Sistem Triliuner Aktif",
+   "video": "https://github.com/malfain/glitchplay-konten/releases/download/dracin-01/dracin-sistem-triliuner-eps01.mp4",
+   "thumb": "video/drama/dracin-01.jpg",
+   "durasi": 110.7,
+   "postdun": {
+    "post": "fc428c24-ab94-4565-8381-324808c5afc5",
+    "channel": "6487990b-3aa0-4e7f-83f3-4d18ca155425",
+    "status": "terjadwal",
+    "jam": "2026-12-26T20:00:00+07:00",
+    "media": "9a508d96-ca77-4480-af67-541315215987",
+    "versi": "v3 dengan hook flash-forward"
+   },
+   "youtube": {
+    "judul": "Diceraikan di Depan Keluarga, Ternyata Sistem Triliuner Aktif! | Eps 1 #dracin",
+    "deskripsi": "Tiga tahun dihina keluarga istri, Raka diceraikan di depan semua tamu pesta. Satu jam kemudian, sebuah Sistem aktif dan memberinya satu triliun rupiah... dengan satu misi.\n\nSiapa musuh lama ayah Raka? Komen LANJUT buat Eps 2!\n\nSistem Triliuner, episode baru setiap hari di Glitchplay Dracin. Subscribe biar nggak ketinggalan.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\nMusik:\n\"Heartbreaking\", \"Impact Prelude\", \"Long Note Four\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nEfek suara: BigSoundBank (CC0); \"approx-800-laughter-only-1\" oleh lonemonk (freesound.org), CC BY 3.0.\n\n#dracin #dramachina #sistem #ceritasistem #menantu #balasdendam #glitchplaydracin"
+   },
+   "file": "dracin-01.json"
+  }
+ ]
+}

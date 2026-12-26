@@ -966,7 +966,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
     if (!m) return;
     m.clock += dt;
     if (m.t0 < 0) {
-      if (m.clock > 40 || m.seats.every((c) => c.sit > 0.9 && !c.step?.path)) m.t0 = m.clock;
+      if (m.clock > 25 || m.seats.every((c) => c.sit > 0.9 && !c.step?.path)) m.t0 = m.clock;
       return;
     }
     while (m.events.length && m.events[0].at <= m.clock - m.t0) m.events.shift().fn();
@@ -1199,9 +1199,12 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   function frame(now) {
     raf = requestAnimationFrame(frame);
     const dt = Math.min(0.05, (now - last) / 1000);
+    // the meeting runs on real time (capped so a hidden/minimised app still pauses it): on a slow phone the 3D drops
+    // frames and the 0.05 s cap would stretch the 40 s walk-in and every line to minutes
+    const meetDt = Math.min(0.5, (now - last) / 1000);
     last = now;
     const t = now / 1000;
-    meetingTick(dt);
+    meetingTick(meetDt);
     if (!REDUCED_MOTION.matches) F.SWAY_U.value = t;
     if (anim) {
       const k0 = Math.min(1, (now - anim.t0) / anim.dur);

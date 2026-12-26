@@ -1,0 +1,185 @@
+{
+  "judul": "Diceraikan di Depan Keluarga, Sistem Triliuner Aktif",
+  "gaya": "drama-2d-flat-suara-hati (serius ala dracin asli, BUKAN sitkom)",
+  "catatan": "User 25 Des 2026: story sistem seperti dracin asli, bukan sitkom. Naskah dulu, video belum dibuat. Tokoh & dialog orisinal, nama Indonesia, latar modern.",
+  "kartu_judul": {
+    "part": "PART 1",
+    "judul": [
+      "DICERAIKAN DI DEPAN",
+      "KELUARGA ISTRI"
+    ],
+    "sub_hook": "padahal 1 jam lagi jadi TRILIUNER"
+  },
+  "tokoh": {
+    "raka": {
+      "nama": "RAKA",
+      "peran": "menantu yang 3 tahun dihina, tokoh utama",
+      "suara": "pria muda, tenang, tertahan lalu dingin"
+    },
+    "sistem": {
+      "nama": "SISTEM",
+      "peran": "suara yang hanya Raka dengar (gelembung biru)",
+      "suara": "wanita, datar, tegas, seperti AI"
+    },
+    "nadia": {
+      "nama": "NADIA",
+      "peran": "istri Raka",
+      "suara": "wanita, dingin, angkuh"
+    },
+    "ratih": {
+      "nama": "BU RATIH",
+      "peran": "ibu mertua",
+      "suara": "wanita paruh baya, tajam, merendahkan"
+    },
+    "kevin": {
+      "nama": "KEVIN",
+      "peran": "pewaris kaya, pacar baru Nadia (tidak bersuara, hanya senyum sinis)"
+    }
+  },
+  "suara_gemini": "2 request multi-speaker: (A) Raka + Sistem, (B) Nadia + Bu Ratih",
+  "adegan": [
+    {
+      "lokasi": "ballroom hotel, pesta ulang tahun Bu Ratih (emas hangat)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "HOOK: Nadia melempar map surat cerai ke dada Raka di depan semua tamu. Kartu judul muncul."
+        },
+        {
+          "siapa": "nadia",
+          "teks": "Tanda tangan. Tiga tahun aku malu punya suami pengangguran."
+        },
+        {
+          "siapa": "ratih",
+          "teks": "Lihat Kevin. Hadiahnya untuk Ibu mobil baru. Kamu? Kue murahan."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Insert: kotak kue kecil buatan tangan Raka, dijatuhkan Bu Ratih ke lantai. Tamu tertawa. Kevin tersenyum sinis."
+        },
+        {
+          "siapa": "raka",
+          "teks": "Bu, itu saya buat sendiri. Semalaman."
+        },
+        {
+          "siapa": "ratih",
+          "teks": "Justru itu. Sampah, buatan sampah."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Close-up tangan Raka gemetar memegang pena. Ia menandatangani."
+        },
+        {
+          "siapa": "raka",
+          "teks": "Mulai hari ini, aku bukan siapa-siapa kalian lagi."
+        }
+      ]
+    },
+    {
+      "lokasi": "lorong hotel / luar hotel, hujan malam (biru)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Raka diusir satpam, berdiri di bawah hujan. Layar bergetar. DING, cahaya biru."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Tuan rumah memenuhi syarat. Sistem Pewaris Triliuner diaktifkan."
+        },
+        {
+          "siapa": "raka",
+          "teks": "Siapa itu? Suara apa ini?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Saldo awal: satu triliun rupiah. Misi pertama: habiskan seratus miliar dalam satu jam."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Insert: notifikasi m-banking, saldo Rp 1.000.000.000.000. Mata Raka membesar."
+        },
+        {
+          "siapa": "raka",
+          "teks": "Seratus miliar... dalam satu jam?"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Hadiah: hotel tempat Tuan diusir tadi."
+        }
+      ]
+    },
+    {
+      "lokasi": "ballroom hotel (emas, lalu tegang)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Lima puluh menit kemudian. Pintu ballroom terbuka. Raka masuk, basah kuyup. Musik berhenti."
+        },
+        {
+          "siapa": "nadia",
+          "teks": "Ngapain kamu balik? Mau ngemis?"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Manajer hotel berlari menghampiri Raka dan membungkuk dalam-dalam. Semua terdiam."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi selesai. Hotel Grand Arunika kini milik Tuan."
+        },
+        {
+          "siapa": "raka",
+          "teks": "Pesta ini dibayar pakai uang hotel saya, Bu."
+        },
+        {
+          "siapa": "ratih",
+          "teks": "Ka... kamu ngomong apa?"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Tolong semua tamu keluarga Hartono, keluar dari hotel saya."
+        }
+      ]
+    },
+    {
+      "lokasi": "ballroom, close-up (dingin)",
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Kevin pucat. Nadia memungut kotak kue dari lantai, tangannya gemetar."
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Peringatan. Seseorang di ruangan ini adalah musuh lama ayah Tuan."
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Kamera ke wajah-wajah tamu satu per satu, berhenti di bayangan pria tua yang tersenyum. Kartu BERSAMBUNG."
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "part": "PART 2",
+    "teks": "BERSAMBUNG...",
+    "teaser": "Siapa musuh ayah Raka?",
+    "ajakan": "Komen LANJUT buat part 2"
+  },
+  "postdun": {
+    "post": "fc428c24-ab94-4565-8381-324808c5afc5",
+    "channel": "6487990b-3aa0-4e7f-83f3-4d18ca155425",
+    "status": "terjadwal",
+    "jam": "2026-12-26T20:00:00+07:00",
+    "media": "9a508d96-ca77-4480-af67-541315215987",
+    "versi": "v3 dengan hook flash-forward"
+  },
+  "seri": "Sistem Triliuner",
+  "episode": 1,
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/dracin-01/dracin-sistem-triliuner-eps01.mp4",
+  "thumb": "video/drama/dracin-01.jpg",
+  "durasi": 110.7,
+  "youtube": {
+    "judul": "Diceraikan di Depan Keluarga, Ternyata Sistem Triliuner Aktif! | Eps 1 #dracin",
+    "deskripsi": "Tiga tahun dihina keluarga istri, Raka diceraikan di depan semua tamu pesta. Satu jam kemudian, sebuah Sistem aktif dan memberinya satu triliun rupiah... dengan satu misi.\n\nSiapa musuh lama ayah Raka? Komen LANJUT buat Eps 2!\n\nSistem Triliuner, episode baru setiap hari di Glitchplay Dracin. Subscribe biar nggak ketinggalan.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\nMusik:\n\"Heartbreaking\", \"Impact Prelude\", \"Long Note Four\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nEfek suara: BigSoundBank (CC0); \"approx-800-laughter-only-1\" oleh lonemonk (freesound.org), CC BY 3.0.\n\n#dracin #dramachina #sistem #ceritasistem #menantu #balasdendam #glitchplaydracin"
+  }
+}

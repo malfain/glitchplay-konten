@@ -340,7 +340,7 @@
   .chtabs button.on[data-ch="kids"] svg { color: #ff3b30; }
   .chtabs button.on[data-ch="sirah"] svg { color: #ffd60a; }
   .chtabs button.on[data-ch="mistis"] svg { color: #ff453a; }
-  .chtabs button[data-ch="mistis"] { grid-column: 1 / -1; }
+  .chtabs button.on[data-ch="dracin"] svg { color: #ff9f0a; }
   .thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
   .thumb.tall { aspect-ratio: 9 / 16; max-height: 70vh; object-fit: contain; }
   .chtabs small { font-weight: 400; font-size: 11px; line-height: 13px; letter-spacing: 0.006em; color: var(--muted); }
@@ -640,6 +640,7 @@
       <button data-ch="cerita" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Kids</b><small>animasi 3D · English</small></button>
       <button data-ch="sirah" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>Glitchplay · kisah Nabi ﷺ</small></button>
       <button data-ch="mistis" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Mistis</b><small>horor fiksi 3D · YouTube + TikTok</small></button>
+      <button data-ch="dracin" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Dracin</b><small>drama Sistem 2D · YouTube Shorts</small></button>
     </div>
     <div class="hasil-head"><select id="day" aria-label="Pilih tanggal"></select><button class="tokbtn delall" id="delAll" type="button" hidden>🗑️ Hapus semua</button><button class="tokbtn" id="katBtn" type="button">🛒 Katalog</button><button class="tokbtn" id="tokBtn" type="button">⚙️ Token</button></div>
     <div id="list"><div class="empty">Memuat…</div></div>
@@ -1059,6 +1060,7 @@ async function renderHasilHarian(date) {
   if (ch === "glitch" && !katalog) await loadKatalog(); // product photos + the user's own affiliate links
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });
   if (ch === "mistis") return renderMistis();
+  if (ch === "dracin") return renderDracin();
   $("#hasilSub").textContent = ch === "cerita"
     ? "Channel Glitchplay Kids: animasi 3D bahasa Inggris untuk anak (What if, Guess the Animal, Normal vs Extreme), sudah dicek Editor Bahasa Inggris."
     : ch === "kids"
@@ -1087,6 +1089,39 @@ async function renderHasilHarian(date) {
     el.querySelector(".del").onclick = () => confirmDelete(it, { ch, date: sel.value }, el);
     list.appendChild(el);
   });
+}
+
+/* ---------- Glitchplay Dracin (data/drama/index.json from tools/drama_index.py: one entry per episode, newest first) ---------- */
+async function renderDracin() {
+  $("#hasilSub").textContent = "Channel Glitchplay Dracin: drama Sistem 2D berseri (Sistem Triliuner). YouTube Shorts dijadwalkan lewat Postdun setelah kamu cek videonya.";
+  const sel = $("#day"), list = $("#list");
+  $("#delAll").hidden = true;
+  let idx = null;
+  try { idx = await getJSON("data/drama/index.json"); } catch {}
+  const vids = (idx?.videos || []).slice();
+  if (state.ch !== "dracin") return;
+  $("#hasilChip").textContent = vids.length + " episode";
+  sel.innerHTML = '<option value="">Semua episode</option>';
+  list.innerHTML = vids.length ? "" : '<div class="empty">Belum ada episode Glitchplay Dracin.</div>';
+  const dlIco = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+  for (const v of vids) {
+    const el = document.createElement("article");
+    el.className = "item";
+    const pd = v.postdun || {};
+    const st = pd.status === "tayang" ? `<a class="t2" style="color:var(--green)" href="${esc(pd.url || "#")}" target="_blank" rel="noopener">▶️ Sudah tayang ${esc(fmtTime(pd.jam))} WIB ✓</a>`
+      : pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
+      : v.video ? '<span class="t2">👀 Menunggu dicek user</span>' : '<span class="t2">✍️ Naskah · sedang diproduksi</span>';
+    el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Dracin</span><span class="t2">🎬 ${esc(v.seri || "Drama")} · Eps ${esc(v.episode ?? "?")}</span>${st}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul || "")}</h4><p class="muted small">Short 9:16 · cerita fiksi</p></div>`;
+    const box = document.createElement("div");
+    const thumb = typeof v.thumb === "string" ? v.thumb : "";
+    box.innerHTML = (thumb ? `<img class="thumb tall" src="${esc(thumb)}" alt="Cuplikan ${esc(v.judul || "")}" loading="lazy">` : '<div class="novid">🎬 Video belum dirender.</div>') +
+      (v.video ? `<div class="vid-bar" style="flex-wrap:wrap"><a class="dl" href="${esc(v.video)}" download>${dlIco}Download video Short</a></div>` : "");
+    el.appendChild(box);
+    const y = v.youtube || {};
+    if (y.judul) el.appendChild(section("▶️ Judul YouTube", y.judul.length + "/100", `<pre>${esc(y.judul)}</pre>`, y.judul, true));
+    if (y.deskripsi) el.appendChild(section("📝 Deskripsi YouTube", "", `<pre>${esc(y.deskripsi)}</pre>`, y.deskripsi));
+    list.appendChild(el);
+  }
 }
 
 /* ---------- Glitchplay Mistis (data/horor/index.json: one entry per video, newest first) ---------- */
@@ -1728,19 +1763,21 @@ function drawPagi() {
   box.hidden = false;
   box.innerHTML = `<h3>📋 Rapat Pagi · ${esc(fmtShort(pagi.tanggal))}</h3><ol>${pagi.notulen.map((l) => `<li><b>${esc(spName(l.dari))}</b>${esc(l.teks)}</li>`).join("")}</ol>
     <button class="btn" type="button" id="pagiPlay">▶ Tonton rapat di Kantor</button>`;
-  $("#pagiPlay").onclick = () => { show("kantor"); playPagi(); };
+  $("#pagiPlay").onclick = () => { try { localStorage.setItem("gp-pagi-seen", pagi.tanggal); } catch {} show("kantor"); playPagi(); };
 }
+let pagiRun = 0; // only the newest playPagi() may hide the overlay (a replaced meeting's onEnd must not)
 async function playPagi() {
+  const run = ++pagiRun;
   if (!pagi?.notulen?.length) await loadPagi();
   if (!pagi?.notulen?.length) return toast("Belum ada rapat pagi hari ini.");
   await ensureHQ();
-  if (!hq?.playMeeting) return;
+  if (!hq?.playMeeting || run !== pagiRun) return;
   try { localStorage.setItem("gp-pagi-seen", pagi.tanggal); } catch {}
   $("#hqMeet").hidden = false;
   $("#hqMeetLine").textContent = "Semua divisi menuju ruang rapat…";
   hq.playMeeting(pagi.notulen, {
     onLine: (i, l) => { $("#hqMeetLine").innerHTML = `<b>${esc(spName(l.dari))}:</b> ${esc(l.teks)}`; },
-    onEnd: () => { $("#hqMeet").hidden = true; },
+    onEnd: () => { if (run === pagiRun) $("#hqMeet").hidden = true; },
   });
 }
 $("#hqMeetStop").onclick = (e) => { e.stopPropagation(); hq?.stopMeeting(); $("#hqMeet").hidden = true; };
