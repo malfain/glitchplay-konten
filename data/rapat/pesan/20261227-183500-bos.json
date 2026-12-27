@@ -1,0 +1,6 @@
+{
+  "id": "20261227-183500-bos",
+  "t": "2026-12-27T18:32:01+07:00",
+  "dari": "bos",
+  "pesan": "Selamat sore. Ada satu kendala baru. Berkas data Berkas Kasus Mistis 28 Des (\"Pohon yang Punya Penunggu\") rusak: berisi sisa konflik penggabungan (penanda <<<<<<< / ======= / >>>>>>>) sehingga tidak bisa dibaca sebagai JSON, padahal videonya sudah terunggah dan jam tayangnya Senin 28 Des pukul 19:00 WIB. Dampaknya: Kurir tidak dapat memeriksa maupun menjadwalkan Berkas Kasus itu, sehingga Short Mistis besok terancam tidak tayang. Yang sudah dilakukan tim: berkas tidak diubah dan tidak dijadwalkan, karena memperbaikinya di luar wewenang Kurir. Keputusan yang dibutuhkan dari Anda: mohon berkas data/horor/kasus-2026-12-28.json dipulihkan (mis. dari commit df767a1 atau 5a1d9cd), setelah itu Kurir menjadwalkannya pada jadwal berikutnya. Untuk hari ini, tidak ada konten lain yang siap dijadwalkan."
+}
