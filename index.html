@@ -1740,7 +1740,14 @@ async function renderRapat() {
   if (!getTok()) { $("#rapatList").innerHTML = `<div class="empty">Pasang token GitHub dulu (⚙️ Token di menu Hasil) supaya bisa rapat.</div>`; return; }
   if (!rapat.items.length) $("#rapatList").innerHTML = `<div class="empty">Memuat rapat…</div>`;
   try { await loadRapat(); drawRapat(); pollRapat(); }
-  catch (e) { $("#rapatList").innerHTML = `<div class="empty">Rapat gagal dimuat: ${esc(e.detail || e.message)}</div>`; }
+  catch (e) {
+    if (e.status === 401) { // revoked/expired token: say so plainly and offer the fix right here
+      $("#rapatList").innerHTML = `<div class="empty">🔑 Token GitHub sudah kedaluwarsa atau dicabut, jadi rapat tidak bisa dimuat.<br><button class="btn" type="button" id="rapatTok" style="margin-top:10px">Pasang token baru</button></div>`;
+      $("#rapatTok").onclick = () => openTokenSheet("Token lama ditolak GitHub (Bad credentials). Buat token baru lalu tempel di sini.");
+      return;
+    }
+    $("#rapatList").innerHTML = `<div class="empty">Rapat gagal dimuat: ${esc(e.detail || e.message)}</div>`;
+  }
 }
 $("#rapatForm").onsubmit = async (e) => {
   e.preventDefault();
