@@ -780,7 +780,9 @@ def ambience(total, scenes, B):
             x += 60 / (56 + 54 * k ** 1.3)
     # 11. silence for the whisper, sub-bass hit on the cut, black, then the epilogue / outro
     if B.get("hush") is not None:
-        q0, q1 = int(B["hush"] * SR), int(B["epi"] * SR)
+        # no epilogue (epi None, e.g. a long story that ends on the cut): stay silent until the story's end
+        q1t = B["epi"] if B.get("epi") is not None else (B.get("end") if B.get("end") is not None else n / SR)
+        q0, q1 = int(B["hush"] * SR), min(n, int(q1t * SR))
         ramp = int(0.4 * SR)
         quiet = np.ones(n, np.float32)
         quiet[max(0, q0 - ramp):q0] = np.linspace(1, 0, q0 - max(0, q0 - ramp))
