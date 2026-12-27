@@ -1,9 +1,7 @@
 {
- "sampai": "2026-12-18T15:05:00+07:00",
+ "sampai": "2026-12-27T15:05:00+07:00",
  "hanya": [
-  "ig",
-  "mistis",
-  "dokumenter"
+  "ig"
  ],
- "alasan": "kuota Flash 17 Des habis (sebagian untuk suara dokumenter); user minta IG & Mistis menunggu reset 18 Des 15:00 WIB, bukan Flash-Lite. Kisah Nabi & Kids (Flash-Lite/Edge) tetap jalan."
+ "alasan": "kuota Gemini Flash habis (429); IG menunggu reset 15:00 WIB, tanpa Flash-Lite/suara cadangan (user, 18 Des 2026)"
 }
