@@ -215,7 +215,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/kids-01-5-fakta-seru-tata-surya-matahari-99-8-be.mp4",
       "poster": "video/kids/2026-12-27/01-5-fakta-seru-tata-surya-matahari-99-8-be.jpg",
       "video_durasi": 103.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "a01266f1-9e7f-4583-9dd5-65e2dfdf48fd",
+        "t": "2026-12-27T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T16:30:00+07:00",
+        "media": "d7660a4d-dfac-4019-84bb-8fe26b6a00bc"
+      }
     },
     {
       "kategori": "Hewan",
@@ -424,7 +431,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/kids-02-5-fakta-seru-kura-kura-darat-jonathan-ha.mp4",
       "poster": "video/kids/2026-12-27/02-5-fakta-seru-kura-kura-darat-jonathan-ha.jpg",
       "video_durasi": 92.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "3f36dde5-9acb-43dd-ac41-f91b18f43d9a",
+        "t": "2026-12-27T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T19:30:00+07:00",
+        "media": "bb97c0a9-d7ec-4e98-a51e-fc5c938a16ec"
+      }
     }
   ]
 }
