@@ -41,7 +41,7 @@
       "nama_asli": "Raden Rahmat",
       "wilayah": "Surabaya",
       "judul": "Jejak Walisongo 2/9: Sunan Ampel",
-      "tayang": "2026-12-25T19:00:00+07:00",
+      "tayang": "2027-01-01T19:00:00+07:00",
       "file": "data/sirah/walisongo-02.json",
       "status": "naskah",
       "suara": {
@@ -63,7 +63,7 @@
       "nama_asli": "Raden Paku",
       "wilayah": "Gresik (Giri Kedaton)",
       "judul": "Jejak Walisongo 3/9: Sunan Giri",
-      "tayang": "2027-01-01T19:00:00+07:00",
+      "tayang": "2027-01-08T19:00:00+07:00",
       "file": "data/sirah/walisongo-03.json",
       "status": "rencana",
       "suara": {
@@ -84,7 +84,7 @@
       "nama_asli": "Makhdum Ibrahim",
       "wilayah": "Tuban",
       "judul": "Jejak Walisongo 4/9: Sunan Bonang",
-      "tayang": "2027-01-08T19:00:00+07:00",
+      "tayang": "2027-01-15T19:00:00+07:00",
       "file": "data/sirah/walisongo-04.json",
       "status": "rencana",
       "suara": {
@@ -105,7 +105,7 @@
       "nama_asli": "Raden Qasim",
       "wilayah": "Lamongan",
       "judul": "Jejak Walisongo 5/9: Sunan Drajat",
-      "tayang": "2027-01-15T19:00:00+07:00",
+      "tayang": "2027-01-22T19:00:00+07:00",
       "file": "data/sirah/walisongo-05.json",
       "status": "rencana",
       "suara": {
@@ -126,7 +126,7 @@
       "nama_asli": "Raden Mas Said",
       "wilayah": "Demak / Kadilangu",
       "judul": "Jejak Walisongo 6/9: Sunan Kalijaga",
-      "tayang": "2027-01-22T19:00:00+07:00",
+      "tayang": "2027-01-29T19:00:00+07:00",
       "file": "data/sirah/walisongo-06.json",
       "status": "rencana",
       "suara": {
@@ -147,7 +147,7 @@
       "nama_asli": "Ja'far Shadiq",
       "wilayah": "Kudus",
       "judul": "Jejak Walisongo 7/9: Sunan Kudus",
-      "tayang": "2027-01-29T19:00:00+07:00",
+      "tayang": "2027-02-05T19:00:00+07:00",
       "file": "data/sirah/walisongo-07.json",
       "status": "rencana",
       "suara": {
@@ -168,7 +168,7 @@
       "nama_asli": "Raden Umar Said",
       "wilayah": "Gunung Muria, Kudus",
       "judul": "Jejak Walisongo 8/9: Sunan Muria",
-      "tayang": "2027-02-05T19:00:00+07:00",
+      "tayang": "2027-02-12T19:00:00+07:00",
       "file": "data/sirah/walisongo-08.json",
       "status": "rencana",
       "suara": {
@@ -189,7 +189,7 @@
       "nama_asli": "Syarif Hidayatullah",
       "wilayah": "Cirebon",
       "judul": "Jejak Walisongo 9/9: Sunan Gunung Jati",
-      "tayang": "2027-02-12T19:00:00+07:00",
+      "tayang": "2027-02-19T19:00:00+07:00",
       "file": "data/sirah/walisongo-09.json",
       "status": "rencana",
       "suara": {
