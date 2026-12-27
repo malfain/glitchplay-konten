@@ -142,9 +142,9 @@
       "t": "2026-12-27T10:10:34+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T10:09:10+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus jadi: Pohon yang Punya Penunggu",
+      "t": "2026-12-27T10:43:22+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -193,6 +193,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T10:43:22+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Pohon yang Punya Penunggu"
+    },
     {
       "t": "2026-12-27T10:10:34+07:00",
       "agen": "mh_editor",
@@ -487,13 +492,8 @@
       "t": "2026-12-27T06:50:13+07:00",
       "agen": "asisten",
       "pesan": "0/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-27T06:50:13+07:00",
-      "agen": "asisten",
-      "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
     }
   ],
-  "updated_at": "2026-12-27T10:10:34+07:00",
+  "updated_at": "2026-12-27T10:43:22+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
