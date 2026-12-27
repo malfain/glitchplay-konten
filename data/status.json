@@ -48,8 +48,8 @@
     },
     "studio": {
       "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-26",
-      "t": "2026-12-27T07:36:43+07:00"
+      "aktivitas": "Render video 1/1: Microsoft batasi Gamerscore game p",
+      "t": "2026-12-27T07:36:45+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -193,6 +193,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T07:36:45+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/1: Microsoft batasi Gamerscore game p"
+    },
     {
       "t": "2026-12-27T07:36:43+07:00",
       "agen": "asisten",
@@ -487,13 +492,8 @@
       "t": "2026-12-27T06:16:21+07:00",
       "agen": "studio",
       "pesan": "Render video 1/10: Ananta dan Until Dawn 2 jadi game "
-    },
-    {
-      "t": "2026-12-27T06:16:18+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/2: 5 fakta seru tata surya: Matahari "
     }
   ],
-  "updated_at": "2026-12-27T07:36:43+07:00",
+  "updated_at": "2026-12-27T07:36:45+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
