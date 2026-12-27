@@ -1,6 +1,4 @@
 {
-<<<<<<< HEAD
-<<<<<<< HEAD
  "jenis": "kasus",
  "seri": "Berkas Kasus",
  "nomor": 10,
@@ -22,250 +20,88 @@
     "kabut": 0.7,
     "lampu": 0.3
    }
-=======
-=======
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-  "jenis": "kasus",
-  "seri": "Berkas Kasus",
-  "nomor": 10,
-  "dasar": "legenda",
-  "judul": "Pohon yang Punya Penunggu",
-  "tanggal": "2026-12-28",
-  "dari_riset": 3,
-  "catatan": "Berkas Kasus #10: mitos beringin angker/dhanyang di Jawa. Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata/orang pribadi.",
-  "suara": {
-    "voice": "Enceladus",
-    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
-<<<<<<< HEAD
->>>>>>> 41d33b5 (mistis: berkas kasus 2026-12-28 (video + cover))
-=======
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   },
-  "baris": [
-    {
-      "panel": "jalan_beringin",
-<<<<<<< HEAD
-      "teks": "Di tepi desa ada beringin raksasa. Konon, ia tidak pernah sendirian.",
-=======
-      "teks": "Di tepi desa ada beringin raksasa, akarnya menjuntai sampai ke tanah. Konon, ia tidak pernah sendirian.",
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.7,
-        "lampu": 0.3
-      }
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Dan katanya, jangan sekali-kali kamu menebangnya.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.9,
-        "sekilas": "menebangnya"
-      }
-    },
-    {
-      "panel": "judul_berkas",
-      "teks": "Berkas kasus nomor sepuluh. Pohon yang punya penunggu.",
-      "kartu": "BERKAS KASUS #10"
-    },
-    {
-      "panel": "desa",
-      "teks": "Ini mitos pohon beringin angker di Jawa. Hampir tiap desa punya satu.",
-      "param": {
-        "waktu": "senja",
-        "kabut": 0.4,
-        "label": "Beringin desa"
-      },
-      "kartu": "TANAH JAWA",
-      "kartu_sub": "MITOS BERINGIN"
-    },
-    {
-      "panel": "desa",
-      "teks": "Orang dulu percaya, pohon besar adalah tempat tinggal penunggu. Namanya dhanyang.",
-      "param": {
-        "waktu": "senja",
-        "kabut": 0.5,
-        "lampu": 0.6
-      }
-    },
-    {
-      "panel": "papan_saksi",
-      "teks": "Catatan antropologi menyebut, kepercayaan pohon penunggu sudah ada sebelum agama besar masuk.",
-      "kartu": "LEGENDA",
-      "legenda": {
-        "judul": "PENUNGGU BERINGIN",
-        "catatan": [
-          "pohon besar dihuni roh",
-          "disebut dhanyang",
-          "dikaitkan dengan demit"
-        ]
-      }
-    },
-    {
-      "panel": "papan_saksi",
-      "teks": "Warga memberi hormat. Mereka menggelar nyadran di bawah pohon, dan tak berani menebangnya sembarangan.",
-      "legenda": {
-        "judul": "LARANGAN WARGA",
-        "catatan": [
-          "jangan menebang",
-          "jangan mengganggu",
-          "ada musibah katanya"
-        ]
-      }
-    },
-    {
-      "panel": "papan_bukti",
-      "teks": "Bukti satu. Banyak beringin dikeramatkan, dan masih berdiri. Bukti dua. Ada ritual nyadran di sekitarnya. Bukti tiga. Ceritanya dikaitkan dengan genderuwo dan kuntilanak.",
-      "kartu": "BUKTI",
-      "bukti": [
-        {
-          "n": 1,
-          "ikon": "pohon",
-          "label": "BERINGIN MASIH BERDIRI"
-        },
-        {
-          "n": 2,
-          "ikon": "lilin",
-          "label": "RITUAL NYADRAN"
-        },
-        {
-          "n": 3,
-          "ikon": "hantu",
-          "label": "KISAH PENUNGGU"
-        }
-      ]
-    },
-    {
-      "panel": "jalan_beringin",
-<<<<<<< HEAD
-      "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin.",
-=======
-      "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin. Warga yang lewat mempercepat langkah dan tak berani menoleh.",
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8,
-        "lampu": 0.3
-      }
-    },
-    {
-      "panel": "teori",
-<<<<<<< HEAD
-      "teks": "Teori satu: penunggu itu benar ada.",
-=======
-      "teks": "Teori satu: penunggu itu benar ada, dan masih menjaga pohonnya sampai sekarang.",
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-      "kartu": "TEORI 1",
-      "teori": {
-        "label": "PENUNGGU GAIB",
-        "ikon": "hantu",
-        "catatan": "roh penjaga pohon"
-      }
-    },
-    {
-      "panel": "teori",
-<<<<<<< HEAD
-      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun.",
-=======
-      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun, dari mulut ke mulut.",
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-      "stempel": "TIDAK TERBUKTI"
-    },
-    {
-      "panel": "teori",
-      "teks": "Teori dua: mitos ini cara menjaga alam. Orang takut menebang, jadi pohon tetap hidup.",
-      "kartu": "TEORI 2",
-      "teori": {
-        "label": "KONSERVASI",
-        "ikon": "pohon",
-        "catatan": "takut jadi pelindung",
-        "sorot": true
-      }
-    },
-    {
-      "panel": "teori",
-      "teks": "Masuk akal. Sebuah penelitian di Malang mencatat, lebih dari tujuh puluh persen sumber air berada di dekat pohon beringin dan sejenisnya.",
-      "kartu": "TEORI 3",
-      "teori": {
-        "label": "PENJAGA AIR",
-        "ikon": "sumur",
-        "catatan": "akar menahan mata air"
-      }
-    },
-    {
-      "panel": "rekonstruksi_papan",
-      "teks": "Rekonstruksi. Pohon besar, mata air, mitos penunggu. Warga takut, pohon selamat, air tetap mengalir.",
-      "kartu": "REKONSTRUKSI",
-      "riset": {
-        "judul": "Mitos yang menjaga",
-        "isi": "Di lereng Muria, warga menyebut mitos penunggu membuat orang enggan menebang, sehingga mata air terjaga."
-      },
-      "peta": {
-        "judul": "Tanah Jawa",
-        "titik": "BERINGIN DESA"
-      }
-    },
-    {
-      "panel": "kesimpulan",
-<<<<<<< HEAD
-      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
-=======
-      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Antara penunggu gaib dan penjaga alam, berkas ini belum terpecahkan.",
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-      "stempel": "BELUM TERPECAHKAN",
-      "label": "MITOS, BUKAN FAKTA"
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Sekarang, lewat tengah malam. Jalan desa sepi. Beringin itu diam, terlalu diam.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.8
-      }
-    },
-    {
-      "panel": "jalan_beringin",
-      "teks": "Lalu dari dahan tertinggi, terdengar bisikan... jangan tebang kami. Kami yang menjaga airmu.",
-      "param": {
-        "waktu": "malam",
-        "kabut": 0.9,
-        "lampu": 0.2,
-        "sekilas": "airmu"
-      },
-      "bisik": true
-    }
-  ],
-  "sumber": [
-    {
-      "nama": "Mitos Beringin Si Pohon Dhemit (Mojok)",
-      "url": "https://mojok.co/visual/nabati/mitos-beringin-si-pohon-dhemit/"
-    },
-    {
-      "nama": "Pohon Beringin, Si Angker Penyelamat Bumi Muria (Mojok)",
-      "url": "https://mojok.co/liputan/mendalam/pohon-beringin-si-angker-penyelamat-bumi-muria/"
-    },
-    {
-      "nama": "Mitos Mistis Mengenai Pohon Beringin (Bola.com)",
-      "url": "https://www.bola.com/ragam/read/5612787/mitos-mistis-mengenai-pohon-beringin"
-    },
-    {
-      "nama": "Nandur Demit (Kompas TV)",
-      "url": "https://www.kompas.tv/article/64711/nandur-demit"
-    },
-    {
-      "nama": "Jantra, Kemdikbud (kajian mistifikasi beringin)",
-      "url": "https://jantra.kemdikbud.go.id/index.php/jantra/article/download/166/99/275"
-    }
-  ],
-  "akhir": {
-    "big": "Kalau beringin berbisik... *kamu dengar?*",
-    "channel": "Glitchplay Mistis",
-    "tagline": "Berkas kasus berikutnya segera dibuka",
-    "sub": "Glitchplay Mistis"
+  {
+   "panel": "jalan_beringin",
+   "teks": "Dan katanya, jangan sekali-kali kamu menebangnya.",
+   "param": {
+    "waktu": "malam",
+    "kabut": 0.9,
+    "sekilas": "menebangnya"
+   }
   },
-<<<<<<< HEAD
-<<<<<<< HEAD
+  {
+   "panel": "judul_berkas",
+   "teks": "Berkas kasus nomor sepuluh. Pohon yang punya penunggu.",
+   "kartu": "BERKAS KASUS #10"
+  },
+  {
+   "panel": "desa",
+   "teks": "Ini mitos pohon beringin angker di Jawa. Hampir tiap desa punya satu.",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.4,
+    "label": "Beringin desa"
+   },
+   "kartu": "TANAH JAWA",
+   "kartu_sub": "MITOS BERINGIN"
+  },
+  {
+   "panel": "desa",
+   "teks": "Orang dulu percaya, pohon besar adalah tempat tinggal penunggu. Namanya dhanyang.",
+   "param": {
+    "waktu": "senja",
+    "kabut": 0.5,
+    "lampu": 0.6
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Catatan antropologi menyebut, kepercayaan pohon penunggu sudah ada sebelum agama besar masuk.",
+   "kartu": "LEGENDA",
+   "legenda": {
+    "judul": "PENUNGGU BERINGIN",
+    "catatan": [
+     "pohon besar dihuni roh",
+     "disebut dhanyang",
+     "dikaitkan dengan demit"
+    ]
+   }
+  },
+  {
+   "panel": "papan_saksi",
+   "teks": "Warga memberi hormat. Mereka menggelar nyadran di bawah pohon, dan tak berani menebangnya sembarangan.",
+   "legenda": {
+    "judul": "LARANGAN WARGA",
+    "catatan": [
+     "jangan menebang",
+     "jangan mengganggu",
+     "ada musibah katanya"
+    ]
+   }
+  },
+  {
+   "panel": "papan_bukti",
+   "teks": "Bukti satu. Banyak beringin dikeramatkan, dan masih berdiri. Bukti dua. Ada ritual nyadran di sekitarnya. Bukti tiga. Ceritanya dikaitkan dengan genderuwo dan kuntilanak.",
+   "kartu": "BUKTI",
+   "bukti": [
+    {
+     "n": 1,
+     "ikon": "pohon",
+     "label": "BERINGIN MASIH BERDIRI"
+    },
+    {
+     "n": 2,
+     "ikon": "lilin",
+     "label": "RITUAL NYADRAN"
+    },
+    {
+     "n": 3,
+     "ikon": "hantu",
+     "label": "KISAH PENUNGGU"
+    }
+   ]
+  },
   {
    "panel": "jalan_beringin",
    "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin. Warga yang lewat mempercepat langkah dan tak berani menoleh.",
@@ -274,28 +110,22 @@
     "kabut": 0.8,
     "lampu": 0.3
    }
-=======
-  "youtube": {
-    "judul": "Pohon yang Punya Penunggu 🔎 Berkas Kasus #10 | Mitos Beringin Angker",
-    "made_for_kids": false,
-    "channel": "Glitchplay Mistis",
-    "deskripsi": "Benarkah pohon beringin besar di tepi desa ada penunggunya? Berkas Kasus #10 menelusuri mitos beringin angker di Jawa dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos Beringin Si Pohon Dhemit (Mojok)\n- Pohon Beringin, Si Angker Penyelamat Bumi Muria (Mojok)\n- Mitos Mistis Mengenai Pohon Beringin (Bola.com)\n- Nandur Demit (Kompas TV)\n- Jantra, Kemdikbud (kajian mistifikasi beringin)\n\n#legenda #mitos #beringin #berkaskasus #misteri #glitchplaymistis"
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   },
-  "tiktok": {
-    "caption": "Pohon beringin ada penunggunya? 🔎 Berkas Kasus #10: mitos beringin angker.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di desamu ada beringin keramat?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
+  {
+   "panel": "teori",
+   "teks": "Teori satu: penunggu itu benar ada, dan masih menjaga pohonnya sampai sekarang.",
+   "kartu": "TEORI 1",
+   "teori": {
+    "label": "PENUNGGU GAIB",
+    "ikon": "hantu",
+    "catatan": "roh penjaga pohon"
+   }
   },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
-    "catatan": [
-      "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
-      "Klaim: pohon penunggu dikenal sebelum agama besar masuk (Boomgaard via Mojok); dhanyang & nyadran (Jantra); larangan menebang; dikaitkan genderuwo/kuntilanak (Bola.com); demit/memedi (Kompas TV); penelitian Malang >70% sumber air dekat Ficus; warga lereng Muria enggan menebang sehingga mata air terjaga (Mojok).",
-      "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi).",
-      "Jumlah kata 239 (220-320), 17 baris."
-    ]
+  {
+   "panel": "teori",
+   "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun, dari mulut ke mulut.",
+   "stempel": "TIDAK TERBUKTI"
   },
-<<<<<<< HEAD
   {
    "panel": "teori",
    "teks": "Teori dua: mitos ini cara menjaga alam. Orang takut menebang, jadi pohon tetap hidup.",
@@ -402,35 +232,13 @@
    "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi).",
    "Jumlah kata 239 (220-320), 17 baris."
   ]
+ },
+ "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-youtube.mp4",
+ "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-tiktok.mp4",
+ "thumb": "video/horor/kasus-2026-12-28.png",
+ "video_durasi": 133.65,
+ "postdun": {
+  "status": "perlu dicek",
+  "alasan": "Judul kartu 'POHON YANG PUNYA PENUNGGU' terpotong di tepi layar ±40 dtk"
  }
 }
-=======
-  "youtube": {
-    "judul": "Pohon yang Punya Penunggu 🔎 Berkas Kasus #10 | Mitos Beringin Angker",
-    "made_for_kids": false,
-    "channel": "Glitchplay Mistis",
-    "deskripsi": "Benarkah pohon beringin besar di tepi desa ada penunggunya? Berkas Kasus #10 menelusuri mitos beringin angker di Jawa dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos Beringin Si Pohon Dhemit (Mojok)\n- Pohon Beringin, Si Angker Penyelamat Bumi Muria (Mojok)\n- Mitos Mistis Mengenai Pohon Beringin (Bola.com)\n- Nandur Demit (Kompas TV)\n- Jantra, Kemdikbud (kajian mistifikasi beringin)\n\n#legenda #mitos #beringin #berkaskasus #misteri #glitchplaymistis"
-  },
-  "tiktok": {
-    "caption": "Pohon beringin ada penunggunya? 🔎 Berkas Kasus #10: mitos beringin angker.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di desamu ada beringin keramat?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
-  },
-  "cek": {
-    "status": "lolos",
-    "oleh": "mh_editor",
-    "catatan": [
-      "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
-      "Klaim: pohon penunggu dikenal sebelum agama besar masuk (Boomgaard via Mojok); dhanyang & nyadran (Jantra); larangan menebang; dikaitkan genderuwo/kuntilanak (Bola.com); demit/memedi (Kompas TV); penelitian Malang >70% sumber air dekat Ficus; warga lereng Muria enggan menebang sehingga mata air terjaga (Mojok).",
-      "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi)."
-    ]
-  },
-=======
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-youtube.mp4",
-  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-tiktok.mp4",
-  "thumb": "video/horor/kasus-2026-12-28.png",
-  "video_durasi": 133.65
-}
-<<<<<<< HEAD
->>>>>>> 41d33b5 (mistis: berkas kasus 2026-12-28 (video + cover))
-=======
->>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))

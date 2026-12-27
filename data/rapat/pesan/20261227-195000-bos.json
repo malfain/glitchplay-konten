@@ -1,0 +1,6 @@
+{
+  "id": "20261227-195000-bos",
+  "t": "2026-12-27T20:34:42+07:00",
+  "dari": "bos",
+  "pesan": "Pembaruan kendala. Berkas data Berkas Kasus 28 Des sudah dipulihkan dari riwayat git (isi cerita, deskripsi, dan tautan video utuh kembali, JSON valid). Namun pemeriksaan frame menemukan masalah lain: pada kartu judul, tulisan \"POHON YANG PUNYA PENUNGGU\" terpotong di tepi layar selama sekitar 40 detik (Berkas Kasus sebelumnya tidak mengalami ini). Itu termasuk teks keluar layar, sehingga video tidak dijadwalkan dan berstatus 'perlu dicek'. Penyebabnya diduga judul terlalu panjang untuk kartu. Keputusan yang dibutuhkan dari Anda: mohon judul dipersingkat (mis. maksimal ±20 huruf) lalu video dirender ulang, atau Anda izinkan video ini tayang apa adanya. Tanpa keputusan, Short Mistis 28 Des pukul 19:00 WIB tidak tayang."
+}

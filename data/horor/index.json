@@ -18,7 +18,11 @@
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-youtube.mp4",
       "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-tiktok.mp4",
-      "thumb": "video/horor/kasus-2026-12-28.png"
+      "thumb": "video/horor/kasus-2026-12-28.png",
+      "postdun": {
+        "status": "perlu dicek",
+        "alasan": "Judul kartu 'POHON YANG PUNYA PENUNGGU' terpotong di tepi layar ±40 dtk"
+      }
     },
     {
       "id": "2026-12-27",
