@@ -1,5 +1,6 @@
 {
 <<<<<<< HEAD
+<<<<<<< HEAD
  "jenis": "kasus",
  "seri": "Berkas Kasus",
  "nomor": 10,
@@ -22,6 +23,8 @@
     "lampu": 0.3
    }
 =======
+=======
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   "jenis": "kasus",
   "seri": "Berkas Kasus",
   "nomor": 10,
@@ -33,12 +36,19 @@
   "suara": {
     "voice": "Enceladus",
     "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+<<<<<<< HEAD
 >>>>>>> 41d33b5 (mistis: berkas kasus 2026-12-28 (video + cover))
+=======
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   },
   "baris": [
     {
       "panel": "jalan_beringin",
+<<<<<<< HEAD
       "teks": "Di tepi desa ada beringin raksasa. Konon, ia tidak pernah sendirian.",
+=======
+      "teks": "Di tepi desa ada beringin raksasa, akarnya menjuntai sampai ke tanah. Konon, ia tidak pernah sendirian.",
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
       "param": {
         "waktu": "malam",
         "kabut": 0.7,
@@ -128,7 +138,11 @@
     },
     {
       "panel": "jalan_beringin",
+<<<<<<< HEAD
       "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin.",
+=======
+      "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin. Warga yang lewat mempercepat langkah dan tak berani menoleh.",
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
       "param": {
         "waktu": "malam",
         "kabut": 0.8,
@@ -137,7 +151,11 @@
     },
     {
       "panel": "teori",
+<<<<<<< HEAD
       "teks": "Teori satu: penunggu itu benar ada.",
+=======
+      "teks": "Teori satu: penunggu itu benar ada, dan masih menjaga pohonnya sampai sekarang.",
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
       "kartu": "TEORI 1",
       "teori": {
         "label": "PENUNGGU GAIB",
@@ -147,7 +165,11 @@
     },
     {
       "panel": "teori",
+<<<<<<< HEAD
       "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun.",
+=======
+      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun, dari mulut ke mulut.",
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
       "stempel": "TIDAK TERBUKTI"
     },
     {
@@ -186,7 +208,11 @@
     },
     {
       "panel": "kesimpulan",
+<<<<<<< HEAD
       "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+=======
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Antara penunggu gaib dan penjaga alam, berkas ini belum terpecahkan.",
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
       "stempel": "BELUM TERPECAHKAN",
       "label": "MITOS, BUKAN FAKTA"
     },
@@ -239,6 +265,7 @@
     "sub": "Glitchplay Mistis"
   },
 <<<<<<< HEAD
+<<<<<<< HEAD
   {
    "panel": "jalan_beringin",
    "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin. Warga yang lewat mempercepat langkah dan tak berani menoleh.",
@@ -247,22 +274,28 @@
     "kabut": 0.8,
     "lampu": 0.3
    }
+=======
+  "youtube": {
+    "judul": "Pohon yang Punya Penunggu 🔎 Berkas Kasus #10 | Mitos Beringin Angker",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Benarkah pohon beringin besar di tepi desa ada penunggunya? Berkas Kasus #10 menelusuri mitos beringin angker di Jawa dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos Beringin Si Pohon Dhemit (Mojok)\n- Pohon Beringin, Si Angker Penyelamat Bumi Muria (Mojok)\n- Mitos Mistis Mengenai Pohon Beringin (Bola.com)\n- Nandur Demit (Kompas TV)\n- Jantra, Kemdikbud (kajian mistifikasi beringin)\n\n#legenda #mitos #beringin #berkaskasus #misteri #glitchplaymistis"
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   },
-  {
-   "panel": "teori",
-   "teks": "Teori satu: penunggu itu benar ada, dan masih menjaga pohonnya sampai sekarang.",
-   "kartu": "TEORI 1",
-   "teori": {
-    "label": "PENUNGGU GAIB",
-    "ikon": "hantu",
-    "catatan": "roh penjaga pohon"
-   }
+  "tiktok": {
+    "caption": "Pohon beringin ada penunggunya? 🔎 Berkas Kasus #10: mitos beringin angker.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di desamu ada beringin keramat?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
   },
-  {
-   "panel": "teori",
-   "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun, dari mulut ke mulut.",
-   "stempel": "TIDAK TERBUKTI"
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+      "Klaim: pohon penunggu dikenal sebelum agama besar masuk (Boomgaard via Mojok); dhanyang & nyadran (Jantra); larangan menebang; dikaitkan genderuwo/kuntilanak (Bola.com); demit/memedi (Kompas TV); penelitian Malang >70% sumber air dekat Ficus; warga lereng Muria enggan menebang sehingga mata air terjaga (Mojok).",
+      "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi).",
+      "Jumlah kata 239 (220-320), 17 baris."
+    ]
   },
+<<<<<<< HEAD
   {
    "panel": "teori",
    "teks": "Teori dua: mitos ini cara menjaga alam. Orang takut menebang, jadi pohon tetap hidup.",
@@ -390,9 +423,14 @@
       "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi)."
     ]
   },
+=======
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-youtube.mp4",
   "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-tiktok.mp4",
   "thumb": "video/horor/kasus-2026-12-28.png",
   "video_durasi": 133.65
 }
+<<<<<<< HEAD
 >>>>>>> 41d33b5 (mistis: berkas kasus 2026-12-28 (video + cover))
+=======
+>>>>>>> df767a1 (mistis: berkas kasus 2026-12-28 (video + cover))

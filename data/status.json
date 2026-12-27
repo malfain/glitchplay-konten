@@ -144,7 +144,7 @@
     "mh_studio": {
       "status": "selesai",
       "aktivitas": "Berkas Kasus jadi: Pohon yang Punya Penunggu",
-      "t": "2026-12-27T10:43:22+07:00"
+      "t": "2026-12-27T11:31:17+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -193,6 +193,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T11:31:17+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Pohon yang Punya Penunggu"
+    },
     {
       "t": "2026-12-27T10:43:22+07:00",
       "agen": "mh_studio",
@@ -487,13 +492,8 @@
       "t": "2026-12-27T06:50:14+07:00",
       "agen": "asisten",
       "pesan": "Semua video sudah jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-27T06:50:13+07:00",
-      "agen": "asisten",
-      "pesan": "0/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-27T10:43:22+07:00",
+  "updated_at": "2026-12-27T11:31:17+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
