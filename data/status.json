@@ -48,9 +48,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2026-12-27",
+      "t": "2026-12-28T06:14:24+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -59,8 +59,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-28",
-      "t": "2026-12-28T06:14:19+07:00"
+      "aktivitas": "Render video 1/2: 5 fakta seru hewan berlengan lima:",
+      "t": "2026-12-28T06:14:22+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -194,6 +194,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T06:14:24+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-27"
+    },
+    {
+      "t": "2026-12-28T06:14:22+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru hewan berlengan lima:"
+    },
     {
       "t": "2026-12-28T06:14:19+07:00",
       "agen": "asisten",
@@ -483,18 +493,8 @@
       "t": "2026-12-27T07:38:13+07:00",
       "agen": "studio",
       "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T07:38:00+07:00",
-      "agen": "asisten",
-      "pesan": "Semua video sudah jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-27T07:38:00+07:00",
-      "agen": "asisten",
-      "pesan": "0/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-28T06:14:19+07:00",
+  "updated_at": "2026-12-28T06:14:24+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
