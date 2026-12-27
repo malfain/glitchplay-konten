@@ -1,0 +1,139 @@
+{
+  "tanggal": "2026-12-28",
+  "items": [
+    {
+      "id": "astronauts-trip-around-moon",
+      "format": "musiman",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Trip Around the Moon",
+      "baris": [
+        {
+          "adegan": "luarangkasa",
+          "siapa": "glitchy",
+          "teks": "Space question time! What did the astronauts see on their trip around the Moon? Let's go, Bubbles!"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Not long ago, four astronauts flew in a ship called Orion. They went all the way around the Moon!",
+          "kartu": {
+            "besar": "4",
+            "kecil": "astronauts flew around the Moon 🧑‍🚀"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Four friends in one ship? That sounds cozy! How long did it take?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "The trip lasted about 10 days. Then the ship came home and splashed into the ocean.",
+          "kartu": {
+            "besar": "10 days",
+            "kecil": "the whole trip to the Moon and back 🚀"
+          }
+        },
+        {
+          "adegan": "tatasurya",
+          "siapa": "narrator",
+          "teks": "The astronauts went farther from Earth than any people before. That is about 250,000 miles away!",
+          "kartu": {
+            "besar": "250,000 mi",
+            "kecil": "farthest people have ever traveled from Earth 🌍"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Wow! That is so far! Did they see the Moon up close?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Yes! They saw the far side of the Moon. From Earth, we never see that side.",
+          "kartu": {
+            "besar": "Far side",
+            "kecil": "the side of the Moon we can't see from Earth 🌙"
+          }
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "They also saw Earth set behind the Moon, like a big blue marble going down. It is called an Earthset.",
+          "kartu": {
+            "besar": "Earthset",
+            "kecil": "Earth sinking below the Moon's edge 🌍"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "A blue marble in the black sky! I want a window seat next time."
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Astronauts look at our planet from far away. It reminds them to keep Earth clean and safe."
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Good idea, Bubbles! Let's pick up trash and take care of our beautiful home."
+        }
+      ],
+      "penutup": {
+        "besar": "Where should Glitchy go next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What Did Astronauts See Around the Moon? 🌙🚀 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles follow four astronauts on their trip around the Moon and find out what they saw.\n\n🧑‍🚀 Four astronauts flew around the Moon\n🚀 The trip took about 10 days\n🌍 They traveled about 250,000 miles from Earth, farther than any people before\n🌙 They saw the far side of the Moon and an Earthset\n\nFind out next time! 👋\n#kids #learning #funfacts #space #moon #astronauts #glitchplaykids",
+        "tags": [
+          "astronauts for kids",
+          "trip around the moon",
+          "moon facts for kids",
+          "space for kids",
+          "far side of the moon",
+          "Earthset",
+          "Glitchy's Big Questions",
+          "learning for kids",
+          "fun facts for kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight/"
+        },
+        {
+          "nama": "NPR",
+          "url": "https://www.npr.org/2026/04/06/nx-s1-5773187/nasa-artemis-ii-moon-lunar-flyby"
+        },
+        {
+          "nama": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/artemis-ii-splashdown-return/"
+        },
+        {
+          "nama": "The Planetary Society",
+          "url": "https://www.planetary.org/articles/artemis-ii-what-to-expect"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Ejaan & grammar American English diperiksa",
+          "Angka konsisten: 4 astronauts, 10 days, 250,000 miles (teks = kartu = deskripsi)",
+          "'Last year' diganti 'Not long ago' agar tetap akurat",
+          "Tanpa ajakan berkomentar"
+        ]
+      }
+    }
+  ]
+}
