@@ -14,7 +14,7 @@
  "baris": [
   {
    "panel": "jalan_beringin",
-   "teks": "Di tepi desa ada beringin raksasa. Konon, ia tidak pernah sendirian.",
+   "teks": "Di tepi desa ada beringin raksasa, akarnya menjuntai sampai ke tanah. Konon, ia tidak pernah sendirian.",
    "param": {
     "waktu": "malam",
     "kabut": 0.7,
@@ -104,7 +104,7 @@
   },
   {
    "panel": "jalan_beringin",
-   "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin.",
+   "teks": "Malam hari, daunnya bergemerisik. Padahal tak ada angin. Warga yang lewat mempercepat langkah dan tak berani menoleh.",
    "param": {
     "waktu": "malam",
     "kabut": 0.8,
@@ -113,7 +113,7 @@
   },
   {
    "panel": "teori",
-   "teks": "Teori satu: penunggu itu benar ada.",
+   "teks": "Teori satu: penunggu itu benar ada, dan masih menjaga pohonnya sampai sekarang.",
    "kartu": "TEORI 1",
    "teori": {
     "label": "PENUNGGU GAIB",
@@ -123,7 +123,7 @@
   },
   {
    "panel": "teori",
-   "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun.",
+   "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita turun-temurun, dari mulut ke mulut.",
    "stempel": "TIDAK TERBUKTI"
   },
   {
@@ -162,7 +162,7 @@
   },
   {
    "panel": "kesimpulan",
-   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Antara penunggu gaib dan penjaga alam, berkas ini belum terpecahkan.",
    "stempel": "BELUM TERPECAHKAN",
    "label": "MITOS, BUKAN FAKTA"
   },
@@ -229,7 +229,8 @@
   "catatan": [
    "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
    "Klaim: pohon penunggu dikenal sebelum agama besar masuk (Boomgaard via Mojok); dhanyang & nyadran (Jantra); larangan menebang; dikaitkan genderuwo/kuntilanak (Bola.com); demit/memedi (Kompas TV); penelitian Malang >70% sumber air dekat Ficus; warga lereng Muria enggan menebang sehingga mata air terjaga (Mojok).",
-   "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi)."
+   "Tanpa korban nyata/orang pribadi/tokoh agama/raja; tanpa gore; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; kartu ≤22 huruf; deskripsi & caption memuat baris dasar; beringin belum pernah dipakai di 10 kasus sebelumnya (60 hari terpenuhi).",
+   "Jumlah kata 239 (220-320), 17 baris."
   ]
  }
 }
