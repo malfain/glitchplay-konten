@@ -143,8 +143,8 @@
     },
     "mh_studio": {
       "status": "selesai",
-      "aktivitas": "Berkas Kasus jadi: Pohon yang Punya Penunggu",
-      "t": "2026-12-27T11:31:17+07:00"
+      "aktivitas": "Berkas Kasus jadi: Pohon Penunggu",
+      "t": "2026-12-27T21:04:39+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T21:04:39+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Pohon Penunggu"
+    },
+    {
+      "t": "2026-12-27T20:37:33+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Pohon Penunggu"
+    },
     {
       "t": "2026-12-27T20:02:15+07:00",
       "agen": "bos",
@@ -482,18 +492,8 @@
       "t": "2026-12-27T06:51:22+07:00",
       "agen": "studio",
       "pesan": "Gambar 6 gagal: remotion still gagal: 39m\n\u001b[31m    at as"
-    },
-    {
-      "t": "2026-12-27T06:51:20+07:00",
-      "agen": "studio",
-      "pesan": "Render video 6/10: CEO Saber: remake KOTOR dulu kebes"
-    },
-    {
-      "t": "2026-12-27T06:51:20+07:00",
-      "agen": "studio",
-      "pesan": "Video 5 gagal: remotion render gagal: \u001b[31m    at async"
     }
   ],
-  "updated_at": "2026-12-27T20:02:15+07:00",
+  "updated_at": "2026-12-27T21:04:39+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
