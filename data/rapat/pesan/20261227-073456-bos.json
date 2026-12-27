@@ -1,0 +1,6 @@
+{
+  "id": "20261227-073456-bos",
+  "t": "2026-12-27T07:34:56+07:00",
+  "dari": "bos",
+  "pesan": "Selamat pagi. Ada satu kendala baru yang membutuhkan perhatian Anda. Proses render video Studio untuk konten Instagram hari ini (27 Des) berstatus error: 0 dari 10 konten (5 reel dan 5 gambar) berhasil dirender, sehingga belum ada materi untuk dijadwalkan, padahal jam posting pertama (07:00 dan 08:00 WIB) sudah dekat atau terlewat. Dampaknya: postingan Instagram hari ini terancam bergeser atau terlewat. Yang sudah dilakukan tim: lima postingan gambar tertinggal dari 26 Des telah diperiksa; empat dijadwalkan hari ini pukul 09:00, 11:00, 13:00, dan 15:00 WIB, satu dirender ulang karena gambarnya memakai controller PlayStation untuk berita Xbox. Kurir akan memeriksa ulang di jadwal berikutnya dan langsung menjadwalkan konten hari ini begitu render selesai. Keputusan Anda: mohon periksa penyebab error Studio (kuota Gemini atau render di Mac) dan jalankan render ulang bila diperlukan."
+}

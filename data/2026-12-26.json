@@ -764,7 +764,13 @@
       "foto_slides": [
         "video/2026-12-26/06-platinumgames-hentikan-sementara-project.jpg",
         "video/2026-12-26/06-platinumgames-hentikan-sementara-project-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "3410f707-545f-4b59-b231-acbb673c8497",
+        "t": "2026-12-27T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -821,7 +827,13 @@
       "foto_slides": [
         "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c.jpg",
         "video/2026-12-26/07-limited-run-games-batalkan-rilis-fisik-c-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "70d046f7-32da-4b15-8fb2-7bbf09aa08c7",
+        "t": "2026-12-27T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T11:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -836,7 +848,7 @@
       "jam_posting": "14:00",
       "gambar": {
         "utama": {
-          "prompt": "A game controller with a glowing trophy icon and floating score numbers, green and black tones, no text"
+          "prompt": "A glowing golden trophy on a dark green-lit pedestal with floating score numbers and a small stopwatch, abstract video game achievement theme, green and black tones, no controller, no text"
         },
         "lingkaran": {
           "prompt": "A silhouette of a locked golden trophy behind frosted glass, no text"
@@ -871,12 +883,12 @@
           "alasan": "Aksesori tambahan buat pemburu achievement di PC."
         }
       ],
-      "foto": "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
-      "poster": "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
-      "foto_slides": [
-        "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek.jpg",
-        "video/2026-12-26/08-microsoft-batasi-gamerscore-game-pendek-produk.jpg"
-      ]
+      "postdun": {
+        "t": "2026-12-27T07:40:00+07:00",
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "Gambar utama pakai controller PlayStation (+watermark CNT) untuk berita Xbox"
+      }
     },
     {
       "format": "foto",
@@ -931,7 +943,13 @@
       "foto_slides": [
         "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem.jpg",
         "video/2026-12-26/09-gangguan-login-konsol-microsoft-22-desem-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "8a8bd572-7aa1-435a-ac7f-b42c82a9b286",
+        "t": "2026-12-27T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T13:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -990,7 +1008,13 @@
       "foto_slides": [
         "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir.jpg",
         "video/2026-12-26/10-night-delivery-horor-chilla-s-art-hadir-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "7d1a2aa9-4cb5-4c45-8961-c15024d8e75c",
+        "t": "2026-12-27T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-27T15:00:00+07:00"
+      }
     }
   ]
 }

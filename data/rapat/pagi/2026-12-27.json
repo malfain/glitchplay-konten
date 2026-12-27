@@ -1,0 +1,42 @@
+{
+  "tanggal": "2026-12-27",
+  "t": "2026-12-27T07:34:56+07:00",
+  "notulen": [
+    {
+      "dari": "bos",
+      "teks": "Selamat pagi. Rapat pagi 27 Desember 2026 kita mulai. Mohon tiap divisi menyampaikan status konten hari ini secara singkat."
+    },
+    {
+      "dari": "div_ig",
+      "teks": "Render Studio hari ini error: 0 dari 10 konten Instagram jadi. Lima gambar tertinggal 26 Des sudah diperiksa: empat terjadwal pukul 09:00 sampai 15:00 WIB, satu dirender ulang (controller tidak sesuai berita Xbox)."
+    },
+    {
+      "dari": "div_yt",
+      "teks": "Kisah Para Nabi sudah sampai Eps 36 dan seluruhnya terjadwal atau tayang; belum ada episode baru hari ini. Fakta anak 27 Des (tata surya dan kura-kura darat) masih menunggu render. Video gabungan Season 1 sudah terjadwal sejak 8 Des."
+    },
+    {
+      "dari": "div_tt",
+      "teks": "TikTok dijeda. Tidak ada post TikTok yang dibuat, dijadwalkan, atau diubah selama jeda masih berlaku."
+    },
+    {
+      "dari": "div_gk",
+      "teks": "Glitchplay Kids: Short What If Dinosaurs terbit pukul 07:00 WIB hari ini dan episode Polar Adventure terbit semalam. Koneksi channel sudah pulih. Tidak ada Short baru yang menunggu, jadi tidak ada penjadwalan hari ini."
+    },
+    {
+      "dari": "div_mh",
+      "teks": "Glitchplay Mistis: Short Jangan Balas Siulan di Lorong Rumah Sakit terjadwal pukul 19:00 WIB. Cerita panjang Kamis lalu masih belum punya video; thumbnail dipasang user dari aplikasi setelah video jadi."
+    },
+    {
+      "dari": "div_dc",
+      "teks": "Glitchplay Dracin: Eps 1 sudah tayang semalam pukul 20:00 WIB. Eps 2 lolos cek naskah tetapi videonya belum selesai dirender, jadi belum dijadwalkan."
+    },
+    {
+      "dari": "div_an",
+      "teks": "Analisa: angka subscriber dan views YouTube masih belum ada data, sehingga belum ada perbandingan. Rekomendasi: pertahankan satu Short Glitchplay Kids per hari pukul 07:00 WIB."
+    },
+    {
+      "dari": "bos",
+      "teks": "Kendala yang perlu keputusan Anda: render Studio Instagram hari ini error dan perlu diperiksa atau dirender ulang. Rapat selesai, silakan kembali bekerja."
+    }
+  ]
+}
