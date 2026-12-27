@@ -98,9 +98,10 @@
       "jenis": "panjang",
       "tanggal": "2026-12-24",
       "judul": "Klakson Tiga Kali di Jembatan Tua",
+      "durasi": 457.22,
       "tayang": "2026-12-24T21:00:00+07:00",
       "youtube": {
-        "judul": "Klakson Tiga Kali di Jembatan Tua 😨 Cerita Horor Malam Jumat",
+        "judul": "Klakson Tiga Kali di Jembatan Tua 😨 Cerita Horor Panjang",
         "deskripsi": "Pulang kampung saat libur akhir tahun, dua kakak beradik melewati jembatan kayu tua di dekat desa. Ada satu pantangan kecil yang mereka anggap sepele.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n🔔 Subscribe Glitchplay Mistis, cerita baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #malamjumat #jembatanangker #glitchplaymistis",
         "tags": [
           "cerita horor",
@@ -114,6 +115,16 @@
       },
       "tiktok": {
         "caption": "Jangan pernah membunyikan klakson tiga kali di jembatan itu. 😨 Cerita fiksi, bukan kisah nyata.\n\n#ceritahoror #horor #ceritaseram #jembatanangker #malamjumat #fyp"
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-24/mistis-episode-2026-12-24-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-24/mistis-episode-2026-12-24-tiktok.mp4",
+      "thumb": "video/horor/episode-2026-12-24.png",
+      "postdun": {
+        "post": "08024abc-528e-4ecb-9e49-359517f8aaf7",
+        "status": "terjadwal",
+        "jam": "2026-12-27T21:00:00+07:00",
+        "media": "93fc24ec-153a-4c60-a54c-ce9ac4a6c082",
+        "catatan": "render ulang di Mac 27 Des (perbaikan epi None); jadwal asli Kamis 24 Des terlewat, user pilih Minggu 21:00"
       }
     },
     {
