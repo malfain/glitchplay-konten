@@ -5,8 +5,7 @@
       "file": "data/horor/kasus-2026-12-28.json",
       "jenis": "kasus",
       "tanggal": "2026-12-28",
-      "judul": "Pohon yang Punya Penunggu",
-      "durasi": 133.65,
+      "judul": "Pohon Penunggu",
       "youtube": {
         "judul": "Pohon yang Punya Penunggu 🔎 Berkas Kasus #10 | Mitos Beringin Angker",
         "made_for_kids": false,
@@ -16,12 +15,10 @@
       "tiktok": {
         "caption": "Pohon beringin ada penunggunya? 🔎 Berkas Kasus #10: mitos beringin angker.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di desamu ada beringin keramat?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
       },
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-youtube.mp4",
-      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-28/mistis-kasus-2026-12-28-tiktok.mp4",
-      "thumb": "video/horor/kasus-2026-12-28.png",
       "postdun": {
-        "status": "perlu dicek",
-        "alasan": "Judul kartu 'POHON YANG PUNYA PENUNGGU' terpotong di tepi layar ±40 dtk"
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "Judul kartu terpotong; judul dipersingkat jadi 'Pohon Penunggu', render ulang"
       }
     },
     {
