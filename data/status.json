@@ -58,9 +58,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-28",
+      "t": "2026-12-28T06:14:19+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -194,6 +194,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T06:14:19+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-28"
+    },
     {
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "bos",
@@ -488,13 +493,8 @@
       "t": "2026-12-27T07:38:00+07:00",
       "agen": "asisten",
       "pesan": "0/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-27T07:38:00+07:00",
-      "agen": "asisten",
-      "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
     }
   ],
-  "updated_at": "2026-12-28T06:12:30+07:00",
+  "updated_at": "2026-12-28T06:14:19+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
