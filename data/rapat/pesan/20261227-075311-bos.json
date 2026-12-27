@@ -1,0 +1,6 @@
+{
+  "id": "20261227-075311-bos",
+  "t": "2026-12-27T07:53:11+07:00",
+  "dari": "bos",
+  "pesan": "Pembaruan kendala. (1) Sudah diperbaiki: penyebab semua render gagal pagi ini adalah komposisi DramaSistem di Remotion yang berkasnya tidak pernah ter-commit, sehingga bundling gagal. Komposisi itu sudah dihapus (commit 6319cc0), render dijalankan ulang, dan render video anak sudah berjalan normal. Render Dracin Eps 2 pukul 13:50 WIB hari ini juga ikut terbuka. (2) Masih menunggu: render Instagram tertahan kuota Gemini Flash (429) sampai reset pukul 15:00 WIB, sesuai aturan tanpa suara cadangan, sehingga konten Instagram hari ini akan tayang bergeser ke sore atau malam; empat postingan gambar 26 Des tetap terjadwal 09:00 sampai 15:00 WIB. (3) Perlu tindakan Anda: render cerita panjang Mistis \"Klakson Tiga Kali\" gagal berulang dengan galat TypeError (NoneType dikali int) di tools/horor_3d.py; penyebabnya belum dapat direproduksi tanpa aset di Mac, mohon dicek di Mac. Jejak Walisongo Eps 2 masih menunggu persetujuan naskah dari Anda."
+}
