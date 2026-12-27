@@ -1,14 +1,14 @@
 {
   "run": {
     "date": "2026-12-27",
-    "status": "selesai",
-    "started_at": "2026-12-27T06:05:51+07:00",
-    "finished_at": "2026-12-27T06:14:17+07:00"
+    "status": "berjalan",
+    "started_at": "2026-12-27T10:09:10+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "10 konten: 5 reel (Januari rilis, Steam sale, FFNS, FF 10 tahun, GameSir) + 5 gambar",
@@ -17,182 +17,207 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-27T06:14:17+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "14 kandidat ditemukan",
-      "t": "2026-12-27T06:09:58+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 4 dibuang",
-      "t": "2026-12-27T06:10:04+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel siap",
-      "t": "2026-12-27T06:14:04+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2026-12-27T06:14:07+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-27T06:14:14+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "studio": {
-      "status": "error",
-      "aktivitas": "0/10 video jadi, siap di Hasil",
-      "t": "2026-12-27T07:42:18+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-27T06:10:07+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-27T08:04:17+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-27T06:14:10+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "4 terjadwal, 1 render ulang",
-      "t": "2026-12-27T07:34:56+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "yt_riset": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "yt_naskah": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "yt_qc": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "yt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "analis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "an_strategi": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "gk_penulis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "gk_bahasa": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "gk_animator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #10 Pohon yang Punya Penunggu (28 Des)",
+      "t": "2026-12-27T10:10:34+07:00"
     },
     "mh_studio": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos kasus 28 Des",
+      "t": "2026-12-27T10:10:34+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset 27 Des: 4 ide",
+      "t": "2026-12-27T10:10:34+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_riset": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_penulis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_suara": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_animator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_sound": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     },
     "dc_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-27T06:05:51+07:00"
+      "t": "2026-12-27T10:09:10+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T10:10:34+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos kasus 28 Des"
+    },
+    {
+      "t": "2026-12-27T10:10:34+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #10 Pohon yang Punya Penunggu (28 Des)"
+    },
+    {
+      "t": "2026-12-27T10:10:34+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset 27 Des: 4 ide"
+    },
+    {
+      "t": "2026-12-27T10:09:10+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tren horor 27 Des"
+    },
+    {
+      "t": "2026-12-27T10:09:10+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2026-12-27T08:04:17+07:00",
       "agen": "asisten",
@@ -467,33 +492,8 @@
       "t": "2026-12-27T06:50:13+07:00",
       "agen": "asisten",
       "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T06:50:01+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: FF genap 10 tahun, Garena siapkan "
-    },
-    {
-      "t": "2026-12-27T06:50:01+07:00",
-      "agen": "studio",
-      "pesan": "Video 3 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T06:49:33+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: FFNS 2027 Spring buka City Qualifi"
-    },
-    {
-      "t": "2026-12-27T06:49:33+07:00",
-      "agen": "studio",
-      "pesan": "Video 2 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T06:49:28+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru kura-kura darat: Jona"
     }
   ],
-  "updated_at": "2026-12-27T08:04:17+07:00",
+  "updated_at": "2026-12-27T10:10:34+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }

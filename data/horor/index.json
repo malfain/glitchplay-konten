@@ -1,6 +1,22 @@
 {
   "videos": [
     {
+      "id": "kasus-2026-12-28",
+      "file": "data/horor/kasus-2026-12-28.json",
+      "jenis": "kasus",
+      "tanggal": "2026-12-28",
+      "judul": "Pohon yang Punya Penunggu",
+      "youtube": {
+        "judul": "Pohon yang Punya Penunggu 🔎 Berkas Kasus #10 | Mitos Beringin Angker",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis",
+        "deskripsi": "Benarkah pohon beringin besar di tepi desa ada penunggunya? Berkas Kasus #10 menelusuri mitos beringin angker di Jawa dan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Mitos Beringin Si Pohon Dhemit (Mojok)\n- Pohon Beringin, Si Angker Penyelamat Bumi Muria (Mojok)\n- Mitos Mistis Mengenai Pohon Beringin (Bola.com)\n- Nandur Demit (Kompas TV)\n- Jantra, Kemdikbud (kajian mistifikasi beringin)\n\n#legenda #mitos #beringin #berkaskasus #misteri #glitchplaymistis"
+      },
+      "tiktok": {
+        "caption": "Pohon beringin ada penunggunya? 🔎 Berkas Kasus #10: mitos beringin angker.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di desamu ada beringin keramat?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
+      }
+    },
+    {
       "id": "2026-12-27",
       "file": "data/horor/2026-12-27.json",
       "jenis": "short",
