@@ -211,7 +211,11 @@
           "prompt": "A distant planet and moon in deep space with many stars"
         }
       ],
-      "caption": "Matahari 99,8% berat tata surya! Planet cuma sisa? Ini 5 fakta seru tata surya. ☀️"
+      "caption": "Matahari 99,8% berat tata surya! Planet cuma sisa? Ini 5 fakta seru tata surya. ☀️",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/kids-01-5-fakta-seru-tata-surya-matahari-99-8-be.mp4",
+      "poster": "video/kids/2026-12-27/01-5-fakta-seru-tata-surya-matahari-99-8-be.jpg",
+      "video_durasi": 103.2,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Hewan",
@@ -416,7 +420,11 @@
           "prompt": "A giant tortoise slowly walking toward the camera in a grassy field at sunset"
         }
       ],
-      "caption": "Kura-kura ini berumur 190 tahun lebih! Kok bisa? Ini 5 fakta seru kura-kura raksasa. 🐢"
+      "caption": "Kura-kura ini berumur 190 tahun lebih! Kok bisa? Ini 5 fakta seru kura-kura raksasa. 🐢",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/kids-02-5-fakta-seru-kura-kura-darat-jonathan-ha.mp4",
+      "poster": "video/kids/2026-12-27/02-5-fakta-seru-kura-kura-darat-jonathan-ha.jpg",
+      "video_durasi": 92.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
