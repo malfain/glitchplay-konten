@@ -133,7 +133,23 @@
           "'Last year' diganti 'Not long ago' agar tetap akurat",
           "Tanpa ajakan berkomentar"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-28/01-astronauts-trip-around-moon.jpg",
+      "video_durasi": 86.26,
+      "naskah_vo": [
+        "Glitchy: Space question time! What did the astronauts see on their trip around the Moon? Let's go, Bubbles!",
+        "Bubbles: Not long ago, four astronauts flew in a ship called Orion. They went all the way around the Moon!",
+        "Glitchy: Four friends in one ship? That sounds cozy! How long did it take?",
+        "Narrator: The trip lasted about 10 days. Then the ship came home and splashed into the ocean.",
+        "Narrator: The astronauts went farther from Earth than any people before. That is about 250,000 miles away!",
+        "Glitchy: Wow! That is so far! Did they see the Moon up close?",
+        "Bubbles: Yes! They saw the far side of the Moon. From Earth, we never see that side.",
+        "Narrator: They also saw Earth set behind the Moon, like a big blue marble going down. It is called an Earthset.",
+        "Glitchy: A blue marble in the black sky! I want a window seat next time.",
+        "Bubbles: Astronauts look at our planet from far away. It reminds them to keep Earth clean and safe.",
+        "Glitchy: Good idea, Bubbles! Let's pick up trash and take care of our beautiful home."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-28/kids-2026-12-28-01-astronauts-trip-around-moon.mp4"
     }
   ]
 }

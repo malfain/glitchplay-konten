@@ -434,7 +434,11 @@
           "prompt": "Green northern lights aurora glowing over a snowy landscape at night"
         }
       ],
-      "caption": "Kenapa kompas selalu menunjuk ke utara? Karena Bumi adalah magnet raksasa! Ini 5 fakta seru magnet. 🧲"
+      "caption": "Kenapa kompas selalu menunjuk ke utara? Karena Bumi adalah magnet raksasa! Ini 5 fakta seru magnet. 🧲",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/kids-02-5-fakta-seru-magnet-bumi-magnet-raksasa.mp4",
+      "poster": "video/kids/2026-12-28/02-5-fakta-seru-magnet-bumi-magnet-raksasa.jpg",
+      "video_durasi": 97.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
