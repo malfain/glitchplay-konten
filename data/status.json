@@ -48,8 +48,8 @@
     },
     "studio": {
       "status": "kerja",
-      "aktivitas": "Render video 1/1: Microsoft batasi Gamerscore game p",
-      "t": "2026-12-27T07:36:45+07:00"
+      "aktivitas": "Render 10 video untuk 2026-12-27",
+      "t": "2026-12-27T07:36:52+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -58,8 +58,8 @@
     },
     "asisten": {
       "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-27",
-      "t": "2026-12-27T07:36:43+07:00"
+      "aktivitas": "Render video 1/2: 5 fakta seru tata surya: Matahari ",
+      "t": "2026-12-27T07:36:48+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -193,6 +193,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-27T07:36:52+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2026-12-27"
+    },
+    {
+      "t": "2026-12-27T07:36:52+07:00",
+      "agen": "studio",
+      "pesan": "0/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-27T07:36:52+07:00",
+      "agen": "studio",
+      "pesan": "Gambar 8 gagal: remotion still gagal: 39m\n\u001b[31m    at as"
+    },
+    {
+      "t": "2026-12-27T07:36:48+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru tata surya: Matahari "
+    },
     {
       "t": "2026-12-27T07:36:45+07:00",
       "agen": "studio",
@@ -472,28 +492,8 @@
       "t": "2026-12-27T06:17:04+07:00",
       "agen": "studio",
       "pesan": "Render video 2/10: Steam Winter Sale 2026 berakhir 4 "
-    },
-    {
-      "t": "2026-12-27T06:17:04+07:00",
-      "agen": "studio",
-      "pesan": "Video 1 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T06:17:03+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru kura-kura darat: Jona"
-    },
-    {
-      "t": "2026-12-27T06:17:03+07:00",
-      "agen": "asisten",
-      "pesan": "Video 1 gagal: remotion render gagal: \u001b[31m    at async"
-    },
-    {
-      "t": "2026-12-27T06:16:21+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: Ananta dan Until Dawn 2 jadi game "
     }
   ],
-  "updated_at": "2026-12-27T07:36:45+07:00",
+  "updated_at": "2026-12-27T07:36:52+07:00",
   "kesimpulan_t": "2026-12-27T06:14:17+07:00"
 }
