@@ -140,7 +140,11 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Nonton siaran turnamen terasa lebih seru dengan headset yang nyaman."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/glitch-01-empat-tim-indonesia-menang-semua-di-laga.mp4",
+      "poster": "video/2026-12-29/01-empat-tim-indonesia-menang-semua-di-laga.jpg",
+      "video_durasi": 32.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -276,7 +280,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Buat push rank di PC, mouse wireless ini nyaman dipakai buat sesi panjang."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/glitch-02-semua-rank-league-of-legends-direset-ke.mp4",
+      "poster": "video/2026-12-29/02-semua-rank-league-of-legends-direset-ke.jpg",
+      "video_durasi": 28.2,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
@@ -329,6 +337,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Buat setup gaming di rumah, mouse wireless ini praktis buat PC dan laptop."
         }
+      ],
+      "foto": "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y.jpg",
+      "poster": "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y.jpg",
+      "foto_slides": [
+        "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y.jpg",
+        "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y-produk.jpg"
       ]
     },
     {
@@ -378,6 +392,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Buat game bangun koloni yang santai, headset nyaman bikin sesi main lama lebih enak."
         }
+      ],
+      "foto": "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat.jpg",
+      "poster": "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat.jpg",
+      "foto_slides": [
+        "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat.jpg",
+        "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat-produk.jpg"
       ]
     },
     {
@@ -431,6 +451,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Buat main di PC, mouse wireless ini praktis dan nyaman buat sesi panjang."
         }
+      ],
+      "foto": "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
+      "poster": "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
+      "foto_slides": [
+        "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
+        "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord-produk.jpg"
       ]
     },
     {
@@ -484,6 +510,12 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Buat setup PC gaming kamu, mouse wireless ini praktis dipakai di meja."
         }
+      ],
+      "foto": "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir.jpg",
+      "poster": "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir.jpg",
+      "foto_slides": [
+        "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir.jpg",
+        "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir-produk.jpg"
       ]
     },
     {
@@ -537,6 +569,12 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ",
           "alasan": "Buat game cerita yang penuh dialog dan musik, headset nyaman bikin suasananya lebih terasa."
         }
+      ],
+      "foto": "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit.jpg",
+      "poster": "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit.jpg",
+      "foto_slides": [
+        "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit.jpg",
+        "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit-produk.jpg"
       ]
     }
   ]
