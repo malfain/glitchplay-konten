@@ -48,9 +48,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-28T06:43:42+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-28",
+      "t": "2026-12-28T07:38:47+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -194,6 +194,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T07:38:47+07:00",
+      "agen": "studio",
+      "pesan": "Render 2 video untuk 2026-12-28"
+    },
     {
       "t": "2026-12-28T07:36:43+07:00",
       "agen": "mh_editor",
@@ -488,13 +493,8 @@
       "t": "2026-12-27T20:37:33+07:00",
       "agen": "mh_studio",
       "pesan": "Render Berkas Kasus: Pohon Penunggu"
-    },
-    {
-      "t": "2026-12-27T20:02:15+07:00",
-      "agen": "bos",
-      "pesan": "[Walisongo] tidak ada episode minggu ini"
     }
   ],
-  "updated_at": "2026-12-28T07:36:43+07:00",
+  "updated_at": "2026-12-28T07:38:47+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
