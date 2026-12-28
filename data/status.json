@@ -19,8 +19,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-28T06:12:30+07:00"
+      "aktivitas": "[Sirah] Season 3 tamat",
+      "t": "2026-12-29T04:05:29+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -194,6 +194,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T04:05:29+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Season 3 tamat"
+    },
     {
       "t": "2026-12-28T18:33:01+07:00",
       "agen": "mh_studio",
@@ -488,13 +493,8 @@
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "qc",
       "pesan": "10 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "affiliate",
-      "pesan": "10 konten diberi produk"
     }
   ],
-  "updated_at": "2026-12-28T18:33:01+07:00",
+  "updated_at": "2026-12-29T04:05:29+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
