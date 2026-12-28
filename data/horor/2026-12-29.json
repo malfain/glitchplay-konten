@@ -1,0 +1,116 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-29",
+  "judul": "Jangan Hitung Mundur Tahun Baru Sendirian",
+  "hook": "JANGAN *HITUNG MUNDUR*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Angka hitungan dibaca pelan dan jelas. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "kamar",
+      "param": {
+        "mode": "begadang"
+      },
+      "teks": "Jangan hitung mundur tahun baru kalau kamu sendirian di rumah. Kata nenekku, bakal ada yang ikut menghitung."
+    },
+    {
+      "adegan": "kamar",
+      "param": {
+        "mode": "begadang"
+      },
+      "teks": "Malam itu semua orang pergi ke alun-alun. Aku sendirian di rumah, duduk di kamar, nonton jam dinding sampai hampir tengah malam."
+    },
+    {
+      "adegan": "jendela",
+      "teks": "Dari jauh terdengar kembang api. Aku iseng berbisik. Sepuluh. Sembilan. Delapan."
+    },
+    {
+      "adegan": "kamar",
+      "param": {
+        "mode": "begadang"
+      },
+      "teks": "Lalu aku berhenti. Soalnya ada suara lain, pelan banget, di belakangku. Tujuh.",
+      "beat": [
+        "jantung"
+      ]
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Aku nggak berani menoleh. Aku cuma meringkuk, narik selimut. Tapi suara itu terus menghitung. Enam. Lima.",
+      "beat": [
+        "kedip"
+      ]
+    },
+    {
+      "adegan": "pintu_kamar",
+      "teks": "Lampu kamar berkedip. Di celah bawah pintu, ada bayangan dua kaki yang berdiri diam. Padahal pintunya sudah kukunci.",
+      "beat": [
+        "kaki_bawah_pintu"
+      ]
+    },
+    {
+      "adegan": "lorong",
+      "teks": "Empat. Tiga. Suaranya makin dekat, hangat di tengkukku. Aku tutup telinga rapat-rapat, tapi suaranya tetap jelas.",
+      "beat": [
+        "langkah"
+      ]
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Dua. Satu. Kembang api meledak di luar, dan semua jadi sunyi. Aku bernapas pelan. Mungkin cuma kupingku saja."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Paginya keluargaku pulang. Ibu bilang, kok kamu menghitung sendirian? Kami dengar dari depan gerbang, ada dua suara."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Semalam hitungannya berhenti di satu. Tapi tadi, tepat di telingaku, ada yang berbisik. Selamat tahun baru. Tahun ini aku tinggal di kamarmu, ya.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "kamarmu",
+          "akhir": true,
+          "detik": 0.7
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *hitung* sampai nol?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Hitung Mundur Tahun Baru Sendirian! 😨 #shorts #horor",
+    "deskripsi": "Malam pergantian tahun, sendirian di rumah, dan hitungan mundur yang ternyata tidak dihitung sendirian. Nenek sudah memperingatkan.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #tahunbaru #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "horor tahun baru",
+      "mitos tahun baru",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Hitung mundur tahun baru sendirian di rumah, tapi ada suara kedua yang ikut menghitung. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani hitung sampai nol?\n\n#ceritahoror #horor #ceritaseram #tahunbaru #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "169 kata, 10 baris, hook 2 kata, semua adegan/param/beat ada di tabel",
+      "Tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi",
+      "Tema rumah/kamar bergiliran setelah RS; twist (suara kedua menghitung, tinggal di kamarmu) baru, tidak mengulang 30 hari",
+      "Narator tidak close-up, hantu sekilas; judul <100 huruf; made_for_kids false"
+    ]
+  }
+}

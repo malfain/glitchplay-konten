@@ -138,9 +138,9 @@
       "t": "2026-12-28T07:36:43+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "Short 2026-12-29 Jangan Hitung Mundur Tahun Baru Sendirian",
+      "t": "2026-12-28T10:10:02+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -149,13 +149,13 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
-      "t": "2026-12-28T07:36:43+07:00"
+      "aktivitas": "cek lolos short 2026-12-29",
+      "t": "2026-12-28T10:10:02+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "riset 2026-12-28: 4 ide",
+      "t": "2026-12-28T10:10:02+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -194,6 +194,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T10:10:02+07:00",
+      "agen": "mh_editor",
+      "pesan": "cek lolos short 2026-12-29"
+    },
+    {
+      "t": "2026-12-28T10:10:02+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Short 2026-12-29 Jangan Hitung Mundur Tahun Baru Sendirian"
+    },
+    {
+      "t": "2026-12-28T10:10:02+07:00",
+      "agen": "mh_riset",
+      "pesan": "riset 2026-12-28: 4 ide"
+    },
     {
       "t": "2026-12-28T07:43:22+07:00",
       "agen": "studio",
@@ -478,23 +493,8 @@
       "t": "2026-12-28T05:09:39+07:00",
       "agen": "yt_naskah",
       "pesan": "[Anak] Tulis naskah bintang laut & magnet"
-    },
-    {
-      "t": "2026-12-28T05:09:39+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] 2 topik lolos cek 2 sumber"
-    },
-    {
-      "t": "2026-12-28T05:08:12+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Anak] Cari fakta bintang laut & magnet"
-    },
-    {
-      "t": "2026-12-28T05:08:12+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
     }
   ],
-  "updated_at": "2026-12-28T07:43:22+07:00",
+  "updated_at": "2026-12-28T10:10:02+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
