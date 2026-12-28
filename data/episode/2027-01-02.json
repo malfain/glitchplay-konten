@@ -1,0 +1,419 @@
+{
+  "id": "2027-01-02",
+  "episode": 4,
+  "tema": "hutan",
+  "komposisi": "Cerita3DWide",
+  "judul": "Forest Adventure",
+  "seri": "Glitchy's Adventures · Episode 4",
+  "tayang": "2027-01-02T21:00:00+07:00",
+  "penutup": {
+    "besar": "A new adventure is coming soon!",
+    "pil": "See you next time! 👋",
+    "kecil": "Subscribe for more adventures ⭐"
+  },
+  "youtube": {
+    "judul": "Forest Adventure 🌲🍂🌳 | Glitchy's Adventures Episode 4 | Learning Cartoon for Kids",
+    "deskripsi": "Glitchy and Bubbles go on a nature walk to meet giant trees! 🌲\n\nFrom tall redwoods to colorful fall leaves, they find out:\n🌲 The tallest known tree, a coast redwood named Hyperion, is about 380 feet tall\n🌳 A tree grows one ring each year, with a light band and a dark band\n🍂 Leaves turn yellow, orange, and red in fall when the green chlorophyll fades\n🌬️ Trees take in carbon dioxide and give out oxygen\n\nA new Glitchy's Adventures episode every Saturday!\n#kids #learning #forest #trees #cartoon #glitchplaykids",
+    "tags": [
+      "kids cartoon",
+      "forest for kids",
+      "trees for kids",
+      "redwood",
+      "tree rings",
+      "why leaves change color",
+      "photosynthesis for kids",
+      "learning video for kids",
+      "glitchplay kids"
+    ],
+    "made_for_kids": true
+  },
+  "sumber": [
+    {
+      "nama": "Wikipedia: Hyperion (tree)",
+      "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)"
+    },
+    {
+      "nama": "NBC News: Redwood confirmed as world's tallest tree",
+      "url": "https://www.nbcnews.com/news/amp/wbna15066332"
+    },
+    {
+      "nama": "Guinness World Records: Tallest tree living",
+      "url": "https://www.guinnessworldrecords.com/world-records/tallest-tree-living"
+    },
+    {
+      "nama": "Penn State Extension: What exactly are growth rings",
+      "url": "https://extension.psu.edu/what-exactly-are-growth-rings"
+    },
+    {
+      "nama": "NOAA NCEI: How can tree rings teach us about climate",
+      "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate"
+    },
+    {
+      "nama": "Minnesota DNR: Read the Rings",
+      "url": "https://dnr.state.mn.us/forestry/education/foresttreasures/readtherings.html"
+    },
+    {
+      "nama": "Harvard Forest: The Process of Leaf Color Change",
+      "url": "https://harvardforest.fas.harvard.edu/leaf-process"
+    },
+    {
+      "nama": "UC Davis Arboretum: Why Leaves Change Color in Fall",
+      "url": "https://arboretum.ucdavis.edu/node/26031"
+    },
+    {
+      "nama": "National Park Service: Why do leaves change in the fall",
+      "url": "https://www.nps.gov/articles/why-do-leaves-change-in-the-fall.htm"
+    },
+    {
+      "nama": "World Economic Forum: How trees make oxygen",
+      "url": "https://weforum.org/stories/2022/12/trees-oxygen-human-existence-climate-change"
+    },
+    {
+      "nama": "Woodland Trust: Carbon and trees",
+      "url": "https://woodlandtrust.org.uk/climate-change/carbon-trees/"
+    },
+    {
+      "nama": "UW Extension: 10 ways trees fight climate change",
+      "url": "https://hort.extension.wisc.edu/articles/10-ways-trees-fight-climate-change"
+    }
+  ],
+  "cek_bahasa": {
+    "status": "lolos",
+    "catatan": [
+      "American English; short sentences for ages 4-10; 380 feet, 1 ring per year, and oxygen consistent across lines, cards and description",
+      "Hyperion height kept as 'about 380 feet' because sources give 379-381 feet",
+      "Rewrote 'football field' comparison so it is only a fun picture, not a numeric claim; removed ant-size line risk by keeping it playful",
+      "Tree-ring line says 'light band and dark band' per Penn State/Minnesota DNR; no oxygen percentages used since sources disagree",
+      "No comment prompts and no subscribe call inside the story; no brands"
+    ]
+  },
+  "baris": [
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "Our planet has green places full of trees. Today, Glitchy and Bubbles are going to visit them."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Bubbles, I packed a snack, a map, and my biggest hat. I am ready for a nature walk!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Great job, Glitchy! Today is a Forest Adventure. We will meet some of the oldest and tallest living things around.",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Tallest living things? Do they have long legs?"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Ha ha! No, Glitchy. They have roots. They are trees! Let's go!"
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "Hop, hop, hop! The two friends walk along a path. Birds sing, and the grass is soft and green."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "I love the smell of the forest. It smells like fresh leaves and rain!"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Look up, Glitchy. Way up. Our first stop is a giant."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Whoa! I cannot see the top! It is hiding in the clouds!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "narrator",
+      "teks": "This is a coast redwood. These trees grow in California, and they are the tallest trees in the world."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "The tallest known tree is a coast redwood named Hyperion. It is about 380 feet tall!",
+      "kartu": {
+        "besar": "380 feet",
+        "kecil": "how tall the tallest known tree is 🌲"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Three hundred eighty feet? That is taller than a football field standing on its end!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "You are right! It is so tall, a person looks as small as an ant next to it."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Hello, giant tree! Can I give you a hug? Oh no, my arms are too short."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "narrator",
+      "teks": "Glitchy tries to hug the trunk. It is so wide that he can only hug a tiny part of it."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Come on, Glitchy. Let's find a smaller tree. I want to show you something inside it."
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "Not far away, a tree lies on the ground. A kind forest worker cut it down a long time ago. The top of its trunk is flat and round."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Look, Bubbles! The trunk has circles inside. It looks like a big target!"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Those are tree rings. Every year, a tree grows one new ring, made of a light band and a dark band.",
+      "kartu": {
+        "besar": "1 year",
+        "kecil": "1 light band + 1 dark band = 1 ring 🌳"
+      }
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "So I can count them to find out how old the tree is?",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Yes! Start in the middle and count each dark ring. Each one is one year."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "One, two, three... Oh no, I lost count. This tree is older than my grandpa!",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Rings can tell a story, too. Wide rings mean the tree had plenty of water. Narrow rings mean it was a dry year."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "A tree is like a diary, and nobody has to write anything!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "That is a great way to say it. Now, let's keep walking. The sky looks different."
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "The wind blows softly. A few leaves float down from the branches like little paper boats."
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "In fall, the leaves on many trees turn yellow, orange, and red. It is like a colorful painting."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Bubbles, why do the leaves change colors? Did somebody paint them?",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Nobody painted them, Glitchy. In summer, leaves are green because of a green material called chlorophyll."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "narrator",
+      "teks": "When the days get shorter in fall, the trees stop making chlorophyll, and the green fades away."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Then the yellow and orange colors that were hiding underneath show up. Some leaves make new red colors, too!",
+      "kartu": {
+        "besar": "Hidden colors",
+        "kecil": "yellow and orange were in the leaf all along 🍂"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "The colors were hiding all summer? That is the best surprise ever!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "narrator",
+      "teks": "Glitchy picks up a big red leaf. He holds it up to the light, and it glows like stained glass."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "I will keep this one forever. Thank you, tree!"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Be careful, Glitchy. The sky is getting dark. I think it is going to rain."
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "Plip, plop, plip! Big raindrops fall on the leaves. Soon the whole forest is wet and shiny."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Oh no! I forgot my umbrella! My hat is getting soggy!",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Quick, Glitchy! Stand under that big tree. Its leaves will be like an umbrella."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "narrator",
+      "teks": "The two friends run under a wide, leafy tree. The thick branches keep most of the rain off their heads."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Phew! Thank you, tree. You are the best umbrella ever, and you are also the best hug-giver."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Trees do something even better, Glitchy. They help us breathe!"
+    },
+    {
+      "adegan": "sains",
+      "siapa": "narrator",
+      "teks": "Trees have a special power. Their leaves take in sunlight, water, and carbon dioxide from the air."
+    },
+    {
+      "adegan": "sains",
+      "siapa": "bubbles",
+      "teks": "They use these to make sugar, which is food for the tree. This is called photosynthesis."
+    },
+    {
+      "adegan": "sains",
+      "siapa": "narrator",
+      "teks": "And here is the best part. While the tree makes its food, it gives out oxygen. Oxygen is the air we breathe!",
+      "kartu": {
+        "besar": "Oxygen",
+        "kecil": "trees give out oxygen while they make food 🌬️"
+      }
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "So trees take in the air we do not need, and they give us the air we do need? That is the nicest trade ever!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "A tree also keeps its carbon stored in its wood, trunk, and roots. Forests help keep our air clean."
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "The rain stops. A bright rainbow appears over the green hills, and the forest sparkles."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Look at that rainbow! It is like the forest is saying, great job, Glitchy!",
+      "ekspresi": "wow"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "It is time to go home. But first, let's say thank you to our forest friends."
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "glitchy",
+      "teks": "Thank you, tall redwood! Thank you, tree rings! Thank you, colorful leaves!"
+    },
+    {
+      "adegan": "alam",
+      "siapa": "narrator",
+      "teks": "A soft breeze makes the leaves go swish, swish, swish, as if the trees are saying goodbye."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Let's remember what we learned. The tallest known tree, Hyperion, is about 380 feet tall."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Tree rings show how old a tree is. One year makes one ring, with a light band and a dark band."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Leaves turn yellow, orange, and red in fall, because the green chlorophyll fades away."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "And trees breathe in carbon dioxide and give us oxygen. Thank you, trees!"
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "bubbles",
+      "teks": "Great job, Glitchy! You are a real forest explorer now."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Bubbles, can we go home now? I think my hat is still soggy. Squish, squish!",
+      "ekspresi": "pucker"
+    },
+    {
+      "adegan": "hutan",
+      "siapa": "bubbles",
+      "teks": "Ha ha! Let's dry it in the sun. And let's always take care of trees. We can pick up litter and never break branches."
+    },
+    {
+      "adegan": "bumi",
+      "siapa": "narrator",
+      "teks": "Planting trees, saving paper, and caring for green places helps our planet stay healthy."
+    },
+    {
+      "adegan": "dekat",
+      "siapa": "glitchy",
+      "teks": "Okay, forest, we will see you again soon. Bye-bye, trees!"
+    }
+  ]
+}

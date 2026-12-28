@@ -1,0 +1,158 @@
+{
+  "tanggal": "2026-12-29",
+  "items": [
+    {
+      "id": "guess-crab-sideways-scoot",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, I hear a clicky, clacky sound inside. Click, clack, click!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Ooh, I love clicky sounds! Narrator, give us a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I live near the ocean, and I carry a hard shell on my back.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I wear a hard shell 🐚"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I have two big pinchy claws, and I have eight legs for walking.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Two claws and eight legs 🦀"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "A hard shell and pinchy claws? Is it a tiny knight? I need one more clue!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. I walk in a very funny way. I scoot to the side!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I scoot sideways ↔️"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a crab!",
+          "ekspresi": "wow",
+          "hewan": "kepiting"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "glitchy",
+          "teks": "A crab! Bubbles, that is you! You were in the mystery box the whole time?",
+          "ekspresi": "wow",
+          "hewan": "kepiting"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Ha ha, I am a crab too, Glitchy! Most crabs have 10 legs. Two of them are the big claws!",
+          "kartu": {
+            "besar": "10 legs",
+            "kecil": "most crabs have this many, claws included 🦀"
+          },
+          "hewan": "kepiting"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "Crabs usually walk sideways on the ground. Their leg joints bend to the side, so scooting sideways is quick and easy.",
+          "kartu": {
+            "besar": "Sideways",
+            "kecil": "how crabs usually walk 👣"
+          },
+          "hewan": "kepiting"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Crabs can walk forward, too. They just like to go sideways best!",
+          "hewan": "kepiting"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Sideways is so cool! Watch me. I will scoot like a crab. Whoops, I bumped into the wall!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Crabs live on beaches. Let's keep our beaches clean so crabs have a safe home!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🦀 Who Walks Sideways? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the shelly animal that scoots sideways?\n\n🦀 Most crabs have 10 legs, and two of them are claws\n↔️ Crabs usually walk sideways\n🦵 Their leg joints bend to the side\n🏖️ Crabs need clean beaches\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #crab #glitchplaykids",
+        "tags": [
+          "crab",
+          "guess the animal",
+          "animals for kids",
+          "crab facts for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "Science Kids: Crab facts",
+          "url": "https://mail.sciencekids.co.nz/sciencefacts/animals/crab.html"
+        },
+        {
+          "nama": "Enchanted Learning: Crab",
+          "url": "https://www.enchantedlearning.com/subjects/Crab.shtml"
+        },
+        {
+          "nama": "Marine Conservation Society: Crab facts",
+          "url": "https://www.mcsuk.org/news/crab-facts/"
+        },
+        {
+          "nama": "PBS But Why: Why do crabs walk sideways?",
+          "url": "https://www.pbs.org/video/why-do-crabs-walk-sideways-duysuk/"
+        },
+        {
+          "nama": "Encyclopedia.com: Crab",
+          "url": "https://encyclopedia.com/plants-and-animals/animals/zoology-invertebrates/crab"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English; short simple sentences for ages 4-10; grammar and spelling checked",
+          "Leg count kept consistent: clue says eight walking legs + two claws, card/line/description say 10 legs with claws included; 'most crabs' used because some species differ",
+          "Sideways claim softened to 'usually' and 'can walk forward, too' per Marine Conservation Society; no comment prompts; ending uses 'See you next time!'"
+        ]
+      }
+    }
+  ]
+}
