@@ -56,9 +56,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-29",
-      "t": "2026-12-29T05:12:45+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-29T05:23:59+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -192,6 +192,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T05:23:59+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-29T05:18:45+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: 5 fakta seru hidung: satu triliun "
+    },
+    {
+      "t": "2026-12-29T05:12:47+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: 5 fakta seru kepiting: capit ke ca"
+    },
     {
       "t": "2026-12-29T05:12:45+07:00",
       "agen": "asisten",
@@ -476,23 +491,8 @@
       "t": "2026-12-28T06:31:22+07:00",
       "agen": "studio",
       "pesan": "Render video 6/10: CEO Saber: remake KOTOR dulu kebes"
-    },
-    {
-      "t": "2026-12-28T06:28:07+07:00",
-      "agen": "studio",
-      "pesan": "Render video 5/10: GameSir pastikan controller baru p"
-    },
-    {
-      "t": "2026-12-28T06:24:37+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: FF genap 10 tahun, Garena siapkan "
-    },
-    {
-      "t": "2026-12-28T06:24:05+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/2: 5 fakta seru magnet: Bumi magnet r"
     }
   ],
-  "updated_at": "2026-12-29T05:12:45+07:00",
+  "updated_at": "2026-12-29T05:23:59+07:00",
   "kesimpulan_t": "2026-12-29T05:10:45+07:00"
 }

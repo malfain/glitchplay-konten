@@ -217,7 +217,11 @@
           "prompt": "A colorful crab walking along a coral reef in clear blue water"
         }
       ],
-      "caption": "Kepiting ini lebarnya hampir 4 meter, lho! Ini 5 fakta seru kepiting. 🦀"
+      "caption": "Kepiting ini lebarnya hampir 4 meter, lho! Ini 5 fakta seru kepiting. 🦀",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/kids-01-5-fakta-seru-kepiting-capit-ke-capit-3-7.mp4",
+      "poster": "video/kids/2026-12-29/01-5-fakta-seru-kepiting-capit-ke-capit-3-7.jpg",
+      "video_durasi": 95.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     },
     {
       "kategori": "Tubuh Manusia",
@@ -439,7 +443,11 @@
           "prompt": "A smiling child in a science classroom looking curious"
         }
       ],
-      "caption": "Hidungmu mungkin bisa mengenali satu triliun bau! Ini 5 fakta seru hidung. 👃"
+      "caption": "Hidungmu mungkin bisa mengenali satu triliun bau! Ini 5 fakta seru hidung. 👃",
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/kids-02-5-fakta-seru-hidung-satu-triliun-bau-tan.mp4",
+      "poster": "video/kids/2026-12-29/02-5-fakta-seru-hidung-satu-triliun-bau-tan.jpg",
+      "video_durasi": 97.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
     }
   ]
 }
