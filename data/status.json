@@ -31,9 +31,9 @@
       "t": "2026-12-29T06:10:45+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah 5 reel",
+      "t": "2026-12-29T06:12:20+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-29T06:05:56+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking skor viral dan hook 3 lapis",
-      "t": "2026-12-29T06:10:45+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-29T06:12:20+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -192,6 +192,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T06:12:20+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah 5 reel"
+    },
+    {
+      "t": "2026-12-29T06:12:20+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2026-12-29T06:10:45+07:00",
       "agen": "strategist",
@@ -481,18 +491,8 @@
       "t": "2026-12-28T06:34:30+07:00",
       "agen": "studio",
       "pesan": "Render video 2/10: PUBG Mobile Global Open 2027 Seaso"
-    },
-    {
-      "t": "2026-12-28T06:32:52+07:00",
-      "agen": "asisten",
-      "pesan": "2/2 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-28T06:32:20+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: RRQ buka VCT Pacific Kickoff 2027 "
     }
   ],
-  "updated_at": "2026-12-29T06:10:45+07:00",
+  "updated_at": "2026-12-29T06:12:20+07:00",
   "kesimpulan_t": "2026-12-29T05:10:45+07:00"
 }
