@@ -217,7 +217,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/kids-01-5-fakta-seru-hewan-berlengan-lima-bintan.mp4",
       "poster": "video/kids/2026-12-28/01-5-fakta-seru-hewan-berlengan-lima-bintan.jpg",
       "video_durasi": 98.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "71c2074d-5772-42f1-974d-0ac81e1f36fe",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T16:30:00+07:00"
+      }
     },
     {
       "kategori": "Sains",
@@ -438,7 +444,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/kids-02-5-fakta-seru-magnet-bumi-magnet-raksasa.mp4",
       "poster": "video/kids/2026-12-28/02-5-fakta-seru-magnet-bumi-magnet-raksasa.jpg",
       "video_durasi": 97.3,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "fb9f4443-aff2-41a3-94bd-f7c5f06044c7",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T19:00:00+07:00"
+      }
     }
   ]
 }

@@ -68,9 +68,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
+      "t": "2026-12-28T07:36:43+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -88,9 +88,9 @@
       "t": "2026-12-28T06:05:43+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
+      "t": "2026-12-28T07:36:43+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -133,9 +133,9 @@
       "t": "2026-12-28T06:50:06+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
+      "t": "2026-12-28T07:36:43+07:00"
     },
     "mh_penulis": {
       "status": "idle",
@@ -148,9 +148,9 @@
       "t": "2026-12-28T06:05:43+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
+      "t": "2026-12-28T07:36:43+07:00"
     },
     "mh_riset": {
       "status": "idle",
@@ -194,6 +194,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T07:36:43+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek 28 Des: lihat ringkasan jadwal"
+    },
+    {
+      "t": "2026-12-28T07:36:43+07:00",
+      "agen": "gk_editor",
+      "pesan": "Cek 28 Des: lihat ringkasan jadwal"
+    },
+    {
+      "t": "2026-12-28T07:36:43+07:00",
+      "agen": "yt_editor",
+      "pesan": "Cek 28 Des: lihat ringkasan jadwal"
+    },
+    {
+      "t": "2026-12-28T07:36:43+07:00",
+      "agen": "editor",
+      "pesan": "Cek 28 Des: lihat ringkasan jadwal"
+    },
     {
       "t": "2026-12-28T06:50:06+07:00",
       "agen": "gk_animator",
@@ -473,28 +493,8 @@
       "t": "2026-12-27T20:02:15+07:00",
       "agen": "bos",
       "pesan": "[Walisongo] tidak ada episode minggu ini"
-    },
-    {
-      "t": "2026-12-27T12:08:36+07:00",
-      "agen": "gk_bahasa",
-      "pesan": "Cek bahasa lolos 2026-12-28"
-    },
-    {
-      "t": "2026-12-27T12:08:36+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Cerita 2026-12-28: Trip Around the Moon (musiman)"
-    },
-    {
-      "t": "2026-12-27T11:31:17+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Pohon yang Punya Penunggu"
-    },
-    {
-      "t": "2026-12-27T10:43:22+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Pohon yang Punya Penunggu"
     }
   ],
-  "updated_at": "2026-12-28T06:50:06+07:00",
+  "updated_at": "2026-12-28T07:36:43+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }

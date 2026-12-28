@@ -149,7 +149,13 @@
         "Bubbles: Astronauts look at our planet from far away. It reminds them to keep Earth clean and safe.",
         "Glitchy: Good idea, Bubbles! Let's pick up trash and take care of our beautiful home."
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-28/kids-2026-12-28-01-astronauts-trip-around-moon.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-28/kids-2026-12-28-01-astronauts-trip-around-moon.mp4",
+      "postdun": {
+        "post": "2a310847-11a7-42f7-ab70-69c195e2230f",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T07:00:00+07:00"
+      }
     }
   ]
 }

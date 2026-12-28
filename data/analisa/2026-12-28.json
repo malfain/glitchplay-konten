@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-28",
+  "t": "2026-12-28T07:36:43+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembaruan 28 Desember 06:14 WIB) masih belum memuat subscriber maupun views untuk ketiga channel (belum ada data), sehingga perbandingan dengan riwayat kemarin belum dapat dibuat.",
+    "Daftar judul tayang mencatat Glitchplay 91 video, GlitchPlayClips 94 video, dan Glitchplay Kids 28 video; Kisah Para Nabi sudah sampai Eps 36.",
+    "Glitchplay Kids: Short What If Dinosaurs terbit 27 Desember dan episode panjang Polar Adventure terbit 26 Desember. Belum ada data views untuk menilai format whatif, animal, atau versus."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pengambilan angka views perlu diperbaiki agar efek tiap episode dapat dinilai; sementara itu pertahankan pola tayang saat ini."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pastikan setiap gambar memuat objek topiknya; topik hewan dan sains dasar (bintang laut, magnet) dapat dipertahankan sambil menunggu data views."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Pertahankan satu Short per hari pukul 07:00 WIB; format dinilai setelah data views tersedia."
+    }
+  ]
+}

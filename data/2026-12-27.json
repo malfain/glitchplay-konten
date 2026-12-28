@@ -124,7 +124,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/glitch-01-ananta-dan-until-dawn-2-jadi-game-besar.mp4",
       "poster": "video/2026-12-27/01-ananta-dan-until-dawn-2-jadi-game-besar.jpg",
       "video_durasi": 31.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "4b868f0d-2af6-4882-bd4f-bffa0c516072",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T15:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -253,7 +259,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/glitch-02-steam-winter-sale-2026-berakhir-4-januar.mp4",
       "poster": "video/2026-12-27/02-steam-winter-sale-2026-berakhir-4-januar.jpg",
       "video_durasi": 33.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "c30e97e4-5598-4169-aac1-700e97a9b5eb",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T11:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -386,7 +398,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/glitch-03-ffns-2027-spring-buka-city-qualifier-di.mp4",
       "poster": "video/2026-12-27/03-ffns-2027-spring-buka-city-qualifier-di.jpg",
       "video_durasi": 31.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "7fcfcbb4-c649-42b9-a20c-1456eaffb5b3",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T09:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -520,7 +538,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/glitch-04-ff-genap-10-tahun-garena-siapkan-kejutan.mp4",
       "poster": "video/2026-12-27/04-ff-genap-10-tahun-garena-siapkan-kejutan.jpg",
       "video_durasi": 31.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "30d7cb94-d6f7-4d0e-bf3f-2d02b44d0a24",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T13:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -649,7 +673,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-27/glitch-05-gamesir-pastikan-controller-baru-punya-e.mp4",
       "poster": "video/2026-12-27/05-gamesir-pastikan-controller-baru-punya-e.jpg",
       "video_durasi": 27.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1c5a6c59-1cd9-4a35-b7a6-5dc154f63066",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T17:00:00+07:00"
+      }
     },
     {
       "format": "foto",

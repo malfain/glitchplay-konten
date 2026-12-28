@@ -134,7 +134,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-01-rrq-buka-vct-pacific-kickoff-2027-lawan.mp4",
       "poster": "video/2026-12-28/01-rrq-buka-vct-pacific-kickoff-2027-lawan.jpg",
       "video_durasi": 29.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "4d0ccfeb-a5e6-43b1-8dac-6ba94c21261f",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T19:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -268,7 +274,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-02-pubg-mobile-global-open-2027-season-1-di.mp4",
       "poster": "video/2026-12-28/02-pubg-mobile-global-open-2027-season-1-di.jpg",
       "video_durasi": 28.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "23dff9b4-b22c-4b9e-83cd-78d11e2c858a",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -402,7 +414,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-03-banner-kafka-di-zzz-mulai-1-januari-robi.mp4",
       "poster": "video/2026-12-28/03-banner-kafka-di-zzz-mulai-1-januari-robi.jpg",
       "video_durasi": 24.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "c8e92af8-01d0-421f-94f4-4673992c4a04",
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -492,7 +510,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "A smartphone screen showing a blocky game loading page, no text, no logo"
+          "prompt": "A hand holding a smartphone seen from the back with a soft blurred bedroom background, no screen visible, no text, no logo"
         },
         {
           "kalimat": 9,
@@ -528,10 +546,12 @@
           "alasan": "Mouse nyaman buat main Roblox di PC atau laptop."
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-04-update-drag-drive-simulator-v1-2-1-dipre.mp4",
-      "poster": "video/2026-12-28/04-update-drag-drive-simulator-v1-2-1-dipre.jpg",
-      "video_durasi": 28.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "Adegan layar HP menampilkan UI game palsu bertulisan acak (bukan game yang dibahas)"
+      }
     },
     {
       "segmen": "game",
@@ -617,7 +637,7 @@
         },
         {
           "kalimat": 6,
-          "prompt": "A smartphone showing a simulation game menu screen, no text, no logo"
+          "prompt": "A hand holding a smartphone seen from the back in a warm evening street scene, no screen visible, no text, no logo"
         },
         {
           "kalimat": 8,
@@ -653,10 +673,12 @@
           "alasan": "Headset bikin suara game simulasi dan musiknya lebih hidup."
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-05-jukir-pak-ogah-simulator-rilis-di-androi.mp4",
-      "poster": "video/2026-12-28/05-jukir-pak-ogah-simulator-rilis-di-androi.jpg",
-      "video_durasi": 26.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "t": "2026-12-28T07:40:00+07:00",
+        "status": "render ulang",
+        "ulang": 1,
+        "alasan": "Dua adegan layar HP menampilkan UI game palsu dengan tulisan acak"
+      }
     },
     {
       "format": "foto",
