@@ -18,9 +18,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Season 3 tamat",
-      "t": "2026-12-29T04:05:29+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Buka shift anak, bagi tugas",
+      "t": "2026-12-29T05:08:10+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -73,9 +73,9 @@
       "t": "2026-12-28T13:38:42+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-28T06:05:43+07:00"
+      "status": "kerja",
+      "aktivitas": "[Anak] Cari fakta kepiting & hidung",
+      "t": "2026-12-29T05:08:10+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -194,6 +194,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T05:08:10+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Anak] Cari fakta kepiting & hidung"
+    },
+    {
+      "t": "2026-12-29T05:08:10+07:00",
+      "agen": "bos",
+      "pesan": "[Anak] Buka shift anak, bagi tugas"
+    },
     {
       "t": "2026-12-29T04:05:29+07:00",
       "agen": "bos",
@@ -483,18 +493,8 @@
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "bos",
       "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "qc",
-      "pesan": "10 konten terbit di Hasil"
     }
   ],
-  "updated_at": "2026-12-29T04:05:29+07:00",
+  "updated_at": "2026-12-29T05:08:10+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
