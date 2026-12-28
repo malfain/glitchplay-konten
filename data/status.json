@@ -56,9 +56,9 @@
       "t": "2026-12-28T06:12:30+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "2/2 video jadi, siap di Hasil",
-      "t": "2026-12-28T06:32:52+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 2 video untuk 2026-12-29",
+      "t": "2026-12-29T05:12:45+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -192,6 +192,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T05:12:45+07:00",
+      "agen": "asisten",
+      "pesan": "Render 2 video untuk 2026-12-29"
+    },
     {
       "t": "2026-12-29T05:10:46+07:00",
       "agen": "bos",
@@ -486,13 +491,8 @@
       "t": "2026-12-28T06:24:05+07:00",
       "agen": "asisten",
       "pesan": "Render video 2/2: 5 fakta seru magnet: Bumi magnet r"
-    },
-    {
-      "t": "2026-12-28T06:21:37+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: FFNS 2027 Spring buka City Qualifi"
     }
   ],
-  "updated_at": "2026-12-29T05:10:46+07:00",
+  "updated_at": "2026-12-29T05:12:45+07:00",
   "kesimpulan_t": "2026-12-29T05:10:45+07:00"
 }
