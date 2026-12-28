@@ -129,8 +129,8 @@
     },
     "gk_animator": {
       "status": "selesai",
-      "aktivitas": "1 animasi 2026-12-28 jadi",
-      "t": "2026-12-28T06:50:06+07:00"
+      "aktivitas": "1 episode panjang jadi",
+      "t": "2026-12-28T12:56:54+07:00"
     },
     "gk_editor": {
       "status": "selesai",
@@ -194,6 +194,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T12:56:54+07:00",
+      "agen": "gk_animator",
+      "pesan": "1 episode panjang jadi"
+    },
+    {
+      "t": "2026-12-28T12:17:49+07:00",
+      "agen": "gk_animator",
+      "pesan": "Render episode panjang: Forest Adventure"
+    },
+    {
+      "t": "2026-12-28T12:17:49+07:00",
+      "agen": "gk_animator",
+      "pesan": "1 animasi 2026-12-29 jadi"
+    },
+    {
+      "t": "2026-12-28T12:11:15+07:00",
+      "agen": "gk_animator",
+      "pesan": "Render animasi 3D: Guess the Animal!"
+    },
     {
       "t": "2026-12-28T12:09:28+07:00",
       "agen": "gk_bahasa",
@@ -473,28 +493,8 @@
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "strategist",
       "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral & hook"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 14 dibuang"
-    },
-    {
-      "t": "2026-12-28T06:07:36+07:00",
-      "agen": "detektif",
-      "pesan": "Cek fakta tiap kandidat, min. 2 sumber"
-    },
-    {
-      "t": "2026-12-28T06:07:36+07:00",
-      "agen": "radar",
-      "pesan": "24 kandidat ditemukan"
     }
   ],
-  "updated_at": "2026-12-28T12:09:28+07:00",
+  "updated_at": "2026-12-28T12:56:54+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }
