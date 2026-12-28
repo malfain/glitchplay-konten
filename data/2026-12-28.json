@@ -551,7 +551,11 @@
         "status": "render ulang",
         "ulang": 1,
         "alasan": "Adegan layar HP menampilkan UI game palsu bertulisan acak (bukan game yang dibahas)"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-04-update-drag-drive-simulator-v1-2-1-dipre.mp4",
+      "poster": "video/2026-12-28/04-update-drag-drive-simulator-v1-2-1-dipre.jpg",
+      "video_durasi": 29.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -678,7 +682,11 @@
         "status": "render ulang",
         "ulang": 1,
         "alasan": "Dua adegan layar HP menampilkan UI game palsu dengan tulisan acak"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-05-jukir-pak-ogah-simulator-rilis-di-androi.mp4",
+      "poster": "video/2026-12-28/05-jukir-pak-ogah-simulator-rilis-di-androi.jpg",
+      "video_durasi": 26.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "format": "foto",
