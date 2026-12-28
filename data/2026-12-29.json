@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Empat tim Indonesia menang semua di laga pembuka KIC 2026",
+      "ringkasan": "Di Honor of Kings International Championship 2026 di GBK Jakarta, Kagendra, RRQ, Bigetron, dan Dominator by Nemesis semua menang di laga pembuka. Turnamen berhadiah 1 juta dolar AS dengan 16 tim, grand final 10 Januari 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Statistic",
+      "hook": {
+        "judul": "4 tim Indonesia tampil sempurna di KIC 2026 Jakarta",
+        "tiga_detik": "Empat tim Indonesia menang semua di laga pembuka!",
+        "layar": "4 DARI 4 MENANG!",
+        "visual": "stadion GBK dan bracket turnamen"
+      },
+      "hook_layar": "4 DARI 4 MENANG!",
+      "judul_cover": "*4 TIM INDONESIA* SAPU BERSIH LAGA PEMBUKA *KIC 2026* DI GBK!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "durasi_detik": 35,
+      "naskah_vo": [
+        "Empat tim Indonesia menang semua di laga pembuka!",
+        "Ini Honor of Kings International Championship di Jakarta.",
+        "Turnamennya digelar di Tennis Indoor Stadium, GBK.",
+        "Hadiahnya satu juta dolar, dengan enam belas tim peserta.",
+        "Hari pertama, Kagendra menang tiga satu lawan TNT Tropang Alab.",
+        "RRQ menang tiga dua lawan Stallions dari Korea Selatan.",
+        "Hari kedua, Bigetron menang tiga satu atas Nongshim RedForce.",
+        "Dominator by Nemesis juga menang, jadi empat dari empat!",
+        "Grand final digelar sepuluh Januari dua ribu dua puluh tujuh.",
+        "Dukung wakil kita, tag temen yang jadi fans Indonesia!"
+      ],
+      "subtitle": [
+        "Empat tim Indonesia menang semua di laga pembuka!",
+        "Ini Honor of Kings International Championship di Jakarta.",
+        "Turnamennya digelar di Tennis Indoor Stadium, GBK.",
+        "Hadiahnya 1 juta dolar, dengan 16 tim peserta.",
+        "Hari pertama, Kagendra menang 3-1 lawan TNT Tropang Alab.",
+        "RRQ menang 3-2 lawan Stallions dari Korea Selatan.",
+        "Hari kedua, Bigetron menang 3-1 atas Nongshim RedForce.",
+        "Dominator by Nemesis juga menang, jadi 4 dari 4!",
+        "Grand final digelar 10 Januari 2027.",
+        "Dukung wakil kita, tag temen yang jadi fans Indonesia!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "4 DARI 4 MENANG!",
+          "visual": "bracket KIC"
+        },
+        {
+          "t": "0:05",
+          "teks": "KIC 2026, GBK JAKARTA",
+          "visual": "stadion"
+        },
+        {
+          "t": "0:11",
+          "teks": "HADIAH $1 JUTA",
+          "visual": "piala"
+        },
+        {
+          "t": "0:16",
+          "teks": "KAGENDRA 3-1 TNT",
+          "visual": "skor"
+        },
+        {
+          "t": "0:21",
+          "teks": "RRQ 3-2 STALLIONS",
+          "visual": "skor"
+        },
+        {
+          "t": "0:26",
+          "teks": "BTR 3-1 NONGSHIM",
+          "visual": "skor"
+        },
+        {
+          "t": "0:31",
+          "teks": "FINAL 10 JANUARI",
+          "visual": "jadwal"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Honor of Kings",
+          "prompt": "A huge indoor esports arena with cheering fans waving red and white flags, big LED screens, no text, no logo"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A grand indoor tennis stadium converted into an esports stage with blue and pink lights, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A shiny trophy on a pedestal with confetti and spotlights, no text"
+        },
+        {
+          "kalimat": 4,
+          "game": "Honor of Kings",
+          "prompt": "Two esports teams with headsets playing on a stage, generic faces, no text, no logo"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A scoreboard-style LED wall in an esports arena glowing in the dark, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A Jakarta skyline at night with a glowing stadium, no text"
+        }
+      ],
+      "caption": "4 tim Indonesia tampil sempurna di KIC 2026 Jakarta! 🔥 Di Honor of Kings International Championship 2026 di Tennis Indoor Stadium GBK, keempat wakil Indonesia menang di laga pembuka. Kagendra menang 3-1 atas TNT Tropang Alab, RRQ menang 3-2 atas Stallions, lalu Bigetron menang 3-1 atas Nongshim RedForce di hari kedua. Dominator by Nemesis juga ikut menang. Turnamen ini diikuti 16 tim dengan hadiah 1 juta dolar AS dan grand final 10 Januari 2027. Hasil terbaru bisa dicek di jadwal resmi turnamen. Kamu jagoin tim Indonesia yang mana? Tag temen satu squad HoK kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#esportsindonesia",
+        "#honorofkings",
+        "#kic2026",
+        "#rrq"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/kic-2026-kagendra-dan-rrq-bawa-indonesia-tampil-sempurna-di-hari-pembuka-20286"
+        },
+        {
+          "nama": "Esports.id (hari kedua)",
+          "url": "https://www.esports.id/read/kic-2026-bigetron-dan-dominator-menang-di-hari-kedua-indonesia-masih-tanpa-kekalahan-20293"
+        },
+        {
+          "nama": "Gimbot",
+          "url": "https://www.gimbot.com/hasil-kic-2026-hari-kedua-bigetron-dmt-menang/"
+        },
+        {
+          "nama": "Ligagame.tv",
+          "url": "https://www.ligagame.tv/turnamen/4-tim-indonesia-berburu-gelar-juara-dunia-honor-of-kings-simak-jadwal-lengkap-kic-2027"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Nonton siaran turnamen terasa lebih seru dengan headset yang nyaman."
+        }
+      ]
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Semua rank League of Legends direset ke Iron IV di Season 1 2027",
+      "ringkasan": "Riot menyiapkan League of Legends Season 1 2027: semua rank direset ke Iron IV, Kleptomancy kembali, build on-hit dirombak, dan ARAM Mayhem mendapat perubahan augment. Reveal penuh New Dawn dijanjikan awal Januari, tanggal rilis belum ada.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Semua rank LoL kembali ke Iron IV di 2027",
+        "tiga_detik": "Semua rank League of Legends direset ke Iron empat!",
+        "layar": "SEMUA RANK DIRESET!",
+        "visual": "tangga rank League of Legends"
+      },
+      "hook_layar": "SEMUA RANK DIRESET!",
+      "judul_cover": "*SEMUA RANK LOL* DIRESET KE *IRON IV*, KLEPTOMANCY BALIK LAGI!",
+      "skor_viral": 7,
+      "jam_posting": "12:00",
+      "durasi_detik": 32,
+      "naskah_vo": [
+        "Semua rank League of Legends direset ke Iron empat!",
+        "Ini bagian dari Season Satu dua ribu dua puluh tujuh.",
+        "Riot bilang perubahan besar datang di bulan Januari.",
+        "Runes Kleptomancy yang dulu populer bakal balik lagi.",
+        "Build on hit juga dirombak total.",
+        "Mode ARAM Mayhem ikut dapat perubahan augment.",
+        "Komunitas juga bisa voting buat balikin augment lama.",
+        "Soal New Dawn, Riot janji reveal penuhnya awal Januari.",
+        "Tanggal rilis New Dawn sendiri belum diumumkan.",
+        "Kamu siap push rank dari Iron? Tag temen main League!"
+      ],
+      "subtitle": [
+        "Semua rank League of Legends direset ke Iron IV!",
+        "Ini bagian dari Season 1 2027.",
+        "Riot bilang perubahan besar datang di bulan Januari.",
+        "Runes Kleptomancy yang dulu populer bakal balik lagi.",
+        "Build on-hit juga dirombak total.",
+        "Mode ARAM: Mayhem ikut dapat perubahan augment.",
+        "Komunitas juga bisa voting buat balikin augment lama.",
+        "Soal New Dawn, Riot janji reveal penuhnya awal Januari.",
+        "Tanggal rilis New Dawn sendiri belum diumumkan.",
+        "Kamu siap push rank dari Iron? Tag temen main League!"
+      ],
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SEMUA RANK DIRESET!",
+          "visual": "tangga rank"
+        },
+        {
+          "t": "0:05",
+          "teks": "SEASON 1 2027",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:11",
+          "teks": "KLEPTOMANCY BALIK",
+          "visual": "rune"
+        },
+        {
+          "t": "0:16",
+          "teks": "BUILD ON-HIT DIROMBAK",
+          "visual": "item"
+        },
+        {
+          "t": "0:21",
+          "teks": "ARAM MAYHEM BERUBAH",
+          "visual": "arena"
+        },
+        {
+          "t": "0:27",
+          "teks": "NEW DAWN: REVEAL JANUARI",
+          "visual": "kalender"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "League of Legends",
+          "prompt": "A glowing rank ladder with metal badges ascending in a dark arena, no text, no logo"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A fantasy battle arena with three lanes viewed from above, no text, no logo"
+        },
+        {
+          "kalimat": 3,
+          "game": "League of Legends",
+          "prompt": "A glowing rune circle floating over a fantasy battlefield, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A set of fantasy weapons and glowing items arranged on a dark table, no text, no logo"
+        },
+        {
+          "kalimat": 6,
+          "prompt": "A group of friends cheering at a PC gaming cafe, generic faces, no text"
+        },
+        {
+          "kalimat": 8,
+          "prompt": "A calendar page with the first week of January highlighted next to a PC, no text"
+        }
+      ],
+      "caption": "Semua rank LoL kembali ke Iron IV di 2027! 🔥 Riot menyiapkan League of Legends Season 1 2027 dan menurut laporan, semua pemain mulai lagi dari Iron IV. Runes Kleptomancy kembali, build on-hit dirombak, dan mode ARAM: Mayhem dapat perubahan augment, termasuk voting komunitas untuk memunculkan augment lama. Riot juga bilang reveal penuh New Dawn dilakukan awal Januari, tapi tanggal rilisnya belum diumumkan. Detail patch bisa berubah, jadi cek catatan patch resmi. Kamu bakal push rank dari Iron lagi? Tag temen main League kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#leagueoflegends",
+        "#lol",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/league-of-legends/news/lol-kleptomancy-items-aram-mayhem-changes-2027"
+        },
+        {
+          "nama": "Bleeding Cool",
+          "url": "https://bleedingcool.com/games/league-of-legends-teases-whats-coming-in-2027s-season-one/"
+        },
+        {
+          "nama": "Esportnow",
+          "url": "https://esportnow.gg/lol/news/league-of-legends-season-1-2027-changes"
+        },
+        {
+          "nama": "Oyun Gunlugu",
+          "url": "https://www.oyungunlugu.com/en/news/league-of-legends-2027-season-everyone-starts-at-iron-4"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Buat push rank di PC, mouse wireless ini nyaman dipakai buat sesi panjang."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Produser Tekken bilang ada proyek baru yang belum diumumkan",
+      "ringkasan": "Produser Tekken Naoya Yasuda menyebut serial ini berada di titik balik besar dan ada proyek di luar Tekken yang belum diumumkan sedang digarap. Bandai Namco belum merinci isinya; spekulasi Soul Calibur baru belum terkonfirmasi.",
+      "status_fakta": "resmi",
+      "judul_cover": "*PRODUSER TEKKEN* BOCORIN ADA *PROYEK BARU* BELUM DIUMUMKAN, FANS NEBAK SOUL CALIBUR!",
+      "hook_layar": "TEKKEN PUNYA RAHASIA BARU!",
+      "skor_viral": 7,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "game": "TEKKEN 8",
+          "n": 0,
+          "prompt": "Two fighters facing each other in a neon-lit arena with sparks, stylized, no text, no logo"
+        },
+        "lingkaran": {
+          "trailer": "TEKKEN 8",
+          "n": 0,
+          "prompt": "A fighting game arena with dramatic lighting, no text, no logo"
+        }
+      },
+      "caption": "Produser Tekken bilang ada proyek baru yang belum diumumkan! 🥊 Naoya Yasuda, produser Tekken, menyebut serial ini sedang berada di titik balik besar. Ia juga bilang ada proyek di luar Tekken yang belum diumumkan sedang digarap. Bandai Namco belum membuka detail apa pun, jadi itu bukan Tekken baru dan belum ada nama game atau tanggal rilis. Fans menebak-nebak soal Soul Calibur baru karena Soul Calibur VI rilis 2018, tapi ini murni spekulasi dan belum dikonfirmasi. Bandai Namco sebelumnya juga bilang konten Tekken 8 terus berlanjut. Kamu berharap proyek barunya game apa? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#tekken",
+        "#tekken8",
+        "#bandainamco",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Twisted Voxel",
+          "url": "https://twistedvoxel.com/tekken-producer-new-leadership-unannounced-projects/"
+        },
+        {
+          "nama": "TLDR Daily News",
+          "url": "https://tldrdailynews.com/news/technology/gaming/yasudas-2027-shift-sparks-fgc-speculation-over-tekkens-future-oee8xuktnd"
+        },
+        {
+          "nama": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-28-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Buat setup gaming di rumah, mouse wireless ini praktis buat PC dan laptop."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Going Medieval bisa tunggang kuda lewat test branch, update gratis menyusul",
+      "ringkasan": "Foxy Voxel menyebut dalam dev talk 28 Desember bahwa kuda sudah bisa dimainkan di test branch Going Medieval, dan akan hadir lewat update gratis untuk semua pemain setelah diuji.",
+      "status_fakta": "resmi",
+      "judul_cover": "*GOING MEDIEVAL* AKHIRNYA PUNYA *KUDA* YANG BISA DITUNGGANGI, UPDATE GRATIS!",
+      "hook_layar": "KUDA DI GOING MEDIEVAL!",
+      "skor_viral": 5,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "game": "Going Medieval",
+          "n": 0,
+          "prompt": "A medieval village on a snowy hill with a horse by a wooden fence, stylized, no text, no logo"
+        },
+        "lingkaran": {
+          "game": "Going Medieval",
+          "n": 2,
+          "prompt": "A horse standing near a wooden stable in warm sunlight, no text, no logo"
+        }
+      },
+      "caption": "Going Medieval akhirnya punya kuda! 🐎 Foxy Voxel menyebut dalam dev talk 28 Desember bahwa kuda sudah bisa dimainkan di test branch. Untuk mencoba lebih awal, pemain di Steam bisa pindah ke branch bernama 1.3 horses di tab Betas. Catatan patch menyebut hewan yang bisa ditunggangi termasuk kuda, bagal, keledai, sapi, rusa, dan beruang. Developer mengingatkan branch ini masih agak berbug, jadi backup save dulu dan jangan buka save dari branch ini di versi utama. Fitur ini akan masuk update resmi gratis untuk semua pemain setelah diuji dengan baik. Kamu mau tunggangin hewan apa dulu? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#goingmedieval",
+        "#infogame",
+        "#pcgaming",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Steam News: Going Medieval",
+          "url": "https://store.steampowered.com/news/app/1029780/view/759583093144161012"
+        },
+        {
+          "nama": "How To Video Game",
+          "url": "https://howtovideogame.com/gaming-news-december-28-2026/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Buat game bangun koloni yang santai, headset nyaman bikin sesi main lama lebih enak."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Rocket League kedatangan event The Lord of the Rings sampai 20 Januari",
+      "ringkasan": "Event crossover Rocket League x The Lord of the Rings berjalan 27 Desember 2026 sampai 20 Januari 2027. Tantangan event memberi hadiah gratis seperti Balrog Boost dan topper The One Ring, ada juga item berbayar di shop.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ROCKET LEAGUE* KEDATANGAN EVENT *THE LORD OF THE RINGS*, HADIAH GRATIS BANYAK!",
+      "hook_layar": "MIDDLE-EARTH MASUK ARENA!",
+      "skor_viral": 7,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "Rocket League",
+          "n": 0,
+          "prompt": "A stylized rocket-powered car on a fantasy battlefield arena with glowing fire and mountains, no text, no logo"
+        },
+        "lingkaran": {
+          "trailer": "Rocket League",
+          "n": 0,
+          "prompt": "A glowing golden ring floating above a dark fantasy landscape, no text, no logo"
+        }
+      },
+      "caption": "Rocket League kedatangan event The Lord of the Rings! 💍 Crossover ini berjalan dari 27 Desember 2026 pukul 4 sore PT sampai 20 Januari 2027. Lewat tantangan event, pemain bisa dapat hadiah gratis seperti The Balrog Boost, topper The One Ring dan Witch King, wheels Wheel of Lothlórien, serta judul pemain Return of the King. Ada juga sampai lima Lembas Crate dan satu Legendary Collection I Drop. Di shop tersedia item berbayar seperti Eye of Sauron Goal Explosion dan decal The One Ring, plus bundel dengan harga dalam credits. Daftar detail tantangan sebagian berasal dari situs penggemar, jadi cek langsung di dalam game. Hadiah mana yang paling kamu incar? Tulis di komentar dan tag temen mabar Rocket League!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#rocketleague",
+        "#lordoftherings",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Rocket League",
+          "url": "https://www.rocketleague.com/news/middle-earth-arrives-on-the-pitch-in-rocket-league-x-the-lord-of-the-rings"
+        },
+        {
+          "nama": "HappyGamer",
+          "url": "https://happygamer.com/rocket-league-lord-of-the-rings-event-2-201838/"
+        },
+        {
+          "nama": "Gaming Ideology",
+          "url": "https://www.gamingideology.com/rocket-league-lord-of-the-rings/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Buat main di PC, mouse wireless ini praktis dan nyaman buat sesi panjang."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Mod path tracing Final Fantasy VII Rebirth di PC pamer visual baru",
+      "ringkasan": "Modder bernama Catalyst memamerkan mod path tracing untuk Final Fantasy VII Rebirth di PC. Mod ini belum rilis, ditargetkan sebelum Final Fantasy VII Revelation pada 8 April 2027, dan dilaporkan jalan 60 fps di 4K DLSS Performance dengan RTX 5090.",
+      "status_fakta": "resmi",
+      "judul_cover": "*MOD PATH TRACING* BIKIN *FF7 REBIRTH* DI PC TAMPIL JAUH LEBIH REALISTIS!",
+      "hook_layar": "FF7 REBIRTH JADI LEBIH REAL!",
+      "skor_viral": 6,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "game": "FINAL FANTASY VII REBIRTH",
+          "n": 0,
+          "prompt": "A glowing futuristic city at night with realistic reflections and light rays, no text, no logo"
+        },
+        "lingkaran": {
+          "game": "FINAL FANTASY VII REBIRTH",
+          "n": 3,
+          "prompt": "A close-up of a graphics card with glowing lights in a dark PC case, no text, no logo"
+        }
+      },
+      "caption": "FF7 Rebirth di PC bisa tampil jauh lebih realistis! ✨ Modder bernama Catalyst memamerkan mod path tracing untuk Final Fantasy VII Rebirth. Mod ini memakai hardware path tracing, NVIDIA Ray Reconstruction, dan RTXDI. Menurut laporan, tes di RTX 5090 dan i7 13700K menghasilkan sekitar 60 fps di 4K dengan DLSS Performance. Ia juga menambah Fire Orb yang bisa dipanggil untuk menerangi area gelap. Mod ini belum rilis dan ditargetkan sebelum Final Fantasy VII Revelation pada 8 April 2027, sementara kebutuhan VRAM masih dioptimalkan. Kamu bakal coba kalau udah rilis? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#ff7rebirth",
+        "#finalfantasy",
+        "#pcgaming",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Wccftech",
+          "url": "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-dark-areas-fire-orb-rt-shadows/"
+        },
+        {
+          "nama": "PC Central",
+          "url": "https://pccentral.net/final-fantasy-vii-rebirth-path-tracing-mod-nvidia-ray-reconstruction/"
+        },
+        {
+          "nama": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23763-final-fantasy-vii-rebirth-an-impressive-path-tracing-mod-unveiled"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP",
+          "alasan": "Buat setup PC gaming kamu, mouse wireless ini praktis dipakai di meja."
+        }
+      ]
+    },
+    {
+      "format": "foto",
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "Annihilated, RPG roguelite berbasis cerita, tembus 100 ribu kopi",
+      "ringkasan": "Annihilated, RPG roguelite deckbuilder berbasis cerita yang rilis 10 November 2026, terjual lebih dari 100.000 kopi dalam sekitar enam minggu. Game ini finalis Steam Awards kategori Outstanding Story-Rich Game.",
+      "status_fakta": "resmi",
+      "judul_cover": "*ANNIHILATED* TEMBUS *100 RIBU KOPI* DALAM 6 MINGGU, RPG ROGUELITE BERBASIS CERITA!",
+      "hook_layar": "100 RIBU KOPI TERJUAL!",
+      "skor_viral": 6,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "game": "Annihilated",
+          "n": 0,
+          "prompt": "A dark fantasy dungeon with glowing cards floating in the air, no text, no logo"
+        },
+        "lingkaran": {
+          "game": "Annihilated",
+          "n": 2,
+          "prompt": "A lone hero silhouette holding a lantern in a ruined hall, no text, no logo"
+        }
+      },
+      "caption": "RPG indie ini diam-diam tembus 100 ribu kopi! 🃏 Annihilated, game RPG roguelite deckbuilder berbasis cerita, dilaporkan terjual lebih dari 100.000 kopi sekitar enam minggu setelah rilis pada 10 November 2026. Pengembang dan publishernya mengumumkan angka ini lewat pengumuman di Steam. Satu laporan menyebut game ini sempat menjual sekitar 50 ribu kopi di minggu pertama. Annihilated juga masuk finalis Steam Awards 2026 di kategori Outstanding Story-Rich Game, dengan voting yang ditutup 2 Januari. Cocok buat kamu yang suka game kartu dengan cerita gelap. Kamu udah coba game indie apa tahun ini? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#annihilated",
+        "#indiegame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "RPG Site",
+          "url": "https://www.rpgsite.net/news/22007-dungeon-exploration-rpg-annihilated-has-sold-over-100k-copies-steam-pc"
+        },
+        {
+          "nama": "COGconnected",
+          "url": "https://cogconnected.com/2026/12/annihilated-sold-over-100000-units-just-six-weeks-after-launch/"
+        },
+        {
+          "nama": "Noisy Pixel",
+          "url": "https://noisypixel.net/annihilated-100000-units-sold-physical-soundtrack/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ",
+          "alasan": "Buat game cerita yang penuh dialog dan musik, headset nyaman bikin suasananya lebih terasa."
+        }
+      ]
+    }
+  ]
+}
