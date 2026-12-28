@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 12,
+    "antri": 10,
     "jalan": 0,
     "kelar": 0
   },
@@ -26,9 +26,9 @@
       "t": "2026-12-29T06:09:40+07:00"
     },
     "detektif": {
-      "status": "kerja",
-      "aktivitas": "Cek fakta tiap kandidat",
-      "t": "2026-12-29T06:09:40+07:00"
+      "status": "selesai",
+      "aktivitas": "10 lolos, 18 dibuang (basi/1 sumber/berulang)",
+      "t": "2026-12-29T06:10:45+07:00"
     },
     "narator": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-29T06:05:56+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "kerja",
+      "aktivitas": "Ranking skor viral dan hook 3 lapis",
+      "t": "2026-12-29T06:10:45+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -192,6 +192,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T06:10:45+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking skor viral dan hook 3 lapis"
+    },
+    {
+      "t": "2026-12-29T06:10:45+07:00",
+      "agen": "detektif",
+      "pesan": "10 lolos, 18 dibuang (basi/1 sumber/berulang)"
+    },
     {
       "t": "2026-12-29T06:09:40+07:00",
       "agen": "detektif",
@@ -481,18 +491,8 @@
       "t": "2026-12-28T06:32:20+07:00",
       "agen": "studio",
       "pesan": "Render video 1/10: RRQ buka VCT Pacific Kickoff 2027 "
-    },
-    {
-      "t": "2026-12-28T06:32:16+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-28"
-    },
-    {
-      "t": "2026-12-28T06:32:16+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-29T06:09:40+07:00",
+  "updated_at": "2026-12-29T06:10:45+07:00",
   "kesimpulan_t": "2026-12-29T05:10:45+07:00"
 }
