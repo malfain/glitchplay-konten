@@ -144,8 +144,8 @@
     },
     "mh_studio": {
       "status": "selesai",
-      "aktivitas": "Short jadi: Jangan Hitung Mundur Tahun Baru Sendirian",
-      "t": "2026-12-28T12:08:51+07:00"
+      "aktivitas": "Cerita panjang jadi: Paket untuk Mbak Sari",
+      "t": "2026-12-28T14:45:35+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -194,6 +194,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T14:45:35+07:00",
+      "agen": "mh_studio",
+      "pesan": "Cerita panjang jadi: Paket untuk Mbak Sari"
+    },
     {
       "t": "2026-12-28T13:38:42+07:00",
       "agen": "editor",
@@ -488,13 +493,8 @@
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "copywriter",
       "pesan": "Caption & hashtag 10 item siap"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "narator",
-      "pesan": "5 naskah reel & 5 postingan siap"
     }
   ],
-  "updated_at": "2026-12-28T13:38:42+07:00",
+  "updated_at": "2026-12-28T14:45:35+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }

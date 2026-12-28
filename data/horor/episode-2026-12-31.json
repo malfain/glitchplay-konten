@@ -309,10 +309,7 @@
       ]
     }
   ],
-  "thumb": {
-    "teks": "JANGAN BUKA *PINTUNYA!*",
-    "kutipan": "Paket untukmu"
-  },
+  "thumb": "video/horor/episode-2026-12-31.png",
   "akhir": {
     "big": "Kalau ada yang mengetuk jam dua... kamu *buka* nggak?",
     "channel": "Glitchplay Mistis",
@@ -344,5 +341,8 @@
       "Tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi; hantu hanya sekilas, narator tidak close-up",
       "Judul YouTube <100 huruf, made_for_kids false; tema kos berbeda dari KKN (17 Des) dan jembatan (24 Des)"
     ]
-  }
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-31/mistis-episode-2026-12-31-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-31/mistis-episode-2026-12-31-tiktok.mp4",
+  "video_durasi": 461.92
 }
