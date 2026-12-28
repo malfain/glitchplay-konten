@@ -344,5 +344,13 @@
   },
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-31/mistis-episode-2026-12-31-youtube.mp4",
   "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-episode-2026-12-31/mistis-episode-2026-12-31-tiktok.mp4",
-  "video_durasi": 461.92
+  "video_durasi": 461.92,
+  "postdun": {
+    "post": "e2d06097-45c2-48d3-bfbd-a02352bfcc39",
+    "channel": "d2960f68-2153-45c3-b8fe-e1b033be1d60",
+    "t": "2026-12-28T18:33:00+07:00",
+    "status": "terjadwal",
+    "jam": "2026-12-31T21:00:00+07:00",
+    "media": "d005ec26-615c-40aa-ad22-363d4dda7d0c"
+  }
 }
