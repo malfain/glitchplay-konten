@@ -69,8 +69,8 @@
     },
     "editor": {
       "status": "selesai",
-      "aktivitas": "Cek 28 Des: lihat ringkasan jadwal",
-      "t": "2026-12-28T07:36:43+07:00"
+      "aktivitas": "10 foto + 2 reel IG terjadwal",
+      "t": "2026-12-28T13:38:42+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -194,6 +194,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T13:38:42+07:00",
+      "agen": "editor",
+      "pesan": "10 foto + 2 reel IG terjadwal"
+    },
     {
       "t": "2026-12-28T12:56:54+07:00",
       "agen": "gk_animator",
@@ -488,13 +493,8 @@
       "t": "2026-12-28T06:12:30+07:00",
       "agen": "narator",
       "pesan": "5 naskah reel & 5 postingan siap"
-    },
-    {
-      "t": "2026-12-28T06:12:30+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
     }
   ],
-  "updated_at": "2026-12-28T12:56:54+07:00",
+  "updated_at": "2026-12-28T13:38:42+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }

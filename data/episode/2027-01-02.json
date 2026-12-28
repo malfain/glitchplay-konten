@@ -418,5 +418,11 @@
   ],
   "poster": "video/episode/2027-01-02.jpg",
   "video_durasi": 450.17,
-  "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2027-01-02/glitchplay-kids-2027-01-02.mp4"
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/episode-2027-01-02/glitchplay-kids-2027-01-02.mp4",
+  "postdun": {
+    "post": "2b844e1d-8363-48d3-9c10-8506b3881254",
+    "t": "2026-12-28T13:35:00+07:00",
+    "status": "terjadwal",
+    "jam": "2027-01-02T21:00:00+07:00"
+  }
 }

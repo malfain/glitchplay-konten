@@ -738,7 +738,13 @@
       "foto_slides": [
         "video/2026-12-27/06-ceo-saber-remake-kotor-dulu-kebesaran-bu.jpg",
         "video/2026-12-27/06-ceo-saber-remake-kotor-dulu-kebesaran-bu-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "c19c4198-0e8b-4f83-8ea5-eef4af67e989",
+        "t": "2026-12-28T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -797,7 +803,13 @@
       "foto_slides": [
         "video/2026-12-27/07-arknights-endfield-siapkan-siaran-annive.jpg",
         "video/2026-12-27/07-arknights-endfield-siapkan-siaran-annive-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "c3c9bc5b-b4ce-4665-843d-ec5c8c74f08a",
+        "t": "2026-12-28T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T21:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -856,7 +868,13 @@
       "foto_slides": [
         "video/2026-12-27/08-game-fighting-type-lumina-tembus-800-000.jpg",
         "video/2026-12-27/08-game-fighting-type-lumina-tembus-800-000-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "0576d78e-34cb-4ea5-a736-4cc852c2c1e3",
+        "t": "2026-12-28T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-28T22:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -911,7 +929,13 @@
       "foto_slides": [
         "video/2026-12-27/09-maherco-jadi-streamer-kick-paling-banyak.jpg",
         "video/2026-12-27/09-maherco-jadi-streamer-kick-paling-banyak-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "262fcf10-6128-42f3-b7c6-3cd4f98d1b1a",
+        "t": "2026-12-28T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T07:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -962,7 +986,13 @@
       "foto_slides": [
         "video/2026-12-27/10-entergram-umumkan-game-konsol-dari-manga.jpg",
         "video/2026-12-27/10-entergram-umumkan-game-konsol-dari-manga-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "e81497d8-9a07-42af-b06f-8236886b01f6",
+        "t": "2026-12-28T13:45:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T10:00:00+07:00"
+      }
     }
   ]
 }

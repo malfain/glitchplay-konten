@@ -547,10 +547,11 @@
         }
       ],
       "postdun": {
-        "t": "2026-12-28T07:40:00+07:00",
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "Adegan layar HP menampilkan UI game palsu bertulisan acak (bukan game yang dibahas)"
+        "post": "e441f92e-fad9-4785-92c0-8945875108d9",
+        "t": "2026-12-28T13:55:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T22:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-04-update-drag-drive-simulator-v1-2-1-dipre.mp4",
       "poster": "video/2026-12-28/04-update-drag-drive-simulator-v1-2-1-dipre.jpg",
@@ -678,10 +679,11 @@
         }
       ],
       "postdun": {
-        "t": "2026-12-28T07:40:00+07:00",
-        "status": "render ulang",
-        "ulang": 1,
-        "alasan": "Dua adegan layar HP menampilkan UI game palsu dengan tulisan acak"
+        "post": "d12b741b-0fdc-42d8-8722-d0c796be018a",
+        "t": "2026-12-28T13:55:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T08:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-28/glitch-05-jukir-pak-ogah-simulator-rilis-di-androi.mp4",
       "poster": "video/2026-12-28/05-jukir-pak-ogah-simulator-rilis-di-androi.jpg",
@@ -745,7 +747,13 @@
       "foto_slides": [
         "video/2026-12-28/06-sideshow-dan-rockstar-garap-figur-resmi.jpg",
         "video/2026-12-28/06-sideshow-dan-rockstar-garap-figur-resmi-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "45fe20ae-5ece-40a3-9cbe-dc7fd3926794",
+        "t": "2026-12-28T13:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -804,7 +812,13 @@
       "foto_slides": [
         "video/2026-12-28/07-ever-fables-petualangan-dongeng-gelap-da.jpg",
         "video/2026-12-28/07-ever-fables-petualangan-dongeng-gelap-da-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "4619d63e-73ac-4440-9965-46b44a5da8a9",
+        "t": "2026-12-28T13:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -863,7 +877,13 @@
       "foto_slides": [
         "video/2026-12-28/08-trails-beyond-the-horizon-ii-diumumkan-u.jpg",
         "video/2026-12-28/08-trails-beyond-the-horizon-ii-diumumkan-u-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "85af0c77-b362-4615-a8cb-67a2dcefb14c",
+        "t": "2026-12-28T13:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T20:30:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -914,7 +934,13 @@
       "foto_slides": [
         "video/2026-12-28/09-romance-of-the-three-kingdoms-xv-diumumk.jpg",
         "video/2026-12-28/09-romance-of-the-three-kingdoms-xv-diumumk-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "095b15c1-1245-4fa5-9e03-49b00e9ece98",
+        "t": "2026-12-28T13:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T07:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -935,7 +961,7 @@
           "prompt": "A retro fighter jet pixel-art style spaceship firing bullets in a starry sky, no text, no logo"
         }
       },
-      "caption": "Shoot em up legendaris balik lagi! 🛩️ MOSS mengumumkan Raiden I-II-DX Collection pada 24 Desember 2026 lewat akun resmi @moss_raiden, lengkap dengan teaser trailer. Judulnya masih sementara. Isinya sembilan versi dari tiga game tahun 90-an: Raiden, Raiden II, dan Raiden DX, termasuk versi Jepang dan luar negeri, dan dua di antaranya versi baru yang belum dijelaskan. Ada juga Gallery Mode berisi materi pengembangan dan Sound Player. H2 Interactive bakal jadi publisher di luar Jepang. Platform, harga, dan tanggal rilis belum diumumkan. Kamu pernah main Raiden di arcade? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "caption": "Shoot em up legendaris balik lagi! 🛩️ MOSS mengumumkan Raiden I-II-DX Collection pada 24 Desember 2026 lewat akun resmi mereka, lengkap dengan teaser trailer. Judulnya masih sementara. Isinya sembilan versi dari tiga game tahun 90-an: Raiden, Raiden II, dan Raiden DX, termasuk versi Jepang dan luar negeri, dan dua di antaranya versi baru yang belum dijelaskan. Ada juga Gallery Mode berisi materi pengembangan dan Sound Player. H2 Interactive bakal jadi publisher di luar Jepang. Platform, harga, dan tanggal rilis belum diumumkan. Kamu pernah main Raiden di arcade? Tulis di komentar!\n\n🛒 Produk yang dibahas ada di link bio.",
       "hashtags": [
         "#raiden",
         "#shmup",
@@ -969,7 +995,13 @@
       "foto_slides": [
         "video/2026-12-28/10-raiden-i-ii-dx-collection-diumumkan-moss.jpg",
         "video/2026-12-28/10-raiden-i-ii-dx-collection-diumumkan-moss-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d4d011ff-8983-47b3-95d2-de340a8ad2fc",
+        "t": "2026-12-28T13:50:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T10:00:00+07:00"
+      }
     }
   ]
 }
