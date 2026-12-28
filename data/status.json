@@ -139,8 +139,8 @@
     },
     "mh_penulis": {
       "status": "selesai",
-      "aktivitas": "Short 2026-12-29 Jangan Hitung Mundur Tahun Baru Sendirian",
-      "t": "2026-12-28T10:10:02+07:00"
+      "aktivitas": "Cerita panjang 2026-12-31 Paket untuk Mbak Sari",
+      "t": "2026-12-28T10:11:18+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -149,8 +149,8 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "cek lolos short 2026-12-29",
-      "t": "2026-12-28T10:10:02+07:00"
+      "aktivitas": "cek lolos short 2026-12-29 + episode 2026-12-31",
+      "t": "2026-12-28T10:11:18+07:00"
     },
     "mh_riset": {
       "status": "selesai",
@@ -194,6 +194,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-28T10:11:18+07:00",
+      "agen": "mh_editor",
+      "pesan": "cek lolos short 2026-12-29 + episode 2026-12-31"
+    },
+    {
+      "t": "2026-12-28T10:11:18+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Cerita panjang 2026-12-31 Paket untuk Mbak Sari"
+    },
     {
       "t": "2026-12-28T10:10:02+07:00",
       "agen": "mh_editor",
@@ -483,18 +493,8 @@
       "t": "2026-12-28T05:10:06+07:00",
       "agen": "yt_qc",
       "pesan": "[Anak] QC 2 konten anak"
-    },
-    {
-      "t": "2026-12-28T05:10:06+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] 2 naskah siap"
-    },
-    {
-      "t": "2026-12-28T05:09:39+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Anak] Tulis naskah bintang laut & magnet"
     }
   ],
-  "updated_at": "2026-12-28T10:10:02+07:00",
+  "updated_at": "2026-12-28T10:11:18+07:00",
   "kesimpulan_t": "2026-12-28T06:12:30+07:00"
 }

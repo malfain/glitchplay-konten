@@ -1,0 +1,348 @@
+{
+  "jenis": "panjang",
+  "versi": 2,
+  "tanggal": "2026-12-31",
+  "tayang": "2026-12-31T21:00:00+07:00",
+  "judul": "Paket untuk Mbak Sari",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Suara perempuan di balik pintu dibacakan lembut, lirih, dan sedih. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "bagian": [
+    {
+      "nama": "Kamar nomor enam",
+      "baris": [
+        {
+          "adegan": "kos_siang",
+          "param": {
+            "papan": "DISEWAKAN|KAMAR 6|Rp300rb/bln"
+          },
+          "teks": "Bulan lalu aku pindah ke kos dua lantai di pinggir kota. Sampai sekarang aku nggak berani membukakan pintu untuk tukang paket."
+        },
+        {
+          "adegan": "ibu_kos",
+          "teks": "Ibu kos menyerahkan kunci sambil menatapku lama. Nak, kalau malam ada yang mengantar paket, jangan diterima ya. Kecuali dia sebut namamu."
+        },
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "tidur"
+          },
+          "teks": "Kamarnya kecil tapi bersih. Kasur besi, kipas tua, jam dinding yang berdetak keras. Aku langsung rebahan karena capek angkat kardus."
+        },
+        {
+          "adegan": "lorong",
+          "param": {
+            "nomor_ujung": "7"
+          },
+          "teks": "Dari lorong lantai dua terdengar suara radio pelan. Penghuni lain kelihatannya ramah. Kos ini terasa tenang. Terlalu tenang, malah."
+        },
+        {
+          "adegan": "teras_malam",
+          "param": {
+            "hujan": true
+          },
+          "teks": "Sore itu aku kenalan dengan tiga penghuni lain di teras. Mereka ramah, tapi tiap kali aku sebut nomor kamarku, mereka saling pandang dan buru-buru ganti topik."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "param": {
+            "hujan": true
+          },
+          "teks": "Malam pertama aku tidur nyenyak. Jam dinding berdetak, hujan turun pelan, dan aku nggak mendengar apa pun lagi sampai pagi."
+        }
+      ]
+    },
+    {
+      "nama": "Ketukan pertama",
+      "baris": [
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Malam kedua, jam dua pagi, aku terbangun. Ada yang mengetuk pintu. Tiga kali, pelan, sopan sekali.",
+          "beat": [
+            "ketuk"
+          ]
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Aku diam. Dari balik pintu terdengar suara perempuan, lembut. Paket untuk Mbak Sari. Kamar enam, ya."
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Aku bilang, salah alamat, Mbak. Namaku bukan Sari. Hening lama sekali. Lalu bayangan dua kaki bergeser pergi dari celah bawah pintu.",
+          "beat": [
+            "kaki_bawah_pintu"
+          ]
+        },
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "begadang"
+          },
+          "teks": "Paginya aku tanya tetangga di dapur. Dia pura-pura sibuk mengaduk teh. Tangannya gemetar. Katanya, kamu belum diantar apa-apa, kan?",
+          "beat": [
+            "gemetar"
+          ]
+        },
+        {
+          "adegan": "ibu_kos",
+          "teks": "Ibu kos cuma menghela napas dan menyapu lebih keras. Pokoknya jangan diterima, Nak. Sari sudah lama nggak di sini."
+        }
+      ]
+    },
+    {
+      "nama": "Makin dekat",
+      "baris": [
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Malam ketiga jam yang sama. Ketukan yang sama, tapi kali ini lebih pelan, seperti takut membangunkanku.",
+          "beat": [
+            "ketuk"
+          ]
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Paket untuk Mbak Sari. Katanya dari ibu. Sudah lama sekali belum sampai. Suaranya terdengar capek, hampir menangis.",
+          "beat": [
+            "tangis"
+          ]
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Aku coba cerita ke teman lewat telepon. Dia ketawa dan bilang, ya udah, nggak usah dibuka. Gampang, kan? Tapi dia nggak mendengar betapa sedihnya suara itu."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Aku menutup telinga dengan bantal, tapi suaranya tetap terdengar jelas. Malam keempat, ketukannya sudah tepat di dekat telingaku.",
+          "beat": [
+            "tutup_telinga"
+          ]
+        },
+        {
+          "adegan": "lorong",
+          "teks": "Aku keluar kamar siang itu dan melihat lorongnya. Di depan pintuku ada bekas tapak kaki basah. Telanjang, kecil, mengarah ke dalam kamarku.",
+          "beat": [
+            "langkah"
+          ]
+        },
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "begadang"
+          },
+          "teks": "Aku pasang lampu terang dan menyalakan kipas sekencang-kencangnya. Tapi jam dua pagi, semua tetap berhenti. Lampunya padam sendiri.",
+          "beat": [
+            "padam"
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Cerita Sari",
+      "baris": [
+        {
+          "adegan": "kenangan",
+          "teks": "Malam kelima aku nggak tahan. Aku tanya ibu kos langsung, dan akhirnya beliau cerita sambil menunduk."
+        },
+        {
+          "adegan": "kenangan",
+          "param": {
+            "kenangan": true
+          },
+          "teks": "Dulu ada anak kos bernama Sari, tinggal di kamar enam. Tiap hari dia menunggu kiriman dari ibunya di kampung."
+        },
+        {
+          "adegan": "kenangan",
+          "teks": "Suatu malam dia menunggu di depan pintu sampai ketiduran. Paketnya datang keesokan harinya, tapi Sari sudah nggak ada di kamar."
+        },
+        {
+          "adegan": "ibu_kos",
+          "teks": "Sejak itu tiap tengah malam ada yang mengetuk. Paketnya nggak pernah ada, tapi ia selalu menunggu seseorang membukakan pintu."
+        },
+        {
+          "adegan": "ibu_kos",
+          "teks": "Ibu kos bilang, makanya nggak boleh dibuka. Sekali dibuka, dia merasa ada yang menerima. Dan dia nggak akan mau berhenti."
+        }
+      ]
+    },
+    {
+      "nama": "Malam keenam",
+      "pisah": true,
+      "baris": [
+        {
+          "adegan": "jendela",
+          "teks": "Hari itu aku duduk lama di dekat jendela, menatap lorong dari balik gorden. Kosnya sepi. Cuma bunyi jam dinding yang terdengar dari kamarku sendiri."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "param": {
+            "mode": "begadang"
+          },
+          "teks": "Malam keenam aku bertekad nggak membuka. Aku duduk di tepi kasur, memeluk lutut, menatap pintu dari kejauhan."
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Jam dua tepat. Tiga ketukan. Paket untuk Mbak Sari. Tolong, Mbak. Sudah tiga tahun belum ada yang menerima.",
+          "beat": [
+            "ketuk"
+          ]
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Aku menangis dalam diam. Suaranya begitu sedih. Dan aku sadar, aku nggak bisa membiarkannya menunggu selamanya.",
+          "beat": [
+            "jantung"
+          ]
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Pelan-pelan aku berdiri. Tanganku gemetar waktu memegang kunci. Dari celah pintu, bayangan dua kaki itu masih ada di sana.",
+          "beat": [
+            "kunci",
+            "kaki_bawah_pintu"
+          ]
+        },
+        {
+          "adegan": "lorong",
+          "teks": "Aku buka pintunya. Di lorong ada bungkusan kecil terbungkus kertas cokelat, dan sekilas gaun putih menjauh di ujung lorong.",
+          "beat": [
+            "muncul"
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Isi bungkusan",
+      "baris": [
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "begadang"
+          },
+          "teks": "Aku bawa bungkusan itu ke ibu kos pagi-pagi. Beliau membukanya dengan tangan gemetar. Isinya surat-surat lama dan kain batik."
+        },
+        {
+          "adegan": "ibu_kos",
+          "teks": "Di dalamnya ada tulisan tangan ibunya Sari. Nak, pulang ya. Ibu nggak marah. Ibu cuma kangen. Ibu kos menangis lama."
+        },
+        {
+          "adegan": "teras_siang",
+          "teks": "Siangnya, ibu kos menelepon keluarga Sari di kampung. Katanya, malam itu ketukan pintu berhenti. Kami semua lega."
+        },
+        {
+          "adegan": "lorong",
+          "param": {
+            "nomor_ujung": "7"
+          },
+          "teks": "Sore itu penghuni lain berkumpul di lorong, membawa sepiring gorengan. Mereka bilang makasih, dan baru kali itu mereka berani menatap pintu kamar enam."
+        },
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "tidur"
+          },
+          "teks": "Malam ketujuh kamarku sunyi. Nggak ada ketukan. Aku tidur sampai pagi, dan pertama kali merasa nggak dijaga siapa pun."
+        },
+        {
+          "adegan": "kos_siang",
+          "teks": "Seminggu kemudian aku sudah hampir lupa. Ibu kos bahkan tersenyum waktu menyapu halaman. Kosnya terasa hangat lagi."
+        }
+      ]
+    },
+    {
+      "nama": "Paket kedua",
+      "baris": [
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Tapi malam ini, jam dua pagi, ada ketukan lagi. Tiga kali. Aku langsung membeku di balik selimut.",
+          "beat": [
+            "ketuk"
+          ]
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Suaranya bukan suara yang kemarin. Lebih pelan, lebih dingin. Paket untuk Mbak yang baru, katanya. Kamar enam, ya.",
+          "beat": [
+            "kaki_bawah_pintu"
+          ]
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Aku nekat mengintip lewat celah pintu. Ada bungkusan cokelat. Di atasnya tertulis namaku, dengan tulisan tangan ibuku sendiri."
+        },
+        {
+          "adegan": "kamar",
+          "param": {
+            "mode": "begadang",
+            "jam": [
+              2,
+              0
+            ]
+          },
+          "teks": "Bungkusan itu nggak kusentuh. Aku mundur pelan ke kasur, dan jam dinding tiba-tiba berhenti berdetak tepat di angka dua."
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Paginya aku telepon ibu dan tanya apa dia mengirim sesuatu. Ibuku bingung. Katanya, Ibu nggak kirim apa-apa, Nak. Kenapa?"
+        },
+        {
+          "adegan": "pintu_kamar",
+          "teks": "Ketukan itu kembali terdengar, kali ini dari dalam kamarku, tepat di belakang punggungku. Dan suara berbisik lirih memanggilku.",
+          "beat": [
+            "ketuk",
+            "bisik"
+          ]
+        },
+        {
+          "adegan": "kamar_gelap",
+          "teks": "Terima kasih sudah membukakan pintu kemarin, Mbak. Sekarang giliranku menunggu. Mbak jangan ke mana-mana, ya. Aku sudah bawa paketnya.",
+          "beat": [
+            {
+              "jenis": "muncul",
+              "kata": "paketnya",
+              "akhir": true,
+              "detik": 0.7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "teks": "JANGAN BUKA *PINTUNYA!*",
+    "kutipan": "Paket untukmu"
+  },
+  "akhir": {
+    "big": "Kalau ada yang mengetuk jam dua... kamu *buka* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap Kamis malam",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Paket untuk Mbak Sari 😨 Jangan Buka Pintu Jam 2 Pagi | Cerita Horor Kos",
+    "deskripsi": "Anak kos baru di kamar nomor enam dikunjungi pengantar paket yang selalu datang jam dua pagi. Ibu kos sudah memperingatkan, tapi ada yang menunggu terlalu lama.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #horoskos #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "horor kos",
+      "cerita seram",
+      "cerita fiksi",
+      "malam jumat"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Tiap jam 2 pagi ada yang mengetuk dan mengantar paket untuk orang lain. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani buka pintunya?\n\n#ceritahoror #horor #ceritaseram #horoskos #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "785 kata, 41 baris, 7 bagian, tepat satu pisah:true (Malam keenam), blok thumb ada",
+      "Semua adegan/param/beat ada di tabel; plot orisinal baru, bukan kompilasi Short; tanpa gore/SARA/agama/nama nyata",
+      "Tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi; hantu hanya sekilas, narator tidak close-up",
+      "Judul YouTube <100 huruf, made_for_kids false; tema kos berbeda dari KKN (17 Des) dan jembatan (24 Des)"
+    ]
+  }
+}

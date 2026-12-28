@@ -1,6 +1,30 @@
 {
   "videos": [
     {
+      "id": "episode-2026-12-31",
+      "file": "data/horor/episode-2026-12-31.json",
+      "jenis": "panjang",
+      "tanggal": "2026-12-31",
+      "judul": "Paket untuk Mbak Sari",
+      "tayang": "2026-12-31T21:00:00+07:00",
+      "youtube": {
+        "judul": "Paket untuk Mbak Sari 😨 Jangan Buka Pintu Jam 2 Pagi | Cerita Horor Kos",
+        "deskripsi": "Anak kos baru di kamar nomor enam dikunjungi pengantar paket yang selalu datang jam dua pagi. Ibu kos sudah memperingatkan, tapi ada yang menunggu terlalu lama.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap Kamis malam.\n\n#ceritahoror #horor #ceritaseram #horoskos #fiksi",
+        "tags": [
+          "cerita horor",
+          "horor indonesia",
+          "horor kos",
+          "cerita seram",
+          "cerita fiksi",
+          "malam jumat"
+        ],
+        "made_for_kids": false
+      },
+      "tiktok": {
+        "caption": "Tiap jam 2 pagi ada yang mengetuk dan mengantar paket untuk orang lain. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani buka pintunya?\n\n#ceritahoror #horor #ceritaseram #horoskos #fiksi #fyp"
+      }
+    },
+    {
       "id": "2026-12-29",
       "file": "data/horor/2026-12-29.json",
       "jenis": "short",
