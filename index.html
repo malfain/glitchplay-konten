@@ -991,7 +991,7 @@ function renderItem(it, n, ctx) {
       const m = document.createElement("div");
       m.className = "mfk";
       m.innerHTML = "👤 Saat upload di YouTube Studio, pilih <b>“Tidak, ini tidak dibuat untuk anak-anak”</b>.<br>🤖 Video ini pakai ilustrasi AI: di bagian <b>“Konten yang diubah”</b> pilih <b>Ya</b>." +
-        (it.episode ? "<br>📂 Masukkan ke playlist <b>“" + (String(it.musim) === "3" ? "Kisah Para Nabi" : String(it.musim) === "2" ? "Perjalanan Menuju Akhirat" : "Kisah Nabi Muhammad ﷺ") + "”</b> supaya penonton lanjut ke episode berikutnya." : "");
+        (it.episode ? "<br>📂 Masukkan ke playlist <b>“" + ({ 2: "Perjalanan Menuju Akhirat", 3: "Kisah Para Nabi", 4: "Kisah Wanita Sufi", 5: "Kisah Para Sufi", 6: "Kisah Hikmah Abu Nawas" }[String(it.musim)] || "Kisah Nabi Muhammad ﷺ") + "”</b> supaya penonton lanjut ke episode berikutnya." : "");
       el.appendChild(m);
     }
     if (y.made_for_kids) {

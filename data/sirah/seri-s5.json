@@ -1,0 +1,371 @@
+{
+  "judul_seri": "Kisah Para Sufi",
+  "musim": 5,
+  "label_eps": "Para Sufi Eps",
+  "episode_terakhir": 0,
+  "catatan": "Season 5 channel Glitchplay (user, 29 Des 2026), mulai setelah Season 4 'Kisah Wanita Sufi' tamat: kisah para zuhhad dan sufi laki-laki generasi awal yang paling terdokumentasi, urut waktu dari Hasan al-Bashri (w. 110 H) sampai Syekh 'Abdul Qadir al-Jilani (w. 561 H). Nomor episode mulai dari 1 lagi; judul video memakai 'Para Sufi Eps <n>'. Tiap item `episode` berupa objek {nomor, tokoh, judul, inti, rujukan, status_riwayat}. SUMBER sama dengan Season 4: kitab biografi klasik (Siyar A'lam an-Nubala', Hilyatul Auliya', Shifat ash-Shafwah, Tarikh Baghdad, Wafayat al-A'yan, ar-Risalah al-Qusyairiyyah) dan kajian tepercaya, cek di minimal 2 sumber. Kisah dari hagiografi akhir ('Aththar, kitab manaqib) = 'dikisahkan…'. Karomah bersanad lemah ditinggalkan atau 'menurut sebagian riwayat'. Tokoh/topik yang terutama kontroversial (syathahat Abu Yazid, al-Hallaj, wahdatul wujud) tidak dipakai. Syair 'Ya 'Abidal Haramain' (Ibnu al-Mubarak kepada Fudhail) tidak dipakai karena sanadnya bermasalah. VISUAL: para tokoh tidak pernah digambar (tanpa sosok, siluet, bayangan, wajah); hanya cahaya, benda, dan tempat. Orang lain (penduduk, pasukan, pelayat) boleh siluet kecil gelap di kejauhan hanya pada kalimat tentang mereka, tidak pada kalimat tentang sang tokoh. Tidak ada sosok berjubah putih, prompt tanpa kata 'white'.",
+  "episode": [
+    {
+      "nomor": 1,
+      "tokoh": "Hasan al-Bashri",
+      "judul": "Anak Pelayan Ummu Salamah yang Jadi Imam Bashrah",
+      "inti": "Lahir di Madinah tahun 21 H; ibunya, Khairah, pelayan Ummu Salamah r.a.; tumbuh di tengah para sahabat lalu menetap di Bashrah dan menjadi guru besar generasi tabi'in.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Hasan al-Bashri",
+        "Ibnu Sa'd, ath-Thabaqat al-Kubra",
+        "Wikipedia (sekunder), Hasan al-Basri — https://en.wikipedia.org/wiki/Hasan_al-Basri"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 2,
+      "tokoh": "Hasan al-Bashri",
+      "judul": "\"Wahai Anak Adam, Kau Hanyalah Kumpulan Hari\"",
+      "inti": "Majelis Hasan di Bashrah: muhasabah, takut kepada Allah, dan ucapan-ucapannya yang tercatat tentang waktu dan hisab; keberaniannya menasihati penguasa zalim seperti al-Hajjaj dengan tetap menjaga diri dari fitnah.",
+      "rujukan": [
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri al-Hasan al-Bashri",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Hasan al-Bashri",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 3,
+      "tokoh": "Hasan al-Bashri",
+      "judul": "Hari Ketika Masjid Bashrah Kosong",
+      "inti": "Wafat bulan Rajab 110 H; seluruh penduduk Bashrah mengantar jenazahnya sampai shalat Ashar di masjid jami' tidak didirikan berjamaah seperti biasa, menurut riwayat di kitab biografi.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Hasan al-Bashri",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri al-Hasan al-Bashri"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 4,
+      "tokoh": "Malik bin Dinar",
+      "judul": "Mimpi yang Mengubah Seorang Pemabuk",
+      "inti": "Kisah taubat Malik bin Dinar setelah wafat putri kecilnya dan mimpinya tentang hari kiamat diceritakan sebagai 'dikisahkan' (Ibnu Qudamah, Kitab at-Tawwabin); fokus pada pintu taubat yang selalu terbuka, tanpa merinci khamr.",
+      "rujukan": [
+        "Ibnu Qudamah al-Maqdisi, Kitab at-Tawwabin",
+        "HadithAnswers (status kisah) — https://hadithanswers.com/the-tawbah-of-malik-ibn-dinar/",
+        "Wikipedia (sekunder), Malik Dinar — https://en.wikipedia.org/wiki/Malik_Dinar"
+      ],
+      "status_riwayat": "dikisahkan, sanad lemah/tidak jelas"
+    },
+    {
+      "nomor": 5,
+      "tokoh": "Malik bin Dinar",
+      "judul": "Penyalin Mushaf yang Hidup dari Upah Sendiri",
+      "inti": "Malik bin Dinar (w. ±130 H) murid Hasan al-Bashri, menafkahi diri dengan upah menyalin mushaf, hidup sederhana, dan nasihat-nasihatnya tentang cinta dunia; wafat di Bashrah.",
+      "rujukan": [
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Malik bin Dinar",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Malik bin Dinar",
+        "SeekersGuidance, Biography of Malik ibn Dinar — https://seekersguidance.org/articles/general-artices/biography-of-malik-ibn-dinar/"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 6,
+      "tokoh": "Ibrahim bin Adham",
+      "judul": "Suara yang Menghentikan Perburuan",
+      "inti": "Putra bangsawan Balkh yang sedang berburu mendengar seruan 'bukan untuk ini engkau diciptakan', lalu meninggalkan kemewahan (versi al-Qusyairi dan Abu Nu'aim). Versi istana megah dan dialog panjang dari 'Aththar disebut 'dikisahkan'.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Ibrahim bin Adham",
+        "Fariduddin 'Aththar, Tadzkiratul Auliya' (abad ke-13; terj. A.J. Arberry, 'Muslim Saints and Mystics') — https://archive.org/download/MuslimSaintsAndMystics/Muslim-Saints-and-Mystics.pdf",
+        "Wikipedia (sekunder), Ibrahim ibn Adham — https://en.wikipedia.org/wiki/Ibrahim_ibn_Adham"
+      ],
+      "status_riwayat": "masyhur di kitab biografi di kitab tasawuf; rincian istana = dikisahkan (hagiografi akhir)"
+    },
+    {
+      "nomor": 7,
+      "tokoh": "Ibrahim bin Adham",
+      "judul": "Penjaga Kebun yang Tak Tahu Rasa Delima",
+      "inti": "Di Syam ia makan dari kerja tangan sendiri (memanen dan menjaga kebun); kisah pemilik kebun meminta delima manis tetapi Ibrahim tak pernah mencicipinya karena amanah. Wafat ±161–162 H di wilayah perbatasan (ribath).",
+      "rujukan": [
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Ibrahim bin Adham",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ibrahim bin Adham",
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (kisah delima: cek ulang di 2 sumber)"
+    },
+    {
+      "nomor": 8,
+      "tokoh": "Abdullah bin al-Mubarak",
+      "judul": "Ulama, Pedagang, dan Penjaga Perbatasan",
+      "inti": "'Abdullah bin al-Mubarak (118–181 H) dari Marw: ahli hadits, fikih, dan zuhud yang juga berdagang; keuntungannya untuk membiayai para ulama dan haji teman-teman seperjalanannya.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri 'Abdullah bin al-Mubarak",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad",
+        "Wikipedia (sekunder), Abd Allah ibn al-Mubarak — https://en.wikipedia.org/wiki/Abd_Allah_ibn_al-Mubarak"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 9,
+      "tokoh": "Abdullah bin al-Mubarak",
+      "judul": "Satu Dirham Syubhat dan Pena Pinjaman",
+      "inti": "Wara' Ibnu al-Mubarak: ucapannya bahwa mengembalikan satu dirham syubhat lebih ia sukai daripada bersedekah besar, dan kisah pena pinjaman yang ia kembalikan jauh ke pemiliknya. Wafat tahun 181 H di Hit sepulang dari perbatasan. (Syair 'Ya 'Abidal Haramain' tidak dipakai: sanadnya bermasalah.)",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri 'Abdullah bin al-Mubarak",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah",
+        "Ibnu Khallikan, Wafayat al-A'yan"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (kisah pena: cek ulang di 2 sumber)"
+    },
+    {
+      "nomor": 10,
+      "tokoh": "Fudhail bin 'Iyadh",
+      "judul": "Perampok yang Tersentuh Satu Ayat",
+      "inti": "Fudhail dahulu perampok di jalan antara Abiwerd dan Sarakhs; saat memanjat tembok ia mendengar ayat 'Belum tibakah waktunya bagi orang beriman untuk khusyuk hatinya…' (QS Al-Hadid: 16) dan menjawab 'sudah tiba, ya Rabb'.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Fudhail bin 'Iyadh",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri al-Fudhail bin 'Iyadh",
+        "QS Al-Hadid: 16 — https://quran.kemenag.go.id/",
+        "Wikipedia (sekunder), Al-Fudayl ibn Iyad — https://en.wikipedia.org/wiki/Al-Fudayl_ibn_Iyad"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 11,
+      "tokoh": "Fudhail bin 'Iyadh",
+      "judul": "Nasihat yang Membuat Khalifah Menangis",
+      "inti": "Khalifah Harun ar-Rasyid mendatangi Fudhail di Makkah untuk meminta nasihat; Fudhail menasihatinya tentang amanah kepemimpinan dan hisab, menolak hadiah uangnya.",
+      "rujukan": [
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri al-Fudhail bin 'Iyadh",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri al-Fudhail bin 'Iyadh",
+        "adz-Dzahabi, Siyar A'lam an-Nubala'"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (rincian dialog: kutip hanya yang ada di sumber)"
+    },
+    {
+      "nomor": 12,
+      "tokoh": "Fudhail bin 'Iyadh",
+      "judul": "Penjaga Tanah Haram Hingga Akhir Hayat",
+      "inti": "Tahun-tahun Fudhail di Makkah: ibadah, ucapan-ucapannya tentang ikhlas ('beramal karena manusia adalah syirik, meninggalkan amal karena manusia adalah riya''), sampai wafat tahun 187 H.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Fudhail bin 'Iyadh",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya'",
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 13,
+      "tokoh": "Syaqiq al-Balkhi",
+      "judul": "Burung yang Patah Sayapnya",
+      "inti": "Pedagang Balkh yang belajar tawakkal dari burung lumpuh yang diberi makan burung lain; Ibrahim bin Adham menegurnya: mengapa tidak memilih menjadi burung yang memberi makan?",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "NU Online, 'Kisah Ibrahim bin Adham: Burung yang Patah Sayapnya' — https://nu.or.id/hikmah/kisah-ibrahim-bin-adham-burung-yang-patah-sayapnya-5hw0M",
+        "Wikipedia (sekunder), Shaqiq al-Balkhi — https://en.wikipedia.org/wiki/Shaqiq_al-Balkhi"
+      ],
+      "status_riwayat": "masyhur di kitab biografi di kitab tasawuf"
+    },
+    {
+      "nomor": 14,
+      "tokoh": "Syaqiq al-Balkhi",
+      "judul": "Tawakkal Bukan Berarti Malas",
+      "inti": "Ajaran Syaqiq tentang tawakkal yang disertai usaha dan meninggalkan cinta dunia; ia juga ikut berjihad dan wafat tahun 194 H dalam peperangan di Kulan (Transoxiana).",
+      "rujukan": [
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Syaqiq al-Balkhi",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Syaqiq al-Balkhi",
+        "Wikipedia (sekunder), Shaqiq al-Balkhi — https://en.wikipedia.org/wiki/Shaqiq_al-Balkhi"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 15,
+      "tokoh": "Ma'ruf al-Karkhi",
+      "judul": "Anak yang Berkata: Dia Esa",
+      "inti": "Ma'ruf bin Firuz al-Karkhi dari keluarga Nasrani; diriwayatkan sejak kecil ia menolak ajaran trinitas dan berkata 'Dia Esa', lalu masuk Islam dan orang tuanya pun mengikutinya.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad, entri Ma'ruf al-Karkhi",
+        "Wikipedia (sekunder), Ma'ruf al-Karkhi — https://en.wikipedia.org/wiki/Ma%27ruf_al-Karkhi"
+      ],
+      "status_riwayat": "dikisahkan di kitab tasawuf/biografi (sanad tidak dirinci); asal keluarga Nasrani masyhur"
+    },
+    {
+      "nomor": 16,
+      "tokoh": "Ma'ruf al-Karkhi",
+      "judul": "Ilmu Itu Adalah yang Dicapai Ma'ruf",
+      "inti": "Pujian Imam Ahmad bin Hanbal ketika ada yang meremehkan ilmu Ma'ruf; kedermawanan dan doa-doanya, wafat di Baghdad tahun 200 H (sebagian 201 H). (Keyakinan populer tentang makamnya tidak dibahas.)",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ma'ruf al-Karkhi",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad",
+        "Wikipedia (sekunder), Ma'ruf al-Karkhi — https://en.wikipedia.org/wiki/Ma%27ruf_al-Karkhi"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 17,
+      "tokoh": "Bisyr al-Hafi",
+      "judul": "Secarik Kertas Bertuliskan Nama Allah",
+      "inti": "Bisyr bin al-Harits memungut kertas bertuliskan Bismillah dari jalan, mewanginya, dan menyimpannya di tempat terhormat; setelah itu hatinya berubah dan ia bertaubat. Mimpi yang menyertai kisah ini disebut 'menurut riwayat'.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Bisyr al-Hafi",
+        "Wikipedia (sekunder), Bishr the Barefoot — https://en.wikipedia.org/wiki/Bishr_the_Barefoot"
+      ],
+      "status_riwayat": "masyhur di kitab biografi di kitab tasawuf; mimpi = menurut riwayat"
+    },
+    {
+      "nomor": 18,
+      "tokoh": "Bisyr al-Hafi",
+      "judul": "Si Tanpa Alas Kaki dari Baghdad",
+      "inti": "Mengapa ia dijuluki al-Hafi, wara'-nya dalam makanan dan ucapan, penghormatan Imam Ahmad kepadanya, dan wafatnya di Baghdad tahun 227 H.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Bisyr al-Hafi",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad",
+        "Wikipedia (sekunder), Bishr the Barefoot — https://en.wikipedia.org/wiki/Bishr_the_Barefoot"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 19,
+      "tokoh": "Dzun Nun al-Mishri",
+      "judul": "Dari Akhmim ke Ilmu Ma'rifah",
+      "inti": "Tsauban bin Ibrahim, Dzun Nun al-Mishri (±155–245/246 H) dari Akhmim, Mesir: ahli zuhud dan ma'rifah yang menekankan taubat, takut, dan cinta kepada Allah; ucapan-ucapannya tercatat di ar-Risalah.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Dzun Nun al-Mishri",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri Dzun Nun",
+        "Encyclopaedia Iranica, 'Ḏu'l-Nūn Meṣri' — https://www.iranicaonline.org/articles/dul-nun-mesri/"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 20,
+      "tokoh": "Dzun Nun al-Mishri",
+      "judul": "Dipanggil Khalifah, Pulang dengan Hormat",
+      "inti": "Tahun 244 H ia ditangkap dan dibawa ke hadapan Khalifah al-Mutawakkil; setelah mendengar nasihatnya, khalifah memuliakan dan memulangkannya ke Mesir. Wafat di Giza tahun 245 H (sebagian 246/248 H).",
+      "rujukan": [
+        "Ibnu Khallikan, Wafayat al-A'yan, entri Dzun Nun",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Dzun Nun al-Mishri",
+        "Wikipedia (sekunder), Dhul-Nun al-Misri — https://en.wikipedia.org/wiki/Dhul-Nun_al-Misri"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (tahun wafat diperselisihkan)"
+    },
+    {
+      "nomor": 21,
+      "tokoh": "Sari as-Saqathi",
+      "judul": "Satu 'Alhamdulillah' yang Disesali 30 Tahun",
+      "inti": "Pedagang di pasar Baghdad, murid Ma'ruf al-Karkhi. Saat pasar terbakar dan tokonya selamat ia berucap 'alhamdulillah', lalu menyesalinya tiga puluh tahun karena lebih memikirkan dirinya daripada saudaranya yang tertimpa musibah.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri as-Sari as-Saqathi",
+        "Wikipedia (sekunder), Sari al-Saqati — https://en.wikipedia.org/wiki/Sari_al-Saqati"
+      ],
+      "status_riwayat": "masyhur di kitab biografi di kitab tasawuf"
+    },
+    {
+      "nomor": 22,
+      "tokoh": "Sari as-Saqathi",
+      "judul": "Paman yang Mendidik al-Junaid",
+      "inti": "Sari mengasuh dan mendidik keponakannya, al-Junaid; nasihat-nasihatnya tentang akhlak dan menjaga lisan; wafat di Baghdad tahun 253 H.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri as-Sari as-Saqathi",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad",
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 23,
+      "tokoh": "al-Junaid al-Baghdadi",
+      "judul": "Anak Yatim di Majelis Pamannya",
+      "inti": "Al-Junaid bin Muhammad, yatim yang diasuh pamannya Sari as-Saqathi; belajar fikih kepada Abu Tsaur sampai berfatwa di usia muda, lalu menekuni jalan zuhud.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Junaid",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad, entri al-Junaid",
+        "Wikipedia (sekunder), Junayd of Baghdad — https://en.wikipedia.org/wiki/Junayd_of_Baghdad"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 24,
+      "tokoh": "al-Junaid al-Baghdadi",
+      "judul": "\"Jalan Kami Terikat Al-Qur'an dan Sunnah\"",
+      "inti": "Prinsip al-Junaid: siapa yang tidak menghafal Al-Qur'an dan menulis hadits tidak layak diikuti, karena ilmu jalan ini terikat dengan Kitab dan Sunnah; ia dijuluki penghulu kaum sufi karena sikapnya yang lurus dan berhati-hati.",
+      "rujukan": [
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Junaid"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 25,
+      "tokoh": "al-Junaid al-Baghdadi",
+      "judul": "Mengkhatamkan Al-Qur'an di Saat Terakhir",
+      "inti": "Hari-hari terakhir al-Junaid: tetap membaca Al-Qur'an sampai akhir hayatnya; wafat di Baghdad tahun 297/298 H dan dishalatkan oleh banyak sekali orang.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Junaid",
+        "al-Khathib al-Baghdadi, Tarikh Baghdad",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri al-Junaid"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (tahun wafat diperselisihkan)"
+    },
+    {
+      "nomor": 26,
+      "tokoh": "Abu Hamid al-Ghazali",
+      "judul": "Dari Thus ke Mimbar Nizhamiyah",
+      "inti": "Lahir di Thus tahun 450 H, yatim yang diasuh seorang sahabat ayahnya; belajar kepada Imam al-Haramain al-Juwaini dan menjadi guru besar Madrasah Nizhamiyah Baghdad tahun 484 H.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Ghazali",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri al-Ghazali",
+        "Wikipedia (sekunder), Al-Ghazali — https://en.wikipedia.org/wiki/Al-Ghazali"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 27,
+      "tokoh": "Abu Hamid al-Ghazali",
+      "judul": "Ketika Sang Profesor Tak Bisa Bicara",
+      "inti": "Krisis batin tahun 488 H yang ia ceritakan sendiri dalam al-Munqidz min adh-Dhalal: lidahnya kelu saat mengajar, lalu ia meninggalkan jabatan dan kemasyhuran untuk mencari keikhlasan.",
+      "rujukan": [
+        "al-Ghazali, al-Munqidz min adh-Dhalal (otobiografi)",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Ghazali",
+        "Wikipedia (sekunder), Al-Ghazali — https://en.wikipedia.org/wiki/Al-Ghazali"
+      ],
+      "status_riwayat": "otobiografi sendiri (al-Munqidz) + masyhur di kitab biografi"
+    },
+    {
+      "nomor": 28,
+      "tokoh": "Abu Hamid al-Ghazali",
+      "judul": "Ihya' dan Kain Kafan di Waktu Subuh",
+      "inti": "Penulisan Ihya' 'Ulum ad-Din untuk menghidupkan ilmu agama yang diamalkan; wafat di Thus bulan Jumadil Akhir 505 H. Kisah ia meminta kain kafan pada Senin subuh diriwayatkan saudaranya, Ahmad al-Ghazali, melalui Ibnu al-Jauzi.",
+      "rujukan": [
+        "al-Ghazali, Ihya' 'Ulum ad-Din",
+        "Ibnu al-Jauzi, ats-Tsabat 'inda al-Mamat",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri al-Ghazali",
+        "Ibnu Khallikan, Wafayat al-A'yan"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 29,
+      "tokoh": "Syekh 'Abdul Qadir al-Jilani",
+      "judul": "Empat Puluh Dinar dan Pesan Seorang Ibu",
+      "inti": "Dari Jilan ke Baghdad tahun 488 H untuk menuntut ilmu. Kisah jujurnya kepada kawanan perampok soal empat puluh dinar dari ibunya disebut 'dikisahkan' (dari kitab manaqib yang ditulis belakangan seperti Qala'id al-Jawahir), tidak sebagai fakta pasti.",
+      "rujukan": [
+        "at-Tadifi, Qala'id al-Jawahir fi Manaqib asy-Syaikh 'Abdil Qadir (manaqib, abad ke-10 H)",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri 'Abdul Qadir al-Jilani",
+        "Wikipedia (sekunder), Abdul Qadir Gilani — https://en.wikipedia.org/wiki/Abdul_Qadir_Gilani"
+      ],
+      "status_riwayat": "perjalanan ke Baghdad masyhur di kitab biografi; kisah perampok = dikisahkan (hagiografi akhir)"
+    },
+    {
+      "nomor": 30,
+      "tokoh": "Syekh 'Abdul Qadir al-Jilani",
+      "judul": "Faqih Hanbali yang Menasihati Baghdad",
+      "inti": "Belajar fikih mazhab Hanbali, mengajar di madrasahnya di Baghdad, dan berceramah dengan nasihat yang menekankan taubat, ikhlas, dan mengikuti syariat (al-Fath ar-Rabbani, Futuh al-Ghaib); wafat tahun 561 H. Karomah-karomah berlebihan di kitab manaqib tidak dipakai. Penutup season: nantikan season berikutnya.",
+      "rujukan": [
+        "Ibnu Rajab al-Hanbali, Dzail Thabaqat al-Hanabilah, entri 'Abdul Qadir",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri 'Abdul Qadir al-Jilani",
+        "'Abdul Qadir al-Jilani, al-Fath ar-Rabbani & Futuh al-Ghaib"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    }
+  ]
+}

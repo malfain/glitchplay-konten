@@ -1,0 +1,369 @@
+{
+  "judul_seri": "Kisah Wanita Sufi",
+  "musim": 4,
+  "label_eps": "Wanita Sufi Eps",
+  "episode_terakhir": 0,
+  "catatan": "Season 4 channel Glitchplay (user, 29 Des 2026), mulai setelah Season 3 'Kisah Para Nabi' tamat: kisah para wanita ahli ibadah dan sufi generasi awal, dibuka dengan Rabi'ah al-'Adawiyah. Nomor episode mulai dari 1 lagi; judul video memakai 'Wanita Sufi Eps <n>'. Tiap item `episode` berupa objek {nomor, tokoh, judul, inti, rujukan, status_riwayat}; judul episode = `episode[nomor-1].judul`. SUMBER: hanya kitab biografi klasik yang diakui (as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat / terj. Rkia Cornell 'Early Sufi Women'; Ibnu al-Jauzi, Shifat ash-Shafwah; Abu Nu'aim, Hilyatul Auliya'; adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu Khallikan, Wafayat al-A'yan; al-Qusyairi, ar-Risalah) dan kajian modern tepercaya (Margaret Smith 1928; Rkia Cornell 2019), plus Al-Qur'an dan hadits shahih bila dikutip. Rujukan di tiap episode hanya titik awal: tiap detail tetap dicek di minimal 2 sumber. Kisah yang terutama berasal dari hagiografi akhir (mis. Fariduddin 'Aththar, Tadzkiratul Auliya', abad ke-13) wajib diceritakan sebagai 'dikisahkan…', tidak pernah sebagai fakta. Karomah bersanad lemah ditinggalkan atau disebut 'menurut sebagian riwayat'. Topik akidah yang diperdebatkan (wahdatul wujud, hulul, syathahat) tidak dibahas; fokus zuhud, mahabbah, sabar, tawakkal, ibadah malam, akhlak, ilmu. VISUAL: para wanita ini tidak pernah digambar sama sekali (tanpa sosok, siluet, bayangan, atau wajah) dan adegan bersiluet tidak dipakai; hanya cahaya lembut, lentera/pelita, mihrab, wadah air, kitab, mushaf, tasbih, langit malam, gurun malam, serta kota/masjid Bashrah, Damaskus, Kairo, Makkah sebagai bangunan. Tidak ada sosok berjubah putih dan prompt tanpa kata 'white'. Seketat aturan wali/ulama di Season 3 dan seri Walisongo.",
+  "episode": [
+    {
+      "nomor": 1,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Siapa Sebenarnya Rabi'ah al-'Adawiyah?",
+      "inti": "Bashrah abad ke-2 H: Rabi'ah binti Isma'il, maula (bekas budak/klien) keluarga 'Atik, kunyah Ummu 'Amr, dikenal sebagai ahli ibadah dan zuhud. Jujur ke penonton: catatan sezaman tentang beliau sangat sedikit, banyak kisah populer baru muncul berabad-abad kemudian.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Rabi'ah al-'Adawiyyah — https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri Rabi'ah al-'Adawiyyah",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 2,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Gadis Miskin yang Dijual Jadi Budak",
+      "inti": "Yang pasti dari sumber awal hanya statusnya sebagai maula keluarga 'Atik. Kisah putri keempat keluarga miskin, yatim, dijual saat paceklik lalu dibebaskan tuannya setelah melihat ibadah malamnya diceritakan sebagai 'dikisahkan' (berasal dari 'Aththar, abad ke-13); detail cahaya di atas kepalanya tidak dipakai.",
+      "rujukan": [
+        "Fariduddin 'Aththar, Tadzkiratul Auliya' (abad ke-13; terj. A.J. Arberry, 'Muslim Saints and Mystics') — https://archive.org/download/MuslimSaintsAndMystics/Muslim-Saints-and-Mystics.pdf",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)",
+        "Wikipedia (sekunder), Rabia Basri — https://en.wikipedia.org/wiki/Rabia_Basri"
+      ],
+      "status_riwayat": "dikisahkan (hagiografi akhir, Tadzkiratul Auliya' abad ke-13), bukan fakta pasti; status maula keluarga 'Atik masyhur di kitab biografi"
+    },
+    {
+      "nomor": 3,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "\"Wahai Jiwa, Berapa Lama Lagi Kau Tidur?\"",
+      "inti": "Ibadah malam Rabi'ah menurut pelayannya, 'Abdah binti Abi Syawwal: shalat sepanjang malam, tidur sebentar menjelang fajar, lalu menegur dirinya sendiri bahwa tidur panjang di kubur sudah menunggu.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Rabi'ah al-'Adawiyyah — https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah al-'Adawiyyah",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 4,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Malu Meminta Dunia kepada Pemiliknya",
+      "inti": "Zuhud Rabi'ah: menolak pemberian orang dan berkata malu meminta dunia kepada Pemiliknya, apalagi kepada yang tidak memilikinya; teguran lembutnya kepada Sufyan ats-Tsauri dan Shalih al-Murri agar jujur menilai hati sendiri.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Rabi'ah al-'Adawiyyah — https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah al-'Adawiyyah",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya'",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 5,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Cinta yang Bukan karena Surga atau Neraka",
+      "inti": "Mahabbah: syair 'aku mencintai-Mu dengan dua cinta' yang dinukil Abu Thalib al-Makki dan al-Ghazali. Doa terkenal 'jika aku menyembah-Mu karena takut neraka…' disebut sebagai 'dikisahkan' (dari 'Aththar); ditutup penegasan bahwa Al-Qur'an tetap mengajarkan ibadah dengan harap dan takut (QS Al-Anbiya': 90).",
+      "rujukan": [
+        "Abu Thalib al-Makki, Qut al-Qulub (bab mahabbah)",
+        "al-Ghazali, Ihya' 'Ulum ad-Din, Kitab al-Mahabbah wa asy-Syauq",
+        "Fariduddin 'Aththar, Tadzkiratul Auliya' (abad ke-13; terj. A.J. Arberry, 'Muslim Saints and Mystics') — https://archive.org/download/MuslimSaintsAndMystics/Muslim-Saints-and-Mystics.pdf",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "QS Al-Anbiya': 90 — https://quran.kemenag.go.id/"
+      ],
+      "status_riwayat": "syair: masyhur di kitab tasawuf (Qut al-Qulub, Ihya'); doa 'bukan karena surga/neraka': dikisahkan (hagiografi akhir)"
+    },
+    {
+      "nomor": 6,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?",
+      "inti": "Episode pemisah fakta dan legenda: kisah lamaran (termasuk dari amir Bashrah) dan jawabannya yang zuhud hanya 'dikisahkan'; versi Hasan al-Bashri melamar mustahil secara waktu (Hasan wafat 110 H). Kisah obor untuk membakar surga dan ember untuk memadamkan neraka adalah legenda yang muncul jauh kemudian.",
+      "rujukan": [
+        "Fariduddin 'Aththar, Tadzkiratul Auliya' (abad ke-13; terj. A.J. Arberry, 'Muslim Saints and Mystics') — https://archive.org/download/MuslimSaintsAndMystics/Muslim-Saints-and-Mystics.pdf",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)",
+        "Wikipedia (sekunder), Rabia Basri — https://en.wikipedia.org/wiki/Rabia_Basri"
+      ],
+      "status_riwayat": "dikisahkan, sanad lemah/tidak jelas (lamaran & obor-ember: hagiografi akhir; pertemuan dengan Hasan al-Bashri tidak terbukti secara sejarah)"
+    },
+    {
+      "nomor": 7,
+      "tokoh": "Rabi'ah al-'Adawiyah",
+      "judul": "Malam Terakhir Rabi'ah",
+      "inti": "Wafat tahun 180 H menurut adz-Dzahabi (sebagian menyebut 185 H); jubah bulu yang ia siapkan untuk kafannya, dan pesan kepada pelayannya. Letak makam diperselisihkan: Ibnu Katsir menyebut Baitul Maqdis, para peneliti menduga tertukar dengan Rabi'ah asy-Syamiyyah. Mimpi setelah wafat hanya boleh disebut 'menurut sebagian riwayat'.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Rabi'ah al-'Adawiyyah — https://ar.wikisource.org/wiki/%D8%B3%D9%8A%D8%B1_%D8%A3%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9",
+        "Ibnu Katsir, al-Bidayah wan-Nihayah, juz 10, entri Rabi'ah al-'Adawiyyah — https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1/%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah al-'Adawiyyah",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (tahun wafat & makam diperselisihkan; mimpi = menurut sebagian riwayat)"
+    },
+    {
+      "nomor": 8,
+      "tokoh": "Ummu ad-Darda' ash-Shughra",
+      "judul": "Yatim yang Diasuh Sahabat Nabi",
+      "inti": "Hujaimah binti Huyay al-Aushabiyyah: yatim yang diasuh Abu ad-Darda' r.a., belajar di masjid sejak kecil, lalu menjadi istrinya. Setelah Abu ad-Darda' wafat ia memilih tidak menikah lagi karena ingin tetap menjadi istrinya di akhirat.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ummu ad-Darda' ash-Shughra",
+        "Wikipedia (sekunder), Umm al-Darda as-Sughra — https://en.wikipedia.org/wiki/Umm_al-Darda",
+        "Asma Sayeed, Women and the Transmission of Religious Knowledge in Islam (Cambridge University Press, 2013)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 9,
+      "tokoh": "Ummu ad-Darda' ash-Shughra",
+      "judul": "Khalifah Ikut Duduk di Majelisnya",
+      "inti": "Guru di Masjid Damaskus dan Baitul Maqdis; Khalifah 'Abdul Malik bin Marwan ikut belajar kepadanya. Imam al-Bukhari menyebutnya 'faqihah' (ahli fikih) dalam Shahih-nya, Kitab al-Adzan, bab duduk tasyahud.",
+      "rujukan": [
+        "Shahih al-Bukhari, Kitab al-Adzan, bab sunnah duduk dalam tasyahud (ta'liq tentang Ummu ad-Darda')",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ummu ad-Darda' ash-Shughra",
+        "Wikipedia (sekunder), Umm al-Darda as-Sughra — https://en.wikipedia.org/wiki/Umm_al-Darda"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (ta'liq Shahih al-Bukhari)"
+    },
+    {
+      "nomor": 10,
+      "tokoh": "Ummu ad-Darda' ash-Shughra",
+      "judul": "Teguran untuk Khalifah yang Melaknat",
+      "inti": "Saat 'Abdul Malik melaknat pelayannya, Ummu ad-Darda' menasihatinya dengan hadits dari Abu ad-Darda': orang yang suka melaknat tidak akan menjadi saksi dan pemberi syafaat di hari kiamat (HR Muslim no. 2598). Juga ucapannya bahwa ibadah yang paling menenangkannya adalah duduk bersama ahli ilmu saling mengingatkan.",
+      "rujukan": [
+        "Shahih Muslim no. 2598 — https://sunnah.com/muslim:2598",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ummu ad-Darda' ash-Shughra"
+      ],
+      "status_riwayat": "shahih (HR Muslim no. 2598) + masyhur di kitab biografi"
+    },
+    {
+      "nomor": 11,
+      "tokoh": "Mu'adzah al-'Adawiyyah",
+      "judul": "Murid 'Aisyah dari Bashrah",
+      "inti": "Mu'adzah binti 'Abdillah Ummu ash-Shahba' (w. ±83 H) meriwayatkan dari 'Ali dan 'Aisyah r.a., dinilai tsiqah oleh Ibnu Ma'in. Pertanyaannya kepada 'Aisyah tentang qadha puasa tapi tidak shalat bagi wanita haid tercatat di Shahih al-Bukhari no. 321 dan Muslim no. 335.",
+      "rujukan": [
+        "Shahih Muslim no. 335 — https://sunnah.com/muslim:335",
+        "Shahih al-Bukhari no. 321",
+        "adz-Dzahabi, Tarikh al-Islam (via tarajm.com) — https://www.tarajm.com/people/17701",
+        "adz-Dzahabi, Siyar A'lam an-Nubala'"
+      ],
+      "status_riwayat": "shahih (Bukhari no. 321, Muslim no. 335) + masyhur di kitab biografi"
+    },
+    {
+      "nomor": 12,
+      "tokoh": "Mu'adzah al-'Adawiyyah",
+      "judul": "Malam Pengantin yang Dihabiskan dengan Shalat",
+      "inti": "Pernikahannya dengan tabi'in Shilah bin Asy-yam; keduanya menghabiskan malam pengantin dengan shalat sampai Subuh. Kebiasaannya menghidupkan malam dan menghindari pakaian hangat supaya tidak tertidur.",
+      "rujukan": [
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Mu'adzah al-'Adawiyyah",
+        "Ibnu Katsir, al-Bidayah wan-Nihayah",
+        "uswatulmuslimah (sekunder, mengutip Shifat ash-Shafwah & al-Bidayah) — https://uswatulmuslimah.co.za/?p=4097"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 13,
+      "tokoh": "Mu'adzah al-'Adawiyyah",
+      "judul": "\"Datanglah untuk Memberi Selamat\"",
+      "inti": "Saat suami dan putranya gugur dalam peperangan, ia menyambut para pelayat dan berkata: kalau datang untuk memberi selamat, silakan; kalau untuk yang lain, pulanglah. Ucapannya tentang mata yang heran bisa tidur padahal tidur panjang di kubur menunggu, sampai wafatnya.",
+      "rujukan": [
+        "adz-Dzahabi, Tarikh al-Islam (via tarajm.com) — https://www.tarajm.com/people/17701",
+        "adz-Dzahabi, Siyar A'lam an-Nubala'",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah",
+        "HadithAnswers (sekunder) — https://hadithanswers.com/the-bravery-of-a-father-and-son-and-the-courage-of-muadhah-al-adawiyyah-rahimahallah/"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 14,
+      "tokoh": "Hafshah binti Sirin",
+      "judul": "Hafal Al-Qur'an di Usia 12 Tahun",
+      "inti": "Hafshah binti Sirin (w. ±101 H), kakak/adik Muhammad bin Sirin: hafal Al-Qur'an sejak usia 12 tahun; saudaranya merujuk kepadanya soal bacaan Al-Qur'an. Perawi hadits tepercaya yang belajar kepada Ummu 'Athiyyah r.a. (hadits memandikan jenazah putri Nabi ﷺ di Shahih al-Bukhari, Kitab al-Jana'iz).",
+      "rujukan": [
+        "Ibnu Sa'd, ath-Thabaqat al-Kubra, entri Hafshah binti Sirin",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Hafshah binti Sirin",
+        "Al Jazeera (Arab), artikel sejarah Hafshah binti Sirin — https://www.aljazeera.net/history/2020/6/27/%d8%ad%d9%81%d8%b5%d8%a9%d9%8f-%d8%a8%d9%86%d8%aa-%d8%b3%d9%8a%d8%b1%d9%8a%d9%86-%d8%a3%d8%ae%d8%aa-%d9%85%d8%b9%d8%a8%d9%91%d8%b1-%d8%a7%d9%84%d8%b1%d8%a4%d9%89-%d8%a7%d9%84%d8%b4%d9%87%d9%8a%d8%b1",
+        "Wikipedia (sekunder), Hafsa bint Sirin — https://en.wikipedia.org/wiki/Hafsa_bint_Sirin"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 15,
+      "tokoh": "Hafshah binti Sirin",
+      "judul": "Putra yang Menghangatkan Ibunya",
+      "inti": "Bakti putranya, Hudzail, yang menyiapkan kayu bakar dan susu untuknya; kesabaran Hafshah saat Hudzail wafat, dan bagaimana ia menemukan ketenangan dalam ayat 'apa yang di sisimu akan lenyap, dan apa yang di sisi Allah kekal' (QS An-Nahl: 96).",
+      "rujukan": [
+        "Ibnu Sa'd, ath-Thabaqat al-Kubra, entri Hafshah binti Sirin",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Hafshah binti Sirin",
+        "QS An-Nahl: 96 — https://quran.kemenag.go.id/"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (cek ulang rincian di 2 sumber sebelum menulis)"
+    },
+    {
+      "nomor": 16,
+      "tokoh": "Hafshah binti Sirin",
+      "judul": "30 Tahun di Ruang Ibadahnya",
+      "inti": "Tiga puluh tahun ia jarang keluar dari mushalla rumahnya kecuali untuk keperluan; pesannya kepada para pemuda agar beramal selagi muda; kain kafan yang ia siapkan sendiri. Kisah pelitanya tetap bercahaya setelah padam hanya 'menurut sebagian riwayat' dan tidak dijadikan inti.",
+      "rujukan": [
+        "Ibnu Sa'd, ath-Thabaqat al-Kubra",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Hafshah binti Sirin",
+        "Al Jazeera (Arab), artikel sejarah Hafshah binti Sirin — https://www.aljazeera.net/history/2020/6/27/%d8%ad%d9%81%d8%b5%d8%a9%d9%8f-%d8%a8%d9%86%d8%aa-%d8%b3%d9%8a%d8%b1%d9%8a%d9%86-%d8%a3%d8%ae%d8%aa-%d9%85%d8%b9%d8%a8%d9%91%d8%b1-%d8%a7%d9%84%d8%b1%d8%a4%d9%89-%d8%a7%d9%84%d8%b4%d9%87%d9%8a%d8%b1"
+      ],
+      "status_riwayat": "masyhur di kitab biografi; pelita bercahaya = karomah, menurut sebagian riwayat"
+    },
+    {
+      "nomor": 17,
+      "tokoh": "Sya'wanah",
+      "judul": "Ahli Tangis dari Ubullah",
+      "inti": "Sya'wanah (abad ke-2 H) dari Ubullah dekat Bashrah, dikenal dengan majelis nasihat dan tangisnya karena takut sekaligus rindu kepada Allah; ucapannya bahwa mata yang rindu memandang Kekasih tidak layak tanpa air mata.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Sya'wanah",
+        "Laury Silvers, 'Early Pious, Mystic Sufi Women', The Cambridge Companion to Sufism (2015) — https://feminismandreligion.com/wp-content/uploads/2016/01/e9084-silvers2cearlypious2cmystic2candsufiwomen5bcambridgecompaniontosufism5d.pdf"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (data hidupnya sedikit)"
+    },
+    {
+      "nomor": 18,
+      "tokoh": "Sya'wanah",
+      "judul": "Air Mata yang Membersihkan Hati",
+      "inti": "Nasihat-nasihat Sya'wanah tentang taubat dan menangisi dosa, majelisnya yang dihadiri para ahli ibadah Bashrah (di antaranya Yahya bin Bistham), serta pelajaran bahwa tangis yang jujur melembutkan hati, bukan untuk dipamerkan.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Sya'wanah"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 19,
+      "tokoh": "Sayyidah Nafisah",
+      "judul": "Cicit Rasulullah ﷺ, Lahir di Makkah",
+      "inti": "Nafisah binti al-Hasan bin Zaid bin al-Hasan bin 'Ali (145–208 H): lahir di Makkah, tumbuh di Madinah dekat Masjid Nabawi, menikah dengan Ishaq al-Mu'taman putra Ja'far ash-Shadiq; dikenal ahli ibadah, hafal Al-Qur'an, dan berilmu.",
+      "rujukan": [
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri as-Sayyidah Nafisah",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri as-Sayyidah Nafisah",
+        "NU Online, 'Sayyidah Nafisah, Ulama Perempuan Guru Imam Syafi'i' — https://nu.or.id/hikmah/sayyidah-nafisah-ulama-perempuan-guru-imam-syafii-BY40Y",
+        "Wikipedia (sekunder), Sayyida Nafisa — https://en.wikipedia.org/wiki/Sayyida_Nafisa"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 20,
+      "tokoh": "Sayyidah Nafisah",
+      "judul": "Rumah di Kairo yang Tak Pernah Sepi",
+      "inti": "Tiba di Mesir tahun 193 H; rumahnya dipenuhi orang yang belajar dan meminta nasihat sampai ia hampir kembali ke Madinah. Gubernur Mesir memohon ia tetap tinggal, memberi rumah yang lebih luas, dan mengatur hari menerima tamu.",
+      "rujukan": [
+        "NU Online — https://nu.or.id/hikmah/sayyidah-nafisah-ulama-perempuan-guru-imam-syafii-BY40Y",
+        "Ibnu Khallikan, Wafayat al-A'yan, entri as-Sayyidah Nafisah",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri as-Sayyidah Nafisah"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 21,
+      "tokoh": "Sayyidah Nafisah",
+      "judul": "Imam Syafi'i Datang ke Rumahnya",
+      "inti": "Imam asy-Syafi'i (tiba di Mesir 199 H) sering mengunjunginya, mendengar hadits darinya dan meminta doanya; menjelang wafat (204 H) beliau berwasiat agar jenazahnya dibawa ke rumah Sayyidah Nafisah untuk dishalatkan.",
+      "rujukan": [
+        "Ibnu Khallikan, Wafayat al-A'yan, entri as-Sayyidah Nafisah",
+        "NU Online — https://nu.or.id/hikmah/sayyidah-nafisah-ulama-perempuan-guru-imam-syafii-BY40Y",
+        "Wikipedia (sekunder), Sayyida Nafisa — https://en.wikipedia.org/wiki/Sayyida_Nafisa"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 22,
+      "tokoh": "Sayyidah Nafisah",
+      "judul": "Wafat dalam Keadaan Berpuasa",
+      "inti": "Wafat bulan Ramadhan 208 H di Kairo; penduduk Mesir memohon agar beliau dimakamkan di Mesir, bukan dibawa ke Madinah. Kisah ia menggali kuburnya sendiri dan banyak mengkhatamkan Al-Qur'an di dalamnya disebut 'menurut sebagian riwayat'; karomah-karomah lain (mis. Sungai Nil) tidak dipakai.",
+      "rujukan": [
+        "Ibnu Khallikan, Wafayat al-A'yan, entri as-Sayyidah Nafisah",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri as-Sayyidah Nafisah",
+        "NU Online, 'Beberapa Karamah Sayyidah Nafisah' (hanya sebagai catatan, tidak dipakai) — https://nu.or.id/tasawuf-akhlak/beberapa-karamah-sayyidah-nafisah-UqXKn"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (wafat 208 H); kubur yang digali & khataman = menurut sebagian riwayat"
+    },
+    {
+      "nomor": 23,
+      "tokoh": "Fatimah an-Naisaburiyyah",
+      "judul": "Wanita Khurasan yang Menetap di Makkah",
+      "inti": "Fatimah an-Naisaburiyyah (w. 223 H): dari Naisabur, lama tinggal di Makkah dan sesekali ke Baitul Maqdis. Menurut as-Sulami dan al-Qusyairi ia istri Ahmad bin Khidhrawaih al-Balkhi; as-Sulami berkata tidak ada wanita di masanya yang menyamainya.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "NU Online, 'Fatimah al-Naisaburiyyah, Wali Perempuan Guru Dzun Nun al-Mishri' — https://nu.or.id/hikmah/fatimah-al-naisaburiyyah-wali-perempuan-guru-dzu-nun-al-mishri-Jyj3T"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (nama suami: cek ulang di as-Sulami/al-Qusyairi)"
+    },
+    {
+      "nomor": 24,
+      "tokoh": "Fatimah an-Naisaburiyyah",
+      "judul": "Guru Dzun Nun al-Mishri",
+      "inti": "Dzun Nun al-Mishri menyebutnya 'guruku' dan sering bertanya kepadanya; teguran Fatimah ketika Dzun Nun enggan menerima hadiah darinya karena ia seorang wanita, tentang ikhlas yang tidak memandang siapa pemberinya.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "NU Online — https://nu.or.id/hikmah/fatimah-al-naisaburiyyah-wali-perempuan-guru-dzu-nun-al-mishri-Jyj3T",
+        "Rana Safvi (sekunder) — https://ranasafvi.com/famous-sufi-fatima-of-nishapur/"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 25,
+      "tokoh": "Fatimah an-Naisaburiyyah",
+      "judul": "Pujian Ulama dan Wafat di Tanah Suci",
+      "inti": "Pujian ulama sezamannya atas kedalaman pemahamannya tentang Al-Qur'an dan hati; ia wafat di Makkah tahun 223 H dalam perjalanan ibadah. (Hanya kutipan pujian yang dipakai; perdebatan tentang tokoh yang memuji tidak dibahas.)",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "al-Qusyairi, ar-Risalah al-Qusyairiyyah (terj. Inggris Alexander D. Knysh, 'Al-Qushayri's Epistle on Sufism', Garnet, 2007)",
+        "NU Online — https://nu.or.id/hikmah/fatimah-al-naisaburiyyah-wali-perempuan-guru-dzu-nun-al-mishri-Jyj3T"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 26,
+      "tokoh": "Rabi'ah binti Isma'il asy-Syamiyyah",
+      "judul": "Rabi'ah yang Lain, dari Damaskus",
+      "inti": "Ada dua Rabi'ah: selain Rabi'ah dari Bashrah, ada Rabi'ah binti Isma'il dari Damaskus (w. ±229 H), yang hidup sekitar setengah abad kemudian. Banyak syair dan kisah yang dikira milik Rabi'ah Bashrah sebenarnya tertukar dengan Rabi'ah Damaskus.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah binti Isma'il"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (tahun wafat diperselisihkan)"
+    },
+    {
+      "nomor": 27,
+      "tokoh": "Rabi'ah binti Isma'il asy-Syamiyyah",
+      "judul": "Ia yang Melamar Seorang Ahli Ibadah",
+      "inti": "Rabi'ah yang berharta melamar Ahmad bin Abi al-Hawari, murid Abu Sulaiman ad-Darani, agar hartanya bisa ia infakkan kepada Ahmad dan sahabat-sahabatnya; Ahmad meminta pendapat gurunya lebih dahulu.",
+      "rujukan": [
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah binti Isma'il",
+        "Abu Nu'aim al-Ashbahani, Hilyatul Auliya' wa Thabaqat al-Ashfiya', entri Ahmad bin Abi al-Hawari",
+        "adz-Dzahabi, Siyar A'lam an-Nubala', entri Ahmad bin Abi al-Hawari",
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi"
+    },
+    {
+      "nomor": 28,
+      "tokoh": "Rabi'ah binti Isma'il asy-Syamiyyah",
+      "judul": "Salju yang Mengingatkan Catatan Amal",
+      "inti": "Ibadah malam Rabi'ah asy-Syamiyyah dan ucapan-ucapannya tentang mahabbah dan akhirat (mis. salju yang mengingatkannya pada beterbangannya lembaran catatan amal), serta kebaikannya kepada keluarga suaminya.",
+      "rujukan": [
+        "Ibnu al-Jauzi, Shifat ash-Shafwah, entri Rabi'ah binti Isma'il",
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "Margaret Smith, Rabi'a the Mystic and Her Fellow-Saints in Islam (Cambridge University Press, 1928)"
+      ],
+      "status_riwayat": "masyhur di kitab biografi (cek ulang tiap ucapan di 2 sumber)"
+    },
+    {
+      "nomor": 29,
+      "tokoh": "Para wanita sufi (penutup)",
+      "judul": "Ilmu, Malam, Sabar, Cinta: Warisan Para Wanita Sufi",
+      "inti": "Penutup season: benang merah dari Rabi'ah, Ummu ad-Darda', Mu'adzah, Hafshah, Sya'wanah, Sayyidah Nafisah, Fatimah, dan Rabi'ah asy-Syamiyyah: ilmu yang diamalkan, ibadah malam, sabar saat musibah, zuhud, dan cinta kepada Allah yang tetap di atas Al-Qur'an dan Sunnah; plus amalan kecil yang bisa dicoba hari ini.",
+      "rujukan": [
+        "as-Sulami, Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat, ed. & terj. Rkia E. Cornell, 'Early Sufi Women' (Louisville: Fons Vitae, 1999)",
+        "Rkia Elaroui Cornell, Rabi'a from Narrative to Myth (Oneworld, 2019) — https://www.simonandschuster.com/books/Rabia-From-Narrative-to-Myth/Rkia-Elaroui-Cornell/9781786075215",
+        "adz-Dzahabi, Siyar A'lam an-Nubala'",
+        "Ibnu al-Jauzi, Shifat ash-Shafwah"
+      ],
+      "status_riwayat": "rangkuman episode sebelumnya"
+    }
+  ]
+}

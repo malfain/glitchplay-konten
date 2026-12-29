@@ -52,9 +52,13 @@ def kids_subject(t):
 
 
 def season(t):
-    """Sirah season from the title prefix: 'Eps 3: …' = 1, 'Akhirat Eps 3: …' = 2, 'Para Nabi Eps 3: …' = 3."""
+    """Sirah season from the title prefix: 'Eps 3: …' = 1, 'Akhirat Eps 3: …' = 2, 'Para Nabi Eps 3: …' = 3,
+    'Wanita Sufi Eps 3: …' = 4, 'Para Sufi Eps 3: …' = 5, 'Abu Nawas Eps 3: …' = 6."""
     t = t.strip().lower()
-    return 2 if t.startswith("akhirat") else 3 if t.startswith("para nabi") else 1
+    for pre, n in (("akhirat", 2), ("para nabi", 3), ("wanita sufi", 4), ("para sufi", 5), ("abu nawas", 6)):
+        if t.startswith(pre):
+            return n
+    return 1
 
 
 def main():

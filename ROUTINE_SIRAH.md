@@ -30,9 +30,12 @@ terakhir yang dibuat (ikut di commit yang sama), dan tambahkan
 Kalau daftar sudah habis, **Musim 1 tamat**: lanjut ke **Season 2 "Perjalanan Menuju Akhirat"** (lihat bagian di bawah,
 pakai `data/sirah/seri-s2.json`). Kalau sisa Season 1 kurang dari 3, **sisa slot hari itu langsung diisi Season 2**
 (user, 4 Des 2026: 5 Des = Kisah Nabi Eps 32, Eps 33, lalu Akhirat Eps 1). Season 2 habis → lanjut ke **Season 3
-"Kisah Para Nabi"** (lihat bagian paling bawah, pakai `data/sirah/seri-s3.json`), dengan aturan sisa slot yang sama
-(sisa Season 2 kurang dari 3 → sisa slot hari itu diisi Season 3). Season 3 juga habis → jangan membuat episode baru,
-lapor `bos selesai "Season 3 tamat"`.
+"Kisah Para Nabi"** (lihat bagian di bawah, pakai `data/sirah/seri-s3.json`), dengan aturan sisa slot yang sama
+(sisa Season 2 kurang dari 3 → sisa slot hari itu diisi Season 3). Season 3 habis → lanjut ke **Season 4 "Kisah Wanita
+Sufi"** (`data/sirah/seri-s4.json`); Season 4 habis → **Season 5 "Kisah Para Sufi"** (`data/sirah/seri-s5.json`); Season 5
+habis → **Season 6 "Kisah Hikmah Abu Nawas"** (`data/sirah/seri-s6.json`); lihat bagian masing-masing di bawah. Aturan sisa
+slot sama di tiap pergantian (sisa season berjalan kurang dari 3 → sisa slot hari itu diisi season berikutnya). Season 6
+juga habis → jangan membuat episode baru, lapor `bos selesai "Season 6 tamat"`.
 Di awal tiap episode (setelah hook) ada kalimat sambung singkat dari episode
 sebelumnya ("Di episode sebelumnya, …"), kecuali Episode 1.
 
@@ -386,6 +389,143 @@ atas tetap berlaku (sumber sahih, hook, naskah, QC, 3 episode per hari), dengan 
 - **QC tambahan Season 3**: tiap nama nabi di `naskah_vo` diikuti "'alaihissalam" dan di layar "a.s."; tiap adegan
   tentang nabi punya `"nabi": true` dan bukan adegan bersiluet; tidak ada detail israiliyat; tiap ayat yang dikutip
   punya `ayat_layar`; tiap hadits punya nomor + derajat; `sumber` ≥ 2 URL terpercaya.
+
+## Season 4: "Kisah Wanita Sufi" (user, 29 Des 2026)
+
+Dimulai begitu Season 3 (Kisah Para Nabi, 36 episode) tamat. Tema: para wanita ahli ibadah dan sufi generasi awal,
+**dibuka dengan Rabi'ah al-'Adawiyah** (7 episode), lalu Ummu ad-Darda' ash-Shughra, Mu'adzah al-'Adawiyyah, Hafshah binti
+Sirin, Sya'wanah, Sayyidah Nafisah, Fatimah an-Naisaburiyyah, dan Rabi'ah binti Isma'il asy-Syamiyyah, urut sesuai
+`data/sirah/seri-s4.json` (29 episode). Semua aturan di atas tetap berlaku (adab, hook, naskah, QC, 3 episode per hari),
+dengan perbedaan ini:
+
+- **Daftar & nomor**: `data/sirah/seri-s4.json`. Nomor episode mulai dari **1**; episode berikutnya = `episode_terakhir` di
+  `seri-s4.json` + 1, lalu naikkan angka itu (ikut di commit yang sama). Tiap item `episode` di file itu berupa objek
+  (`nomor`, `tokoh`, `judul`, `inti`, `rujukan`, `status_riwayat`): judul episode = `episode[nomor-1].judul`, isi = `inti`,
+  titik awal riset = `rujukan`, cara bercerita mengikuti `status_riwayat`. Tiap item harian diberi `"musim": 4`. Tulis di
+  `riwayat_topik.json` → `sirah` dengan judul "Wanita Sufi Eps <n>: …".
+- **Pembuka & sambungan**: Episode 1 tidak punya "Di episode sebelumnya"; boleh 1 kalimat bahwa Season 3 Kisah Para Nabi
+  sudah tamat dan ini season baru tentang para wanita sufi. Mulai Eps 2, "Di episode sebelumnya, …" merangkum episode
+  Season 4 sebelumnya (bukan Season 3).
+- **Judul**: `judul` = "Wanita Sufi Eps <n>: <judul_episode>", YouTube `judul` = "<hook> | Kisah Wanita Sufi Eps <n> #Shorts".
+  "Kisah Nabi Eps", "Akhirat Eps", dan "Para Nabi Eps" tidak dipakai di Season 4. Hashtag: #wanitasufi #rabiahaladawiyah
+  #kisahislami (+ #glitchplay boleh). Penutup tiap episode: hikmah + satu amalan kecil hari ini, ajakan subscribe + judul
+  episode berikutnya; episode terakhir (Eps 29): "nantikan season berikutnya: Kisah Para Sufi".
+- **Sumber biografi (ketat, dengan label yang jelas)**: kisah para tokoh ini bukan dari Al-Qur'an/hadits, jadi yang dipakai
+  adalah **kitab biografi klasik yang diakui** (as-Sulami, *Dzikr an-Niswah al-Muta'abbidat ash-Shufiyyat* / terj. Rkia Cornell
+  *Early Sufi Women*; Ibnu al-Jauzi, *Shifat ash-Shafwah*; Abu Nu'aim, *Hilyatul Auliya'*; adz-Dzahabi, *Siyar A'lam an-Nubala'*;
+  Ibnu Khallikan, *Wafayat al-A'yan*; al-Qusyairi, *ar-Risalah*) dan **kajian modern tepercaya** (Margaret Smith, *Rabi'a the
+  Mystic*, 1928; Rkia Cornell, *Rabi'a from Narrative to Myth*, 2019). Tiap detail (nama, tahun, tempat, ucapan) dicek di
+  **minimal 2 sumber**; URL di `sumber` harus benar-benar muncul di hasil WebSearch, jangan mengarang URL atau nomor halaman.
+  Ayat dan hadits yang dikutip tetap memakai aturan Season 2 (kartu `ayat_layar`, kitab + nomor hadits + derajat).
+- **Tiga label wajib di naskah** (ikuti `status_riwayat`): (1) *masyhur di kitab biografi* → boleh diceritakan biasa sambil
+  menyebut kitabnya ("menurut adz-Dzahabi dalam Siyar…"); (2) *dikisahkan / hagiografi akhir* (terutama Fariduddin 'Aththar,
+  *Tadzkiratul Auliya'*, abad ke-13, sekitar 400 tahun setelah Rabi'ah) → selalu dibuka "Dikisahkan…" atau "Dalam kisah yang
+  populer…", tidak pernah sebagai fakta, dan beri `teks_layar` "DIKISAHKAN"; (3) *karomah bersanad lemah* → ditinggalkan, atau
+  paling jauh satu kalimat "menurut sebagian riwayat…". Pertemuan Rabi'ah dengan Hasan al-Bashri dan kisah obor-ember tidak
+  boleh diceritakan sebagai kejadian nyata (lihat Eps 6). Tahun yang diperselisihkan disebut dua pendapatnya. Semua yang
+  ditinggalkan dicatat di `catatan_verifikasi`.
+- **Isi**: fokus zuhud, mahabbah, sabar, tawakkal, ibadah malam, akhlak, dan ilmu. **Tidak membahas** topik akidah yang
+  diperdebatkan (wahdatul wujud, hulul, syathahat) dan tidak menjadikan para tokoh bahan candaan. Dialog hanya dikutip
+  kalau ada di sumber. Nada lembut dan menginspirasi; ditutup dengan pengingat bahwa jalan mereka tetap di atas Al-Qur'an dan
+  Sunnah.
+- **Adab menyebut nama**: di `naskah_vo` nama tokoh diikuti "rahimahallah" (sebutan berikutnya boleh "beliau"); sahabat
+  seperti Abu ad-Darda' dan 'Aisyah tetap "radhiyallahu 'anhu/'anha". Di layar cukup nama, tanpa singkatan doa.
+- **Visual: para wanita ini tidak pernah digambar (wajib, seketat aturan wali/ulama Season 3 dan Walisongo)**: tanpa sosok,
+  siluet, bayangan, tangan, atau wajah, termasuk dari belakang atau di kejauhan. Yang boleh: cahaya lembut, lentera/pelita,
+  mihrab, sajadah dan wadah air sebagai benda, kitab, mushaf, tasbih, atap rusak dengan cahaya bulan, gurun di malam hari,
+  serta jalan dan masjid Bashrah, Damaskus, Kairo, Makkah sebagai bangunan. **Tidak ada sosok berjubah putih**, prompt cadangan
+  tanpa kata "white" dan tanpa kalimat larangan. `"nabi": true` hanya kalau kalimatnya tentang Rasulullah ﷺ (mis. nasab
+  Sayyidah Nafisah), tidak untuk para wanita sufi.
+- **Gambar mengikuti suara**: seperti Season 2–3, **14–22 adegan**, ganti setiap 1–2 kalimat, **setiap** adegan wajib `"3d"`
+  dari adegan yang sudah ada (tanpa siluet): `mihrab` (lentera di ceruk, ibadah malam, doa) · `malam` (kota tua dan langit
+  malam, juga Makkah) · `bintang` (langit malam sampai fajar, tahajud) · `madinah` (masjid berkubah dan kurma di siang hari:
+  pakai untuk masjid Bashrah/Damaskus/Kairo/Madinah) · `gurun` (perjalanan, Bashrah di tepi gurun) · `kitab` (kitab biografi
+  dan pelita: saat menyebut sumber/hadits) · `quran` (wajib saat ayat dibacakan) · `wadah` (kendi air, wudhu) · `tasbih`
+  (dzikir) · `jam` (waktu, umur) · `ajal` (lilin meredup: menjelang wafat) · `makam` (pemakaman) · `istana` (gubernur/amir,
+  khalifah) · `mizan` (amal, hisab) · `telaga` (ketenangan) · `kabah` (Makkah, haji). **Dilarang** di Season 4 karena
+  menampilkan siluet: `manusia`, `sujud`, `renungan`, `mahsyar`, `jenazah`, `kubur`, `naungan`, `keringat`, `shirath`,
+  `catatan`, `cahaya`, `matahari`. Adegan Season 3 yang sudah berisi cahaya nabi (`taman`, `bahtera`, `api`, `fondasi`,
+  `sumur`, `nil`, `lautbelah`, `ikan`, `kurma`) juga tidak dipakai.
+- **Adegan per tokoh** (pilihan utama, tambah `kitab`/`quran` di kalimat sumber/dalil): Rabi'ah → `malam`, `mihrab`,
+  `bintang`, `wadah`, `madinah` (Bashrah), `istana` (lamaran amir), `ajal`/`makam` (wafat) · Ummu ad-Darda' → `madinah`
+  (Masjid Damaskus), `kitab`, `istana` (khalifah) · Mu'adzah → `mihrab`, `malam`, `gurun` (peperangan, dari jauh), `makam` ·
+  Hafshah → `quran`, `mihrab`, `wadah`, `jam` · Sya'wanah → `malam`, `bintang`, `telaga` · Sayyidah Nafisah → `madinah`
+  (dengan `"nabi": true` hanya di kalimat tentang Rasulullah ﷺ), `kitab`, `istana` (gubernur), `quran`, `ajal` · Fatimah
+  an-Naisaburiyyah → `kabah`, `malam`, `gurun`, `kitab` · Rabi'ah asy-Syamiyyah → `malam`, `mihrab`, `madinah`
+  (Damaskus), `kitab`/`mizan` untuk "catatan amal" (bukan `catatan`, karena bersiluet).
+- **QC tambahan Season 4**: tidak ada adegan bersiluet atau sosok; tiap kisah 'dikisahkan' memakai kata itu di naskah dan
+  kartu "DIKISAHKAN"; tidak ada karomah bersanad lemah yang diceritakan sebagai fakta; tidak ada topik wahdatul wujud/hulul;
+  tiap ayat punya `ayat_layar`, tiap hadits punya nomor + derajat; `sumber` ≥ 2 URL/kitab yang benar-benar ditemukan.
+
+## Season 5: "Kisah Para Sufi" (user, 29 Des 2026)
+
+Dimulai begitu Season 4 (Kisah Wanita Sufi, 29 episode) tamat. Tema: para zuhhad dan sufi laki-laki generasi awal yang
+paling terdokumentasi, urut waktu: Hasan al-Bashri, Malik bin Dinar, Ibrahim bin Adham, 'Abdullah bin al-Mubarak, Fudhail
+bin 'Iyadh, Syaqiq al-Balkhi, Ma'ruf al-Karkhi, Bisyr al-Hafi, Dzun Nun al-Mishri, Sari as-Saqathi, al-Junaid, Abu Hamid
+al-Ghazali, dan Syekh 'Abdul Qadir al-Jilani, sesuai `data/sirah/seri-s5.json` (30 episode). **Semua aturan Season 4
+berlaku** (format objek di file seri, sumber biografi ketat, tiga label, fokus isi, QC), dengan perbedaan ini:
+
+- **Daftar & nomor**: `data/sirah/seri-s5.json`, nomor mulai dari **1**, naikkan `episode_terakhir`; item harian
+  `"musim": 5`; `riwayat_topik.json` → "Para Sufi Eps <n>: …".
+- **Pembuka & sambungan**: Eps 1 tanpa "Di episode sebelumnya"; boleh 1 kalimat bahwa Season 4 Kisah Wanita Sufi sudah
+  tamat dan ini season baru. Mulai Eps 2 merangkum episode Season 5 sebelumnya.
+- **Judul**: `judul` = "Para Sufi Eps <n>: <judul_episode>", YouTube `judul` = "<hook> | Kisah Para Sufi Eps <n> #Shorts".
+  Hashtag: #kisahsufi #tasawuf #kisahislami (+ #glitchplay boleh). Eps 30 ditutup "nantikan season berikutnya: Kisah Hikmah
+  Abu Nawas".
+- **Yang tidak dipakai**: syathahat Abu Yazid al-Busthami, al-Hallaj, wahdatul wujud, dan klaim karomah berlebihan dari kitab
+  manaqib. Kisah dari hagiografi akhir ('Aththar; manaqib Syekh 'Abdul Qadir seperti *Qala'id al-Jawahir*) = "Dikisahkan…".
+  Syair "Ya 'Abidal Haramain" tidak dipakai (sanadnya bermasalah). Kisah taubat Malik bin Dinar diceritakan sebagai
+  "dikisahkan" tanpa merinci khamr.
+- **Adab menyebut nama**: "rahimahullah" setelah nama tokoh di `naskah_vo`; sahabat tetap "radhiyallahu 'anhu".
+- **Visual**: para tokoh **tidak pernah digambar** (tanpa sosok, siluet, bayangan, wajah). Adegan bersiluet (`manusia`,
+  `jenazah`, `naungan`) hanya boleh di kalimat tentang orang lain (penduduk Bashrah yang mengantar jenazah, pasukan dari
+  jauh, kawanan perampok sebagai siluet kecil gelap), **tidak pernah** di kalimat tentang sang tokoh. `sujud` dan `renungan`
+  tidak dipakai. Tidak ada sosok berjubah putih, prompt tanpa kata "white". Adegan sama dengan Season 4, ditambah: Hasan &
+  Malik → `madinah` (Bashrah), `kitab`, `istana` (al-Hajjaj), `ajal`/`makam` · Ibrahim bin Adham → `istana` (Balkh), `gurun`,
+  `madinah` (kebun & kota Syam), `badai` (perbatasan) · Ibnu al-Mubarak → `gurun`
+  (kafilah haji), `kabah`, `kitab` · Fudhail → `malam` (tembok di malam hari), `quran` (QS Al-Hadid: 16), `kabah`, `istana`
+  (Harun ar-Rasyid) · Syaqiq → `gurun`, `bintang`, `jam` · Ma'ruf, Bisyr, Sari, Junaid → `malam` (Baghdad), `kitab`,
+  `madinah` (masjid); kebakaran pasar cukup `malam` + narasi (bukan `api`, karena berisi cahaya nabi) · Dzun Nun → `gurun`,
+  `istana` (al-Mutawakkil), `malam` (bukan `nil`, karena berisi cahaya nabi) · al-Ghazali → `kitab`, `madinah` (Nizhamiyah), `gurun` (pengembaraan), `ajal` ·
+  'Abdul Qadir → `gurun` (kafilah), `kitab`, `madinah`, `manusia` hanya untuk perampok di kejauhan.
+- **QC tambahan Season 5**: sama dengan Season 4, plus tidak ada siluet di kalimat tentang sang tokoh.
+
+## Season 6: "Kisah Hikmah Abu Nawas" (user, 29 Des 2026)
+
+Dimulai begitu Season 5 (Kisah Para Sufi, 30 episode) tamat. Isi: **satu cerita jenaka per episode** tentang Abu Nawas
+yang mengakali raja, hakim, atau orang serakah, dengan hikmah jelas, sesuai `data/sirah/seri-s6.json` (28 episode).
+Aturan umum (hook, naskah, QC, 3 episode per hari) tetap berlaku, dengan perbedaan ini:
+
+- **Daftar & nomor**: `data/sirah/seri-s6.json` (format objek seperti Season 4), nomor mulai dari **1**, naikkan
+  `episode_terakhir`; item harian `"musim": 6`; `riwayat_topik.json` → "Abu Nawas Eps <n>: …".
+- **Pembuka & sambungan**: Eps 1 tanpa "Di episode sebelumnya"; boleh 1 kalimat bahwa Season 5 Kisah Para Sufi sudah tamat
+  dan season ini berisi cerita rakyat penuh hikmah. Mulai Eps 2 sambungan singkat dari cerita Season 6 sebelumnya.
+- **Judul**: `judul` = "Abu Nawas Eps <n>: <judul_episode>", YouTube `judul` = "<hook> | Kisah Hikmah Abu Nawas Eps <n> #Shorts".
+  Hashtag: #abunawas #ceritarakyat #kisahhikmah (+ #glitchplay boleh). Eps 28 ditutup "nantikan season berikutnya".
+- **Cerita rakyat, bukan sejarah (wajib)**: cerita-cerita ini berasal dari Seribu Satu Malam dan Hikayat Abu Nawas versi
+  Melayu/Nusantara. Tiap episode **wajib** memuat kalimat "Cerita rakyat Abu Nawas, bukan kisah sejarah" di
+  `youtube.deskripsi` (baris pertama setelah hook) dan diucapkan singkat di awal atau akhir `naskah_vo`, plus satu
+  `teks_layar` "CERITA RAKYAT". Abu Nuwas yang asli (al-Hasan bin Hani, w. ±198–200 H) adalah penyair istana: cerita ini
+  **tidak** disajikan sebagai biografinya, dan **khamr tidak pernah dipuji, dijadikan lelucon, atau dibahas**. Harun ar-Rasyid
+  tetap disebut dengan hormat.
+- **Pilihan cerita**: hanya yang ramah keluarga dengan hikmah jelas (akal, kejujuran, keadilan, rendah hati). Cerita jorok
+  (kentut, buang hajat, bagian tubuh), yang mengolok-olok agama, ibadah, atau ulama, dan yang menghina orang **tidak dipakai**.
+  Hukuman/eksekusi tidak divisualkan. Cerita yang menyentuh soal Allah atau neraka (Eps 13, Eps 27) diceritakan penuh adab;
+  ayat yang dikutip memakai kartu `ayat_layar`. Rujukan di `seri-s6.json` adalah kumpulan cerita/artikel yang memuat cerita
+  itu; cerita yang baru punya 1 sumber dicari sumber keduanya sebelum ditulis (catat di `catatan_verifikasi`). Alur mengikuti
+  versi sumber; boleh dirapikan supaya sopan, tapi jangan menambah tokoh atau kejadian baru.
+- **Nada**: ringan, cerdas, mengundang senyum, tetap sopan. Hikmah disebut jelas di akhir, lalu ajakan subscribe + judul
+  cerita berikutnya.
+- **Visual: tidak ada wajah orang**. Abu Nawas, raja, dan hakim tidak digambar sebagai sosok; cukup benda dan tempat yang
+  mewakili mereka (singgasana kosong, balai sidang, jubah di gantungan, keledai, periuk, angsa, telur, ladang, pelita, pasar
+  Baghdad, Sungai Tigris). Adegan `"3d"` yang cocok: `istana` dan `kerajaan` (istana raja), `mizan` (pengadilan, keadilan),
+  `malam` dan `bintang` (malam hari), `madinah` (kota dan masjid siang hari), `gurun` (perjalanan, kafilah), `jam` (tenggat),
+  `wadah` (air, air laut), `kitab` (surat, catatan), `quran` (saat ayat dibacakan), `banjir` (hujan deras, Eps 9). Benda yang
+  belum punya adegan 3D (keledai, gajah, periuk, ladang kentang, ikan, telur, pasar) boleh memakai ilustrasi gaya buku cerita
+  seperti Season 1 (tanpa `"3d"`, hanya `prompt`) yang isinya **hanya benda, hewan, dan tempat**, tanpa orang. Siluet
+  (`manusia`) hanya kerumunan kecil di kejauhan. Tidak ada sosok berjubah putih, prompt tanpa kata "white".
+- **QC tambahan Season 6**: label "Cerita rakyat Abu Nawas, bukan kisah sejarah" ada di deskripsi dan naskah; tidak ada
+  lelucon jorok, khamr, atau olok-olok agama; tidak ada wajah; tiap cerita punya ≥ 2 sumber yang memuat cerita itu.
 
 ## Seri Jejak Walisongo (mingguan) (user, 14 Des 2026)
 

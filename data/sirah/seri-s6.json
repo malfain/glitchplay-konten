@@ -1,0 +1,316 @@
+{
+  "judul_seri": "Kisah Hikmah Abu Nawas",
+  "musim": 6,
+  "label_eps": "Abu Nawas Eps",
+  "episode_terakhir": 0,
+  "catatan": "Season 6 channel Glitchplay (user, 29 Des 2026), mulai setelah Season 5 'Kisah Para Sufi' tamat: satu cerita jenaka penuh hikmah per episode. Nomor mulai dari 1 lagi; judul video 'Abu Nawas Eps <n>'. Tiap item `episode` berupa objek {nomor, tokoh, judul, inti, rujukan, status_riwayat}. INI CERITA RAKYAT (Seribu Satu Malam dan Hikayat Abu Nawas versi Melayu/Nusantara), BUKAN SEJARAH: tiap episode wajib memuat label 'Cerita rakyat Abu Nawas, bukan kisah sejarah' di deskripsi dan diucapkan di awal/akhir naskah. Abu Nuwas yang asli (al-Hasan bin Hani, w. ±198–200 H) adalah penyair istana; cerita-cerita ini tidak boleh disajikan sebagai biografinya, dan khamr tidak pernah dipuji atau dibahas. Pilih hanya cerita ramah keluarga dengan hikmah jelas (akal, kejujuran, keadilan, rendah hati); cerita jorok/kasar (kentut, buang hajat, bagian tubuh), yang mengolok-olok agama/ibadah, dan yang menghina orang ditinggalkan. Rujukan berupa kumpulan cerita/artikel yang benar-benar memuat cerita itu; cerita yang baru punya 1 sumber dicari sumber keduanya sebelum ditulis. Nada ringan, cerdas, tetap sopan; Harun ar-Rasyid tetap disebut dengan hormat. VISUAL: tidak ada wajah orang; Abu Nawas dan raja tidak digambar sebagai sosok, cukup benda dan tempat (istana, balai sidang, pasar, keledai, periuk, angsa, telur, ladang, pelita). Tidak ada sosok berjubah putih, prompt tanpa kata 'white'.",
+  "episode": [
+    {
+      "nomor": 1,
+      "tokoh": "Abu Nuwas (penyair) & Abu Nawas (tokoh cerita)",
+      "judul": "Abu Nawas yang Asli Bukan Si Pelawak?",
+      "inti": "Pembuka season: al-Hasan bin Hani Abu Nuwas adalah penyair istana zaman Abbasiyah; 'Abu Nawas' si cerdik di cerita-cerita kita adalah tokoh cerita rakyat (Seribu Satu Malam lalu Hikayat Abu Nawas di Nusantara), jadi kisah-kisahnya bukan biografi. Tanpa membahas syair khamr-nya.",
+      "rujukan": [
+        "Wikipedia (sekunder), Abu Nuwas — https://en.wikipedia.org/wiki/Abu_Nuwas",
+        "Ulrich Marzolph & Richard van Leeuwen, The Arabian Nights Encyclopedia (ABC-CLIO, 2004), entri Abu Nuwas",
+        "Hikayat Abu Nawas (cerita jenaka Melayu; naskah dicatat R.O. Winstedt, cetak Singapura 1336 H)",
+        "detikHikmah, 'Kisah Abu Nawas yang Dikenal Cerdas, Kocak, tapi Religius' — https://www.detik.com/hikmah/kisah/d-8488149/kisah-abu-nawas-yang-dikenal-cerdas-kocak-tapi-religius"
+      ],
+      "status_riwayat": "pengantar (fakta sejarah singkat + penjelasan cerita rakyat)"
+    },
+    {
+      "nomor": 2,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Pura-pura Gila Supaya Tidak Jadi Hakim",
+      "inti": "Ayahnya berpesan bahwa jabatan hakim (qadhi) itu berat pertanggungjawabannya; Abu Nawas pun berlagak gila di depan utusan raja agar tidak diangkat. Hikmah: jabatan adalah amanah, bukan rebutan.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Alasan Abu Nawas Pura-pura Gila di Depan Raja' — https://nu.or.id/humor/alasan-abu-nawas-pura-pura-gila-di-depan-raja-92T0V",
+        "NU Online, rubrik Humor — 'Saat Abu Nawas Mengelabuhi Utusan Raja' — https://www.nu.or.id/humor/saat-abu-nawas-mengelabuhi-utusan-raja-YyeJM",
+        "Hikayat Abu Nawas (cerita jenaka Melayu; naskah dicatat R.O. Winstedt, cetak Singapura 1336 H)"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 3,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Hadiah Raja Dibagi dengan Penjaga Gerbang",
+      "inti": "Penjaga gerbang minta bagian dari hadiah raja; ternyata 'hadiahnya' hukuman pukulan, dan Abu Nawas membaginya dengan adil. Hikmah: pungutan liar dan keserakahan bisa berbalik ke pelakunya.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Mendapat Hadiah dari Raja' — https://nu.or.id/humor/abu-nawas-mendapat-hadiah-dari-raja-dnEIp",
+        "NU Online (Arab), 'Abu Nawas dan Hadiah dari Raja' — https://arabic.nu.or.id/humor/abu-nawas-dan-hadiah-dari-raja-3DAlo"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 4,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Telur Dulu atau Ayam Dulu?",
+      "inti": "Sayembara raja dengan hadiah emas atau penjara bagi yang salah; Abu Nawas menjawab 'telur dulu, karena ayam mengenal telur, telur tidak mengenal ayam' sehingga raja tak bisa membantah. Hikmah: tenang dan berpikir sebelum menjawab.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Ditanya soal Telur dan Ayam' — https://nu.or.id/humor/abu-nawas-ditanya-soal-telur-dan-ayam-JybZt",
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5566477/jawaban-kocak-dan-cerdas-abu-nawas-soal-ayam-atau-telur-duluan-mana"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 5,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Rumah Sempit Jadi Lapang",
+      "inti": "Seorang ayah mengeluh rumahnya sempit; Abu Nawas menyuruhnya memasukkan kambing, ayam, dan anak unta, lalu mengeluarkannya lagi, dan rumah pun terasa lapang. Hikmah: syukur membuat yang sedikit terasa cukup.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Cara Abu Nawas Memperluas Rumah yang Sempit' — https://nu.or.id/humor/cara-abu-nawas-memperluas-rumah-yang-sempit-yTR6y",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 6,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Dua Ibu Berebut Satu Bayi",
+      "inti": "Hakim bingung memutus perkara dua wanita yang sama-sama mengaku ibu seorang bayi; Abu Nawas pura-pura akan membelah bayi itu, dan ibu sejati langsung merelakan anaknya asal selamat. Motif ini sama dengan kisah Nabi Sulaiman a.s. dalam HR Bukhari no. 3427 (sebut di narasi). Hikmah: kasih sayang sejati rela berkorban.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Saat Abu Nawas Hendak Membelah Bayi Jadi Dua Bagian' — https://nu.or.id/humor/saat-abu-nawas-hendak-membelah-bayi-jadi-dua-bagian-iHSSf",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari",
+        "Shahih al-Bukhari no. 3427 (kisah Nabi Sulaiman a.s. dan dua ibu)"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah); motif berasal dari hadits shahih tentang Nabi Sulaiman a.s."
+    },
+    {
+      "nomor": 7,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Membangun Istana di Langit",
+      "inti": "Raja minta dibangunkan istana di langit; Abu Nawas menerima tugas itu lalu dengan akalnya membuat raja sendiri mengakui bahwa perintah itu mustahil (ikuti alur versi sumber). Hikmah: perintah yang mustahil cukup dijawab dengan akal sehat.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Membangun Istana di Langit' — https://www.nu.or.id/humor/abu-nawas-membangun-istana-di-langit-HCE6u",
+        "MB Rahimsyah, Kisah 1001 Malam: Abu Nawas Sang Penggeli Hati (kumpulan cerita rakyat populer Indonesia) — https://archive.org/download/KISAH_SIRAH_DLL/Abu%20Nawas%20Sang%20Penggeli%20Hati%20-%20MB.%20Rahimsyah.pdf"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 8,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Di Mana Tengahnya Bumi?",
+      "inti": "Raja bertanya di mana titik tengah bumi; Abu Nawas menancapkan tongkat dan mempersilakan raja mengukurnya sendiri kalau tak percaya. Hikmah: pertanyaan yang tak bisa dibuktikan tak perlu dibantah dengan marah.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Mengukur Tengah Bumi' — https://nu.or.id/humor/abu-nawas-mengukur-tengah-bumi-vKxSC"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 9,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Kering di Tengah Hujan Deras",
+      "inti": "Raja yang berkuda cepat basah kuyup, Abu Nawas dengan kuda lambat justru datang kering: ia melipat dan menduduki bajunya selama hujan. Hikmah: akal lebih penting daripada kendaraan mewah.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Kuda Lambat dan Cepat untuk Abu Nawas di Tengah Guyuran Hujan' — https://nu.or.id/humor/kuda-lambat-dan-cepat-untuk-abu-nawas-di-tengah-guyuran-hujan-XQOLH",
+        "NU Online, rubrik Humor — 'Beda Abu Nawas dan Raja saat Diguyur Hujan' — https://nu.or.id/humor/beda-abu-nawas-dan-raja-saat-diguyur-hujan-WjF7N"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 10,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Memindahkan Istana ke Atas Gunung",
+      "inti": "Diperintah memindahkan istana ke gunung, Abu Nawas mengumpulkan rakyat dan meminta istana itu 'diangkat ke pundaknya'. Hikmah: perintah mustahil dikembalikan kepada yang memerintah dengan sopan.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Cara Abu Nawas Pindahkan Istana Raja ke Atas Gunung' — https://www.nu.or.id/humor/cara-abu-nawas-pindahkan-istana-raja-ke-atas-gunung-GCwnw",
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5342137/kisah-abu-nawas-memindahkan-istana-raja-ke-atas-gunung-bagaimana-caranya"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 11,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Dijual Cepat: Matahari Baghdad",
+      "inti": "Abu Nawas memasang pengumuman menjual matahari Baghdad untuk menyindir orang yang meremehkan hal yang tak bisa dimakan padahal semua bergantung padanya. Hikmah: berpikir jernih dan menghargai nikmat yang dianggap biasa.",
+      "rujukan": [
+        "detikHikmah, 'Kisah Abu Nawas yang Ingin Menjual Matahari' — https://www.detik.com/hikmah/kisah/d-6825471/kisah-abu-nawas-yang-ingin-menjual-matahari",
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5493768/kisah-abu-nawas-menjual-matahari-rahasia-wujudkan-mimpi",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 12,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Makanlah, Wahai Jubahku",
+      "inti": "Ditolak masuk istana karena bajunya lusuh, Abu Nawas kembali berjubah mahal lalu 'menyuapi' jubahnya di jamuan, karena jubahlah yang diundang. Hikmah: jangan menilai orang dari pakaiannya. (Motif ini juga ada di cerita Nasruddin Hoja.)",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5887844/kisah-ketika-jubah-abu-nawas-disuruh-menyantap-makanan-lezat"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (motif juga di cerita Nasruddin; cari sumber kedua sebelum menulis)"
+    },
+    {
+      "nomor": 13,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Membawa Pelita di Siang Bolong",
+      "inti": "Abu Nawas berkeliling membawa pelita di siang hari 'mencari neraka', menyindir orang yang gampang menuduh orang lain masuk neraka. Hikmah: jangan menghakimi iman orang lain; urusan surga-neraka milik Allah. Diceritakan dengan hormat, tanpa bercanda tentang neraka itu sendiri.",
+      "rujukan": [
+        "detikHikmah, 'Kisah Abu Nawas Mencari Neraka di Siang Hari' — https://www.detik.com/hikmah/kisah/d-6736693/kisah-abu-nawas-mencari-neraka-di-siang-hari",
+        "Orami, 'Kisah Abu Nawas tentang Neraka, Berisi Larangan Menghakimi' — https://www.orami.co.id/magazine/kisah-abu-nawas",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 14,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Cerdik Tapi Bukan Pembohong",
+      "inti": "Sayembara membawa air laut yang tawar: penasihat licik membawa air sumur, sedangkan Abu Nawas jujur membawa air laut asli dan berkata tak ada yang bisa membuat air laut menjadi tawar; raja memeriksa sendiri dan kebohongan terbongkar. Hikmah: kecerdikan harus berjalan bersama kejujuran. (Nama tokoh lawan tidak disebut.)",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5952654/kisah-sayembara-air-laut-tawar-kecerdikan-abu-nawas-menumbangkan-kebohongan"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (cari sumber kedua sebelum menulis)"
+    },
+    {
+      "nomor": 15,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Ladang Dicangkul Pasukan Raja",
+      "inti": "Dari penjara Abu Nawas menulis surat bahwa ada 'harta' di ladangnya; pasukan raja menggali seluruh ladang dan istrinya tinggal menanam kentang. Hikmah: akal bisa mengubah kesulitan menjadi jalan keluar.",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5527613/kisah-kocak-tapi-cerdas-abu-nawas-panen-kentang-tanpa-harus-menggarap-kebunnya",
+        "MB Rahimsyah, Kisah 1001 Malam: Abu Nawas Sang Penggeli Hati (kumpulan cerita rakyat populer Indonesia) — https://archive.org/download/KISAH_SIRAH_DLL/Abu%20Nawas%20Sang%20Penggeli%20Hati%20-%20MB.%20Rahimsyah.pdf"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 16,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Gajah yang Disuruh Mengangguk",
+      "inti": "Pemilik gajah menantang siapa saja membuat gajahnya mengangguk lalu menggeleng; Abu Nawas berhasil dengan akalnya tanpa menyakiti gajah itu. Hikmah: sabar dan cerdik menghadapi tantangan.",
+      "rujukan": [
+        "Liputan6 Islami, 'Kisah Lucu Abu Nawas Menipu Gajah' — https://www.liputan6.com/islami/read/5334343/kisah-lucu-abu-nawas-menipu-gajah"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (cari sumber kedua; versi pakai balsem panas diganti cara yang tidak menyakiti hewan)"
+    },
+    {
+      "nomor": 17,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Rumah Digali Gara-gara Mimpi Raja",
+      "inti": "Raja bermimpi ada harta di bawah rumah Abu Nawas dan menyuruh menggalinya sampai rusak; Abu Nawas membalas dengan izin tertulis memukul lalat di mana pun hinggap, termasuk di perabot istana. Hikmah: penguasa tidak boleh semena-mena hanya karena mimpi.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Saat Abu Nawas Memporak-porandakan Istana Raja' — https://nu.or.id/humor/saat-abu-nawas-memporak-porandakan-istana-raja-v95t4",
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5444643/hanya-dengan-makanan-basi-abu-nawas-bisa-bikin-perabot-istana-hancur",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 18,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Raja yang Dijual Jadi Budak",
+      "inti": "Raja yang menyamar ingin merasakan hidup rakyat; Abu Nawas 'menjualnya' kepada seorang pedagang sehingga raja merasakan kerasnya bekerja sebagai orang kecil. Hikmah: pemimpin perlu merasakan beban rakyatnya.",
+      "rujukan": [
+        "detikHikmah, 'Kisah Abu Nawas yang Menjual Raja untuk Dijadikan Budak' — https://www.detik.com/hikmah/kisah/d-6696750/kisah-abu-nawas-yang-menjual-raja-untuk-dijadikan-budak",
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 19,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Dikejar Pasukan, Dimaafkan di Depan Peti",
+      "inti": "Raja yang marah memburu Abu Nawas; kabar 'wafatnya' Abu Nawas membuat raja melunak dan memaafkannya di depan orang banyak, lalu Abu Nawas muncul lagi. Hikmah: memaafkan lebih mulia daripada membalas.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Diuber-uber Raja' — https://nu.or.id/humor/abu-nawas-diuber-uber-raja-YMqgc",
+        "NU Online Jabar — https://jabar.nu.or.id/hikmah/ketika-abu-nawas-mengecoh-orang-sekampung-dengan-pura-pura-meninggal-pEpYA",
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5467300/geger-geden-kisah-abu-nawas-kecoh-orang-sekampung-dan-raja-sekaligus"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 20,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Pulang Tanpa Menunggang Keledai",
+      "inti": "Diusir dengan syarat tak boleh kembali menunggang keledai, Abu Nawas pulang bergelantung di bawah perut keledainya. Hikmah: baca aturan dengan teliti.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Abu Nawas Terusir dari Kampung Halaman' — https://nu.or.id/humor/abu-nawas-terusir-dari-kampung-halaman-BUZBA"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 21,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Memilih Hukuman Sendiri",
+      "inti": "Raja memberi Abu Nawas hak memilih hukuman, lalu mengubahnya sendiri; Abu Nawas menunjukkan bahwa keputusan raja jadi bertentangan dengan janjinya sehingga ia dibebaskan. Hikmah: pemimpin harus menepati kata-katanya. (Tanpa visual hukuman.)",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Siasat Abu Nawas Keluar dari Hukuman Raja' — https://nu.or.id/humor/siasat-abu-nawas-keluar-dari-hukuman-raja-oHS32"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 22,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Obat Raja: Telur Unta",
+      "inti": "Raja sakit dan Abu Nawas meresepkan 'telur unta'; raja sibuk mencarinya ke mana-mana dan tubuhnya justru sehat karena banyak bergerak. Hikmah: badan yang bergerak lebih sehat daripada bermalas-malasan.",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5786646/kisah-lucu-abu-nawas-sakit-parah-raja-sembuh-berkat-telur-unta-yang-mustahil"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (cari sumber kedua sebelum menulis)"
+    },
+    {
+      "nomor": 23,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Ketika Akal Bulus Abu Nawas Ketahuan",
+      "inti": "Disuruh memancing ikan mas segar, Abu Nawas membeli ikan di pasar dan pura-pura memancing; raja langsung tahu karena ikannya tidak segar. Hikmah: jalan pintas yang tidak jujur pasti ketahuan; Abu Nawas pun bisa salah.",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5786637/kocak-kali-ini-trik-licik-abu-nawas-gagal-tipu-khalifah-harun-al-rasyid"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (cari sumber kedua sebelum menulis)"
+    },
+    {
+      "nomor": 24,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Keledai Dibilang Kambing",
+      "inti": "Sekawanan penipu bergantian meyakinkan Abu Nawas bahwa keledainya adalah kambing; ia sempat ragu, lalu membalas mereka dengan akal. Hikmah: jangan mudah goyah hanya karena banyak orang mengulang hal yang salah.",
+      "rujukan": [
+        "NU Online, rubrik Humor — 'Saat Abu Nawas Kena Tipu' — https://www.nu.or.id/humor/saat-abu-nawas-kena-tipu-6KErB"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 25,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Pencuri di Rumah yang Kosong",
+      "inti": "Saat pencuri masuk, Abu Nawas malah bersembunyi di kolong ranjang karena malu tak punya apa-apa untuk dicuri. Hikmah: hidup sederhana dan menertawakan kekurangan diri dengan rendah hati.",
+      "rujukan": [
+        "NU Online, 'Cak Nun, Abu Nawas dan Pencuri' — https://www.nu.or.id/warta/cak-nun-abu-nawas-dan-pencuri-0NY2a"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah)"
+    },
+    {
+      "nomor": 26,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "Hakim yang Menagih Mahar dari Mimpi",
+      "inti": "Seorang pemuda bermimpi menikahi putri hakim, lalu sang hakim menagih mahar karena mimpi itu; Abu Nawas membela si pemuda dengan cara yang sama sampai kezaliman hakim terbongkar. Hikmah: hukum harus berdasar bukti, bukan mimpi atau prasangka.",
+      "rujukan": [
+        "HaiBunda, '7 Cerita Abu Nawas yang Lucu' — https://www.haibunda.com/parenting/20240325141617-61-332557/7-cerita-abu-nawas-yang-lucu-penuh-gelak-tawa-untuk-anak-ada-cerita-menjual-matahari"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah) (cari sumber kedua sebelum menulis)"
+    },
+    {
+      "nomor": 27,
+      "tokoh": "Abu Nawas (tokoh cerita rakyat)",
+      "judul": "\"Allah Sedang Apa?\"",
+      "inti": "Raja bertanya 'Allah sedang apa?'; Abu Nawas minta duduk di singgasana sejenak lalu menjawab: Allah sedang meninggikan seorang rakyat dan merendahkan seorang raja, sesuai QS Ali 'Imran: 26 (tampilkan ayatnya). Hikmah: kekuasaan milik Allah, rendah hatilah. Diceritakan penuh adab, tanpa candaan tentang Allah.",
+      "rujukan": [
+        "Liputan6 Islami — https://www.liputan6.com/islami/read/5671740/jawaban-cerdik-abu-nawas-saat-raja-harun-al-rasyid-bertanya-allah-sedang-apa",
+        "Republika Nyantri — https://nyantri.republika.co.id/posts/196099/belajar-dari-abu-nawas-saat-jawab-pertanyaan-raja-tentang-allah-sedang-apa-",
+        "QS Ali 'Imran: 26 — https://quran.kemenag.go.id/"
+      ],
+      "status_riwayat": "cerita rakyat (bukan sejarah); ayat yang dikutip wajib kartu ayat_layar"
+    },
+    {
+      "nomor": 28,
+      "tokoh": "Abu Nuwas (penyair)",
+      "judul": "Secarik Syair Taubat",
+      "inti": "Penutup season: menurut Ibnu Khallikan, setelah Abu Nuwas wafat (±198–200 H) ditemukan syairnya: 'Wahai Rabb, jika dosaku besar dan banyak, sungguh aku tahu ampunan-Mu lebih besar'. Kisah Imam Syafi'i menyalatkannya tidak dipakai (tidak terbukti; Syafi'i saat itu di Mesir), dan nisbat syair 'Ilahi lastu lil firdausi ahla' disebut diperselisihkan. Hikmah: pintu taubat terbuka; nantikan season berikutnya.",
+      "rujukan": [
+        "Ibnu Khallikan, Wafayat al-A'yan, entri Abu Nuwas al-Hasan bin Hani",
+        "Wikipedia (sekunder), Abu Nuwas — https://en.wikipedia.org/wiki/Abu_Nuwas",
+        "detikHikmah, 'Makna Syair Abu Nawas yang Disebut Penuh Penyesalan dan Ampunan' — https://www.detik.com/hikmah/khazanah/d-8700805/makna-syair-abu-nawas-yang-disebut-penuh-penyesalan-dan-ampunan"
+      ],
+      "status_riwayat": "sejarah: syair taubat dinukil Ibnu Khallikan (masyhur di kitab biografi); nisbat 'Ilahi lastu' diperselisihkan"
+    }
+  ]
+}

@@ -2081,7 +2081,8 @@ def heal_index(date, items):
     if CH["theme"] == "sirah":
         # each season counts on its own (S2 "Akhirat Eps", S3 "Para Nabi Eps"); a day may hold the end of one season
         # and the start of the next, so every season in the file moves its own counter
-        for musim, fname in (("1", "seri.json"), ("2", "seri-s2.json"), ("3", "seri-s3.json")):
+        for musim, fname in (("1", "seri.json"), ("2", "seri-s2.json"), ("3", "seri-s3.json"), ("4", "seri-s4.json"),
+                             ("5", "seri-s5.json"), ("6", "seri-s6.json")):
             sf = ROOT / CH["data"] / fname
             eps = [int(it["episode"]) for it in items if str(it.get("episode", "")).isdigit() and str(it.get("musim") or "1") == musim]
             if eps and sf.exists():
