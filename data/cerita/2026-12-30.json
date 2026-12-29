@@ -1,0 +1,148 @@
+{
+  "tanggal": "2026-12-30",
+  "items": [
+    {
+      "id": "what-if-moon-vanished",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "What If the Moon Vanished?",
+      "baris": [
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Big question time! What if the Moon went away? Let's find out, Bubbles!"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Would the sky look empty at night? Would the stars feel lonely?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "The Moon is our neighbor in space. It is about 239,000 miles away.",
+          "kartu": {
+            "besar": "239,000 mi",
+            "kecil": "from Earth to the Moon 🌙"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Here is a crab fact, Glitchy! The Moon tugs on the ocean and makes the tides go up and down."
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "narrator",
+          "teks": "Without the Moon, the tides would get smaller. The Sun would still pull a little.",
+          "kartu": {
+            "besar": "Smaller",
+            "kecil": "tides without the Moon 🌊"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "glitchy",
+          "teks": "And at night? Oh no, it would be much darker! I need a flashlight!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Some animals use moonlight to find food. A darker night would make that harder for them."
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "The Moon also helps Earth stay steady. Earth leans a little, like a spinning top.",
+          "kartu": {
+            "besar": "Steady",
+            "kecil": "the Moon helps Earth stay balanced 🌍"
+          }
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "Without the Moon, Earth's lean could wobble over a very long time. Seasons could change a lot."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Wow, the Moon does so much! It is not just a pretty night light.",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "bubbles",
+          "teks": "Good news! The Moon is not going anywhere. It has been our neighbor for about 4.5 billion years.",
+          "kartu": {
+            "besar": "4.5 billion",
+            "kecil": "years old, about 🌙"
+          }
+        },
+        {
+          "adegan": "bulan",
+          "siapa": "glitchy",
+          "teks": "Tonight, look up and say thank you, Moon! Let's keep our night sky dark and clear for animals."
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "What If the Moon Disappeared? 🌙🌊 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles ask what would happen if the Moon went away, and learn how much our Moon does for Earth!\n\n🌙 The Moon is about 239,000 miles from Earth\n🌊 Without the Moon, ocean tides would get smaller\n🌍 The Moon helps keep Earth steady as it leans\n🦉 Darker nights would make it harder for some animals to find food\n\nFind out next time! 👋\n#kids #learning #funfacts #moon #space #science #glitchplaykids",
+        "tags": [
+          "what if the moon disappeared",
+          "moon for kids",
+          "space for kids",
+          "tides for kids",
+          "fun facts for kids",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "NASA Moon Facts",
+          "url": "https://science.nasa.gov/moon/facts/"
+        },
+        {
+          "nama": "National Geographic",
+          "url": "https://www.nationalgeographic.com/science/article/moon-facts"
+        },
+        {
+          "nama": "Astronomy.com",
+          "url": "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/"
+        },
+        {
+          "nama": "Discover Magazine",
+          "url": "https://www.discovermagazine.com/what-if-the-moon-disappeared-tomorrow-40946"
+        },
+        {
+          "nama": "PBS",
+          "url": "https://www.pbs.org/video/no-moon-no-life-heres-what-would-happen-if-the-moon-disappeared-ugqvkw/"
+        },
+        {
+          "nama": "Popular Science",
+          "url": "https://www.popsci.com/what-would-happen-if-moon-suddenly-disappeared"
+        },
+        {
+          "nama": "NASA Moon Formation",
+          "url": "https://science.nasa.gov/moon/formation"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; 239,000 miles and 4.5 billion match lines, cards and description; 'about' used for rounded numbers; removed exact tide percentages because sources differ; no comment prompts; gentle, not scary wording"
+        ]
+      }
+    }
+  ]
+}
