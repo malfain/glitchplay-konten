@@ -47,9 +47,9 @@
       "t": "2026-12-29T06:18:14+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "1/1 video jadi, siap di Hasil",
-      "t": "2026-12-29T07:38:55+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 1 video untuk 2026-12-29",
+      "t": "2026-12-29T18:35:50+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -193,6 +193,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T18:35:50+07:00",
+      "agen": "studio",
+      "pesan": "Render 1 video untuk 2026-12-29"
+    },
     {
       "t": "2026-12-29T18:33:43+07:00",
       "agen": "editor",
@@ -487,13 +492,8 @@
       "t": "2026-12-29T05:08:10+07:00",
       "agen": "yt_riset",
       "pesan": "[Anak] Cari fakta kepiting & hidung"
-    },
-    {
-      "t": "2026-12-29T05:08:10+07:00",
-      "agen": "bos",
-      "pesan": "[Anak] Buka shift anak, bagi tugas"
     }
   ],
-  "updated_at": "2026-12-29T18:33:43+07:00",
+  "updated_at": "2026-12-29T18:35:50+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
