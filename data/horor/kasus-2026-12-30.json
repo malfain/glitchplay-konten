@@ -1,259 +1,263 @@
 {
- "jenis": "kasus",
- "seri": "Berkas Kasus",
- "nomor": 11,
- "dasar": "legenda",
- "judul": "Naga di Dalam Kawah",
- "tanggal": "2026-12-30",
- "dari_riset": 1,
- "catatan": "Berkas Kasus #11: legenda Manik Angkeran / Selat Bali. Klaim hanya dari ringkasan hasil WebSearch; Sidi Mantra hanya siluet; tanpa korban nyata.",
- "suara": {
-  "voice": "Enceladus",
-  "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
- },
- "baris": [
-  {
-   "panel": "gunung_hutan",
-   "teks": "Di gunung tertinggi di Bali, konon ada penjaga harta di dalam kawahnya.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.7,
-    "lampu": 0.3
-   }
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 11,
+  "dasar": "legenda",
+  "judul": "Naga di Dalam Kawah",
+  "tanggal": "2026-12-30",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #11: legenda Manik Angkeran / Selat Bali. Klaim hanya dari ringkasan hasil WebSearch; Sidi Mantra hanya siluet; tanpa korban nyata.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
   },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Dan katanya, jangan pernah mencuri darinya.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.9,
-    "sekilas": "mencuri"
-   }
-  },
-  {
-   "panel": "judul_berkas",
-   "teks": "Berkas kasus nomor sebelas. Naga di dalam kawah.",
-   "kartu": "BERKAS KASUS #11"
-  },
-  {
-   "panel": "desa",
-   "teks": "Ini legenda Manik Angkeran, dari Bali. Kisah tentang bagaimana sebuah selat terbentuk.",
-   "kartu": "BALI",
-   "kartu_sub": "LEGENDA SELAT BALI",
-   "param": {
-    "waktu": "senja",
-    "kabut": 0.4,
-    "label": "Pulau Bali"
-   }
-  },
-  {
-   "panel": "desa",
-   "teks": "Manik adalah anak seorang brahmana bernama Sidi Mantra. Ia gemar berjudi, dan utangnya menumpuk.",
-   "param": {
-    "waktu": "senja",
-    "kabut": 0.5,
-    "lampu": 0.6,
-    "sosok": "siluet"
-   }
-  },
-  {
-   "panel": "papan_saksi",
-   "teks": "Sidi Mantra mendapat petunjuk. Di kawah Gunung Agung, tinggal naga bernama Besukih, penjaga harta. Dengan lonceng dan mantra, sang naga dipanggil, lalu memberinya emas dan permata.",
-   "kartu": "LEGENDA",
-   "legenda": {
-    "judul": "NAGA BESUKIH",
-    "catatan": [
-     "tinggal di kawah Gunung Agung",
-     "dipanggil dengan lonceng dan mantra",
-     "memberi emas dan permata"
-    ]
-   }
-  },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Tapi Manik mencuri lonceng ayahnya. Ia naik sendirian, lalu membunyikannya di kawah.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.8,
-    "lampu": 0.3,
-    "sekilas": "membunyikannya"
-   }
-  },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Matanya tertuju pada permata besar di ekor sang naga. Karena serakah, ia menebas ekor itu.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.9
-   }
-  },
-  {
-   "panel": "papan_saksi",
-   "teks": "Sang naga murka. Napas apinya membakar Manik hingga menjadi abu.",
-   "legenda": {
-    "judul": "MANIK ANGKERAN",
-    "catatan": [
-     "mencuri lonceng ayah",
-     "menebas ekor naga",
-     "dihanguskan napas api"
-    ]
-   }
-  },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Sidi Mantra memohon. Sang naga setuju, asal ekornya dipulihkan. Dengan kesaktiannya, ekor itu pulih, dan anaknya hidup kembali.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.6,
-    "lampu": 0.4,
-    "sosok": "siluet"
-   }
-  },
-  {
-   "panel": "pantai_malam",
-   "teks": "Lalu, dalam sebagian versi, sang brahmana menarik garis dengan tongkatnya. Dari garis itu air deras muncul, memisahkan Jawa dan Bali. Itulah Selat Bali.",
-   "param": {
-    "waktu": "senja",
-    "kabut": 0.3,
-    "label": "Selat Bali"
-   }
-  },
-  {
-   "panel": "papan_bukti",
-   "teks": "Bukti satu. Kisahnya mencatat asal-usul sebuah selat. Bukti dua. Naga Basuki diyakini menjaga Gunung Agung. Bukti tiga. Ceritanya masih diwariskan orang tua ke anak.",
-   "kartu": "BUKTI",
-   "bukti": [
+  "baris": [
     {
-     "n": 1,
-     "ikon": "ombak",
-     "label": "ASAL-USUL SELAT BALI"
+      "panel": "gunung_hutan",
+      "teks": "Di gunung tertinggi di Bali, konon ada penjaga harta di dalam kawahnya.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.3
+      }
     },
     {
-     "n": 2,
-     "ikon": "hantu",
-     "label": "NAGA PENJAGA AGUNG"
+      "panel": "gunung_hutan",
+      "teks": "Dan katanya, jangan pernah mencuri darinya.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "sekilas": "mencuri"
+      }
     },
     {
-     "n": 3,
-     "ikon": "buku",
-     "label": "DIWARISKAN TURUN-TEMURUN"
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor sebelas. Naga di dalam kawah.",
+      "kartu": "BERKAS KASUS #11"
+    },
+    {
+      "panel": "desa",
+      "teks": "Ini legenda Manik Angkeran, dari Bali. Kisah tentang bagaimana sebuah selat terbentuk.",
+      "kartu": "BALI",
+      "kartu_sub": "LEGENDA SELAT BALI",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.4,
+        "label": "Pulau Bali"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Manik adalah anak seorang brahmana bernama Sidi Mantra. Ia gemar berjudi, dan utangnya menumpuk.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.5,
+        "lampu": 0.6,
+        "sosok": "siluet"
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Sidi Mantra mendapat petunjuk. Di kawah Gunung Agung, tinggal naga bernama Besukih, penjaga harta. Dengan lonceng dan mantra, sang naga dipanggil, lalu memberinya emas dan permata.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "NAGA BESUKIH",
+        "catatan": [
+          "tinggal di kawah Gunung Agung",
+          "dipanggil dengan lonceng dan mantra",
+          "memberi emas dan permata"
+        ]
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Tapi Manik mencuri lonceng ayahnya. Ia naik sendirian, lalu membunyikannya di kawah.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "lampu": 0.3,
+        "sekilas": "membunyikannya"
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Matanya tertuju pada permata besar di ekor sang naga. Karena serakah, ia menebas ekor itu.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Sang naga murka. Napas apinya membakar Manik hingga menjadi abu.",
+      "legenda": {
+        "judul": "MANIK ANGKERAN",
+        "catatan": [
+          "mencuri lonceng ayah",
+          "menebas ekor naga",
+          "dihanguskan napas api"
+        ]
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Sidi Mantra memohon. Sang naga setuju, asal ekornya dipulihkan. Dengan kesaktiannya, ekor itu pulih, dan anaknya hidup kembali.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.6,
+        "lampu": 0.4,
+        "sosok": "siluet"
+      }
+    },
+    {
+      "panel": "pantai_malam",
+      "teks": "Lalu, dalam sebagian versi, sang brahmana menarik garis dengan tongkatnya. Dari garis itu air deras muncul, memisahkan Jawa dan Bali. Itulah Selat Bali.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.3,
+        "label": "Selat Bali"
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Bukti satu. Kisahnya mencatat asal-usul sebuah selat. Bukti dua. Naga Basuki diyakini menjaga Gunung Agung. Bukti tiga. Ceritanya masih diwariskan orang tua ke anak.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "ombak",
+          "label": "ASAL-USUL SELAT BALI"
+        },
+        {
+          "n": 2,
+          "ikon": "hantu",
+          "label": "NAGA PENJAGA AGUNG"
+        },
+        {
+          "n": 3,
+          "ikon": "buku",
+          "label": "DIWARISKAN TURUN-TEMURUN"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: sang naga memang ada, penjaga gaib Gunung Agung.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "PENJAGA GAIB",
+        "ikon": "hantu",
+        "catatan": "naga di dalam kawah"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: ini cara orang dulu menjelaskan selat. Sains menyebutnya proses tektonik, vulkanik, dan erosi, selama jutaan tahun.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "PENJELASAN ALAM",
+        "ikon": "ombak",
+        "catatan": "tektonik, vulkanik, erosi",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Masuk akal. Tapi ceritanya punya banyak versi. Ekor ditebas pedang atau keris, dan nasib Manik pun berbeda-beda.",
+      "stempel": "GUGUR"
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Lonceng, kawah, naga, garis tongkat. Satu cerita yang mengingatkan, keserakahan dibayar mahal.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Satu selat, banyak versi",
+        "isi": "Inti sama: anak serakah, naga penjaga, selat terbentuk. Detailnya berbeda tiap penutur."
+      },
+      "peta": {
+        "judul": "Jawa dan Bali",
+        "titik": "SELAT BALI"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Sekarang, lewat tengah malam. Kawah di puncak itu sunyi. Terlalu sunyi.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Lalu terdengar bunyi lonceng, pelan, dari dalam kawah. Seseorang sedang memanggil.",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.2,
+        "sekilas": "lonceng"
+      }
     }
-   ]
+  ],
+  "sumber": [
+    {
+      "nama": "Legenda Manik Angkeran, Terbentuknya Selat Bali (detikBali)",
+      "url": "https://www.detik.com/bali/berita/d-7351353/legenda-manik-angkeran-terbentuknya-selat-bali"
+    },
+    {
+      "nama": "Cerita Rakyat Bali: Kisah Manik Angker (Indonesia Kaya)",
+      "url": "https://indonesiakaya.com/pustaka-indonesia/cerita-rakyat-bali-manik-angker/"
+    },
+    {
+      "nama": "Kisah Manik Angker (Wikipedia bahasa Indonesia)",
+      "url": "https://id.wikipedia.org/wiki/Kisah_Manik_Angker"
+    },
+    {
+      "nama": "Naga Basuki, Penjaga Keseimbangan Kosmis dalam Mitologi Bali (Kuasa Kata)",
+      "url": "https://kuasakata.com/read/narasi/97613-naga-basuki-penjaga-keseimbangan-kosmis-dalam-mitologi-bali"
+    },
+    {
+      "nama": "Legenda dan Sains: Asal-Usul Selat Bali (Atourin)",
+      "url": "https://blog.atourin.com/news/legenda-dan-sains-asal-usul-selat-bali/"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau lonceng itu berbunyi... *kamu naik?*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
   },
-  {
-   "panel": "teori",
-   "teks": "Teori satu: sang naga memang ada, penjaga gaib Gunung Agung.",
-   "kartu": "TEORI 1",
-   "teori": {
-    "label": "PENJAGA GAIB",
-    "ikon": "hantu",
-    "catatan": "naga di dalam kawah"
-   }
+  "youtube": {
+    "judul": "Naga di Dalam Kawah 🔎 Berkas Kasus #11 | Legenda Selat Bali",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Benarkah seekor naga menjaga harta di kawah gunung tertinggi di Bali? Berkas Kasus #11 menelusuri legenda Manik Angkeran dan dua teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Manik Angkeran, Terbentuknya Selat Bali (detikBali)\n- Cerita Rakyat Bali: Kisah Manik Angker (Indonesia Kaya)\n- Kisah Manik Angker (Wikipedia bahasa Indonesia)\n- Naga Basuki, Penjaga Keseimbangan Kosmis dalam Mitologi Bali (Kuasa Kata)\n- Legenda dan Sains: Asal-Usul Selat Bali (Atourin)\n\n#legenda #mitos #manikangkeran #berkaskasus #misteri #glitchplaymistis"
   },
-  {
-   "panel": "teori",
-   "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
-   "stempel": "TIDAK TERBUKTI"
+  "tiktok": {
+    "caption": "Naga di dalam kawah? 🔎 Berkas Kasus #11: legenda Manik Angkeran dan Selat Bali.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu tahu ceritanya?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
   },
-  {
-   "panel": "teori",
-   "teks": "Teori dua: ini cara orang dulu menjelaskan selat. Sains menyebutnya proses tektonik, vulkanik, dan erosi, selama jutaan tahun.",
-   "kartu": "TEORI 2",
-   "teori": {
-    "label": "PENJELASAN ALAM",
-    "ikon": "ombak",
-    "catatan": "tektonik, vulkanik, erosi",
-    "sorot": true
-   }
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak bisa dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
+      "Klaim: Manik anak brahmana Sidi Mantra, berjudi dan berutang; naga Besukih di kawah Gunung Agung dipanggil dengan lonceng dan mantra, memberi emas/permata; Manik mencuri lonceng, menebas ekor bermata permata; naga membakarnya; Sidi Mantra memulihkan ekor, Manik hidup kembali; garis tongkat jadi air = Selat Bali (sebagian versi); versi berbeda pedang/keris dan akhir; Naga Basuki diyakini menjaga Agung; masih diwariskan ke anak; geologi: tektonik, vulkanik, erosi.",
+      "Tanpa korban nyata/orang pribadi; brahmana hanya siluet, tanpa tempat ibadah/simbol agama; tanpa gore (hanya 'dihanguskan napas api'); tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; deskripsi & caption memuat baris dasar; 60 hari tanpa ulang (Bali/Agung baru)."
+    ]
   },
-  {
-   "panel": "teori",
-   "teks": "Masuk akal. Tapi ceritanya punya banyak versi. Ekor ditebas pedang atau keris, dan nasib Manik pun berbeda-beda.",
-   "stempel": "GUGUR"
-  },
-  {
-   "panel": "rekonstruksi_papan",
-   "teks": "Rekonstruksi. Lonceng, kawah, naga, garis tongkat. Satu cerita yang mengingatkan, keserakahan dibayar mahal.",
-   "kartu": "REKONSTRUKSI",
-   "riset": {
-    "judul": "Satu selat, banyak versi",
-    "isi": "Inti sama: anak serakah, naga penjaga, selat terbentuk. Detailnya berbeda tiap penutur."
-   },
-   "peta": {
-    "judul": "Jawa dan Bali",
-    "titik": "SELAT BALI"
-   }
-  },
-  {
-   "panel": "kesimpulan",
-   "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
-   "stempel": "BELUM TERPECAHKAN",
-   "label": "LEGENDA, BUKAN FAKTA"
-  },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Sekarang, lewat tengah malam. Kawah di puncak itu sunyi. Terlalu sunyi.",
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.8
-   }
-  },
-  {
-   "panel": "gunung_hutan",
-   "teks": "Lalu terdengar bunyi lonceng, pelan, dari dalam kawah. Seseorang sedang memanggil.",
-   "bisik": true,
-   "param": {
-    "waktu": "malam",
-    "kabut": 0.9,
-    "lampu": 0.2,
-    "sekilas": "lonceng"
-   }
-  }
- ],
- "sumber": [
-  {
-   "nama": "Legenda Manik Angkeran, Terbentuknya Selat Bali (detikBali)",
-   "url": "https://www.detik.com/bali/berita/d-7351353/legenda-manik-angkeran-terbentuknya-selat-bali"
-  },
-  {
-   "nama": "Cerita Rakyat Bali: Kisah Manik Angker (Indonesia Kaya)",
-   "url": "https://indonesiakaya.com/pustaka-indonesia/cerita-rakyat-bali-manik-angker/"
-  },
-  {
-   "nama": "Kisah Manik Angker (Wikipedia bahasa Indonesia)",
-   "url": "https://id.wikipedia.org/wiki/Kisah_Manik_Angker"
-  },
-  {
-   "nama": "Naga Basuki, Penjaga Keseimbangan Kosmis dalam Mitologi Bali (Kuasa Kata)",
-   "url": "https://kuasakata.com/read/narasi/97613-naga-basuki-penjaga-keseimbangan-kosmis-dalam-mitologi-bali"
-  },
-  {
-   "nama": "Legenda dan Sains: Asal-Usul Selat Bali (Atourin)",
-   "url": "https://blog.atourin.com/news/legenda-dan-sains-asal-usul-selat-bali/"
-  }
- ],
- "akhir": {
-  "big": "Kalau lonceng itu berbunyi... *kamu naik?*",
-  "channel": "Glitchplay Mistis",
-  "tagline": "Berkas kasus berikutnya segera dibuka",
-  "sub": "Glitchplay Mistis"
- },
- "youtube": {
-  "judul": "Naga di Dalam Kawah 🔎 Berkas Kasus #11 | Legenda Selat Bali",
-  "made_for_kids": false,
-  "channel": "Glitchplay Mistis",
-  "deskripsi": "Benarkah seekor naga menjaga harta di kawah gunung tertinggi di Bali? Berkas Kasus #11 menelusuri legenda Manik Angkeran dan dua teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Manik Angkeran, Terbentuknya Selat Bali (detikBali)\n- Cerita Rakyat Bali: Kisah Manik Angker (Indonesia Kaya)\n- Kisah Manik Angker (Wikipedia bahasa Indonesia)\n- Naga Basuki, Penjaga Keseimbangan Kosmis dalam Mitologi Bali (Kuasa Kata)\n- Legenda dan Sains: Asal-Usul Selat Bali (Atourin)\n\n#legenda #mitos #manikangkeran #berkaskasus #misteri #glitchplaymistis"
- },
- "tiktok": {
-  "caption": "Naga di dalam kawah? 🔎 Berkas Kasus #11: legenda Manik Angkeran dan Selat Bali.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu tahu ceritanya?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
- },
- "cek": {
-  "status": "lolos",
-  "oleh": "mh_editor",
-  "catatan": [
-   "dasar legenda; 5 sumber dari hasil WebSearch asli (halaman penuh tidak bisa dibuka; klaim dicek terhadap ringkasan hasil pencarian).",
-   "Klaim: Manik anak brahmana Sidi Mantra, berjudi dan berutang; naga Besukih di kawah Gunung Agung dipanggil dengan lonceng dan mantra, memberi emas/permata; Manik mencuri lonceng, menebas ekor bermata permata; naga membakarnya; Sidi Mantra memulihkan ekor, Manik hidup kembali; garis tongkat jadi air = Selat Bali (sebagian versi); versi berbeda pedang/keris dan akhir; Naga Basuki diyakini menjaga Agung; masih diwariskan ke anak; geologi: tektonik, vulkanik, erosi.",
-   "Tanpa korban nyata/orang pribadi; brahmana hanya siluet, tanpa tempat ibadah/simbol agama; tanpa gore (hanya 'dihanguskan napas api'); tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; deskripsi & caption memuat baris dasar; 60 hari tanpa ulang (Bali/Agung baru)."
-  ]
- }
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-30/mistis-kasus-2026-12-30-youtube.mp4",
+  "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-30/mistis-kasus-2026-12-30-tiktok.mp4",
+  "thumb": "video/horor/kasus-2026-12-30.png",
+  "video_durasi": 198.34
 }
