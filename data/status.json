@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 0,
+    "antri": 24,
     "jalan": 0,
     "kelar": 0
   },
@@ -22,14 +22,14 @@
       "t": "2026-12-30T06:05:44+07:00"
     },
     "radar": {
-      "status": "kerja",
-      "aktivitas": "Cari berita game, esports, streamer",
-      "t": "2026-12-30T06:05:52+07:00"
+      "status": "selesai",
+      "aktivitas": "24 kandidat ditemukan",
+      "t": "2026-12-30T06:07:52+07:00"
     },
     "detektif": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Cek 2 sumber tiap kandidat",
+      "t": "2026-12-30T06:07:52+07:00"
     },
     "narator": {
       "status": "idle",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-30T06:07:52+07:00",
+      "agen": "detektif",
+      "pesan": "Cek 2 sumber tiap kandidat"
+    },
+    {
+      "t": "2026-12-30T06:07:52+07:00",
+      "agen": "radar",
+      "pesan": "24 kandidat ditemukan"
+    },
     {
       "t": "2026-12-30T06:05:52+07:00",
       "agen": "radar",
@@ -507,18 +517,8 @@
       "t": "2026-12-29T06:12:20+07:00",
       "agen": "narator",
       "pesan": "Tulis naskah 5 reel"
-    },
-    {
-      "t": "2026-12-29T06:12:20+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-29T06:10:45+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral dan hook 3 lapis"
     }
   ],
-  "updated_at": "2026-12-30T06:05:52+07:00",
+  "updated_at": "2026-12-30T06:07:52+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
