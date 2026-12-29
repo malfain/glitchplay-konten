@@ -142,7 +142,24 @@
         "catatan": [
           "American English checked; simple sentences for ages 4-10; 239,000 miles and 4.5 billion match lines, cards and description; 'about' used for rounded numbers; removed exact tide percentages because sources differ; no comment prompts; gentle, not scary wording"
         ]
-      }
+      },
+      "poster": "video/cerita/2026-12-30/01-what-if-moon-vanished.jpg",
+      "video_durasi": 90.36,
+      "naskah_vo": [
+        "Glitchy: Big question time! What if the Moon went away? Let's find out, Bubbles!",
+        "Glitchy: Would the sky look empty at night? Would the stars feel lonely?",
+        "Narrator: The Moon is our neighbor in space. It is about 239,000 miles away.",
+        "Bubbles: Here is a crab fact, Glitchy! The Moon tugs on the ocean and makes the tides go up and down.",
+        "Narrator: Without the Moon, the tides would get smaller. The Sun would still pull a little.",
+        "Glitchy: And at night? Oh no, it would be much darker! I need a flashlight!",
+        "Bubbles: Some animals use moonlight to find food. A darker night would make that harder for them.",
+        "Narrator: The Moon also helps Earth stay steady. Earth leans a little, like a spinning top.",
+        "Narrator: Without the Moon, Earth's lean could wobble over a very long time. Seasons could change a lot.",
+        "Glitchy: Wow, the Moon does so much! It is not just a pretty night light.",
+        "Bubbles: Good news! The Moon is not going anywhere. It has been our neighbor for about 4.5 billion years.",
+        "Glitchy: Tonight, look up and say thank you, Moon! Let's keep our night sky dark and clear for animals."
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-30/kids-2026-12-30-01-what-if-moon-vanished.mp4"
     }
   ]
 }
