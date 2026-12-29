@@ -292,10 +292,11 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Gambar FPS tidak nyambung dengan berita LoL; adegan diberi game LoL",
-        "ulang": 1,
-        "t": "2026-12-29T07:40:00+07:00"
+        "post": "e2438c72-5845-410e-a7e1-7228b9f33774",
+        "t": "2026-12-29T13:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T15:00:00+07:00",
+        "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/glitch-02-semua-rank-league-of-legends-direset-ke.mp4",
       "poster": "video/2026-12-29/02-semua-rank-league-of-legends-direset-ke.jpg",

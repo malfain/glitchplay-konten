@@ -259,5 +259,10 @@
   "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-30/mistis-kasus-2026-12-30-youtube.mp4",
   "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2026-12-30/mistis-kasus-2026-12-30-tiktok.mp4",
   "thumb": "video/horor/kasus-2026-12-30.png",
-  "video_durasi": 198.34
+  "video_durasi": 198.34,
+  "postdun": {
+    "t": "2026-12-29T13:36:00+07:00",
+    "status": "perlu dicek",
+    "alasan": "Durasi 198 dtk > batas Short 180 dtk; naskah perlu dipendekkan, render ulang"
+  }
 }

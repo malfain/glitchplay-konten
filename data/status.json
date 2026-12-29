@@ -67,9 +67,9 @@
       "t": "2026-12-29T06:17:13+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "1 terjadwal (LoL Iron IV 15:00)",
+      "t": "2026-12-29T13:32:54+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-29T06:05:56+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Tidak ada item baru",
+      "t": "2026-12-29T13:32:54+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -132,9 +132,9 @@
       "t": "2026-12-29T12:20:20+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Moon dobel",
+      "t": "2026-12-29T13:32:54+07:00"
     },
     "mh_penulis": {
       "status": "selesai",
@@ -148,8 +148,8 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "Cek lolos kasus 2026-12-30",
-      "t": "2026-12-29T10:10:50+07:00"
+      "aktivitas": "Kasus #11 perlu dicek: durasi >180 dtk",
+      "t": "2026-12-29T13:32:54+07:00"
     },
     "mh_riset": {
       "status": "selesai",
@@ -193,6 +193,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T13:32:54+07:00",
+      "agen": "yt_editor",
+      "pesan": "Tidak ada item baru"
+    },
+    {
+      "t": "2026-12-29T13:32:54+07:00",
+      "agen": "mh_editor",
+      "pesan": "Kasus #11 perlu dicek: durasi >180 dtk"
+    },
+    {
+      "t": "2026-12-29T13:32:54+07:00",
+      "agen": "gk_editor",
+      "pesan": "Moon dobel"
+    },
+    {
+      "t": "2026-12-29T13:32:54+07:00",
+      "agen": "editor",
+      "pesan": "1 terjadwal (LoL Iron IV 15:00)"
+    },
     {
       "t": "2026-12-29T12:20:20+07:00",
       "agen": "gk_animator",
@@ -472,28 +492,8 @@
       "t": "2026-12-29T04:05:29+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Season 3 tamat"
-    },
-    {
-      "t": "2026-12-28T18:33:01+07:00",
-      "agen": "mh_studio",
-      "pesan": "Cerita panjang jadi: Paket untuk Mbak Sari"
-    },
-    {
-      "t": "2026-12-28T14:45:35+07:00",
-      "agen": "mh_studio",
-      "pesan": "Cerita panjang jadi: Paket untuk Mbak Sari"
-    },
-    {
-      "t": "2026-12-28T13:38:42+07:00",
-      "agen": "editor",
-      "pesan": "10 foto + 2 reel IG terjadwal"
-    },
-    {
-      "t": "2026-12-28T12:56:54+07:00",
-      "agen": "gk_animator",
-      "pesan": "1 episode panjang jadi"
     }
   ],
-  "updated_at": "2026-12-29T12:20:20+07:00",
+  "updated_at": "2026-12-29T13:32:54+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
