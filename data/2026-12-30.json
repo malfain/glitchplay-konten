@@ -142,7 +142,11 @@
           "alasan": "Main GTA 6 sampai larut malam lebih nyaman dengan headset yang empuk."
         }
       ],
-      "durasi_detik": 32
+      "durasi_detik": 32,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-01-gta-6-jadi-game-paling-ramai-dimainkan-d.mp4",
+      "poster": "video/2026-12-30/01-gta-6-jadi-game-paling-ramai-dimainkan-d.jpg",
+      "video_durasi": 35.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -282,7 +286,11 @@
           "alasan": "Nonton siaran turnamen terasa lebih seru dengan headset yang nyaman."
         }
       ],
-      "durasi_detik": 32
+      "durasi_detik": 32,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-02-rrq-kalahkan-dominator-3-2-di-kic-2026-k.mp4",
+      "poster": "video/2026-12-30/02-rrq-kalahkan-dominator-3-2-di-kic-2026-k.jpg",
+      "video_durasi": 32.2,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -424,7 +432,11 @@
           "alasan": "Dengar suara efek skill dengan jelas pas push rank, headset ini pas dipakai."
         }
       ],
-      "durasi_detik": 32
+      "durasi_detik": 32,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-03-m8-pass-mlbb-dibuka-1-januari-399-diamon.mp4",
+      "poster": "video/2026-12-30/03-m8-pass-mlbb-dibuka-1-januari-399-diamon.jpg",
+      "video_durasi": 30.7,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -562,7 +574,11 @@
           "alasan": "Kalau kamu main di PC, mouse wireless ini praktis buat setup gaming."
         }
       ],
-      "durasi_detik": 32
+      "durasi_detik": 32,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-04-ghost-of-yotei-sudah-bisa-jalan-di-pc-le.mp4",
+      "poster": "video/2026-12-30/04-ghost-of-yotei-sudah-bisa-jalan-di-pc-le.jpg",
+      "video_durasi": 35.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -706,7 +722,11 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP",
           "alasan": "Buat main game PC hasil klaiman gratis, mouse wireless ini pas buat setup santai."
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-05-the-survivalists-dibagi-gratis-oleh-epic.mp4",
+      "poster": "video/2026-12-30/05-the-survivalists-dibagi-gratis-oleh-epic.jpg",
+      "video_durasi": 32.1,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -763,7 +783,13 @@
           "alasan": "Nonton streamer main game pakai headset yang nyaman biar suaranya jelas."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah.jpg",
+      "poster": "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah.jpg",
+      "foto_slides": [
+        "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah.jpg",
+        "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -820,7 +846,13 @@
           "alasan": "Buat main RPG strategi di PC, mouse wireless ini nyaman dipakai lama."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu.jpg",
+      "poster": "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu.jpg",
+      "foto_slides": [
+        "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu.jpg",
+        "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -873,7 +905,13 @@
           "alasan": "Teman setia pas maraton game Switch 2 atau HP, headset ini bisa dipakai lewat Bluetooth."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka.jpg",
+      "poster": "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka.jpg",
+      "foto_slides": [
+        "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka.jpg",
+        "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -930,7 +968,13 @@
           "alasan": "Buat push rank MLBB di HP, headset Bluetooth ini bikin suara skill lebih jelas."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l.jpg",
+      "poster": "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l.jpg",
+      "foto_slides": [
+        "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l.jpg",
+        "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -983,7 +1027,13 @@
           "alasan": "Buat ngoding atau main game di laptop, mouse wireless ini praktis dibawa-bawa."
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v.jpg",
+      "poster": "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v.jpg",
+      "foto_slides": [
+        "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v.jpg",
+        "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v-produk.jpg"
+      ]
     }
   ]
 }
