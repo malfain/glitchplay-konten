@@ -360,7 +360,13 @@
       "foto_slides": [
         "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y.jpg",
         "video/2026-12-29/03-produser-tekken-bilang-ada-proyek-baru-y-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "c69872f3-a7a0-4c16-aa8a-36248d374551",
+        "t": "2026-12-29T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T09:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -415,7 +421,13 @@
       "foto_slides": [
         "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat.jpg",
         "video/2026-12-29/04-going-medieval-bisa-tunggang-kuda-lewat-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "aa9a7bbf-1f33-4b2d-ab51-ab96c194c632",
+        "t": "2026-12-29T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T11:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -431,7 +443,7 @@
       "gambar": {
         "utama": {
           "game": "Rocket League",
-          "n": 0,
+          "n": 1,
           "prompt": "A stylized rocket-powered car on a fantasy battlefield arena with glowing fire and mountains, no text, no logo"
         },
         "lingkaran": {
@@ -469,12 +481,12 @@
           "alasan": "Buat main di PC, mouse wireless ini praktis dan nyaman buat sesi panjang."
         }
       ],
-      "foto": "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
-      "poster": "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
-      "foto_slides": [
-        "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",
-        "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord-produk.jpg"
-      ]
+      "postdun": {
+        "status": "render ulang",
+        "t": "2026-12-29T18:35:00+07:00",
+        "alasan": "Gambar utama bukan tampilan Rocket League/LOTR (dashboard tak nyambung); n diganti, render ulang",
+        "ulang": 1
+      }
     },
     {
       "format": "foto",
@@ -533,7 +545,13 @@
       "foto_slides": [
         "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir.jpg",
         "video/2026-12-29/06-mod-path-tracing-final-fantasy-vii-rebir-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "14fdd87f-bc4f-4de2-84a3-29cd0d6acb2c",
+        "t": "2026-12-29T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -592,7 +610,13 @@
       "foto_slides": [
         "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit.jpg",
         "video/2026-12-29/07-annihilated-rpg-roguelite-berbasis-cerit-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "812259e6-edf8-46a9-8c92-30583d2c587c",
+        "t": "2026-12-29T18:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T20:30:00+07:00"
+      }
     }
   ]
 }
