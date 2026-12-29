@@ -142,9 +142,9 @@
       "t": "2026-12-29T10:10:50+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus jadi: Naga di Dalam Kawah",
+      "t": "2026-12-29T10:59:23+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T10:59:23+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Naga di Dalam Kawah"
+    },
+    {
+      "t": "2026-12-29T10:12:48+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Naga di Dalam Kawah"
+    },
     {
       "t": "2026-12-29T10:10:50+07:00",
       "agen": "mh_editor",
@@ -482,18 +492,8 @@
       "t": "2026-12-28T12:08:51+07:00",
       "agen": "mh_studio",
       "pesan": "Short jadi: Jangan Hitung Mundur Tahun Baru Sendirian"
-    },
-    {
-      "t": "2026-12-28T11:00:16+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Hitung Mundur Tahun Baru Sendirian"
-    },
-    {
-      "t": "2026-12-28T10:58:08+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Jangan Hitung Mundur Tahun Baru Sendirian"
     }
   ],
-  "updated_at": "2026-12-29T10:10:50+07:00",
+  "updated_at": "2026-12-29T10:59:23+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
