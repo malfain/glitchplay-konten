@@ -104,6 +104,12 @@ const CAST = {
   dc_animator: { sex: 'm', skin: 'fair', hair: 'curly', hairC: '#1b1512', headphones: true, top: 'tee', topC: 'accent', bottom: 'cargo', bottomC: '#3d3a33', shoes: '#f0efea', scale: 0.99 },
   dc_sound: { sex: 'm', skin: 'brown', hair: 'short', headphones: true, top: 'polo', topC: 'accent', bottom: 'chinos', bottomC: '#4a4136', shoes: '#2b1b12', scale: 1.01 },
   dc_editor: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#24170f', glasses: true, top: 'cardigan', topC: 'accent', inner: '#1d1d1f', bottom: 'trousers', bottomC: '#26282d', shoes: '#1d1d1f', scale: 0.94 },
+  // Divisi Inside
+  in_riset: { sex: 'f', skin: 'light', hair: 'hijab', hijabC: '#7a2a40', glasses: true, top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.93 },
+  in_penulis: { sex: 'm', skin: 'tan', hair: 'side', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 1.0 },
+  in_animator: { sex: 'm', skin: 'brown', hair: 'curly', hairC: '#1b1512', headphones: true, top: 'hoodie', topC: 'accent', bottom: 'jeans', bottomC: '#2f3d52', shoes: '#f0efea', scale: 0.99 },
+  in_sound: { sex: 'm', skin: 'fair', hair: 'short', headphones: true, top: 'tee', topC: 'accent', bottom: 'cargo', bottomC: '#3d3a33', shoes: '#1c1c1e', scale: 1.01 },
+  in_editor: { sex: 'f', skin: 'tan', hair: 'long', hairC: '#24170f', top: 'cardigan', topC: 'accent', inner: '#1d1d1f', bottom: 'skirt', bottomC: '#26282d', shoes: '#1d1d1f', scale: 0.94 },
   analis: { sex: 'm', skin: 'light', hair: 'short', glasses: true, top: 'shirt', topC: 'accent', bottom: 'chinos', bottomC: '#3b3f47', shoes: '#2b1b12', scale: 0.98 },
   an_strategi: { sex: 'f', skin: 'tan', hair: 'bun', hairC: '#1b1512', top: 'blazer', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#1d1d1f', scale: 0.94 },
   tt_editor: { sex: 'f', skin: 'fair', hair: 'hijab', hijabC: '#2a3a4a', top: 'cardigan', topC: 'accent', inner: '#f3f1ec', bottom: 'trousers', bottomC: '#2a2c33', shoes: '#3a2a22', scale: 0.94 },

@@ -1,0 +1,86 @@
+# Glitchplay Inside in the cloud (tools/inside.py --auto): English, narration-free 3D anatomy Shorts, 1080x1920.
+# User, 29–30 Des 2026: fully automatic, NO Gemini (SFX + Kevin MacLeod music only), slots 19:00 / 21:00 WIB,
+# per day = data/inside/config.json "per_hari" (first week 1).
+#   14:30 WIB daily   render today's data/inside/<today>-<slot>.json with cek.status "lolos" and no "video" →
+#                     mix → render (Inside3D, concurrency min(6, cores), swangle software WebGL) → mp4 + poster in the
+#                     release inside-<date> → fields video, thumb, durasi, status "siap" → data/inside/index.json →
+#                     tools/publish.sh
+#   17:30 WIB daily   retry (same job; only episodes still without a video), well before the 19:00 slot
+# On failure: today's pending episodes get status "render gagal" + agents.in_animator = error (Kurir → Rapat).
+# The Kurir (POSTDUN.md "Glitchplay Inside") checks frames and schedules 19:00 (slot 1) / 21:00 (slot 2) WIB.
+# Sound files come from the release inside-assets (tools/inside_assets.py pack / fetch).
+name: Render Inside
+
+on:
+  schedule:
+    - cron: "30 7 * * *"    # 14:30 WIB
+    - cron: "30 10 * * *"   # 17:30 WIB (retry)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-inside
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GP_RELEASE: "1"
+
+jobs:
+  cek:
+    runs-on: ubuntu-24.04
+    outputs:
+      todo: ${{ steps.c.outputs.todo }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: c
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, glob, datetime as dt
+          today = str((dt.datetime.utcnow() + dt.timedelta(hours=7)).date())
+          todo = 0
+          for f in sorted(glob.glob(f"data/inside/{today}-[0-9].json")):
+              s = json.load(open(f))
+              if (s.get("cek") or {}).get("status") == "lolos" and not s.get("video"):
+                  todo += 1
+          print(f"todo={todo}")
+          EOF
+          cat "$GITHUB_OUTPUT"
+
+  render:
+    needs: cek
+    if: needs.cek.outputs.todo != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v5
+        with: { node-version: "22", cache: npm, cache-dependency-path: tools/remotion/package-lock.json }
+      - name: System packages (ffmpeg + headless Chromium / WebGL deps)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji \
+            libnss3 libdbus-1-3 libatk1.0-0t64 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 \
+            libxcomposite1 libxdamage1 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 libcups2t64 >/dev/null
+      - name: Dependencies + Inside sound assets
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q numpy
+          (cd tools/remotion && npm ci --silent)
+          .venv/bin/python tools/inside_assets.py fetch
+      - name: Render + release
+        run: |
+          git config user.name "GlitchPlay Studio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          .venv/bin/python tools/inside.py --auto
+          tools/publish.sh "inside: render $(TZ=Asia/Jakarta date +%F)"
+      - name: Report the failure to the office (status → Kurir / Rapat)
+        if: failure()
+        run: |
+          PY=.venv/bin/python; [ -x "$PY" ] || PY=python3
+          $PY tools/inside.py --gagal "render-inside gagal (run ${{ github.run_id }}), lihat log GitHub Actions" || true
+          tools/publish.sh "inside: render $(TZ=Asia/Jakarta date +%F) gagal" || true

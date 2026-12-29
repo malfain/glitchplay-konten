@@ -1,0 +1,316 @@
+{
+  "tanggal": "2027-01-01",
+  "slot": 1,
+  "jam": "19:00",
+  "topic": "ice-water-brain-freeze",
+  "title": "WHEN YOU DRINK ICE WATER",
+  "music": {
+    "mood": "curious"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "face",
+        "zoom": 0.6
+      },
+      "props": [
+        {
+          "id": "ice_drink",
+          "at": "mouth",
+          "act": "enter"
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "mouth",
+        "zoom": 0.75
+      },
+      "props": [
+        {
+          "id": "ice_drink",
+          "at": "mouth",
+          "act": "sip"
+        }
+      ],
+      "effects": [
+        {
+          "id": "cold",
+          "at": "palate",
+          "t": 2.0
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "ICE-COLD WATER",
+            "TOUCHES THE PALATE"
+          ],
+          "anchor": "palate",
+          "slot": "bottom",
+          "t": 2.0
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "palate",
+        "zoom": 0.9
+      },
+      "effects": [
+        {
+          "id": "cold",
+          "at": "palate"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "ROOF OF YOUR",
+            "MOUTH CHILLS"
+          ],
+          "anchor": "palate",
+          "slot": "top"
+        }
+      ]
+    },
+    {
+      "dur": 5.4,
+      "cam": {
+        "target": "brain_artery",
+        "zoom": 0.9
+      },
+      "focus": [
+        "blood"
+      ],
+      "effects": [
+        {
+          "id": "constrict",
+          "dur": 2.4
+        },
+        {
+          "id": "dilate",
+          "t": 2.4
+        },
+        {
+          "id": "cold",
+          "at": "palate",
+          "k": 0.5
+        },
+        {
+          "id": "glow",
+          "at": "brain_artery",
+          "color": "#ff5a6a",
+          "t": 2.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "HEAD VESSELS",
+            "NARROW..."
+          ],
+          "anchor": "brain_artery",
+          "slot": "top",
+          "t": 0.4,
+          "t_end": 2.6
+        },
+        {
+          "text": [
+            "...THEN WIDEN",
+            "FAST"
+          ],
+          "anchor": "brain_artery",
+          "slot": "bottom",
+          "t": 2.6
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "head",
+        "zoom": 0.95
+      },
+      "focus": [
+        "nerves"
+      ],
+      "face": "wince",
+      "effects": [
+        {
+          "id": "nerve_pulse",
+          "path": "trigeminal",
+          "dir": "up"
+        },
+        {
+          "id": "dilate",
+          "k": 0.8
+        },
+        {
+          "id": "pain",
+          "at": "forehead",
+          "t": 2.0
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "TRIGEMINAL NERVE",
+            "SENDS PAIN"
+          ],
+          "anchor": "brainstem",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "FELT IN YOUR",
+            "FOREHEAD"
+          ],
+          "anchor": "forehead",
+          "slot": "bottom",
+          "t": 2.1
+        }
+      ]
+    },
+    {
+      "dur": 4.4,
+      "cam": {
+        "target": "forehead",
+        "zoom": 0.8
+      },
+      "face": "wince",
+      "effects": [
+        {
+          "id": "pain",
+          "at": "forehead"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "USUALLY GONE",
+            "WITHIN MINUTES"
+          ],
+          "anchor": "forehead",
+          "slot": "bottom"
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "palate",
+        "zoom": 0.85
+      },
+      "effects": [
+        {
+          "id": "heat",
+          "at": "palate",
+          "k": 0.7,
+          "t": 0.8
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "PRESS TONGUE TO",
+            "ROOF OF MOUTH"
+          ],
+          "anchor": "palate",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "WARMTH HELPS",
+            "IT FADE"
+          ],
+          "anchor": "palate",
+          "slot": "bottom",
+          "t": 2.0
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "BRAIN FREEZE IS BRIEF",
+    "lines": [
+      "Drink very cold things slowly.",
+      "Press your tongue to the roof of your mouth.",
+      "Sip something warm. It goes away on its own."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Cleveland Clinic: Brain Freeze",
+      "url": "https://my.clevelandclinic.org/health/diseases/21478-brain-freeze"
+    },
+    {
+      "name": "NIH/PMC: Cold-stimulus headache (review)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10144624/"
+    },
+    {
+      "name": "NIH/PMC: Ice-water headache and brain blood flow (study)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6611440"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Brain freeze is triggered by something very cold touching the roof of the mouth (palate) or back of the throat.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The cold makes blood vessels quickly narrow and then widen; that fast change triggers pain.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The trigeminal nerve carries the signal; the pain is felt in the forehead/front of the head.",
+      "sources": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "claim": "It is brief: usually gone within seconds to a few minutes.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Relief: stop or slow down, press your tongue to the roof of the mouth, drink something warm; it goes away on its own.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Drink Ice Water: Brain Freeze Explained in 3D #shorts",
+    "description": "Why does ice-cold water give you a 'brain freeze'? Cold on the roof of your mouth makes blood vessels in your head narrow and then quickly widen, and your trigeminal nerve reports it as a sharp pain in your forehead. Its medical name is sphenopalatine ganglioneuralgia, also called a cold-stimulus headache.\n\nIt's brief and goes away on its own. To ease it: slow down, press your tongue to the roof of your mouth, or sip something warm.\n\nFor education only. Not medical advice. If you're worried about a sting or a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- Cleveland Clinic: Brain Freeze: https://my.clevelandclinic.org/health/diseases/21478-brain-freeze\n- NIH/PMC: Cold-stimulus headache (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC10144624/\n- NIH/PMC: Ice-water headache and brain blood flow (study): https://pmc.ncbi.nlm.nih.gov/articles/PMC6611440\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #brainfreeze #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "brain freeze",
+      "ice water",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "headache"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2026-12-30T02:02:30"
+  }
+}

@@ -15,6 +15,9 @@ import { BerkasCover, BerkasKasus, BerkasPortrait, berkasSchema, portraitSchema,
 import { DokumenterThumb, DokumenterWide, dokSchema, type DokProps } from "./DokumenterWide";
 import { DramaFlat2D, dramaFlat2DSchema, type DramaFlat2DProps } from "./DramaFlat2D";
 import { DramaDracin, dramaDracinSchema, type DramaDracinProps } from "./DramaDracin";
+import { AnatomiPixel, anatomiSchema, ANATOMI_FRAMES } from "./AnatomiPixel";
+import { AnatomiPixel3D, anatomi3DSchema } from "./AnatomiPixel3D";
+import { INSIDE_SAMPLE, Inside3D, inside3DSchema, type Inside3DProps } from "./Inside3D";
 
 // Duration follows the voiceover: tools/render_video.py measures each sentence and passes `total` in the props.
 const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({ props }) => ({
@@ -245,6 +248,16 @@ export const RemotionRoot: React.FC = () => {
     <Still id="BerkasPortrait" component={BerkasPortrait} width={600} height={600} schema={portraitSchema} defaultProps={{ who: "rusdi" as const }} />
     <Still id="BerkasCover" component={BerkasCover} width={1080} height={1920} schema={berkasSchema} defaultProps={berkasDefault} />
     {/* Season 3 "Kisah Para Nabi" scene preview: npx remotion still ParaNabiTest out.png --props='{"kind":"bahtera"}' --frame=90 */}
+    <Composition id="AnatomiPixel" component={AnatomiPixel} durationInFrames={ANATOMI_FRAMES} fps={30} width={1080} height={1920}
+      schema={anatomiSchema} defaultProps={{ audio: null }} />
+    <Composition id="AnatomiPixel3D" component={AnatomiPixel3D} durationInFrames={ANATOMI_FRAMES} fps={30} width={1080} height={1920}
+      schema={anatomi3DSchema} defaultProps={{ audio: null, pixel: false }} />
+    {/* Glitchplay Inside (tools/inside.py): generic data-driven 3D anatomy Shorts, props.ep = normalised data/inside episode */}
+    <Composition id="Inside3D" component={Inside3D} durationInFrames={420} fps={30} width={1080} height={1920}
+      schema={inside3DSchema} defaultProps={{ audio: null, ep: INSIDE_SAMPLE } as Inside3DProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: Math.max(30, Math.ceil((props as Inside3DProps).ep.total * 30)) })} />
+    <Composition id="AnatomiPixel3DPixel" component={AnatomiPixel3D} durationInFrames={ANATOMI_FRAMES} fps={30} width={1080} height={1920}
+      schema={anatomi3DSchema} defaultProps={{ audio: null, pixel: true }} />
     <Composition id="ParaNabiTest" component={ParaNabiScene} durationInFrames={240} fps={30} width={1080} height={1920}
       defaultProps={{ kind: "bahtera" as ParaNabiKind, index: 0, dur: 8 }} />
     {/* Glitchplay Dokumenter (tools/dokumenter.py): long 16:9 documentary + its 1280x720 thumbnail */}

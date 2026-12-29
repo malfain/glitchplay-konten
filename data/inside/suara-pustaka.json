@@ -1,0 +1,407 @@
+{
+ "catatan": "Katalog suara Glitchplay Inside (tools/inside_mix.py). 'file' relatif ke ~/.glitchplay/assets; semua file ada di release inside-assets (tools/inside_assets.py pack/fetch). Hanya rekaman asli: BigSoundBank CC0 + musik Kevin MacLeod (incompetech.com) CC BY 4.0 (kredit wajib di deskripsi, ditulis otomatis). Mood musik: curious, tense, urgent, calm, warm (penutup selalu warm/calm).",
+ "suara": [
+  {
+   "id": "bsb-0874",
+   "file": "sfx/dracin/bsb-0874.mp3",
+   "jenis": "ambience",
+   "tag": [
+    "rumah-sakit"
+   ],
+   "judul": "#0874",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0874 \"#0874\" (CC0)"
+  },
+  {
+   "id": "bsb-0457",
+   "file": "sfx/dracin/bsb-0457.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "monitor"
+   ],
+   "judul": "#0457",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0457 \"#0457\" (CC0)"
+  },
+  {
+   "id": "bsb-0243",
+   "file": "sfx/dracin/bsb-0243.wav",
+   "jenis": "sfx",
+   "tag": [
+    "detak-jantung"
+   ],
+   "judul": "Heartbeat #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/0243.wav",
+   "kredit": "BigSoundBank #0243 \"Heartbeat #1\" (CC0)"
+  },
+  {
+   "id": "bsb-1796",
+   "file": "sfx/dracin/bsb-1796.wav",
+   "jenis": "sfx",
+   "tag": [
+    "whoosh"
+   ],
+   "judul": "Whoosh #4",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1796.wav",
+   "kredit": "BigSoundBank #1796 \"Whoosh #4\" (CC0)"
+  },
+  {
+   "id": "bsb-1797",
+   "file": "sfx/dracin/bsb-1797.wav",
+   "jenis": "sfx",
+   "tag": [
+    "whoosh"
+   ],
+   "judul": "Whoosh #5",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1797.wav",
+   "kredit": "BigSoundBank #1797 \"Whoosh #5\" (CC0)"
+  },
+  {
+   "id": "bsb-1806",
+   "file": "sfx/dracin/bsb-1806.wav",
+   "jenis": "sfx",
+   "tag": [
+    "hantaman"
+   ],
+   "judul": "Explosion far away",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1806.wav",
+   "kredit": "BigSoundBank #1806 \"Explosion far away\" (CC0)"
+  },
+  {
+   "id": "bsb-1410",
+   "file": "sfx/dracin/bsb-1410.wav",
+   "jenis": "sfx",
+   "tag": [
+    "tepuk"
+   ],
+   "judul": "Closed book",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1410.wav",
+   "kredit": "BigSoundBank #1410 \"Closed book\" (CC0)"
+  },
+  {
+   "id": "bsb-2195",
+   "file": "sfx/dracin/bsb-2195.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "napas"
+   ],
+   "judul": "#2195",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #2195 \"#2195\" (CC0)"
+  },
+  {
+   "id": "bsb-1689",
+   "file": "sfx/dracin/bsb-1689.wav",
+   "jenis": "sfx",
+   "tag": [
+    "ding"
+   ],
+   "judul": "Triangle",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/1689.wav",
+   "kredit": "BigSoundBank #1689 \"Triangle\" (CC0)"
+  },
+  {
+   "id": "bsb-1735",
+   "file": "sfx/dracin/bsb-1735.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "klik"
+   ],
+   "judul": "#1735",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1735 \"#1735\" (CC0)"
+  },
+  {
+   "id": "bsb-1111",
+   "file": "sfx/dracin/bsb-1111.wav",
+   "jenis": "sfx",
+   "tag": [
+    "notifikasi"
+   ],
+   "judul": "#1111",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #1111 \"#1111\" (CC0)"
+  },
+  {
+   "id": "bsb-0410",
+   "file": "sfx/dracin/bsb-0410.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "cangkir"
+   ],
+   "judul": "#0410",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/",
+   "kredit": "BigSoundBank #0410 \"#0410\" (CC0)"
+  },
+  {
+   "id": "bsb-2553",
+   "file": "sfx/dracin/bsb-2553.wav",
+   "jenis": "sfx",
+   "tag": [
+    "ding2"
+   ],
+   "judul": "Tibetan bowl struck",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/bwf-en/2553.wav",
+   "kredit": "BigSoundBank #2553 \"Tibetan bowl struck\" (CC0)"
+  },
+  {
+   "id": "bsb-0352",
+   "file": "sfx/anatomi/bsb-0352.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "telan"
+   ],
+   "judul": "Mouth Noises #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/0352.mp3",
+   "kredit": "BigSoundBank #0352 \"Mouth Noises #1\" (CC0)"
+  },
+  {
+   "id": "bsb-0353",
+   "file": "sfx/anatomi/bsb-0353.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "teguk"
+   ],
+   "judul": "Mouth noises #2",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/0353.mp3",
+   "kredit": "BigSoundBank #0353 \"Mouth noises #2\" (CC0)"
+  },
+  {
+   "id": "bsb-0354",
+   "file": "sfx/anatomi/bsb-0354.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "cegukan"
+   ],
+   "judul": "Mouth noises #3",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/0354.mp3",
+   "kredit": "BigSoundBank #0354 \"Mouth noises #3\" (CC0)"
+  },
+  {
+   "id": "bsb-0648",
+   "file": "sfx/anatomi/bsb-0648.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "pop"
+   ],
+   "judul": "Champagne cork #2",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/0648.mp3",
+   "kredit": "BigSoundBank #0648 \"Champagne cork #2\" (CC0)"
+  },
+  {
+   "id": "bsb-1000",
+   "file": "sfx/inside/bsb-1000.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "dengung-lebah"
+   ],
+   "judul": "Bumblebee #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/1000.mp3",
+   "kredit": "BigSoundBank #1000 \"Bumblebee #1\" (CC0)"
+  },
+  {
+   "id": "bsb-0101",
+   "file": "sfx/inside/bsb-0101.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "dengung-serangga"
+   ],
+   "judul": "Solitary bees or flies",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/0101.mp3",
+   "kredit": "BigSoundBank #0101 \"Solitary bees or flies\" (CC0)"
+  },
+  {
+   "id": "bsb-2123",
+   "file": "sfx/inside/bsb-2123.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "es-batu"
+   ],
+   "judul": "Ice cubes in a glass #1",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/2123.mp3",
+   "kredit": "BigSoundBank #2123 \"Ice cubes in a glass #1\" (CC0)"
+  },
+  {
+   "id": "bsb-2125",
+   "file": "sfx/inside/bsb-2125.mp3",
+   "jenis": "sfx",
+   "tag": [
+    "es-batu"
+   ],
+   "judul": "Ice cubes in a glass #3",
+   "lisensi": "CC0",
+   "sumber": "https://bigsoundbank.com/UPLOAD/mp3/2125.mp3",
+   "kredit": "BigSoundBank #2125 \"Ice cubes in a glass #3\" (CC0)"
+  },
+  {
+   "id": "kevin-unanswered-questions",
+   "file": "music/Unanswered-Questions.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "curious"
+   ],
+   "judul": "Unanswered Questions",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3",
+   "kredit": "\"Unanswered Questions\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-echoes-of-time",
+   "file": "music/Echoes-of-Time.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "curious",
+    "calm"
+   ],
+   "judul": "Echoes of Time",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3",
+   "kredit": "\"Echoes of Time\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-long-note-four",
+   "file": "music/Long-Note-Four.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "curious",
+    "tense"
+   ],
+   "judul": "Long Note Four",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3",
+   "kredit": "\"Long Note Four\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-volatile-reaction",
+   "file": "music/Volatile-Reaction.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "tense",
+    "urgent"
+   ],
+   "judul": "Volatile Reaction",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+   "kredit": "\"Volatile Reaction\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-gathering-darkness",
+   "file": "music/Gathering-Darkness.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "tense"
+   ],
+   "judul": "Gathering Darkness",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+   "kredit": "\"Gathering Darkness\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-impact-moderato",
+   "file": "music/Impact-Moderato.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "urgent"
+   ],
+   "judul": "Impact Moderato",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3",
+   "kredit": "\"Impact Moderato\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-impact-andante",
+   "file": "music/Impact-Andante.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "urgent",
+    "tense"
+   ],
+   "judul": "Impact Andante",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3",
+   "kredit": "\"Impact Andante\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-inner-light",
+   "file": "music/Inner-Light.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "warm",
+    "calm"
+   ],
+   "judul": "Inner Light",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inner%20Light.mp3",
+   "kredit": "\"Inner Light\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-heartwarming",
+   "file": "music/Heartwarming.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "warm"
+   ],
+   "judul": "Heartwarming",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartwarming.mp3",
+   "kredit": "\"Heartwarming\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-touching-moments-two-higher",
+   "file": "music/Touching-Moments-Two-Higher.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "warm",
+    "calm"
+   ],
+   "judul": "Touching Moments Two - Higher",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3",
+   "kredit": "\"Touching Moments Two - Higher\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  },
+  {
+   "id": "kevin-ascending-the-vale",
+   "file": "music/Ascending-the-Vale.mp3",
+   "jenis": "musik",
+   "tag": [],
+   "mood": [
+    "calm",
+    "curious"
+   ],
+   "judul": "Ascending the Vale",
+   "lisensi": "CC BY 4.0",
+   "sumber": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+   "kredit": "\"Ascending the Vale\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License"
+  }
+ ]
+}

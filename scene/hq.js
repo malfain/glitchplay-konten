@@ -4,7 +4,7 @@
 //   back band (west):   02 Ruang Rapat (29 seats, morning meeting) · 03 Ruang CEO (Bos) · 04 Ruang Server · 13 Divisi Mistis
 //                       (the dark back corner next to the servers: red-lit, candle-warm desks)
 //   middle band:        05 Divisi Instagram · 06 Divisi YouTube · 07 Divisi TikTok · 08 Glitchplay Kids
-//   front band (east):  01 Pusat Komando (Divisi Analisa) · 09 Kantin · 10 Toilet · 11 Lobby & Resepsionis (lift) · 12 Divisi Dracin
+//   front band (east):  01 Pusat Komando (Divisi Analisa + Divisi Inside) · 09 Kantin · 10 Toilet · 11 Lobby & Resepsionis (lift) · 12 Divisi Dracin
 //                       (the north-east corner behind the lobby, formerly the Ruang Tamu: amber-lit, 3 + 3 desks)
 // Furniture comes from furniture.js (merged into a few draw calls), people from agents.js. A walk grid keeps everyone in
 // the aisles and doors; each agent's status from data/status.json maps to choreography (sit & type at the own desk,
@@ -52,6 +52,9 @@ const CLUSTERS = [
   { ids: ['tt_kurator', 'tt_copy', 'tt_editor'], at: [[R1, -4.6], [R1, -6.2], [R2, -4.6]], team: '🎵 Divisi TikTok' },
   { ids: ['gk_penulis', 'gk_bahasa', 'gk_animator', 'gk_editor'], at: [[R1, -10.6], [R1, -12.2], [R2, -10.6], [R2, -12.2]], team: '🌍 Glitchplay Kids' },
   { ids: ['analis', 'an_strategi'], at: [[9.4, 12.9], [9.4, 11.4]], team: '📈 Divisi Analisa' }, // Pusat Komando
+  // 01 Pusat Komando, east of the Analisa desks (the free half of the room): Divisi Inside, two columns facing the
+  // wall screen (2 + 3 desks); the aisle between the columns and the strip along the kantin wall stay walkable
+  { ids: ['in_riset', 'in_penulis', 'in_animator', 'in_sound', 'in_editor'], at: [[11.7, 13.4], [11.7, 11.8], [13.9, 13.4], [13.9, 11.8], [13.9, 10.2]], team: '🫀 Divisi Inside' },
   // 13: two rows facing the north glass (chairs towards the camera side), 3 + 2 desks; the free east corner keeps the
   // way in from the corridor door open
   { ids: ['mh_riset', 'mh_penulis', 'mh_studio', 'mh_thumb', 'mh_editor'], at: [[-10.0, -14.4], [-8.4, -14.4], [-6.8, -14.4], [-10.0, -12.5], [-8.4, -12.5]], ry: 0, team: '🕯️ Divisi Mistis' },
@@ -85,7 +88,7 @@ const LOUNGE = { minX: 10.2, maxX: 12.8, minZ: -7.6, maxZ: -3.8 }; // first-load
 const STATUS_MAP = { kerja: 'working', selesai: 'idle', error: 'error', idle: 'idle' };
 const PILL = { kerja: 'SIBUK', selesai: 'SELESAI', error: 'ERROR' };
 const SNAP_KEY = 'gp-hq-snap-v1';
-const SNAP_VER = 10; // floor-plan version: snapshots from an older plan are ignored (v10 = 12 Divisi Dracin replaces the Ruang Tamu)
+const SNAP_VER = 11; // floor-plan version: snapshots from an older plan are ignored (v11 = Divisi Inside desks in 01 Pusat Komando)
 
 // ---------------------------------------------------------------- walk grid (A* on 0.2 m cells + string pulling)
 function createNav(obstacles) {
@@ -479,7 +482,7 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
   workDesk(R2, -6.2, DESK_RY, { accent: '#14b8a6', deco: 4, live: false });
 
   // ---------------------------------------------------------------- 02 Ruang Rapat (long table for everyone)
-  // 14 chairs a side + the head = 29 seats (Bos + 28 staff in MEET_ORDER); the rest of the 34 staff stand by the east glass
+  // 14 chairs a side + the head = 29 seats (Bos + 28 staff in MEET_ORDER); the rest of the 39 staff stand by the east glass
   const MEET = { x: -10.3, z: 6.6, len: 11.2, depth: 1.2, perSide: 14 };
   put(F.makeMeetingTable(MEET.len, MEET.depth, MEET.perSide, { ends: 'head' }), MEET.x, MEET.z, Math.PI / 2);
   block(MEET.x - MEET.depth / 2, MEET.z - MEET.len / 2, MEET.x + MEET.depth / 2, MEET.z + MEET.len / 2); // table top only
@@ -909,11 +912,12 @@ export function createHQ(host, { agents, colors, onAgentClick }) {
       nav.addSeat(m.x, m.z, m.ax, m.az);
     }
   }
-  const MEET_STAND = [[XA - 0.9, 13.4], [XA - 0.9, 12.4], [XA - 0.9, 11.4], [XA - 0.9, 10.4], [XA - 0.9, 9.4], [XA - 0.9, 8.4]]; // overflow only (more agents than the 29 chairs)
+  const MEET_STAND = [[XA - 0.9, 13.4], [XA - 0.9, 12.4], [XA - 0.9, 11.4], [XA - 0.9, 10.4], [XA - 0.9, 9.4], [XA - 0.9, 8.4], [XA - 0.9, 7.4], [XA - 0.9, 6.4], [XA - 0.9, 5.4], [XA - 0.9, 4.4]]; // overflow only (more agents than the 29 chairs)
   const MEET_ORDER = ['bos', 'editor', 'yt_editor', 'tt_kurator', 'strategist', 'yt_riset', 'tt_editor', 'qc', 'yt_qc', 'studio',
     'radar', 'detektif', 'narator', 'copywriter', 'affiliate', 'asisten', 'yt_naskah', 'tt_copy', 'analis', 'an_strategi', 'gk_editor', 'gk_penulis', 'gk_bahasa', 'gk_animator',
-    'mh_editor', 'mh_riset', 'mh_penulis', 'mh_studio', 'mh_thumb', 'dc_editor', 'dc_riset', 'dc_penulis', 'dc_suara', 'dc_animator', 'dc_sound'];
-  const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator', div_an: 'analis', div_gk: 'gk_editor', div_mh: 'mh_editor', div_dc: 'dc_editor' };
+    'mh_editor', 'mh_riset', 'mh_penulis', 'mh_studio', 'mh_thumb', 'dc_editor', 'dc_riset', 'dc_penulis', 'dc_suara', 'dc_animator', 'dc_sound',
+    'in_editor', 'in_riset', 'in_penulis', 'in_animator', 'in_sound'];
+  const HEADS = { div_ig: 'editor', div_yt: 'yt_editor', div_tt: 'tt_kurator', div_an: 'analis', div_gk: 'gk_editor', div_mh: 'mh_editor', div_dc: 'dc_editor', div_in: 'in_editor' };
   let meeting = null;
   /** lines: [{dari, teks}] → plays the meeting; cb.onLine(i, line, speakerId) / cb.onEnd() */
   function playMeeting(lines, cb = {}) {

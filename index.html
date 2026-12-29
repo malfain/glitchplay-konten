@@ -341,6 +341,7 @@
   .chtabs button.on[data-ch="sirah"] svg { color: #ffd60a; }
   .chtabs button.on[data-ch="mistis"] svg { color: #ff453a; }
   .chtabs button.on[data-ch="dracin"] svg { color: #ff9f0a; }
+  .chtabs button.on[data-ch="inside"] svg { color: #ff4d6d; }
   .thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
   .thumb.tall { aspect-ratio: 9 / 16; max-height: 70vh; object-fit: contain; }
   .chtabs small { font-weight: 400; font-size: 11px; line-height: 13px; letter-spacing: 0.006em; color: var(--muted); }
@@ -636,7 +637,7 @@
     <p class="sub" id="hasilSub">Video siap download & posting, plus naskah, teks layar, dan caption untuk di-copy.</p>
     <div class="chtabs" role="tablist">
       <button data-ch="glitch" role="tab"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</b><small>GlitchPlayClips · berita game</small></button>
-      <button data-ch="kids" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>GlitchPlayClips · fakta anak</small></button>
+      <button data-ch="inside" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Inside</b><small>anatomy 3D (EN) · YouTube Shorts</small></button>
       <button data-ch="cerita" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Kids</b><small>animasi 3D · English</small></button>
       <button data-ch="sirah" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>YouTube</b><small>Glitchplay · kisah Nabi ﷺ</small></button>
       <button data-ch="mistis" role="tab"><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg>Glitchplay Mistis</b><small>horor fiksi 3D · YouTube + TikTok</small></button>
@@ -717,6 +718,11 @@ const AGENTS = {
   dc_animator:{ orang: "Bayu", nama: "Animator 2D Dracin", peran: "Animasi & Render Dracin", emoji: "🎨", tugas: "Menggerakkan tokoh vektor 2D flat (Raka, Nadia, Bu Ratih, Pak Surya, dll.), latar blur, kartu judul hook, gelembung suara Sistem, lalu merender 9:16." },
   dc_sound:   { orang: "Gilang", nama: "Penata Suara Dracin", peran: "Backsound & SFX Dracin", emoji: "🎧", tugas: "Mencari backsound dan efek suara rekaman asli yang legal (CC0/CC BY/Pixabay) untuk tiap episode sesuai adegan dan suasana, menjaga pustaka suara, memastikan musik tidak diulang di episode berturut-turut, dan menulis kredit musik di deskripsi." },
   dc_editor:  { orang: "Mira", nama: "Editor & Publikasi Dracin", peran: "Cek & Jadwal Glitchplay Dracin", emoji: "🎬", tugas: "Memeriksa sendiri setiap frame (wajah cocok dengan suara, tidak ada teks menutupi wajah), sound rekaman asli, dan kredit musik CC BY di deskripsi, lalu otomatis menjadwalkan Short ke YouTube Glitchplay Dracin lewat Postdun setiap Jumat, Sabtu, dan Minggu pukul 20:00 WIB (maks 1 per hari) tanpa menunggu persetujuan user." },
+  in_riset:   { orang: "Salsa", nama: "Peneliti Medis Inside", peran: "Riset & Cek Fakta Anatomi", emoji: "🔬", tugas: "Memilih topik 'WHEN YOU …' yang aman dari antrean, lalu memverifikasi setiap fakta di minimal 2 sumber medis tepercaya (AHA, Red Cross, WHO, NHS, Mayo Clinic, Cleveland Clinic, MedlinePlus/NIH, CDC) dengan URL asli; P3K harus sesuai panduan AHA/Red Cross terbaru." },
+  in_penulis: { orang: "Adit", nama: "Penulis Inside", peran: "Naskah Anatomi 3D (EN)", emoji: "🫀", tugas: "Setiap pagi menulis episode Glitchplay Inside hari ini sebagai data: beat kamera, organ yang disorot, efek, props, label bahasa Inggris (≤ 24 huruf, kapital), kartu akhir, judul & deskripsi YouTube dengan sumber dan disclaimer, lalu lolos tools/inside_check.py." },
+  in_animator:{ orang: "Fikri", nama: "Animator 3D Inside", peran: "Render Anatomi 3D", emoji: "🎥", tugas: "Merender episode Glitchplay Inside dari pustaka 3D (sistem organ, stasiun mikro, efek, props) di server GitHub setiap 14:30 WIB (ulang 17:30), tanpa narasi dan tanpa kuota Gemini." },
+  in_sound:   { orang: "Yudha", nama: "Penata Suara Inside", peran: "SFX & Musik Inside", emoji: "🎧", tugas: "Menjaga pustaka suara Inside (rekaman asli BigSoundBank CC0, musik Kevin MacLeod CC BY), mencocokkan SFX dengan efek di layar, musik sesuai mood tanpa mengulang lagu episode sebelumnya, dan menulis kredit musik di deskripsi." },
+  in_editor:  { orang: "Anisa", nama: "Editor & Publikasi Inside", peran: "Cek & Jadwal Glitchplay Inside", emoji: "📅", tugas: "Memeriksa sendiri ±8 frame tiap video (label terbaca, tanpa gore, fakta cocok dengan sumber, disclaimer ada), lalu otomatis menjadwalkan Short ke YouTube Glitchplay Inside lewat Postdun pukul 19:00 (slot 1) / 21:00 (slot 2) WIB tanpa menunggu persetujuan user." },
   qc:         { orang: "Agus", nama: "QC", peran: "Editor", emoji: "✅", tugas: "Mengecek aturan, memvalidasi data, lalu menerbitkan ke menu Hasil." },
   asisten:    { orang: "Wulan", nama: "Asisten Studio", peran: "Render Video YouTube", emoji: "🎞️", tugas: "Merender video fakta anak & kisah Nabi di server GitHub, bersamaan dengan Studio supaya semua video lebih cepat jadi (TikTok memakai video yang sama)." },
   studio:     { orang: "Eko", nama: "Studio", peran: "Render Video IG", emoji: "🎬", tugas: "Merender 5 reel Instagram 9:16 (dengan kartu produk affiliate di akhir) dan 5 postingan carousel 4:5 (slide berita + slide produk) di server GitHub." },
@@ -730,6 +736,7 @@ const DIVISI = [
   { id: "an", nama: "📈 Divisi Analisa", sub: "performa YouTube", ids: ["analis", "an_strategi"] },
   { id: "mh", nama: "🕯️ Divisi Mistis", sub: "YouTube @glitchplaymistis · horor fiksi 3D", ids: ["mh_riset", "mh_penulis", "mh_studio", "mh_thumb", "mh_editor"] },
   { id: "dc", nama: "🎬 Divisi Dracin", sub: "YouTube @glitchplaydracin · drama Sistem 2D", ids: ["dc_riset", "dc_penulis", "dc_suara", "dc_animator", "dc_sound", "dc_editor"] },
+  { id: "in", nama: "🫀 Divisi Inside", sub: "YouTube @glitchplayinside · anatomi 3D (EN)", ids: ["in_riset", "in_penulis", "in_animator", "in_sound", "in_editor"] },
 ];
 const ORDER = DIVISI.flatMap((d) => d.ids);
 
@@ -848,7 +855,8 @@ async function ensureHQ() {
   const colors = { bos: "#f5a524", radar: "#38d6ff", detektif: "#a98bff", strategist: "#ff7a1a", narator: "#ff4fa3", copywriter: "#3ee59a", affiliate: "#ee4d2d", qc: "#4f7cff", studio: "#c6f02c", asisten: "#ffd23f", editor: "#7cf2c2",
     yt_riset: "#ff5252", yt_naskah: "#ff8a65", yt_qc: "#e57373", yt_editor: "#ff1744", tt_kurator: "#25f4ee", tt_copy: "#fe2c55", tt_editor: "#b388ff", analis: "#00c2a8", an_strategi: "#7c4dff", gk_penulis: "#ffb300", gk_bahasa: "#26a69a", gk_animator: "#ec407a", gk_editor: "#5c6bc0",
     mh_penulis: "#f43f5e", mh_studio: "#a855f7", mh_editor: "#e11d48", mh_riset: "#f59e0b", mh_thumb: "#facc15",
-    dc_riset: "#d4a017", dc_penulis: "#ffb340", dc_suara: "#ff8c42", dc_animator: "#ffd27a", dc_sound: "#c9822b", dc_editor: "#ff9f0a" };
+    dc_riset: "#d4a017", dc_penulis: "#ffb340", dc_suara: "#ff8c42", dc_animator: "#ffd27a", dc_sound: "#c9822b", dc_editor: "#ff9f0a",
+    in_riset: "#ff6b8b", in_penulis: "#ff4d6d", in_animator: "#e0457b", in_sound: "#ff8fa3", in_editor: "#c9184a" };
   hqLoading = import("./scene/hq.js").then(({ createHQ }) => {
     host.querySelector(".loading")?.remove();
     hq = createHQ(host, { agents: AGENTS, colors, onAgentClick: openAgent });
@@ -1069,6 +1077,7 @@ async function renderHasilHarian(date) {
   document.querySelectorAll(".chtabs button").forEach((b) => { b.classList.toggle("on", b.dataset.ch === ch); b.setAttribute("aria-selected", b.dataset.ch === ch); });
   if (ch === "mistis") return renderMistis();
   if (ch === "dracin") return renderDracin();
+  if (ch === "inside") return renderInside();
   $("#hasilSub").textContent = ch === "cerita"
     ? "Channel Glitchplay Kids: animasi 3D bahasa Inggris untuk anak (What if, Guess the Animal, Normal vs Extreme), sudah dicek Editor Bahasa Inggris."
     : ch === "kids"
@@ -1131,6 +1140,42 @@ async function renderDracin() {
     const y = v.youtube || {};
     if (y.judul) el.appendChild(section("▶️ Judul YouTube", y.judul.length + "/100", `<pre>${esc(y.judul)}</pre>`, y.judul, true));
     if (y.deskripsi) el.appendChild(section("📝 Deskripsi YouTube", "", `<pre>${esc(y.deskripsi)}</pre>`, y.deskripsi));
+    list.appendChild(el);
+  }
+}
+
+/* ---------- Glitchplay Inside (data/inside/index.json from tools/inside_index.py: one entry per episode, newest first) ---------- */
+async function renderInside() {
+  $("#hasilSub").textContent = "Channel Glitchplay Inside: anatomi 3D bahasa Inggris tanpa narasi (WHEN YOU … what happens inside your body). YouTube Shorts dicek dan dijadwalkan otomatis lewat Postdun pukul 19:00 / 21:00 WIB.";
+  const sel = $("#day"), list = $("#list");
+  $("#delAll").hidden = true;
+  let idx = null;
+  try { idx = await getJSON("data/inside/index.json"); } catch {}
+  const vids = (idx?.videos || []).slice();
+  if (state.ch !== "inside") return;
+  $("#hasilChip").textContent = vids.length + " episode";
+  sel.innerHTML = '<option value="">Semua episode</option>';
+  list.innerHTML = vids.length ? "" : '<div class="empty">Belum ada episode Glitchplay Inside.</div>';
+  const dlIco = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+  for (const v of vids) {
+    const el = document.createElement("article");
+    el.className = "item";
+    const pd = v.postdun || {};
+    const st = pd.status === "tayang" ? `<a class="t2" style="color:var(--green)" href="${esc(pd.url || "#")}" target="_blank" rel="noopener">▶️ Sudah tayang ${esc(fmtTime(pd.jam))} WIB ✓</a>`
+      : pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
+      : v.status === "perlu dicek" || v.status === "render gagal" ? `<span class="t2" style="color:var(--red)">⚠️ ${esc(v.status === "render gagal" ? "Render gagal" : "Perlu dicek")}${v.alasan ? ": " + esc(String(v.alasan).slice(0, 80)) : ""}</span>`
+      : v.video ? `<span class="t2">📤 Siap · tayang ${esc(v.jam || "19:00")} WIB</span>`
+      : `<span class="t2">✍️ Naskah${v.cek === "lolos" ? " lolos cek · menunggu render 14:30 WIB" : v.cek === "gagal" ? " belum lolos cek" : " · sedang ditulis"}</span>`;
+    el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Inside</span><span class="t2">🫀 ${esc(v.tanggal ? fmtShort(v.tanggal) : "")} · slot ${esc(v.slot ?? 1)}</span>${st}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.title || v.topic || "")}</h4><p class="muted small">Short 9:16 · anatomi 3D · English, tanpa narasi</p></div>`;
+    const box = document.createElement("div");
+    const thumb = typeof v.thumb === "string" ? v.thumb : "";
+    box.innerHTML = (thumb ? `<img class="thumb tall" src="${esc(thumb)}" alt="Cuplikan ${esc(v.title || "")}" loading="lazy">` : '<div class="novid">🫀 Video belum dirender.</div>') +
+      (v.video && /^https:/.test(v.video) ? `<div class="vid-bar" style="flex-wrap:wrap"><a class="dl" href="${esc(v.video)}" download>${dlIco}Download video Short</a></div>` : "");
+    el.appendChild(box);
+    const y = v.youtube || {};
+    if (y.title) el.appendChild(section("▶️ Judul YouTube", y.title.length + "/100", `<pre>${esc(y.title)}</pre>`, y.title, true));
+    if (y.description) el.appendChild(section("📝 Deskripsi YouTube", "", `<pre>${esc(y.description)}</pre>`, y.description));
+    if ((y.tags || []).length) el.appendChild(section("🏷️ Tags YouTube", y.tags.length + " tag", `<pre>${esc(y.tags.join(", "))}</pre>`, y.tags.join(", ")));
     list.appendChild(el);
   }
 }
@@ -1674,7 +1719,7 @@ document.querySelectorAll(".chtabs button").forEach((b) => (b.onclick = () => {
 }));
 /* ---------- rapat: questions go to data/rapat/tanya/<id>.json (with the user's token); a Claude routine fires on
    that push and writes data/rapat/jawab/<id>.json, answering from the team's real data ---------- */
-const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"], ["div_mh", "🕯️ Divisi Mistis"], ["div_dc", "🎬 Divisi Dracin"],
+const RAPAT_KE = () => [["bos", "👑 Bos Glitch (semua divisi)"], ["div_ig", "📸 Divisi Instagram"], ["div_yt", "▶️ Divisi YouTube"], ["div_tt", "🎵 Divisi TikTok"], ["div_gk", "🌍 Divisi Glitchplay Kids"], ["div_an", "📈 Divisi Analisa"], ["div_mh", "🕯️ Divisi Mistis"], ["div_dc", "🎬 Divisi Dracin"], ["div_in", "🫀 Divisi Inside"],
   ...ORDER.filter((id) => AGENTS[id]).map((id) => [id, `${AGENTS[id].emoji} ${AGENTS[id].nama} · ${AGENTS[id].peran}`])];
 const keName = (k) => (RAPAT_KE().find(([id]) => id === k) || [k, k])[1];
 const rapat = { items: [], poll: null };
@@ -1766,7 +1811,7 @@ $("#rapatForm").onsubmit = async (e) => {
 };
 
 /* ---------- rapat pagi: minutes written by the morning Kurir run (data/rapat/pagi/<date>.json), played in the 3D office */
-const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor", div_mh: "mh_editor", div_dc: "dc_editor" }[id] || id);
+const SPEAKER = (id) => ({ div_ig: "editor", div_yt: "yt_editor", div_tt: "tt_kurator", div_an: "analis", div_gk: "gk_editor", div_mh: "mh_editor", div_dc: "dc_editor", div_in: "in_editor" }[id] || id);
 const spName = (id) => { const a = AGENTS[SPEAKER(id)]; return a ? `${a.emoji} ${a.nama}` : id; };
 let pagi = null;
 async function loadPagi() {

@@ -1,0 +1,379 @@
+{
+ "catatan": "Antrean topik Glitchplay Inside. Penulis pagi mengambil topik 'baru' teratas yang aman & bisa digambar dengan pustaka 3D (tools/remotion/src/inside/library.json), lalu menandai status 'dipakai' + tanggal. Topik TIDAK boleh diulang (cek juga field topic di data/inside/*.json). 'catatan' = ide pustaka, bukan fakta: semua fakta wajib dicek ≥ 2 sumber tepercaya.",
+ "topik": [
+  {
+   "id": "choke",
+   "judul": "WHEN YOU CHOKE",
+   "catatan": "first aid per AHA/Red Cross: 5 back blows + 5 abdominal thrusts; airway, blockage, airflow",
+   "status": "baru"
+  },
+  {
+   "id": "skip-sleep",
+   "judul": "WHEN YOU SKIP SLEEP",
+   "catatan": "neuron station: adenosine builds; brain; pillow prop",
+   "status": "baru"
+  },
+  {
+   "id": "ice-water-brain-freeze",
+   "judul": "WHEN YOU DRINK ICE WATER",
+   "catatan": "palate cold, brain_artery constrict/dilate, trigeminal",
+   "status": "dipakai",
+   "tanggal": "2027-01-01"
+  },
+  {
+   "id": "bee-sting",
+   "judul": "WHEN YOU GET STUNG BY A BEE",
+   "catatan": "skin station: stinger, venom, histamine, swelling",
+   "status": "dipakai",
+   "tanggal": "2026-12-31"
+  },
+  {
+   "id": "crack-knuckles",
+   "judul": "WHEN YOU CRACK YOUR KNUCKLES",
+   "catatan": "joint station: gap opens, gas bubble (crack)",
+   "status": "baru"
+  },
+  {
+   "id": "hold-breath",
+   "judul": "WHEN YOU HOLD YOUR BREATH",
+   "catatan": "breath hold, co2 builds, alveoli, diaphragm urge",
+   "status": "baru"
+  },
+  {
+   "id": "spicy-food",
+   "judul": "WHEN YOU EAT SPICY FOOD",
+   "catatan": "capsaicin on heat receptors (nerve_pulse, heat), sweat, tears",
+   "status": "baru"
+  },
+  {
+   "id": "drink-coffee",
+   "judul": "WHEN YOU DRINK COFFEE",
+   "catatan": "caffeine blocks adenosine receptors (neuron station), heart rate",
+   "status": "baru"
+  },
+  {
+   "id": "goosebumps",
+   "judul": "WHEN YOU GET GOOSEBUMPS",
+   "catatan": "skin station: arrector pili, goosebumps, cold",
+   "status": "baru"
+  },
+  {
+   "id": "sneeze",
+   "judul": "WHEN YOU SNEEZE",
+   "catatan": "nose irritation, deep breath, sneeze burst, eyes close",
+   "status": "baru"
+  },
+  {
+   "id": "yawn",
+   "judul": "WHEN YOU YAWN",
+   "catatan": "deep breath, jaw, brain cooling theory (only if sourced)",
+   "status": "baru"
+  },
+  {
+   "id": "sunburn",
+   "judul": "WHEN YOU GET A SUNBURN",
+   "catatan": "sun prop, uv, skin reddens, inflammation; shade/sunscreen",
+   "status": "baru"
+  },
+  {
+   "id": "cut-finger",
+   "judul": "WHEN YOU CUT YOUR FINGER",
+   "catatan": "no gore: platelets plug (vessel station), immune; press + clean",
+   "status": "baru"
+  },
+  {
+   "id": "get-vaccine",
+   "judul": "WHEN YOU GET A VACCINE",
+   "catatan": "needle prop, immune cells learn, sore arm",
+   "status": "baru"
+  },
+  {
+   "id": "too-much-sugar",
+   "judul": "WHEN YOU EAT TOO MUCH SUGAR",
+   "catatan": "sugar in blood, pancreas insulin, glucose monitor",
+   "status": "baru"
+  },
+  {
+   "id": "get-scared",
+   "judul": "WHEN YOU GET SCARED",
+   "catatan": "amygdala, adrenaline surge, heartbeat, hr monitor",
+   "status": "baru"
+  },
+  {
+   "id": "laugh",
+   "judul": "WHEN YOU LAUGH",
+   "catatan": "diaphragm, endorphins, breath",
+   "status": "baru"
+  },
+  {
+   "id": "cry",
+   "judul": "WHEN YOU CRY",
+   "catatan": "tears, lacrimal gland, emotional tears",
+   "status": "baru"
+  },
+  {
+   "id": "hiccup",
+   "judul": "WHEN YOU HICCUP",
+   "catatan": "diaphragm spasm, phrenic nerve, vocal cords snap shut",
+   "status": "baru"
+  },
+  {
+   "id": "stand-up-fast",
+   "judul": "WHEN YOU STAND UP TOO FAST",
+   "catatan": "blood pressure drop (bp monitor), dizziness, heart speeds up",
+   "status": "baru"
+  },
+  {
+   "id": "mosquito-bite",
+   "judul": "WHEN A MOSQUITO BITES YOU",
+   "catatan": "mosquito prop, saliva, histamine, itchy bump",
+   "status": "baru"
+  },
+  {
+   "id": "fever",
+   "judul": "WHEN YOU GET A FEVER",
+   "catatan": "hypothalamus raises set point, shiver, temp monitor",
+   "status": "baru"
+  },
+  {
+   "id": "catch-cold",
+   "judul": "WHEN YOU CATCH A COLD",
+   "catatan": "virus in nose, immune, mucus, sneeze",
+   "status": "baru"
+  },
+  {
+   "id": "run",
+   "judul": "WHEN YOU RUN",
+   "catatan": "muscle contract, heart rate, breath fast, sweat",
+   "status": "baru"
+  },
+  {
+   "id": "sit-all-day",
+   "judul": "WHEN YOU SIT ALL DAY",
+   "catatan": "muscles idle, slow blood flow (rbc_speed), move breaks",
+   "status": "baru"
+  },
+  {
+   "id": "phone-at-night",
+   "judul": "WHEN YOU USE YOUR PHONE AT NIGHT",
+   "catatan": "phone prop, blue light to eye, melatonin from pineal",
+   "status": "baru"
+  },
+  {
+   "id": "drink-water",
+   "judul": "WHEN YOU DRINK WATER",
+   "catatan": "stomach, intestines absorb, kidneys, bladder",
+   "status": "baru"
+  },
+  {
+   "id": "eat-food",
+   "judul": "WHEN YOU EAT A MEAL",
+   "catatan": "bolus, stomach, intestines, glucose",
+   "status": "baru"
+  },
+  {
+   "id": "get-cold",
+   "judul": "WHEN YOU GET COLD",
+   "catatan": "vessels constrict, shiver, goosebumps, temp",
+   "status": "baru"
+  },
+  {
+   "id": "overheat",
+   "judul": "WHEN YOU GET TOO HOT",
+   "catatan": "vessels dilate, sweat, heat",
+   "status": "baru"
+  },
+  {
+   "id": "blush",
+   "judul": "WHEN YOU BLUSH",
+   "catatan": "adrenaline widens face vessels",
+   "status": "baru"
+  },
+  {
+   "id": "stub-toe",
+   "judul": "WHEN YOU STUB YOUR TOE",
+   "catatan": "pain nerve signal speed, spinal",
+   "status": "baru"
+  },
+  {
+   "id": "exercise-muscle",
+   "judul": "WHEN YOU LIFT WEIGHTS",
+   "catatan": "muscle fibres contract, micro-repair",
+   "status": "baru"
+  },
+  {
+   "id": "eyes-dark",
+   "judul": "WHEN YOU WALK INTO A DARK ROOM",
+   "catatan": "pupil dilates, eyeball station",
+   "status": "baru"
+  },
+  {
+   "id": "bright-light",
+   "judul": "WHEN YOU LOOK AT BRIGHT LIGHT",
+   "catatan": "pupil constricts, light rays",
+   "status": "baru"
+  },
+  {
+   "id": "spin-dizzy",
+   "judul": "WHEN YOU SPIN AROUND",
+   "catatan": "inner ear fluid keeps moving (spin)",
+   "status": "baru"
+  },
+  {
+   "id": "ears-pop",
+   "judul": "WHEN YOUR EARS POP",
+   "catatan": "pressure, eustachian tube (only with sources)",
+   "status": "baru"
+  },
+  {
+   "id": "stomach-growl",
+   "judul": "WHEN YOUR STOMACH GROWLS",
+   "catatan": "stomach muscles squeeze air + liquid",
+   "status": "baru"
+  },
+  {
+   "id": "brain-learning",
+   "judul": "WHEN YOU LEARN SOMETHING NEW",
+   "catatan": "neurons, synapse, nerve pulses",
+   "status": "baru"
+  },
+  {
+   "id": "deep-breath",
+   "judul": "WHEN YOU TAKE A DEEP BREATH",
+   "catatan": "alveoli, o2 in, co2 out, calm heart rate",
+   "status": "baru"
+  },
+  {
+   "id": "smell-food",
+   "judul": "WHEN YOU SMELL FOOD",
+   "catatan": "nose, brain, saliva",
+   "status": "baru"
+  },
+  {
+   "id": "bruise",
+   "judul": "WHEN YOU GET A BRUISE",
+   "catatan": "vessel leak under skin (no gore), color change over days",
+   "status": "baru"
+  },
+  {
+   "id": "donate-blood",
+   "judul": "WHEN YOU GIVE BLOOD",
+   "catatan": "needle, body refills blood (sourced)",
+   "status": "baru"
+  },
+  {
+   "id": "nervous",
+   "judul": "WHEN YOU GET NERVOUS",
+   "catatan": "adrenaline, butterflies, heart rate",
+   "status": "baru"
+  },
+  {
+   "id": "eat-salty",
+   "judul": "WHEN YOU EAT SALTY FOOD",
+   "catatan": "thirst, kidneys",
+   "status": "baru"
+  },
+  {
+   "id": "dehydrated",
+   "judul": "WHEN YOU DON'T DRINK ENOUGH WATER",
+   "catatan": "kidneys, concentrated urine, headache",
+   "status": "baru"
+  },
+  {
+   "id": "sleep-deep",
+   "judul": "WHEN YOU FALL ASLEEP",
+   "catatan": "melatonin, heart rate slows, brain",
+   "status": "baru"
+  },
+  {
+   "id": "wake-up",
+   "judul": "WHEN YOU WAKE UP",
+   "catatan": "cortisol morning rise, light",
+   "status": "baru"
+  },
+  {
+   "id": "itch",
+   "judul": "WHEN YOU SCRATCH AN ITCH",
+   "catatan": "histamine, nerve, scratch cycle",
+   "status": "baru"
+  },
+  {
+   "id": "brush-teeth",
+   "judul": "WHEN YOU SKIP BRUSHING YOUR TEETH",
+   "catatan": "plaque bacteria (mouth), no gore",
+   "status": "baru"
+  },
+  {
+   "id": "chew-gum",
+   "judul": "WHEN YOU CHEW GUM",
+   "catatan": "saliva, jaw muscles",
+   "status": "baru"
+  },
+  {
+   "id": "swallow-gum",
+   "judul": "WHEN YOU SWALLOW GUM",
+   "catatan": "myth check: passes through the gut",
+   "status": "baru"
+  },
+  {
+   "id": "cold-shower",
+   "judul": "WHEN YOU TAKE A COLD SHOWER",
+   "catatan": "cold shock, breath fast, vessels constrict",
+   "status": "baru"
+  },
+  {
+   "id": "hot-bath",
+   "judul": "WHEN YOU TAKE A HOT BATH",
+   "catatan": "vessels widen, heart rate",
+   "status": "baru"
+  },
+  {
+   "id": "pins-needles",
+   "judul": "WHEN YOUR FOOT FALLS ASLEEP",
+   "catatan": "nerve pressure, pins and needles",
+   "status": "baru"
+  },
+  {
+   "id": "muscle-cramp",
+   "judul": "WHEN YOU GET A MUSCLE CRAMP",
+   "catatan": "muscle contract stuck, stretch",
+   "status": "baru"
+  },
+  {
+   "id": "bad-posture",
+   "judul": "WHEN YOU SLOUCH",
+   "catatan": "spine, muscles",
+   "status": "baru"
+  },
+  {
+   "id": "eat-chocolate",
+   "judul": "WHEN YOU EAT CHOCOLATE",
+   "catatan": "sugar, small caffeine, dopamine (sourced)",
+   "status": "baru"
+  },
+  {
+   "id": "listen-loud",
+   "judul": "WHEN YOU LISTEN TO LOUD MUSIC",
+   "catatan": "cochlea hair cells, inner ear",
+   "status": "baru"
+  },
+  {
+   "id": "get-angry",
+   "judul": "WHEN YOU GET ANGRY",
+   "catatan": "adrenaline, heart rate, face warm",
+   "status": "baru"
+  },
+  {
+   "id": "motion-sick",
+   "judul": "WHEN YOU GET CAR SICK",
+   "catatan": "inner ear vs eyes mismatch",
+   "status": "baru"
+  },
+  {
+   "id": "blink",
+   "judul": "WHEN YOU BLINK",
+   "catatan": "tear film, eyelids",
+   "status": "baru"
+  }
+ ]
+}

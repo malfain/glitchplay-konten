@@ -1,0 +1,388 @@
+{
+  "tanggal": "2026-12-31",
+  "slot": 1,
+  "jam": "19:00",
+  "topic": "bee-sting",
+  "title": "WHEN YOU GET STUNG BY A BEE",
+  "music": {
+    "mood": "tense"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "skin",
+        "zoom": 0.85
+      },
+      "props": [
+        {
+          "id": "bee",
+          "at": "skin.site",
+          "act": "enter"
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "skin.site",
+        "zoom": 0.9
+      },
+      "props": [
+        {
+          "id": "bee",
+          "at": "skin.site",
+          "act": "sting"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "HONEYBEE STINGER",
+            "IS BARBED"
+          ],
+          "anchor": "skin.site",
+          "slot": "top",
+          "t": 1.6
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "skin.site",
+        "zoom": 1.1
+      },
+      "effects": [
+        {
+          "id": "venom",
+          "at": "skin.site"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "IT STAYS IN",
+            "THE SKIN"
+          ],
+          "anchor": "skin.site",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "VENOM SAC",
+            "KEEPS PUMPING"
+          ],
+          "anchor": "skin.site",
+          "slot": "bottom",
+          "t": 1.8
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "skin.nerve",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "venom",
+          "at": "skin.site",
+          "stinger": true
+        },
+        {
+          "id": "nerve_pulse",
+          "path": "skin",
+          "dir": "up",
+          "t": 0.5
+        },
+        {
+          "id": "pain",
+          "at": "skin.site",
+          "t": 0.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "MELITTIN HITS",
+            "PAIN NERVES"
+          ],
+          "anchor": "skin.nerve",
+          "slot": "top"
+        }
+      ]
+    },
+    {
+      "dur": 4.4,
+      "cam": {
+        "target": "spine",
+        "zoom": 1.0
+      },
+      "face": "wince",
+      "effects": [
+        {
+          "id": "nerve_pulse",
+          "path": "spinal",
+          "dir": "up"
+        },
+        {
+          "id": "pain",
+          "at": "brain",
+          "t": 1.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "SHARP, BURNING",
+            "PAIN AT ONCE"
+          ],
+          "anchor": "brain",
+          "slot": "top",
+          "t": 1.2
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "skin.vessel",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "histamine",
+          "at": "skin.site"
+        },
+        {
+          "id": "dilate",
+          "t": 1.2
+        },
+        {
+          "id": "venom",
+          "at": "skin.site",
+          "k": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "MAST CELLS",
+            "RELEASE HISTAMINE"
+          ],
+          "anchor": "skin.vessel",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "VESSELS WIDEN",
+            "AND LEAK"
+          ],
+          "anchor": "skin.vessel",
+          "slot": "bottom",
+          "t": 2.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "skin",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "swelling"
+        },
+        {
+          "id": "inflammation",
+          "at": "skin.site"
+        },
+        {
+          "id": "immune",
+          "at": "skin.site"
+        },
+        {
+          "id": "dilate",
+          "k": 0.7
+        },
+        {
+          "id": "venom",
+          "at": "skin.site",
+          "k": 0.3
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "RED, ITCHY",
+            "SWELLING"
+          ],
+          "anchor": "skin.site",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "IMMUNE CELLS",
+            "MOVE IN"
+          ],
+          "anchor": "skin.vessel",
+          "slot": "bottom",
+          "t": 1.8
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "skin.surface",
+        "zoom": 0.9
+      },
+      "effects": [
+        {
+          "id": "swelling",
+          "k": 0.6
+        },
+        {
+          "id": "cold",
+          "at": "skin.site",
+          "t": 1.6
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "SCRAPE IT OUT",
+            "FAST"
+          ],
+          "anchor": "skin.site",
+          "slot": "top"
+        },
+        {
+          "text": [
+            "WASH + COLD PACK",
+            "10-20 MINUTES"
+          ],
+          "anchor": "skin.site",
+          "slot": "bottom",
+          "t": 1.8
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "MOST STINGS ARE MINOR",
+    "lines": [
+      "Scrape the stinger out fast.",
+      "Wash, then a cold pack for 10-20 minutes.",
+      "Swelling usually fades in a few days.",
+      "Trouble breathing or swollen face? Call emergency services."
+    ]
+  },
+  "sources": [
+    {
+      "name": "NHS: Insect bites and stings, treatment",
+      "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/treatment/"
+    },
+    {
+      "name": "NHS: Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+    },
+    {
+      "name": "Cleveland Clinic: Bee Sting",
+      "url": "https://my.clevelandclinic.org/health/diseases/25093-bee-sting"
+    },
+    {
+      "name": "MedlinePlus: Bee sting",
+      "url": "https://medlineplus.gov/ency/article/002847.htm"
+    },
+    {
+      "name": "NIH/PMC: Honey bee stinger removal (review)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292703/"
+    },
+    {
+      "name": "NIH/PMC: Melittin and bee venom pain",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5563768/"
+    },
+    {
+      "name": "Cleveland Clinic: Mast cells",
+      "url": "https://my.clevelandclinic.org/health/body/mast-cells"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A honeybee's barbed stinger stays in the skin and its venom sac keeps pumping venom.",
+      "sources": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "claim": "Remove the stinger as fast as possible (scrape or brush it out); speed matters more than the method.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "claim": "Melittin is the main pain-causing part of bee venom; it activates pain nerves and damages mast cells, which release histamine.",
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "claim": "Histamine widens blood vessels and makes them leaky: redness, swelling and itching; immune cells move into the area.",
+      "sources": [
+        6,
+        3
+      ]
+    },
+    {
+      "claim": "Pain is sharp and burning right away; swelling usually fades within a few days.",
+      "sources": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "claim": "First aid: wash with soap and water, cold pack wrapped in cloth for 10-20 minutes, raise the area, don't scratch.",
+      "sources": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "claim": "Trouble breathing, swelling of the face, lips or throat, dizziness or fainting = emergency: call emergency services; use an epinephrine auto-injector if prescribed.",
+      "sources": [
+        1,
+        2,
+        0
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Get Stung by a Bee: What Happens Inside Your Body #shorts",
+    "description": "What really happens in your skin after a honeybee sting, in 3D: the barbed stinger, the venom sac that keeps pumping, melittin hitting your pain nerves, histamine, swelling and your immune cells.\n\nFirst aid for a normal sting: scrape or brush the stinger out fast, wash with soap and water, use a cold pack wrapped in cloth for 10-20 minutes and raise the area. Get emergency help right away for trouble breathing, swelling of the face, lips or throat, dizziness or fainting, and use an epinephrine auto-injector if one was prescribed.\n\nFor education only. Not medical advice. If you're worried about a sting or a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- NHS: Insect bites and stings, treatment: https://www.nhs.uk/conditions/insect-bites-and-stings/treatment/\n- NHS: Anaphylaxis: https://www.nhs.uk/conditions/anaphylaxis/\n- Cleveland Clinic: Bee Sting: https://my.clevelandclinic.org/health/diseases/25093-bee-sting\n- MedlinePlus: Bee sting: https://medlineplus.gov/ency/article/002847.htm\n- NIH/PMC: Honey bee stinger removal (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC7292703/\n- NIH/PMC: Melittin and bee venom pain: https://pmc.ncbi.nlm.nih.gov/articles/PMC5563768/\n- Cleveland Clinic: Mast cells: https://my.clevelandclinic.org/health/body/mast-cells\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #beesting #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "bee sting",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "first aid",
+      "histamine"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2026-12-30T01:53:57"
+  }
+}

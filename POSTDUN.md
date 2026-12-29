@@ -43,6 +43,7 @@ Pekerjaan dibagi **per divisi** (permintaan user, 1 Des 2026); laporkan status d
 - **Divisi YouTube** → `yt_editor` (Editor YT): post YouTube kisah Nabi (`data/sirah/`) dan fakta anak (`data/kids/`).
 - **Divisi TikTok** → `tt_kurator` (Kurator TikTok: memilih episode berikutnya & jam tayang, lihat "Antrean
   TikTok"), `tt_copy` (Copywriter TikTok: caption TikTok), `tt_editor` (Editor TikTok: cek & jadwalkan).
+- **Divisi Inside** → `in_editor` (Editor Inside): Shorts anatomi `data/inside/`, lihat bagian "Glitchplay Inside".
 Contoh: `python3 tools/status.py agent yt_editor kerja "Cek 3 video YouTube"` lalu
 `agent yt_editor selesai "<a> terjadwal, <b> diperbaiki"`; terbitkan dengan `tools/publish.sh`. Aturan cek di
 bawah berlaku sama untuk ketiga editor.
@@ -320,6 +321,35 @@ Data: `data/drama/dracin-<NN>.json`; daftar aplikasi `data/drama/index.json` (`p
 - **Gagal** → `status: "perlu dicek"` + `alasan`, tulis pesan Rapat dari `bos` (data/rapat/pesan/). Render ulang tanpa
   Gemini: hapus `video/thumb/durasi/status` (maks 2×, lalu lapor). Render error (`agents.dc_animator.status` = error di
   `data/status.json`) = kendala, lapor Rapat; 429 kuota bukan kendala (dicoba lagi otomatis).
+- JANGAN publish/queue/delete-post.
+
+## Glitchplay Inside (user, 29–30 Des 2026; aturan konten di ROUTINE_INSIDE.md)
+
+Channel YouTube **Glitchplay Inside** `81dbc8af-e786-4c15-b27b-659873627829` (@glitchplayinside, social set "Kisah Nabi"):
+Shorts anatomi 3D bahasa Inggris tanpa narasi, "WHEN YOU … what happens inside your body". Menggantikan channel
+GlitchPlayClips "fakta anak" yang sudah berhenti. Editor: `in_editor` (Anisa). **Otomatis penuh** (user, 29–30 Des
+2026, diizinkan langsung oleh user): Editor mengecek sendiri lalu menjadwalkan, tanpa menunggu user.
+
+Data: `data/inside/<YYYY-MM-DD>-<slot>.json`; daftar aplikasi `data/inside/index.json` (`python3 tools/inside_index.py`).
+Jumlah per hari dan jam: `data/inside/config.json` (`per_hari`, `slot` = ["19:00", "21:00"]).
+- Ambil file yang `video`-nya URL `https://…`, `status` = `"siap"`, dan belum punya `postdun`; tanggal lalu slot terkecil dulu.
+- **Cek** (lihat ±8 frame di seluruh durasi dengan ffmpeg): hook "WHEN YOU …" terbaca di detik awal; label tidak
+  keluar layar dan tidak menutupi organ yang dijelaskan; tidak ada layar kosong/rusak/hitam lama; tidak ada gore;
+  kartu akhir + disclaimer terbaca; isi label cocok dengan `facts[]` dan `sources` (P3K sesuai AHA/Red Cross, tanpa
+  obat/dosis). `youtube.title` ≤ 100 huruf dengan #shorts; `youtube.description` memuat "For education only. Not
+  medical advice.", daftar sumber (URL), dan kredit musik CC BY Kevin MacLeod; tidak ada `[KREDIT]` tersisa.
+  Tidak dobel: judul/topik sama belum ada di `list-posts` channel ini.
+- **Lolos** → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `durasi` × 1000),
+  `create-post` `action: "schedule"`, channel Glitchplay Inside, `content_type: "youtube_short"`,
+  `content` = `youtube.description`, `options: {title: youtube.title, privacy: "public", made_for_kids: false}`,
+  tags = `youtube.tags`, `scheduled_at` = tanggal file pukul `slot[slot-1]` WIB (slot 1 = **19:00**, slot 2 = **21:00**).
+  Kalau jam itu sudah lewat atau tinggal < 20 menit, pakai slot kosong berikutnya (19:00/21:00, hari ini atau besok)
+  yang belum punya post Glitchplay Inside; maksimal `per_hari` post per hari.
+- Catat `postdun` {post, channel, status: "terjadwal", jam, media} di file episode, lalu `python3 tools/inside_index.py`.
+- **Gagal** → `status: "perlu dicek"` + `alasan`, tulis pesan Rapat dari `bos` (data/rapat/pesan/). Render ulang:
+  hapus `video/thumb/durasi/status` (maks 2×, lalu lapor). Render error (`status: "render gagal"` atau
+  `agents.in_animator.status` = error di `data/status.json`) = kendala, lapor Rapat. Jam 18:30 WIB episode slot 1 hari
+  ini belum `"siap"` → pesan Rapat (sebab, keputusan yang dibutuhkan).
 - JANGAN publish/queue/delete-post.
 
 ## Video panjang Glitchplay: Jejak Walisongo (user, 14 Des 2026)
