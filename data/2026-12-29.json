@@ -144,7 +144,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/glitch-01-empat-tim-indonesia-menang-semua-di-laga.mp4",
       "poster": "video/2026-12-29/01-empat-tim-indonesia-menang-semua-di-laga.jpg",
       "video_durasi": 32.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "a30900a3-c217-45a1-91ce-de34df665070",
+        "t": "2026-12-29T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -228,7 +234,8 @@
         },
         {
           "kalimat": 1,
-          "prompt": "A fantasy battle arena with three lanes viewed from above, no text, no logo"
+          "prompt": "A fantasy MOBA battle arena with three lanes viewed from above, glowing towers, top-down fantasy map, no text, no logo, no guns",
+          "game": "League of Legends"
         },
         {
           "kalimat": 3,
@@ -237,15 +244,18 @@
         },
         {
           "kalimat": 4,
-          "prompt": "A set of fantasy weapons and glowing items arranged on a dark table, no text, no logo"
+          "prompt": "A glowing rune circle floating over a fantasy battlefield, magical fantasy style, no guns, no text",
+          "game": "League of Legends"
         },
         {
           "kalimat": 6,
-          "prompt": "A group of friends cheering at a PC gaming cafe, generic faces, no text"
+          "prompt": "A set of fantasy swords and glowing magic items arranged on a dark wooden table, no guns, no text, no logo",
+          "game": "League of Legends"
         },
         {
           "kalimat": 8,
-          "prompt": "A calendar page with the first week of January highlighted next to a PC, no text"
+          "prompt": "A calendar page with the first week of January highlighted next to a PC, no text",
+          "game": "League of Legends"
         }
       ],
       "caption": "Semua rank LoL kembali ke Iron IV di 2027! 🔥 Riot menyiapkan League of Legends Season 1 2027 dan menurut laporan, semua pemain mulai lagi dari Iron IV. Runes Kleptomancy kembali, build on-hit dirombak, dan mode ARAM: Mayhem dapat perubahan augment, termasuk voting komunitas untuk memunculkan augment lama. Riot juga bilang reveal penuh New Dawn dilakukan awal Januari, tapi tanggal rilisnya belum diumumkan. Detail patch bisa berubah, jadi cek catatan patch resmi. Kamu bakal push rank dari Iron lagi? Tag temen main League kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
@@ -281,10 +291,12 @@
           "alasan": "Buat push rank di PC, mouse wireless ini nyaman dipakai buat sesi panjang."
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/glitch-02-semua-rank-league-of-legends-direset-ke.mp4",
-      "poster": "video/2026-12-29/02-semua-rank-league-of-legends-direset-ke.jpg",
-      "video_durasi": 28.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Gambar FPS tidak nyambung dengan berita LoL; adegan diberi game LoL",
+        "ulang": 1,
+        "t": "2026-12-29T07:40:00+07:00"
+      }
     },
     {
       "format": "foto",

@@ -1,0 +1,48 @@
+{
+  "tanggal": "2026-12-29",
+  "t": "2026-12-29T07:33:52+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembaruan 29 Desember 06:19 WIB) masih belum memuat subscriber maupun views untuk ketiga channel (belum ada data), sehingga perbandingan dengan riwayat kemarin belum dapat dibuat.",
+    "Daftar judul tayang mencatat Glitchplay 91 video, GlitchPlayClips 96 video, dan Glitchplay Kids 28 video.",
+    "Glitchplay Kids: Short Astronauts Around the Moon terbit hari ini pukul 07:00 WIB dan episode panjang tentang pohon dijadwalkan Sabtu 2 Januari 2027. Belum ada data views untuk menilai format."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Pengambilan angka views perlu diperbaiki agar efek tiap episode dapat dinilai; sementara itu pertahankan pola tayang saat ini."
+    },
+    {
+      "untuk": "fakta_anak",
+      "isi": "Pastikan setiap gambar memuat objek topiknya; topik hewan dan tubuh manusia (kepiting, hidung) dapat dipertahankan sambil menunggu data views."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Pertahankan satu Short per hari pukul 07:00 WIB; format dinilai setelah data views tersedia."
+    }
+  ]
+}

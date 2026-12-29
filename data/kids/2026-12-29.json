@@ -221,7 +221,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/kids-01-5-fakta-seru-kepiting-capit-ke-capit-3-7.mp4",
       "poster": "video/kids/2026-12-29/01-5-fakta-seru-kepiting-capit-ke-capit-3-7.jpg",
       "video_durasi": 95.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "0f739197-d8bf-4461-9637-977cb85b1e7f",
+        "t": "2026-12-29T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T15:30:00+07:00"
+      }
     },
     {
       "kategori": "Tubuh Manusia",
@@ -447,7 +453,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-29/kids-02-5-fakta-seru-hidung-satu-triliun-bau-tan.mp4",
       "poster": "video/kids/2026-12-29/02-5-fakta-seru-hidung-satu-triliun-bau-tan.jpg",
       "video_durasi": 97.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Leda"
+      "video_suara": "gemini-3.8-flash-lite-tts/Leda",
+      "postdun": {
+        "post": "907cda04-7032-4f99-a280-ca36f7085035",
+        "t": "2026-12-29T07:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-29T18:45:00+07:00"
+      }
     }
   ]
 }
