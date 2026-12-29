@@ -47,9 +47,9 @@
       "t": "2026-12-29T06:18:14+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 1 video untuk 2026-12-29",
-      "t": "2026-12-29T07:35:57+07:00"
+      "status": "selesai",
+      "aktivitas": "1/1 video jadi, siap di Hasil",
+      "t": "2026-12-29T07:38:55+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -193,6 +193,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T07:38:55+07:00",
+      "agen": "studio",
+      "pesan": "1/1 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-29T07:36:00+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/1: Semua rank League of Legends dires"
+    },
     {
       "t": "2026-12-29T07:35:57+07:00",
       "agen": "studio",
@@ -482,18 +492,8 @@
       "t": "2026-12-28T10:10:02+07:00",
       "agen": "mh_penulis",
       "pesan": "Short 2026-12-29 Jangan Hitung Mundur Tahun Baru Sendirian"
-    },
-    {
-      "t": "2026-12-28T10:10:02+07:00",
-      "agen": "mh_riset",
-      "pesan": "riset 2026-12-28: 4 ide"
-    },
-    {
-      "t": "2026-12-28T07:43:22+07:00",
-      "agen": "studio",
-      "pesan": "2/2 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-29T07:35:57+07:00",
+  "updated_at": "2026-12-29T07:38:55+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
