@@ -1,0 +1,51 @@
+{
+ "tanggal": "2026-12-29",
+ "t": "2026-12-29T10:15:00+07:00",
+ "oleh": "mh_riset",
+ "ide": [
+  {
+   "tema": "legenda Manik Angkeran dan naga penjaga kawah Gunung Agung",
+   "kenapa_ramai": "Legenda asal-usul Selat Bali ini terus diceritakan ulang di media daring dan masih diwariskan orang tua ke anak.",
+   "sudut_hook": "JANGAN BUNYIKAN LONCENG — naga di kawah tahu siapa yang memanggil",
+   "latar": ["jalan_desa", "rumah_tua"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Legenda Manik Angkeran, Terbentuknya Selat Bali (detikBali)", "url": "https://www.detik.com/bali/berita/d-7351353/legenda-manik-angkeran-terbentuknya-selat-bali"},
+    {"nama": "Cerita Rakyat Bali: Kisah Manik Angker (Indonesia Kaya)", "url": "https://indonesiakaya.com/pustaka-indonesia/cerita-rakyat-bali-manik-angker/"}
+   ]
+  },
+  {
+   "tema": "malam Jumat Kliwon dan pendakian malam hari",
+   "kenapa_ramai": "Video pendakian Gunung Lawu di malam Jumat Kliwon ramai di TikTok/YouTube dan mitos Jumat Kliwon rutin dibahas media.",
+   "sudut_hook": "JANGAN NAIK MALAM INI — rombongan di depan ternyata tak punya bayangan",
+   "latar": ["jalan_desa", "kamar_gelap"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Mitos-mitos tentang Jumat Kliwon (detikJatim)", "url": "https://www.detik.com/jatim/budaya/d-8321177/mitos-mitos-tentang-jumat-kliwon"},
+    {"nama": "Kenapa Malam Jumat Kliwon Dianggap Angker? (Kabar Jawa)", "url": "https://kabarjawa.com/kawruh-jawa/kenapa-malam-jumat-kliwon-dianggap-angker-ini-mitos-seputar-malam-jumat-kliwon-yang-masih-dipercaya-sebagian-orang"}
+   ]
+  },
+  {
+   "tema": "maraton film horor TV di libur Natal dan Tahun Baru",
+   "kenapa_ramai": "Trans7 menayangkan belasan film horor selama libur Nataru, dan film horor baru tayang di bioskop awal Januari 2027.",
+   "sudut_hook": "JANGAN NONTON SENDIRIAN — siapa yang ikut tertawa di sofa sebelah?",
+   "latar": ["kamar", "kamar_gelap", "lorong"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Jadwal Film Horor di Trans7 Selama Libur Natal dan Tahun Baru 2027 (kumparan)", "url": "https://kumparan.com/berita-hari-ini/jadwal-film-horor-di-trans7-selama-libur-natal-dan-tahun-baru-2027-28oqorSNe8c"},
+    {"nama": "5 Film Horor Indonesia Tayang Januari 2027 (Beritasatu)", "url": "https://www.beritasatu.com/lifestyle/3046307/5-film-horor-indonesia-tayang-januari-2027-zombie-hingga-teror-ruqyah"}
+   ]
+  },
+  {
+   "tema": "siaran langsung berburu hantu di tempat angker",
+   "kenapa_ramai": "Live TikTok berburu hantu ramai dan dikritik karena mengganggu makhluk gaib.",
+   "sudut_hook": "JANGAN LIVE DI SINI — penonton ke-13 tidak punya nama",
+   "latar": ["lorong_sekolah", "lorong_rs"],
+   "cocok_untuk": "short",
+   "sumber": [
+    {"nama": "Live TikTok Berburu Hantu Nggak Pantas! (Mojok)", "url": "https://mojok.co/terminal/live-berburu-hantu-di-tiktok-sangat-tidak-pantas-para-kreator-sudah-keterlaluan/"}
+   ]
+  }
+ ],
+ "catatan": "Besok hari Berkas Kasus: dipakai legenda Manik Angkeran (ide 1). Hindari tema kuburan/ruqyah dan jangan menyalin film yang tayang."
+}

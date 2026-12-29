@@ -137,9 +137,9 @@
       "t": "2026-12-29T06:05:56+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #11 ditulis",
+      "t": "2026-12-29T10:10:50+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -147,14 +147,14 @@
       "t": "2026-12-29T06:05:56+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek lolos kasus 2026-12-30",
+      "t": "2026-12-29T10:10:50+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-29T06:05:56+07:00"
+      "status": "selesai",
+      "aktivitas": "4 ide riset 29 Des",
+      "t": "2026-12-29T10:10:17+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -193,6 +193,31 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-29T10:10:50+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek lolos kasus 2026-12-30"
+    },
+    {
+      "t": "2026-12-29T10:10:50+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #11 ditulis"
+    },
+    {
+      "t": "2026-12-29T10:10:17+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #11 legenda Manik Angkeran"
+    },
+    {
+      "t": "2026-12-29T10:10:17+07:00",
+      "agen": "mh_riset",
+      "pesan": "4 ide riset 29 Des"
+    },
+    {
+      "t": "2026-12-29T10:10:17+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tren horor 29 Des"
+    },
     {
       "t": "2026-12-29T07:38:55+07:00",
       "agen": "studio",
@@ -467,33 +492,8 @@
       "t": "2026-12-28T10:58:08+07:00",
       "agen": "mh_studio",
       "pesan": "Short jadi: Jangan Hitung Mundur Tahun Baru Sendirian"
-    },
-    {
-      "t": "2026-12-28T10:11:43+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Hitung Mundur Tahun Baru Sendirian"
-    },
-    {
-      "t": "2026-12-28T10:11:18+07:00",
-      "agen": "mh_editor",
-      "pesan": "cek lolos short 2026-12-29 + episode 2026-12-31"
-    },
-    {
-      "t": "2026-12-28T10:11:18+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Cerita panjang 2026-12-31 Paket untuk Mbak Sari"
-    },
-    {
-      "t": "2026-12-28T10:10:02+07:00",
-      "agen": "mh_editor",
-      "pesan": "cek lolos short 2026-12-29"
-    },
-    {
-      "t": "2026-12-28T10:10:02+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 2026-12-29 Jangan Hitung Mundur Tahun Baru Sendirian"
     }
   ],
-  "updated_at": "2026-12-29T07:38:55+07:00",
+  "updated_at": "2026-12-29T10:10:50+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
