@@ -1,0 +1,970 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "episode": 1,
+      "musim": 4,
+      "judul_episode": "Siapa Sebenarnya Rabi'ah al-'Adawiyah?",
+      "judul": "Wanita Sufi Eps 1: Siapa Sebenarnya Rabi'ah al-'Adawiyah?",
+      "hook": {
+        "judul": "Rabi'ah al-'Adawiyah: Fakta dan Legenda",
+        "tiga_detik": "Namanya dikenang lebih dari seribu tahun, tapi hidupnya samar.",
+        "layar": "WANITA SUFI YANG HIDUPNYA SAMAR",
+        "visual": "A quiet old city at night with a single lantern glowing"
+      },
+      "judul_alternatif": [
+        "Wanita Sufi Paling Terkenal, tapi Hidupnya Samar",
+        "Apa yang Sebenarnya Kita Tahu tentang Rabi'ah al-'Adawiyah?",
+        "Fakta atau Legenda? Mengenal Rabi'ah dari Bashrah",
+        "Ahli Ibadah dari Bashrah yang Dikenang Seribu Tahun"
+      ],
+      "hook_alternatif": [
+        "Hampir semua kisah tentangnya ditulis berabad-abad kemudian.",
+        "Sezaman dengannya, catatan tentang hidupnya nyaris tidak ada.",
+        "Tahun wafatnya pun diperselisihkan para penulis.",
+        "Siapa dia sebenarnya, dan mana yang sekadar cerita?"
+      ],
+      "hook_layar": "WANITA SUFI YANG HIDUPNYA SAMAR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: dikenang seribu tahun, hidup samar",
+          "visual": "Kota tua malam, lentera",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DIKENANG"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan season, Bashrah, nama dan maula",
+          "visual": "Kota, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BASHRAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Catatan sedikit, adz-Dzahabi, zuhud",
+          "visual": "Kitab, mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ZUHUD"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Tahun wafat dan kisah belakangan",
+          "visual": "Jam, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "180 H"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:25-end",
+          "narasi": "Cara kita berkisah, hikmah, teaser Eps 2",
+          "visual": "Bintang, telaga",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "CERITA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "DIKENANG",
+        "BASHRAH",
+        "MAULA",
+        "ZUHUD",
+        "CERITA"
+      ],
+      "alasan_menarik": "Hook jujur: tokoh sangat terkenal tetapi catatan sezamannya sedikit. Memberi penonton cara membedakan fakta dan cerita sebelum memulai season.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi (identitas, kunyah Ummu 'Amr, maula keluarga 'Atik, ahli ibadah/zuhud, wafat 180 H menurut adz-Dzahabi; 185 H disebut sebagian sumber/Ibnu Khallikan, dan angka lain disebut sumber lain; umur ±80 tahun menurut adz-Dzahabi). Kitab primer (Siyar, Wafayat al-A'yan) tidak terbaca langsung lewat pencarian; dicek lewat ringkasan IslamQA, Atlas Zaman, dan Margaret Smith (via ringkasan). Kisah 'Aththar disebut hanya sebagai sumber belakangan (abad ke-13) tanpa menceritakan isinya. Tidak dipakai: semua karomah dan kisah populer. Perlu cek ulang nomor jilid/halaman Siyar sebelum rilis akhir.",
+      "skor_viral": 7,
+      "jam_posting": "04:45",
+      "komentar_pin": "Menurutmu, apa pelajaran dari membedakan fakta dan cerita dalam mengenal orang saleh? Tulis di komentar.",
+      "naskah_vo": [
+        "Namanya dikenang lebih dari seribu tahun, tapi hidupnya samar.",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode satu.",
+        "Season baru ini tentang para wanita sufi, setelah Kisah Para Nabi tamat.",
+        "Kita mulai dari Bashrah, kota di Irak, pada abad kedua Hijriah.",
+        "Bashrah kala itu ramai oleh ulama dan ahli ibadah.",
+        "Nama lengkapnya Rabi'ah binti Isma'il, dengan kunyah Ummu 'Amr.",
+        "Kunyah artinya nama panggilan kehormatan.",
+        "Beliau dikenal sebagai maula keluarga 'Atik.",
+        "Maula berarti orang yang terikat pada sebuah keluarga, termasuk bekas budak.",
+        "Tapi ada satu hal yang jarang disadari orang.",
+        "Catatan sezaman tentang hidup beliau sangat sedikit.",
+        "Adz-Dzahabi dalam Siyar A'lam an-Nubala' menyebutnya sebagai ahli ibadah dan zuhud.",
+        "Zuhud artinya tidak mengikatkan hati pada dunia.",
+        "Menurut adz-Dzahabi, beliau wafat tahun seratus delapan puluh Hijriah.",
+        "Sebagian sumber lain menyebut tahun seratus delapan puluh lima.",
+        "Umurnya sekitar delapan puluh tahun.",
+        "Sebagian besar kisah populernya baru ditulis berabad-abad kemudian.",
+        "Penulis abad ketiga belas, Fariduddin 'Aththar, menyusunnya dalam Tadzkiratul Auliya'.",
+        "Peneliti modern, seperti Rkia Cornell, mengingatkan kita untuk berhati-hati.",
+        "Karena itu, di season ini setiap kisah akan diberi tanda yang jelas.",
+        "Yang masyhur di kitab biografi, kita ceritakan biasa.",
+        "Yang berasal dari tulisan belakangan, kita buka dengan kata dikisahkan.",
+        "Hikmah: mengenal seseorang dimulai dari jujur membedakan fakta dan cerita.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Gadis Miskin yang Dijual Jadi Budak."
+      ],
+      "subtitle": [
+        "Namanya dikenang lebih dari seribu tahun, tapi hidupnya samar.",
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 1.",
+        "Season baru ini tentang para wanita sufi, setelah Kisah Para Nabi tamat.",
+        "Kita mulai dari Bashrah, kota di Irak, pada abad ke-2 H.",
+        "Bashrah kala itu ramai oleh ulama dan ahli ibadah.",
+        "Nama lengkapnya Rabi'ah binti Isma'il, dengan kunyah Ummu 'Amr.",
+        "Kunyah artinya nama panggilan kehormatan.",
+        "Beliau dikenal sebagai maula keluarga 'Atik.",
+        "Maula berarti orang yang terikat pada sebuah keluarga, termasuk bekas budak.",
+        "Tapi ada satu hal yang jarang disadari orang.",
+        "Catatan sezaman tentang hidup beliau sangat sedikit.",
+        "Adz-Dzahabi dalam Siyar A'lam an-Nubala' menyebutnya sebagai ahli ibadah dan zuhud.",
+        "Zuhud artinya tidak mengikatkan hati pada dunia.",
+        "Menurut adz-Dzahabi, beliau wafat tahun 180 Hijriah.",
+        "Sebagian sumber lain menyebut tahun 185.",
+        "Umurnya sekitar 80 tahun.",
+        "Sebagian besar kisah populernya baru ditulis berabad-abad kemudian.",
+        "Penulis abad ke-13, Fariduddin 'Aththar, menyusunnya dalam Tadzkiratul Auliya'.",
+        "Peneliti modern, seperti Rkia Cornell, mengingatkan kita untuk berhati-hati.",
+        "Karena itu, di season ini setiap kisah akan diberi tanda yang jelas.",
+        "Yang masyhur di kitab biografi, kita ceritakan biasa.",
+        "Yang berasal dari tulisan belakangan, kita buka dengan kata dikisahkan.",
+        "Hikmah: mengenal seseorang dimulai dari jujur membedakan fakta dan cerita.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Gadis Miskin yang Dijual Jadi Budak."
+      ],
+      "durasi_detik": 92,
+      "teks_layar": [
+        {
+          "t": "0:12",
+          "teks": "BASHRAH, ABAD 2 H",
+          "visual": "madinah"
+        },
+        {
+          "t": "0:21",
+          "teks": "RABI'AH BINTI ISMA'IL",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:40",
+          "teks": "ADZ-DZAHABI, SIYAR A'LAM",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:48",
+          "teks": "WAFAT 180 H",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:52",
+          "teks": "ADA YANG MENYEBUT 185 H",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:01",
+          "teks": "'ATTHAR, ABAD KE-13",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 1,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 2,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 3,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 7,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 9,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 10,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 11,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "ajal",
+          "prompt": "A candle slowly dimming in a dark room, its light rising toward a window"
+        },
+        {
+          "kalimat": 14,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 16,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 18,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 19,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 21,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 22,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 23,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Rabi'ah al-'Adawiyah: Fakta dan Legenda | Kisah Wanita Sufi Eps 1 #Shorts",
+        "deskripsi": "Siapa sebenarnya Rabi'ah al-'Adawiyah dari Bashrah? Pengenalan jujur: yang tercatat di kitab biografi dan yang baru ditulis berabad-abad kemudian. Pelajaran: bedakan fakta dan cerita.\n\nBerikutnya: Gadis Miskin yang Dijual Jadi Budak.\n\nSumber: adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu Khallikan, Wafayat al-A'yan; Rkia Cornell, Rabi'a from Narrative to Myth (2019); Margaret Smith (1928).",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "rabiah adawiyah",
+          "kisah islami",
+          "tasawuf",
+          "zuhud",
+          "ahli ibadah",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Mengenal Rabi'ah al-'Adawiyah dari Bashrah: yang tercatat di kitab biografi dan yang hanya kisah belakangan. Wanita Sufi episode 1.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "IslamQA: Rabi'ah al-'Adawiyyah (merujuk Siyar A'lam an-Nubala')",
+          "url": "https://islamqa.info/en/answers/5994"
+        },
+        {
+          "nama": "Atlas Zaman: Rabi'a al-'Adawiyya",
+          "url": "https://atlaszaman.org/en/people/rabia-al-adawiyya/"
+        },
+        {
+          "nama": "Rkia Cornell, Rabi'a from Narrative to Myth",
+          "url": "https://dn760104.eu.archive.org/0/items/RabiaFromNarrativeToMyth/Rabia%20from%20narrative%20to%20myth.pdf"
+        },
+        {
+          "nama": "Wikipedia: Rabia Basri (sekunder)",
+          "url": "https://en.wikipedia.org/wiki/Rabia_Basri"
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "musim": 4,
+      "judul_episode": "Gadis Miskin yang Dijual Jadi Budak",
+      "judul": "Wanita Sufi Eps 2: Gadis Miskin yang Dijual Jadi Budak",
+      "hook": {
+        "judul": "Gadis Miskin yang Dijual Jadi Budak",
+        "tiga_detik": "Dikisahkan, seorang budak shalat, dan tuannya terdiam.",
+        "layar": "DIKISAHKAN: BUDAK YANG DIBEBASKAN",
+        "visual": "A prayer niche with a hanging lantern and a soft glow of light"
+      },
+      "judul_alternatif": [
+        "Kisah Rabi'ah: Dari Budak Menjadi Ahli Ibadah, Benarkah?",
+        "Dikisahkan Budak yang Shalat, Lalu Tuannya Terdiam",
+        "Kisah Populer Rabi'ah yang Perlu Dibaca dengan Hati-hati",
+        "Bukan Fakta Pasti, tapi Maknanya Dalam"
+      ],
+      "hook_alternatif": [
+        "Tuannya terdiam menyaksikan ibadah malam itu.",
+        "Ia dikisahkan dijual, tapi doanya tak pernah berhenti.",
+        "Satu-satunya yang pasti: ia maula keluarga 'Atik.",
+        "Kisah ini baru ditulis empat ratus tahun kemudian."
+      ],
+      "hook_layar": "DIKISAHKAN: BUDAK YANG DIBEBASKAN",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: budak shalat, tuan terdiam",
+          "visual": "Mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DIKISAHKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:22",
+          "narasi": "Sambungan, label dikisahkan",
+          "visual": "Kitab, kota",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MAULA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:22-0:55",
+          "narasi": "Dikisahkan miskin, yatim, dijual",
+          "visual": "Gurun, jam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BUDAK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:20",
+          "narasi": "Ibadah malam dan tuan yang melihat",
+          "visual": "Mihrab, malam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MALAM"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:20-end",
+          "narasi": "Yang tidak dipakai, hikmah, teaser Eps 3",
+          "visual": "Kitab, bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KETULUSAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "DIKISAHKAN",
+        "MAULA",
+        "BUDAK",
+        "MALAM",
+        "KETULUSAN"
+      ],
+      "alasan_menarik": "Memadukan rasa penasaran (apa yang dilihat sang tuan) dengan kejujuran label 'dikisahkan', sehingga penonton tetap dapat makna tanpa menganggapnya fakta.",
+      "catatan_verifikasi": "status_riwayat: kisah yatim miskin, dijual, dan dibebaskan setelah tuannya melihat ibadah malamnya = DIKISAHKAN (hagiografi akhir, 'Aththar, Tadzkiratul Auliya', abad ke-13), bukan fakta; yang masyhur di kitab biografi hanya status maula keluarga 'Atik. Ditinggalkan: detail cahaya di atas kepala, angka dirham, urutan saudara (putri keempat), dan paceklik (tidak terkonfirmasi dalam hasil pencarian; hanya ada di sumber devosional). Pola yatim-budak sebagai trope hagiografi menurut Cornell (via ringkasan hasil pencarian Wikipedia/Surrey). Teks Tadzkiratul Auliya' tidak dibaca langsung. 'Sekitar 400 tahun' mengikuti ketentuan season.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Bagaimana kamu menjaga ibadah saat keadaan sedang sulit? Tulis di komentar.",
+      "naskah_vo": [
+        "Dikisahkan, seorang budak shalat, dan tuannya terdiam.",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode dua.",
+        "Di episode sebelumnya, kita tahu catatan sezaman tentang beliau sangat sedikit.",
+        "Yang pasti dari kitab biografi hanya satu: beliau maula keluarga 'Atik.",
+        "Selebihnya berasal dari kisah yang ditulis belakangan.",
+        "Maka malam ini, kita ceritakan dengan kata dikisahkan.",
+        "Dikisahkan, Rabi'ah lahir dari keluarga yang miskin.",
+        "Dalam kisah yang populer, beliau kehilangan orang tuanya sejak kecil.",
+        "Dikisahkan, beliau kemudian dijual dan menjadi budak.",
+        "Kisah ini ditulis Fariduddin 'Aththar sekitar empat ratus tahun setelah masa beliau.",
+        "Dikisahkan, siang hari beliau bekerja melayani tuannya.",
+        "Ia dikisahkan hidup sederhana, tanpa harta dan tanpa banyak pilihan.",
+        "Malam harinya, beliau bangun untuk shalat dan berdoa.",
+        "Tapi apa yang dilihat sang tuan pada suatu malam?",
+        "Dalam kisah itu, sang tuan menyaksikan kesungguhan ibadahnya.",
+        "Ia pun tersentuh, lalu dikisahkan membebaskan Rabi'ah.",
+        "Sebagian penulis menambahkan detail keajaiban pada kisah ini.",
+        "Detail itu tidak kita pakai, karena tidak ada sandaran yang kuat.",
+        "Para peneliti menyebut kisah yatim dan budak sebagai pola yang lazim dalam riwayat orang saleh.",
+        "Karena itu, kisah ini kita simpan sebagai cerita, bukan fakta pasti.",
+        "Yang bisa kita ambil adalah maknanya: tetap beribadah di tengah keterbatasan.",
+        "Hikmah: kemuliaan tidak diukur dari kedudukan, tetapi dari ketulusan hati.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai Jiwa, Berapa Lama Lagi Kau Tidur?"
+      ],
+      "subtitle": [
+        "Dikisahkan, seorang budak shalat, dan tuannya terdiam.",
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 2.",
+        "Di episode sebelumnya, kita tahu catatan sezaman tentang beliau sangat sedikit.",
+        "Yang pasti dari kitab biografi hanya satu: beliau maula keluarga 'Atik.",
+        "Selebihnya berasal dari kisah yang ditulis belakangan.",
+        "Maka malam ini, kita ceritakan dengan kata dikisahkan.",
+        "Dikisahkan, Rabi'ah lahir dari keluarga yang miskin.",
+        "Dalam kisah yang populer, beliau kehilangan orang tuanya sejak kecil.",
+        "Dikisahkan, beliau kemudian dijual dan menjadi budak.",
+        "Kisah ini ditulis Fariduddin 'Aththar sekitar 400 tahun setelah masa beliau.",
+        "Dikisahkan, siang hari beliau bekerja melayani tuannya.",
+        "Ia dikisahkan hidup sederhana, tanpa harta dan tanpa banyak pilihan.",
+        "Malam harinya, beliau bangun untuk shalat dan berdoa.",
+        "Tapi apa yang dilihat sang tuan pada suatu malam?",
+        "Dalam kisah itu, sang tuan menyaksikan kesungguhan ibadahnya.",
+        "Ia pun tersentuh, lalu dikisahkan membebaskan Rabi'ah.",
+        "Sebagian penulis menambahkan detail keajaiban pada kisah ini.",
+        "Detail itu tidak kita pakai, karena tidak ada sandaran yang kuat.",
+        "Para peneliti menyebut kisah yatim dan budak sebagai pola yang lazim dalam riwayat orang saleh.",
+        "Karena itu, kisah ini kita simpan sebagai cerita, bukan fakta pasti.",
+        "Yang bisa kita ambil adalah maknanya: tetap beribadah di tengah keterbatasan.",
+        "Hikmah: kemuliaan tidak diukur dari kedudukan, tetapi dari ketulusan hati.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Wahai Jiwa, Berapa Lama Lagi Kau Tidur?"
+      ],
+      "durasi_detik": 92,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "DIKISAHKAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:11",
+          "teks": "MAULA KELUARGA 'ATIK",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:22",
+          "teks": "DIKISAHKAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:29",
+          "teks": "DIKISAHKAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:32",
+          "teks": "'ATTHAR, ABAD KE-13",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:55",
+          "teks": "DIKISAHKAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:06",
+          "teks": "POLA KISAH ORANG SALEH",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 1,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 2,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 3,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 5,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 6,
+          "3d": "gurun",
+          "prompt": "A desert at dusk with soft dunes"
+        },
+        {
+          "kalimat": 8,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 10,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 12,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 15,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 16,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 18,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 22,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Gadis Miskin yang Dijual Jadi Budak | Kisah Wanita Sufi Eps 2 #Shorts",
+        "deskripsi": "Dikisahkan, Rabi'ah al-'Adawiyah lahir miskin, menjadi budak, lalu dibebaskan. Kisah ini dari tulisan abad ke-13, jadi dibaca sebagai cerita, bukan fakta pasti. Hikmah: kemuliaan diukur dari ketulusan hati.\n\nSebelumnya: Eps 1. Berikutnya: Wahai Jiwa, Berapa Lama Lagi Kau Tidur?\n\nSumber: Fariduddin 'Aththar, Tadzkiratul Auliya' (via terjemah Arberry); Rkia Cornell, Rabi'a from Narrative to Myth (2019); Margaret Smith (1928).",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "rabiah adawiyah",
+          "kisah islami",
+          "tasawuf",
+          "zuhud",
+          "ahli ibadah",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dikisahkan: Rabi'ah dijual jadi budak lalu dibebaskan tuannya. Kisah ini ditulis abad ke-13, jadi bukan fakta pasti. Wanita Sufi episode 2.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Rkia Cornell, Rabi'a from Narrative to Myth",
+          "url": "https://dn760104.eu.archive.org/0/items/RabiaFromNarrativeToMyth/Rabia%20from%20narrative%20to%20myth.pdf"
+        },
+        {
+          "nama": "Wikipedia: Rabia Basri (sekunder)",
+          "url": "https://en.wikipedia.org/wiki/Rabia_Basri"
+        },
+        {
+          "nama": "Univ. of Surrey blog: Hazrat Bibi Rabia Basri",
+          "url": "https://blogs.surrey.ac.uk/medievalwomen/2020/08/12/hazrat-bibi-rabia-basri-medieval-muslim-womens-writing-and-the-good-place/"
+        },
+        {
+          "nama": "Atlas Zaman: Rabi'a al-'Adawiyya",
+          "url": "https://atlaszaman.org/en/people/rabia-al-adawiyya/"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "musim": 4,
+      "judul_episode": "\"Wahai Jiwa, Berapa Lama Lagi Kau Tidur?\"",
+      "judul": "Wanita Sufi Eps 3: \"Wahai Jiwa, Berapa Lama Lagi Kau Tidur?\"",
+      "hook": {
+        "judul": "Wahai Jiwa, Berapa Lama Lagi Kau Tidur?",
+        "tiga_detik": "Menjelang fajar, ia menegur dirinya sendiri dengan lembut.",
+        "layar": "TEGURAN LEMBUT SEBELUM FAJAR",
+        "visual": "A night sky turning toward dawn with a lantern glowing in a prayer niche"
+      },
+      "judul_alternatif": [
+        "Teguran Lembut Rabi'ah kepada Dirinya Sendiri",
+        "Apa yang Rabi'ah Ucapkan Setelah Tidur Sebentar?",
+        "Kata Pelayan tentang Ibadah Malam Rabi'ah",
+        "Menegur Diri Sendiri Sebelum Fajar"
+      ],
+      "hook_alternatif": [
+        "Pelayannya mencatat apa yang ia katakan sebelum fajar.",
+        "Satu kalimat yang ia ulang sepanjang hidupnya.",
+        "Ia tertidur sebentar, lalu menegur dirinya.",
+        "Kisah ini dicatat langsung dari saksi matanya."
+      ],
+      "hook_layar": "TEGURAN LEMBUT SEBELUM FAJAR",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: teguran sebelum fajar",
+          "visual": "Bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "FAJAR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:22",
+          "narasi": "Sambungan, pelayan 'Abdah",
+          "visual": "Kitab, malam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "'ABDAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:22-0:55",
+          "narasi": "Shalat malam, tidur sebentar",
+          "visual": "Mihrab, bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "TIDUR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:20",
+          "narasi": "Teguran kepada jiwa dan makna",
+          "visual": "Mihrab, makam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "KUBUR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:20-end",
+          "narasi": "Hikmah, amalan, teaser Eps 4",
+          "visual": "Telaga, malam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HATI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "FAJAR",
+        "JIWA",
+        "TIDUR",
+        "KUBUR",
+        "HATI"
+      ],
+      "alasan_menarik": "Berisi kisah bersanad kuat dari saksi mata (pelayan) dan kalimat pendek yang menyentuh, plus amalan kecil yang mudah dilakukan.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi (Siyar A'lam an-Nubala' adz-Dzahabi, jilid 8 hlm. ±242 menurut kutipan IslamQA; juga dikutip dalam Shifat ash-Shafwah menurut konsultasisyariah/sayahafiz). Penutur: 'Abdah binti Abi Syawwal, pelayan Rabi'ah. Isi: shalat sepanjang malam, tidur sebentar menjelang fajar, menegur jiwanya agar tidak tertidur sampai hari kebangkitan, kebiasaan sampai wafat. Redaksi teguran diparafrasekan dari ringkasan hasil pencarian; teks Arab belum terbaca langsung, perlu cek ulang sebelum rilis. Tidak ada ayat/hadits dikutip (tidak ada ayat_layar). Karomah tidak dipakai.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Apa satu kebiasaan kecil di malam hari yang ingin kamu mulai? Tulis di komentar.",
+      "naskah_vo": [
+        "Menjelang fajar, ia menegur dirinya sendiri dengan lembut.",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode tiga.",
+        "Di episode sebelumnya, kita mendengar kisah beliau yang berstatus dikisahkan.",
+        "Kali ini, kisahnya berasal dari kitab biografi yang masyhur.",
+        "Kisah ini pendek, tetapi sangat dalam.",
+        "Pelakunya adalah pelayan beliau, 'Abdah binti Abi Syawwal.",
+        "Menurut adz-Dzahabi dalam Siyar A'lam an-Nubala', 'Abdah adalah wanita yang saleh.",
+        "Ia menyaksikan sendiri bagaimana Rabi'ah menghabiskan malamnya.",
+        "Rabi'ah shalat sepanjang malam.",
+        "Ketika fajar hampir tiba, beliau tidur sebentar di tempat shalatnya.",
+        "Tapi apa yang beliau ucapkan setelah terbangun?",
+        "Beliau berkata kepada dirinya sendiri.",
+        "Wahai jiwa, berapa lama lagi engkau tidur?",
+        "Bisa jadi engkau tertidur, lalu baru terbangun pada hari kebangkitan.",
+        "Menurut 'Abdah, itu menjadi kebiasaan beliau sampai wafat.",
+        "Tidur panjang yang beliau maksud adalah tidur di alam kubur.",
+        "Teguran itu tidak ditujukan kepada orang lain.",
+        "Bayangkan, seseorang yang beribadah semalam penuh masih menegur dirinya.",
+        "Itulah tanda hati yang tidak pernah merasa cukup.",
+        "Rabi'ah tidak menghakimi siapa pun, beliau menghisab hatinya sendiri.",
+        "Ibadah malam bukan perlombaan, melainkan cara menjaga hati tetap hidup.",
+        "Jalan para ahli ibadah tetap berada di atas Al-Qur'an dan Sunnah.",
+        "Hikmah: menegur diri sendiri lebih ringan daripada menyesal kemudian.",
+        "Amalan kecil hari ini: bangun sebentar sebelum Subuh, lalu berdoa dengan tenang.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Malu Meminta Dunia kepada Pemiliknya."
+      ],
+      "subtitle": [
+        "Menjelang fajar, ia menegur dirinya sendiri dengan lembut.",
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 3.",
+        "Di episode sebelumnya, kita mendengar kisah beliau yang berstatus dikisahkan.",
+        "Kali ini, kisahnya berasal dari kitab biografi yang masyhur.",
+        "Kisah ini pendek, tetapi sangat dalam.",
+        "Pelakunya adalah pelayan beliau, 'Abdah binti Abi Syawwal.",
+        "Menurut adz-Dzahabi dalam Siyar A'lam an-Nubala', 'Abdah adalah wanita yang saleh.",
+        "Ia menyaksikan sendiri bagaimana Rabi'ah menghabiskan malamnya.",
+        "Rabi'ah shalat sepanjang malam.",
+        "Ketika fajar hampir tiba, beliau tidur sebentar di tempat shalatnya.",
+        "Tapi apa yang beliau ucapkan setelah terbangun?",
+        "Beliau berkata kepada dirinya sendiri.",
+        "Wahai jiwa, berapa lama lagi engkau tidur?",
+        "Bisa jadi engkau tertidur, lalu baru terbangun pada hari kebangkitan.",
+        "Menurut 'Abdah, itu menjadi kebiasaan beliau sampai wafat.",
+        "Tidur panjang yang beliau maksud adalah tidur di alam kubur.",
+        "Teguran itu tidak ditujukan kepada orang lain.",
+        "Bayangkan, seseorang yang beribadah semalam penuh masih menegur dirinya.",
+        "Itulah tanda hati yang tidak pernah merasa cukup.",
+        "Rabi'ah tidak menghakimi siapa pun, beliau menghisab hatinya sendiri.",
+        "Ibadah malam bukan perlombaan, melainkan cara menjaga hati tetap hidup.",
+        "Jalan para ahli ibadah tetap berada di atas Al-Qur'an dan Sunnah.",
+        "Hikmah: menegur diri sendiri lebih ringan daripada menyesal kemudian.",
+        "Amalan kecil hari ini: bangun sebentar sebelum Subuh, lalu berdoa dengan tenang.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Malu Meminta Dunia kepada Pemiliknya."
+      ],
+      "durasi_detik": 91,
+      "teks_layar": [
+        {
+          "t": "0:17",
+          "teks": "'ABDAH BINTI ABI SYAWWAL",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:21",
+          "teks": "ADZ-DZAHABI, SIYAR A'LAM",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:39",
+          "teks": "WAHAI JIWA…",
+          "visual": "mihrab"
+        },
+        {
+          "t": "0:47",
+          "teks": "KEBIASAAN SAMPAI WAFAT",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 1,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 2,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 3,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 7,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 8,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 9,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 10,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 13,
+          "3d": "ajal",
+          "prompt": "A candle slowly dimming in a dark room, its light rising toward a window"
+        },
+        {
+          "kalimat": 14,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 15,
+          "3d": "makam",
+          "prompt": "A quiet cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 16,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 17,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern and a soft glow of light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 22,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 23,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 24,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Wahai Jiwa, Berapa Lama Lagi Kau Tidur? | Kisah Wanita Sufi Eps 3 #Shorts",
+        "deskripsi": "Pelayan Rabi'ah al-'Adawiyah, 'Abdah binti Abi Syawwal, menceritakan ibadah malam beliau dan teguran lembut kepada dirinya sebelum fajar (Siyar A'lam an-Nubala'). Hikmah: menegur diri lebih ringan daripada menyesal.\n\nSebelumnya: Eps 2. Berikutnya: Malu Meminta Dunia kepada Pemiliknya.\n\nSumber: adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu al-Jauzi, Shifat ash-Shafwah.",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "rabiah adawiyah",
+          "kisah islami",
+          "tasawuf",
+          "zuhud",
+          "ahli ibadah",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Teguran lembut Rabi'ah al-'Adawiyah kepada dirinya sebelum fajar, kata pelayannya. Wanita Sufi episode 3.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "IslamQA: Rabi'ah al-'Adawiyyah (kutipan Siyar 8/242)",
+          "url": "https://islamqa.info/en/answers/5994"
+        },
+        {
+          "nama": "Konsultasi Syariah: Siapakah Rabiah al-Adawiyah?",
+          "url": "https://konsultasisyariah.com/31334-siapakah-rabiah-al-adawiyah.html"
+        },
+        {
+          "nama": "Inilah: Ibadah Rabiah al-Adawiyah",
+          "url": "https://m.inilah.com/news/detail/2447840/ibadah-rabiah-al-adawiyah"
+        },
+        {
+          "nama": "Atlas Zaman: Rabi'a al-'Adawiyya",
+          "url": "https://atlaszaman.org/en/people/rabia-al-adawiyya/"
+        }
+      ]
+    }
+  ]
+}
