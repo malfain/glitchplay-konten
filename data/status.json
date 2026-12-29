@@ -22,9 +22,9 @@
       "t": "2026-12-30T06:05:44+07:00"
     },
     "radar": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2026-12-30T06:05:52+07:00"
     },
     "detektif": {
       "status": "idle",
@@ -218,6 +218,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-30T06:05:52+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
     {
       "t": "2026-12-30T06:05:44+07:00",
       "agen": "bos",
@@ -512,13 +517,8 @@
       "t": "2026-12-29T06:10:45+07:00",
       "agen": "strategist",
       "pesan": "Ranking skor viral dan hook 3 lapis"
-    },
-    {
-      "t": "2026-12-29T06:10:45+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 18 dibuang (basi/1 sumber/berulang)"
     }
   ],
-  "updated_at": "2026-12-30T06:05:44+07:00",
+  "updated_at": "2026-12-30T06:05:52+07:00",
   "kesimpulan_t": "2026-12-29T06:18:14+07:00"
 }
