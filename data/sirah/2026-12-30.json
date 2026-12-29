@@ -314,7 +314,11 @@
           "nama": "Wikipedia: Rabia Basri (sekunder)",
           "url": "https://en.wikipedia.org/wiki/Rabia_Basri"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.mp4",
+      "poster": "video/sirah/2026-12-30/01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.jpg",
+      "video_durasi": 92.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 2,
@@ -637,7 +641,11 @@
           "nama": "Atlas Zaman: Rabi'a al-'Adawiyya",
           "url": "https://atlaszaman.org/en/people/rabia-al-adawiyya/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-02-wanita-sufi-eps-2-gadis-miskin-yang-diju.mp4",
+      "poster": "video/sirah/2026-12-30/02-wanita-sufi-eps-2-gadis-miskin-yang-diju.jpg",
+      "video_durasi": 94.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 3,
@@ -964,7 +972,11 @@
           "nama": "Atlas Zaman: Rabi'a al-'Adawiyya",
           "url": "https://atlaszaman.org/en/people/rabia-al-adawiyya/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.mp4",
+      "poster": "video/sirah/2026-12-30/03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.jpg",
+      "video_durasi": 90.6,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
