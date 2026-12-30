@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "episode": 4,
+      "musim": 4,
+      "judul_episode": "Malu Meminta Dunia kepada Pemiliknya",
+      "judul": "Wanita Sufi Eps 4: Malu Meminta Dunia kepada Pemiliknya",
+      "hook": {
+        "judul": "Ia Menolak Hadiah, Alasannya Membungkam",
+        "tiga_detik": "Ia menolak hadiah dengan alasan yang membungkam.",
+        "layar": "MALU MEMINTA DUNIA KEPADA PEMILIKNYA",
+        "visual": "A simple clay water jug beside a small oil lamp, warm glow"
+      },
+      "judul_alternatif": [
+        "Malu Meminta Dunia kepada Pemiliknya",
+        "Jawaban Rabi'ah saat Ditawari Harta",
+        "Kenapa Rabi'ah al-'Adawiyah Menolak Pemberian?",
+        "Zuhud Rabi'ah: Bukan Malas, tapi Bergantung pada Allah"
+      ],
+      "hook_alternatif": [
+        "Satu kalimat yang membuat si penawar terdiam.",
+        "Ditawari harta, ia justru merasa malu.",
+        "Siapa yang paling pantas dimintai?",
+        "Kalimat zuhud paling terkenal dari Bashrah."
+      ],
+      "hook_layar": "MALU MEMINTA DUNIA KEPADA PEMILIKNYA",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: menolak hadiah",
+          "visual": "Wadah air, lentera",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HADIAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Sambungan dan zuhud",
+          "visual": "Bintang, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "ZUHUD"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:20-0:45",
+          "narasi": "Tawaran hartawan",
+          "visual": "Istana, malam",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HARTAWAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:45-1:10",
+          "narasi": "Jawaban: malu meminta dunia",
+          "visual": "Mihrab, wadah",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "PEMILIK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:10-end",
+          "narasi": "Sufyan, hikmah, teaser Eps 5",
+          "visual": "Mihrab, telaga",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HATI"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "HADIAH",
+        "ZUHUD",
+        "HARTAWAN",
+        "PEMILIK",
+        "HATI"
+      ],
+      "alasan_menarik": "Kalimat pendek yang menohok dan mudah diingat, dengan pelajaran praktis: zuhud bukan malas, hati bergantung kepada Allah.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi, tetapi redaksi tiap sumber berbeda. Terkonfirmasi lewat WebSearch: ucapan 'malu meminta dunia kepada Pemiliknya' dikutip dalam beberapa riwayat (ensiklopedia, Kasyf al-Mahjub al-Hujwiri menurut kutipan Sindonews, dan ringkasan Islamicpedia bahwa Ibnu al-Jauzi mencatat penolakan pemberian dunia). Teks Arab Siyar/Shifat belum dibaca langsung; konteks penawar (hartawan) dan pertemuan Sufyan ats-Tsauri berbeda antarsumber, jadi dipakai dengan 'menurut riwayat/sebagian riwayat' tanpa dialog rinci. Ditinggalkan: lamaran amir (Eps 6), nama Shalih al-Murri, kisah karomah. Tidak ada ayat/hadits dikutip (ayat_layar kosong).",
+      "skor_viral": 7,
+      "jam_posting": "04:45",
+      "komentar_pin": "Kalau bisa meminta satu hal kepada Allah malam ini, apa itu? Tulis di komentar.",
+      "naskah_vo": [
+        "Ia menolak hadiah dengan alasan yang membungkam.",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode empat.",
+        "Di episode sebelumnya, kita mendengar teguran beliau kepada dirinya sebelum fajar.",
+        "Kali ini, tentang sikap beliau terhadap dunia.",
+        "Beliau hidup sederhana di Bashrah, sebuah kota di tepi gurun.",
+        "Para penulis biografi mengenangnya sebagai ahli zuhud.",
+        "Zuhud, artinya tidak menggantungkan hati pada dunia.",
+        "Ibnu al-Jauzi dalam Shifat ash-Shafwah menukil bahwa beliau sering menolak pemberian orang.",
+        "Menurut riwayat, seorang hartawan pernah menawarkan untuk mencukupi kebutuhan beliau.",
+        "Tapi apa jawaban beliau?",
+        "Beliau berkata, aku malu meminta dunia kepada Pemiliknya.",
+        "Bagaimana mungkin aku memintanya kepada yang bukan pemiliknya?",
+        "Dunia ini milik Allah, dan rezeki datang dari-Nya.",
+        "Pelajaran itu terasa sederhana, tetapi sangat dalam bagi hati yang mau merenung.",
+        "Menurut sebagian riwayat, Sufyan ats-Tsauri pernah mengunjungi beliau.",
+        "Rincian pertemuan itu berbeda-beda di tiap sumber.",
+        "Namun yang berulang adalah teguran lembut agar jujur menilai hati sendiri.",
+        "Zuhud bukan berarti malas bekerja.",
+        "Zuhud adalah hati yang bergantung kepada Allah, sambil tetap berusaha dengan sungguh-sungguh.",
+        "Jalan para ahli ibadah tetap berada di atas Al-Qur'an dan Sunnah.",
+        "Hikmah: yang memiliki segalanya paling pantas dimintai lebih dulu.",
+        "Amalan kecil hari ini: sebelum meminta tolong siapa pun, mintalah dulu kepada Allah lewat satu doa yang tulus.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Cinta yang Bukan karena Surga atau Neraka."
+      ],
+      "subtitle": [
+        null,
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 4.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Menurut riwayat, seorang hartawan pernah menawarkan untuk mencukupi kebutuhan beliau.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "durasi_detik": 91,
+      "teks_layar": [
+        {
+          "t": "0:18",
+          "teks": "AHLI ZUHUD",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:24",
+          "teks": "IBNU AL-JAUZI, SHIFAT ASH-SHAFWAH",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:35",
+          "teks": "MALU MEMINTA DUNIA",
+          "visual": "mihrab"
+        },
+        {
+          "t": "0:50",
+          "teks": "MENURUT SEBAGIAN RIWAYAT",
+          "visual": "madinah"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 1,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 2,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 4,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 6,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 7,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 8,
+          "3d": "istana",
+          "prompt": "A grand palace with columns and a granary at sunset"
+        },
+        {
+          "kalimat": 9,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 10,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 11,
+          "3d": "istana",
+          "prompt": "A grand palace with columns and a granary at sunset"
+        },
+        {
+          "kalimat": 12,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 13,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 14,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 16,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 17,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 18,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 19,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 22,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Ia Menolak Hadiah, Alasannya Membungkam | Kisah Wanita Sufi Eps 4 #Shorts",
+        "deskripsi": "Rabi'ah al-'Adawiyah menolak pemberian dengan alasan malu meminta dunia kepada Pemiliknya. Menurut riwayat, zuhud bukan malas, tetapi hati yang bergantung kepada Allah.\n\nSebelumnya: Eps 3. Berikutnya: Cinta yang Bukan karena Surga atau Neraka.\n\nSumber: Ibnu al-Jauzi, Shifat ash-Shafwah; al-Hujwiri, Kasyf al-Mahjub; ensiklopedia dan kajian Margaret Smith (1928). Riwayat berbeda redaksi antarsumber.",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "zuhud",
+          "kisah islami",
+          "tasawuf",
+          "ahli ibadah",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Rabi'ah al-'Adawiyah malu meminta dunia kepada Pemiliknya. Wanita Sufi episode 4.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Encyclopedia.com: Rabi'a (c. 714-801)",
+          "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/rabia-c-714-801"
+        },
+        {
+          "nama": "Islamicpedia: Rabia al-Adawiyya",
+          "url": "https://islamicpedia.org/people/per-000397?lang=en"
+        },
+        {
+          "nama": "Sindonews Kalam: Rabi'ah Al-Adawiyah, Sang Guru Tokoh-Tokoh Sufi Dunia",
+          "url": "https://kalam.sindonews.com/read/92310/72/rabiah-al-adawiyah-sang-guru-tokoh-tokoh-sufi-dunia-1594044466"
+        }
+      ]
+    },
+    {
+      "episode": 5,
+      "musim": 4,
+      "judul_episode": "Cinta yang Bukan karena Surga atau Neraka",
+      "judul": "Wanita Sufi Eps 5: Cinta yang Bukan karena Surga atau Neraka",
+      "hook": {
+        "judul": "Dua Cinta: Syair yang Dinisbatkan kepada Rabi'ah",
+        "tiga_detik": "Apa bedanya mencintai karena nikmat dan karena Dia?",
+        "layar": "DUA CINTA KEPADA ALLAH",
+        "visual": "A night sky full of stars slowly turning toward dawn"
+      },
+      "judul_alternatif": [
+        "Cinta yang Bukan karena Surga atau Neraka",
+        "Syair Dua Cinta Rabi'ah al-'Adawiyah",
+        "Apa Itu Mahabbah Menurut Rabi'ah?",
+        "Mencintai Allah: Karena Nikmat atau karena Dia?"
+      ],
+      "hook_alternatif": [
+        "Dua jenis cinta dalam satu bait syair.",
+        "Syair ini sampai kepada kita lewat dua kitab besar.",
+        "Benarkah ini ucapan Rabi'ah?",
+        "Cinta, harap, dan takut: bagaimana menyatukannya?"
+      ],
+      "hook_layar": "DUA CINTA KEPADA ALLAH",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: nikmat atau Dia",
+          "visual": "Bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DUA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Sambungan, mahabbah",
+          "visual": "Wadah, mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "MAHABBAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:20-0:55",
+          "narasi": "Syair dua cinta dan sumbernya",
+          "visual": "Kitab, telaga",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "CINTA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Doa yang dikisahkan, harap dan cemas",
+          "visual": "Mihrab, quran",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "DIKISAHKAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:25-end",
+          "narasi": "Hikmah dan teaser Eps 6",
+          "visual": "Mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HARAP"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "DUA",
+        "MAHABBAH",
+        "CINTA",
+        "DIKISAHKAN",
+        "HARAP"
+      ],
+      "alasan_menarik": "Gagasan 'dua cinta' mudah dipahami dan menyentuh, dan episode ini jujur memisahkan syair (tercatat di kitab) dari doa yang hanya dikisahkan.",
+      "catatan_verifikasi": "status_riwayat: syair = masyhur di kitab tasawuf (WebSearch: nisbah paling awal kepada Rabi'ah ada di Qut al-Qulub karya Abu Thalib al-Makki, w. 996 M; al-Kalabadzi mengutip tanpa nisbah; al-Ghazali membahas di Ihya' dan menilai cinta kedua lebih tinggi; sumber: ringkasan kajian Cornell/Clark di substack, Chisholme, sufiphilosophy.org). Terjemahan dua cinta bervariasi, naskah memakai makna umum, bukan kutipan Arab. Doa 'bukan karena neraka/surga': WebSearch menemukan tidak ada sumber awal terverifikasi (redaksi Inggris populer dari kutipan modern), jadi dibawakan hanya sebagai 'dikisahkan' dengan kartu DIKISAHKAN dan tanpa redaksi persis. Ditinggalkan: kisah obor-ember (Eps 6). Ayat: QS Al-Anbiya' 90 (maknanya 'berdoa dengan harap dan cemas' dikonfirmasi lewat tafsir/terjemahan quran.com dan catatan terjemahan Kompleks King Fahd; teks terjemahan Kemenag diambil otomatis saat render, perlu dicek ulang).",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Menurutmu, apa yang membuat rasa cinta kepada Allah makin kuat? Tulis di komentar.",
+      "naskah_vo": [
+        "Apa bedanya mencintai karena nikmat dan karena Dia?",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode lima.",
+        "Di episode sebelumnya, beliau malu meminta dunia kepada Pemiliknya.",
+        "Kali ini, tentang cinta kepada Allah, yang disebut mahabbah.",
+        "Ada syair terkenal yang dinisbatkan kepada beliau.",
+        "Bunyinya, aku mencintai-Mu dengan dua cinta.",
+        "Cinta pertama tumbuh dari kebaikan yang Allah berikan.",
+        "Cinta kedua, karena Allah memang layak dicintai.",
+        "Penulis tasawuf, Abu Thalib al-Makki, mencatat syair ini dalam Qut al-Qulub.",
+        "Ia wafat sekitar dua abad setelah Rabi'ah.",
+        "Al-Ghazali kemudian membahasnya dalam Ihya' Ulumuddin.",
+        "Menurutnya, cinta kedua adalah yang lebih tinggi.",
+        "Karena kitab yang lebih tua tidak memuatnya, para peneliti menyebutnya dinisbatkan, bukan dipastikan.",
+        "Lalu ada doa yang sangat populer.",
+        "Dikisahkan, beliau berdoa agar ibadahnya bukan semata karena takut neraka atau mengharap surga.",
+        "Sumber awal doa ini belum diketahui, jadi kita sebut sebagai dikisahkan.",
+        "Tapi bagaimana Al-Qur'an memandang harap dan takut?",
+        "Allah memuji para nabi yang berdoa kepada-Nya dengan harap dan cemas.",
+        "Itu tercatat dalam QS. Al-Anbiya': 90.",
+        "Jadi, cinta tidak menghapus rasa harap dan takut.",
+        "Cinta justru membuat keduanya lebih jujur.",
+        "Hikmah: mencintai Allah berarti bersyukur atas nikmat-Nya, sekaligus mengharap rida-Nya.",
+        "Amalan kecil hari ini: ucapkan syukur atas satu nikmat, lalu berdoa dengan harap dan cemas.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?"
+      ],
+      "subtitle": [
+        null,
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 5.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "durasi_detik": 91,
+      "teks_layar": [
+        {
+          "t": "0:14",
+          "teks": "DINISBATKAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:17",
+          "teks": "AKU MENCINTAI-MU DENGAN DUA CINTA",
+          "visual": "tasbih"
+        },
+        {
+          "t": "0:26",
+          "teks": "QUT AL-QULUB, ABU THALIB AL-MAKKI",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:47",
+          "teks": "DIKISAHKAN",
+          "visual": "mihrab"
+        },
+        {
+          "t": "1:05",
+          "teks": "QS. AL-ANBIYA': 90",
+          "visual": "quran"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 17,
+          "surah": 21,
+          "ayat": 90,
+          "sampai_kalimat": 18,
+          "rujukan": "QS. Al-Anbiya': 90"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 1,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 2,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 3,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 5,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 6,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 7,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 8,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 9,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 10,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 11,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 13,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 14,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 16,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand glowing softly"
+        },
+        {
+          "kalimat": 19,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 20,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 21,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 22,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Dua Cinta: Syair yang Dinisbatkan kepada Rabi'ah | Kisah Wanita Sufi Eps 5 #Shorts",
+        "deskripsi": "Syair 'dua cinta' dinisbatkan kepada Rabi'ah al-'Adawiyah; dicatat Abu Thalib al-Makki dan dibahas al-Ghazali. Doa populernya hanya dikisahkan. Al-Qur'an mengajarkan ibadah dengan harap dan cemas (QS. Al-Anbiya': 90).\n\nSebelumnya: Eps 4. Berikutnya: Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?\n\nSumber: Abu Thalib al-Makki, Qut al-Qulub; al-Ghazali, Ihya' Ulumuddin; Rkia Cornell, Rabi'a from Narrative to Myth (2019); QS. Al-Anbiya': 90.",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "mahabbah",
+          "cinta kepada allah",
+          "kisah islami",
+          "tasawuf",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Syair dua cinta yang dinisbatkan kepada Rabi'ah al-'Adawiyah. Wanita Sufi episode 5.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Substack: The Eros of Mystics and Saints (ringkasan kajian Clark & Cornell)",
+          "url": "https://molmohsen.substack.com/p/the-eros-of-mystics-and-saints"
+        },
+        {
+          "nama": "Chisholme: Rabi'a al-'Adawiyya",
+          "url": "https://www.chisholme.org/resources/overview/r%C4%81bi%CA%BFa-al-%CA%BFadawiyya-71417801.html"
+        },
+        {
+          "nama": "Sufi Philosophy: Who Was Rabia al-Adawiyya?",
+          "url": "https://sufiphilosophy.org/teachers/rabia"
+        },
+        {
+          "nama": "Tafsir Ibnu Katsir QS 21:89-90 (quran.com)",
+          "url": "https://quran.com/21:89/tafsirs/en-tafisr-ibn-kathir"
+        },
+        {
+          "nama": "Wikiquote: Rabia of Basra",
+          "url": "https://en.wikiquote.org/wiki/Rabia_of_Basra"
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "musim": 4,
+      "judul_episode": "Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?",
+      "judul": "Wanita Sufi Eps 6: Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?",
+      "hook": {
+        "judul": "Obor dan Ember Air: Sejarah atau Legenda?",
+        "tiga_detik": "Kisah obor dan ember air, dari mana asalnya?",
+        "layar": "MANA SEJARAH, MANA LEGENDA?",
+        "visual": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+      },
+      "judul_alternatif": [
+        "Lamaran Ditolak, Obor dan Ember Air: Mana yang Sejarah?",
+        "Benarkah Rabi'ah Bertemu Hasan al-Bashri?",
+        "Kisah Obor Rabi'ah: Dari Mana Asalnya?",
+        "Memisahkan Fakta dan Legenda tentang Rabi'ah"
+      ],
+      "hook_alternatif": [
+        "Satu kisah terkenal yang ternyata muncul belakangan.",
+        "Tahun wafat Hasan al-Bashri membuka masalahnya.",
+        "Mana yang tercatat, mana yang dikisahkan?",
+        "Kisah paling indah belum tentu paling awal."
+      ],
+      "hook_layar": "MANA SEJARAH, MANA LEGENDA?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: obor dan ember",
+          "visual": "Mihrab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "OBOR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:25",
+          "narasi": "Sambungan, kisah berkembang",
+          "visual": "Telaga, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "BERABAD"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:25-0:55",
+          "narasi": "Lamaran amir dan Hasan al-Bashri",
+          "visual": "Istana, madinah",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "HASAN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:55-1:25",
+          "narasi": "Obor dan ember, kapan tercatat",
+          "visual": "Mihrab, kitab",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "LEGENDA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:25-end",
+          "narasi": "Yang bisa dipegang, hikmah, teaser Eps 7",
+          "visual": "Bintang",
+          "ganti_scene": "cut",
+          "subtitle_besar": [
+            "SUMBER"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk",
+          "efek": "slow zoom"
+        }
+      ],
+      "kata_penting": [
+        "OBOR",
+        "BERABAD",
+        "HASAN",
+        "LEGENDA",
+        "SUMBER"
+      ],
+      "alasan_menarik": "Episode jujur yang membersihkan salah kaprah populer, sehingga penonton belajar membedakan sejarah dan legenda.",
+      "catatan_verifikasi": "status_riwayat: dikisahkan, sanad lemah. WebSearch: (1) kisah dan sebagian besar rincian biografi Rabi'ah dinilai berkembang menjadi hagiografi selama berabad-abad (ringkasan kajian Cornell 2019; encyclopedia.com); (2) tidak ada bukti sejarah Rabi'ah bertemu Hasan al-Bashri, kisahnya dari Tadzkiratul Auliya' 'Aththar (±400 tahun kemudian, Wikipedia sekunder; New World Encyclopedia menyebut Hasan wafat 728 M saat Rabi'ah masih kecil; seri-s4 mencatat 110 H); (3) lamaran amir Bashrah (Muhammad bin Sulaiman al-Hasyimi) dipakai hanya sebagai 'dikisahkan' tanpa nama; (4) kisah obor-ember: tercatat baru abad ke-14 menurut Margaret Smith (sumber berbeda pendapat apakah dari Aflaki atau 'Aththar), jadi hanya disebut 'berabad-abad setelah wafat'. Tahun lahir/wafat tidak disebut (sumber 714-717 M / 801 M). Tidak ada ayat/hadits.",
+      "skor_viral": 8,
+      "jam_posting": "18:30",
+      "komentar_pin": "Menurutmu, kenapa kisah indah sering menempel pada tokoh terkenal? Tulis di komentar.",
+      "naskah_vo": [
+        "Kisah obor dan ember air, dari mana asalnya?",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode enam.",
+        "Di episode sebelumnya, kita mengenal syair dua cinta.",
+        "Kali ini, kita memisahkan yang tercatat dari yang dikisahkan.",
+        "Rabi'ah hidup sekitar abad kedelapan Masehi, di Bashrah.",
+        "Kisah tentangnya tumbuh dan berkembang selama berabad-abad, dari mulut ke mulut.",
+        "Peneliti Rkia Cornell menelusurinya dalam buku Rabi'a from Narrative to Myth.",
+        "Dikisahkan, seorang amir Bashrah melamar beliau dengan harta besar.",
+        "Dalam kisah itu, beliau menolak dan memilih hidup zuhud.",
+        "Rincian kisah ini sulit dipastikan, jadi kita sebut sebagai dikisahkan.",
+        "Lalu ada kisah pertemuan beliau dengan Hasan al-Bashri.",
+        "Padahal Hasan al-Bashri wafat tahun seratus sepuluh Hijriah.",
+        "Saat itu, Rabi'ah masih kanak-kanak.",
+        "Karena itu, pertemuan dan lamaran dari Hasan tidak terbukti secara sejarah.",
+        "Terakhir, kisah paling terkenal: obor di satu tangan, ember air di tangan lain.",
+        "Dikisahkan, beliau ingin membakar surga dan memadamkan neraka.",
+        "Kisah ini baru tercatat berabad-abad setelah beliau wafat.",
+        "Ia tidak ada di sumber-sumber yang paling awal yang kita ketahui.",
+        "Jadi, apa yang bisa kita pegang sebagai sejarah?",
+        "Seorang wanita zuhud dan guru dari Bashrah, yang dikenang karena ibadah dan kesederhanaannya.",
+        "Hikmah: menjaga kejujuran sumber adalah bagian dari adab menyampaikan kisah.",
+        "Amalan kecil hari ini: periksa dulu sumbernya sebelum membagikan sebuah kisah.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Malam Terakhir Rabi'ah."
+      ],
+      "subtitle": [
+        null,
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 6.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "durasi_detik": 91,
+      "teks_layar": [
+        {
+          "t": "0:21",
+          "teks": "RKIA CORNELL, 2019",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:26",
+          "teks": "DIKISAHKAN",
+          "visual": "istana"
+        },
+        {
+          "t": "0:42",
+          "teks": "HASAN AL-BASHRI W. 110 H",
+          "visual": "jam"
+        },
+        {
+          "t": "0:57",
+          "teks": "DIKISAHKAN",
+          "visual": "mihrab"
+        },
+        {
+          "t": "1:01",
+          "teks": "TERCATAT BERABAD-ABAD KEMUDIAN",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 1,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 2,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 3,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 4,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 5,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 7,
+          "3d": "istana",
+          "prompt": "A grand palace with columns and a granary at sunset"
+        },
+        {
+          "kalimat": 9,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 10,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms of an old Basra street in daylight"
+        },
+        {
+          "kalimat": 11,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 12,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 13,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 14,
+          "3d": "mihrab",
+          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+        },
+        {
+          "kalimat": 16,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 17,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 18,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 19,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 20,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 21,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 22,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Obor dan Ember Air: Sejarah atau Legenda? | Kisah Wanita Sufi Eps 6 #Shorts",
+        "deskripsi": "Mana yang tercatat dan mana yang hanya dikisahkan tentang Rabi'ah al-'Adawiyah? Lamaran dari amir dan pertemuan dengan Hasan al-Bashri sulit dipastikan atau tidak terbukti, sementara kisah obor dan ember air baru tercatat berabad-abad kemudian.\n\nSebelumnya: Eps 5. Berikutnya: Malam Terakhir Rabi'ah.\n\nSumber: Rkia Cornell, Rabi'a from Narrative to Myth (2019); Margaret Smith, Rabi'a the Mystic (1928); Encyclopedia.com; Wikipedia (sekunder).",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "legenda",
+          "fakta sejarah",
+          "kisah islami",
+          "tasawuf",
+          "sejarah islam",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Obor dan ember air Rabi'ah: sejarah atau legenda? Wanita Sufi episode 6.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "New Age Islam: Rabia Basriyya, Attar dan legenda sufi",
+          "url": "https://www.newageislam.com/islamic-personalities/rabia-basriyya-al-adawiyya-fariduddin-attar-transformed-sufi-legend/d/142819"
+        },
+        {
+          "nama": "Wikipedia: Rabia Basri (sekunder)",
+          "url": "https://en.wikipedia.org/wiki/Rabia_Basri"
+        },
+        {
+          "nama": "New World Encyclopedia: Rabia Basri",
+          "url": "https://www.newworldencyclopedia.org/entry/Rabia_Basri"
+        },
+        {
+          "nama": "Encyclopedia.com: Rabi'a (c. 714-801)",
+          "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/rabia-c-714-801"
+        },
+        {
+          "nama": "About Film: Of Torch and Water (ulasan Margaret Smith)",
+          "url": "https://aboutfilm.wordpress.com/2007/04/30/of-torch-and-water/"
+        }
+      ]
+    }
+  ]
+}

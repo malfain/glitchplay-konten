@@ -11,15 +11,14 @@
     "kelar": 10
   },
   "kesimpulan_bos": [
-    "10 konten: 5 reel (GTA 6 pemain Natal, KIC RRQ, M8 Pass, port PC Ghost of Yotei, Survivalists gratis) + 5 gambar",
-    "Urutan reel: 08:00 Survivalists, 12:00 GTA 6, 16:00 M8 Pass, 19:30 KIC, 21:00 Yotei",
-    "Catatan: tidak ada streamer Indonesia yang lolos verifikasi hari ini; GTA 6, Pokemon, Starlight berstatus estimasi/rumor"
+    "[Sirah] Wanita Sufi Eps 4-6 terbit 31 Des",
+    "Eps 6 memisahkan sejarah dan legenda; doa & obor ditandai DIKISAHKAN"
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Buka shift, Wanita Sufi Eps 4-6",
-      "t": "2026-12-31T04:05:39+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Shift selesai",
+      "t": "2026-12-31T04:08:23+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,19 +71,19 @@
       "t": "2026-12-30T13:36:41+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset Eps 4-6 Rabi'ah",
-      "t": "2026-12-31T04:05:39+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Riset Eps 4-6 selesai",
+      "t": "2026-12-31T04:08:23+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Naskah Eps 4-6 selesai",
+      "t": "2026-12-31T04:08:23+07:00"
     },
     "yt_qc": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] QC Eps 4-6 lolos",
+      "t": "2026-12-31T04:08:23+07:00"
     },
     "yt_editor": {
       "status": "selesai",
@@ -218,6 +217,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T04:08:23+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Shift selesai"
+    },
+    {
+      "t": "2026-12-31T04:08:23+07:00",
+      "agen": "yt_qc",
+      "pesan": "[Sirah] QC Eps 4-6 lolos"
+    },
+    {
+      "t": "2026-12-31T04:08:23+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Naskah Eps 4-6 selesai"
+    },
+    {
+      "t": "2026-12-31T04:08:23+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Eps 4-6 selesai"
+    },
     {
       "t": "2026-12-31T04:05:39+07:00",
       "agen": "yt_riset",
@@ -497,28 +516,8 @@
       "t": "2026-12-30T06:07:52+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-30T06:05:52+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-30T06:05:44+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-30T06:05:44+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-30T04:32:30+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-31T04:05:39+07:00",
-  "kesimpulan_t": "2026-12-30T06:11:17+07:00"
+  "updated_at": "2026-12-31T04:08:23+07:00",
+  "kesimpulan_t": "2026-12-31T04:08:23+07:00"
 }
