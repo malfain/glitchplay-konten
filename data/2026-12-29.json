@@ -482,9 +482,10 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "t": "2026-12-29T18:35:00+07:00",
-        "alasan": "Gambar utama bukan tampilan Rocket League/LOTR (dashboard tak nyambung); n diganti, render ulang",
+        "post": "1ceffa34-7257-43dc-82e4-ef699054c419",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T11:00:00+07:00",
         "ulang": 1
       },
       "foto": "video/2026-12-29/05-rocket-league-kedatangan-event-the-lord.jpg",

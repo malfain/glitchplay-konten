@@ -819,7 +819,13 @@
       "foto_slides": [
         "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah.jpg",
         "video/2026-12-30/06-marbles-on-stream-dihujat-pemain-setelah-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "e0c8bab2-9f7f-4740-9a8f-966af4dc85f8",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T17:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -882,7 +888,13 @@
       "foto_slides": [
         "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu.jpg",
         "video/2026-12-30/07-warhammer-40-000-dark-heresy-mundur-sebu-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "fb27c832-3038-4e4b-bc30-6fbd7541c29a",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T15:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -941,7 +953,13 @@
       "foto_slides": [
         "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka.jpg",
         "video/2026-12-30/08-bocoran-pokemon-winds-and-waves-tunjukka-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "b25fa321-2b8f-4362-be0a-0477b2522f20",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T14:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1004,7 +1022,13 @@
       "foto_slides": [
         "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l.jpg",
         "video/2026-12-30/09-skin-starlight-januari-2027-mlbb-bocor-l-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "6a8a0763-3e49-4e72-9b14-e52b0304058e",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T20:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -1063,7 +1087,13 @@
       "foto_slides": [
         "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v.jpg",
         "video/2026-12-30/10-soulja-boy-bikin-game-sendiri-pakai-ai-v-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "d931e5b9-c540-40f7-bb1a-c69b6a67df58",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T18:00:00+07:00"
+      }
     }
   ]
 }

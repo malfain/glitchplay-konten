@@ -316,10 +316,10 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
-        "ulang": 1,
-        "t": "2026-12-30T07:40:00+07:00"
+        "post": "a9e62fef-c0ed-48aa-a747-917e7c943bc7",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T15:00:00+07:00"
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.mp4",
       "poster": "video/sirah/2026-12-30/01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.jpg",
@@ -653,9 +653,10 @@
       "video_durasi": 94.9,
       "video_suara": "gemini-3.8-flash-lite-tts/Charon",
       "postdun": {
-        "status": "menunggu",
-        "alasan": "menunggu Wanita Sufi Eps 1 (render ulang)",
-        "t": "2026-12-30T07:40:00+07:00"
+        "post": "7c72e126-e0cf-4cd9-9d90-428bd7886e9f",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T17:00:00+07:00"
       }
     },
     {
@@ -985,10 +986,10 @@
         }
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
-        "ulang": 1,
-        "t": "2026-12-30T07:40:00+07:00"
+        "post": "b2eb7698-cee2-4b9f-98ea-e48522afec3e",
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T19:00:00+07:00"
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.mp4",
       "poster": "video/sirah/2026-12-30/03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.jpg",

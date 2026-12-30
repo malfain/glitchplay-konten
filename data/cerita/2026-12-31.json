@@ -168,7 +168,12 @@
         "Glitchy: Jump and dive? I want to try! Ready, set, pounce! Whoops, I landed on my hat!",
         "Bubbles: Arctic foxes need cold, snowy homes. Let's take care of our planet for them!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-31/kids-2026-12-31-01-guess-arctic-fox-snow-pounce.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2026-12-31/kids-2026-12-31-01-guess-arctic-fox-snow-pounce.mp4",
+      "postdun": {
+        "t": "2026-12-30T13:40:00+07:00",
+        "status": "dobel",
+        "alasan": "Guess the Animal Arctic Fox sudah tayang 14 Des 2026 (b33166d1-5751-4ffa-9cb9-dbdf1bdb3ba6)"
+      }
     }
   ]
 }
