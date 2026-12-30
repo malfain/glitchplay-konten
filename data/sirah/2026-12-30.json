@@ -320,7 +320,11 @@
         "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
         "ulang": 1,
         "t": "2026-12-30T07:40:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.mp4",
+      "poster": "video/sirah/2026-12-30/01-wanita-sufi-eps-1-siapa-sebenarnya-rabi.jpg",
+      "video_durasi": 93.9,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 2,
@@ -985,7 +989,11 @@
         "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
         "ulang": 1,
         "t": "2026-12-30T07:40:00+07:00"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/sirah-03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.mp4",
+      "poster": "video/sirah/2026-12-30/03-wanita-sufi-eps-3-wahai-jiwa-berapa-lama.jpg",
+      "video_durasi": 94.7,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }

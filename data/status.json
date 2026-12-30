@@ -57,9 +57,9 @@
       "t": "2026-12-30T06:11:16+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 2 video untuk 2026-12-30",
-      "t": "2026-12-30T07:37:36+07:00"
+      "status": "selesai",
+      "aktivitas": "2/2 video jadi, siap di Hasil",
+      "t": "2026-12-30T07:48:22+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -218,6 +218,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-30T07:48:22+07:00",
+      "agen": "asisten",
+      "pesan": "2/2 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-30T07:42:56+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/2: Wanita Sufi Eps 3: \"Wahai Jiwa, Be"
+    },
+    {
+      "t": "2026-12-30T07:37:38+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/2: Wanita Sufi Eps 1: Siapa Sebenarny"
+    },
     {
       "t": "2026-12-30T07:37:36+07:00",
       "agen": "asisten",
@@ -502,23 +517,8 @@
       "t": "2026-12-29T12:08:46+07:00",
       "agen": "gk_bahasa",
       "pesan": "Cek bahasa 2026-12-30"
-    },
-    {
-      "t": "2026-12-29T12:08:06+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis cerita whatif: Why Is Snow White?"
-    },
-    {
-      "t": "2026-12-29T10:59:23+07:00",
-      "agen": "mh_studio",
-      "pesan": "Berkas Kasus jadi: Naga di Dalam Kawah"
-    },
-    {
-      "t": "2026-12-29T10:12:48+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Berkas Kasus: Naga di Dalam Kawah"
     }
   ],
-  "updated_at": "2026-12-30T07:37:36+07:00",
+  "updated_at": "2026-12-30T07:48:22+07:00",
   "kesimpulan_t": "2026-12-30T06:11:17+07:00"
 }
