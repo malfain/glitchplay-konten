@@ -131,7 +131,11 @@
         "Tag temen yang punya PS5, biar bisa mabar!",
         "Soalnya 4 game gratis itu sayang banget kalau dilewatin!"
       ],
-      "durasi_detik": 35
+      "durasi_detik": 35,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-01-ps-plus-januari-2027-bagi-empat-game-gra.mp4",
+      "poster": "video/2026-12-31/01-ps-plus-januari-2027-bagi-empat-game-gra.jpg",
+      "video_durasi": 34.6,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -258,7 +262,11 @@
         "Tag temen yang jago ngalahin boss!",
         "Soalnya Sauron nggak bakal kalah sendirian!"
       ],
-      "durasi_detik": 35
+      "durasi_detik": 35,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-02-sauron-jadi-boss-fortnite-31-desember-ha.mp4",
+      "poster": "video/2026-12-31/02-sauron-jadi-boss-fortnite-31-desember-ha.jpg",
+      "video_durasi": 24.5,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -385,7 +393,11 @@
         "Kirim ke adik atau temen yang main Roblox!",
         "Biar Roblox mereka tetap aman dari celah misterius!"
       ],
-      "durasi_detik": 35
+      "durasi_detik": 35,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-03-dugaan-celah-keamanan-roblox-di-windows.mp4",
+      "poster": "video/2026-12-31/03-dugaan-celah-keamanan-roblox-di-windows.jpg",
+      "video_durasi": 27.4,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -510,7 +522,11 @@
         "Tag temen yang jagoin tim MPL kesayangannya!",
         "Pantau terus jadwal MPL ID Season 19!"
       ],
-      "durasi_detik": 35
+      "durasi_detik": 35,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-04-mpl-id-season-19-belum-punya-jadwal-resm.mp4",
+      "poster": "video/2026-12-31/04-mpl-id-season-19-belum-punya-jadwal-resm.jpg",
+      "video_durasi": 31.3,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "game",
@@ -640,7 +656,11 @@
         "Catat tanggalnya, terus tag temen main Valorant kamu!",
         "Siapin popcorn buat nonton film Valorant ini!"
       ],
-      "durasi_detik": 35
+      "durasi_detik": 35,
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-05-film-animasi-valorant-dari-studio-arcane.mp4",
+      "poster": "video/2026-12-31/05-film-animasi-valorant-dari-studio-arcane.jpg",
+      "video_durasi": 27.9,
+      "video_suara": "gemini-3.8-flash-tts/Fenrir"
     },
     {
       "segmen": "esports",
@@ -689,7 +709,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia.jpg",
+      "poster": "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia.jpg",
+      "foto_slides": [
+        "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia.jpg",
+        "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -743,7 +769,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru.jpg",
+      "poster": "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru.jpg",
+      "foto_slides": [
+        "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru.jpg",
+        "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru-produk.jpg"
+      ]
     },
     {
       "segmen": "esports",
@@ -793,7 +825,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti.jpg",
+      "poster": "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti.jpg",
+      "foto_slides": [
+        "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti.jpg",
+        "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -842,7 +880,13 @@
           "link": "https://s.shopee.co.id/7VIN2cuTyP"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila.jpg",
+      "poster": "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila.jpg",
+      "foto_slides": [
+        "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila.jpg",
+        "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila-produk.jpg"
+      ]
     },
     {
       "segmen": "game",
@@ -892,7 +936,13 @@
           "link": "https://s.shopee.co.id/8fUKSkEFSJ"
         }
       ],
-      "format": "foto"
+      "format": "foto",
+      "foto": "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij.jpg",
+      "poster": "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij.jpg",
+      "foto_slides": [
+        "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij.jpg",
+        "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij-produk.jpg"
+      ]
     }
   ]
 }
