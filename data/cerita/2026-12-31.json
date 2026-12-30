@@ -1,0 +1,156 @@
+{
+  "tanggal": "2026-12-31",
+  "items": [
+    {
+      "id": "guess-arctic-fox-snow-pounce",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, I hear a soft sound inside. Fwoomp, fwoomp, fwoomp!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Ooh, fluffy footsteps! Narrator, give us a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I live in the snowy Arctic, and I wear a very thick, fluffy coat.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I wear a thick, fluffy coat 🧥"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I have wide, pointy ears. I can hear tiny sounds hiding under the snow.",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "Big ears for tiny sounds 👂"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Fluffy and good at listening? Is it a snow bunny with a coat? One more clue, please!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. When I find a snack under the snow, I jump high and dive in, nose first!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I dive into the snow! ❄️"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's an Arctic fox!",
+          "ekspresi": "wow",
+          "hewan": "rubahArktik"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "glitchy",
+          "teks": "An Arctic fox! Hello, fluffy friend! Brr, I need a coat like yours.",
+          "ekspresi": "wow",
+          "hewan": "rubahArktik"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Here is my fact, Glitchy! The fox hears a small animal moving under the snow. Then it leaps up high!",
+          "hewan": "rubahArktik"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "Then the fox dives headfirst into the snow to catch its snack. Pounce!",
+          "kartu": {
+            "besar": "Pounce!",
+            "kecil": "the fox leaps and dives into the snow 🦊"
+          },
+          "hewan": "rubahArktik"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Its thick fur keeps the fox warm in the freezing cold. It is like wearing a cozy blanket all day!",
+          "kartu": {
+            "besar": "Cozy!",
+            "kecil": "thick fur keeps the fox warm 🧣"
+          },
+          "hewan": "rubahArktik"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "glitchy",
+          "teks": "Jump and dive? I want to try! Ready, set, pounce! Whoops, I landed on my hat!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "kutub",
+          "siapa": "bubbles",
+          "teks": "Arctic foxes need cold, snowy homes. Let's take care of our planet for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🦊❄️ Who Dives Into the Snow? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the fluffy animal that dives headfirst into the snow?\n\n🦊 The Arctic fox has wide ears that hear tiny sounds under the snow\n❄️ It leaps up high and dives headfirst into the snow to catch a snack\n🧥 Its thick fur keeps it warm in the freezing cold\n🌍 Arctic foxes need cold, snowy homes\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #arcticfox #glitchplaykids",
+        "tags": [
+          "arctic fox",
+          "guess the animal",
+          "animals for kids",
+          "arctic fox facts for kids",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic Kids",
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox"
+        },
+        {
+          "nama": "The Conversation: How do Arctic foxes hunt in the snow",
+          "url": "https://theconversation.edu.au/how-do-arctic-foxes-hunt-in-the-snow-153371"
+        },
+        {
+          "nama": "WWF: Top 10 facts about Arctic foxes",
+          "url": "https://www.wwf.org.uk/node/44871"
+        },
+        {
+          "nama": "Columbus Zoo",
+          "url": "https://columbuszoo.org/animals/arctic-fox"
+        },
+        {
+          "nama": "Discover Wildlife",
+          "url": "https://www.discoverwildlife.com/people/animal-facts/mammals/arctic-fox-facts"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English checked; simple sentences for ages 4-10; no numbers used because sources differ on exact cold and hearing figures; Clue 1-3 cards match lines; description matches cards; no comment prompts; gentle wording; 'cozy' spelling is American"
+        ]
+      }
+    }
+  ]
+}

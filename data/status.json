@@ -117,14 +117,14 @@
       "t": "2026-12-30T06:05:44+07:00"
     },
     "gk_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "selesai",
+      "aktivitas": "Cerita 2026-12-31 siap",
+      "t": "2026-12-30T12:08:41+07:00"
     },
     "gk_bahasa": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "selesai",
+      "aktivitas": "Cek bahasa 2026-12-31 lolos",
+      "t": "2026-12-30T12:08:41+07:00"
     },
     "gk_animator": {
       "status": "idle",
@@ -218,6 +218,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-30T12:08:41+07:00",
+      "agen": "gk_bahasa",
+      "pesan": "Cek bahasa 2026-12-31 lolos"
+    },
+    {
+      "t": "2026-12-30T12:08:41+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Cerita 2026-12-31 siap"
+    },
+    {
+      "t": "2026-12-30T12:08:05+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Menulis cerita animal 2026-12-31"
+    },
     {
       "t": "2026-12-30T10:53:00+07:00",
       "agen": "mh_studio",
@@ -502,23 +517,8 @@
       "t": "2026-12-29T18:35:50+07:00",
       "agen": "studio",
       "pesan": "Render 1 video untuk 2026-12-29"
-    },
-    {
-      "t": "2026-12-29T18:33:43+07:00",
-      "agen": "editor",
-      "pesan": "4 foto terjadwal 30 Des, 1 render ulang (Rocket League)"
-    },
-    {
-      "t": "2026-12-29T13:32:54+07:00",
-      "agen": "yt_editor",
-      "pesan": "Tidak ada item baru"
-    },
-    {
-      "t": "2026-12-29T13:32:54+07:00",
-      "agen": "mh_editor",
-      "pesan": "Kasus #11 perlu dicek: durasi >180 dtk"
     }
   ],
-  "updated_at": "2026-12-30T10:53:00+07:00",
+  "updated_at": "2026-12-30T12:08:41+07:00",
   "kesimpulan_t": "2026-12-30T06:11:17+07:00"
 }
