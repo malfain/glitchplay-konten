@@ -1,0 +1,44 @@
+{
+  "tanggal": "2026-12-30",
+  "t": "2026-12-30T07:45:00+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembaruan 30 Desember 07:14 WIB) masih belum memuat subscriber maupun views untuk channel mana pun (belum ada data), sehingga perbandingan dengan riwayat kemarin belum dapat dibuat.",
+    "Daftar judul tayang mencatat Glitchplay 91 video dan Glitchplay Kids 29 video; satu cerita Kids terbaru ditolak sebagai dobel karena topiknya sudah tayang.",
+    "Season 4 Wanita Sufi dimulai hari ini; Eps 1 dan 3 dirender ulang karena adegan mihrab tampak seperti dua sosok duduk, yang tidak diperbolehkan untuk tokoh sufi."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Hindari adegan mihrab di Season 4 sampai gambarnya dipastikan tanpa sosok; pakai tasbih, kendi, kitab, atau langit malam."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Periksa daftar judul tayang sebelum menulis topik baru agar tidak ada cerita dobel; angka views belum tersedia untuk menilai format."
+    }
+  ]
+}

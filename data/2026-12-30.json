@@ -146,7 +146,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-01-gta-6-jadi-game-paling-ramai-dimainkan-d.mp4",
       "poster": "video/2026-12-30/01-gta-6-jadi-game-paling-ramai-dimainkan-d.jpg",
       "video_durasi": 35.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "bd05c3bf-a3ba-443b-9e6f-921dbf7fa5a7",
+        "t": "2026-12-30T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T12:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -290,7 +296,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-02-rrq-kalahkan-dominator-3-2-di-kic-2026-k.mp4",
       "poster": "video/2026-12-30/02-rrq-kalahkan-dominator-3-2-di-kic-2026-k.jpg",
       "video_durasi": 32.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "3db568a8-ddc9-4720-ad56-c233b9f5a2b7",
+        "t": "2026-12-30T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T19:30:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -436,7 +448,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-03-m8-pass-mlbb-dibuka-1-januari-399-diamon.mp4",
       "poster": "video/2026-12-30/03-m8-pass-mlbb-dibuka-1-januari-399-diamon.jpg",
       "video_durasi": 30.7,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "3aee6994-35d6-43f5-a539-bcf17bd40936",
+        "t": "2026-12-30T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -578,7 +596,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-04-ghost-of-yotei-sudah-bisa-jalan-di-pc-le.mp4",
       "poster": "video/2026-12-30/04-ghost-of-yotei-sudah-bisa-jalan-di-pc-le.jpg",
       "video_durasi": 35.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "b6d61db7-06fb-4d0f-b336-eae76e38302f",
+        "t": "2026-12-30T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T22:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -726,7 +750,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-30/glitch-05-the-survivalists-dibagi-gratis-oleh-epic.mp4",
       "poster": "video/2026-12-30/05-the-survivalists-dibagi-gratis-oleh-epic.jpg",
       "video_durasi": 32.1,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "4a7ef4b4-e0e0-4eb8-a5d5-47c8c2403d22",
+        "t": "2026-12-30T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-30T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
