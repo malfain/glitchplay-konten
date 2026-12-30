@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "segmen": "game",
+      "kategori": "Promo/Diskon",
+      "judul": "PS Plus Januari 2027 bagi empat game gratis, ada Kena dan Party Animals",
+      "ringkasan": "PS Plus Essential Januari 2027: Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, dan Tails of Iron 2: Whiskers of Winter. Bisa diklaim mulai 5 Januari 2027. Ghost of Yotei Legends adalah mode multiplayer standalone, bukan game utamanya.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "4 game gratis PS Plus Januari 2027, ada satu yang beda",
+        "tiga_detik": "PS Plus Januari kasih empat game gratis!",
+        "layar": "PS PLUS JANUARI: GRATIS 4!",
+        "visual": "daftar empat game PS Plus"
+      },
+      "judul_cover": "*GAME GRATIS PS PLUS* JANUARI 2027 ADA EMPAT, TAPI SATU PUNYA CATATAN!",
+      "skor_viral": 9,
+      "jam_posting": "12:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PS PLUS JANUARI: 4 GRATIS",
+          "visual": "poster PS Plus"
+        },
+        {
+          "t": "0:07",
+          "teks": "GHOST OF YOTEI LEGENDS",
+          "visual": "screenshot"
+        },
+        {
+          "t": "0:12",
+          "teks": "+ KENA, PARTY ANIMALS",
+          "visual": "screenshot"
+        },
+        {
+          "t": "0:19",
+          "teks": "LEGENDS = MULTIPLAYER SAJA",
+          "visual": "screenshot"
+        },
+        {
+          "t": "0:26",
+          "teks": "KLAIM MULAI 5 JANUARI",
+          "visual": "kalender"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Kena: Bridge of Spirits",
+          "prompt": "A gamer holding a PlayStation controller in a dark room with a glowing TV, cinematic, no text"
+        },
+        {
+          "kalimat": 2,
+          "game": "Kena: Bridge of Spirits",
+          "trailer": true,
+          "prompt": "A colorful fantasy forest with glowing spirits, cinematic, no text, no logo"
+        },
+        {
+          "kalimat": 3,
+          "game": "Party Animals",
+          "prompt": "Cute cartoon animals playfully fighting on a party stage, bright colors, no text"
+        },
+        {
+          "kalimat": 5,
+          "game": "Kena: Bridge of Spirits",
+          "prompt": "A samurai-style silhouette on a hill at dusk in the snow, cinematic, no text, no logo"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A calendar on a desk next to a game console and a phone, cozy gaming room, no text"
+        },
+        {
+          "kalimat": 8,
+          "game": "Party Animals",
+          "prompt": "Friends laughing while playing console games on a couch at night, no real person likeness, no text"
+        }
+      ],
+      "caption": "PS Plus Januari 2027 bagi empat game gratis, tapi ada satu yang beda! 🎮 Sony umumkan lineup Essential: Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals, dan Tails of Iron 2: Whiskers of Winter. Klaim mulai 5 Januari 2027. Catatan penting: Ghost of Yotei Legends itu mode multiplayer standalone, bukan game utama Ghost of Yotei. Kamu paling nunggu yang mana? Tag temen mabar kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#infogame",
+        "#psplus",
+        "#playstation",
+        "#ps5",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/playstation-plus-essential-free-games-january-2027/"
+        },
+        {
+          "nama": "PlayStation LifeStyle",
+          "url": "https://www.playstationlifestyle.net/2026/12/30/ps-plus-essential-january-2027-monthly-free-games-list"
+        },
+        {
+          "nama": "GamingBible",
+          "url": "https://www.gamingbible.com/news/platform/playstation/playstation-plus-essential-tier-free-games-line-up-january-2027-618759-20261230"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset nyaman buat mabar dan main game PS lima berjam-jam.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "hook_layar": "PS PLUS JANUARI: GRATIS 4!",
+      "naskah_vo": [
+        "PS Plus Januari kasih empat game gratis!",
+        "Sony sudah umumkan daftar Essential bulan Januari dua ribu dua puluh tujuh.",
+        "Ada Ghost of Yotei Legends dan Kena Bridge of Spirits.",
+        "Plus Party Animals dan Tails of Iron dua.",
+        "Biasanya cuma tiga game, jadi bulan ini ada bonus satu!",
+        "Tapi ingat, Ghost of Yotei Legends itu mode multiplayer saja.",
+        "Bukan game utamanya, jadi jangan kecewa dulu ya!",
+        "Klaim mulai lima Januari, siapin kuota unduhan!",
+        "Tag temen yang punya PS lima, biar bisa mabar!",
+        "Soalnya empat game gratis itu sayang banget kalau dilewatin!"
+      ],
+      "subtitle": [
+        "PS Plus Januari kasih 4 game gratis!",
+        "Sony sudah umumkan daftar Essential bulan Januari 2027.",
+        "Ada Ghost of Yotei Legends dan Kena: Bridge of Spirits.",
+        "Plus Party Animals dan Tails of Iron 2.",
+        "Biasanya cuma 3 game, jadi bulan ini ada bonus 1!",
+        "Tapi ingat, Ghost of Yotei Legends itu mode multiplayer saja.",
+        "Bukan game utamanya, jadi jangan kecewa dulu ya!",
+        "Klaim mulai 5 Januari, siapin kuota unduhan!",
+        "Tag temen yang punya PS5, biar bisa mabar!",
+        "Soalnya 4 game gratis itu sayang banget kalau dilewatin!"
+      ],
+      "durasi_detik": 35
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Sauron jadi boss Fortnite 31 Desember, hadiahnya One Ring",
+      "ringkasan": "Epic konfirmasi Sauron jadi boss Fortnite pada Kamis 31 Desember 2026, hadiahnya One Ring. Jam dan kekuatan cincin belum diumumkan. Winterfest 2026 berjalan sampai 8 Januari 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Sauron mendarat di Fortnite, menang dapat One Ring",
+        "tiga_detik": "Sauron bakal jadi boss di Fortnite!",
+        "layar": "SAURON DATANG, 31 DESEMBER!",
+        "visual": "kolaborasi Lord of the Rings Fortnite"
+      },
+      "judul_cover": "*SAURON JADI BOSS FORTNITE* 31 DESEMBER, MENANG DAPAT ONE RING!",
+      "skor_viral": 8,
+      "jam_posting": "19:30",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "SAURON JADI BOSS FORTNITE",
+          "visual": "Fortnite"
+        },
+        {
+          "t": "0:07",
+          "teks": "KAMIS, 31 DESEMBER",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:12",
+          "teks": "HADIAH: ONE RING",
+          "visual": "cincin"
+        },
+        {
+          "t": "0:19",
+          "teks": "JAM MAIN BELUM ADA",
+          "visual": "jam"
+        },
+        {
+          "t": "0:27",
+          "teks": "TAG SQUAD KAMU",
+          "visual": "squad"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Fortnite",
+          "prompt": "A dark fiery tower with a glowing eye above a battle island, fantasy cinematic, no text, no logo"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar page showing the last day of the year next to a glowing monitor, no text"
+        },
+        {
+          "kalimat": 2,
+          "prompt": "A glowing golden ring floating in dark flames, cinematic macro, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A clock on a wall in a dim gaming room, mysterious mood, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "Four gamers gathered around PCs ready for a boss fight, neon room, generic people, no text"
+        },
+        {
+          "kalimat": 9,
+          "game": "Fortnite",
+          "prompt": "A snowy winter festival village at night with lights, cinematic, no text, no logo"
+        }
+      ],
+      "caption": "Sauron jadi boss di Fortnite mulai 31 Desember! 👀 Epic konfirmasi lewat akun resmi Fortnite bahwa Sauron hadir Kamis 31 Desember 2026, dan mengalahkannya memberi hadiah One Ring. Jam mainnya dan kekuatan cincinnya belum diumumkan, jadi pantau terus. Ini bagian dari kolaborasi The Lord of the Rings di Fortnite, dan Winterfest 2026 berlangsung sampai 8 Januari 2027. Kamu bakal ikut lawan Sauron? Tag squad kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#fortnite",
+        "#lordoftherings",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Epic-sets-Fortnite-Sauron-boss-for-Dec-31.1492118.0.html"
+        },
+        {
+          "nama": "Tech Edition",
+          "url": "https://www.techedt.com/the-lord-of-the-rings-enters-fortnite-as-sauron-becomes-a-boss-on-31-december"
+        },
+        {
+          "nama": "TBreak",
+          "url": "https://tbreak.com/fortnite-lord-of-the-rings-sauron-one-ring/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse wireless nyaman buat aim dan main PC santai maupun kompetitif.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "hook_layar": "SAURON DATANG, 31 DESEMBER!",
+      "naskah_vo": [
+        "Sauron bakal jadi boss di Fortnite!",
+        "Epic konfirmasi muncul Kamis, tiga puluh satu Desember.",
+        "Kalau kamu kalahkan, hadiahnya One Ring.",
+        "Ini bagian dari kolaborasi The Lord of the Rings.",
+        "Tapi Epic belum kasih jam mainnya.",
+        "Kekuatan cincinnya juga belum dijelasin.",
+        "Event Winterfest sendiri jalan sampai delapan Januari.",
+        "Siapin squad, biar nggak jadi korban cincin!",
+        "Tag temen yang jago ngalahin boss!",
+        "Soalnya Sauron nggak bakal kalah sendirian!"
+      ],
+      "subtitle": [
+        "Sauron bakal jadi boss di Fortnite!",
+        "Epic konfirmasi muncul Kamis, 31 Desember.",
+        "Kalau kamu kalahkan, hadiahnya One Ring.",
+        "Ini bagian dari kolaborasi The Lord of the Rings.",
+        "Tapi Epic belum kasih jam mainnya.",
+        "Kekuatan cincinnya juga belum dijelasin.",
+        "Event Winterfest sendiri jalan sampai 8 Januari.",
+        "Siapin squad, biar nggak jadi korban cincin!",
+        "Tag temen yang jago ngalahin boss!",
+        "Soalnya Sauron nggak bakal kalah sendirian!"
+      ],
+      "durasi_detik": 35
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Dugaan celah keamanan Roblox di Windows beredar, statusnya masih rumor",
+      "ringkasan": "Beredar peringatan dugaan celah RCE di Roblox untuk pemain Windows. Belum terkonfirmasi, Roblox belum merilis patch atau pernyataan. Modus yang diduga: undangan lewat Discord dan chat Roblox.",
+      "status_fakta": "rumor",
+      "hook_formula": "Nobody Tells You",
+      "hook": {
+        "judul": "Roblox katanya bisa jadi pintu masuk kode jahat",
+        "tiga_detik": "Katanya Roblox punya celah berbahaya di Windows!",
+        "layar": "ROBLOX DIDUGA ADA CELAH!",
+        "visual": "layar Roblox dengan peringatan"
+      },
+      "judul_cover": "*CELAH ROBLOX DI WINDOWS* RAME DIBAHAS, TAPI MASIH RUMOR, WASPADA!",
+      "skor_viral": 8,
+      "jam_posting": "08:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "ROBLOX DIDUGA ADA CELAH",
+          "visual": "Roblox"
+        },
+        {
+          "t": "0:06",
+          "teks": "MASIH RUMOR!",
+          "visual": "peringatan"
+        },
+        {
+          "t": "0:11",
+          "teks": "LEWAT DISCORD & CHAT",
+          "visual": "chat"
+        },
+        {
+          "t": "0:19",
+          "teks": "ROBLOX BELUM RESPON",
+          "visual": "perisai"
+        },
+        {
+          "t": "0:26",
+          "teks": "JANGAN KLIK LINK ASING",
+          "visual": "gembok"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Roblox",
+          "prompt": "A laptop screen with a colorful blocky game world in a dark room, a warning glow, no text, no logo"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A question mark made of neon lights in a dark room, no text"
+        },
+        {
+          "kalimat": 3,
+          "prompt": "A smartphone showing chat bubbles in a dark room, generic app, no text, no logo"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "A shield icon glowing on a computer screen, cyber security mood, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A padlock glowing on a phone screen, no text, no logo"
+        },
+        {
+          "kalimat": 8,
+          "game": "Roblox",
+          "prompt": "Two kids-age-neutral gamers looking at a laptop together at home, no real person likeness, no text"
+        }
+      ],
+      "caption": "Roblox katanya punya celah berbahaya di Windows, tapi ini masih rumor! ⚠️ Beredar peringatan dugaan celah remote code execution yang konon bisa jalanin kode jahat hanya dengan masuk ke satu game. Modus yang diduga: undangan lewat Discord dan chat Roblox. Sampai sekarang belum ada konfirmasi dan Roblox belum merilis patch atau pernyataan. Jadi jangan panik, tapi jangan masuk game dari link orang asing dan nyalakan verifikasi dua langkah. Kirim ke temen yang main Roblox!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#roblox",
+        "#robloxindonesia",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Esports.id",
+          "url": "https://www.esports.id/read/dugaan-celah-keamanan-roblox-picu-kekhawatiran-pemain-windows-diminta-waspada-20305"
+        },
+        {
+          "nama": "TalkEsport",
+          "url": "https://www.talkesport.com/news/gaming/roblox/roblox-rce-exploit-warning-windows/"
+        },
+        {
+          "nama": "White Market",
+          "url": "https://news.white.market/latest/roblox-players-warned-unverified-windows-rce-claims/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse tambahan buat main game di PC dengan lebih nyaman.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "hook_layar": "ROBLOX DIDUGA ADA CELAH!",
+      "naskah_vo": [
+        "Katanya Roblox punya celah berbahaya di Windows!",
+        "Ini masih rumor, belum terbukti ya.",
+        "Klaimnya, cukup masuk satu game bisa jalanin kode jahat.",
+        "Undangan mainnya katanya beredar lewat Discord dan chat Roblox.",
+        "Sampai sekarang Roblox belum kasih pernyataan atau patch.",
+        "Jadi jangan panik, tapi tetap waspada.",
+        "Jangan masuk game dari link orang asing.",
+        "Nyalain verifikasi dua langkah di akunmu.",
+        "Kirim ke adik atau temen yang main Roblox!",
+        "Biar Roblox mereka tetap aman dari celah misterius!"
+      ],
+      "subtitle": [
+        "Katanya Roblox punya celah berbahaya di Windows!",
+        "Ini masih rumor, belum terbukti ya.",
+        "Klaimnya, cukup masuk satu game bisa jalanin kode jahat.",
+        "Undangan mainnya katanya beredar lewat Discord dan chat Roblox.",
+        "Sampai sekarang Roblox belum kasih pernyataan atau patch.",
+        "Jadi jangan panik, tapi tetap waspada.",
+        "Jangan masuk game dari link orang asing.",
+        "Nyalain verifikasi dua langkah di akunmu.",
+        "Kirim ke adik atau temen yang main Roblox!",
+        "Biar Roblox mereka tetap aman dari celah misterius!"
+      ],
+      "durasi_detik": 35
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "MPL ID Season 19 belum punya jadwal resmi, lock roster disebut awal Februari",
+      "ringkasan": "Sampai 29 Desember, Moonton dan MPL Indonesia belum mengumumkan jadwal resmi MPL ID Season 19. CEO RRQ Andrian Pauline menyebut lock roster awal Februari setelah M8 dan pertandingan mulai Maret 2027. Itu bukan pengumuman resmi.",
+      "status_fakta": "rumor",
+      "hook_formula": "The Deadline",
+      "hook": {
+        "judul": "Kapan MPL ID S19 mulai? Ini bocoran dari CEO RRQ",
+        "tiga_detik": "MPL ID Season sembilan belas kapan mulai, nih?",
+        "layar": "MPL ID S19 KAPAN MULAI?",
+        "visual": "panggung MPL ID"
+      },
+      "judul_cover": "*MPL ID S19* KAPAN MULAI? CEO RRQ BOCORKAN LOCK ROSTER DAN JADWAL!",
+      "skor_viral": 8,
+      "jam_posting": "16:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "MPL ID S19 KAPAN MULAI?",
+          "visual": "MPL"
+        },
+        {
+          "t": "0:06",
+          "teks": "JADWAL RESMI BELUM ADA",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:12",
+          "teks": "LOCK ROSTER: AWAL FEB",
+          "visual": "roster"
+        },
+        {
+          "t": "0:19",
+          "teks": "MULAI MARET? (KABAR)",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:27",
+          "teks": "BUKAN PENGUMUMAN RESMI",
+          "visual": "peringatan"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A huge esports arena stage with blue and gold lights and cheering crowd, cinematic, no text, no logo"
+        },
+        {
+          "kalimat": 1,
+          "prompt": "A calendar with empty days on a desk next to a gaming phone, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "A professional esports team room with gaming phones and tablets on a table, no real person likeness, no text"
+        },
+        {
+          "kalimat": 4,
+          "prompt": "A calendar page showing the month of March, no text"
+        },
+        {
+          "kalimat": 7,
+          "game": "Mobile Legends: Bang Bang",
+          "prompt": "Generic gamers swapping jerseys in a locker room, no real person likeness, no text, no logo"
+        },
+        {
+          "kalimat": 9,
+          "prompt": "Fans cheering with light sticks in an esports arena, cinematic, no text, no logo"
+        }
+      ],
+      "caption": "MPL ID Season 19 kapan mulai? Jadwal resminya belum ada! 👀 Sampai 29 Desember, Moonton dan MPL Indonesia belum mengumumkan jadwal Season 19. CEO RRQ, Andrian Pauline atau Pak AP, menyebut lock roster direncanakan awal Februari 2027 setelah M8 selesai, dan pertandingan mulai Maret 2027. Itu bukan pengumuman resmi, jadi masih bisa berubah. Perkiraan lain menyebut Februari, saat Ramadan. Tag temen yang jagoin tim MPL kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#mplid",
+        "#mobilelegends",
+        "#mlbb",
+        "#esportsindonesia",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Dunia Games",
+          "url": "https://duniagames.co.id/amp/discover/article/kapan-mpl-id-s19-bergulir"
+        },
+        {
+          "nama": "Harian Terbit",
+          "url": "https://www.harianterbit.com/megapolitan/27418089929/mpl-id-s19-kapan-dimulai-ini-perkiraan-jadwal-lock-roster-tiap-tim-franchise"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat mabar Mobile Legends dan nonton match MPL.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "hook_layar": "MPL ID S19 KAPAN MULAI?",
+      "naskah_vo": [
+        "MPL ID Season sembilan belas kapan mulai, nih?",
+        "Sampai sekarang Moonton belum umumkan jadwal resminya.",
+        "Tapi CEO RRQ, Pak AP, sudah kasih bocoran rencana.",
+        "Lock roster direncanakan awal Februari, setelah M8 selesai.",
+        "Pertandingannya katanya mulai Maret dua ribu dua puluh tujuh.",
+        "Ini bukan pengumuman resmi, jadi masih bisa berubah.",
+        "Perkiraan lain bilang bisa Februari, pas bulan Ramadan.",
+        "Yang jelas, bursa transfer lagi panas banget!",
+        "Tag temen yang jagoin tim MPL kesayangannya!",
+        "Pantau terus jadwal MPL ID Season sembilan belas!"
+      ],
+      "subtitle": [
+        "MPL ID Season 19 kapan mulai, nih?",
+        "Sampai sekarang Moonton belum umumkan jadwal resminya.",
+        "Tapi CEO RRQ, Pak AP, sudah kasih bocoran rencana.",
+        "Lock roster direncanakan awal Februari, setelah M8 selesai.",
+        "Pertandingannya katanya mulai Maret 2027.",
+        "Ini bukan pengumuman resmi, jadi masih bisa berubah.",
+        "Perkiraan lain bilang bisa Februari, pas bulan Ramadan.",
+        "Yang jelas, bursa transfer lagi panas banget!",
+        "Tag temen yang jagoin tim MPL kesayangannya!",
+        "Pantau terus jadwal MPL ID Season 19!"
+      ],
+      "durasi_detik": 35
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Film animasi Valorant dari studio Arcane tayang 24 Januari di YouTube",
+      "ringkasan": "Operation Nightfall, film animasi pendek 24 menit dari Fortiche (studio Arcane) dengan Fade sebagai tokoh utama. Pemutaran langsung 22 Januari, nonton bareng online 23 Januari, tayang penuh di YouTube 24 Januari 2027.",
+      "status_fakta": "resmi",
+      "hook_formula": "The Reveal",
+      "hook": {
+        "judul": "Valorant punya film dari studio Arcane, ini jadwal tayang",
+        "tiga_detik": "Valorant bakal punya film animasi dari studio Arcane!",
+        "layar": "FILM VALORANT STUDIO ARCANE!",
+        "visual": "trailer Operation Nightfall"
+      },
+      "judul_cover": "*FILM ANIMASI VALORANT* DARI STUDIO ARCANE TAYANG 24 JANUARI DI YOUTUBE!",
+      "skor_viral": 7,
+      "jam_posting": "21:00",
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "FILM VALORANT DARI ARCANE",
+          "visual": "trailer"
+        },
+        {
+          "t": "0:06",
+          "teks": "OPERATION NIGHTFALL, 24 MENIT",
+          "visual": "poster"
+        },
+        {
+          "t": "0:13",
+          "teks": "STAR: AGENT FADE",
+          "visual": "Fade"
+        },
+        {
+          "t": "0:19",
+          "teks": "22-23 JAN: NOBAR",
+          "visual": "kalender"
+        },
+        {
+          "t": "0:27",
+          "teks": "24 JAN: DI YOUTUBE",
+          "visual": "YouTube"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "game": "VALORANT",
+          "prompt": "A dark cinematic animated-style city skyline at night with purple and teal lights, no text, no logo"
+        },
+        {
+          "kalimat": 1,
+          "game": "VALORANT",
+          "trailer": true,
+          "prompt": "A cinema screen glowing in a dark room, no text"
+        },
+        {
+          "kalimat": 3,
+          "game": "VALORANT",
+          "prompt": "A mysterious hooded silhouette in a stormy night, animated cinematic style, no text, no logo"
+        },
+        {
+          "kalimat": 5,
+          "prompt": "People gathering at an outdoor cinema screening at night, generic crowd, no text"
+        },
+        {
+          "kalimat": 7,
+          "prompt": "A laptop playing a video on a desk with a calendar, no text, no logo"
+        },
+        {
+          "kalimat": 8,
+          "game": "VALORANT",
+          "prompt": "Friends sitting together with popcorn watching a screen at night, no real person likeness, no text"
+        }
+      ],
+      "caption": "Valorant bakal punya film animasi dari studio Arcane! 🎬 Namanya Operation Nightfall, film pendek 24 menit buatan Fortiche dengan Fade sebagai tokoh utama, dan Viper serta Neon juga tampil. Trailernya debut di The Game Awards 2026. Jadwalnya: 22 Januari pemutaran langsung di kota tertentu, 23 Januari nonton bareng online, dan 24 Januari tayang penuh di YouTube. Kamu bakal nonton? Tag temen main Valorant kamu!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#valorant",
+        "#operationnightfall",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "The Loadout",
+          "url": "https://theloadout.com/valorant-short-film-operation-nightfall-stars-fade-lands-jan-24"
+        },
+        {
+          "nama": "Esports.gg",
+          "url": "https://esports.gg/news/valorant/fade-leads-operation-nightfall/"
+        },
+        {
+          "nama": "Sports Digest",
+          "url": "https://sportsdigest.in/valorant-operation-nightfall-short-film/231275/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi buat push rank Valorant.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "hook_layar": "FILM VALORANT STUDIO ARCANE!",
+      "naskah_vo": [
+        "Valorant bakal punya film animasi dari studio Arcane!",
+        "Namanya Operation Nightfall, durasinya dua puluh empat menit.",
+        "Digarap Fortiche, studio di balik serial Arcane.",
+        "Bintang utamanya agent Fade.",
+        "Viper dan Neon juga ikut muncul.",
+        "Dua puluh dua Januari ada pemutaran langsung di kota tertentu.",
+        "Dua puluh tiga Januari ada nonton bareng online.",
+        "Dua puluh empat Januari, filmnya tayang penuh di YouTube.",
+        "Catat tanggalnya, terus tag temen main Valorant kamu!",
+        "Siapin popcorn buat nonton film Valorant ini!"
+      ],
+      "subtitle": [
+        "Valorant bakal punya film animasi dari studio Arcane!",
+        "Namanya Operation Nightfall, durasinya 24 menit.",
+        "Digarap Fortiche, studio di balik serial Arcane.",
+        "Bintang utamanya agent Fade.",
+        "Viper dan Neon juga ikut muncul.",
+        "22 Januari ada pemutaran langsung di kota tertentu.",
+        "23 Januari ada nonton bareng online.",
+        "24 Januari, filmnya tayang penuh di YouTube.",
+        "Catat tanggalnya, terus tag temen main Valorant kamu!",
+        "Siapin popcorn buat nonton film Valorant ini!"
+      ],
+      "durasi_detik": 35
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "LCK ambil alih penjualan slot Dplus KIA karena gaji pemain nunggak",
+      "ringkasan": "LCK memimpin penjualan slot Dplus KIA setelah gaji pemain dan pelatih disebut belum dibayar. Hasil penjualan rencananya untuk membayar gaji dulu, dan LCK memprioritaskan mempertahankan roster. Pembeli belum diumumkan.",
+      "status_fakta": "resmi",
+      "judul_cover": "*SLOT LCK DPLUS KIA* DIJUAL GARA-GARA GAJI NUNGGAK, LIGA TURUN TANGAN!",
+      "hook_layar": "SLOT LCK DIJUAL!",
+      "skor_viral": 7,
+      "jam_posting": "10:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A large esports arena stage with blue and red lights and empty seats, cinematic, no text, no logo"
+        },
+        "lingkaran": {
+          "prompt": "An empty wallet and coins next to a gaming keyboard, moody lighting, no text"
+        }
+      },
+      "caption": "Slot tim LCK lagi dijual gara-gara gaji nunggak! 😮 LCK turun tangan memimpin penjualan slot Dplus KIA, tim League of Legends asal Korea Selatan. Penyebabnya, gaji pemain dan pelatih disebut belum dibayar oleh operator tim. Rencananya, hasil penjualan dipakai membayar gaji yang tertunggak lebih dulu. LCK juga bilang pemain dan staf yang ada jadi prioritas untuk dipertahankan selama masa transisi. Pembeli slot dan harga akhirnya belum diumumkan. Laporan antar media sedikit berbeda soal tahap negosiasinya, jadi pantau pengumuman resmi LCK. Menurut kamu siapa yang bakal ambil slotnya?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#lck",
+        "#leagueoflegends",
+        "#esports",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Dot Esports",
+          "url": "https://dotesports.com/league-of-legends/news/lck-dk-sale-unpaid-wages"
+        },
+        {
+          "nama": "Insider Gaming",
+          "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/"
+        },
+        {
+          "nama": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30336/lck-pushing-to-resolve-unpaid-wages-first-in-dplus-kia-situation"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse gaming buat kamu yang suka main League of Legends di PC.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Rilis Game",
+      "judul": "CarX Rally versi PC dijadwalkan 15 Februari, bawa tiga mobil dan track editor",
+      "ringkasan": "CarX Technologies umumkan CarX Rally masuk Steam Early Access 15 Februari 2027, awalnya dengan tiga mobil, dua lokasi, tuning, dan track editor. PC saja di awal, terpisah dari versi mobile.",
+      "status_fakta": "resmi",
+      "judul_cover": "*CARX RALLY* AKSES AWAL DI STEAM 15 FEBRUARI, ADA TRACK EDITOR!",
+      "hook_layar": "CARX RALLY PUNYA TANGGAL!",
+      "skor_viral": 6,
+      "jam_posting": "14:00",
+      "gambar": {
+        "utama": {
+          "game": "CarX Rally",
+          "n": 0,
+          "prompt": "A rally car sliding on a dirt forest road with dust, cinematic, no text, no logo"
+        },
+        "lingkaran": {
+          "game": "CarX Rally",
+          "n": 1,
+          "prompt": "A close-up of a rally car wheel throwing gravel, no text, no logo"
+        }
+      },
+      "caption": "Buat fans balap, CarX Rally akhirnya punya tanggal rilis! 🏁 CarX Technologies umumkan game rally ini masuk Steam Early Access pada 15 Februari 2027. Di awal, game menyediakan tiga mobil, dua lokasi, sistem tuning, dan track editor. Developer berencana menjaga status early access sekitar satu tahun, dan bisa lebih lama kalau masukan pemain menuntut. Awalnya hanya untuk PC, tanpa VR dan tanpa dukungan Mac, dengan kebutuhan minimal 16 GB RAM dan 20 GB SSD. Game ini terpisah dari CarX Rally versi mobile, jadi progress mobile tidak bisa dipindah. Konsol direncanakan hadir bersama versi 1.0 di Steam, dan harganya belum diumumkan. Kamu bakal ikut nge-drift di tanah?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#carxrally",
+        "#carx",
+        "#steam",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/179033-carx-rally-sets-february-15-early-access-date-for-steam-rally-sim.html"
+        },
+        {
+          "nama": "BoxThisLap",
+          "url": "https://boxthislap.org/carx-rally-early-access-launch-announcement/"
+        },
+        {
+          "nama": "ConsolePCGaming",
+          "url": "https://consolepcgaming.com/carx-rally-steam-early-access-february-15-track-editor/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset buat dengerin suara mesin dan navigasi co-driver.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "esports",
+      "kategori": "Esports",
+      "judul": "Insani MIBR dirumorkan gabung NaVi gantikan Aleksib, belum ada konfirmasi",
+      "ringkasan": "Beredar rumor pemain CS2 insani dari MIBR akan menggantikan Aleksib di NaVi, berdasarkan klaim insider OverDrive. NaVi dan MIBR belum mengonfirmasi, dan insani sempat memicu spekulasi lewat unggahan misterius.",
+      "status_fakta": "rumor",
+      "judul_cover": "*INSANI KE NAVI?* RUMOR GANTIKAN ALEKSIB MAKIN PANAS, TAPI BELUM RESMI!",
+      "hook_layar": "INSANI KE NAVI? MASIH RUMOR",
+      "skor_viral": 5,
+      "jam_posting": "20:30",
+      "gambar": {
+        "utama": {
+          "prompt": "A Counter-Strike style esports arena stage with two team desks and blue lighting, no real person likeness, no text, no logo"
+        },
+        "lingkaran": {
+          "prompt": "A glowing question mark over a gaming mouse and keyboard, no text, no logo"
+        }
+      },
+      "caption": "Transfer CS2 ini bikin heboh, tapi masih rumor! 👀 Pemain MIBR, Felipe 'insani' Yuji, dirumorkan bakal gabung NaVi dan menggantikan Aleksib. Kabar ini awalnya datang dari klaim insider OverDrive di siarannya. Insani juga sempat memicu spekulasi lewat unggahan misterius di media sosial. Sebelumnya, kontraknya di MIBR disebut hampir habis dan Legacy juga sempat dikabarkan tertarik, tapi mundur dari persaingan. Sampai sekarang NaVi maupun MIBR belum mengonfirmasi apa pun, dan situs resmi NaVi masih mencantumkan Aleksib di roster CS. Jadi anggap ini rumor sampai ada pengumuman resmi. Menurut kamu, Aleksib bakal pindah ke mana? Komen di bawah!\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#cs2",
+        "#counterstrike",
+        "#navi",
+        "#esports",
+        "#infogame"
+      ],
+      "sumber": [
+        {
+          "nama": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/MIBR-s-insani-fuels-speculation-about-potential-move-to-Navi-with-cryptic-social-media-post.1491862.0.html"
+        },
+        {
+          "nama": "Ligagame.tv",
+          "url": "https://www.ligagame.tv/counter-strike/insani-mibr-dirumorkan-gabung-navi-unggahan-misterius-picu-spekulasi-transfer-cs2"
+        },
+        {
+          "nama": "Fragster",
+          "url": "https://www.fragster.com/navi-aleksib-roster-change-singapore-major/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse presisi cocok buat latihan aim ala pemain CS.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Update",
+      "judul": "Hytale Update 9 dijadwalkan Januari, wilayah Everfrost sudah bisa dicoba di pre-release",
+      "ringkasan": "Hytale Update 9 dijadwalkan Januari 2027 tanpa tanggal pasti. Pre-release sudah berjalan sejak Desember dengan wilayah salju Everfrost berisi empat biome. Itemization rework dan awan volumetrik belum ada di pre-release.",
+      "status_fakta": "resmi",
+      "judul_cover": "*HYTALE UPDATE 9* JANUARI, WILAYAH SALJU EVERFROST SUDAH BISA DICOBA!",
+      "hook_layar": "HYTALE UPDATE 9 SEGERA!",
+      "skor_viral": 5,
+      "jam_posting": "18:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A snowy blocky fantasy valley with frozen lakes and glaciers, cinematic, no text, no logo"
+        },
+        "lingkaran": {
+          "prompt": "A glowing icy cave in a blocky fantasy world, no text, no logo"
+        }
+      },
+      "caption": "Hytale lagi nyiapin update bertema salju! ❄️ Update 9 dijadwalkan rilis Januari 2027, tapi tanggal pastinya belum diumumkan Hypixel Studios. Pre-release sudah berjalan sejak Desember, dan menurut catatan resmi memuat wilayah baru bernama Everfrost dengan empat biome: Frosted Blizzard, Frozen Lakes, Glaciers, dan Snowdrift. Wilayah itu saat ini hanya bisa dijangkau lewat perintah /instances. Pemain bisa ikut mencoba lewat Launcher, menu Settings, lalu aktifkan Pre-Release. Itemization rework dan awan volumetrik yang direncanakan untuk Update 9 belum masuk pre-release. Isinya masih bisa berubah sebelum rilis penuh. Kamu bakal coba Everfrost duluan?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#hytale",
+        "#infogame",
+        "#gamingindonesia",
+        "#sandbox"
+      ],
+      "sumber": [
+        {
+          "nama": "Hytale (resmi)",
+          "url": "https://hytale.com/news/2026/12/pre-release-patch-notes-update-9"
+        },
+        {
+          "nama": "Shockbyte",
+          "url": "https://shockbyte.com/blog/hytale-update-9-release-date"
+        },
+        {
+          "nama": "Hytale Life",
+          "url": "https://hytale-life.com/en/update-9-part1-2/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "9wr1re3t",
+          "nama": "OLYPS Mouse Wireless Bluetooth Silent Click Rechargeable Mouse Gaming 3200DPI With LED Light Ergonomic for PC Laptop",
+          "alasan": "Mouse nyaman buat bangun dan eksplor dunia sandbox berjam-jam.",
+          "link": "https://s.shopee.co.id/7VIN2cuTyP"
+        }
+      ],
+      "format": "foto"
+    },
+    {
+      "segmen": "game",
+      "kategori": "Industri",
+      "judul": "Konsol Switch 2 edisi Zelda 40 tahun dijanjikan restock Januari 2027 di toko Nintendo AS",
+      "ringkasan": "Listing My Nintendo Store AS menyebut stok tambahan edisi Zelda 40th Anniversary Switch 2 akan datang Januari 2027. Tanggal pasti belum diumumkan dan info ini untuk toko AS. Harga 519,99 dolar tanpa game.",
+      "status_fakta": "resmi",
+      "judul_cover": "*SWITCH 2 EDISI ZELDA 40 TAHUN* DIJANJIKAN RESTOCK JANUARI 2027!",
+      "hook_layar": "EDISI ZELDA RESTOCK JANUARI!",
+      "skor_viral": 5,
+      "jam_posting": "07:00",
+      "gambar": {
+        "utama": {
+          "prompt": "A golden-themed handheld game console glowing on a pedestal in a dark room, fantasy mood, no text, no logo"
+        },
+        "lingkaran": {
+          "prompt": "A golden triangle symbol glowing in the dark, no text, no logo"
+        }
+      },
+      "caption": "Konsol Switch 2 edisi Zelda yang sold out bakal restock! ⚔️ Listing My Nintendo Store di Amerika Serikat menyebut stok tambahan Zelda 40th Anniversary Switch 2 akan datang pada Januari 2027. Tanggal pastinya belum diumumkan, jadi belum jelas hari apa stoknya muncul. Info ini berlaku untuk toko Nintendo di AS, wilayah lain sebaiknya cek channel lokal masing-masing. Harganya disebut 519,99 dolar dan konsol tidak termasuk game. Konsolnya sudah beberapa kali habis dalam hitungan menit tiap kali stok muncul. Nintendo menyarankan menambah barang ke wish list agar dapat notifikasi saat tersedia. Kamu bakal ikut rebutan stoknya?\n\n🛒 Produk yang dibahas ada di link bio.",
+      "hashtags": [
+        "#zelda",
+        "#nintendoswitch2",
+        "#nintendo",
+        "#infogame",
+        "#gamingindonesia"
+      ],
+      "sumber": [
+        {
+          "nama": "Screen Rant",
+          "url": "https://screenrant.com/new-nintendo-switch-hardware-officially-launching-january-2027"
+        },
+        {
+          "nama": "News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/zelda-switch-2-edition-restocks-in-january-2027-at-nintendo-store-35b01fd8"
+        },
+        {
+          "nama": "Time News",
+          "url": "https://time.news/nintendo-store-confirms-zelda-switch-2-restock-january-2027/"
+        }
+      ],
+      "shopee": [
+        {
+          "katalog": "6ey5i9a1",
+          "nama": "OLYPS Headphone Bluetooth Wireless Headset Over Ear V5.3 HiFi Sound Foldable Support TF/AUX",
+          "alasan": "Headset Bluetooth cocok buat main konsol portabel di mana saja.",
+          "link": "https://s.shopee.co.id/8fUKSkEFSJ"
+        }
+      ],
+      "format": "foto"
+    }
+  ]
+}
