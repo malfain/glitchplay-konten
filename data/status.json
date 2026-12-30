@@ -31,9 +31,9 @@
       "t": "2026-12-31T06:08:34+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah dan adegan",
+      "t": "2026-12-31T06:08:37+07:00"
     },
     "copywriter": {
       "status": "idle",
@@ -51,9 +51,9 @@
       "t": "2026-12-31T06:05:41+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2026-12-31T06:08:37+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -217,6 +217,21 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T06:08:37+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah dan adegan"
+    },
+    {
+      "t": "2026-12-31T06:08:37+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
+    {
+      "t": "2026-12-31T06:08:37+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking skor viral dan hook"
+    },
     {
       "t": "2026-12-31T06:08:34+07:00",
       "agen": "detektif",
@@ -501,23 +516,8 @@
       "t": "2026-12-30T06:18:12+07:00",
       "agen": "studio",
       "pesan": "Render video 3/10: M8 Pass MLBB dibuka 1 Januari, 399"
-    },
-    {
-      "t": "2026-12-30T06:16:08+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: RRQ kalahkan Dominator 3-2 di KIC "
-    },
-    {
-      "t": "2026-12-30T06:13:35+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: GTA 6 jadi game paling ramai dimai"
-    },
-    {
-      "t": "2026-12-30T06:13:33+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-30"
     }
   ],
-  "updated_at": "2026-12-31T06:08:34+07:00",
+  "updated_at": "2026-12-31T06:08:37+07:00",
   "kesimpulan_t": "2026-12-31T04:08:23+07:00"
 }
