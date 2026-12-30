@@ -1,0 +1,145 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2026-12-31",
+  "judul": "Jangan Intip Sumur Saat Timba Berbunyi Sendiri",
+  "hook": "JANGAN *INTIP SUMUR*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Bunyi kerekan dibaca pelan. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "rumah_tua",
+      "param": {
+        "jam": [
+          11,
+          40
+        ],
+        "hujan": true
+      },
+      "teks": "Kalau tengah malam timba di sumur belakang berbunyi sendiri, jangan diintip. Itu pesan Nenek, dan dulu kukira cuma dongeng."
+    },
+    {
+      "adegan": "rumah_tua",
+      "param": {
+        "jam": [
+          11,
+          55
+        ],
+        "hujan": true
+      },
+      "teks": "Nenek sudah dua tahun nggak ada. Malam itu aku menginap sendirian di rumahnya. Hujan deras, listrik padam, cuma ada lampu minyak."
+    },
+    {
+      "adegan": "jalan_desa",
+      "param": {
+        "jalan": false,
+        "hujan": true
+      },
+      "teks": "Lewat tengah malam, aku dengar bunyi kerekan dari belakang rumah. Kriet. Kriet. Pelan, seperti ada yang menarik timba dari dalam sumur.",
+      "beat": [
+        "jantung"
+      ]
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Aku pura-pura tidur. Tapi bunyinya berhenti tepat di bawah jendela kamarku. Lalu ada yang mengetuk kaca. Tiga kali.",
+      "beat": [
+        "ketuk"
+      ]
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Aku narik selimut sampai menutupi kepala. Dari celah gorden, kulihat timba berayun di luar. Basah, dan talinya bergerak sendiri.",
+      "beat": [
+        "kedip"
+      ]
+    },
+    {
+      "adegan": "rumah_tua",
+      "param": {
+        "jam": [
+          12,
+          30
+        ],
+        "hujan": true
+      },
+      "teks": "Kuberanikan diri mengintip. Penutup sumur sudah terbuka. Di bibir sumur, sekilas, ada sosok putih yang menunduk menatap ke dalam.",
+      "beat": [
+        {
+          "jenis": "muncul",
+          "kata": "sosok",
+          "detik": 0.6
+        }
+      ]
+    },
+    {
+      "adegan": "jalan_desa",
+      "param": {
+        "jalan": false
+      },
+      "teks": "Aku langsung menjauh, dan bunyi kerekan mendadak berhenti. Cuma hujan yang tersisa sampai subuh."
+    },
+    {
+      "adegan": "rumah_tua",
+      "param": {
+        "jam": [
+          6,
+          10
+        ]
+      },
+      "teks": "Paginya tetangga datang. Dia melihat sumur di belakang, lalu bilang, loh, sumur itu sudah ditutup beton dari dulu, Nak."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Aku periksa sendiri. Betonnya masih utuh, nggak ada yang bergeser. Tapi ada genangan air dingin, menetes dari lantai depan kamarku."
+    },
+    {
+      "adegan": "kamar_gelap",
+      "teks": "Malam ini aku tidur di rumah tetangga. Tapi tadi kudengar lagi, kriet, kriet. Dan sekarang bunyinya dari bawah kasur. Ada yang berbisik. Tarik aku naik, Cu.",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "Cu",
+          "akhir": true,
+          "detik": 0.7
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *intip* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Jangan Intip Sumur Saat Timba Berbunyi Sendiri! 😨 #shorts #horor",
+    "deskripsi": "Rumah tua di desa, hujan deras, dan bunyi kerekan sumur yang seharusnya sudah tidak mungkin terdengar. Pesan Nenek ternyata bukan sekadar dongeng.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #sumurtua #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "sumur tua",
+      "mitos sumur",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Timba sumur berbunyi sendiri tengah malam, dan kata Nenek jangan pernah diintip. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani mengintip?\n\n#ceritahoror #horor #ceritaseram #sumurtua #fiksi #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "196 kata, 10 baris, hook 2 kata, semua adegan/param/beat ada di tabel",
+      "Tanpa gore/SARA/agama/nama nyata, tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi",
+      "Tema rumah tua/desa bergiliran setelah kamar; twist (sumur beton tapi bunyi pindah ke bawah kasur) baru, tidak mengulang 30 hari",
+      "Narator tidak close-up, hantu sekilas; judul <100 huruf; made_for_kids false"
+    ]
+  }
+}
