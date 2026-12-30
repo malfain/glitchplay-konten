@@ -1,0 +1,352 @@
+{
+  "tanggal": "2026-12-30",
+  "slot": 1,
+  "jam": "19:00",
+  "topic": "choke",
+  "title": "WHEN YOU CHOKE",
+  "music": {
+    "mood": "tense"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "head",
+        "zoom": 0.7
+      },
+      "face": "calm",
+      "props": [
+        {
+          "id": "food",
+          "at": "mouth",
+          "act": "enter"
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "throat",
+        "zoom": 0.9
+      },
+      "effects": [
+        {
+          "id": "bolus",
+          "at": "throat"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "FOOD AND AIR SHARE",
+            "ONE THROAT"
+          ],
+          "anchor": "throat",
+          "slot": "top",
+          "t": 1.2
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "throat",
+        "zoom": 1.1
+      },
+      "effects": [
+        {
+          "id": "bolus",
+          "at": "throat",
+          "k": 0.6
+        },
+        {
+          "id": "airflow",
+          "at": "throat",
+          "k": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "THE EPIGLOTTIS COVERS",
+            "YOUR AIRWAY"
+          ],
+          "anchor": "throat",
+          "slot": "top",
+          "t": 0.8
+        },
+        {
+          "text": [
+            "FOOD GOES DOWN",
+            "THE FOOD PIPE"
+          ],
+          "anchor": "throat",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "throat",
+        "zoom": 1.2
+      },
+      "face": "wide",
+      "breath": "hold",
+      "effects": [
+        {
+          "id": "blockage",
+          "at": "throat"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "SOMETIMES FOOD",
+            "BLOCKS THE AIRWAY"
+          ],
+          "anchor": "throat",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "throat",
+        "zoom": 1.3
+      },
+      "face": "wide",
+      "breath": "hold",
+      "effects": [
+        {
+          "id": "blockage",
+          "at": "throat"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "NO COUGH.",
+            "NO WORDS."
+          ],
+          "anchor": "throat",
+          "slot": "top",
+          "t": 0.8
+        },
+        {
+          "text": [
+            "CALL EMERGENCY",
+            "SERVICES"
+          ],
+          "anchor": "throat",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "spine",
+        "zoom": 0.9
+      },
+      "face": "wide",
+      "breath": "hold",
+      "effects": [
+        {
+          "id": "blockage",
+          "at": "throat",
+          "k": 0.8
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "5 BACK BLOWS",
+            "BETWEEN THE SHOULDERS"
+          ],
+          "anchor": "spine",
+          "slot": "top",
+          "t": 0.8
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "diaphragm",
+        "zoom": 0.9
+      },
+      "face": "wince",
+      "breath": "hold",
+      "effects": [
+        {
+          "id": "blockage",
+          "at": "throat",
+          "k": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "THEN 5 ABDOMINAL",
+            "THRUSTS"
+          ],
+          "anchor": "diaphragm",
+          "slot": "top",
+          "t": 0.8
+        },
+        {
+          "text": [
+            "REPEAT UNTIL",
+            "IT CLEARS"
+          ],
+          "anchor": "diaphragm",
+          "slot": "bottom",
+          "t": 2.6
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "throat",
+        "zoom": 1.0
+      },
+      "face": "calm",
+      "breath": "deep",
+      "effects": [
+        {
+          "id": "airflow",
+          "at": "throat"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "AIR FLOWS AGAIN"
+          ],
+          "anchor": "throat",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "IF SOMEONE IS CHOKING",
+    "lines": [
+      "Coughing hard? Let them keep coughing.",
+      "Can't cough, talk or breathe? Call emergency services.",
+      "Alternate 5 back blows and 5 abdominal thrusts.",
+      "Not responding? Start CPR."
+    ]
+  },
+  "sources": [
+    {
+      "name": "American Red Cross: Adult/Child Choking",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking"
+    },
+    {
+      "name": "American Heart Association: What to do if someone is choking and when to start CPR",
+      "url": "https://www.heart.org/en/news/2026/01/20/cpr-and-knowing-how-to-help-someone-choking-could-prevent-a-heart-crisis"
+    },
+    {
+      "name": "NHS 111 Wales: Choking",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/ch/article/choking"
+    },
+    {
+      "name": "Mayo Clinic: Choking first aid",
+      "url": "https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637"
+    },
+    {
+      "name": "MedlinePlus: Choking, adult or child over 1 year",
+      "url": "https://medlineplus.gov/ency/article/000049.htm"
+    },
+    {
+      "name": "Cleveland Clinic: Epiglottis",
+      "url": "https://my.clevelandclinic.org/health/body/24278-epiglottis"
+    },
+    {
+      "name": "MedlinePlus: Epiglottis",
+      "url": "https://medlineplus.gov/ency/imagepages/19595.htm"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "When you swallow, the epiglottis folds back over the entrance of the larynx so food and liquid go down the food pipe, not the windpipe.",
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "claim": "Severe choking: the person cannot cough forcefully, talk, cry or breathe well; food or an object blocks the airway.",
+      "sources": [
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "claim": "If the person can cough forcefully, let them keep coughing; give first aid only when they cannot.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "claim": "For a conscious adult who cannot cough or breathe, alternate 5 back blows (between the shoulder blades) with 5 abdominal thrusts until the object comes out or the person becomes unresponsive.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Call emergency services for severe choking.",
+      "sources": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "claim": "If the person becomes unresponsive, start CPR.",
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "claim": "Do not do a blind finger sweep of the mouth; only remove an object you can see.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Choke: What Happens Inside Your Body #shorts",
+    "description": "What happens inside your throat when food blocks your airway, in 3D: the epiglottis, the blocked windpipe and the first aid that helps.\n\nFirst aid for a conscious adult who cannot cough, talk or breathe: call emergency services, then alternate 5 back blows with 5 abdominal thrusts until the object comes out. If they can cough forcefully, let them keep coughing. If they become unresponsive, start CPR.\n\nFor education only. Not medical advice. If you are worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- American Red Cross: Adult/Child Choking: https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking\n- American Heart Association: What to do if someone is choking and when to start CPR: https://www.heart.org/en/news/2026/01/20/cpr-and-knowing-how-to-help-someone-choking-could-prevent-a-heart-crisis\n- NHS 111 Wales: Choking: https://111.wales.nhs.uk/encyclopaedia/ch/article/choking\n- Mayo Clinic: Choking first aid: https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637\n- MedlinePlus: Choking, adult or child over 1 year: https://medlineplus.gov/ency/article/000049.htm\n- Cleveland Clinic: Epiglottis: https://my.clevelandclinic.org/health/body/24278-epiglottis\n- MedlinePlus: Epiglottis: https://medlineplus.gov/ency/imagepages/19595.htm\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #choking #firstaid",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "choking",
+      "first aid",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "back blows"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2026-12-30T00:12:34"
+  }
+}

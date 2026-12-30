@@ -1,0 +1,327 @@
+{
+  "tanggal": "2026-12-30",
+  "slot": 2,
+  "jam": "21:00",
+  "topic": "skip-sleep",
+  "title": "WHEN YOU SKIP SLEEP",
+  "music": {
+    "mood": "calm"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "head",
+        "zoom": 0.7
+      },
+      "face": "calm",
+      "breath": "normal"
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "brain",
+        "zoom": 0.9
+      },
+      "focus": [
+        "brain"
+      ],
+      "labels": [
+        {
+          "text": [
+            "ADENOSINE BUILDS UP",
+            "WHILE YOU'RE AWAKE"
+          ],
+          "anchor": "brain",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "A SLEEPY SIGNAL"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 1.0
+        },
+        {
+          "text": [
+            "SLEEP PRESSURE RISES"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "bottom",
+          "t": 2.6
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.1
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "NO SLEEP TONIGHT?",
+            "THE SIGNAL KEEPS GROWING"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "brain",
+        "zoom": 1.0
+      },
+      "focus": [
+        "brain"
+      ],
+      "face": "wince",
+      "effects": [
+        {
+          "id": "nerve_pulse",
+          "path": "axon",
+          "dir": "up",
+          "k": 0.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "SLOWER REACTIONS",
+            "MORE MISTAKES"
+          ],
+          "anchor": "brain",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "forehead",
+        "zoom": 1.0
+      },
+      "focus": [
+        "brain"
+      ],
+      "face": "wince",
+      "labels": [
+        {
+          "text": [
+            "HARDER TO FOCUS",
+            "AND REMEMBER"
+          ],
+          "anchor": "brain",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "amygdala",
+        "zoom": 1.0
+      },
+      "focus": [
+        "brain"
+      ],
+      "labels": [
+        {
+          "text": [
+            "MOOD CAN DIP TOO",
+            "IRRITABLE OR ANXIOUS"
+          ],
+          "anchor": "amygdala",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 1
+        },
+        {
+          "id": "caffeine",
+          "t": 1.4,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CAFFEINE BLOCKS",
+            "ADENOSINE RECEPTORS"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 1.6
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "head",
+        "zoom": 0.7
+      },
+      "face": "closed",
+      "breath": "slow",
+      "props": [
+        {
+          "id": "pillow",
+          "at": "head",
+          "act": "enter"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "SLEEP CLEARS",
+            "THE ADENOSINE"
+          ],
+          "anchor": "head",
+          "slot": "top",
+          "t": 1.2
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "YOUR BRAIN NEEDS SLEEP",
+    "lines": [
+      "Adults aged 18-60 need 7+ hours a night.",
+      "Sleep lowers adenosine again.",
+      "Caffeine blocks the signal, it is not sleep.",
+      "Trouble sleeping? Talk to a doctor."
+    ]
+  },
+  "sources": [
+    {
+      "name": "NHLBI: Sleep Deprivation and Deficiency, health effects",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"
+    },
+    {
+      "name": "Cleveland Clinic: 13 Effects of Sleep Deprivation",
+      "url": "https://health.clevelandclinic.org/happens-body-dont-get-enough-sleep"
+    },
+    {
+      "name": "PubMed: Adenosine, caffeine, and performance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24549722/"
+    },
+    {
+      "name": "PubMed: Adenosine, caffeine, and sleep-wake regulation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35575450/"
+    },
+    {
+      "name": "CDC: About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html"
+    },
+    {
+      "name": "CDC MMWR: Prevalence of Healthy Sleep Duration among Adults",
+      "url": "https://www.cdc.gov/mmwr/volumes/65/wr/mm6506a1.htm"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Adenosine builds up in the brain while you are awake (sleep pressure) and falls during sleep.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "Sleep-deprived people have slower reaction times, make more mistakes and find it harder to focus.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Lack of sleep makes it harder to remember and think clearly.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Lack of sleep can affect mood: feeling irritable or anxious.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Caffeine blocks adenosine receptors and eases the effects of sleep loss on alertness and attention.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "Adults aged 18-60 need 7 or more hours of sleep per night.",
+      "sources": [
+        4,
+        5
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Skip Sleep: What Happens Inside Your Body #shorts",
+    "description": "What happens in your brain when you skip sleep, in 3D: adenosine builds up, sleep pressure rises, reactions slow, focus and mood dip, and caffeine blocks the signal.\n\nMost adults aged 18-60 need 7 or more hours of sleep a night.\n\nFor education only. Not medical advice. If you are worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- NHLBI: Sleep Deprivation and Deficiency, health effects: https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects\n- Cleveland Clinic: 13 Effects of Sleep Deprivation: https://health.clevelandclinic.org/happens-body-dont-get-enough-sleep\n- PubMed: Adenosine, caffeine, and performance: https://pubmed.ncbi.nlm.nih.gov/24549722/\n- PubMed: Adenosine, caffeine, and sleep-wake regulation: https://pubmed.ncbi.nlm.nih.gov/35575450/\n- CDC: About Sleep: https://www.cdc.gov/sleep/about/index.html\n- CDC MMWR: Prevalence of Healthy Sleep Duration among Adults: https://www.cdc.gov/mmwr/volumes/65/wr/mm6506a1.htm\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #sleep #brain",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "sleep",
+      "brain",
+      "adenosine",
+      "anatomy",
+      "human body",
+      "3d animation"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2026-12-30T00:12:34"
+  }
+}

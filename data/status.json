@@ -192,14 +192,14 @@
       "t": "2026-12-30T06:05:44+07:00"
     },
     "in_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "kerja",
+      "aktivitas": "Riset topik",
+      "t": "2026-12-30T07:10:50+07:00"
     },
     "in_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-30T06:05:44+07:00"
+      "status": "selesai",
+      "aktivitas": "Naskah 2026-12-30 siap",
+      "t": "2026-12-30T07:12:41+07:00"
     },
     "in_animator": {
       "status": "idle",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-30T07:12:41+07:00",
+      "agen": "in_penulis",
+      "pesan": "Naskah 2026-12-30 siap"
+    },
+    {
+      "t": "2026-12-30T07:10:50+07:00",
+      "agen": "in_riset",
+      "pesan": "Riset topik"
+    },
     {
       "t": "2026-12-30T06:26:41+07:00",
       "agen": "studio",
@@ -507,18 +517,8 @@
       "t": "2026-12-29T10:10:17+07:00",
       "agen": "mh_riset",
       "pesan": "4 ide riset 29 Des"
-    },
-    {
-      "t": "2026-12-29T10:10:17+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset tren horor 29 Des"
-    },
-    {
-      "t": "2026-12-29T07:38:55+07:00",
-      "agen": "studio",
-      "pesan": "1/1 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-30T06:26:41+07:00",
+  "updated_at": "2026-12-30T07:12:41+07:00",
   "kesimpulan_t": "2026-12-30T06:11:17+07:00"
 }
