@@ -56,9 +56,9 @@
       "t": "2026-12-30T06:11:16+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 3 video untuk 2026-12-31",
-      "t": "2026-12-31T04:10:20+07:00"
+      "status": "selesai",
+      "aktivitas": "3/3 video jadi, siap di Hasil",
+      "t": "2026-12-31T04:28:38+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -217,6 +217,26 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T04:28:38+07:00",
+      "agen": "asisten",
+      "pesan": "3/3 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2026-12-31T04:22:47+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 3/3: Wanita Sufi Eps 6: Lamaran Ditolak"
+    },
+    {
+      "t": "2026-12-31T04:16:28+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/3: Wanita Sufi Eps 5: Cinta yang Buka"
+    },
+    {
+      "t": "2026-12-31T04:10:23+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/3: Wanita Sufi Eps 4: Malu Meminta Du"
+    },
     {
       "t": "2026-12-31T04:10:20+07:00",
       "agen": "asisten",
@@ -496,28 +516,8 @@
       "t": "2026-12-30T06:11:17+07:00",
       "agen": "narator",
       "pesan": "5 naskah reel selesai"
-    },
-    {
-      "t": "2026-12-30T06:11:16+07:00",
-      "agen": "strategist",
-      "pesan": "10 topik diurutkan, hook siap"
-    },
-    {
-      "t": "2026-12-30T06:10:44+07:00",
-      "agen": "strategist",
-      "pesan": "Ranking skor viral & jam posting"
-    },
-    {
-      "t": "2026-12-30T06:10:44+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 14 dibuang"
-    },
-    {
-      "t": "2026-12-30T06:07:52+07:00",
-      "agen": "detektif",
-      "pesan": "Cek 2 sumber tiap kandidat"
     }
   ],
-  "updated_at": "2026-12-31T04:10:20+07:00",
+  "updated_at": "2026-12-31T04:28:38+07:00",
   "kesimpulan_t": "2026-12-31T04:08:23+07:00"
 }

@@ -317,7 +317,11 @@
           "nama": "Sindonews Kalam: Rabi'ah Al-Adawiyah, Sang Guru Tokoh-Tokoh Sufi Dunia",
           "url": "https://kalam.sindonews.com/read/92310/72/rabiah-al-adawiyah-sang-guru-tokoh-tokoh-sufi-dunia-1594044466"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-01-wanita-sufi-eps-4-malu-meminta-dunia-kep.mp4",
+      "poster": "video/sirah/2026-12-31/01-wanita-sufi-eps-4-malu-meminta-dunia-kep.jpg",
+      "video_durasi": 85.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 5,
@@ -658,7 +662,11 @@
           "nama": "Wikiquote: Rabia of Basra",
           "url": "https://en.wikiquote.org/wiki/Rabia_of_Basra"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-02-wanita-sufi-eps-5-cinta-yang-bukan-karen.mp4",
+      "poster": "video/sirah/2026-12-31/02-wanita-sufi-eps-5-cinta-yang-bukan-karen.jpg",
+      "video_durasi": 90.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 6,
@@ -989,7 +997,11 @@
           "nama": "About Film: Of Torch and Water (ulasan Margaret Smith)",
           "url": "https://aboutfilm.wordpress.com/2007/04/30/of-torch-and-water/"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.mp4",
+      "poster": "video/sirah/2026-12-31/03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.jpg",
+      "video_durasi": 88.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
