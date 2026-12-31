@@ -32,14 +32,14 @@
       "t": "2027-01-01T06:16:13+07:00"
     },
     "narator": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis naskah 5 reel",
+      "t": "2027-01-01T06:18:17+07:00"
     },
     "copywriter": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "Tulis caption 10 konten",
+      "t": "2027-01-01T06:18:17+07:00"
     },
     "qc": {
       "status": "idle",
@@ -52,9 +52,9 @@
       "t": "2027-01-01T06:05:58+07:00"
     },
     "strategist": {
-      "status": "kerja",
-      "aktivitas": "Ranking topik dan susun hook",
-      "t": "2027-01-01T06:16:13+07:00"
+      "status": "selesai",
+      "aktivitas": "10 topik diurutkan, hook siap",
+      "t": "2027-01-01T06:18:17+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -62,9 +62,9 @@
       "t": "2027-01-01T06:05:58+07:00"
     },
     "affiliate": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "Pilih produk katalog tiap konten",
+      "t": "2027-01-01T06:18:17+07:00"
     },
     "editor": {
       "status": "idle",
@@ -218,6 +218,26 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T06:18:17+07:00",
+      "agen": "affiliate",
+      "pesan": "Pilih produk katalog tiap konten"
+    },
+    {
+      "t": "2027-01-01T06:18:17+07:00",
+      "agen": "copywriter",
+      "pesan": "Tulis caption 10 konten"
+    },
+    {
+      "t": "2027-01-01T06:18:17+07:00",
+      "agen": "narator",
+      "pesan": "Tulis naskah 5 reel"
+    },
+    {
+      "t": "2027-01-01T06:18:17+07:00",
+      "agen": "strategist",
+      "pesan": "10 topik diurutkan, hook siap"
+    },
     {
       "t": "2027-01-01T06:16:13+07:00",
       "agen": "strategist",
@@ -497,28 +517,8 @@
       "t": "2026-12-31T06:24:31+07:00",
       "agen": "studio",
       "pesan": "Render video 5/10: Film animasi Valorant dari studio "
-    },
-    {
-      "t": "2026-12-31T06:21:48+07:00",
-      "agen": "studio",
-      "pesan": "Render video 4/10: MPL ID Season 19 belum punya jadwa"
-    },
-    {
-      "t": "2026-12-31T06:19:44+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Dugaan celah keamanan Roblox di Wi"
-    },
-    {
-      "t": "2026-12-31T06:17:50+07:00",
-      "agen": "studio",
-      "pesan": "Render video 2/10: Sauron jadi boss Fortnite 31 Desem"
-    },
-    {
-      "t": "2026-12-31T06:14:49+07:00",
-      "agen": "studio",
-      "pesan": "Render video 1/10: PS Plus Januari 2027 bagi empat ga"
     }
   ],
-  "updated_at": "2027-01-01T06:16:13+07:00",
+  "updated_at": "2027-01-01T06:18:17+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
