@@ -211,6 +211,11 @@ Urutan kisah Nabi: Eps N−1 ada di `youtube_tayang.json` atau terjadwal/terbit 
    6. `bos`: menutup rapat: kendala yang perlu keputusan user (atau "tidak ada kendala"), lalu "Rapat selesai,
       silakan kembali bekerja."
    Aplikasi memutar notulen ini sebagai animasi rapat di Kantor 3D dan menampilkannya di tab Rapat.
+9. **Pemicu suara siang** (31 Des 2026; WAJIB di jadwal 13:30 WIB, setiap hari, walaupun tidak ada yang dijadwalkan):
+   tulis `data/pemicu.json` = `{"t": "<TZ=Asia/Jakarta date -Iseconds>", "oleh": "kurir"}` dan sertakan di
+   `tools/publish.sh` SEBELUM 14:00 WIB. Push file ini memicu `render-dracin.yml` dan `render-dokumenter.yml` (suara hanya
+   13:00–14:59 WIB; cron GitHub telat berjam-jam). Jangan ubah file ini di jadwal pagi atau sore.
+
 
 ## Glitchplay Kids (user, 3 Des 2026; aturan tim di ROUTINE_GLITCHPLAY_KIDS.md)
 

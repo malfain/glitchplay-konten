@@ -13,8 +13,9 @@ Cerita, nama, dan tokoh orisinal; tanpa orang/merek nyata.
 | Kamis, Jumat, Sabtu, Minggu 13:50 WIB | `dc_suara` Nanda + `dc_animator` Bayu | `.github/workflows/render-dracin.yml`: suara Gemini **Flash** (tepat 2 request) setelah konten harian beres, render 9:16 |
 | Kamis, Jumat, Sabtu, Minggu (jadwal Kurir) | `dc_editor` Mira | cek frame lalu jadwalkan **20:00 WIB** (bagian "Glitchplay Dracin" di `POSTDUN.md`) |
 
-Maksimal **satu** episode yang menunggu suara. Kalau `dracin-<NN>` terakhir belum punya `video`, penulis TIDAK menulis
-episode baru. Senin–Rabu tidak ada suara/render/tayang Dracin (kuota Flash dipakai konten harian, Mistis, Walisongo).
+Maksimal **dua** episode yang belum punya `video` (31 Des 2026: naskah ditulis pagi, episode hari itu baru disuarakan
+siang, jadi satu episode yang menunggu itu normal). Kalau sudah ada dua, penulis TIDAK menulis episode baru. Suara dipicu
+Kurir 13:30 WIB lewat `data/pemicu.json` (cron GitHub telat berjam-jam). Senin–Rabu tidak ada suara/render/tayang Dracin (kuota Flash dipakai konten harian, Mistis, Walisongo).
 
 ## Penulis (`dc_penulis`, Rabu/Kamis/Jumat/Sabtu)
 

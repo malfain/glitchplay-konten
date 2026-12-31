@@ -11,7 +11,13 @@
 name: Render Dokumenter
 
 on:
+  # data/pemicu.json is pushed by the 13:30 WIB Kurir run (POSTDUN.md step 9): GitHub's cron ran 5-8 hours late every
+  # day (26-30 Des 2026), so the 13:00-14:59 WIB voice window was always missed. The crons are only a fallback.
+  push:
+    branches: [main]
+    paths: ["data/pemicu.json"]
   schedule:
+    - cron: "27 0 * * 1-4"  # early on purpose: a late run may still land in the voice window
     - cron: "45 6 * * *"    # 13:45 WIB: voice parts from the quota the dailies left over (Mon–Thu) + render when complete
     - cron: "15 13 * * *"   # 20:15 WIB: render when complete (never Gemini: suara_hari = 0 outside 13:00–14:59 WIB)
   workflow_dispatch:
