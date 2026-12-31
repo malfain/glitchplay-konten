@@ -142,9 +142,9 @@
       "t": "2026-12-31T10:10:42+07:00"
     },
     "mh_studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus jadi: Batu yang Menangis",
+      "t": "2026-12-31T10:45:48+07:00"
     },
     "mh_editor": {
       "status": "selesai",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T10:45:48+07:00",
+      "agen": "mh_studio",
+      "pesan": "Berkas Kasus jadi: Batu yang Menangis"
+    },
+    {
+      "t": "2026-12-31T10:12:44+07:00",
+      "agen": "mh_studio",
+      "pesan": "Render Berkas Kasus: Batu yang Menangis"
+    },
     {
       "t": "2026-12-31T10:10:42+07:00",
       "agen": "mh_editor",
@@ -507,18 +517,8 @@
       "t": "2026-12-31T00:03:49+07:00",
       "agen": "in_animator",
       "pesan": "Inside 2026-12-30-2 siap dijadwalkan: WHEN YOU SKIP SLEEP"
-    },
-    {
-      "t": "2026-12-30T23:23:54+07:00",
-      "agen": "in_animator",
-      "pesan": "Render Inside 2026-12-30-2: WHEN YOU SKIP SLEEP"
-    },
-    {
-      "t": "2026-12-30T23:23:54+07:00",
-      "agen": "in_animator",
-      "pesan": "Inside 2026-12-30-1 siap dijadwalkan: WHEN YOU CHOKE"
     }
   ],
-  "updated_at": "2026-12-31T10:10:42+07:00",
+  "updated_at": "2026-12-31T10:45:48+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
