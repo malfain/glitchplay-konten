@@ -314,9 +314,9 @@ Data: `data/drama/dracin-<NN>.json`; daftar aplikasi `data/drama/index.json` (`p
 - **Lolos** → `upload-media` (url `video`, `width: 1080`, `height: 1920`, `duration_ms` = `durasi` × 1000),
   `create-post` `action: "schedule"`, `content_type: "youtube_short"`, `content` = `youtube.deskripsi`,
   `options: {title: youtube.judul, privacy: "public", made_for_kids: false}`, tags
-  `["glitchplay dracin", "sistem triliuner", "eps N"]`, **20:00 WIB** pada hari **Jumat/Sabtu/Minggu** pertama ≥ hari ini
+  `["glitchplay dracin", "sistem triliuner", "eps N"]`, **20:00 WIB** pada hari **Kamis/Jumat/Sabtu/Minggu** pertama ≥ hari ini
   yang belum punya post Dracin (maks 1 per hari, episode berurutan; video yang jadi di hari lain menunggu slot berikutnya;
-  kalau 20:00 hari itu tinggal < 20 menit, pakai slot Jumat/Sabtu/Minggu berikutnya).
+  kalau 20:00 hari itu tinggal < 20 menit, pakai slot Kamis–Minggu berikutnya).
 - Catat `postdun` {post, channel, status: "terjadwal", jam, media} di file episode, lalu `python3 tools/drama_index.py`.
 - **Gagal** → `status: "perlu dicek"` + `alasan`, tulis pesan Rapat dari `bos` (data/rapat/pesan/). Render ulang tanpa
   Gemini: hapus `video/thumb/durasi/status` (maks 2×, lalu lapor). Render error (`agents.dc_animator.status` = error di

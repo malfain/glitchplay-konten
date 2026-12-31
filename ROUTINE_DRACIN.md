@@ -4,19 +4,19 @@ Channel drama "Sistem" berseri gaya 2D flat (skill `drama-2d-flat-suara-hati`), 
 (user, 26 Des 2026). Semua otomatis (user: "otomatis aja"): naskah → suara → render → cek → jadwal, tanpa menunggu user.
 Cerita, nama, dan tokoh orisinal; tanpa orang/merek nyata.
 
-## Jadwal (user, 26 Des 2026: hanya Jumat, Sabtu, Minggu)
+## Jadwal (user, 26 Des 2026: Jumat–Minggu; 31 Des 2026: + Kamis = 4 episode/minggu)
 
 | Hari | Siapa | Tugas |
 |---|---|---|
-| Kamis, Jumat, Sabtu | `dc_riset` Kirana + `dc_penulis` Dafa | tulis `data/drama/dracin-<NN>.json` untuk tayang besok |
+| Rabu, Kamis, Jumat, Sabtu | `dc_riset` Kirana + `dc_penulis` Dafa | tulis `data/drama/dracin-<NN>.json` untuk tayang besok |
 | setelah penulis | `dc_sound` Gilang (Penata Suara) | `tools/dracin_suara.py cari --ep <file>` → lengkapi pustaka suara |
-| Jumat, Sabtu, Minggu 13:50 WIB | `dc_suara` Nanda + `dc_animator` Bayu | `.github/workflows/render-dracin.yml`: suara Gemini **Flash** (tepat 2 request) setelah konten harian beres, render 9:16 |
-| Jumat, Sabtu, Minggu (jadwal Kurir) | `dc_editor` Mira | cek frame lalu jadwalkan **20:00 WIB** (bagian "Glitchplay Dracin" di `POSTDUN.md`) |
+| Kamis, Jumat, Sabtu, Minggu 13:50 WIB | `dc_suara` Nanda + `dc_animator` Bayu | `.github/workflows/render-dracin.yml`: suara Gemini **Flash** (tepat 2 request) setelah konten harian beres, render 9:16 |
+| Kamis, Jumat, Sabtu, Minggu (jadwal Kurir) | `dc_editor` Mira | cek frame lalu jadwalkan **20:00 WIB** (bagian "Glitchplay Dracin" di `POSTDUN.md`) |
 
 Maksimal **satu** episode yang menunggu suara. Kalau `dracin-<NN>` terakhir belum punya `video`, penulis TIDAK menulis
-episode baru. Senin–Kamis tidak ada suara/render/tayang Dracin (kuota Flash dipakai konten harian, Mistis, Walisongo).
+episode baru. Senin–Rabu tidak ada suara/render/tayang Dracin (kuota Flash dipakai konten harian, Mistis, Walisongo).
 
-## Penulis (`dc_penulis`, Kamis/Jumat/Sabtu)
+## Penulis (`dc_penulis`, Rabu/Kamis/Jumat/Sabtu)
 
 1. Baca `data/drama/seri-sistem-triliuner.json` (peta Season 1, beat per episode) dan episode sebelumnya (lanjutkan dari
    cliffhanger-nya). Episode berikutnya = nomor terbesar + 1.

@@ -14,8 +14,8 @@ name: Render Dracin
 
 on:
   schedule:
-    - cron: "50 6 * * 5,6,0"   # 13:50 WIB Fri, Sat, Sun
-    - cron: "15 13 * * 5,6,0"  # 20:15 WIB Fri, Sat, Sun (render only)
+    - cron: "50 6 * * 4,5,6,0"   # 13:50 WIB Thu, Fri, Sat, Sun (user, 31 Des 2026: + Kamis)
+    - cron: "15 13 * * 4,5,6,0"  # 20:15 WIB Thu–Sun (render only)
   workflow_dispatch:
 
 permissions:
@@ -54,7 +54,7 @@ jobs:
               items = []
           harian = sum(1 for i in items if i.get("video")) >= 5
           # Gemini only Fri/Sat/Sun 13:00–14:59 WIB, after the dailies rendered, before the 15:00 quota reset
-          suara = wib.weekday() in (4, 5, 6) and 13 <= wib.hour < 15 and harian
+          suara = wib.weekday() in (3, 4, 5, 6) and 13 <= wib.hour < 15 and harian
           if todo and not suara:  # outside the voice window: only worth a runner when both voices are already in the release
               import subprocess, os
               tag = os.path.basename(todo)[:-5]

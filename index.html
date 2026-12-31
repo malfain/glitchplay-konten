@@ -714,10 +714,10 @@ const AGENTS = {
   mh_editor:  { orang: "Sekar", nama: "Editor & Publikasi Mistis", peran: "Cek & Jadwal Glitchplay Mistis", emoji: "🌙", tugas: "Memeriksa aturan (fiksi, tanpa gore, tanpa klaim kisah nyata, tidak menyinggung agama) lalu menjadwalkan ke YouTube Glitchplay Mistis; video & caption TikTok disiapkan untuk diunggah manual oleh user." },
   dc_riset:   { orang: "Kirana", nama: "Peneliti Tren Dracin", peran: "Riset Cerita Dracin", emoji: "🔍", tugas: "Memantau trope drama China 'Sistem' yang sedang ramai (menantu dihina, balas dendam, sistem triliuner) dan menyiapkan bahan alur per arc tanpa menjiplak cerita orang." },
   dc_penulis: { orang: "Dafa", nama: "Penulis Naskah Dracin", peran: "Naskah Sistem Triliuner", emoji: "✍️", tugas: "Menulis naskah tiap episode (±90–110 detik) dengan hook flash-forward di detik pertama, TANPA rekap 'di episode kemarin', dialog serius ala dracin asli, dan cliffhanger 'BERSAMBUNG'." },
-  dc_suara:   { orang: "Nanda", nama: "Sutradara Suara", peran: "Suara Gemini Dracin", emoji: "🎙️", tugas: "Menyuarakan tiap episode secara otomatis dengan TEPAT 2 request Gemini Flash multi-speaker (Raka+Sistem, lawan bicara), hanya Jumat–Minggu sekitar 13:50 WIB dari sisa kuota setelah konten harian beres; suara di-cache sehingga render ulang tidak memakai kuota." },
+  dc_suara:   { orang: "Nanda", nama: "Sutradara Suara", peran: "Suara Gemini Dracin", emoji: "🎙️", tugas: "Menyuarakan tiap episode secara otomatis dengan TEPAT 2 request Gemini Flash multi-speaker (Raka+Sistem, lawan bicara), hanya Kamis–Minggu sekitar 13:50 WIB dari sisa kuota setelah konten harian beres; suara di-cache sehingga render ulang tidak memakai kuota." },
   dc_animator:{ orang: "Bayu", nama: "Animator 2D Dracin", peran: "Animasi & Render Dracin", emoji: "🎨", tugas: "Menggerakkan tokoh vektor 2D flat (Raka, Nadia, Bu Ratih, Pak Surya, dll.), latar blur, kartu judul hook, gelembung suara Sistem, lalu merender 9:16." },
   dc_sound:   { orang: "Gilang", nama: "Penata Suara Dracin", peran: "Backsound & SFX Dracin", emoji: "🎧", tugas: "Mencari backsound dan efek suara rekaman asli yang legal (CC0/CC BY/Pixabay) untuk tiap episode sesuai adegan dan suasana, menjaga pustaka suara, memastikan musik tidak diulang di episode berturut-turut, dan menulis kredit musik di deskripsi." },
-  dc_editor:  { orang: "Mira", nama: "Editor & Publikasi Dracin", peran: "Cek & Jadwal Glitchplay Dracin", emoji: "🎬", tugas: "Memeriksa sendiri setiap frame (wajah cocok dengan suara, tidak ada teks menutupi wajah), sound rekaman asli, dan kredit musik CC BY di deskripsi, lalu otomatis menjadwalkan Short ke YouTube Glitchplay Dracin lewat Postdun setiap Jumat, Sabtu, dan Minggu pukul 20:00 WIB (maks 1 per hari) tanpa menunggu persetujuan user." },
+  dc_editor:  { orang: "Mira", nama: "Editor & Publikasi Dracin", peran: "Cek & Jadwal Glitchplay Dracin", emoji: "🎬", tugas: "Memeriksa sendiri setiap frame (wajah cocok dengan suara, tidak ada teks menutupi wajah), sound rekaman asli, dan kredit musik CC BY di deskripsi, lalu otomatis menjadwalkan Short ke YouTube Glitchplay Dracin lewat Postdun setiap Kamis, Jumat, Sabtu, dan Minggu pukul 20:00 WIB (maks 1 per hari) tanpa menunggu persetujuan user." },
   in_riset:   { orang: "Salsa", nama: "Peneliti Medis Inside", peran: "Riset & Cek Fakta Anatomi", emoji: "🔬", tugas: "Memilih topik 'WHEN YOU …' yang aman dari antrean, lalu memverifikasi setiap fakta di minimal 2 sumber medis tepercaya (AHA, Red Cross, WHO, NHS, Mayo Clinic, Cleveland Clinic, MedlinePlus/NIH, CDC) dengan URL asli; P3K harus sesuai panduan AHA/Red Cross terbaru." },
   in_penulis: { orang: "Adit", nama: "Penulis Inside", peran: "Naskah Anatomi 3D (EN)", emoji: "🫀", tugas: "Setiap pagi menulis episode Glitchplay Inside hari ini sebagai data: beat kamera, organ yang disorot, efek, props, label bahasa Inggris (≤ 24 huruf, kapital), kartu akhir, judul & deskripsi YouTube dengan sumber dan disclaimer, lalu lolos tools/inside_check.py." },
   in_animator:{ orang: "Fikri", nama: "Animator 3D Inside", peran: "Render Anatomi 3D", emoji: "🎥", tugas: "Merender episode Glitchplay Inside dari pustaka 3D (sistem organ, stasiun mikro, efek, props) di server GitHub setiap 14:30 WIB (ulang 17:30), tanpa narasi dan tanpa kuota Gemini." },
@@ -1110,7 +1110,7 @@ async function renderHasilHarian(date) {
 
 /* ---------- Glitchplay Dracin (data/drama/index.json from tools/drama_index.py: one entry per episode, newest first) ---------- */
 async function renderDracin() {
-  $("#hasilSub").textContent = "Channel Glitchplay Dracin: drama Sistem 2D berseri (Sistem Triliuner). YouTube Shorts dicek dan dijadwalkan otomatis lewat Postdun, tayang Jumat–Minggu pukul 20:00 WIB.";
+  $("#hasilSub").textContent = "Channel Glitchplay Dracin: drama Sistem 2D berseri (Sistem Triliuner). YouTube Shorts dicek dan dijadwalkan otomatis lewat Postdun, tayang Kamis–Minggu pukul 20:00 WIB.";
   const sel = $("#day"), list = $("#list");
   $("#delAll").hidden = true;
   let idx = null;
@@ -1128,9 +1128,9 @@ async function renderDracin() {
     const st = pd.status === "tayang" ? `<a class="t2" style="color:var(--green)" href="${esc(pd.url || "#")}" target="_blank" rel="noopener">▶️ Sudah tayang ${esc(fmtTime(pd.jam))} WIB ✓</a>`
       : pd.status === "terjadwal" ? `<span class="t2" style="color:var(--green)">📅 YouTube terjadwal ${esc(fmtTime(pd.jam))} WIB${pd.jam ? " · " + esc(fmtShort(pd.jam.slice(0, 10))) : ""} ✓</span>`
       : v.status === "perlu dicek" ? `<span class="t2" style="color:var(--red)">⚠️ Perlu dicek${v.alasan ? ": " + esc(v.alasan) : ""}</span>`
-      : v.video ? '<span class="t2">📤 Siap · tayang Jumat–Minggu 20:00 WIB</span>'
+      : v.video ? '<span class="t2">📤 Siap · tayang Kamis–Minggu 20:00 WIB</span>'
       : v.status === "dirender" ? '<span class="t2">🎬 Suara jadi · sedang dirender</span>'
-      : `<span class="t2">✍️ Naskah${v.cek === "lolos" ? " lolos cek · menunggu jadwal suara (Jumat–Minggu)" : " · sedang ditulis"}</span>`;
+      : `<span class="t2">✍️ Naskah${v.cek === "lolos" ? " lolos cek · menunggu jadwal suara (Kamis–Minggu)" : " · sedang ditulis"}</span>`;
     el.innerHTML = `<div class="item-head"><div class="tags"><span class="platform yt">Glitchplay Dracin</span><span class="t2">🎬 ${esc(v.seri || "Drama")} · Eps ${esc(v.episode ?? "?")}</span>${st}${v.durasi ? `<span class="t2">±${Math.round(v.durasi)} dtk</span>` : ""}</div><h4>${esc(v.judul || "")}</h4><p class="muted small">Short 9:16 · cerita fiksi</p></div>`;
     const box = document.createElement("div");
     const thumb = typeof v.thumb === "string" ? v.thumb : "";
