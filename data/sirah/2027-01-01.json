@@ -1,0 +1,1208 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "episode": 7,
+      "musim": 4,
+      "judul_episode": "Malam Terakhir Rabi'ah",
+      "judul": "Wanita Sufi Eps 7: Malam Terakhir Rabi'ah",
+      "hook": {
+        "judul": "Permintaan Terakhir Rabi'ah tentang Kafannya",
+        "tiga_detik": "Menjelang wafat, ia minta kematiannya tidak dikabarkan.",
+        "layar": "JANGAN KABARKAN KEMATIANKU",
+        "visual": "A single candle dimming in a quiet dark room, soft moonlight at the window"
+      },
+      "judul_alternatif": [
+        "Pesan Terakhir Rabi'ah kepada Pelayannya",
+        "Kenapa Rabi'ah Minta Wafatnya Dirahasiakan?",
+        "Dua Kota, Satu Nama: Di Mana Makam Rabi'ah?",
+        "Jubah Ibadah yang Menjadi Kafan Rabi'ah"
+      ],
+      "hook_alternatif": [
+        "Kafannya bukan kain baru, melainkan jubah ibadahnya.",
+        "Di mana sebenarnya Rabi'ah dimakamkan?",
+        "Apa pesan terakhir seorang ahli ibadah?",
+        "Dua kota disebut sebagai tempat makamnya."
+      ],
+      "hook_layar": "JANGAN KABARKAN KEMATIANKU",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: permintaan menjelang wafat",
+          "visual": "Ajal",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "KEMATIANNYA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:20",
+          "narasi": "Sambungan dan penutur kisah",
+          "visual": "Malam, kitab, wadah",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "SEJARAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "pan lembut"
+        },
+        {
+          "waktu": "0:20-0:48",
+          "narasi": "Wasiat dan rahasia kafannya",
+          "visual": "Ajal, wadah, tasbih, bintang",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "AJAL",
+            "JUBAHNYA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom in"
+        },
+        {
+          "waktu": "0:48-1:07",
+          "narasi": "Renungan QS. Az-Zumar: 42",
+          "visual": "Bintang, quran, jam",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "NYAWA"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "kartu ayat fade in"
+        },
+        {
+          "waktu": "1:07-1:34",
+          "narasi": "Dua pendapat: tahun wafat dan makam",
+          "visual": "Jam, kitab, madinah, makam, gurun, telaga",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "WAFAT",
+            "BASHRAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "pan lembut"
+        },
+        {
+          "waktu": "1:34-1:51",
+          "narasi": "Hikmah, amalan, teaser Eps 8",
+          "visual": "Mizan, quran, bintang, malam",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "AMAL"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KEMATIANNYA",
+        "SEJARAH",
+        "AJAL",
+        "JUBAHNYA",
+        "NYAWA",
+        "WAFAT",
+        "BASHRAH",
+        "AMAL"
+      ],
+      "alasan_menarik": "Wasiat yang sangat sederhana dari tokoh yang sangat terkenal menciptakan kontras yang menyentuh, lalu pertanyaan soal makam menjaga rasa penasaran sampai akhir.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi. (1) Wasiat menjelang wafat (tidak mengumumkan kematian, dikafani jubah bulu yang dipakai shalat malam) dan kafan jubah + kerudung wol: dituturkan 'Abdah binti Abi Syawwal, ada di Shifat ash-Shafwah (Ibnu al-Jauzi) dan Wafayat al-A'yan (Ibnu Khallikan); isi dicek dua kali lewat WebSearch, redaksi Arab lengkap tidak terbuka sehingga disampaikan sebagai kalimat tidak langsung. (2) Tahun wafat diperselisihkan: 180 H (adz-Dzahabi, Siyar), 185 H (dinukil Ibnu Khallikan; Ibnu Katsir), 135 H (Ibnu al-Jauzi, dinilai jauh oleh sejumlah penulis; tidak disebut di naskah). (3) Makam diperselisihkan: Baitul Maqdis (Ibnu Khallikan, Ibnu Katsir) dan Bashrah (Yaqut al-Hamawi, menilai makam di Baitul Maqdis milik Rabi'ah lain); tidak divonis. (4) QS Az-Zumar: 42 dikaitkan oleh tim, bukan ucapan Rabi'ah, dan itu dikatakan di naskah. DITINGGALKAN: mimpi 'Abdah setelah wafat, dialog malaikat dan suara gaib (hagiografi 'Aththar), tuduhan soal akidah. Judul 'Malam Terakhir' hanya judul: tidak ada sumber yang menyebut waktu wafatnya malam hari, dan naskah tidak menyatakannya.",
+      "skor_viral": 8,
+      "jam_posting": "04:45",
+      "komentar_pin": "Kalau boleh memilih, amal apa yang paling ingin kamu bawa pulang nanti? Tulis di komentar.",
+      "naskah_vo": [
+        "Menjelang wafat, ia minta kematiannya tidak dikabarkan.",
+        "Ini kisah Rabi'ah al-'Adawiyah rahimahallah, episode tujuh.",
+        "Di episode sebelumnya, kita memisahkan sejarah dari legenda tentang beliau.",
+        "Kali ini, kisah wafatnya tercatat dalam kitab-kitab biografi.",
+        "Penuturnya 'Abdah binti Abi Syawwal, wanita yang melayani beliau.",
+        "Kisahnya dimuat Ibnu al-Jauzi dan Ibnu Khallikan.",
+        "Ketika ajal mendekat, Rabi'ah memanggil 'Abdah.",
+        "Beliau berpesan agar kematiannya tidak diumumkan kepada siapa pun.",
+        "Lalu ada satu permintaan lagi, tentang kain kafannya.",
+        "Bukan kain baru, bukan pula kain yang mahal.",
+        "Beliau minta dikafani dengan jubahnya sendiri, jubah bulu yang sederhana.",
+        "Jubah itulah yang beliau pakai shalat malam, saat orang-orang terlelap.",
+        "'Abdah pun mengafani beliau dengan jubah itu, dan kerudung wolnya.",
+        "Pakaian ibadahnya menjadi pakaian terakhirnya.",
+        "Semasa hidup, beliau sering menegur jiwanya agar tidak terlena dalam tidur.",
+        "Kita jadi teringat firman Allah dalam Surah Az-Zumar ayat empat puluh dua.",
+        "Allah menggenggam nyawa saat kematian, dan nyawa yang belum mati saat tidurnya.",
+        "Ayat ini kami kaitkan sebagai renungan, bukan ucapan Rabi'ah.",
+        "Kapan beliau wafat? Para ulama berbeda pendapat.",
+        "Adz-Dzahabi menyebut tahun seratus delapan puluh Hijriah.",
+        "Sebagian lain menyebut tahun seratus delapan puluh lima.",
+        "Lalu di mana makamnya? Ternyata, dua kota yang disebut.",
+        "Ibnu Khallikan menyebut Baitul Maqdis.",
+        "Namun Yaqut al-Hamawi menilai makam itu milik Rabi'ah yang lain.",
+        "Menurutnya, makam Rabi'ah al-'Adawiyah ada di Bashrah.",
+        "Wallahu a'lam. Letak makamnya diperselisihkan, tetapi teladan ibadahnya tetap dikenang.",
+        "Hikmahnya, yang menemani kita pulang adalah amal, bukan ketenaran.",
+        "Jalan beliau adalah ibadah, di atas Al-Qur'an dan Sunnah.",
+        "Amalan kecil malam ini: shalat dua rakaat sebelum tidur, tanpa menceritakannya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Yatim yang Diasuh Sahabat Nabi."
+      ],
+      "subtitle": [
+        "Menjelang wafat, ia minta kematiannya tidak dikabarkan.",
+        "Ini kisah Rabi'ah al-'Adawiyah, episode 7.",
+        "Di episode sebelumnya, kita memisahkan sejarah dari legenda tentang beliau.",
+        "Kali ini, kisah wafatnya tercatat dalam kitab-kitab biografi.",
+        "Penuturnya 'Abdah binti Abi Syawwal, wanita yang melayani beliau.",
+        "Kisahnya dimuat Ibnu al-Jauzi dan Ibnu Khallikan.",
+        "Ketika ajal mendekat, Rabi'ah memanggil 'Abdah.",
+        "Beliau berpesan agar kematiannya tidak diumumkan kepada siapa pun.",
+        "Lalu ada satu permintaan lagi, tentang kain kafannya.",
+        "Bukan kain baru, bukan pula kain yang mahal.",
+        "Beliau minta dikafani dengan jubahnya sendiri, jubah bulu yang sederhana.",
+        "Jubah itulah yang beliau pakai shalat malam, saat orang-orang terlelap.",
+        "'Abdah pun mengafani beliau dengan jubah itu, dan kerudung wolnya.",
+        "Pakaian ibadahnya menjadi pakaian terakhirnya.",
+        "Semasa hidup, beliau sering menegur jiwanya agar tidak terlena dalam tidur.",
+        "Kita jadi teringat firman Allah dalam Surah Az-Zumar ayat 42.",
+        "Allah menggenggam nyawa saat kematian, dan nyawa yang belum mati saat tidurnya.",
+        "Ayat ini kami kaitkan sebagai renungan, bukan ucapan Rabi'ah.",
+        "Kapan beliau wafat? Para ulama berbeda pendapat.",
+        "Adz-Dzahabi menyebut tahun 180 Hijriah.",
+        "Sebagian lain menyebut tahun 185.",
+        "Lalu di mana makamnya? Ternyata, dua kota yang disebut.",
+        "Ibnu Khallikan menyebut Baitul Maqdis.",
+        "Namun Yaqut al-Hamawi menilai makam itu milik Rabi'ah yang lain.",
+        "Menurutnya, makam Rabi'ah al-'Adawiyah ada di Bashrah.",
+        "Wallahu a'lam. Letak makamnya diperselisihkan, tetapi teladan ibadahnya tetap dikenang.",
+        "Hikmahnya, yang menemani kita pulang adalah amal, bukan ketenaran.",
+        "Jalan beliau adalah ibadah, di atas Al-Qur'an dan Sunnah.",
+        "Amalan kecil malam ini: shalat 2 rakaat sebelum tidur, tanpa menceritakannya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Yatim yang Diasuh Sahabat Nabi."
+      ],
+      "durasi_detik": 112,
+      "teks_layar": [
+        {
+          "t": "0:00",
+          "teks": "PESAN TERAKHIR RABI'AH",
+          "visual": "ajal"
+        },
+        {
+          "t": "0:17",
+          "teks": "SHIFAT ASH-SHAFWAH, WAFAYAT AL-A'YAN",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:33",
+          "teks": "KAFAN: JUBAH SHALAT MALAM",
+          "visual": "tasbih"
+        },
+        {
+          "t": "0:53",
+          "teks": "QS. AZ-ZUMAR: 42",
+          "visual": "quran"
+        },
+        {
+          "t": "1:10",
+          "teks": "180 H MENURUT ADZ-DZAHABI",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:13",
+          "teks": "ADA YANG MENYEBUT 185 H",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:21",
+          "teks": "BAITUL MAQDIS?",
+          "visual": "madinah"
+        },
+        {
+          "t": "1:27",
+          "teks": "ATAU BASHRAH?",
+          "visual": "gurun"
+        }
+      ],
+      "ayat_layar": [
+        {
+          "kalimat": 15,
+          "surah": 39,
+          "ayat": 42,
+          "sampai_kalimat": 16,
+          "rujukan": "QS. Az-Zumar: 42"
+        }
+      ],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "ajal",
+          "prompt": "A single candle dimming in a quiet dark room, soft moonlight at the window"
+        },
+        {
+          "kalimat": 1,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 3,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 4,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 5,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 6,
+          "3d": "ajal",
+          "prompt": "A single candle dimming in a quiet dark room, soft moonlight at the window"
+        },
+        {
+          "kalimat": 8,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 10,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 11,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 12,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 14,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 15,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 17,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 19,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 21,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 23,
+          "3d": "makam",
+          "prompt": "A peaceful old cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 24,
+          "3d": "gurun",
+          "prompt": "A quiet desert road under a wide evening sky"
+        },
+        {
+          "kalimat": 25,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 26,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 27,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 28,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 29,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Permintaan Terakhir Rabi'ah tentang Kafannya | Kisah Wanita Sufi Eps 7 #Shorts",
+        "deskripsi": "Menjelang wafat, Rabi'ah al-'Adawiyah meminta kematiannya tidak diumumkan dan ingin dikafani dengan jubah yang biasa ia pakai shalat malam. Tahun wafat dan letak makamnya diperselisihkan, dan keduanya kami sebutkan apa adanya.\n\nSebelumnya: Eps 6. Berikutnya: Yatim yang Diasuh Sahabat Nabi.\n\nDalil: QS. Az-Zumar: 42 (pengaitan ayat dari tim Glitchplay, bukan ucapan Rabi'ah).\nSumber: Ibnu al-Jauzi, Shifat ash-Shafwah; Ibnu Khallikan, Wafayat al-A'yan; adz-Dzahabi, Siyar A'lam an-Nubala'; pendapat Yaqut al-Hamawi tentang makam di Bashrah.",
+        "tags": [
+          "wanita sufi",
+          "rabiah al adawiyah",
+          "wafat rabiah",
+          "makam rabiah",
+          "kisah islami",
+          "tasawuf",
+          "zuhud",
+          "pengingat kematian",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Pesan terakhir Rabi'ah al-'Adawiyah: sederhana, tapi menggetarkan. Wanita Sufi episode 7.",
+      "hashtags": [
+        "#wanitasufi",
+        "#rabiahaladawiyah",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Ibnu Khallikan, Wafayat al-A'yan 2/287 (Shamela)",
+          "url": "https://shamela.ws/book/1000/759"
+        },
+        {
+          "nama": "Ibnu al-Jauzi, Shifat ash-Shafwah, Rabi'ah al-'Adawiyyah",
+          "url": "https://hadithportal.com/index.php?bab_id=1209&book=500&chapter_id=831&e=1663&f=831&show=bab"
+        },
+        {
+          "nama": "adz-Dzahabi, Siyar A'lam an-Nubala' (Shamela)",
+          "url": "https://shamela.ws/book/22669/3819"
+        },
+        {
+          "nama": "Roayah News: pendapat Yaqut tentang makam Rabi'ah",
+          "url": "https://roayahnews.com/%D9%81%D9%8A-%D9%82%D8%A8%D8%B1-%D9%84%D9%8A%D8%B3-%D9%82%D8%A8%D8%B1%D9%87%D8%A7-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A%D8%A9/"
+        },
+        {
+          "nama": "Wikipedia: Chapel of the Ascension, bagian makam (sekunder)",
+          "url": "https://en.wikipedia.org/wiki/Chapel_of_the_Ascension_(Jerusalem)"
+        },
+        {
+          "nama": "QS. Az-Zumar: 42 (Quran NU Online)",
+          "url": "https://quran.nu.or.id/az-zumar/42"
+        },
+        {
+          "nama": "QS. Az-Zumar: 42 (Quran.com, terjemahan Kemenag)",
+          "url": "https://quran.com/id/para-rombongan/42/translation/quran.id"
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "musim": 4,
+      "judul_episode": "Yatim yang Diasuh Sahabat Nabi",
+      "judul": "Wanita Sufi Eps 8: Yatim yang Diasuh Sahabat Nabi",
+      "hook": {
+        "judul": "Anak Yatim Ini Tumbuh Menjadi Ulama Besar",
+        "tiga_detik": "Gadis yatim itu duduk di halaqah para qari'.",
+        "layar": "SIAPA GADIS KECIL ITU?",
+        "visual": "An open Quran on a wooden stand, softly glowing"
+      },
+      "judul_alternatif": [
+        "Yatim yang Dibesarkan di Halaqah Al-Qur'an",
+        "Ia Dilamar Mu'awiyah, Jawabannya Tak Terduga",
+        "Dari Anak Yatim Menjadi Ahli Fikih Damaskus",
+        "Janji Setia Ummu ad-Darda' kepada Suaminya"
+      ],
+      "hook_alternatif": [
+        "Ia dilamar tokoh besar, tapi ia menolak.",
+        "Seorang yatim, sebuah masjid, dan Al-Qur'an.",
+        "Satu kalimat mengubah tempatnya di masjid.",
+        "Ia meminta suaminya untuk kehidupan akhirat."
+      ],
+      "hook_layar": "SIAPA GADIS KECIL ITU?",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: gadis yatim di halaqah",
+          "visual": "Quran",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "YATIM"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:22",
+          "narasi": "Sambungan, kenalkan tokoh",
+          "visual": "Makam, madinah, kitab, wadah",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "HUJAIMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "pan lembut"
+        },
+        {
+          "waktu": "0:22-0:50",
+          "narasi": "Masa kecil di masjid",
+          "visual": "Kitab, madinah, quran",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "MASJID",
+            "QARI'"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom in"
+        },
+        {
+          "waktu": "0:50-1:07",
+          "narasi": "Menikah, dan permintaan untuk akhirat",
+          "visual": "Telaga, ajal, bintang",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "AKHIRAT"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "redup perlahan"
+        },
+        {
+          "waktu": "1:07-1:26",
+          "narasi": "Janji diuji lamaran, dua Ummu ad-Darda'",
+          "visual": "Mizan, istana, kitab",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "JANJI",
+            "MENOLAK"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:26-1:48",
+          "narasi": "Hikmah, amalan, teaser Eps 9",
+          "visual": "Madinah, telaga, quran, tasbih, istana",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "ILMU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom out"
+        }
+      ],
+      "kata_penting": [
+        "YATIM",
+        "HUJAIMAH",
+        "MASJID",
+        "QARI'",
+        "AKHIRAT",
+        "JANJI",
+        "MENOLAK",
+        "ILMU"
+      ],
+      "alasan_menarik": "Perjalanan dari anak yatim menjadi ulama, ditambah janji setia yang diuji oleh sebuah lamaran, memberi emosi dan rasa penasaran yang kuat bagi penonton keluarga.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi. (1) Nama Hujaimah binti Huyay al-Aushabiyyah (sebagian menyebut Juhaimah); gelar 'alimah faqihah: Siyar, Tahdzib al-Kamal. (2) Yatim dalam asuhan Abu ad-Darda' r.a., ikut ke masjid, shaf laki-laki dan halaqah qari' saat kecil, lalu disuruh pindah ke shaf wanita: riwayat Ibnu Jabir dan 'Utsman bin Abi al-'Atikah dalam Siyar; konteks masa kecil ditegaskan agar tidak dipahami sebagai hukum shaf. (3) Permintaan untuk akhirat: hanya versi Jubair bin Nufair yang dipakai (Siyar, Tahdzib); versi doa dari Luqman bin 'Amir tidak digabung. (4) Lamaran Mu'awiyah r.a. ditolak: Siyar dan Tahdzib; kedudukan Mu'awiyah saat itu tidak dirinci sumber sehingga tidak disebut. (5) Ummu ad-Darda' al-Kubra (Khairah, sahabiyah) dan ash-Shughra (tabi'iyah) dibedakan mengikuti pendapat yang masyhur; sebagian ulama lama menganggap satu orang. DITINGGALKAN: hadits 'wanita milik suami terakhirnya' (ath-Thabarani; dishahihkan al-Albani, dilemahkan ulama lain), umur dan tahun nikah (tidak ada sumbernya), saran Mu'awiyah agar berpuasa. Tidak ada ayat/hadits yang dikutip. Sebagian besar sumber menukil jalur yang sama.",
+      "skor_viral": 8,
+      "jam_posting": "12:30",
+      "komentar_pin": "Siapa orang yang pertama kali mengajarimu membaca Al-Qur'an? Sebut namanya dan doakan di komentar.",
+      "naskah_vo": [
+        "Gadis yatim itu duduk di halaqah para qari'.",
+        "Di episode sebelumnya, kita menutup kisah Rabi'ah al-'Adawiyah dari Bashrah.",
+        "Kini kita ke Syam, bertemu Ummu ad-Darda' ash-Shughra rahimahallah.",
+        "Ini Kisah Wanita Sufi, episode delapan.",
+        "Nama aslinya Hujaimah binti Huyay.",
+        "Beliau yatim dalam asuhan Abu ad-Darda' radhiyallahu 'anhu, sahabat Nabi shallallahu 'alaihi wa sallam.",
+        "Menurut adz-Dzahabi dalam kitab Siyar, masa kecilnya dekat dengan masjid.",
+        "Beliau ikut ayah asuhnya, memakai jubah bertudung.",
+        "Karena masih kecil, beliau ikut shalat di shaf laki-laki.",
+        "Beliau juga duduk bersama para qari', belajar Al-Qur'an.",
+        "Sampai suatu hari, Abu ad-Darda' mengucapkan satu kalimat.",
+        "Beliau diminta bergabung ke shaf para wanita.",
+        "Tempatnya berpindah, tetapi semangat belajarnya tidak padam.",
+        "Sejak kecil, beliau menyetorkan bacaan Al-Qur'an kepada Abu ad-Darda'.",
+        "Kelak, Hujaimah menjadi istri Abu ad-Darda'.",
+        "Tahun berlalu, dan ajal sang suami mendekat.",
+        "Beliau berkata, dahulu engkau melamarku kepada orang tuaku di dunia.",
+        "Kini aku melamarmu kepada dirimu sendiri, untuk di akhirat.",
+        "Abu ad-Darda' menjawab, kalau begitu, jangan menikah lagi sesudahku.",
+        "Janji itu kemudian benar-benar diuji.",
+        "Mu'awiyah radhiyallahu 'anhu datang melamar beliau.",
+        "Beliau menolak, lalu menceritakan janji itu.",
+        "Ini pilihan pribadi beliau. Dalam Islam, janda tetap boleh menikah lagi.",
+        "Satu catatan, ada pula Ummu ad-Darda' al-Kubra, seorang sahabiyah.",
+        "Yang kita kisahkan adalah ash-Shughra, dari generasi tabi'in.",
+        "Yatim kecil itu kelak dikenal sebagai ulama dan ahli fikih.",
+        "Hikmahnya, kasih sayang dan ilmu bisa mengubah hidup seorang anak.",
+        "Ilmu yang menuntunnya bersumber dari Al-Qur'an dan Sunnah.",
+        "Amalan kecil hari ini: bantu satu anak yatim, atau temani anak mengaji.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Khalifah Ikut Duduk di Majelisnya."
+      ],
+      "subtitle": [
+        "Gadis yatim itu duduk di halaqah para qari'.",
+        "Di episode sebelumnya, kita menutup kisah Rabi'ah al-'Adawiyah dari Bashrah.",
+        "Kini kita ke Syam, bertemu Ummu ad-Darda' ash-Shughra.",
+        "Ini Kisah Wanita Sufi, episode 8.",
+        "Nama aslinya Hujaimah binti Huyay.",
+        "Beliau yatim dalam asuhan Abu ad-Darda', sahabat Nabi ﷺ.",
+        "Menurut adz-Dzahabi dalam kitab Siyar, masa kecilnya dekat dengan masjid.",
+        "Beliau ikut ayah asuhnya, memakai jubah bertudung.",
+        "Karena masih kecil, beliau ikut shalat di shaf laki-laki.",
+        "Beliau juga duduk bersama para qari', belajar Al-Qur'an.",
+        "Sampai suatu hari, Abu ad-Darda' mengucapkan satu kalimat.",
+        "Beliau diminta bergabung ke shaf para wanita.",
+        "Tempatnya berpindah, tetapi semangat belajarnya tidak padam.",
+        "Sejak kecil, beliau menyetorkan bacaan Al-Qur'an kepada Abu ad-Darda'.",
+        "Kelak, Hujaimah menjadi istri Abu ad-Darda'.",
+        "Tahun berlalu, dan ajal sang suami mendekat.",
+        "Beliau berkata, dahulu engkau melamarku kepada orang tuaku di dunia.",
+        "Kini aku melamarmu kepada dirimu sendiri, untuk di akhirat.",
+        "Abu ad-Darda' menjawab, kalau begitu, jangan menikah lagi sesudahku.",
+        "Janji itu kemudian benar-benar diuji.",
+        "Mu'awiyah datang melamar beliau.",
+        "Beliau menolak, lalu menceritakan janji itu.",
+        "Ini pilihan pribadi beliau. Dalam Islam, janda tetap boleh menikah lagi.",
+        "Satu catatan, ada pula Ummu ad-Darda' al-Kubra, seorang sahabiyah.",
+        "Yang kita kisahkan adalah ash-Shughra, dari generasi tabi'in.",
+        "Yatim kecil itu kelak dikenal sebagai ulama dan ahli fikih.",
+        "Hikmahnya, kasih sayang dan ilmu bisa mengubah hidup seorang anak.",
+        "Ilmu yang menuntunnya bersumber dari Al-Qur'an dan Sunnah.",
+        "Amalan kecil hari ini: bantu 1 anak yatim, atau temani anak mengaji.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Khalifah Ikut Duduk di Majelisnya."
+      ],
+      "durasi_detik": 109,
+      "teks_layar": [
+        {
+          "t": "0:07",
+          "teks": "UMMU AD-DARDA' ASH-SHUGHRA",
+          "visual": "madinah"
+        },
+        {
+          "t": "0:14",
+          "teks": "HUJAIMAH BINTI HUYAY",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:22",
+          "teks": "SIYAR A'LAM AN-NUBALA'",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:40",
+          "teks": "PINDAH KE SHAF WANITA",
+          "visual": "madinah"
+        },
+        {
+          "t": "0:59",
+          "teks": "MELAMAR UNTUK AKHIRAT",
+          "visual": "bintang"
+        },
+        {
+          "t": "1:12",
+          "teks": "LAMARAN ITU DITOLAK",
+          "visual": "istana"
+        },
+        {
+          "t": "1:14",
+          "teks": "PILIHAN PRIBADI, BUKAN HUKUM",
+          "visual": "mizan"
+        },
+        {
+          "t": "1:23",
+          "teks": "ASH-SHUGHRA: TABI'IYAH",
+          "visual": "kitab"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 1,
+          "3d": "makam",
+          "prompt": "A peaceful old cemetery at night with simple headstones and a frangipani tree"
+        },
+        {
+          "kalimat": 2,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 4,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 5,
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
+        },
+        {
+          "kalimat": 6,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 7,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 9,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 11,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 13,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 14,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 15,
+          "3d": "ajal",
+          "prompt": "A single candle dimming in a quiet dark room, soft moonlight at the window"
+        },
+        {
+          "kalimat": 17,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 19,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "istana",
+          "prompt": "A grand palace with columns at sunset"
+        },
+        {
+          "kalimat": 22,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 23,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 25,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 26,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 27,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 28,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 29,
+          "3d": "istana",
+          "prompt": "A grand palace with columns at sunset"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Anak Yatim Ini Tumbuh Menjadi Ulama Besar | Kisah Wanita Sufi Eps 8 #Shorts",
+        "deskripsi": "Hujaimah, yatim yang diasuh sahabat Abu ad-Darda' r.a., tumbuh di antara halaqah Al-Qur'an lalu dikenal sebagai Ummu ad-Darda' ash-Shughra, wanita ahli fikih dari Damaskus. Inilah masa kecilnya, janjinya kepada suami, dan lamaran yang ia tolak.\n\nSebelumnya: Malam Terakhir Rabi'ah. Berikutnya: Khalifah Ikut Duduk di Majelisnya.\n\nSumber: adz-Dzahabi, Siyar A'lam an-Nubala'; al-Mizzi, Tahdzib al-Kamal, entri Ummu ad-Darda' ash-Shughra.",
+        "tags": [
+          "wanita sufi",
+          "ummu ad darda",
+          "hujaimah",
+          "abu ad darda",
+          "ulama wanita",
+          "kisah tabiin",
+          "anak yatim",
+          "kisah islami",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Dari anak yatim di halaqah Al-Qur'an menjadi ulama besar. Wanita Sufi episode 8.",
+      "hashtags": [
+        "#wanitasufi",
+        "#ummuddarda",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "adz-Dzahabi, Siyar A'lam an-Nubala', Ummu ad-Darda' (Islamweb)",
+          "url": "https://www.islamweb.net/ar/library/content/60/550/%D8%A3%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1"
+        },
+        {
+          "nama": "al-Mizzi, Tahdzib al-Kamal, Ummu ad-Darda' ash-Shughra (Islamweb)",
+          "url": "https://www.islamweb.net/ar/library/content/1001/11405/%D8%A3%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89"
+        },
+        {
+          "nama": "Hadith Answers: masa kecil Ummu ad-Darda' di masjid",
+          "url": "https://hadithanswers.com/the-practice-of-ummud-darda-when-commencing-salah/"
+        },
+        {
+          "nama": "Naseem al-Sham: Ummu ad-Darda' dan lamaran Mu'awiyah",
+          "url": "https://naseemalsham.com/subjects/view/52637"
+        },
+        {
+          "nama": "Tarajm: Ummu ad-Darda'",
+          "url": "https://tarajm.com/people/31882"
+        }
+      ]
+    },
+    {
+      "episode": 9,
+      "musim": 4,
+      "judul_episode": "Khalifah Ikut Duduk di Majelisnya",
+      "judul": "Wanita Sufi Eps 9: Khalifah Ikut Duduk di Majelisnya",
+      "hook": {
+        "judul": "Saat Maghrib, Khalifah Menuntun Gurunya ke Masjid",
+        "tiga_detik": "Seorang khalifah duduk belajar di majelis seorang wanita.",
+        "layar": "GURU WANITA DI MASJID DAMASKUS",
+        "visual": "A grand palace with columns at sunset"
+      },
+      "judul_alternatif": [
+        "Khalifah Ikut Duduk di Majelisnya",
+        "Ulama Wanita yang Mengajar Para Lelaki di Damaskus",
+        "Satu Permintaan Ummu ad-Darda' kepada Calon Haji",
+        "Faqihah: Gelar untuk Ummu ad-Darda'"
+      ],
+      "hook_alternatif": [
+        "Penguasa negeri bertumpu pada ilmu seorang wanita.",
+        "Siapa wanita yang majelisnya didatangi khalifah?",
+        "Saat adzan maghrib, seorang khalifah menuntun gurunya.",
+        "Kepada calon haji, ia hanya minta satu hal."
+      ],
+      "hook_layar": "GURU WANITA DI MASJID DAMASKUS",
+      "storyboard": [
+        {
+          "waktu": "0:00-0:03",
+          "narasi": "Hook: khalifah di majelis seorang wanita",
+          "visual": "Istana",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "KHALIFAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "0:03-0:22",
+          "narasi": "Sambungan, guru di dua kota",
+          "visual": "Malam, quran, gurun",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "MENGAJAR"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "pan lembut"
+        },
+        {
+          "waktu": "0:22-0:34",
+          "narasi": "Majelis di Masjid Damaskus",
+          "visual": "Kitab, madinah, istana",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "DAMASKUS"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom in"
+        },
+        {
+          "waktu": "0:34-0:51",
+          "narasi": "Maghrib di Baitul Maqdis",
+          "visual": "Malam, madinah, mizan",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "MAGHRIB",
+            "BERTUMPU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "langit bergerak pelan"
+        },
+        {
+          "waktu": "0:51-1:09",
+          "narasi": "Gelar faqihah dan pesan untuk murid",
+          "visual": "Kitab, telaga, jam",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "FAQIHAH",
+            "HIKMAH"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom"
+        },
+        {
+          "waktu": "1:09-1:39",
+          "narasi": "Permintaan doa dan HR. Muslim no. 2733",
+          "visual": "Kabah, tasbih, kitab, madinah, bintang",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "DOA",
+            "AAMIIN"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "cahaya melembut"
+        },
+        {
+          "waktu": "1:39-1:51",
+          "narasi": "Hikmah, amalan, teaser Eps 10",
+          "visual": "Quran, tasbih, istana",
+          "ganti_scene": "cut lembut tiap 1-2 kalimat",
+          "subtitle_besar": [
+            "ILMU"
+          ],
+          "sfx": "-",
+          "musik": "musik khusyuk pelan",
+          "efek": "slow zoom out"
+        }
+      ],
+      "kata_penting": [
+        "KHALIFAH",
+        "MENGAJAR",
+        "DAMASKUS",
+        "MAGHRIB",
+        "BERTUMPU",
+        "FAQIHAH",
+        "HIKMAH",
+        "DOA",
+        "AAMIIN",
+        "ILMU"
+      ],
+      "alasan_menarik": "Kontras penguasa dan guru wanita lanjut usia sangat visual dan mengejutkan, lalu ditutup hadits shahih yang bisa langsung diamalkan penonton.",
+      "catatan_verifikasi": "status_riwayat: masyhur di kitab biografi + ta'liq Shahih al-Bukhari + hadits shahih. (1) Enam bulan di Baitul Maqdis, enam bulan di Damaskus: Ibnu Hibban (ats-Tsiqat), an-Nawawi (Tahdzib al-Asma'). (2) Halaqah di dinding utara Masjid Damaskus dan 'Abdul Malik ikut duduk saat sudah khalifah: Ibnu Katsir, al-Bidayah juz 9. Disebut 'Masjid Damaskus', bukan Masjid Umawi. (3) Berjalan bertumpu pada 'Abdul Malik saat adzan maghrib, tempatnya Baitul Maqdis: riwayat Isma'il bin 'Ubaidillah dalam Siyar dan Mukhtashar Tarikh Dimasyq; 'menuntun' di judul = beliau bertumpu padanya sampai masuk masjid. (4) Kata 'faqihah' ada di Shahih al-Bukhari, Kitab al-Adzan, bab sunnah duduk tasyahud, berupa ta'liq/atsar, bukan hadits Nabi. Identitasnya diperselisihkan: Ibnu Hajar (via nukilan) memilih ash-Shughra, al-'Aini cenderung menguatkan al-Kubra; naskah memakai 'menurut banyak ulama'. (5) Ucapan tentang hikmah di papan tulis murid: Tahdzib al-Kamal; nama murid berbeda antar sumber sehingga tidak disebut. (6) Doa untuk saudara: HR. Muslim no. 2733 (shahih), jalur Ummu ad-Darda' dari Abu ad-Darda'; sunnah.com memakai nomor 2733/2732c. DITINGGALKAN: riwayat majelis yang memuat tuduhan terhadap 'Abdul Malik (satu jalur, diberi catatan keabsahan), rincian cara duduk tasyahud (khilafiyah), serta teguran laknat dan ucapan tentang majelis ilmu (untuk Eps 10).",
+      "skor_viral": 9,
+      "jam_posting": "18:30",
+      "komentar_pin": "Sudahkah kamu mendoakan seseorang diam-diam hari ini? Tulis Aamiin untuk mereka.",
+      "naskah_vo": [
+        "Seorang khalifah duduk belajar di majelis seorang wanita.",
+        "Beliaulah Ummu ad-Darda' ash-Shughra rahimahallah.",
+        "Ini Kisah Wanita Sufi, episode sembilan.",
+        "Di episode sebelumnya, beliau yatim kecil yang belajar di masjid.",
+        "Kini, beliaulah yang mengajar di sana.",
+        "Dalam setahun, beliau tinggal bergantian di dua kota.",
+        "Enam bulan di Baitul Maqdis, enam bulan di Damaskus.",
+        "Ibnu Katsir mencatat majelisnya di sisi utara Masjid Damaskus.",
+        "Para lelaki membaca kepada beliau dan belajar fikih.",
+        "Di antara yang ikut duduk, ada Khalifah 'Abdul Malik bin Marwan.",
+        "Lalu ada satu pemandangan indah di Baitul Maqdis.",
+        "Mereka sedang duduk, ketika adzan maghrib berkumandang.",
+        "Sang khalifah berdiri, dan beliau pun bangkit, bertumpu kepadanya.",
+        "Begitulah mereka berjalan, sampai masuk ke dalam masjid.",
+        "Penguasa sebuah negeri menjadi sandaran bagi seorang guru.",
+        "Seberapa dalam ilmunya? Ada satu kata di Shahih al-Bukhari.",
+        "Faqihah. Artinya, wanita yang ahli fikih.",
+        "Menurut banyak ulama, yang dimaksud adalah beliau.",
+        "Beliau juga pernah menulis pesan di papan tulis seorang muridnya.",
+        "Pelajarilah hikmah di waktu kecil, niscaya kalian mengamalkannya saat besar.",
+        "Suatu ketika, datang tamu yang hendak berhaji.",
+        "Beliau hanya meminta satu hal: doakan kebaikan untuk kami.",
+        "Alasannya, sebuah hadits yang beliau riwayatkan dari suaminya, Abu ad-Darda'.",
+        "Rasulullah shallallahu 'alaihi wa sallam bersabda, doa seorang muslim untuk saudaranya dikabulkan.",
+        "Yakni doa yang dipanjatkan tanpa sepengetahuan saudaranya itu.",
+        "Malaikat yang ditugaskan pun berkata: aamiin, dan bagimu yang serupa.",
+        "Hadits ini diriwayatkan Imam Muslim, nomor dua ribu tujuh ratus tiga puluh tiga.",
+        "Hikmahnya, ilmu yang berpijak pada Al-Qur'an dan Sunnah memuliakan pemiliknya.",
+        "Amalan kecil hari ini: doakan satu orang, tanpa memberitahunya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Teguran untuk Khalifah yang Melaknat."
+      ],
+      "subtitle": [
+        "Seorang khalifah duduk belajar di majelis seorang wanita.",
+        "Beliaulah Ummu ad-Darda' ash-Shughra.",
+        "Ini Kisah Wanita Sufi, episode 9.",
+        "Di episode sebelumnya, beliau yatim kecil yang belajar di masjid.",
+        "Kini, beliaulah yang mengajar di sana.",
+        "Dalam setahun, beliau tinggal bergantian di 2 kota.",
+        "6 bulan di Baitul Maqdis, 6 bulan di Damaskus.",
+        "Ibnu Katsir mencatat majelisnya di sisi utara Masjid Damaskus.",
+        "Para lelaki membaca kepada beliau dan belajar fikih.",
+        "Di antara yang ikut duduk, ada Khalifah 'Abdul Malik bin Marwan.",
+        "Lalu ada satu pemandangan indah di Baitul Maqdis.",
+        "Mereka sedang duduk, ketika adzan maghrib berkumandang.",
+        "Sang khalifah berdiri, dan beliau pun bangkit, bertumpu kepadanya.",
+        "Begitulah mereka berjalan, sampai masuk ke dalam masjid.",
+        "Penguasa sebuah negeri menjadi sandaran bagi seorang guru.",
+        "Seberapa dalam ilmunya? Ada satu kata di Shahih al-Bukhari.",
+        "Faqihah. Artinya, wanita yang ahli fikih.",
+        "Menurut banyak ulama, yang dimaksud adalah beliau.",
+        "Beliau juga pernah menulis pesan di papan tulis seorang muridnya.",
+        "Pelajarilah hikmah di waktu kecil, niscaya kalian mengamalkannya saat besar.",
+        "Suatu ketika, datang tamu yang hendak berhaji.",
+        "Beliau hanya meminta satu hal: doakan kebaikan untuk kami.",
+        "Alasannya, sebuah hadits yang beliau riwayatkan dari suaminya, Abu ad-Darda'.",
+        "Rasulullah ﷺ bersabda, doa seorang muslim untuk saudaranya dikabulkan.",
+        "Yakni doa yang dipanjatkan tanpa sepengetahuan saudaranya itu.",
+        "Malaikat yang ditugaskan pun berkata: aamiin, dan bagimu yang serupa.",
+        "Hadits ini diriwayatkan Imam Muslim, nomor 2733.",
+        "Hikmahnya, ilmu yang berpijak pada Al-Qur'an dan Sunnah memuliakan pemiliknya.",
+        "Amalan kecil hari ini: doakan 1 orang, tanpa memberitahunya.",
+        "Subscribe Glitchplay dan nantikan episode berikutnya: Teguran untuk Khalifah yang Melaknat."
+      ],
+      "durasi_detik": 112,
+      "teks_layar": [
+        {
+          "t": "0:03",
+          "teks": "UMMU AD-DARDA' ASH-SHUGHRA",
+          "visual": "malam"
+        },
+        {
+          "t": "0:18",
+          "teks": "BAITUL MAQDIS & DAMASKUS",
+          "visual": "gurun"
+        },
+        {
+          "t": "0:22",
+          "teks": "IBNU KATSIR, AL-BIDAYAH WAN-NIHAYAH",
+          "visual": "kitab"
+        },
+        {
+          "t": "0:29",
+          "teks": "KHALIFAH 'ABDUL MALIK BIN MARWAN",
+          "visual": "istana"
+        },
+        {
+          "t": "0:37",
+          "teks": "MAGHRIB DI BAITUL MAQDIS",
+          "visual": "malam"
+        },
+        {
+          "t": "0:55",
+          "teks": "FAQIHAH = AHLI FIKIH WANITA",
+          "visual": "kitab"
+        },
+        {
+          "t": "1:05",
+          "teks": "BELAJAR HIKMAH SEJAK KECIL",
+          "visual": "jam"
+        },
+        {
+          "t": "1:20",
+          "teks": "HR. MUSLIM NO. 2733",
+          "visual": "madinah"
+        },
+        {
+          "t": "1:43",
+          "teks": "DOAKAN SATU ORANG DIAM-DIAM",
+          "visual": "tasbih"
+        }
+      ],
+      "ayat_layar": [],
+      "adegan": [
+        {
+          "kalimat": 0,
+          "3d": "istana",
+          "prompt": "A grand palace with columns at sunset"
+        },
+        {
+          "kalimat": 1,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 3,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 5,
+          "3d": "gurun",
+          "prompt": "A quiet desert road under a wide evening sky"
+        },
+        {
+          "kalimat": 7,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 8,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 9,
+          "3d": "istana",
+          "prompt": "A grand palace with columns at sunset"
+        },
+        {
+          "kalimat": 10,
+          "3d": "malam",
+          "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+        },
+        {
+          "kalimat": 12,
+          "3d": "madinah",
+          "prompt": "A domed mosque and date palms on an old city street in daylight"
+        },
+        {
+          "kalimat": 14,
+          "3d": "mizan",
+          "prompt": "A golden balance scale swinging gently in soft light"
+        },
+        {
+          "kalimat": 15,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 17,
+          "3d": "telaga",
+          "prompt": "A calm blue pool under a starry night"
+        },
+        {
+          "kalimat": 18,
+          "3d": "jam",
+          "prompt": "An hourglass with flowing sand, soft golden light"
+        },
+        {
+          "kalimat": 20,
+          "3d": "kabah",
+          "prompt": "The Kaaba in a quiet valley surrounded by rocky mountains at dawn"
+        },
+        {
+          "kalimat": 21,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 22,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 23,
+          "3d": "madinah",
+          "nabi": true,
+          "prompt": "A domed mosque and date palms on an old city street in daylight with a soft radiant golden glow of light"
+        },
+        {
+          "kalimat": 24,
+          "3d": "bintang",
+          "prompt": "A night sky full of stars slowly turning toward dawn"
+        },
+        {
+          "kalimat": 26,
+          "3d": "kitab",
+          "prompt": "A stack of old books beside an oil lamp, warm glow"
+        },
+        {
+          "kalimat": 27,
+          "3d": "quran",
+          "prompt": "An open Quran on a wooden stand, softly glowing"
+        },
+        {
+          "kalimat": 28,
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+        },
+        {
+          "kalimat": 29,
+          "3d": "istana",
+          "prompt": "A grand palace with columns at sunset"
+        }
+      ],
+      "youtube": {
+        "channel": "Glitchplay",
+        "judul": "Saat Maghrib, Khalifah Menuntun Gurunya ke Masjid | Kisah Wanita Sufi Eps 9 #Shorts",
+        "deskripsi": "Ummu ad-Darda' ash-Shughra mengajar di Damaskus dan Baitul Maqdis, dan Khalifah 'Abdul Malik bin Marwan ikut duduk di majelisnya. Ada pula hadits tentang doa untuk saudara yang beliau riwayatkan dari suaminya, Abu ad-Darda' r.a.\n\nSebelumnya: Yatim yang Diasuh Sahabat Nabi. Berikutnya: Teguran untuk Khalifah yang Melaknat.\n\nDalil: HR. Muslim no. 2733 (shahih).\nSumber: Ibnu Katsir, al-Bidayah wan-Nihayah juz 9; adz-Dzahabi, Siyar A'lam an-Nubala'; al-Mizzi, Tahdzib al-Kamal; Shahih al-Bukhari, Kitab al-Adzan, bab sunnah duduk dalam tasyahud (ta'liq).",
+        "tags": [
+          "wanita sufi",
+          "ummu ad darda",
+          "ulama wanita",
+          "abdul malik bin marwan",
+          "masjid damaskus",
+          "baitul maqdis",
+          "hadits doa",
+          "kisah tabiin",
+          "kisah islami",
+          "shorts",
+          "glitchplay"
+        ],
+        "made_for_kids": false
+      },
+      "caption": "Seorang khalifah duduk di majelis ilmu seorang wanita. Wanita Sufi episode 9.",
+      "hashtags": [
+        "#wanitasufi",
+        "#ummuddarda",
+        "#kisahislami",
+        "#glitchplay"
+      ],
+      "sumber": [
+        {
+          "nama": "Ibnu Katsir, al-Bidayah wan-Nihayah juz 9, Ummu ad-Darda' ash-Shughra",
+          "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9/%D8%A3%D9%85_%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1_%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89"
+        },
+        {
+          "nama": "adz-Dzahabi, Siyar A'lam an-Nubala' (Islamweb)",
+          "url": "https://www.islamweb.net/ar/library/content/60/550/%D8%A3%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1"
+        },
+        {
+          "nama": "Mukhtashar Tarikh Dimasyq (Turath)",
+          "url": "https://turath.io/book/3118?page=9682"
+        },
+        {
+          "nama": "Turath: enam bulan di Baitul Maqdis dan Damaskus",
+          "url": "https://turath.io/book/9702?page=707"
+        },
+        {
+          "nama": "al-Mizzi, Tahdzib al-Kamal (Islamweb)",
+          "url": "https://www.islamweb.net/ar/library/content/1001/11405/%D8%A3%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89"
+        },
+        {
+          "nama": "Shahih al-Bukhari, bab sunnah duduk dalam tasyahud (ta'liq)",
+          "url": "https://bukhari.lna.io/2086/"
+        },
+        {
+          "nama": "Shahih Muslim no. 2733 (Amrayn)",
+          "url": "https://amrayn.com/muslim:2733"
+        },
+        {
+          "nama": "Shahih Muslim no. 2733, syarah (Dorar)",
+          "url": "https://dorar.net/hadith/sharh/22250"
+        },
+        {
+          "nama": "Hadits doa untuk saudara (HadeethEnc)",
+          "url": "https://hadeethenc.com/en/browse/hadith/3219"
+        }
+      ]
+    }
+  ]
+}
