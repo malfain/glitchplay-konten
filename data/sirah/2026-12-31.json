@@ -324,7 +324,11 @@
         "status": "render ulang",
         "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
         "ulang": 1
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-01-wanita-sufi-eps-4-malu-meminta-dunia-kep.mp4",
+      "poster": "video/sirah/2026-12-31/01-wanita-sufi-eps-4-malu-meminta-dunia-kep.jpg",
+      "video_durasi": 92.0,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 5,
@@ -672,7 +676,11 @@
         "status": "render ulang",
         "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
         "ulang": 1
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-02-wanita-sufi-eps-5-cinta-yang-bukan-karen.mp4",
+      "poster": "video/sirah/2026-12-31/02-wanita-sufi-eps-5-cinta-yang-bukan-karen.jpg",
+      "video_durasi": 95.3,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 6,
@@ -1010,7 +1018,11 @@
         "status": "render ulang",
         "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
         "ulang": 1
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.mp4",
+      "poster": "video/sirah/2026-12-31/03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.jpg",
+      "video_durasi": 92.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }
