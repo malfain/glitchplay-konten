@@ -143,10 +143,13 @@
         "Glitchy: Happy New Year, everyone! Let's be kind to our friends and take care of our planet this year!"
       ],
       "postdun": {
-        "status": "render ulang",
-        "alasan": "Adegan luar angkasa menampilkan planet bercincin (Saturnus) padahal topik Bumi; diganti adegan bumi",
-        "ulang": 1,
-        "t": "2026-12-31T13:35:00+07:00"
+        "post": "06f26d8b-d594-4533-949c-63ccc15f2acb",
+        "t": "2026-12-31T18:33:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T07:00:00+07:00",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4",
+        "media": "331ef199-0266-44ef-976d-bda15385f595",
+        "ulang": 1
       },
       "poster": "video/cerita/2027-01-01/01-new-year-first-place.jpg",
       "video_durasi": 86.61,
