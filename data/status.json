@@ -48,9 +48,9 @@
       "t": "2027-01-01T06:21:36+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2027-01-01",
-      "t": "2027-01-01T06:23:10+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2027-01-01T06:33:30+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -219,6 +219,61 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T06:33:30+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2027-01-01T06:33:24+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: Sutradara Pragmata soal Diana manu"
+    },
+    {
+      "t": "2027-01-01T06:33:16+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Twitch cabut varian baru emote LUL"
+    },
+    {
+      "t": "2027-01-01T06:33:08+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: StableRonaldo 72 jam sendirian di "
+    },
+    {
+      "t": "2027-01-01T06:33:02+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: AimGOD dan Koceel hengkang dari EV"
+    },
+    {
+      "t": "2027-01-01T06:32:53+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: IShowSpeed tampil di MBC Gayo Daej"
+    },
+    {
+      "t": "2027-01-01T06:31:29+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: STALKER 2 rilis teaser lima menit "
+    },
+    {
+      "t": "2027-01-01T06:29:36+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Power Rangers: Battle for the Grid"
+    },
+    {
+      "t": "2027-01-01T06:27:27+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: Antopolis versi bajakan dikabarkan"
+    },
+    {
+      "t": "2027-01-01T06:25:10+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Street Fighter mulai perayaan 40 t"
+    },
+    {
+      "t": "2027-01-01T06:23:13+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: Aran tinggalkan Team Liquid ID set"
+    },
     {
       "t": "2027-01-01T06:23:10+07:00",
       "agen": "studio",
@@ -463,63 +518,8 @@
       "t": "2026-12-31T10:10:42+07:00",
       "agen": "mh_penulis",
       "pesan": "Berkas Kasus #12 Batu yang Menangis (legenda) untuk 2027-01-01"
-    },
-    {
-      "t": "2026-12-31T10:10:42+07:00",
-      "agen": "mh_riset",
-      "pesan": "Riset 2026-12-31: 4 ide (Batu Menangis, horor pabrik, stasiun tua, tanjakan)"
-    },
-    {
-      "t": "2026-12-31T07:55:50+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-31T07:51:06+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 3/3: Wanita Sufi Eps 6: Lamaran Ditolak"
-    },
-    {
-      "t": "2026-12-31T07:45:41+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 2/3: Wanita Sufi Eps 5: Cinta yang Buka"
-    },
-    {
-      "t": "2026-12-31T07:40:30+07:00",
-      "agen": "asisten",
-      "pesan": "Render video 1/3: Wanita Sufi Eps 4: Malu Meminta Du"
-    },
-    {
-      "t": "2026-12-31T07:40:26+07:00",
-      "agen": "asisten",
-      "pesan": "Render 3 video untuk 2026-12-31"
-    },
-    {
-      "t": "2026-12-31T07:38:45+07:00",
-      "agen": "bos",
-      "pesan": "Rapat pagi"
-    },
-    {
-      "t": "2026-12-31T07:38:45+07:00",
-      "agen": "an_strategi",
-      "pesan": "Rekomendasi"
-    },
-    {
-      "t": "2026-12-31T07:38:45+07:00",
-      "agen": "analis",
-      "pesan": "Analisa 31 Des"
-    },
-    {
-      "t": "2026-12-31T07:38:45+07:00",
-      "agen": "in_editor",
-      "pesan": "3 Inside terjadwal"
-    },
-    {
-      "t": "2026-12-31T07:38:45+07:00",
-      "agen": "yt_editor",
-      "pesan": "3 Sufi dirender ulang (mihrab)"
     }
   ],
-  "updated_at": "2027-01-01T06:23:10+07:00",
+  "updated_at": "2027-01-01T06:33:30+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
