@@ -1,0 +1,134 @@
+{
+  "tanggal": "2027-01-01",
+  "items": [
+    {
+      "id": "new-year-first-place",
+      "format": "musiman",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Who Sees the New Year First?",
+      "baris": [
+        {
+          "adegan": "kota",
+          "siapa": "glitchy",
+          "teks": "Happy almost New Year! Bubbles, who gets to say hello to the new year first?"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "bubbles",
+          "teks": "Great question! It all starts with Earth spinning, just like a big blue top.",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "luarangkasa",
+          "siapa": "narrator",
+          "teks": "Earth spins around one time about every 24 hours. That makes day and night.",
+          "kartu": {
+            "besar": "24 hours",
+            "kecil": "for Earth to spin around once 🌍"
+          }
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "The Sun shines on one side of Earth at a time. So midnight comes to different places at different times."
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "So midnight travels around the world? Like a race? Who is in first place?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "A tiny island called Kiritimati, in the country of Kiribati! It is one of the first places to meet the new year.",
+          "kartu": {
+            "besar": "Kiribati",
+            "kecil": "one of the first places to welcome the new year 🏝️"
+          }
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "Wow! Is it a beach? I bet they have a sandy party!"
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "Soon after, New Zealand welcomes the new year. Auckland is often the first big city to celebrate.",
+          "kartu": {
+            "besar": "Auckland",
+            "kecil": "often the first big city to say hello to the new year 🎆"
+          }
+        },
+        {
+          "adegan": "kota",
+          "siapa": "glitchy",
+          "teks": "So lots of friends say hello to the new year one after another. It is like a wave of cheers!"
+        },
+        {
+          "adegan": "kota",
+          "siapa": "bubbles",
+          "teks": "Yes! Everyone gets a turn, because Earth keeps on spinning. No one is left out."
+        },
+        {
+          "adegan": "kota",
+          "siapa": "glitchy",
+          "teks": "Happy New Year, everyone! Let's be kind to our friends and take care of our planet this year!"
+        }
+      ],
+      "penutup": {
+        "besar": "Where should Glitchy go next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Who Sees the New Year First? 🎆🌍 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "Glitchy and Bubbles find out which places in the world say hello to the new year first.\n\n🌍 Earth spins around once about every 24 hours\n🌙 Midnight comes to different places at different times\n🏝️ Kiribati is one of the first places to welcome the new year\n🎆 Auckland is often the first big city to celebrate\n\nFind out next time! 👋\n#kids #learning #funfacts #newyear #earth #geography #glitchplaykids",
+        "tags": [
+          "new year for kids",
+          "who sees the new year first",
+          "Kiribati",
+          "time zones for kids",
+          "earth spin for kids",
+          "Glitchy's Big Questions",
+          "learning for kids",
+          "fun facts for kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "En.tempo.co",
+          "url": "https://en.tempo.co/read/2126634/kiribati-welcomes-2027-before-the-rest-of-the-world-what-to-know"
+        },
+        {
+          "nama": "Which country celebrates New Year first and last?",
+          "url": "https://timezones.in/guides/new-year-first-and-last"
+        },
+        {
+          "nama": "Wikipedia: Kiritimati",
+          "url": "https://en.wikipedia.org/wiki/Kiritimati"
+        },
+        {
+          "nama": "K12 LibreTexts: Earth's Rotations",
+          "url": "https://k12.libretexts.org/Bookshelves/Science_and_Technology/Earth_Science/03:_Planet_Earth/3.04:_Earth's_Rotations"
+        },
+        {
+          "nama": "Wikipedia: Earth's rotation",
+          "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Ejaan & grammar American English diperiksa",
+          "'Kiribati is one of the first' dipakai (bukan 'the first') agar akurat; angka 24 hours konsisten teks = kartu = deskripsi",
+          "Kalimat disederhanakan untuk anak 4-10",
+          "Tanpa ajakan berkomentar"
+        ]
+      }
+    }
+  ]
+}
