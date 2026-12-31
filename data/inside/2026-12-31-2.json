@@ -1,0 +1,301 @@
+{
+  "tanggal": "2026-12-31",
+  "slot": 2,
+  "jam": "21:00",
+  "topic": "crack-knuckles",
+  "title": "WHEN YOU CRACK YOUR KNUCKLES",
+  "music": {
+    "mood": "calm"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "hand",
+        "zoom": 0.8
+      },
+      "focus": [
+        "bones"
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "joint",
+        "zoom": 1.0
+      },
+      "focus": [
+        "bones"
+      ],
+      "labels": [
+        {
+          "text": [
+            "A FLUID-FILLED",
+            "JOINT CAPSULE"
+          ],
+          "anchor": "joint.capsule",
+          "slot": "top",
+          "t": 1.2
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "joint.gap",
+        "zoom": 1.1
+      },
+      "labels": [
+        {
+          "text": [
+            "SYNOVIAL FLUID",
+            "HOLDS DISSOLVED GAS"
+          ],
+          "anchor": "joint.gap",
+          "slot": "top",
+          "t": 0.8
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "joint.capsule",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "glow",
+          "at": "joint.capsule",
+          "t": 0.6,
+          "k": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "PULLING STRETCHES",
+            "THE CAPSULE"
+          ],
+          "anchor": "joint.capsule",
+          "slot": "top",
+          "t": 0.6
+        },
+        {
+          "text": [
+            "PRESSURE",
+            "DROPS"
+          ],
+          "anchor": "joint.gap",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "joint.gap",
+        "zoom": 1.2
+      },
+      "effects": [
+        {
+          "id": "crack",
+          "at": "joint.gap",
+          "t": 1.0
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "GAS FORMS",
+            "A TINY BUBBLE"
+          ],
+          "anchor": "joint.gap",
+          "slot": "top",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "joint.gap",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "glow",
+          "at": "joint.gap",
+          "t": 0.2,
+          "k": 0.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "THE POP COMES",
+            "FROM THAT BUBBLE"
+          ],
+          "anchor": "joint.gap",
+          "slot": "top",
+          "t": 0.6
+        },
+        {
+          "text": [
+            "NOT BONES",
+            "GRINDING"
+          ],
+          "anchor": "joint.gap",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "hand",
+        "zoom": 0.9
+      },
+      "labels": [
+        {
+          "text": [
+            "NO LINK TO",
+            "ARTHRITIS FOUND"
+          ],
+          "anchor": "hand",
+          "slot": "top",
+          "t": 0.6
+        }
+      ],
+      "face": "calm"
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "joint",
+        "zoom": 0.9
+      },
+      "labels": [
+        {
+          "text": [
+            "IT SHOULD",
+            "NOT HURT"
+          ],
+          "anchor": "joint",
+          "slot": "top",
+          "t": 0.6
+        },
+        {
+          "text": [
+            "PAIN OR SWELLING?",
+            "SEE A DOCTOR"
+          ],
+          "anchor": "joint",
+          "slot": "bottom",
+          "t": 2.2
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "KNUCKLE POPS: A GAS BUBBLE",
+    "lines": [
+      "The pop comes from gas in the joint fluid.",
+      "Studies found no link to arthritis.",
+      "Never force a joint or bend it the wrong way.",
+      "Pain or swelling? Talk to a doctor."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Cleveland Clinic: Is Cracking Your Knuckles Bad for You?",
+      "url": "https://health.clevelandclinic.org/is-cracking-your-knuckles-bad-for-you"
+    },
+    {
+      "name": "Cleveland Clinic: Cracking Joints: What Is Crepitus?",
+      "url": "https://health.clevelandclinic.org/snap-crackle-pop-need-know-joint-noises"
+    },
+    {
+      "name": "NIH/PMC: Real-Time Visualization of Joint Cavitation",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4398549/"
+    },
+    {
+      "name": "NIH/PMC: A Mathematical Model for the Sounds Produced by Knuckle Cracking",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5876406/"
+    },
+    {
+      "name": "NIH/PubMed: Clinical Inquiry: Does knuckle popping lead to arthritis?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27846331/"
+    },
+    {
+      "name": "NIH/PMC: Seven cautionary tales we tell our children: a brief literature review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11789815/"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A knuckle joint sits in a capsule filled with synovial fluid that holds dissolved gases.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Pulling the joint apart lowers the pressure in the fluid, so dissolved gas comes out of solution and forms a cavity or bubble.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "The cracking sound is linked to this bubble or cavity; exactly how the sound is made is still debated by researchers.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "Habitual knuckle cracking has not been shown to cause arthritis.",
+      "sources": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "claim": "Joint cracking should not hurt; pain or swelling are signs of a possible problem worth a doctor visit.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Forcing a joint or bending it in an unnatural direction can injure tissue.",
+      "sources": [
+        0,
+        5
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Crack Your Knuckles: What Happens Inside Your Body #shorts",
+    "description": "What really happens inside a knuckle when it cracks, in 3D: the fluid-filled joint capsule, dissolved gas in the synovial fluid, a pressure drop, a tiny gas bubble, and why the pop is not bones grinding.\n\nResearch has not found that knuckle cracking causes arthritis. It should not hurt, and you should never force a joint. If you have joint pain or swelling, talk to a doctor.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- Cleveland Clinic: Is Cracking Your Knuckles Bad for You?: https://health.clevelandclinic.org/is-cracking-your-knuckles-bad-for-you\n- Cleveland Clinic: Cracking Joints: What Is Crepitus?: https://health.clevelandclinic.org/snap-crackle-pop-need-know-joint-noises\n- NIH/PMC: Real-Time Visualization of Joint Cavitation: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4398549/\n- NIH/PMC: A Mathematical Model for the Sounds Produced by Knuckle Cracking: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5876406/\n- NIH/PubMed: Clinical Inquiry: Does knuckle popping lead to arthritis?: https://pubmed.ncbi.nlm.nih.gov/27846331/\n- NIH/PMC: Seven cautionary tales we tell our children: a brief literature review: https://pmc.ncbi.nlm.nih.gov/articles/PMC11789815/\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #knuckles #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "crack knuckles",
+      "knuckle cracking",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "joint"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2026-12-31T12:14:12"
+  }
+}
