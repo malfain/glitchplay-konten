@@ -57,9 +57,9 @@
       "t": "2026-12-31T06:08:37+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2026-12-31T07:55:50+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2027-01-01",
+      "t": "2027-01-01T04:14:01+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -218,6 +218,11 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T04:14:01+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2027-01-01"
+    },
     {
       "t": "2027-01-01T04:11:51+07:00",
       "agen": "yt_qc",
@@ -512,13 +517,8 @@
       "t": "2026-12-31T06:08:37+07:00",
       "agen": "strategist",
       "pesan": "Ranking skor viral dan hook"
-    },
-    {
-      "t": "2026-12-31T06:08:34+07:00",
-      "agen": "detektif",
-      "pesan": "10 lolos, 14 dibuang"
     }
   ],
-  "updated_at": "2027-01-01T04:11:51+07:00",
+  "updated_at": "2027-01-01T04:14:01+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
