@@ -19,7 +19,7 @@
           "ekspresi": "wow"
         },
         {
-          "adegan": "luarangkasa",
+          "adegan": "bumi",
           "siapa": "narrator",
           "teks": "Earth spins around one time about every 24 hours. That makes day and night.",
           "kartu": {
@@ -129,8 +129,6 @@
           "Tanpa ajakan berkomentar"
         ]
       },
-      "poster": "video/cerita/2027-01-01/01-new-year-first-place.jpg",
-      "video_durasi": 88.01,
       "naskah_vo": [
         "Glitchy: Happy almost New Year! Bubbles, who gets to say hello to the new year first?",
         "Bubbles: Great question! It all starts with Earth spinning, just like a big blue top.",
@@ -144,7 +142,12 @@
         "Bubbles: Yes! Everyone gets a turn, because Earth keeps on spinning. No one is left out.",
         "Glitchy: Happy New Year, everyone! Let's be kind to our friends and take care of our planet this year!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2027-01-01/kids-2027-01-01-01-new-year-first-place.mp4"
+      "postdun": {
+        "status": "render ulang",
+        "alasan": "Adegan luar angkasa menampilkan planet bercincin (Saturnus) padahal topik Bumi; diganti adegan bumi",
+        "ulang": 1,
+        "t": "2026-12-31T13:35:00+07:00"
+      }
     }
   ]
 }

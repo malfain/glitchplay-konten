@@ -88,8 +88,8 @@
     },
     "yt_editor": {
       "status": "selesai",
-      "aktivitas": "3 Sufi dirender ulang (mihrab)",
-      "t": "2026-12-31T07:38:45+07:00"
+      "aktivitas": "3 terjadwal (Wanita Sufi Eps 4-6), 15:00/17:00/19:00",
+      "t": "2026-12-31T13:33:46+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -218,6 +218,11 @@
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T13:33:46+07:00",
+      "agen": "yt_editor",
+      "pesan": "3 terjadwal (Wanita Sufi Eps 4-6), 15:00/17:00/19:00"
+    },
     {
       "t": "2026-12-31T12:20:25+07:00",
       "agen": "gk_animator",
@@ -512,13 +517,8 @@
       "t": "2026-12-31T04:08:23+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Naskah Eps 4-6 selesai"
-    },
-    {
-      "t": "2026-12-31T04:08:23+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 4-6 selesai"
     }
   ],
-  "updated_at": "2026-12-31T12:20:25+07:00",
+  "updated_at": "2026-12-31T13:33:46+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }

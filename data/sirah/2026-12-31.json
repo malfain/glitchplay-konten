@@ -320,9 +320,9 @@
       ],
       "postdun": {
         "post": "07a0fc34-2517-4b45-8b69-1dfbfd8ab616",
-        "t": "2026-12-31T07:40:00+07:00",
-        "status": "render ulang",
-        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "t": "2026-12-31T13:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T15:00:00+07:00",
         "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-01-wanita-sufi-eps-4-malu-meminta-dunia-kep.mp4",
@@ -672,9 +672,9 @@
       ],
       "postdun": {
         "post": "99706f3a-dcc5-4fdd-946a-8f89b8a6fb5a",
-        "t": "2026-12-31T07:40:00+07:00",
-        "status": "render ulang",
-        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "t": "2026-12-31T13:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T17:00:00+07:00",
         "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-02-wanita-sufi-eps-5-cinta-yang-bukan-karen.mp4",
@@ -1014,9 +1014,9 @@
       ],
       "postdun": {
         "post": "d73b03f0-99d2-41f1-bcb2-12123c2a0fbe",
-        "t": "2026-12-31T07:40:00+07:00",
-        "status": "render ulang",
-        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "t": "2026-12-31T13:35:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T19:00:00+07:00",
         "ulang": 1
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.mp4",
