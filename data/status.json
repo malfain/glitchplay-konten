@@ -1,9 +1,9 @@
 {
   "run": {
     "date": "2027-01-01",
-    "status": "berjalan",
+    "status": "selesai",
     "started_at": "2027-01-01T06:05:58+07:00",
-    "finished_at": null
+    "finished_at": "2027-01-01T06:21:39+07:00"
   },
   "tasks": {
     "antri": 0,
@@ -11,15 +11,16 @@
     "kelar": 10
   },
   "kesimpulan_bos": [
-    "Isi: 5 reel (PS Plus Januari, Fortnite Sauron, Roblox celah rumor, MPL ID S19, Valorant film) + 5 gambar (LCK Dplus KIA, CarX Rally, Hytale, Zelda restock, insani/NaVi).",
-    "Urutan posting: ikuti jam_posting, reel skor tertinggi di 12:00 dan 19:30.",
-    "Catatan: sumber IGN SEA tidak bisa diakses dari cloud, semua berita diverifikasi dari 2+ situs lain. MPL ID S19, Roblox, insani berstatus rumor/belum resmi."
+    "Isi: 5 reel (Aran, Street Fighter, Antopolis, Power Rangers, STALKER 2) + 5 gambar (IShowSpeed, EVOS, StableRonaldo, Twitch LUL, Pragmata).",
+    "Posting reel Aran jam 12:00 dan Street Fighter jam 19:30 sebagai andalan.",
+    "StableRonaldo wajib tayang jam 10:00: tantangannya baru selesai 12.00 WIB. Kalau telat, ganti teksnya.",
+    "Catatan: cuma 1 berita IGN segar yang lolos (Pragmata). Foto IShowSpeed, StableRonaldo, Twitch pakai gambar AI; link YouTube Aran dan EVOS belum terkonfirmasi channel-nya."
   ],
   "agents": {
     "bos": {
-      "status": "kerja",
-      "aktivitas": "Buka shift, bagi tugas ke tim",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "selesai",
+      "aktivitas": "Shift selesai",
+      "t": "2027-01-01T06:21:39+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -218,6 +219,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T06:21:39+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
+    },
+    {
+      "t": "2027-01-01T06:21:39+07:00",
+      "agen": "bos",
+      "pesan": "Shift selesai"
+    },
     {
       "t": "2027-01-01T06:21:36+07:00",
       "agen": "qc",
@@ -507,18 +518,8 @@
       "t": "2026-12-31T07:38:45+07:00",
       "agen": "editor",
       "pesan": "IG: 10 terjadwal"
-    },
-    {
-      "t": "2026-12-31T06:27:32+07:00",
-      "agen": "studio",
-      "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2026-12-31T06:27:22+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Konsol Switch 2 edisi Zelda 40 tah"
     }
   ],
-  "updated_at": "2027-01-01T06:21:36+07:00",
-  "kesimpulan_t": "2026-12-31T06:12:19+07:00"
+  "updated_at": "2027-01-01T06:21:39+07:00",
+  "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
