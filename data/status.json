@@ -6,7 +6,7 @@
     "finished_at": null
   },
   "tasks": {
-    "antri": 28,
+    "antri": 13,
     "jalan": 0,
     "kelar": 0
   },
@@ -27,9 +27,9 @@
       "t": "2027-01-01T06:11:17+07:00"
     },
     "detektif": {
-      "status": "kerja",
-      "aktivitas": "Verifikasi 28 kandidat ke 2 situs",
-      "t": "2027-01-01T06:11:17+07:00"
+      "status": "selesai",
+      "aktivitas": "13 lolos, 15 dibuang",
+      "t": "2027-01-01T06:16:13+07:00"
     },
     "narator": {
       "status": "idle",
@@ -52,9 +52,9 @@
       "t": "2027-01-01T06:05:58+07:00"
     },
     "strategist": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "Ranking topik dan susun hook",
+      "t": "2027-01-01T06:16:13+07:00"
     },
     "asisten": {
       "status": "idle",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T06:16:13+07:00",
+      "agen": "strategist",
+      "pesan": "Ranking topik dan susun hook"
+    },
+    {
+      "t": "2027-01-01T06:16:13+07:00",
+      "agen": "detektif",
+      "pesan": "13 lolos, 15 dibuang"
+    },
     {
       "t": "2027-01-01T06:11:17+07:00",
       "agen": "detektif",
@@ -507,18 +517,8 @@
       "t": "2026-12-31T06:14:49+07:00",
       "agen": "studio",
       "pesan": "Render video 1/10: PS Plus Januari 2027 bagi empat ga"
-    },
-    {
-      "t": "2026-12-31T06:14:46+07:00",
-      "agen": "studio",
-      "pesan": "Render 10 video untuk 2026-12-31"
-    },
-    {
-      "t": "2026-12-31T06:12:19+07:00",
-      "agen": "bos",
-      "pesan": "Shift selesai. Semua hasil sudah di menu Hasil."
     }
   ],
-  "updated_at": "2027-01-01T06:11:17+07:00",
+  "updated_at": "2027-01-01T06:16:13+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
