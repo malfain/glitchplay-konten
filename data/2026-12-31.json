@@ -135,7 +135,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-01-ps-plus-januari-2027-bagi-empat-game-gra.mp4",
       "poster": "video/2026-12-31/01-ps-plus-januari-2027-bagi-empat-game-gra.jpg",
       "video_durasi": 34.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "275bffcd-3ca7-4073-b05a-ee4f0bbf2efb",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -266,7 +272,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-02-sauron-jadi-boss-fortnite-31-desember-ha.mp4",
       "poster": "video/2026-12-31/02-sauron-jadi-boss-fortnite-31-desember-ha.jpg",
       "video_durasi": 24.5,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "9974a09d-618e-45ee-b70f-ffec7cae889e",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -397,7 +409,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-03-dugaan-celah-keamanan-roblox-di-windows.mp4",
       "poster": "video/2026-12-31/03-dugaan-celah-keamanan-roblox-di-windows.jpg",
       "video_durasi": 27.4,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "796bfa7d-737c-431f-aeb7-eb8bc4a6c245",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T08:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -526,7 +544,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-04-mpl-id-season-19-belum-punya-jadwal-resm.mp4",
       "poster": "video/2026-12-31/04-mpl-id-season-19-belum-punya-jadwal-resm.jpg",
       "video_durasi": 31.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "98956fa4-05cc-47de-afcf-058d4dad02b0",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T16:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -660,7 +684,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/glitch-05-film-animasi-valorant-dari-studio-arcane.mp4",
       "poster": "video/2026-12-31/05-film-animasi-valorant-dari-studio-arcane.jpg",
       "video_durasi": 27.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "1a975a11-e3a2-4c63-ae32-b665f5355dd7",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T22:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -715,7 +745,13 @@
       "foto_slides": [
         "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia.jpg",
         "video/2026-12-31/06-lck-ambil-alih-penjualan-slot-dplus-kia-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "53e3de3c-b842-4da2-864f-b9d9032d6db2",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T10:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -775,7 +811,13 @@
       "foto_slides": [
         "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru.jpg",
         "video/2026-12-31/07-carx-rally-versi-pc-dijadwalkan-15-febru-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "0f27ac7e-0e12-44b7-b5f1-534f6f898586",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T13:00:00+07:00"
+      }
     },
     {
       "segmen": "esports",
@@ -831,7 +873,13 @@
       "foto_slides": [
         "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti.jpg",
         "video/2026-12-31/08-insani-mibr-dirumorkan-gabung-navi-ganti-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "bb041718-89fb-42f9-8884-01f5f7b15c21",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T15:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -886,7 +934,13 @@
       "foto_slides": [
         "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila.jpg",
         "video/2026-12-31/09-hytale-update-9-dijadwalkan-januari-wila-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "22b93e34-9ce8-42f5-8fcd-4aad3e1520bf",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T17:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -942,7 +996,13 @@
       "foto_slides": [
         "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij.jpg",
         "video/2026-12-31/10-konsol-switch-2-edisi-zelda-40-tahun-dij-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "78959d5b-6b72-4adb-8a7e-a36b26a9316d",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "terjadwal",
+        "jam": "2026-12-31T09:00:00+07:00"
+      }
     }
   ]
 }

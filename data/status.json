@@ -18,8 +18,8 @@
   "agents": {
     "bos": {
       "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2026-12-31T06:12:19+07:00"
+      "aktivitas": "Rapat pagi",
+      "t": "2026-12-31T07:38:45+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -67,9 +67,9 @@
       "t": "2026-12-31T06:10:15+07:00"
     },
     "editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "IG: 10 terjadwal",
+      "t": "2026-12-31T07:38:45+07:00"
     },
     "yt_riset": {
       "status": "idle",
@@ -87,9 +87,9 @@
       "t": "2026-12-31T06:05:41+07:00"
     },
     "yt_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "3 Sufi dirender ulang (mihrab)",
+      "t": "2026-12-31T07:38:45+07:00"
     },
     "tt_kurator": {
       "status": "idle",
@@ -107,14 +107,14 @@
       "t": "2026-12-31T06:05:41+07:00"
     },
     "analis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "Analisa 31 Des",
+      "t": "2026-12-31T07:38:45+07:00"
     },
     "an_strategi": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "Rekomendasi",
+      "t": "2026-12-31T07:38:45+07:00"
     },
     "gk_penulis": {
       "status": "idle",
@@ -212,12 +212,42 @@
       "t": "2026-12-31T06:05:41+07:00"
     },
     "in_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "selesai",
+      "aktivitas": "3 Inside terjadwal",
+      "t": "2026-12-31T07:38:45+07:00"
     }
   },
   "log": [
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "bos",
+      "pesan": "Rapat pagi"
+    },
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "an_strategi",
+      "pesan": "Rekomendasi"
+    },
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "analis",
+      "pesan": "Analisa 31 Des"
+    },
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "in_editor",
+      "pesan": "3 Inside terjadwal"
+    },
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "yt_editor",
+      "pesan": "3 Sufi dirender ulang (mihrab)"
+    },
+    {
+      "t": "2026-12-31T07:38:45+07:00",
+      "agen": "editor",
+      "pesan": "IG: 10 terjadwal"
+    },
     {
       "t": "2026-12-31T06:27:32+07:00",
       "agen": "studio",
@@ -487,38 +517,8 @@
       "t": "2026-12-30T12:08:41+07:00",
       "agen": "gk_bahasa",
       "pesan": "Cek bahasa 2026-12-31 lolos"
-    },
-    {
-      "t": "2026-12-30T12:08:41+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Cerita 2026-12-31 siap"
-    },
-    {
-      "t": "2026-12-30T12:08:05+07:00",
-      "agen": "gk_penulis",
-      "pesan": "Menulis cerita animal 2026-12-31"
-    },
-    {
-      "t": "2026-12-30T10:53:00+07:00",
-      "agen": "mh_studio",
-      "pesan": "Short jadi: Jangan Intip Sumur Saat Timba Berbunyi Sendiri"
-    },
-    {
-      "t": "2026-12-30T10:12:00+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Intip Sumur Saat Timba Berbunyi Sendiri"
-    },
-    {
-      "t": "2026-12-30T10:10:22+07:00",
-      "agen": "mh_editor",
-      "pesan": "cek Short 31 Des lolos"
-    },
-    {
-      "t": "2026-12-30T10:10:22+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 31 Des ditulis"
     }
   ],
-  "updated_at": "2026-12-31T06:27:32+07:00",
+  "updated_at": "2026-12-31T07:38:45+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }

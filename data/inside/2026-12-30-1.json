@@ -367,5 +367,13 @@
     "bsb-2195"
   ],
   "dirender": "2026-12-30T16:23:54",
-  "render_detik": 3129
+  "render_detik": 3129,
+  "postdun": {
+    "post": "f00f04c7-c59f-49e5-824d-3467f614f69f",
+    "channel": "81dbc8af-e786-4c15-b27b-659873627829",
+    "status": "terjadwal",
+    "jam": "2026-12-31T19:00:00+07:00",
+    "media": "37ac054f-bb6b-4cf9-92a8-aa400ad220ae",
+    "t": "2026-12-31T07:40:00+07:00"
+  }
 }

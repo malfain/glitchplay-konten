@@ -1,0 +1,44 @@
+{
+  "tanggal": "2026-12-31",
+  "t": "2026-12-31T07:38:45+07:00",
+  "youtube": {
+    "sirah": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "kids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": []
+    },
+    "gkids": {
+      "subscriber": null,
+      "naik_1hari": null,
+      "views_1hari": null,
+      "top": [],
+      "per_format": {
+        "whatif": null,
+        "animal": null,
+        "versus": null
+      }
+    }
+  },
+  "temuan": [
+    "Berkas data/analisa/youtube.json (pembaruan 31 Desember 06:49 WIB) masih belum memuat subscriber maupun views untuk channel mana pun (belum ada data), sehingga perbandingan dengan riwayat kemarin belum dapat dibuat.",
+    "Daftar judul tayang Glitchplay kini memuat Kisah Wanita Sufi Eps 1-3 (Season 4) yang sudah tayang kemarin; angka tontonannya belum tersedia.",
+    "Render Season 4 Eps 4-6 kembali memuat adegan mihrab yang tampak seperti dua sosok duduk, sehingga ketiganya dikirim render ulang; pola ini sudah berulang dua hari berturut-turut."
+  ],
+  "rekomendasi": [
+    {
+      "untuk": "kisah_nabi",
+      "isi": "Ganti seluruh adegan mihrab di naskah Season 4 dengan tasbih, kendi, kitab, atau langit malam sebelum dirender, agar tidak perlu render ulang lagi."
+    },
+    {
+      "untuk": "glitchplay_kids",
+      "isi": "Angka views belum tersedia untuk menilai format; tetap periksa daftar judul tayang sebelum menulis topik baru."
+    }
+  ]
+}

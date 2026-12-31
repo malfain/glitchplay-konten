@@ -221,8 +221,8 @@
         },
         {
           "kalimat": 10,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
         },
         {
           "kalimat": 11,
@@ -246,8 +246,8 @@
         },
         {
           "kalimat": 16,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
         },
         {
           "kalimat": 17,
@@ -318,10 +318,13 @@
           "url": "https://kalam.sindonews.com/read/92310/72/rabiah-al-adawiyah-sang-guru-tokoh-tokoh-sufi-dunia-1594044466"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-01-wanita-sufi-eps-4-malu-meminta-dunia-kep.mp4",
-      "poster": "video/sirah/2026-12-31/01-wanita-sufi-eps-4-malu-meminta-dunia-kep.jpg",
-      "video_durasi": 85.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "postdun": {
+        "post": "07a0fc34-2517-4b45-8b69-1dfbfd8ab616",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "render ulang",
+        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "ulang": 1
+      }
     },
     {
       "episode": 5,
@@ -528,8 +531,8 @@
         },
         {
           "kalimat": 3,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
         },
         {
           "kalimat": 4,
@@ -583,8 +586,8 @@
         },
         {
           "kalimat": 14,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
         },
         {
           "kalimat": 16,
@@ -613,8 +616,8 @@
         },
         {
           "kalimat": 22,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
         }
       ],
       "youtube": {
@@ -663,10 +666,13 @@
           "url": "https://en.wikiquote.org/wiki/Rabia_of_Basra"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-02-wanita-sufi-eps-5-cinta-yang-bukan-karen.mp4",
-      "poster": "video/sirah/2026-12-31/02-wanita-sufi-eps-5-cinta-yang-bukan-karen.jpg",
-      "video_durasi": 90.0,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "postdun": {
+        "post": "99706f3a-dcc5-4fdd-946a-8f89b8a6fb5a",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "render ulang",
+        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "ulang": 1
+      }
     },
     {
       "episode": 6,
@@ -848,8 +854,8 @@
       "adegan": [
         {
           "kalimat": 0,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "tasbih",
+          "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
         },
         {
           "kalimat": 1,
@@ -913,8 +919,8 @@
         },
         {
           "kalimat": 14,
-          "3d": "mihrab",
-          "prompt": "A prayer niche with a hanging lantern glowing warmly in a quiet room"
+          "3d": "wadah",
+          "prompt": "A simple clay water jug beside a small oil lamp, warm glow"
         },
         {
           "kalimat": 16,
@@ -998,10 +1004,13 @@
           "url": "https://aboutfilm.wordpress.com/2007/04/30/of-torch-and-water/"
         }
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2026-12-31/sirah-03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.mp4",
-      "poster": "video/sirah/2026-12-31/03-wanita-sufi-eps-6-lamaran-ditolak-obor-d.jpg",
-      "video_durasi": 88.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "postdun": {
+        "post": "d73b03f0-99d2-41f1-bcb2-12123c2a0fbe",
+        "t": "2026-12-31T07:40:00+07:00",
+        "status": "render ulang",
+        "alasan": "Adegan mihrab menampilkan dua sosok duduk; ganti benda (tasbih/kendi)",
+        "ulang": 1
+      }
     }
   ]
 }

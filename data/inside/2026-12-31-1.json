@@ -406,5 +406,13 @@
     "bsb-2553"
   ],
   "dirender": "2026-12-30T18:35:46",
-  "render_detik": 2450
+  "render_detik": 2450,
+  "postdun": {
+    "post": "6a66a8c8-6bf6-4a3c-b99e-01c1a5bdff9c",
+    "channel": "81dbc8af-e786-4c15-b27b-659873627829",
+    "status": "terjadwal",
+    "jam": "2027-01-01T19:00:00+07:00",
+    "media": "63e5ef93-b438-4bbe-bd00-f49387f8234d",
+    "t": "2026-12-31T07:40:00+07:00"
+  }
 }
