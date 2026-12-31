@@ -398,7 +398,11 @@
           "nama": "QS. Az-Zumar: 42 (Quran.com, terjemahan Kemenag)",
           "url": "https://quran.com/id/para-rombongan/42/translation/quran.id"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-01-wanita-sufi-eps-7-malam-terakhir-rabi-ah.mp4",
+      "poster": "video/sirah/2027-01-01/01-wanita-sufi-eps-7-malam-terakhir-rabi-ah.jpg",
+      "video_durasi": 118.1,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 8,
@@ -781,7 +785,11 @@
           "nama": "Tarajm: Ummu ad-Darda'",
           "url": "https://tarajm.com/people/10951"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-02-wanita-sufi-eps-8-yatim-yang-diasuh-saha.mp4",
+      "poster": "video/sirah/2027-01-01/02-wanita-sufi-eps-8-yatim-yang-diasuh-saha.jpg",
+      "video_durasi": 116.5,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     },
     {
       "episode": 9,
@@ -1198,7 +1206,11 @@
           "nama": "Hadits doa untuk saudara (HadeethEnc)",
           "url": "https://hadeethenc.com/en/browse/hadith/3219"
         }
-      ]
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-03-wanita-sufi-eps-9-khalifah-ikut-duduk-di.mp4",
+      "poster": "video/sirah/2027-01-01/03-wanita-sufi-eps-9-khalifah-ikut-duduk-di.jpg",
+      "video_durasi": 115.8,
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
     }
   ]
 }

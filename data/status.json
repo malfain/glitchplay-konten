@@ -57,9 +57,9 @@
       "t": "2026-12-31T06:08:37+07:00"
     },
     "asisten": {
-      "status": "kerja",
-      "aktivitas": "Render 3 video untuk 2027-01-01",
-      "t": "2027-01-01T04:14:01+07:00"
+      "status": "selesai",
+      "aktivitas": "3/3 video jadi, siap di Hasil",
+      "t": "2027-01-01T04:37:10+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -219,6 +219,21 @@
   },
   "log": [
     {
+      "t": "2027-01-01T04:37:10+07:00",
+      "agen": "asisten",
+      "pesan": "3/3 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2027-01-01T04:29:37+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 3/3: Wanita Sufi Eps 9: Khalifah Ikut D"
+    },
+    {
+      "t": "2027-01-01T04:22:01+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 2/3: Wanita Sufi Eps 8: Yatim yang Dias"
+    },
+    {
       "t": "2027-01-01T04:15:02+07:00",
       "agen": "bos",
       "pesan": "[Sirah] Wanita Sufi Eps 7-9 terbit di Hasil"
@@ -227,6 +242,11 @@
       "t": "2027-01-01T04:15:02+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] 3 episode lolos QC (Eps 7-9)"
+    },
+    {
+      "t": "2027-01-01T04:14:04+07:00",
+      "agen": "asisten",
+      "pesan": "Render video 1/3: Wanita Sufi Eps 7: Malam Terakhir "
     },
     {
       "t": "2027-01-01T04:14:01+07:00",
@@ -497,28 +517,8 @@
       "t": "2026-12-31T06:10:15+07:00",
       "agen": "affiliate",
       "pesan": "Pilih produk katalog"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption siap"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "copywriter",
-      "pesan": "Caption & hashtag"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "narator",
-      "pesan": "10 naskah & adegan siap"
-    },
-    {
-      "t": "2026-12-31T06:08:37+07:00",
-      "agen": "narator",
-      "pesan": "Tulis naskah dan adegan"
     }
   ],
-  "updated_at": "2027-01-01T04:15:02+07:00",
+  "updated_at": "2027-01-01T04:37:10+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
