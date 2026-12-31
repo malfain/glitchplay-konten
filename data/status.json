@@ -72,14 +72,14 @@
       "t": "2026-12-31T07:38:45+07:00"
     },
     "yt_riset": {
-      "status": "kerja",
-      "aktivitas": "[Sirah] Riset Wanita Sufi Eps 7-9",
-      "t": "2027-01-01T04:05:54+07:00"
+      "status": "selesai",
+      "aktivitas": "[Sirah] Riset Eps 7-9 lolos cek 2 sumber",
+      "t": "2027-01-01T04:09:16+07:00"
     },
     "yt_naskah": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Tulis naskah Wanita Sufi Eps 7-9",
+      "t": "2027-01-01T04:09:16+07:00"
     },
     "yt_qc": {
       "status": "idle",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T04:09:16+07:00",
+      "agen": "yt_naskah",
+      "pesan": "[Sirah] Tulis naskah Wanita Sufi Eps 7-9"
+    },
+    {
+      "t": "2027-01-01T04:09:16+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Eps 7-9 lolos cek 2 sumber"
+    },
     {
       "t": "2027-01-01T04:05:54+07:00",
       "agen": "yt_riset",
@@ -507,18 +517,8 @@
       "t": "2026-12-31T06:08:30+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2026-12-31T06:05:50+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2026-12-31T06:05:41+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
     }
   ],
-  "updated_at": "2027-01-01T04:05:54+07:00",
+  "updated_at": "2027-01-01T04:09:16+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
