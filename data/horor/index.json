@@ -1,6 +1,22 @@
 {
   "videos": [
     {
+      "id": "kasus-2027-01-01",
+      "file": "data/horor/kasus-2027-01-01.json",
+      "jenis": "kasus",
+      "tanggal": "2027-01-01",
+      "judul": "Batu yang Menangis",
+      "youtube": {
+        "judul": "Batu yang Menangis 🔎 Berkas Kasus #12 | Legenda Kalimantan Barat",
+        "made_for_kids": false,
+        "channel": "Glitchplay Mistis",
+        "deskripsi": "Benarkah ada batu raksasa yang terus meneteskan air mata? Berkas Kasus #12 menelusuri legenda Batu Menangis dari Kalimantan Barat dan dua teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Batu Menangis dari Kalimantan Barat, Kisah tentang Anak Perempuan yang Durhaka (Good News From Indonesia)\n- Dongeng Anak Nusantara: Legenda Batu Menangis (Popmama)\n- Batu Menangis, Legenda Anak Durhaka dari Kalimantan Barat (Portal BPSDM Jambi)\n- Cerita Rakyat Batu Menangis (Kumparan)\n\n#legenda #mitos #batumenangis #berkaskasus #misteri #glitchplaymistis"
+      },
+      "tiktok": {
+        "caption": "Batu yang terus menangis? 🔎 Berkas Kasus #12: legenda Batu Menangis dari Kalimantan Barat.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
+      }
+    },
+    {
       "id": "episode-2026-12-31",
       "file": "data/horor/episode-2026-12-31.json",
       "jenis": "panjang",

@@ -1,0 +1,233 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 12,
+  "dasar": "legenda",
+  "judul": "Batu yang Menangis",
+  "tanggal": "2027-01-01",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #12: legenda Batu Menangis (Kalimantan Barat). Klaim hanya dari ringkasan hasil WebSearch; tanpa korban nyata.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "gunung_hutan",
+      "teks": "Di tepi hutan di Kalimantan Barat, ada batu raksasa yang konon tak pernah kering.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Katanya, dari dalam batu itu terus menetes air. Seperti orang yang sedang menangis.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "sekilas": "menangis"
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor dua belas. Batu yang menangis.",
+      "kartu": "BERKAS KASUS #12"
+    },
+    {
+      "panel": "desa",
+      "teks": "Ini legenda Batu Menangis dari Kalimantan Barat. Kisah tentang seorang ibu dan anak perempuannya, Darmi.",
+      "kartu": "KALIMANTAN BARAT",
+      "kartu_sub": "LEGENDA BATU MENANGIS",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.4,
+        "label": "Kalimantan Barat"
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Sang ibu seorang janda. Mereka tinggal berdua, agak jauh dari kampung.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.5,
+        "lampu": 0.6
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Darmi tumbuh manja dan keras kepala. Ia malu punya ibu yang miskin, dan tak mau mengakuinya.",
+      "kartu": "LEGENDA",
+      "legenda": {
+        "judul": "DARMI DAN IBUNYA",
+        "catatan": [
+          "ibu seorang janda",
+          "anak manja dan keras kepala",
+          "tak mau mengakui ibunya"
+        ]
+      }
+    },
+    {
+      "panel": "desa",
+      "teks": "Sang ibu terluka sangat dalam. Rasa sakit hati itu berubah menjadi kutukan.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.6,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Perlahan, tubuh Darmi mengeras. Ia berubah menjadi batu.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "lampu": 0.3,
+        "sekilas": "batu"
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Darmi menyesal dan meminta maaf. Tapi sudah terlambat. Dari dalam batu itu, air matanya terus mengalir.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Bukti satu. Warga menyebutnya Batu Menangis. Bukti dua. Lokasinya berbeda-beda di tiap sumber. Ada yang menyebut Ella Ilir, ada yang Ketapang. Bukti tiga. Kisahnya mirip Malin Kundang.",
+      "kartu": "BUKTI",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "mata",
+          "label": "BATU YANG MENETESKAN AIR"
+        },
+        {
+          "n": 2,
+          "ikon": "peta",
+          "label": "LOKASI: BANYAK VERSI"
+        },
+        {
+          "n": 3,
+          "ikon": "buku",
+          "label": "MIRIP MALIN KUNDANG"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: kutukan itu nyata, dan batu itu memang Darmi.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "KUTUKAN NYATA",
+        "ikon": "hantu",
+        "catatan": "anak durhaka jadi batu"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi tak ada bukti yang bisa diuji. Hanya cerita yang diwariskan.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: ini dongeng pelajaran moral, untuk mengajarkan anak menghormati ibu.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "DONGENG MORAL",
+        "ikon": "buku",
+        "catatan": "pesan hormati orang tua",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Masuk akal. Tapi sumber-sumbernya bahkan tak sepakat, di mana batu itu berada.",
+      "stempel": "GUGUR"
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Rekonstruksi. Seorang janda, anak yang malu, sebuah kutukan, dan batu yang menangis. Pesannya sama: hormati ibumu.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Satu kisah, banyak versi",
+        "isi": "Inti sama: anak durhaka, kutukan, batu yang meneteskan air. Lokasi dan detail beda tiap penutur."
+      },
+      "peta": {
+        "judul": "Kalimantan Barat",
+        "titik": "BATU MENANGIS"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Berkas ini belum terpecahkan.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Sekarang, hutan itu sunyi. Hanya terdengar tetesan air. Tik. Tik. Tik.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8
+      }
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Lalu tetesan itu berhenti. Dari dalam batu, terdengar suara perempuan, pelan. Memanggil. Ibu.",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.2,
+        "sekilas": "Ibu"
+      }
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "Legenda Batu Menangis dari Kalimantan Barat, Kisah tentang Anak Perempuan yang Durhaka (Good News From Indonesia)",
+      "url": "https://www.goodnewsfromindonesia.id/2024/09/03/legenda-batu-menangis-dari-kalimantan-barat-kisah-tentang-anak-perempuan-yang-durhaka"
+    },
+    {
+      "nama": "Dongeng Anak Nusantara: Legenda Batu Menangis (Popmama)",
+      "url": "https://www.popmama.com/kid/4-5-years-old/dongeng-anak-nusantara-legenda-batu-menangis-00-gjmqj-mtqlz2"
+    },
+    {
+      "nama": "Batu Menangis, Legenda Anak Durhaka dari Kalimantan Barat (Portal BPSDM Jambi)",
+      "url": "https://portalbpsdm.jambiprov.go.id/artikel/buku-sastra/batu-menangis-legenda-anak-durhaka-dari-kalimantan-barat-yang-mengandung-pesan-moral-mendalam/"
+    },
+    {
+      "nama": "Cerita Rakyat Batu Menangis (Kumparan)",
+      "url": "https://kumparan.com/kabar-harian/cerita-rakyat-batu-menangis-1wnLtUCoT3X"
+    }
+  ],
+  "akhir": {
+    "big": "Kalau kamu dengar tetesan itu... *jangan menoleh*",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Batu yang Menangis 🔎 Berkas Kasus #12 | Legenda Kalimantan Barat",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Benarkah ada batu raksasa yang terus meneteskan air mata? Berkas Kasus #12 menelusuri legenda Batu Menangis dari Kalimantan Barat dan dua teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Legenda Batu Menangis dari Kalimantan Barat, Kisah tentang Anak Perempuan yang Durhaka (Good News From Indonesia)\n- Dongeng Anak Nusantara: Legenda Batu Menangis (Popmama)\n- Batu Menangis, Legenda Anak Durhaka dari Kalimantan Barat (Portal BPSDM Jambi)\n- Cerita Rakyat Batu Menangis (Kumparan)\n\n#legenda #mitos #batumenangis #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Batu yang terus menangis? 🔎 Berkas Kasus #12: legenda Batu Menangis dari Kalimantan Barat.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Kamu pernah dengar ceritanya?\n\n#legenda #mitos #berkaskasus #ceritahoror #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "dasar legenda; 4 sumber dari hasil WebSearch asli (halaman penuh tidak bisa dibuka di sesi ini; klaim dicek terhadap ringkasan hasil pencarian).",
+      "Klaim: ibu janda & anak Darmi tinggal terpisah dari kampung; Darmi manja, durhaka, tak mengakui ibunya; dikutuk menjadi batu; menyesal tapi terlambat; air mata terus mengalir dari batu; lokasi berbeda (Desa Jabar, Ella Ilir / Ketapang); sering dibandingkan dengan Malin Kundang; pesan moral hormat pada orang tua. Tidak ada klaim ilmiah baru.",
+      "Tanpa korban nyata/orang pribadi; tanpa gore; tanpa tokoh agama/tempat ibadah; tidak mengaku kisah nyata; panel/param/ikon sesuai tabel; deskripsi & caption memuat baris dasar; 60 hari tanpa ulang (legenda baru).",
+      "Baris 8 'Dari dalam batu terdengar suara perempuan' = akhir fiksi seram yang jelas terpisah dari klaim legenda."
+    ]
+  }
+}
