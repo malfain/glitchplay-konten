@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-12-31",
-    "status": "selesai",
-    "started_at": "2026-12-31T06:05:41+07:00",
-    "finished_at": "2026-12-31T06:12:19+07:00"
+    "date": "2027-01-01",
+    "status": "berjalan",
+    "started_at": "2027-01-01T06:05:58+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Isi: 5 reel (PS Plus Januari, Fortnite Sauron, Roblox celah rumor, MPL ID S19, Valorant film) + 5 gambar (LCK Dplus KIA, CarX Rally, Hytale, Zelda restock, insani/NaVi).",
@@ -17,207 +17,222 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Wanita Sufi Eps 7-9 terbit di Hasil",
-      "t": "2027-01-01T04:15:02+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "24 kandidat ditemukan",
-      "t": "2026-12-31T06:08:30+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "10 lolos, 14 dibuang",
-      "t": "2026-12-31T06:08:34+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "10 naskah & adegan siap",
-      "t": "2026-12-31T06:10:15+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2026-12-31T06:10:15+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2026-12-31T06:12:19+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2026-12-31T06:27:32+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2026-12-31T06:08:37+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2027-01-01T04:37:10+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2026-12-31T06:10:15+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "IG: 10 terjadwal",
-      "t": "2026-12-31T07:38:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset Eps 7-9 lolos cek 2 sumber",
-      "t": "2027-01-01T04:09:16+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 naskah Eps 7-9 siap",
-      "t": "2027-01-01T04:11:51+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] 3 episode lolos QC (Eps 7-9)",
-      "t": "2027-01-01T04:15:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "3 terjadwal (Wanita Sufi Eps 4-6), 15:00/17:00/19:00",
-      "t": "2026-12-31T13:33:46+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "Analisa 31 Des",
-      "t": "2026-12-31T07:38:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "Rekomendasi",
-      "t": "2026-12-31T07:38:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Cerita 2027-01-01 selesai",
-      "t": "2026-12-31T12:08:36+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Cek bahasa 2027-01-01 lolos",
-      "t": "2026-12-31T12:08:36+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2027-01-01 jadi",
-      "t": "2026-12-31T13:44:25+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus #12 Batu yang Menangis (legenda) untuk 2027-01-01",
-      "t": "2026-12-31T10:10:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Berkas Kasus jadi: Batu yang Menangis",
-      "t": "2026-12-31T10:45:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek lolos: kasus-2027-01-01",
-      "t": "2026-12-31T10:10:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset 2026-12-31: 4 ide (Batu Menangis, horor pabrik, stasiun tua, tanjakan)",
-      "t": "2026-12-31T10:10:42+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_riset": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_penulis": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_suara": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_animator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_sound": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "dc_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "in_riset": {
-      "status": "kerja",
-      "aktivitas": "Riset topik",
-      "t": "2026-12-31T19:13:15+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "in_penulis": {
-      "status": "selesai",
-      "aktivitas": "Naskah 2026-12-31 siap",
-      "t": "2026-12-31T19:14:20+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "in_animator": {
-      "status": "selesai",
-      "aktivitas": "Inside 2026-12-31-2 siap dijadwalkan: WHEN YOU CRACK YOUR KNUCKLES",
-      "t": "2026-12-31T20:00:52+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "in_sound": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "t": "2027-01-01T06:05:58+07:00"
     },
     "in_editor": {
-      "status": "selesai",
-      "aktivitas": "3 Inside terjadwal",
-      "t": "2026-12-31T07:38:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-01T06:05:58+07:00"
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T06:05:58+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2027-01-01T06:05:58+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2027-01-01T06:05:58+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2027-01-01T04:37:10+07:00",
       "agen": "asisten",
@@ -502,23 +517,8 @@
       "t": "2026-12-31T06:12:19+07:00",
       "agen": "qc",
       "pesan": "10 konten terbit di Hasil"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "qc",
-      "pesan": "Cek aturan & validasi JSON"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "affiliate",
-      "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2026-12-31T06:10:15+07:00",
-      "agen": "affiliate",
-      "pesan": "Pilih produk katalog"
     }
   ],
-  "updated_at": "2027-01-01T04:37:10+07:00",
+  "updated_at": "2027-01-01T06:05:58+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
