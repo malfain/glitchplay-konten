@@ -26,11 +26,14 @@ tumbuh); user nanti bisa mengubah `per_hari` jadi 2. Slot ke-n = `slot[n-1]`.
 2. **Topik**: ambil topik `status: "baru"` teratas dari `data/inside/topik.json` yang aman dan bisa digambar dengan
    pustaka. **Tidak boleh mengulang** topik: cek juga `topic` di semua `data/inside/*.json`. Tandai topik itu
    `status: "dipakai"` + `tanggal`. Boleh menambah topik baru yang aman & menarik ke antrean.
-3. **Riset**: setiap fakta yang tampil (label, kartu akhir, judul, deskripsi) dicek di **≥ 2 sumber tepercaya** dengan
-   WebSearch/WebFetch, **URL asli yang benar-benar dibuka** (tidak boleh mengarang URL): AHA (heart.org), Red Cross,
-   WHO, NHS, Mayo Clinic, Cleveland Clinic, MedlinePlus/NIH (termasuk PMC/StatPearls), CDC (juga AAAAI, AAD bila
-   relevan). Catat di `facts[]` (`claim` + indeks `sources`). Kalau sumber berbeda, pakai rentang/kata yang aman
-   ("usually", "within minutes"). Fakta tanpa 2 sumber = dibuang.
+3. **Riset**: setiap fakta yang tampil (label, kartu akhir, judul, deskripsi) dicek di **≥ 2 sumber tepercaya dari ≥ 2
+   domain berbeda**: AHA (heart.org), Red Cross, WHO, NHS, Mayo Clinic, Cleveland Clinic, MedlinePlus/NIH (termasuk
+   PMC/StatPearls/PubMed), CDC (juga AAAAI, AAD bila relevan). Di sesi cloud **WebFetch ke situs medis sering diblokir
+   jaringan (ENOTFOUND), itu normal**: cukup pakai **WebSearch** (mode extended bila perlu); URL wajib persis seperti
+   yang muncul di hasil pencarian (tidak boleh mengarang/menebak URL) dan klaimnya harus tertulis di cuplikan/ringkasan
+   hasil dari situs itu. Kalau WebFetch berhasil, lebih baik. Catat di `facts[]` (`claim` + indeks `sources`). Kalau
+   sumber berbeda, pakai rentang/kata yang aman ("usually", "within minutes"). Fakta tanpa 2 sumber = dibuang; kalau
+   sisa fakta terlalu sedikit untuk satu episode, ganti topik (jangan berhenti tanpa naskah).
 4. **P3K** harus sesuai panduan AHA/Red Cross (dan NHS) terbaru. **Tidak ada diagnosis, obat, atau dosis** di luar
    P3K standar (boleh: "use an epinephrine auto-injector if prescribed"). Tanda bahaya → "call emergency services".
 5. Bahasa Inggris sederhana; **tanpa gore**, tanpa menakut-nakuti ("deadly", "you will die", dst.), tanpa mitos.

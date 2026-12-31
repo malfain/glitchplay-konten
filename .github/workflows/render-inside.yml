@@ -12,9 +12,14 @@
 name: Render Inside
 
 on:
+  # render as soon as the writer pushes today's script (GitHub's cron can run hours late: 30 Des 14:30 ran at 22:28)
+  push:
+    branches: [main]
+    paths: ["data/inside/20*.json"]
   schedule:
-    - cron: "30 7 * * *"    # 14:30 WIB
-    - cron: "30 10 * * *"   # 17:30 WIB (retry)
+    - cron: "17 3 * * *"    # 10:17 WIB fallback
+    - cron: "47 6 * * *"    # 13:47 WIB fallback
+    - cron: "23 9 * * *"    # 16:23 WIB retry
   workflow_dispatch:
 
 permissions:
