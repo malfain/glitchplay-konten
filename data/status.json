@@ -17,9 +17,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Walisongo] tidak ada episode minggu ini",
-      "t": "2026-12-31T20:38:36+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift, Wanita Sufi Eps 7-9",
+      "t": "2027-01-01T04:05:54+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -72,9 +72,9 @@
       "t": "2026-12-31T07:38:45+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2026-12-31T06:05:41+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset Wanita Sufi Eps 7-9",
+      "t": "2027-01-01T04:05:54+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -218,6 +218,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T04:05:54+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Wanita Sufi Eps 7-9"
+    },
+    {
+      "t": "2027-01-01T04:05:54+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift, Wanita Sufi Eps 7-9"
+    },
     {
       "t": "2026-12-31T20:38:36+07:00",
       "agen": "bos",
@@ -507,18 +517,8 @@
       "t": "2026-12-31T06:05:41+07:00",
       "agen": "bos",
       "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2026-12-31T06:05:41+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2026-12-31T04:28:38+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2026-12-31T20:38:36+07:00",
+  "updated_at": "2027-01-01T04:05:54+07:00",
   "kesimpulan_t": "2026-12-31T06:12:19+07:00"
 }
