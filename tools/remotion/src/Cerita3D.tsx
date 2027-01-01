@@ -49,10 +49,13 @@ const BG: Record<string, string> = {
   ...SKY,
 };
 // habitat behind each revealed animal
+const SAVANA = "linear-gradient(180deg, #8fdcff 0%, #ffeec2 62%, #f0cf7a 100%)";
 const HABITAT: Record<string, string> = {
   ikan: BG.bawahlaut, paus: BG.bawahlaut, penyu: BG.bawahlaut, gurita: BG.bawahlaut, kepiting: BG.pantai,
   penguin: BG.kutub, rubahArktik: BG.kutub, narwhal: "linear-gradient(180deg, #9fd4ff 0%, #2f6fb0 60%, #0d2f57 100%)", axolotl: "linear-gradient(180deg, #a8e6cf 0%, #4db6ac 60%, #00695c 100%)",
   kungkang: BG.hutan, trenggiling: BG.hutan, kolibri: BG.hutan,
+  koala: BG.hutan, panda: BG.hutan, bunglon: BG.hutan, udangMantis: BG.bawahlaut, kudaLaut: BG.bawahlaut, flamingo: BG.pantai,
+  olm: "radial-gradient(circle at 50% 42%, #7a6fa3 0%, #2c2547 75%)", gajah: SAVANA, jerapah: SAVANA, singa: SAVANA,
 };
 
 type A = { t: number; lt: number; d: number; talk: (who: string) => boolean; face: (who: string) => "happy" | "pucker" | "wow"; withBubbles: boolean; hewan?: string; benda?: string; wide?: boolean };

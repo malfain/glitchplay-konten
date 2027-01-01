@@ -3,21 +3,11 @@ import { ThreeCanvas } from "@remotion/three";
 import { useMemo } from "react";
 import { AbsoluteFill, random } from "remotion";
 import * as THREE from "three";
+import { Eye, Mat } from "./AnimalParts";
+import { Chameleon, Elephant, Flamingo, Giraffe, Koala, Lion, MantisShrimp, Olm, Panda, Seahorse } from "./Animals3DMore";
 
 // Detailed toy-style sea animals for the Glitchplay Kids cartoons (user, 3 Des 2026: "perbaiki gambar hewannya biar
 // bagus"): proper fins and tails that move, eyes with whites and pupils, two-tone bodies, patterns.
-const Mat: React.FC<{ c: string; r?: number; e?: string; ei?: number }> = ({ c, r = 0.45, e, ei = 0 }) => (
-  <meshStandardMaterial color={c} roughness={r} emissive={e || "#000"} emissiveIntensity={ei} />
-);
-
-/** cartoon eye: white, pupil looking forward, a tiny highlight */
-const Eye: React.FC<{ s?: number; blink?: number }> = ({ s = 1, blink = 1 }) => (
-  <group scale={[s, s * blink, s]}>
-    <mesh><sphereGeometry args={[0.1, 16, 12]} /><Mat c="#ffffff" r={0.25} /></mesh>
-    <mesh position={[0.02, 0, 0.065]}><sphereGeometry args={[0.055, 14, 10]} /><Mat c="#141824" r={0.2} /></mesh>
-    <mesh position={[0.04, 0.03, 0.105]}><sphereGeometry args={[0.018, 8, 6]} /><Mat c="#ffffff" e="#ffffff" ei={0.6} /></mesh>
-  </group>
-);
 
 /** flat fin made from a triangle-ish shape, extruded thin */
 const useFin = (w: number, h: number, kind: "tri" | "fork" | "round" = "tri") =>
@@ -466,7 +456,8 @@ export const Hummingbird: React.FC<{ t: number; at?: [number, number, number] }>
 
 /** every animal a story can show, by name (the writers' list in ROUTINE_GLITCHPLAY_KIDS.md) */
 export const HEWAN = ["ikan", "paus", "penyu", "kepiting", "gurita", "penguin", "axolotl", "narwhal", "rubahArktik",
-  "kungkang", "trenggiling", "kolibri"] as const;
+  "kungkang", "trenggiling", "kolibri",
+  "olm", "udangMantis", "gajah", "jerapah", "singa", "koala", "panda", "bunglon", "flamingo", "kudaLaut"] as const;
 export const Hewan: React.FC<{ nama: string; t: number }> = ({ nama, t }) => {
   if (nama === "ikan") return <group>{[0, 1, 2].map((i) => <SeaFish key={i} i={i} t={t} at={[-1.6 + i * 1.6, 0.8 + (i % 2) * 0.5, 0]} />)}</group>;
   if (nama === "paus") return <group scale={0.55}><Whale t={t} at={[0, 1.4, 0]} /></group>;
@@ -480,6 +471,16 @@ export const Hewan: React.FC<{ nama: string; t: number }> = ({ nama, t }) => {
   if (nama === "kungkang") return <group scale={0.86}><Sloth t={t} /></group>;
   if (nama === "trenggiling") return <group scale={0.82}><Pangolin t={t} at={[-0.05, 0.3, 0]} /></group>;
   if (nama === "kolibri") return <group scale={0.84}><Hummingbird t={t} at={[-0.25, 0.1, 0]} /></group>;
+  if (nama === "olm") return <group scale={0.84}><Olm t={t} at={[0, 0.5, 0]} /></group>;
+  if (nama === "udangMantis") return <group scale={0.84}><MantisShrimp t={t} at={[0.12, 0.5, 0]} /></group>;
+  if (nama === "gajah") return <group scale={0.84}><Elephant t={t} at={[0, 0.15, 0]} /></group>;
+  if (nama === "jerapah") return <group scale={0.95}><Giraffe t={t} at={[0, 0, 0]} /></group>;
+  if (nama === "singa") return <group scale={0.9}><Lion t={t} at={[0, 0.15, 0]} /></group>;
+  if (nama === "koala") return <group scale={0.95}><Koala t={t} at={[0, 0, 0]} /></group>;
+  if (nama === "panda") return <group scale={0.95}><Panda t={t} at={[0, 0, 0]} /></group>;
+  if (nama === "bunglon") return <group scale={0.9}><Chameleon t={t} at={[0, 0.1, 0]} /></group>;
+  if (nama === "flamingo") return <group scale={0.95}><Flamingo t={t} at={[0, 0, 0]} /></group>;
+  if (nama === "kudaLaut") return <group scale={1}><Seahorse t={t} at={[0, 0, 0]} /></group>;
   return null;
 };
 
