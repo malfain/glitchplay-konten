@@ -1,0 +1,152 @@
+{
+  "jenis": "short",
+  "versi": 2,
+  "tanggal": "2027-01-02",
+  "judul": "Jangan Lepas Pundak Teman Saat Jurit Malam",
+  "hook": "JANGAN LEPAS *PUNDAKNYA*",
+  "dari_riset": 1,
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Bercerita horor dalam bahasa Indonesia santai, setengah berbisik, tegang, tempo sedang, jeda dramatis singkat. Ucapan kakak pembina dibaca cemas. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Kalau ikut jurit malam, jangan pernah lepas pundak teman di depanmu. Apa pun yang terjadi."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Malam itu reguku berbaris keliling sekolah tanpa senter. Kami berenam, dan aku paling belakang."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Di lorong kelas, lampunya berkedip. Peganganku sempat lepas sebentar. Cepat-cepat kupegang lagi.",
+      "beat": [
+        "kedip"
+      ]
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Lalu ada langkah kaki telanjang di belakangku. Pelan, makin dekat, dan berhenti.",
+      "beat": [
+        "langkah"
+      ]
+    },
+    {
+      "adegan": "jalan_desa",
+      "param": {
+        "hujan": false,
+        "jalan": false
+      },
+      "teks": "Kami keluar lewat jalan di belakang sekolah. Barisannya jadi sunyi. Nggak ada lagi yang cekikikan."
+    },
+    {
+      "adegan": "jalan_desa",
+      "param": {
+        "hujan": false,
+        "jalan": false
+      },
+      "teks": "Aku berbisik ke depan. Masih jauh, nggak? Dia cuma menggeleng. Pundaknya dingin, dan bajunya basah.",
+      "beat": [
+        "jantung"
+      ]
+    },
+    {
+      "adegan": "jalan_desa",
+      "param": {
+        "hujan": false,
+        "jalan": false
+      },
+      "teks": "Sekilas, kulihat rambutnya. Panjang sekali. Padahal reguku laki-laki semua.",
+      "beat": [
+        {
+          "jenis": "muncul",
+          "kata": "rambutnya",
+          "detik": 0.6
+        }
+      ]
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Di ujung lorong, kakak pembina berdiri sendirian membawa senter. Mukanya langsung pucat. Kamu dari mana, Dik?"
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Regumu sudah kembali setengah jam yang lalu. Lima orang. Kata mereka, kamu hilang di lorong ini."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Aku gemetar. Kubilang, dari tadi aku nggak pernah sendirian, Kak."
+    },
+    {
+      "adegan": "lorong_sekolah",
+      "param": {
+        "hujan": false
+      },
+      "teks": "Dia menatap tanganku, lalu berbisik. Dik... itu pundak siapa yang masih kamu pegang?",
+      "beat": [
+        "bisik",
+        {
+          "jenis": "muncul",
+          "kata": "pegang",
+          "akhir": true,
+          "detik": 0.7
+        }
+      ]
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *lepas* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Cerita baru setiap hari",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "JANGAN LEPAS PUNDAKNYA! 😨 Jurit Malam di Sekolah #shorts #horor",
+    "deskripsi": "Jurit malam keliling sekolah tanpa senter, dan aku dapat posisi paling belakang. Aturannya cuma satu: jangan lepas pundak teman di depanmu.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #juritmalam #hororsekolah #fiksi",
+    "tags": [
+      "cerita horor",
+      "horor indonesia",
+      "jurit malam",
+      "horor sekolah",
+      "cerita fiksi",
+      "cerita seram"
+    ],
+    "made_for_kids": false
+  },
+  "tiktok": {
+    "caption": "Jurit malam, kamu paling belakang, dan aturannya cuma satu: jangan lepas pundak teman di depanmu. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani ikut?\n\n#ceritahoror #horor #ceritaseram #juritmalam #hororsekolah #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "147 kata, 11 baris, hook 3 kata; semua adegan/param/beat ada di tabel",
+      "Tanpa gore/SARA/agama/nama nyata; tidak mengaku kisah nyata; deskripsi & caption menyebut cerita fiksi",
+      "Giliran sekolah setelah rumah tua/desa; tema pundak jurit malam dan twist-nya belum dipakai 30 hari terakhir",
+      "Naskah sengaja lebih pendek dari Short terakhir (114-122 detik) supaya mendekati batas 60-90 detik",
+      "Hantu hanya sekilas, narator tidak close-up; judul <100 huruf; made_for_kids false"
+    ]
+  }
+}

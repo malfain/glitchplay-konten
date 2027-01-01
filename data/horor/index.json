@@ -1,6 +1,29 @@
 {
   "videos": [
     {
+      "id": "2027-01-02",
+      "file": "data/horor/2027-01-02.json",
+      "jenis": "short",
+      "tanggal": "2027-01-02",
+      "judul": "Jangan Lepas Pundak Teman Saat Jurit Malam",
+      "youtube": {
+        "judul": "JANGAN LEPAS PUNDAKNYA! 😨 Jurit Malam di Sekolah #shorts #horor",
+        "deskripsi": "Jurit malam keliling sekolah tanpa senter, dan aku dapat posisi paling belakang. Aturannya cuma satu: jangan lepas pundak teman di depanmu.\n\nCerita fiksi. Kesamaan nama, tempat, dan kejadian hanyalah kebetulan.\n\nSUBSCRIBE 🔔 Glitchplay Mistis untuk cerita horor baru setiap hari.\n\n#ceritahoror #horor #ceritaseram #juritmalam #hororsekolah #fiksi",
+        "tags": [
+          "cerita horor",
+          "horor indonesia",
+          "jurit malam",
+          "horor sekolah",
+          "cerita fiksi",
+          "cerita seram"
+        ],
+        "made_for_kids": false
+      },
+      "tiktok": {
+        "caption": "Jurit malam, kamu paling belakang, dan aturannya cuma satu: jangan lepas pundak teman di depanmu. 😨\n\nCerita fiksi, bukan kisah nyata. Kamu berani ikut?\n\n#ceritahoror #horor #ceritaseram #juritmalam #hororsekolah #fyp"
+      }
+    },
+    {
       "id": "kasus-2027-01-01",
       "file": "data/horor/kasus-2027-01-01.json",
       "jenis": "kasus",
