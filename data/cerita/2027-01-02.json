@@ -1,0 +1,153 @@
+{
+  "tanggal": "2027-01-02",
+  "items": [
+    {
+      "id": "why-ocean-salty",
+      "format": "whatif",
+      "seri": "Glitchy's Big Questions",
+      "judul": "Why Is the Ocean Salty?",
+      "baris": [
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "Bubbles, a wave just splashed my face, and it tasted salty! Who put salt in the ocean?",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Nobody did, Glitchy! The ocean got its salt all by itself. Let's follow the clues!"
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "It starts with rain. Rain falls on rocks and slowly washes tiny bits of salt and minerals out of them."
+        },
+        {
+          "adegan": "alam",
+          "siapa": "narrator",
+          "teks": "Then rivers carry those tiny bits all the way to the ocean.",
+          "kartu": {
+            "besar": "Rocks → Rivers",
+            "kecil": "most ocean salt starts in rocks on land 🪨"
+          }
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "glitchy",
+          "teks": "Wait! If rivers carry salt, why don't rivers taste salty?",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Because rivers carry only a tiny bit, and fresh rain keeps filling them up!"
+        },
+        {
+          "adegan": "lautdalam",
+          "siapa": "narrator",
+          "teks": "Some salt comes from the deep sea, too. Hot water flows out of cracks in the seafloor and brings minerals with it."
+        },
+        {
+          "adegan": "permukaan",
+          "siapa": "narrator",
+          "teks": "When the Sun warms the ocean, some water floats up into the air. But the salt stays behind!"
+        },
+        {
+          "adegan": "permukaan",
+          "siapa": "narrator",
+          "teks": "After a very, very long time, the ocean became salty. Today, seawater is about 3.5 percent salt.",
+          "kartu": {
+            "besar": "3.5%",
+            "kecil": "of seawater is salt, on average 🧂"
+          }
+        },
+        {
+          "adegan": "bumi",
+          "siapa": "narrator",
+          "teks": "Imagine spreading all that salt over all the land on Earth. The layer would be more than 500 feet thick!",
+          "kartu": {
+            "besar": "500+ feet",
+            "kecil": "of salt, as tall as a 40-story building 🏢"
+          }
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "Whoa! That is enough salt for a zillion bags of popcorn!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "bubbles",
+          "teks": "Ha ha! But never drink seawater, Glitchy. It makes you even thirstier."
+        },
+        {
+          "adegan": "pantai",
+          "siapa": "glitchy",
+          "teks": "Okay! Popcorn for me, and a clean, salty ocean for the fish. Let's keep their home clean!"
+        }
+      ],
+      "penutup": {
+        "besar": "What should Glitchy ask next?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Why Is the Ocean Salty? 🌊🧂 | Glitchy's Big Questions #Shorts",
+        "deskripsi": "A salty splash sends Glitchy and Bubbles on a mission to find out who put salt in the ocean!\n\n🪨 Most ocean salt starts in rocks on land, and rivers carry it to the ocean\n🌋 Hot water from cracks in the seafloor brings minerals, too\n🧂 Seawater is about 3.5 percent salt\n🏢 Spread over all the land on Earth, that salt would be more than 500 feet thick\n\nFind out next time! 👋\n#kids #learning #funfacts #ocean #science #glitchplaykids",
+        "tags": [
+          "why is the ocean salty",
+          "ocean facts for kids",
+          "science for kids",
+          "why questions for kids",
+          "Glitchy's Big Questions",
+          "learning for kids",
+          "fun facts for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "USGS: Why is the ocean salty?",
+          "url": "https://www.usgs.gov/water-science-school/science/why-ocean-salty"
+        },
+        {
+          "nama": "NOAA: Why is the ocean salty?",
+          "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+        },
+        {
+          "nama": "NOAA (arsip): Why is the ocean salty?",
+          "url": "https://webarchive.library.unt.edu/web/20090115093033/http:/oceanservice.noaa.gov/facts/whysalty.html"
+        },
+        {
+          "nama": "NOAA: Why aren't rivers salty?",
+          "url": "https://oceanservice.noaa.gov/facts/riversnotsalty.html"
+        },
+        {
+          "nama": "Woods Hole Oceanographic Institution",
+          "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/"
+        },
+        {
+          "nama": "Frontiers for Young Minds",
+          "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.1097831"
+        },
+        {
+          "nama": "The Conversation: Curious Kids",
+          "url": "https://theconversation.com/curious-kids-why-is-the-sea-salty-124743"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "Ejaan & grammar American English diperiksa; kalimat pendek untuk anak 4-10",
+          "Kata sulit dihindari: 'evaporates' ditulis 'floats up into the air', 'hydrothermal vents' ditulis 'cracks in the seafloor'",
+          "Angka konsisten di teks, kartu, dan deskripsi: about 3.5 percent, more than 500 feet",
+          "Tanpa ajakan berkomentar"
+        ]
+      }
+    }
+  ]
+}
