@@ -52,6 +52,7 @@ const BG: Record<string, string> = {
 const HABITAT: Record<string, string> = {
   ikan: BG.bawahlaut, paus: BG.bawahlaut, penyu: BG.bawahlaut, gurita: BG.bawahlaut, kepiting: BG.pantai,
   penguin: BG.kutub, rubahArktik: BG.kutub, narwhal: "linear-gradient(180deg, #9fd4ff 0%, #2f6fb0 60%, #0d2f57 100%)", axolotl: "linear-gradient(180deg, #a8e6cf 0%, #4db6ac 60%, #00695c 100%)",
+  kungkang: BG.hutan, trenggiling: BG.hutan, kolibri: BG.hutan,
 };
 
 type A = { t: number; lt: number; d: number; talk: (who: string) => boolean; face: (who: string) => "happy" | "pucker" | "wow"; withBubbles: boolean; hewan?: string; benda?: string; wide?: boolean };

@@ -52,7 +52,7 @@ atau satu pertanyaan tidak boleh diulang dalam 60 hari). Boleh tema baru sejenis
   `tebak` (kotak misteri), `hewan` (hewan muncul, isi `hewan`). Glitchy & Bubbles tampil di pantai, dekat, bawahlaut, bakmandi,
   bulan, hutan, kutub, kota, lab, tebak; adegan lain untuk Narrator. Ganti adegan setiap 1–3 baris supaya tidak monoton.
 - **Hewan yang tersedia** (`hewan`): `ikan`, `paus`, `penyu`, `kepiting`, `gurita`, `penguin`, `axolotl`, `narwhal`,
-  `rubahArktik`. Guess the Animal hanya boleh memakai hewan dari daftar ini (hewan baru = minta dibuatkan modelnya dulu).
+  `rubahArktik`, `kungkang` (sloth), `trenggiling` (pangolin), `kolibri` (hummingbird). Guess the Animal hanya boleh memakai hewan dari daftar ini (hewan baru = minta dibuatkan modelnya dulu).
 - **Fakta**: setiap angka/fakta harus ada di minimal 2 sumber tepercaya (NASA, NOAA, National Geographic Kids,
   Britannica, Smithsonian, BBC Science Focus, situs resmi kebun binatang/museum). Pakai "about" untuk angka bulat.
   Jangan mengarang. URL di `sumber` HARUS URL yang benar-benar muncul di hasil WebSearch (jangan menebak alamat halaman).

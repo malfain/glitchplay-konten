@@ -330,8 +330,143 @@ export const ArcticFox: React.FC<{ t: number; at?: [number, number, number] }> =
   );
 };
 
+/** three-toed sloth: hangs under a branch by its long hooked claws, pale face with a dark eye mask, slow sway */
+export const Sloth: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  const sway = Math.sin(t * 0.9) * 0.05;
+  const blink = t % 3.6 < 0.3 ? 0.12 : 0.8; // sleepy eyes
+  const fur = "#a58a6b";
+  return (
+    <group position={at}>
+      <mesh position={[0, 2.3, 0]} rotation={[0, 0, Math.PI / 2 + 0.03]}><cylinderGeometry args={[0.12, 0.15, 3.4, 16]} /><Mat c="#7a5236" r={0.9} /></mesh>
+      {[[-1.35, 2.5, 0.1, 0.5], [-1.1, 2.1, 0.12, -0.6], [1.3, 2.52, 0.1, -0.4], [1.45, 2.08, 0.1, 0.5]].map(([x, y, z, r], k) => (
+        <mesh key={k} position={[x, y, z]} rotation={[0.3, 0, r + Math.sin(t * 1.4 + k) * 0.06]} scale={[0.3, 0.13, 0.05]}><sphereGeometry args={[1, 18, 12]} /><Mat c={k % 2 ? "#66bb6a" : "#43a047"} /></mesh>
+      ))}
+      <group position={[0, 2.3, 0]} rotation={[sway, 0, sway * 0.5]}>
+        <group position={[0, -2.3, 0]}>
+          <mesh position={[-0.2, 1.0, 0]} rotation={[0, 0, 0.1]} scale={[1.12, 0.72, 0.74]}><sphereGeometry args={[0.72, 32, 22]} /><Mat c={fur} r={0.95} /></mesh>
+          <mesh position={[-0.15, 1.16, 0.08]} scale={[0.95, 0.58, 0.68]}><sphereGeometry args={[0.72, 28, 18]} /><Mat c="#c9b08d" r={0.95} /></mesh>
+          {/* limbs reach up to the branch; three curved claws hook over it */}
+          {[[0.38, 0.26], [0.2, -0.26], [-0.62, 0.26], [-0.8, -0.26]].map(([x, z], k) => (
+            <group key={k}>
+              <mesh position={[x, 1.68, z]} rotation={[z > 0 ? -0.16 : 0.16, 0, 0]}><capsuleGeometry args={[0.14, 0.8, 6, 14]} /><Mat c={fur} r={0.95} /></mesh>
+              {[-0.1, 0, 0.1].map((c) => (
+                <mesh key={c} position={[x + c, 2.28, 0]} rotation={[0, Math.PI / 2, 0]}><torusGeometry args={[0.18, 0.028, 8, 20, Math.PI * 1.1]} /><Mat c="#f3e8cf" r={0.3} /></mesh>
+              ))}
+            </group>
+          ))}
+          {/* head looks at the camera */}
+          <group position={[0.78, 1.02, 0.38]} rotation={[0, 0.3, Math.sin(t * 0.7) * 0.1]}>
+            <mesh><sphereGeometry args={[0.46, 32, 24]} /><Mat c={fur} r={0.95} /></mesh>
+            <mesh position={[0, -0.02, 0.14]} scale={[0.86, 0.78, 0.8]}><sphereGeometry args={[0.46, 28, 20]} /><Mat c="#f1dfbf" r={0.8} /></mesh>
+            {[1, -1].map((s) => (
+              <group key={s}>
+                <mesh position={[s * 0.21, 0.04, 0.4]} rotation={[0, s * 0.5, s * -0.5]} scale={[0.17, 0.1, 0.06]}><sphereGeometry args={[1, 18, 12]} /><Mat c="#5b4332" r={0.8} /></mesh>
+                <group position={[s * 0.165, 0.06, 0.45]} rotation={[0, s * 0.3, 0]}><Eye s={0.72} blink={blink} /></group>
+              </group>
+            ))}
+            <mesh position={[0, -0.07, 0.52]} scale={[1.3, 0.85, 0.7]}><sphereGeometry args={[0.065, 14, 10]} /><Mat c="#2b211b" r={0.3} /></mesh>
+            <mesh position={[0, -0.12, 0.49]} rotation={[0.15, 0, Math.PI]}><torusGeometry args={[0.13, 0.018, 8, 20, Math.PI]} /><Mat c="#5b4332" /></mesh>
+          </group>
+        </group>
+      </group>
+    </group>
+  );
+};
+
+/** pangolin: overlapping leaf-shaped scales from forehead to tail tip, long snout, big front claws, tiny steps */
+export const Pangolin: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  // spine from the neck (x 0.75) to the tail tip: [x, y, radius]
+  const spine = useMemo(() => Array.from({ length: 19 }).map((_, k) => {
+    const u = k / 18;
+    const x = 0.72 - u * 2.15;
+    const r = u < 0.5 ? 0.26 + Math.sin((u / 0.5) * Math.PI * 0.75) * 0.27 : 0.45 * (1 - (u - 0.5) / 0.5) ** 0.8 + 0.07;
+    const y = 0.72 - Math.max(0, u - 0.45) * 0.85;
+    return [x, y, r] as [number, number, number];
+  }), []);
+  const nod = Math.sin(t * 2) * 0.08;
+  return (
+    <group position={at}>
+      {spine.map(([x, y, r], k) => <mesh key={k} position={[x, y, 0]} scale={[Math.max(r, 0.14), r, r]}><sphereGeometry args={[0.97, 22, 16]} /><Mat c="#d9b48a" r={0.8} /></mesh>)}
+      {spine.map(([x, y, r], k) => {
+        const n = Math.max(4, Math.round(r * 17));
+        return Array.from({ length: n }).map((_, j) => {
+          const a = ((j + (k % 2 ? 0.5 : 0)) / n - 0.5) * Math.PI * (k > 10 ? 1.9 : 1.45);
+          return (
+            <group key={`${k}-${j}`} position={[x, y, 0]} rotation={[a, 0, 0]}>
+              <mesh position={[-0.06, r + 0.01, 0]} rotation={[0, 0, 0.32]} scale={[0.17, 0.028, Math.min(0.14, r * 0.5)]}><sphereGeometry args={[1, 12, 8]} /><Mat c={["#8a5a33", "#a06c3f", "#b57f4c"][(k + j) % 3]} r={0.5} /></mesh>
+            </group>
+          );
+        });
+      })}
+      <group position={[0.88, 0.74, 0]} rotation={[0, 0, nod - 0.15]}>
+        <mesh scale={[1.15, 0.95, 0.95]}><sphereGeometry args={[0.27, 26, 18]} /><Mat c="#e3c19a" r={0.7} /></mesh>
+        <mesh position={[0.34, -0.05, 0]} rotation={[0, 0, -Math.PI / 2 - 0.1]}><cylinderGeometry args={[0.07, 0.19, 0.42, 20]} /><Mat c="#e3c19a" r={0.7} /></mesh>
+        <mesh position={[0.56, -0.07, 0]}><sphereGeometry args={[0.075, 14, 10]} /><Mat c="#4a3428" r={0.3} /></mesh>
+        {[-0.12, 0, 0.12].flatMap((x, k) => [-0.7, 0, 0.7].map((a) => (
+          <group key={`${k}${a}`} rotation={[a, 0, 0]}><mesh position={[x - 0.04, 0.26, 0]} rotation={[0, 0, 0.15 - x]} scale={[0.12, 0.025, 0.1]}><sphereGeometry args={[1, 12, 8]} /><Mat c={k % 2 ? "#a06c3f" : "#8a5a33"} r={0.5} /></mesh></group>
+        )))}
+        {[1, -1].map((s) => <group key={s} position={[0.14, 0.05, s * 0.225]} rotation={[0, s > 0 ? 0.35 : Math.PI - 0.35, 0]}><Eye s={0.72} blink={t % 3 < 0.12 ? 0.15 : 1} /></group>)}
+        {[1, -1].map((s) => <mesh key={s} position={[-0.1, 0.02, s * 0.26]} scale={[0.6, 1, 0.4]}><sphereGeometry args={[0.08, 12, 8]} /><Mat c="#d19f74" /></mesh>)}
+      </group>
+      {[[0.45, 0.27, 1], [0.45, -0.27, 1], [-0.3, 0.3, 0], [-0.3, -0.3, 0]].map(([x, z, front], k) => (
+        <group key={k} position={[x, 0.42, z]} rotation={[0, 0, Math.sin(t * 4 + k * 1.6) * 0.18]}>
+          <mesh position={[0, -0.14, 0]}><capsuleGeometry args={[0.11, 0.24, 6, 12]} /><Mat c="#c99b6d" r={0.8} /></mesh>
+          {[-0.06, 0, 0.06].map((c) => <mesh key={c} position={[0.13, -0.33, c]} rotation={[0, 0, -Math.PI / 2 - 0.35]}><coneGeometry args={[0.03, front ? 0.22 : 0.13, 10]} /><Mat c="#f3e8cf" r={0.3} /></mesh>)}
+        </group>
+      ))}
+    </group>
+  );
+};
+
+/** hummingbird: hovers at a flower, shiny green back, ruby throat, needle bill, wings that sweep in a blur */
+export const Hummingbird: React.FC<{ t: number; at?: [number, number, number] }> = ({ t, at = [0, 0, 0] }) => {
+  const beat = Math.sin(t * 47) * 0.75; // off the frame rate, so the beat never looks frozen
+  const wing = useFin(1.05, 0.36, "round");
+  return (
+    <group position={at}>
+      <group position={[-0.25 + Math.sin(t * 1.3) * 0.08, 1.35 + Math.sin(t * 2.4) * 0.08, 0]} rotation={[0, 0, 0.6]}>
+        <mesh scale={[1.25, 0.72, 0.72]}><sphereGeometry args={[0.45, 32, 22]} /><Mat c="#1faa6b" r={0.25} /></mesh>
+        <mesh position={[0.06, -0.1, 0]} scale={[1.08, 0.58, 0.64]}><sphereGeometry args={[0.45, 28, 18]} /><Mat c="#f1f5ee" r={0.6} /></mesh>
+        {/* fanned tail feathers, rolled toward the camera so the fan shows from the side */}
+        <group position={[-0.44, 0.0, 0]} rotation={[0.75, 0, 0]}>
+          {[-0.34, 0, 0.34].map((a, k) => <mesh key={k} position={[-0.26 * Math.cos(a), 0.02 * k, 0.26 * Math.sin(a)]} rotation={[0, a, 0]} scale={[0.34, 0.03, 0.1]}><sphereGeometry args={[1, 18, 10]} /><Mat c={k === 1 ? "#0e7a4d" : "#14604a"} r={0.3} /></mesh>)}
+        </group>
+        <group position={[0.58, 0.16, 0]} rotation={[0, 0, -0.6]}>
+          <mesh><sphereGeometry args={[0.3, 28, 20]} /><Mat c="#1faa6b" r={0.25} /></mesh>
+          <mesh position={[0.05, -0.12, 0]} scale={[0.9, 0.75, 0.92]}><sphereGeometry args={[0.28, 24, 16]} /><Mat c="#e0245e" r={0.2} e="#8a0030" ei={0.3} /></mesh>
+          <mesh position={[0.6, -0.02, 0]} rotation={[0, 0, -Math.PI / 2]}><coneGeometry args={[0.04, 0.75, 12]} /><Mat c="#2b2b33" r={0.3} /></mesh>
+          {[1, -1].map((s) => <group key={s} position={[0.13, 0.07, s * 0.235]} rotation={[0, s > 0 ? 0.35 : Math.PI - 0.35, 0]}><Eye s={0.85} blink={t % 2.9 < 0.12 ? 0.15 : 1} /></group>)}
+        </group>
+        {[1, -1].map((s) => (
+          <group key={s} position={[0.1, 0.2, s * 0.22]} rotation={[0, 0, -0.6]}>
+            {/* the solid wing plus two see-through ghosts = motion blur */}
+            {[0, 0.35, -0.35].map((g, k) => (
+              <group key={k} rotation={[s * -(0.45 + beat + g), 0, 0]}>
+                <mesh geometry={wing} rotation={[Math.PI / 2, 0, s * Math.PI / 2 + s * 0.35]}>
+                  <meshStandardMaterial color="#7fe0b8" roughness={0.3} transparent opacity={k ? 0.22 : 0.85} side={THREE.DoubleSide} depthWrite={!k} />
+                </mesh>
+              </group>
+            ))}
+          </group>
+        ))}
+      </group>
+      {/* the flower it drinks from */}
+      <group position={[1.3, 1.45, 0]}>
+        <mesh position={[0.1, -1.0, 0]} rotation={[0, 0, 0.06]}><cylinderGeometry args={[0.035, 0.045, 1.9, 10]} /><Mat c="#43a047" /></mesh>
+        <mesh position={[-0.12, -1.1, 0]} rotation={[0, 0, -0.5]} scale={[0.28, 0.09, 0.05]}><sphereGeometry args={[1, 16, 10]} /><Mat c="#66bb6a" /></mesh>
+        <group rotation={[0, 0, Math.PI / 2]}>
+          {Array.from({ length: 6 }).map((_, k) => <group key={k} rotation={[0, (k / 6) * Math.PI * 2, 0]}><mesh position={[0.2, 0.06, 0]} rotation={[0, 0, 0.5]} scale={[0.2, 0.05, 0.13]}><sphereGeometry args={[1, 16, 10]} /><Mat c={k % 2 ? "#ff7043" : "#ff5722"} /></mesh></group>)}
+          <mesh position={[0, 0.06, 0]}><sphereGeometry args={[0.1, 14, 10]} /><Mat c="#ffd23f" /></mesh>
+          <mesh position={[0, -0.12, 0]}><coneGeometry args={[0.12, 0.3, 14]} /><Mat c="#43a047" /></mesh>
+        </group>
+      </group>
+    </group>
+  );
+};
+
 /** every animal a story can show, by name (the writers' list in ROUTINE_GLITCHPLAY_KIDS.md) */
-export const HEWAN = ["ikan", "paus", "penyu", "kepiting", "gurita", "penguin", "axolotl", "narwhal", "rubahArktik"] as const;
+export const HEWAN = ["ikan", "paus", "penyu", "kepiting", "gurita", "penguin", "axolotl", "narwhal", "rubahArktik",
+  "kungkang", "trenggiling", "kolibri"] as const;
 export const Hewan: React.FC<{ nama: string; t: number }> = ({ nama, t }) => {
   if (nama === "ikan") return <group>{[0, 1, 2].map((i) => <SeaFish key={i} i={i} t={t} at={[-1.6 + i * 1.6, 0.8 + (i % 2) * 0.5, 0]} />)}</group>;
   if (nama === "paus") return <group scale={0.55}><Whale t={t} at={[0, 1.4, 0]} /></group>;
@@ -342,6 +477,9 @@ export const Hewan: React.FC<{ nama: string; t: number }> = ({ nama, t }) => {
   if (nama === "axolotl") return <Axolotl t={t} />;
   if (nama === "narwhal") return <group scale={0.6}><Narwhal t={t} at={[0, 1.2, 0]} /></group>;
   if (nama === "rubahArktik") return <ArcticFox t={t} />;
+  if (nama === "kungkang") return <group scale={0.86}><Sloth t={t} /></group>;
+  if (nama === "trenggiling") return <group scale={0.82}><Pangolin t={t} at={[-0.05, 0.3, 0]} /></group>;
+  if (nama === "kolibri") return <group scale={0.84}><Hummingbird t={t} at={[-0.25, 0.1, 0]} /></group>;
   return null;
 };
 
