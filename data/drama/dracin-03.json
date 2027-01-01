@@ -681,5 +681,12 @@
     "kevin-echoes-of-time",
     "kevin-impact-moderato",
     "kevin-volatile-reaction"
-  ]
+  ],
+  "postdun": {
+    "post": "3af77ae1-aea0-4f81-b141-5010636bcb97",
+    "channel": "6487990b-3aa0-4e7f-83f3-4d18ca155425",
+    "status": "terjadwal",
+    "jam": "2027-01-02T20:00:00+07:00",
+    "media": "515c697a-50a5-4129-87f3-69d39c3007eb"
+  }
 }

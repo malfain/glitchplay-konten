@@ -188,9 +188,9 @@
       "t": "2027-01-01T10:34:54+07:00"
     },
     "dc_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "selesai",
+      "aktivitas": "Dracin Eps 2 & 3 terjadwal (1 & 2 Jan 20:00)",
+      "t": "2027-01-01T18:32:50+07:00"
     },
     "in_riset": {
       "status": "selesai",
@@ -219,6 +219,11 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T18:32:50+07:00",
+      "agen": "dc_editor",
+      "pesan": "Dracin Eps 2 & 3 terjadwal (1 & 2 Jan 20:00)"
+    },
     {
       "t": "2027-01-01T13:59:19+07:00",
       "agen": "dc_animator",
@@ -513,13 +518,8 @@
       "t": "2027-01-01T06:19:48+07:00",
       "agen": "affiliate",
       "pesan": "10 konten diberi produk"
-    },
-    {
-      "t": "2027-01-01T06:19:48+07:00",
-      "agen": "copywriter",
-      "pesan": "10 caption siap"
     }
   ],
-  "updated_at": "2027-01-01T13:59:19+07:00",
+  "updated_at": "2027-01-01T18:32:50+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
