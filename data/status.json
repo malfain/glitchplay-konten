@@ -18,9 +18,9 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "Shift selesai",
-      "t": "2027-01-01T06:21:39+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Buka shift: Wanita Sufi Eps 10-12",
+      "t": "2027-01-02T04:05:56+07:00"
     },
     "radar": {
       "status": "selesai",
@@ -73,9 +73,9 @@
       "t": "2027-01-01T07:36:05+07:00"
     },
     "yt_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "[Sirah] Riset Ummu ad-Darda' & Mu'adzah",
+      "t": "2027-01-02T04:05:56+07:00"
     },
     "yt_naskah": {
       "status": "idle",
@@ -219,6 +219,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T04:05:56+07:00",
+      "agen": "yt_riset",
+      "pesan": "[Sirah] Riset Ummu ad-Darda' & Mu'adzah"
+    },
+    {
+      "t": "2027-01-02T04:05:56+07:00",
+      "agen": "bos",
+      "pesan": "[Sirah] Buka shift: Wanita Sufi Eps 10-12"
+    },
     {
       "t": "2027-01-01T18:32:50+07:00",
       "agen": "dc_editor",
@@ -508,18 +518,8 @@
       "t": "2027-01-01T06:21:36+07:00",
       "agen": "qc",
       "pesan": "10 konten terbit di Hasil"
-    },
-    {
-      "t": "2027-01-01T06:19:48+07:00",
-      "agen": "qc",
-      "pesan": "Cek aturan 10 konten"
-    },
-    {
-      "t": "2027-01-01T06:19:48+07:00",
-      "agen": "affiliate",
-      "pesan": "10 konten diberi produk"
     }
   ],
-  "updated_at": "2027-01-01T18:32:50+07:00",
+  "updated_at": "2027-01-02T04:05:56+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
