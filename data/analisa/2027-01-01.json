@@ -1,0 +1,44 @@
+{
+ "tanggal": "2027-01-01",
+ "t": "2027-01-01T07:36:32+07:00",
+ "youtube": {
+  "sirah": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "kids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "gkids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": [],
+   "per_format": {
+    "whatif": null,
+    "animal": null,
+    "versus": null
+   }
+  }
+ },
+ "temuan": [
+  "Berkas data/analisa/youtube.json (pembaruan 1 Januari 07:14 WIB) belum memuat subscriber maupun views untuk channel mana pun, sehingga perbandingan dengan riwayat kemarin belum dapat dibuat.",
+  "Jumlah judul tayang Glitchplay tetap 97 dibanding riwayat kemarin, sedangkan Glitchplay Kids bertambah dari 29 menjadi 30.",
+  "Wanita Sufi Eps 7-9 lolos cek visual tanpa sosok manusia; tidak perlu render ulang seperti pada episode sebelumnya."
+ ],
+ "rekomendasi": [
+  {
+   "untuk": "kisah_nabi",
+   "isi": "Pertahankan adegan benda dan suasana (kitab, kendi, Al-Qur'an, langit malam) seperti pada Eps 7-9."
+  },
+  {
+   "untuk": "glitchplay_kids",
+   "isi": "Angka views belum tersedia untuk menilai format; tetap periksa daftar judul tayang sebelum menulis topik baru."
+  }
+ ]
+}
