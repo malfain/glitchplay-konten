@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2027-01-01",
-    "status": "selesai",
-    "started_at": "2027-01-01T06:05:58+07:00",
-    "finished_at": "2027-01-01T06:21:39+07:00"
+    "date": "2027-01-02",
+    "status": "berjalan",
+    "started_at": "2027-01-02T06:05:57+07:00",
+    "finished_at": null
   },
   "tasks": {
     "antri": 0,
     "jalan": 0,
-    "kelar": 10
+    "kelar": 0
   },
   "kesimpulan_bos": [
     "Isi: 5 reel (Aran, Street Fighter, Antopolis, Power Rangers, STALKER 2) + 5 gambar (IShowSpeed, EVOS, StableRonaldo, Twitch LUL, Pragmata).",
@@ -18,207 +18,222 @@
   ],
   "agents": {
     "bos": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Wanita Sufi Eps 10-12 selesai",
-      "t": "2027-01-02T04:16:59+07:00"
+      "status": "kerja",
+      "aktivitas": "Buka shift, bagi tugas ke tim",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "radar": {
-      "status": "selesai",
-      "aktivitas": "28 kandidat ditemukan",
-      "t": "2027-01-01T06:11:17+07:00"
+      "status": "kerja",
+      "aktivitas": "Cari berita game, esports, streamer",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "detektif": {
-      "status": "selesai",
-      "aktivitas": "13 lolos, 15 dibuang",
-      "t": "2027-01-01T06:16:13+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "narator": {
-      "status": "selesai",
-      "aktivitas": "5 naskah reel siap",
-      "t": "2027-01-01T06:19:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "copywriter": {
-      "status": "selesai",
-      "aktivitas": "10 caption siap",
-      "t": "2027-01-01T06:19:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "qc": {
-      "status": "selesai",
-      "aktivitas": "10 konten terbit di Hasil",
-      "t": "2027-01-01T06:21:36+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "studio": {
-      "status": "selesai",
-      "aktivitas": "10/10 video jadi, siap di Hasil",
-      "t": "2027-01-01T06:33:30+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "strategist": {
-      "status": "selesai",
-      "aktivitas": "10 topik diurutkan, hook siap",
-      "t": "2027-01-01T06:18:17+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "asisten": {
-      "status": "selesai",
-      "aktivitas": "3/3 video jadi, siap di Hasil",
-      "t": "2027-01-02T04:49:32+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "affiliate": {
-      "status": "selesai",
-      "aktivitas": "10 konten diberi produk",
-      "t": "2027-01-01T06:19:48+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "editor": {
-      "status": "selesai",
-      "aktivitas": "10 konten IG terjadwal (08:00-21:00)",
-      "t": "2027-01-01T07:36:05+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "yt_riset": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Riset Eps 10-12 kelar",
-      "t": "2027-01-02T04:10:03+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "yt_naskah": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Naskah Eps 10-12 kelar",
-      "t": "2027-01-02T04:14:36+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "yt_qc": {
-      "status": "selesai",
-      "aktivitas": "[Sirah] Eps 10-12 lolos QC, terbit",
-      "t": "2027-01-02T04:16:59+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "yt_editor": {
-      "status": "selesai",
-      "aktivitas": "Wanita Sufi Eps 7-9 terjadwal 09:00/12:30/18:30",
-      "t": "2027-01-01T07:36:05+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "tt_kurator": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "tt_copy": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "tt_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "analis": {
-      "status": "selesai",
-      "aktivitas": "Analisa 1 Jan: angka views belum ada",
-      "t": "2027-01-01T07:36:32+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "an_strategi": {
-      "status": "selesai",
-      "aktivitas": "Rekomendasi 1 Jan ditulis",
-      "t": "2027-01-01T07:36:32+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "gk_penulis": {
-      "status": "selesai",
-      "aktivitas": "Cerita 2 Jan siap: Why Is the Ocean Salty?",
-      "t": "2027-01-01T12:08:57+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "gk_bahasa": {
-      "status": "selesai",
-      "aktivitas": "Bahasa Inggris cerita 2 Jan lolos",
-      "t": "2027-01-01T12:08:57+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "gk_animator": {
-      "status": "selesai",
-      "aktivitas": "1 animasi 2027-01-02 jadi",
-      "t": "2027-01-01T12:25:08+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "gk_editor": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_penulis": {
-      "status": "selesai",
-      "aktivitas": "Short 2 Jan: Jangan Lepas Pundak Teman Saat Jurit Malam",
-      "t": "2027-01-01T10:10:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_studio": {
-      "status": "selesai",
-      "aktivitas": "Short jadi: Jangan Lepas Pundak Teman Saat Jurit Malam",
-      "t": "2027-01-01T10:48:01+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_editor": {
-      "status": "selesai",
-      "aktivitas": "Cek lolos: Short 2027-01-02",
-      "t": "2027-01-01T10:10:45+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_riset": {
-      "status": "selesai",
-      "aktivitas": "4 ide riset 1 Jan: jurit malam, libur sekolah, piano, Orang Bunian",
-      "t": "2027-01-01T10:10:41+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_thumb": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset Eps 3 selesai",
-      "t": "2027-01-01T10:34:54+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_penulis": {
-      "status": "selesai",
-      "aktivitas": "Eps 3 siap disuarakan",
-      "t": "2027-01-01T10:34:54+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_suara": {
-      "status": "selesai",
-      "aktivitas": "Suara dracin-03 jadi (2 request)",
-      "t": "2027-01-01T13:56:02+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_animator": {
-      "status": "selesai",
-      "aktivitas": "dracin-03 siap dijadwalkan: Mundur, atau Rekaman Itu Hilang",
-      "t": "2027-01-01T13:59:19+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_sound": {
-      "status": "selesai",
-      "aktivitas": "Katalog suara Eps 3 lengkap",
-      "t": "2027-01-01T10:34:54+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_editor": {
-      "status": "selesai",
-      "aktivitas": "Dracin Eps 2 & 3 terjadwal (1 & 2 Jan 20:00)",
-      "t": "2027-01-01T18:32:50+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "in_riset": {
-      "status": "selesai",
-      "aktivitas": "Riset hold-breath selesai",
-      "t": "2027-01-01T07:12:11+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "in_penulis": {
-      "status": "selesai",
-      "aktivitas": "Naskah 2027-01-01 siap",
-      "t": "2027-01-01T07:11:59+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "in_animator": {
-      "status": "selesai",
-      "aktivitas": "Inside 2027-01-01-2 siap dijadwalkan: WHEN YOU HOLD YOUR BREATH",
-      "t": "2027-01-01T10:04:37+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "in_sound": {
       "status": "idle",
       "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "t": "2027-01-02T06:05:57+07:00"
     },
     "in_editor": {
-      "status": "selesai",
-      "aktivitas": "Crack Knuckles terjadwal 21:00",
-      "t": "2027-01-01T07:36:05+07:00"
+      "status": "idle",
+      "aktivitas": "Menunggu tugas",
+      "t": "2027-01-02T06:05:57+07:00"
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T06:05:57+07:00",
+      "agen": "radar",
+      "pesan": "Cari berita game, esports, streamer"
+    },
+    {
+      "t": "2027-01-02T06:05:57+07:00",
+      "agen": "bos",
+      "pesan": "Buka shift, bagi tugas ke tim"
+    },
+    {
+      "t": "2027-01-02T06:05:57+07:00",
+      "agen": "bos",
+      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
+    },
     {
       "t": "2027-01-02T04:49:32+07:00",
       "agen": "asisten",
@@ -503,23 +518,8 @@
       "t": "2027-01-01T06:33:30+07:00",
       "agen": "studio",
       "pesan": "10/10 video jadi, siap di Hasil"
-    },
-    {
-      "t": "2027-01-01T06:33:24+07:00",
-      "agen": "studio",
-      "pesan": "Render video 10/10: Sutradara Pragmata soal Diana manu"
-    },
-    {
-      "t": "2027-01-01T06:33:16+07:00",
-      "agen": "studio",
-      "pesan": "Render video 9/10: Twitch cabut varian baru emote LUL"
-    },
-    {
-      "t": "2027-01-01T06:33:08+07:00",
-      "agen": "studio",
-      "pesan": "Render video 8/10: StableRonaldo 72 jam sendirian di "
     }
   ],
-  "updated_at": "2027-01-02T04:49:32+07:00",
+  "updated_at": "2027-01-02T06:05:57+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
