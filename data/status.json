@@ -48,9 +48,9 @@
       "t": "2027-01-02T06:14:06+07:00"
     },
     "studio": {
-      "status": "kerja",
-      "aktivitas": "Render 10 video untuk 2027-01-02",
-      "t": "2027-01-02T06:16:02+07:00"
+      "status": "selesai",
+      "aktivitas": "10/10 video jadi, siap di Hasil",
+      "t": "2027-01-02T06:27:39+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -219,6 +219,61 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T06:27:39+07:00",
+      "agen": "studio",
+      "pesan": "10/10 video jadi, siap di Hasil"
+    },
+    {
+      "t": "2027-01-02T06:27:33+07:00",
+      "agen": "studio",
+      "pesan": "Render video 10/10: I Missed the Apocalypse gratis sam"
+    },
+    {
+      "t": "2027-01-02T06:27:28+07:00",
+      "agen": "studio",
+      "pesan": "Render video 9/10: Amethyst pamer gameplay perdana, R"
+    },
+    {
+      "t": "2027-01-02T06:27:22+07:00",
+      "agen": "studio",
+      "pesan": "Render video 8/10: Marvel Rivals bagi title New Year "
+    },
+    {
+      "t": "2027-01-02T06:27:17+07:00",
+      "agen": "studio",
+      "pesan": "Render video 7/10: Fnatic dijual cuma sekitar 2,45 ju"
+    },
+    {
+      "t": "2027-01-02T06:27:11+07:00",
+      "agen": "studio",
+      "pesan": "Render video 6/10: Kojima: game horor OD masuk fase k"
+    },
+    {
+      "t": "2027-01-02T06:25:14+07:00",
+      "agen": "studio",
+      "pesan": "Render video 5/10: PUBGM versi 4.8 dijadwalkan 14 Jan"
+    },
+    {
+      "t": "2027-01-02T06:22:50+07:00",
+      "agen": "studio",
+      "pesan": "Render video 4/10: Skyblivion akhirnya punya tanggal "
+    },
+    {
+      "t": "2027-01-02T06:20:37+07:00",
+      "agen": "studio",
+      "pesan": "Render video 3/10: PAYDAY 3 gratis permanen di PC sam"
+    },
+    {
+      "t": "2027-01-02T06:18:26+07:00",
+      "agen": "studio",
+      "pesan": "Render video 2/10: Pemenang game terbaik pilihan game"
+    },
+    {
+      "t": "2027-01-02T06:16:04+07:00",
+      "agen": "studio",
+      "pesan": "Render video 1/10: IShowSpeed live dari Indonesia bes"
+    },
     {
       "t": "2027-01-02T06:16:02+07:00",
       "agen": "studio",
@@ -463,63 +518,8 @@
       "t": "2027-01-01T10:34:54+07:00",
       "agen": "dc_sound",
       "pesan": "Katalog suara Eps 3 lengkap"
-    },
-    {
-      "t": "2027-01-01T10:34:54+07:00",
-      "agen": "dc_riset",
-      "pesan": "Riset Eps 3 selesai"
-    },
-    {
-      "t": "2027-01-01T10:33:46+07:00",
-      "agen": "dc_penulis",
-      "pesan": "Menulis Eps 3"
-    },
-    {
-      "t": "2027-01-01T10:33:46+07:00",
-      "agen": "dc_riset",
-      "pesan": "Riset Eps 3: ancaman pengacara Darmawan"
-    },
-    {
-      "t": "2027-01-01T10:12:44+07:00",
-      "agen": "mh_studio",
-      "pesan": "Render Short: Jangan Lepas Pundak Teman Saat Jurit Malam"
-    },
-    {
-      "t": "2027-01-01T10:10:45+07:00",
-      "agen": "mh_editor",
-      "pesan": "Cek lolos: Short 2027-01-02"
-    },
-    {
-      "t": "2027-01-01T10:10:45+07:00",
-      "agen": "mh_penulis",
-      "pesan": "Short 2 Jan: Jangan Lepas Pundak Teman Saat Jurit Malam"
-    },
-    {
-      "t": "2027-01-01T10:10:41+07:00",
-      "agen": "mh_riset",
-      "pesan": "4 ide riset 1 Jan: jurit malam, libur sekolah, piano, Orang Bunian"
-    },
-    {
-      "t": "2027-01-01T10:09:48+07:00",
-      "agen": "mh_riset",
-      "pesan": "Mencari tema horor 1 Jan"
-    },
-    {
-      "t": "2027-01-01T10:04:37+07:00",
-      "agen": "in_animator",
-      "pesan": "Inside 2027-01-01-2 siap dijadwalkan: WHEN YOU HOLD YOUR BREATH"
-    },
-    {
-      "t": "2027-01-01T09:11:54+07:00",
-      "agen": "in_animator",
-      "pesan": "Render Inside 2027-01-01-2: WHEN YOU HOLD YOUR BREATH"
-    },
-    {
-      "t": "2027-01-01T09:11:54+07:00",
-      "agen": "in_animator",
-      "pesan": "Inside 2027-01-01-1 siap dijadwalkan: WHEN YOU DRINK ICE WATER"
     }
   ],
-  "updated_at": "2027-01-02T06:16:02+07:00",
+  "updated_at": "2027-01-02T06:27:39+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }
