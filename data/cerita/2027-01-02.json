@@ -165,7 +165,15 @@
         "Bubbles: Ha ha! But never drink seawater, Glitchy. It makes you even thirstier.",
         "Glitchy: Okay! Popcorn for me, and a clean, salty ocean for the fish. Let's keep their home clean!"
       ],
-      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2027-01-02/kids-2027-01-02-01-why-ocean-salty.mp4"
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2027-01-02/kids-2027-01-02-01-why-ocean-salty.mp4",
+      "postdun": {
+        "post": "ee484167-c7e6-4482-913d-af062d274e66",
+        "channel": "ebbbe6a0-fc22-4072-9764-6b9477b203e4",
+        "t": "2027-01-01T13:34:19+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T07:00:00+07:00",
+        "media": "dbc00382-6e2b-43f7-961c-483e2dd2b323"
+      }
     }
   ]
 }

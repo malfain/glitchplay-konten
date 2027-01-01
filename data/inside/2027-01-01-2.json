@@ -432,11 +432,14 @@
     "bsb-2195",
     "bsb-2553"
   ],
-<<<<<<< HEAD
-  "dirender": "2027-01-01T01:24:22",
-  "render_detik": 2250
-=======
   "dirender": "2027-01-01T03:04:37",
-  "render_detik": 3126
->>>>>>> c928f06 (inside: render 2027-01-01)
+  "render_detik": 3126,
+  "postdun": {
+    "post": "c262a05f-f3bc-4d06-8048-1a55b46e9c96",
+    "channel": "81dbc8af-e786-4c15-b27b-659873627829",
+    "t": "2027-01-01T13:34:19+07:00",
+    "status": "terjadwal",
+    "jam": "2027-01-02T21:00:00+07:00",
+    "media": "3f7c5755-7dad-416b-821e-3abae03ac629"
+  }
 }
