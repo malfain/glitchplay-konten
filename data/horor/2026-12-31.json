@@ -149,7 +149,8 @@
   "postdun": {
     "post": "6f426004-74b4-47cb-9e92-3591a63c59c5",
     "t": "2026-12-30T13:40:00+07:00",
-    "status": "terjadwal",
-    "jam": "2026-12-31T19:00:00+07:00"
+    "status": "perlu dicek",
+    "jam": "2026-12-31T19:00:00+07:00",
+    "alasan": "gagal terbit: channel Mistis terputus di Postdun"
   }
 }

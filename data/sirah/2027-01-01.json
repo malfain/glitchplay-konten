@@ -402,7 +402,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-01-wanita-sufi-eps-7-malam-terakhir-rabi-ah.mp4",
       "poster": "video/sirah/2027-01-01/01-wanita-sufi-eps-7-malam-terakhir-rabi-ah.jpg",
       "video_durasi": 118.1,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "785effad-cd13-4e6c-8ce8-965f2313f83b",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T09:00:00+07:00",
+        "media": "1a311675-0f8e-490f-89d9-9647d9702551"
+      }
     },
     {
       "episode": 8,
@@ -789,7 +796,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-02-wanita-sufi-eps-8-yatim-yang-diasuh-saha.mp4",
       "poster": "video/sirah/2027-01-01/02-wanita-sufi-eps-8-yatim-yang-diasuh-saha.jpg",
       "video_durasi": 116.5,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "c504a412-4615-48d6-8af5-7bab9ada1ff9",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T12:30:00+07:00",
+        "media": "24bd59ee-b0cd-4553-a6ad-72e3b8a44449"
+      }
     },
     {
       "episode": 9,
@@ -1210,7 +1224,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/sirah-03-wanita-sufi-eps-9-khalifah-ikut-duduk-di.mp4",
       "poster": "video/sirah/2027-01-01/03-wanita-sufi-eps-9-khalifah-ikut-duduk-di.jpg",
       "video_durasi": 115.8,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "d235fe8f-451f-4cc3-af0c-3a64f613b794",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T18:30:00+07:00",
+        "media": "45fa3e74-d69b-496e-a5d7-969ee0afc58a"
+      }
     }
   ]
 }

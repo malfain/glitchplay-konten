@@ -142,7 +142,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/glitch-01-aran-tinggalkan-team-liquid-id-setelah-e.mp4",
       "poster": "video/2027-01-01/01-aran-tinggalkan-team-liquid-id-setelah-e.jpg",
       "video_durasi": 33.9,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "d88c51b4-6e69-48c7-ae52-61892ed18456",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T12:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -285,7 +291,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/glitch-02-street-fighter-mulai-perayaan-40-tahun-h.mp4",
       "poster": "video/2027-01-01/02-street-fighter-mulai-perayaan-40-tahun-h.jpg",
       "video_durasi": 33.3,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "bd93db75-61f1-4784-8d09-167f4caa59d2",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T19:30:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -430,7 +442,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/glitch-03-antopolis-versi-bajakan-dikabarkan-berub.mp4",
       "poster": "video/2027-01-01/03-antopolis-versi-bajakan-dikabarkan-berub.jpg",
       "video_durasi": 40.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "49140693-7af9-4013-859c-faead503e7ae",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T21:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -569,7 +587,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/glitch-04-power-rangers-battle-for-the-grid-tutup.mp4",
       "poster": "video/2027-01-01/04-power-rangers-battle-for-the-grid-tutup.jpg",
       "video_durasi": 33.2,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "bcda6095-bb05-4900-8ae5-48a200a5c3a8",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T08:00:00+07:00"
+      }
     },
     {
       "segmen": "game",
@@ -706,7 +730,13 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-01/glitch-05-stalker-2-rilis-teaser-lima-menit-soal-m.mp4",
       "poster": "video/2027-01-01/05-stalker-2-rilis-teaser-lima-menit-soal-m.jpg",
       "video_durasi": 26.6,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "21455f52-53c6-47b0-99c2-84d7df20a141",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T16:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -770,7 +800,13 @@
       "foto_slides": [
         "video/2027-01-01/06-ishowspeed-tampil-di-mbc-gayo-daejejeon.jpg",
         "video/2027-01-01/06-ishowspeed-tampil-di-mbc-gayo-daejejeon-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ff5b0abb-bf39-4362-b314-fb8e4dc83335",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T18:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -828,7 +864,13 @@
       "foto_slides": [
         "video/2027-01-01/07-aimgod-dan-koceel-hengkang-dari-evos-div.jpg",
         "video/2027-01-01/07-aimgod-dan-koceel-hengkang-dari-evos-div-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "9c47caf6-8067-45ad-927d-aa02ff0496b6",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T20:30:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -888,7 +930,13 @@
       "foto_slides": [
         "video/2027-01-01/08-stableronaldo-72-jam-sendirian-di-ruang.jpg",
         "video/2027-01-01/08-stableronaldo-72-jam-sendirian-di-ruang-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "77929e4b-1a74-460b-a3f5-e7a623381dcd",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T10:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -948,7 +996,13 @@
       "foto_slides": [
         "video/2027-01-01/09-twitch-cabut-varian-baru-emote-lul-setel.jpg",
         "video/2027-01-01/09-twitch-cabut-varian-baru-emote-lul-setel-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "c891a87b-cd32-42a9-abbd-48c71ad9fb7f",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T14:00:00+07:00"
+      }
     },
     {
       "format": "foto",
@@ -1011,7 +1065,13 @@
       "foto_slides": [
         "video/2027-01-01/10-sutradara-pragmata-soal-diana-manusia-at.jpg",
         "video/2027-01-01/10-sutradara-pragmata-soal-diana-manusia-at-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "6b7e0e5f-e0ff-4245-9cfc-a88054665367",
+        "t": "2027-01-01T07:36:00+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-01T09:00:00+07:00"
+      }
     }
   ]
 }

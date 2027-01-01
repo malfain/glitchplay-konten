@@ -315,5 +315,13 @@
     "bsb-1797"
   ],
   "dirender": "2026-12-31T13:00:52",
-  "render_detik": 2629
+  "render_detik": 2629,
+  "postdun": {
+    "post": "7d447293-2efd-4916-8fdf-819c033695df",
+    "t": "2027-01-01T07:36:00+07:00",
+    "status": "terjadwal",
+    "jam": "2027-01-01T21:00:00+07:00",
+    "media": "8c4909ac-e1c5-4c3c-aff1-7e8723b4134c",
+    "channel": "81dbc8af-e786-4c15-b27b-659873627829"
+  }
 }

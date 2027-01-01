@@ -59,9 +59,10 @@
         "post": "e2d06097-45c2-48d3-bfbd-a02352bfcc39",
         "channel": "d2960f68-2153-45c3-b8fe-e1b033be1d60",
         "t": "2026-12-28T18:33:00+07:00",
-        "status": "terjadwal",
+        "status": "perlu dicek",
         "jam": "2026-12-31T21:00:00+07:00",
-        "media": "d005ec26-615c-40aa-ad22-363d4dda7d0c"
+        "media": "d005ec26-615c-40aa-ad22-363d4dda7d0c",
+        "alasan": "gagal terbit: channel Mistis terputus di Postdun"
       }
     },
     {
@@ -93,8 +94,9 @@
       "postdun": {
         "post": "6f426004-74b4-47cb-9e92-3591a63c59c5",
         "t": "2026-12-30T13:40:00+07:00",
-        "status": "terjadwal",
-        "jam": "2026-12-31T19:00:00+07:00"
+        "status": "perlu dicek",
+        "jam": "2026-12-31T19:00:00+07:00",
+        "alasan": "gagal terbit: channel Mistis terputus di Postdun"
       }
     },
     {
