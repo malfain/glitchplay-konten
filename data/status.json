@@ -48,9 +48,9 @@
       "t": "2027-01-02T06:14:06+07:00"
     },
     "studio": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 10 video untuk 2027-01-02",
+      "t": "2027-01-02T06:16:02+07:00"
     },
     "strategist": {
       "status": "selesai",
@@ -219,6 +219,11 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T06:16:02+07:00",
+      "agen": "studio",
+      "pesan": "Render 10 video untuk 2027-01-02"
+    },
     {
       "t": "2027-01-02T06:14:09+07:00",
       "agen": "bos",
@@ -513,13 +518,8 @@
       "t": "2027-01-01T09:11:54+07:00",
       "agen": "in_animator",
       "pesan": "Inside 2027-01-01-1 siap dijadwalkan: WHEN YOU DRINK ICE WATER"
-    },
-    {
-      "t": "2027-01-01T08:57:11+07:00",
-      "agen": "mh_editor",
-      "pesan": "Channel tersambung; 2 video dijadwalkan ulang 13:00 & 21:00"
     }
   ],
-  "updated_at": "2027-01-02T06:14:09+07:00",
+  "updated_at": "2027-01-02T06:16:02+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }
