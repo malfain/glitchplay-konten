@@ -58,9 +58,9 @@
       "t": "2027-01-01T06:18:17+07:00"
     },
     "asisten": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "kerja",
+      "aktivitas": "Render 3 video untuk 2027-01-02",
+      "t": "2027-01-02T04:18:52+07:00"
     },
     "affiliate": {
       "status": "selesai",
@@ -219,6 +219,11 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T04:18:52+07:00",
+      "agen": "asisten",
+      "pesan": "Render 3 video untuk 2027-01-02"
+    },
     {
       "t": "2027-01-02T04:16:59+07:00",
       "agen": "bos",
@@ -513,13 +518,8 @@
       "t": "2027-01-01T06:29:36+07:00",
       "agen": "studio",
       "pesan": "Render video 4/10: Power Rangers: Battle for the Grid"
-    },
-    {
-      "t": "2027-01-01T06:27:27+07:00",
-      "agen": "studio",
-      "pesan": "Render video 3/10: Antopolis versi bajakan dikabarkan"
     }
   ],
-  "updated_at": "2027-01-02T04:16:59+07:00",
+  "updated_at": "2027-01-02T04:18:52+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
