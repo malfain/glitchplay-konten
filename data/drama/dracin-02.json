@@ -502,5 +502,16 @@
     "peringatan": [
       "12 baris bicara (aturan: 14–20)"
     ]
-  }
+  },
+  "status": "siap",
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/dracin-02/dracin-sistem-triliuner-eps02.mp4",
+  "thumb": "video/drama/dracin-02.jpg",
+  "durasi": 98.089,
+  "dirender": "2027-01-01T06:37:14",
+  "musik_dipakai": [
+    "kevin-impact-prelude",
+    "kevin-long-note-four",
+    "kevin-heartbreaking",
+    "kevin-dark-times"
+  ]
 }
