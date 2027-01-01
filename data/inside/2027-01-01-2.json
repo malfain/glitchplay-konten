@@ -1,0 +1,418 @@
+{
+  "tanggal": "2027-01-01",
+  "slot": 2,
+  "jam": "21:00",
+  "topic": "hold-breath",
+  "title": "WHEN YOU HOLD YOUR BREATH",
+  "music": {
+    "mood": "tense"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "face",
+        "zoom": 0.6
+      },
+      "breath": "deep",
+      "face": "calm",
+      "effects": [
+        {
+          "id": "airflow",
+          "dir": "in",
+          "t": 0.4
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "alveoli",
+        "zoom": 1.0
+      },
+      "breath": "normal",
+      "face": "calm",
+      "effects": [
+        {
+          "id": "o2",
+          "t": 0.3
+        },
+        {
+          "id": "co2",
+          "t": 2.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "OXYGEN GOES",
+            "INTO YOUR BLOOD"
+          ],
+          "anchor": "alveoli.sac",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "CARBON DIOXIDE",
+            "COMES OUT"
+          ],
+          "anchor": "alveoli.capillary",
+          "slot": "bottom",
+          "t": 2.5
+        }
+      ]
+    },
+    {
+      "dur": 4.4,
+      "cam": {
+        "target": "chest",
+        "zoom": 0.9
+      },
+      "breath": "hold",
+      "face": "calm",
+      "focus": [
+        "lungs",
+        "airway"
+      ],
+      "labels": [
+        {
+          "text": [
+            "NO AIR IN,",
+            "NO AIR OUT"
+          ],
+          "anchor": "lungs",
+          "slot": "top",
+          "t": 0.5
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "alveoli.sac",
+        "zoom": 1.0
+      },
+      "breath": "hold",
+      "face": "calm",
+      "effects": [
+        {
+          "id": "co2",
+          "t": 0.2,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CARBON DIOXIDE",
+            "BUILDS UP"
+          ],
+          "anchor": "alveoli.sac",
+          "slot": "top",
+          "t": 0.6
+        },
+        {
+          "text": [
+            "OXYGEN SLOWLY",
+            "DROPS"
+          ],
+          "anchor": "alveoli.capillary",
+          "slot": "bottom",
+          "t": 2.5
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "brainstem",
+        "zoom": 0.9
+      },
+      "breath": "hold",
+      "face": "calm",
+      "focus": [
+        "brain"
+      ],
+      "effects": [
+        {
+          "id": "glow",
+          "at": "brainstem",
+          "t": 0.5
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "YOUR BRAINSTEM",
+            "SENSES THE CHANGE"
+          ],
+          "anchor": "brainstem",
+          "slot": "top",
+          "t": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "head",
+        "zoom": 0.9
+      },
+      "breath": "hold",
+      "face": "wince",
+      "effects": [
+        {
+          "id": "glow",
+          "at": "brainstem",
+          "t": 0.2,
+          "k": 0.7
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "RISING CO2 DRIVES",
+            "THE URGE TO BREATHE"
+          ],
+          "anchor": "brainstem",
+          "slot": "top",
+          "t": 0.5
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "diaphragm",
+        "zoom": 0.8
+      },
+      "breath": "deep",
+      "face": "calm",
+      "focus": [
+        "muscles",
+        "nerves"
+      ],
+      "effects": [
+        {
+          "id": "nerve_pulse",
+          "path": "phrenic",
+          "dir": "down",
+          "t": 0.2
+        },
+        {
+          "id": "airflow",
+          "dir": "in",
+          "t": 1.8
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "PHRENIC NERVE SIGNALS",
+            "THE DIAPHRAGM"
+          ],
+          "anchor": "diaphragm",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "IT CONTRACTS:",
+            "AIR RUSHES IN"
+          ],
+          "anchor": "diaphragm",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "chest",
+        "zoom": 0.8
+      },
+      "breath": "deep",
+      "face": "calm",
+      "focus": [
+        "lungs",
+        "airway"
+      ],
+      "effects": [
+        {
+          "id": "airflow",
+          "dir": "out",
+          "t": 0.3
+        },
+        {
+          "id": "co2",
+          "t": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "BREATHE OUT:",
+            "CO2 LEAVES"
+          ],
+          "anchor": "lungs",
+          "slot": "top",
+          "t": 0.5
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "face",
+        "zoom": 0.7
+      },
+      "breath": "normal",
+      "face": "calm",
+      "labels": [
+        {
+          "text": [
+            "DON'T TRY LONG",
+            "HOLDS UNDERWATER"
+          ],
+          "anchor": "face",
+          "slot": "bottom",
+          "t": 0.5
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "LISTEN TO THE URGE",
+    "lines": [
+      "Rising CO2 tells your brain: breathe.",
+      "Never do long breath holds underwater.",
+      "No fast, deep breaths before going under."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Cleveland Clinic: Respiratory System",
+      "url": "https://my.clevelandclinic.org/health/body/21205-respiratory-system"
+    },
+    {
+      "name": "MedlinePlus: Gas exchange",
+      "url": "https://medlineplus.gov/ency/anatomyvideos/000059.htm"
+    },
+    {
+      "name": "Cleveland Clinic: Hiccups",
+      "url": "https://health.clevelandclinic.org/why-do-you-get-hiccups-and-how-to-stop-them"
+    },
+    {
+      "name": "NIH/PMC: Chemoreflex Control and Breath-Hold",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207453/"
+    },
+    {
+      "name": "American Red Cross: Voluntary Hyperventilation Scientific Review",
+      "url": "https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2021%20Voluntary%20Hyperventilation%20Preceding%20Underwater%20Swim%E2%80%94SCIENTIFIC%20REVIEW.pdf"
+    },
+    {
+      "name": "NIH/StatPearls: Shallow Water Blackout",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554620/"
+    },
+    {
+      "name": "Cleveland Clinic: Phrenic Nerve",
+      "url": "https://my.clevelandclinic.org/health/body/22270-phrenic-nerve"
+    },
+    {
+      "name": "NIH/PMC: The phrenic neuromuscular system",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11135908/"
+    },
+    {
+      "name": "CDC: Preventing Drowning",
+      "url": "https://www.cdc.gov/drowning/prevention/index.html"
+    },
+    {
+      "name": "American Red Cross: Shallow Water Blackout vs. Hypoxic Blackout",
+      "url": "https://www.redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout"
+    },
+    {
+      "name": "NIH/StatPearls: Physiology, Respiratory Drive",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482414/"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the air sacs, oxygen moves into the blood and carbon dioxide moves out to be exhaled.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Holding your breath raises carbon dioxide.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "claim": "During a breath hold oxygen falls; the urge to breathe normally arrives before oxygen gets too low.",
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "claim": "Sensors in the brainstem respond to rising carbon dioxide.",
+      "sources": [
+        4,
+        10
+      ]
+    },
+    {
+      "claim": "Rising carbon dioxide is the main driver of the urge to breathe.",
+      "sources": [
+        4,
+        10
+      ]
+    },
+    {
+      "claim": "The phrenic nerve signals the diaphragm to contract, which draws air in.",
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "claim": "Fast, deep breathing before a breath hold lowers carbon dioxide and can delay the urge to breathe.",
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "claim": "Do not hyperventilate before swimming underwater or hold your breath underwater for long periods.",
+      "sources": [
+        8,
+        9
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Hold Your Breath: What Happens Inside Your Body #shorts",
+    "description": "Why does holding your breath get so uncomfortable? With no air moving, carbon dioxide builds up and oxygen slowly drops. Sensors in your brainstem notice the change, and rising carbon dioxide drives the urge to breathe. Then the phrenic nerve signals your diaphragm, and fresh air rushes in.\n\nThis is not a challenge. Do not hold your breath underwater for long periods, and do not take fast, deep breaths before going under: that can delay the urge to breathe and make a swimmer pass out.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- Cleveland Clinic: Respiratory System: https://my.clevelandclinic.org/health/body/21205-respiratory-system\n- MedlinePlus: Gas exchange: https://medlineplus.gov/ency/anatomyvideos/000059.htm\n- Cleveland Clinic: Hiccups: https://health.clevelandclinic.org/why-do-you-get-hiccups-and-how-to-stop-them\n- NIH/PMC: Chemoreflex Control and Breath-Hold: https://pmc.ncbi.nlm.nih.gov/articles/PMC9207453/\n- American Red Cross: Voluntary Hyperventilation Scientific Review: https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2021%20Voluntary%20Hyperventilation%20Preceding%20Underwater%20Swim%E2%80%94SCIENTIFIC%20REVIEW.pdf\n- NIH/StatPearls: Shallow Water Blackout: https://www.ncbi.nlm.nih.gov/books/NBK554620/\n- Cleveland Clinic: Phrenic Nerve: https://my.clevelandclinic.org/health/body/22270-phrenic-nerve\n- NIH/PMC: The phrenic neuromuscular system: https://pmc.ncbi.nlm.nih.gov/articles/PMC11135908/\n- CDC: Preventing Drowning: https://www.cdc.gov/drowning/prevention/index.html\n- American Red Cross: Shallow Water Blackout vs. Hypoxic Blackout: https://www.redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout\n- NIH/StatPearls: Physiology, Respiratory Drive: https://www.ncbi.nlm.nih.gov/books/NBK482414/\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #breathing #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "hold your breath",
+      "breathing",
+      "lungs",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "carbon dioxide"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2027-01-01T00:12:11"
+  }
+}

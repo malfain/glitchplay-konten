@@ -2,6 +2,36 @@
  "videos": [
   {
    "tanggal": "2027-01-01",
+   "slot": 2,
+   "jam": "21:00",
+   "topic": "hold-breath",
+   "title": "WHEN YOU HOLD YOUR BREATH",
+   "video": null,
+   "thumb": null,
+   "durasi": null,
+   "postdun": null,
+   "youtube": {
+    "title": "When You Hold Your Breath: What Happens Inside Your Body #shorts",
+    "description": "Why does holding your breath get so uncomfortable? With no air moving, carbon dioxide builds up and oxygen slowly drops. Sensors in your brainstem notice the change, and rising carbon dioxide drives the urge to breathe. Then the phrenic nerve signals your diaphragm, and fresh air rushes in.\n\nThis is not a challenge. Do not hold your breath underwater for long periods, and do not take fast, deep breaths before going under: that can delay the urge to breathe and make a swimmer pass out.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- Cleveland Clinic: Respiratory System: https://my.clevelandclinic.org/health/body/21205-respiratory-system\n- MedlinePlus: Gas exchange: https://medlineplus.gov/ency/anatomyvideos/000059.htm\n- Cleveland Clinic: Hiccups: https://health.clevelandclinic.org/why-do-you-get-hiccups-and-how-to-stop-them\n- NIH/PMC: Chemoreflex Control and Breath-Hold: https://pmc.ncbi.nlm.nih.gov/articles/PMC9207453/\n- American Red Cross: Voluntary Hyperventilation Scientific Review: https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2021%20Voluntary%20Hyperventilation%20Preceding%20Underwater%20Swim%E2%80%94SCIENTIFIC%20REVIEW.pdf\n- NIH/StatPearls: Shallow Water Blackout: https://www.ncbi.nlm.nih.gov/books/NBK554620/\n- Cleveland Clinic: Phrenic Nerve: https://my.clevelandclinic.org/health/body/22270-phrenic-nerve\n- NIH/PMC: The phrenic neuromuscular system: https://pmc.ncbi.nlm.nih.gov/articles/PMC11135908/\n- CDC: Preventing Drowning: https://www.cdc.gov/drowning/prevention/index.html\n- American Red Cross: Shallow Water Blackout vs. Hypoxic Blackout: https://www.redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout\n- NIH/StatPearls: Physiology, Respiratory Drive: https://www.ncbi.nlm.nih.gov/books/NBK482414/\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #breathing #science",
+    "tags": [
+     "glitchplay inside",
+     "what happens inside your body",
+     "hold your breath",
+     "breathing",
+     "lungs",
+     "anatomy",
+     "human body",
+     "3d animation",
+     "carbon dioxide"
+    ]
+   },
+   "status": null,
+   "alasan": null,
+   "cek": "lolos",
+   "file": "2027-01-01-2.json"
+  },
+  {
+   "tanggal": "2027-01-01",
    "slot": 1,
    "jam": "19:00",
    "topic": "ice-water-brain-freeze",
