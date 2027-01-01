@@ -153,9 +153,9 @@
       "t": "2027-01-01T08:57:11+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-01T06:05:58+07:00"
+      "status": "selesai",
+      "aktivitas": "4 ide riset 1 Jan: jurit malam, libur sekolah, piano, Orang Bunian",
+      "t": "2027-01-01T10:10:41+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -219,6 +219,16 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-01T10:10:41+07:00",
+      "agen": "mh_riset",
+      "pesan": "4 ide riset 1 Jan: jurit malam, libur sekolah, piano, Orang Bunian"
+    },
+    {
+      "t": "2027-01-01T10:09:48+07:00",
+      "agen": "mh_riset",
+      "pesan": "Mencari tema horor 1 Jan"
+    },
     {
       "t": "2027-01-01T10:04:37+07:00",
       "agen": "in_animator",
@@ -508,18 +518,8 @@
       "t": "2027-01-01T04:09:16+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Tulis naskah Wanita Sufi Eps 7-9"
-    },
-    {
-      "t": "2027-01-01T04:09:16+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 7-9 lolos cek 2 sumber"
-    },
-    {
-      "t": "2027-01-01T04:05:54+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Wanita Sufi Eps 7-9"
     }
   ],
-  "updated_at": "2027-01-01T10:04:37+07:00",
+  "updated_at": "2027-01-01T10:10:41+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
