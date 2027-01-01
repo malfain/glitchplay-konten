@@ -1,0 +1,1085 @@
+{
+ "total": 95.796,
+ "suara": "Gemini cache",
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 4.57,
+   "id": "gen",
+   "start": 0.0,
+   "end": 4.5667,
+   "row": -1,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "turun": true,
+    "efek": [
+     "push",
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": "hook: pengacara"
+  },
+  {
+   "no": 2,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 4.5667,
+   "end": 5.5667,
+   "row": -1,
+   "g": {
+    "set": "kantor",
+    "framing": "insert",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [],
+    "insert": "flashdisk",
+    "teks": [
+     "MALAM ITU, 2004"
+    ]
+   },
+   "desc": "hook insert"
+  },
+  {
+   "no": 3,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 5.5667,
+   "end": 6.5667,
+   "row": -1,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "wide",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": "hook insert"
+  },
+  {
+   "no": 4,
+   "durasi": 0.33,
+   "id": "gen",
+   "start": 6.5667,
+   "end": 6.9,
+   "row": -1,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "wide",
+    "efek": [
+     "tint_merah",
+     "putih"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ],
+    "nocard": true
+   },
+   "desc": "hook flash"
+  },
+  {
+   "no": 5,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 6.9,
+   "end": 7.8,
+   "row": -1,
+   "g": {
+    "set": "kantor",
+    "framing": "insert",
+    "insert": "kartu_teks",
+    "teks": [
+     "SATU MALAM",
+     "SEBELUMNYA..."
+    ],
+    "efek": [],
+    "tokoh": [],
+    "nocard": true
+   },
+   "desc": "hook caption"
+  },
+  {
+   "no": 6,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 7.8,
+   "end": 9.1,
+   "row": 0,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka"
+     }
+    ],
+    "insert": "spion"
+   },
+   "desc": ""
+  },
+  {
+   "no": 7,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 9.1,
+   "end": 10.4,
+   "row": 0,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 8,
+   "durasi": 3.93,
+   "id": "gen",
+   "start": 10.4,
+   "end": 14.3333,
+   "row": 1,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "PEMINDAIAN SELESAI",
+     "2 ORANG",
+     "DARMAWAN GROUP"
+    ],
+    "warn": true
+   },
+   "desc": "mobil + panel"
+  },
+  {
+   "no": 9,
+   "durasi": 1.73,
+   "id": "gen",
+   "start": 14.3333,
+   "end": 16.0667,
+   "row": 2,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 10,
+   "durasi": 1.73,
+   "id": "gen",
+   "start": 16.0667,
+   "end": 17.8,
+   "row": 2,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "CU raka"
+  },
+  {
+   "no": 11,
+   "durasi": 1.1,
+   "id": "gen",
+   "start": 17.8,
+   "end": 18.9,
+   "row": 3,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "wide",
+    "efek": [
+     "goyang"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 12,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 18.9,
+   "end": 19.8,
+   "row": 3,
+   "g": {
+    "set": "mobil_malam",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka"
+     }
+    ],
+    "insert": "lampu_mobil"
+   },
+   "desc": ""
+  },
+  {
+   "no": 13,
+   "durasi": 2.2,
+   "id": "gen",
+   "start": 19.8,
+   "end": 22.0,
+   "row": 4,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 14,
+   "durasi": 1.87,
+   "id": "gen",
+   "start": 22.0,
+   "end": 23.8667,
+   "row": 5,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": "MCU preman"
+  },
+  {
+   "no": 15,
+   "durasi": 2.07,
+   "id": "gen",
+   "start": 23.8667,
+   "end": 25.9333,
+   "row": 6,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 16,
+   "durasi": 2.13,
+   "id": "gen",
+   "start": 25.9333,
+   "end": 28.0667,
+   "row": 7,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "low",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 17,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 28.0667,
+   "end": 30.6667,
+   "row": 8,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "BRAM",
+     "BIAYA OPERASI ANAK",
+     "BELUM TERBAYAR"
+    ],
+    "warn": false
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 18,
+   "durasi": 2.1,
+   "id": "gen",
+   "start": 30.6667,
+   "end": 32.7667,
+   "row": 8,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "BRAM",
+     "BIAYA OPERASI ANAK",
+     "BELUM TERBAYAR"
+    ],
+    "warn": false
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 19,
+   "durasi": 2.0,
+   "id": "gen",
+   "start": 32.7667,
+   "end": 34.7667,
+   "row": 9,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "ots",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 20,
+   "durasi": 1.87,
+   "id": "gen",
+   "start": 34.7667,
+   "end": 36.6333,
+   "row": 9,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 21,
+   "durasi": 1.6,
+   "id": "gen",
+   "start": 36.6333,
+   "end": 38.2333,
+   "row": 10,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman"
+     }
+    ],
+    "insert": "ponsel_notif",
+    "teks": [
+     "Rumah Sakit",
+     "TAGIHAN OPERASI: LUNAS",
+     "Jadwal operasi: besok pagi"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 22,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 38.2333,
+   "end": 39.2333,
+   "row": 10,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "kaget",
+      "pose": "gemetar"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 23,
+   "durasi": 2.63,
+   "id": "gen",
+   "start": 39.2333,
+   "end": 41.8667,
+   "row": 11,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": "MCU preman"
+  },
+  {
+   "no": 24,
+   "durasi": 3.53,
+   "id": "gen",
+   "start": 41.8667,
+   "end": 45.4,
+   "row": 12,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 25,
+   "durasi": 1.83,
+   "id": "gen",
+   "start": 45.4,
+   "end": 47.2333,
+   "row": 13,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": "MCU preman"
+  },
+  {
+   "no": 26,
+   "durasi": 1.47,
+   "id": "gen",
+   "start": 47.2333,
+   "end": 48.7,
+   "row": 13,
+   "g": {
+    "set": "pelabuhan",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": "CU preman"
+  },
+  {
+   "no": 27,
+   "durasi": 1.7,
+   "id": "gen",
+   "start": 48.7,
+   "end": 50.4,
+   "row": 14,
+   "g": {
+    "set": "kantor",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "asisten_wanita",
+      "ekspresi": "panik"
+     },
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk",
+      "pose": "map"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 28,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 50.4,
+   "end": 51.7,
+   "row": 14,
+   "g": {
+    "set": "kantor",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka"
+     }
+    ],
+    "insert": "kartu_nama",
+    "teks": [
+     "Hendra Wijaya",
+     "Kuasa Hukum Darmawan Group"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 29,
+   "durasi": 2.0,
+   "id": "gen",
+   "start": 51.7,
+   "end": 53.7,
+   "row": 15,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk",
+      "pose": "map"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 30,
+   "durasi": 3.7,
+   "id": "gen",
+   "start": 53.7,
+   "end": 57.4,
+   "row": 15,
+   "g": {
+    "set": "kantor",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk"
+     }
+    ],
+    "insert": "dokumen",
+    "teks": [
+     "SURAT PENGUNDURAN DIRI",
+     "TENDER PELABUHAN"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 31,
+   "durasi": 0.97,
+   "id": "gen",
+   "start": 57.4,
+   "end": 58.3667,
+   "row": 16,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 32,
+   "durasi": 2.2,
+   "id": "gen",
+   "start": 58.3667,
+   "end": 60.5667,
+   "row": 17,
+   "g": {
+    "set": "kantor",
+    "framing": "ots",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk"
+     },
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 33,
+   "durasi": 3.27,
+   "id": "gen",
+   "start": 60.5667,
+   "end": 63.8333,
+   "row": 17,
+   "g": {
+    "set": "kantor",
+    "framing": "cu",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 34,
+   "durasi": 0.8,
+   "id": "gen",
+   "start": 63.8333,
+   "end": 64.6333,
+   "row": 17,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": "reaksi"
+  },
+  {
+   "no": 35,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 64.6333,
+   "end": 65.6333,
+   "row": 18,
+   "g": {
+    "set": "kantor",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka"
+     }
+    ],
+    "insert": "tangan_kepal"
+   },
+   "desc": ""
+  },
+  {
+   "no": 36,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 65.6333,
+   "end": 66.9333,
+   "row": 18,
+   "g": {
+    "set": "kantor",
+    "framing": "two",
+    "efek": [
+     "flash"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     },
+     {
+      "id": "pengacara",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 37,
+   "durasi": 1.8,
+   "id": "gen",
+   "start": 66.9333,
+   "end": 68.7333,
+   "row": 19,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 38,
+   "durasi": 1.37,
+   "id": "gen",
+   "start": 68.7333,
+   "end": 70.1,
+   "row": 19,
+   "g": {
+    "set": "kantor",
+    "framing": "low",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 39,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 70.1,
+   "end": 72.7,
+   "row": 20,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 40,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 72.7,
+   "end": 74.0,
+   "row": 21,
+   "g": {
+    "set": "kantor",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk",
+      "pose": "map"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 41,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 74.0,
+   "end": 74.9,
+   "row": 21,
+   "g": {
+    "set": "kantor",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 42,
+   "durasi": 2.83,
+   "id": "gen",
+   "start": 74.9,
+   "end": 77.7333,
+   "row": 22,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 43,
+   "durasi": 4.2,
+   "id": "gen",
+   "start": 77.7333,
+   "end": 81.9333,
+   "row": 23,
+   "g": {
+    "set": "kantor",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 44,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 81.9333,
+   "end": 84.5333,
+   "row": 24,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "PERINGATAN",
+     "DIA TAHU HADIAH MISI",
+     "SUMBER TIDAK DIKETAHUI"
+    ],
+    "warn": true
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 45,
+   "durasi": 2.27,
+   "id": "gen",
+   "start": 84.5333,
+   "end": 86.8,
+   "row": 24,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "PERINGATAN",
+     "DIA TAHU HADIAH MISI",
+     "SUMBER TIDAK DIKETAHUI"
+    ],
+    "warn": true
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 46,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 86.8,
+   "end": 87.7,
+   "row": 25,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 47,
+   "durasi": 1.6,
+   "id": "gen",
+   "start": 87.7,
+   "end": 89.3,
+   "row": 25,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "siluet"
+    ],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 48,
+   "durasi": 6.5,
+   "id": "gen",
+   "start": 89.3,
+   "end": 95.8,
+   "row": 26,
+   "desc": "kartu BERSAMBUNG",
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "siluet"
+    ],
+    "tokoh": [
+     {
+      "id": "pengacara",
+      "ekspresi": "smirk"
+     }
+    ],
+    "blurEnd": true
+   }
+  }
+ ]
+}

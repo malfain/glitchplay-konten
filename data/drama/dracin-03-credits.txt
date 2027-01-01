@@ -1,0 +1,42 @@
+Sistem Triliuner Eps 3 — Mundur, atau Rekaman Itu Hilang — kredit aset
+======================================================================
+
+Tokoh, cerita, dialog, desain karakter (puppet vektor), latar: orisinal (tools/remotion/src/DramaDracin.tsx, pustaka generik).
+
+Suara tokoh: Google Gemini TTS, TEPAT 2 request multi-speaker:
+- A: Raka = "Orus", Sistem = "Kore" (gemini-3.8-flash-tts)
+- B: Pengacara = "Sadaltager", Preman = "Alnilam" (gemini-3.8-flash-tts)
+
+Musik + efek suara (katalog Penata Suara data/drama/suara-pustaka.json; semua rekaman asli):
+- [musik] "Echoes of Time" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3
+- [musik] "Impact Moderato" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3
+- [musik] "Volatile Reaction" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3
+- [sfx] BigSoundBank #0023 "Mobile phone vibrator" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0023.wav
+- [sfx] BigSoundBank #0243 "Heartbeat #1" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0243.wav
+- [sfx] BigSoundBank #0261 "#0261" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #0606 "Step, Shoe on Stone Staircase" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0606.wav
+- [sfx] BigSoundBank #0785 "Paper" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0785.wav
+- [ambience] BigSoundBank #1046 "#1046" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1104 "#1104" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1526 "#1526" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1689 "Triangle" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1689.wav
+- [sfx] BigSoundBank #1735 "#1735" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1796 "Whoosh #4" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1796.wav
+- [sfx] BigSoundBank #1806 "Explosion far away" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1806.wav
+- [sfx] BigSoundBank #2066 "Notification "LaSoLisa"" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/2066.wav
+- [sfx] BigSoundBank #2371 "#2371" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #2553 "Tibetan bowl struck" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/2553.wav
+- [sfx] BigSoundBank #2987 "Car passing 50km/h" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/2987.wav
+- [ambience] BigSoundBank #3099 "Car interior, 50 km/h" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/3099.wav
+- [sfx] BigSoundBank #3211 "Creaking Door #8" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/3211.wav
+- [ambience] BigSoundBank #3598 "#3598" (CC0) — https://bigsoundbank.com/
+
+Kalimat kredit untuk deskripsi video:
+Musik:
+"Impact Moderato", "Volatile Reaction", "Echoes of Time" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Efek suara: BigSoundBank (CC0).
+
+Font: Baloo 2 (SIL Open Font License) via @remotion/google-fonts.

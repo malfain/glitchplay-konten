@@ -640,12 +640,46 @@
   },
   "youtube": {
     "judul": "Ditawari 50 Miliar untuk Mundur, Raka Malah Merobek Suratnya | Eps 3 #dracin",
-    "deskripsi": "Mobil tanpa plat itu ternyata berisi anak buah Darmawan Group. Raka menghadapi mereka sendirian di pelabuhan. Paginya, pengacara Darmawan datang membawa tawaran 50 miliar dan satu ancaman: mundur dari tender pelabuhan, atau rekaman malam kematian ayahnya hilang selamanya.\n\nTapi dari mana dia tahu soal rekaman itu? Komen LANJUT buat Eps 4!\n\nSistem Triliuner, episode baru setiap Kamis, Jumat, Sabtu, dan Minggu pukul 20:00 WIB di Glitchplay Dracin.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\n[KREDIT]\n\n#dracin #dramachina #sistem #ceritasistem #balasdendam #glitchplaydracin"
+    "deskripsi": "Mobil tanpa plat itu ternyata berisi anak buah Darmawan Group. Raka menghadapi mereka sendirian di pelabuhan. Paginya, pengacara Darmawan datang membawa tawaran 50 miliar dan satu ancaman: mundur dari tender pelabuhan, atau rekaman malam kematian ayahnya hilang selamanya.\n\nTapi dari mana dia tahu soal rekaman itu? Komen LANJUT buat Eps 4!\n\nSistem Triliuner, episode baru setiap Kamis, Jumat, Sabtu, dan Minggu pukul 20:00 WIB di Glitchplay Dracin.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\nMusik:\n\"Impact Moderato\", \"Volatile Reaction\", \"Echoes of Time\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nEfek suara: BigSoundBank (CC0).\n\n#dracin #dramachina #sistem #ceritasistem #balasdendam #glitchplaydracin"
   },
   "cek": {
     "status": "lolos",
     "t": "2027-01-01T10:34:54+07:00",
     "oleh": "tools/dracin_check.py",
     "peringatan": []
-  }
+  },
+  "status": "siap",
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/dracin-03/dracin-sistem-triliuner-eps03.mp4",
+  "thumb": "video/drama/dracin-03.jpg",
+  "durasi": 95.796,
+  "dirender": "2027-01-01T06:59:19",
+  "musik_dipakai": [
+    "kevin-impact-moderato",
+    "kevin-volatile-reaction",
+    "kevin-echoes-of-time"
+  ],
+  "suara_dipakai": [
+    "bsb-0023",
+    "bsb-0243",
+    "bsb-0261",
+    "bsb-0606",
+    "bsb-0785",
+    "bsb-1046",
+    "bsb-1104",
+    "bsb-1526",
+    "bsb-1689",
+    "bsb-1735",
+    "bsb-1796",
+    "bsb-1806",
+    "bsb-2066",
+    "bsb-2371",
+    "bsb-2553",
+    "bsb-2987",
+    "bsb-3099",
+    "bsb-3211",
+    "bsb-3598",
+    "kevin-echoes-of-time",
+    "kevin-impact-moderato",
+    "kevin-volatile-reaction"
+  ]
 }
