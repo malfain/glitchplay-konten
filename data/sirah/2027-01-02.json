@@ -1,0 +1,1337 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "episode": 10,
+   "musim": 4,
+   "judul_episode": "Teguran untuk Khalifah yang Melaknat",
+   "judul": "Wanita Sufi Eps 10: Teguran untuk Khalifah yang Melaknat",
+   "hook": {
+    "judul": "Pagi Harinya, Ulama Wanita Ini Menegur Khalifah",
+    "tiga_detik": "Malam itu, seorang khalifah melaknat pelayannya.",
+    "layar": "DITEGUR DENGAN SATU HADITS",
+    "visual": "A quiet old city at night under a starry sky, a single lantern glowing"
+   },
+   "judul_alternatif": [
+    "Satu Laknat di Malam Hari, Satu Teguran di Pagi Hari",
+    "Hadits yang Dibacakan kepada Khalifah 'Abdul Malik",
+    "Suka Melaknat? Dengar Teguran Ummu ad-Darda'",
+    "Jawaban Ummu ad-Darda' Saat Dijelekkan Orang"
+   ],
+   "hook_alternatif": [
+    "Ada yang mendengar laknat seorang khalifah malam itu.",
+    "Apa akibatnya kalau seseorang suka melaknat?",
+    "Pagi itu, seorang khalifah ditegur dengan hadits.",
+    "Beliau dijelekkan orang, tetapi jawabannya begitu tenang."
+   ],
+   "hook_layar": "DITEGUR DENGAN SATU HADITS",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:02",
+     "narasi": "Hook: laknat seorang khalifah di malam hari",
+     "visual": "Malam",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MELAKNAT"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:02-0:16",
+     "narasi": "Pengenalan tokoh dan sambungan Eps 9",
+     "visual": "Malam, madinah, istana",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MAJELISNYA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "pan lembut"
+    },
+    {
+     "waktu": "0:16-0:30",
+     "narasi": "Ummu ad-Darda' bermalam di kediaman khalifah",
+     "visual": "Kitab, malam, madinah",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "BERMALAM"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "0:30-0:44",
+     "narasi": "Laknat di malam hari (Shahih Muslim)",
+     "visual": "Kitab, malam, istana",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MENDENGARNYA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "langit bergerak pelan"
+    },
+    {
+     "waktu": "0:44-1:16",
+     "narasi": "Teguran pagi dengan HR. Muslim no. 2598",
+     "visual": "Bintang, kitab, madinah, mizan",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "SYAFAAT",
+      "SAKSI"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "cahaya melembut"
+    },
+    {
+     "waktu": "1:16-1:37",
+     "narasi": "Saat beliau sendiri dijelekkan",
+     "visual": "Istana, kitab, telaga",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "DICELA",
+      "DIPUJI"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:37-1:49",
+     "narasi": "Ibadah yang paling menyembuhkan: majelis ilmu",
+     "visual": "Mihrab, kitab",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MENYEMBUHKAN",
+      "ULAMA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "1:49-2:02",
+     "narasi": "Hikmah, amalan, teaser Eps 11",
+     "visual": "Quran, tasbih, gurun",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "LISAN",
+      "DOA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom out"
+    }
+   ],
+   "kata_penting": [
+    "MELAKNAT",
+    "MAJELISNYA",
+    "BERMALAM",
+    "MENDENGARNYA",
+    "SYAFAAT",
+    "SAKSI",
+    "DICELA",
+    "DIPUJI",
+    "MENYEMBUHKAN",
+    "ULAMA",
+    "LISAN",
+    "DOA"
+   ],
+   "alasan_menarik": "Konflik sehari-hari (marah lalu melaknat) terjadi pada seorang penguasa dan dijawab ulama wanita dengan hadits shahih. Penonton mudah bercermin dan mendapat amalan yang langsung bisa dilakukan.",
+   "catatan_verifikasi": "status_riwayat: shahih (HR. Muslim no. 2598) + masyhur di kitab biografi. Batas verifikasi: pengecekan lewat ringkasan dan cuplikan WebSearch, halaman tidak dibuka utuh. (1) Kisah laknat dan teguran pagi hari: HR. Muslim no. 2598 (2598a kisah lengkap), perawi Zaid bin Aslam, shahih. Lafaz Muslim tidak memakai kata 'khalifah'; itu keterangan tentang 'Abdul Malik bin Marwan dari Bani Umayyah. Hadits di naskah dipecah menjadi dua kalimat, maknanya tetap 'orang yang suka melaknat'. (2) Ummu ad-Darda' bermalam di tempat istri-istri 'Abdul Malik dan ditanya tentang Nabi ﷺ: Musnad Ahmad no. 27529, disebut terpisah sebagai riwayat Ahmad; derajat jalur ini tidak ditemukan tertulis. (3) Penjelasan 'bagi yang sering, bukan yang sekali': an-Nawawi, Syarh Muslim. Makna 'saksi' ada tiga pendapat, tidak dirinci di naskah. (4) Jawaban saat dijelekkan: riwayat Ibrahim bin Abi 'Ablah di Tahdzib al-Kamal, satu jalur, masyhur di kitab biografi; di naskah disampaikan maknanya ('tanpa dasar' = dengan sesuatu yang tidak ada pada kita). 'Tidak membalas dengan celaan' adalah simpulan dari isi jawaban itu. (5) Ucapan tentang majelis ulama: riwayat 'Aun bin 'Abdullah di Tahdzib al-Kamal; versi Shifat ash-Shafwah menyebut majelis dzikir, keduanya tidak digabung. Koreksi inti seri: lafaznya 'lebih menyembuhkan', bukan 'paling menenangkan'. DITINGGALKAN: kiriman perabot dari 'Abdul Malik (ada di Muslim; terjemah lain menulis budak karena beda lafaz), reaksi 'Abdul Malik setelah ditegur (tidak ada di riwayat), jenis kelamin pelayan (Ahmad: perempuan), wanita yang berpegangan tali saat shalat malam, nasihat doa saat hati bergetar (nisbah diperselisihkan), serta hadits pendukung at-Tirmidzi no. 1977 dan Abu Dawud no. 4905.",
+   "skor_viral": 9,
+   "jam_posting": "04:45",
+   "komentar_pin": "Ucapan baik apa yang ingin kamu biasakan saat sedang kesal? Tulis di komentar.",
+   "naskah_vo": [
+    "Malam itu, seorang khalifah melaknat pelayannya.",
+    "Ucapannya terdengar oleh seorang ulama wanita.",
+    "Beliaulah Ummu ad-Darda' ash-Shughra rahimahallah, guru di Masjid Damaskus.",
+    "Ini Kisah Wanita Sufi, episode sepuluh.",
+    "Di episode sebelumnya, Khalifah 'Abdul Malik bin Marwan ikut duduk di majelisnya.",
+    "Dalam riwayat Imam Ahmad, sang khalifah biasa mengirim utusan kepada Ummu ad-Darda'.",
+    "Beliau lalu bermalam di tempat istri-istri sang khalifah.",
+    "'Abdul Malik pun bertanya kepadanya tentang Rasulullah shallallahu 'alaihi wa sallam.",
+    "Kisah laknat di malam itu tercatat dalam Shahih Muslim.",
+    "'Abdul Malik bangun di malam hari, lalu memanggil pelayannya.",
+    "Pelayan itu seolah lambat datang, maka ia pun melaknatnya.",
+    "Hanya satu ucapan, tetapi ada yang mendengarnya.",
+    "Pagi harinya, Ummu ad-Darda' berkata kepada 'Abdul Malik.",
+    "Semalam aku mendengarmu melaknat pelayanmu, ketika engkau memanggilnya.",
+    "Lalu beliau menyampaikan hadits dari suaminya, Abu ad-Darda' radhiyallahu 'anhu.",
+    "Rasulullah shallallahu 'alaihi wa sallam bersabda tentang orang-orang yang suka melaknat.",
+    "Mereka tidak akan menjadi pemberi syafaat, tidak pula menjadi saksi, pada hari kiamat.",
+    "Hadits ini diriwayatkan Imam Muslim, nomor dua ribu lima ratus sembilan puluh delapan.",
+    "Imam an-Nawawi menjelaskan, celaan ini bagi yang sering melaknat, bukan yang sekali.",
+    "Lalu, bagaimana kalau Ummu ad-Darda' sendiri yang dijelekkan orang?",
+    "Seseorang pernah mengabarkan, ada yang menjelekkan beliau di hadapan 'Abdul Malik.",
+    "Jawaban beliau dicatat al-Mizzi dalam kitab Tahdzib al-Kamal.",
+    "Maknanya, kalau kita dicela tanpa dasar, sudah lama pula kita dipuji tanpa dasar.",
+    "Beliau tidak membalas celaan itu dengan celaan.",
+    "Lalu, ibadah apa yang paling menyembuhkan bagi beliau?",
+    "Beliau berkata, aku telah mencari ibadah dalam segala hal.",
+    "Tidak ada yang lebih menyembuhkan daripada duduk bersama ulama, saling mengingatkan ilmu.",
+    "Hikmahnya, Al-Qur'an dan Sunnah menuntun kita untuk menjaga lisan.",
+    "Amalan kecil hari ini: saat kesal, ganti laknat dengan doa kebaikan.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Murid 'Aisyah dari Bashrah."
+   ],
+   "subtitle": [
+    "Malam itu, seorang khalifah melaknat pelayannya.",
+    "Ucapannya terdengar oleh seorang ulama wanita.",
+    "Beliaulah Ummu ad-Darda' ash-Shughra, guru di Masjid Damaskus.",
+    "Ini Kisah Wanita Sufi, episode 10.",
+    "Di episode sebelumnya, Khalifah 'Abdul Malik bin Marwan ikut duduk di majelisnya.",
+    "Dalam riwayat Imam Ahmad, sang khalifah biasa mengirim utusan kepada Ummu ad-Darda'.",
+    "Beliau lalu bermalam di tempat istri-istri sang khalifah.",
+    "'Abdul Malik pun bertanya kepadanya tentang Rasulullah ﷺ.",
+    "Kisah laknat di malam itu tercatat dalam Shahih Muslim.",
+    "'Abdul Malik bangun di malam hari, lalu memanggil pelayannya.",
+    "Pelayan itu seolah lambat datang, maka ia pun melaknatnya.",
+    "Hanya satu ucapan, tetapi ada yang mendengarnya.",
+    "Pagi harinya, Ummu ad-Darda' berkata kepada 'Abdul Malik.",
+    "Semalam aku mendengarmu melaknat pelayanmu, ketika engkau memanggilnya.",
+    "Lalu beliau menyampaikan hadits dari suaminya, Abu ad-Darda'.",
+    "Rasulullah ﷺ bersabda tentang orang-orang yang suka melaknat.",
+    "Mereka tidak akan menjadi pemberi syafaat, tidak pula menjadi saksi, pada hari kiamat.",
+    "Hadits ini diriwayatkan Imam Muslim, nomor 2598.",
+    "Imam an-Nawawi menjelaskan, celaan ini bagi yang sering melaknat, bukan yang sekali.",
+    "Lalu, bagaimana kalau Ummu ad-Darda' sendiri yang dijelekkan orang?",
+    "Seseorang pernah mengabarkan, ada yang menjelekkan beliau di hadapan 'Abdul Malik.",
+    "Jawaban beliau dicatat al-Mizzi dalam kitab Tahdzib al-Kamal.",
+    "Maknanya, kalau kita dicela tanpa dasar, sudah lama pula kita dipuji tanpa dasar.",
+    "Beliau tidak membalas celaan itu dengan celaan.",
+    "Lalu, ibadah apa yang paling menyembuhkan bagi beliau?",
+    "Beliau berkata, aku telah mencari ibadah dalam segala hal.",
+    "Tidak ada yang lebih menyembuhkan daripada duduk bersama ulama, saling mengingatkan ilmu.",
+    "Hikmahnya, Al-Qur'an dan Sunnah menuntun kita untuk menjaga lisan.",
+    "Amalan kecil hari ini: saat kesal, ganti laknat dengan doa kebaikan.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Murid 'Aisyah dari Bashrah."
+   ],
+   "durasi_detik": 123,
+   "teks_layar": [
+    {
+     "t": "0:05",
+     "teks": "UMMU AD-DARDA' ASH-SHUGHRA",
+     "visual": "madinah"
+    },
+    {
+     "t": "0:12",
+     "teks": "KHALIFAH 'ABDUL MALIK BIN MARWAN",
+     "visual": "istana"
+    },
+    {
+     "t": "0:17",
+     "teks": "MUSNAD AHMAD NO. 27529",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:30",
+     "teks": "SHAHIH MUSLIM",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:48",
+     "teks": "TEGURAN DI PAGI HARI",
+     "visual": "bintang"
+    },
+    {
+     "t": "0:56",
+     "teks": "HR. MUSLIM NO. 2598",
+     "visual": "madinah"
+    },
+    {
+     "t": "1:12",
+     "teks": "AN-NAWAWI, SYARH SHAHIH MUSLIM",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:25",
+     "teks": "AL-MIZZI, TAHDZIB AL-KAMAL",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:45",
+     "teks": "DUDUK BERSAMA ULAMA",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:54",
+     "teks": "GANTI LAKNAT DENGAN DOA",
+     "visual": "tasbih"
+    }
+   ],
+   "ayat_layar": [],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 2,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 4,
+     "3d": "istana",
+     "prompt": "A grand palace with columns at sunset"
+    },
+    {
+     "kalimat": 5,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 6,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 7,
+     "3d": "madinah",
+     "nabi": true,
+     "prompt": "A domed mosque and date palms on an old city street in daylight with a soft radiant golden glow of light"
+    },
+    {
+     "kalimat": 8,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 9,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 10,
+     "3d": "istana",
+     "prompt": "A grand palace with columns at sunset"
+    },
+    {
+     "kalimat": 12,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars slowly turning toward dawn"
+    },
+    {
+     "kalimat": 14,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 15,
+     "3d": "madinah",
+     "nabi": true,
+     "prompt": "A domed mosque and date palms on an old city street in daylight with a soft radiant golden glow of light"
+    },
+    {
+     "kalimat": 16,
+     "3d": "mizan",
+     "prompt": "A golden balance scale gently swaying in warm light"
+    },
+    {
+     "kalimat": 17,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 19,
+     "3d": "istana",
+     "prompt": "A grand palace with columns at sunset"
+    },
+    {
+     "kalimat": 21,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 22,
+     "3d": "telaga",
+     "prompt": "A calm blue pool under a starry night sky"
+    },
+    {
+     "kalimat": 24,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 26,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 27,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand, softly glowing"
+    },
+    {
+     "kalimat": 28,
+     "3d": "tasbih",
+     "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+    },
+    {
+     "kalimat": 29,
+     "3d": "gurun",
+     "prompt": "A quiet desert road under a wide evening sky"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Pagi Harinya, Ulama Wanita Ini Menegur Khalifah | Kisah Wanita Sufi Eps 10 #Shorts",
+    "deskripsi": "Suatu malam, 'Abdul Malik bin Marwan melaknat pelayannya. Pagi harinya, Ummu ad-Darda' ash-Shughra menegurnya dengan hadits dari suaminya, Abu ad-Darda' r.a. Pelajarannya: jaga lisan, terutama saat sedang kesal.\n\nSebelumnya: Khalifah Ikut Duduk di Majelisnya. Berikutnya: Murid 'Aisyah dari Bashrah.\n\nDalil: HR. Muslim no. 2598 (shahih).\nSumber: Shahih Muslim; Musnad Ahmad no. 27529; an-Nawawi, Syarh Shahih Muslim; al-Mizzi, Tahdzib al-Kamal.",
+    "tags": [
+     "wanita sufi",
+     "ummu ad darda",
+     "ulama wanita",
+     "abdul malik bin marwan",
+     "larangan melaknat",
+     "menjaga lisan",
+     "hadits muslim",
+     "kisah tabiin",
+     "kisah islami",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Satu laknat di malam hari, satu teguran di pagi hari. Wanita Sufi episode 10.",
+   "hashtags": [
+    "#wanitasufi",
+    "#ummuddarda",
+    "#kisahislami",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Shahih Muslim no. 2598 (Hadith Portal)",
+     "url": "https://hadithportal.com/index.php?bab_id=1153&book=31&h_id=4830&sharh=10000&show=hadith&uid=0"
+    },
+    {
+     "nama": "Shahih Muslim no. 2598",
+     "url": "https://muslim.lna.io/2540/"
+    },
+    {
+     "nama": "Hadits larangan suka melaknat (HadeethEnc)",
+     "url": "https://hadeethenc.com/en/browse/hadith/5495"
+    },
+    {
+     "nama": "Jangan Suka Melaknat (Muslim.or.id)",
+     "url": "https://muslim.or.id/51737-jangan-suka-melaknat-bag-1.html"
+    },
+    {
+     "nama": "Musnad Ahmad no. 27529",
+     "url": "https://hadithprophet.com/hadith-30843.html"
+    },
+    {
+     "nama": "an-Nawawi, Syarh Shahih Muslim (Islamweb)",
+     "url": "https://www.islamweb.net/ar/library/content/53/7627/%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D9%87%D9%8A-%D8%B9%D9%86-%D9%84%D8%B9%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%A8-%D9%88%D8%BA%D9%8A%D8%B1%D9%87%D8%A7"
+    },
+    {
+     "nama": "al-Mizzi, Tahdzib al-Kamal (Islamweb)",
+     "url": "https://www.islamweb.net/ar/library/content/1001/11405/%D8%A3%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89"
+    }
+   ]
+  },
+  {
+   "episode": 11,
+   "musim": 4,
+   "judul_episode": "Murid 'Aisyah dari Bashrah",
+   "judul": "Wanita Sufi Eps 11: Murid 'Aisyah dari Bashrah",
+   "hook": {
+    "judul": "Satu Pertanyaan kepada 'Aisyah, Tercatat di Shahih Muslim",
+    "tiga_detik": "Seorang wanita Bashrah bertanya, jawabannya diamalkan sampai hari ini.",
+    "layar": "MURID SANG UMMUL MUKMININ",
+    "visual": "A quiet desert road under a wide evening sky"
+   },
+   "judul_alternatif": [
+    "Murid 'Aisyah yang Berani Bertanya",
+    "Jawaban Jujur Mu'adzah kepada Ummul Mukminin",
+    "Kenapa Puasa Diganti, Shalat Tidak? Ini Jawaban 'Aisyah",
+    "Wanita Bashrah yang Riwayatnya Dipercaya Ulama"
+   ],
+   "hook_alternatif": [
+    "Kenapa puasa diganti, tetapi shalat tidak?",
+    "Jawabannya singkat: aku bukan Haruriyyah, tetapi aku bertanya.",
+    "Siapa murid 'Aisyah dari kota Bashrah ini?",
+    "Satu pertanyaan tulus tersimpan dalam Shahih Muslim."
+   ],
+   "hook_layar": "MURID SANG UMMUL MUKMININ",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:03",
+     "narasi": "Hook: pertanyaan seorang wanita Bashrah",
+     "visual": "Gurun",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "BASHRAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:03-0:23",
+     "narasi": "Pengenalan Mu'adzah dan sambungan Eps 10",
+     "visual": "Mihrab, istana, gurun",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MU'ADZAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "pan lembut"
+    },
+    {
+     "waktu": "0:23-0:35",
+     "narasi": "Wanita alim, murid 'Aisyah",
+     "visual": "Kitab, madinah",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "ALIM",
+      "'AISYAH"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "0:35-0:57",
+     "narasi": "Pertanyaan dan jawaban Mu'adzah",
+     "visual": "Mihrab, madinah, gurun, malam, telaga",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "PUASA",
+      "BERTANYA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "langit bergerak pelan"
+    },
+    {
+     "waktu": "0:57-1:24",
+     "narasi": "Penjelasan 'Aisyah, HR. Muslim 335 dan Bukhari 321",
+     "visual": "Madinah, kitab, jam",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "DIPERINTAHKAN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "cahaya melembut"
+    },
+    {
+     "waktu": "1:24-1:39",
+     "narasi": "Puasa tiga hari tiap bulan, HR. Muslim 1160",
+     "visual": "Madinah, bintang, kitab",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "BERPUASA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:39-1:48",
+     "narasi": "Murid dan penilaian ulama",
+     "visual": "Telaga, kitab",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "TEPERCAYA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "1:48-2:02",
+     "narasi": "Hikmah, amalan, teaser Eps 12",
+     "visual": "Quran, kitab, malam",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "TULUS"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom out"
+    }
+   ],
+   "kata_penting": [
+    "BASHRAH",
+    "MU'ADZAH",
+    "ALIM",
+    "'AISYAH",
+    "PUASA",
+    "BERTANYA",
+    "DIPERINTAHKAN",
+    "BERPUASA",
+    "TEPERCAYA",
+    "TULUS"
+   ],
+   "alasan_menarik": "Pertanyaan yang sering muncul di benak banyak muslimah dijawab langsung oleh Ummul Mukminin 'Aisyah dalam hadits shahih. Dialognya singkat, kuat, dan menyemangati penonton untuk berani bertanya.",
+   "catatan_verifikasi": "status_riwayat: shahih (HR. Muslim no. 335, HR. al-Bukhari no. 321, HR. Muslim no. 1160) + masyhur di kitab biografi. Batas verifikasi: pengecekan lewat ringkasan dan cuplikan WebSearch, halaman tidak dibuka utuh. (1) Nama, sifat alim dan ahli ibadah: adz-Dzahabi, Siyar A'lam an-Nubala'. Mu'adzah al-'Adawiyyah bukan Rabi'ah al-'Adawiyah; tidak diklaim ada hubungan keluarga. (2) Dialog dengan 'Aisyah memakai versi Muslim no. 335 (jalur 'Ashim), karena di situ Mu'adzah sendiri yang bertanya tentang puasa dan shalat. Di al-Bukhari no. 321 yang bertanya 'seorang wanita' dan hanya tentang shalat, jadi disebut 'riwayat semakna tentang shalat' (koreksi inti seri). (3) Haruriyyah: nisbah kepada Harura' dekat Kufah; dijelaskan netral, tidak dikaitkan dengan kelompok masa kini. Syarah berbeda soal nada pertanyaan 'Aisyah. 'Niatnya jelas: ingin tahu' adalah simpulan dari jawaban 'tetapi aku bertanya'. (4) Hikmah shalat berulang setiap hari dan puasa setahun sekali: penjelasan ulama, bukan ucapan 'Aisyah. (5) Puasa tiga hari tiap bulan: HR. Muslim no. 1160, via Yazid ar-Rasyk. (6) Murid Qatadah dan Abu Qilabah, serta penilaian Ibnu Ma'in 'tsiqah hujjah': Tahdzib at-Tahdzib dan tarajm.com. DITINGGALKAN: jumlah hadits Mu'adzah (hitungan berbeda), tempat dan waktu belajar kepada 'Aisyah (tidak ditemukan), shalat Dhuha (HR. Muslim no. 719), hadits rumah tangga Nabi ﷺ, pesan kepada anak susuan (perawi tak bernama), kisah Ummu al-Aswad, tahun wafat (83 H atau 101 H), dan kisah wafat (untuk Eps 13).",
+   "skor_viral": 8,
+   "jam_posting": "12:30",
+   "komentar_pin": "Apa satu pertanyaan tentang agama yang ingin kamu tanyakan kepada ahlinya?",
+   "naskah_vo": [
+    "Seorang wanita Bashrah bertanya, jawabannya diamalkan sampai hari ini.",
+    "Beliaulah Mu'adzah binti 'Abdillah al-'Adawiyyah rahimahallah, seorang ahli ibadah.",
+    "Ini Kisah Wanita Sufi, episode sebelas.",
+    "Di episode sebelumnya, Ummu ad-Darda' rahimahallah menegur khalifah yang melaknat pelayannya.",
+    "Kini, kisah kita berpindah ke kota Bashrah.",
+    "Sebutan Mu'adzah mirip dengan Rabi'ah al-'Adawiyah rahimahallah, tetapi keduanya orang yang berbeda.",
+    "Adz-Dzahabi menyebut Mu'adzah wanita yang alim dan ahli ibadah.",
+    "Di antara gurunya adalah Ummul Mukminin 'Aisyah radhiyallahu 'anha.",
+    "Kepada 'Aisyah, Mu'adzah mengajukan pertanyaan yang dekat dengan keseharian para wanita.",
+    "Mengapa wanita haid mengganti puasa, tetapi tidak mengganti shalat?",
+    "'Aisyah memastikan dulu maksudnya: apakah engkau seorang Haruriyyah?",
+    "Haruriyyah adalah sebutan untuk satu kelompok pada masa itu.",
+    "Sebagian dari mereka mewajibkan wanita haid mengganti shalatnya.",
+    "Lalu, apa jawaban Mu'adzah?",
+    "Aku bukan Haruriyyah, tetapi aku bertanya.",
+    "Jawabannya singkat, dan niatnya jelas: ingin tahu.",
+    "Maka 'Aisyah menjelaskan: dahulu kami pun mengalaminya.",
+    "Kami diperintahkan mengganti puasa, dan tidak diperintahkan mengganti shalat.",
+    "Percakapan ini diriwayatkan Imam Muslim, nomor tiga ratus tiga puluh lima.",
+    "Riwayat semakna tentang shalat ada di Shahih al-Bukhari, nomor tiga ratus dua puluh satu.",
+    "Ulama menjelaskan hikmahnya: shalat berulang setiap hari, sedangkan puasa Ramadhan setahun sekali.",
+    "Kalau semua shalat itu harus diganti, tentu terasa berat.",
+    "Mu'adzah juga bertanya, apakah Rasulullah shallallahu 'alaihi wa sallam berpuasa tiga hari tiap bulan.",
+    "'Aisyah menjawab: ya. Beliau shallallahu 'alaihi wa sallam tidak mempermasalahkan hari yang mana.",
+    "Hadits ini diriwayatkan Imam Muslim, nomor seribu seratus enam puluh.",
+    "Ilmu itu lalu mengalir kepada murid-muridnya, seperti Qatadah dan Abu Qilabah.",
+    "Ibnu Ma'in menilai Mu'adzah tepercaya, dan riwayatnya dapat dijadikan hujjah.",
+    "Hikmahnya, bertanya dengan tulus membantu kita memahami Al-Qur'an dan Sunnah.",
+    "Amalan kecil hari ini: tanyakan satu hal tentang agama kepada ahlinya.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Malam Pengantin yang Dihabiskan dengan Shalat."
+   ],
+   "subtitle": [
+    "Seorang wanita Bashrah bertanya, jawabannya diamalkan sampai hari ini.",
+    "Beliaulah Mu'adzah binti 'Abdillah al-'Adawiyyah, seorang ahli ibadah.",
+    "Ini Kisah Wanita Sufi, episode 11.",
+    "Di episode sebelumnya, Ummu ad-Darda' menegur khalifah yang melaknat pelayannya.",
+    "Kini, kisah kita berpindah ke kota Bashrah.",
+    "Sebutan Mu'adzah mirip dengan Rabi'ah al-'Adawiyah, tetapi keduanya orang yang berbeda.",
+    "Adz-Dzahabi menyebut Mu'adzah wanita yang alim dan ahli ibadah.",
+    "Di antara gurunya adalah Ummul Mukminin 'Aisyah.",
+    "Kepada 'Aisyah, Mu'adzah mengajukan pertanyaan yang dekat dengan keseharian para wanita.",
+    "Mengapa wanita haid mengganti puasa, tetapi tidak mengganti shalat?",
+    "'Aisyah memastikan dulu maksudnya: apakah engkau seorang Haruriyyah?",
+    "Haruriyyah adalah sebutan untuk satu kelompok pada masa itu.",
+    "Sebagian dari mereka mewajibkan wanita haid mengganti shalatnya.",
+    "Lalu, apa jawaban Mu'adzah?",
+    "Aku bukan Haruriyyah, tetapi aku bertanya.",
+    "Jawabannya singkat, dan niatnya jelas: ingin tahu.",
+    "Maka 'Aisyah menjelaskan: dahulu kami pun mengalaminya.",
+    "Kami diperintahkan mengganti puasa, dan tidak diperintahkan mengganti shalat.",
+    "Percakapan ini diriwayatkan Imam Muslim, nomor 335.",
+    "Riwayat semakna tentang shalat ada di Shahih al-Bukhari, nomor 321.",
+    "Ulama menjelaskan hikmahnya: shalat berulang setiap hari, sedangkan puasa Ramadhan setahun sekali.",
+    "Kalau semua shalat itu harus diganti, tentu terasa berat.",
+    "Mu'adzah juga bertanya, apakah Rasulullah ﷺ berpuasa 3 hari tiap bulan.",
+    "'Aisyah menjawab: ya. Beliau ﷺ tidak mempermasalahkan hari yang mana.",
+    "Hadits ini diriwayatkan Imam Muslim, nomor 1160.",
+    "Ilmu itu lalu mengalir kepada murid-muridnya, seperti Qatadah dan Abu Qilabah.",
+    "Ibnu Ma'in menilai Mu'adzah tepercaya, dan riwayatnya dapat dijadikan hujjah.",
+    "Hikmahnya, bertanya dengan tulus membantu kita memahami Al-Qur'an dan Sunnah.",
+    "Amalan kecil hari ini: tanyakan 1 hal tentang agama kepada ahlinya.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Malam Pengantin yang Dihabiskan dengan Shalat."
+   ],
+   "durasi_detik": 123,
+   "teks_layar": [
+    {
+     "t": "0:04",
+     "teks": "MU'ADZAH AL-'ADAWIYYAH",
+     "visual": "mihrab"
+    },
+    {
+     "t": "0:15",
+     "teks": "BASHRAH",
+     "visual": "gurun"
+    },
+    {
+     "t": "0:23",
+     "teks": "ADZ-DZAHABI, SIYAR A'LAM AN-NUBALA'",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:27",
+     "teks": "GURUNYA: 'AISYAH",
+     "visual": "madinah"
+    },
+    {
+     "t": "0:43",
+     "teks": "HARURIYYAH: SEBUTAN SATU KELOMPOK",
+     "visual": "gurun"
+    },
+    {
+     "t": "0:52",
+     "teks": "\"TETAPI AKU BERTANYA\"",
+     "visual": "malam"
+    },
+    {
+     "t": "1:04",
+     "teks": "HR. MUSLIM NO. 335",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:09",
+     "teks": "HR. BUKHARI NO. 321",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:24",
+     "teks": "PUASA TIGA HARI TIAP BULAN",
+     "visual": "madinah"
+    },
+    {
+     "t": "1:36",
+     "teks": "HR. MUSLIM NO. 1160",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:53",
+     "teks": "BERTANYA KEPADA AHLINYA",
+     "visual": "kitab"
+    }
+   ],
+   "ayat_layar": [],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "gurun",
+     "prompt": "A quiet desert road under a wide evening sky"
+    },
+    {
+     "kalimat": 1,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 3,
+     "3d": "istana",
+     "prompt": "A grand palace with columns at sunset"
+    },
+    {
+     "kalimat": 4,
+     "3d": "gurun",
+     "prompt": "A quiet desert road under a wide evening sky"
+    },
+    {
+     "kalimat": 6,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 7,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 9,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 10,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 11,
+     "3d": "gurun",
+     "prompt": "A quiet desert road under a wide evening sky"
+    },
+    {
+     "kalimat": 13,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 15,
+     "3d": "telaga",
+     "prompt": "A calm blue pool under a starry night sky"
+    },
+    {
+     "kalimat": 16,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 18,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 20,
+     "3d": "jam",
+     "prompt": "An hourglass with flowing sand, soft golden light"
+    },
+    {
+     "kalimat": 22,
+     "3d": "madinah",
+     "nabi": true,
+     "prompt": "A domed mosque and date palms on an old city street in daylight with a soft radiant golden glow of light"
+    },
+    {
+     "kalimat": 23,
+     "3d": "bintang",
+     "nabi": true,
+     "prompt": "A night sky full of stars slowly turning toward dawn with a soft radiant golden glow of light"
+    },
+    {
+     "kalimat": 24,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 25,
+     "3d": "telaga",
+     "prompt": "A calm blue pool under a starry night sky"
+    },
+    {
+     "kalimat": 26,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 27,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand, softly glowing"
+    },
+    {
+     "kalimat": 28,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 29,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Satu Pertanyaan kepada 'Aisyah, Tercatat di Shahih Muslim | Kisah Wanita Sufi Eps 11 #Shorts",
+    "deskripsi": "Mu'adzah al-'Adawiyyah dari Bashrah bertanya langsung kepada Ummul Mukminin 'Aisyah r.a., dan percakapan itu tercatat di Shahih Muslim. Pelajarannya: bertanya dengan tulus adalah bagian dari mencari ilmu.\n\nSebelumnya: Teguran untuk Khalifah yang Melaknat. Berikutnya: Malam Pengantin yang Dihabiskan dengan Shalat.\n\nDalil: HR. Muslim no. 335 (shahih), HR. al-Bukhari no. 321 (shahih), HR. Muslim no. 1160 (shahih).\nSumber: adz-Dzahabi, Siyar A'lam an-Nubala'; Tahdzib at-Tahdzib; Shahih al-Bukhari; Shahih Muslim.",
+    "tags": [
+     "wanita sufi",
+     "muadzah al adawiyyah",
+     "aisyah",
+     "murid aisyah",
+     "bashrah",
+     "ulama wanita",
+     "qadha puasa",
+     "hadits muslim",
+     "kisah tabiin",
+     "kisah islami",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Aku bukan Haruriyyah, tetapi aku bertanya. Wanita Sufi episode 11.",
+   "hashtags": [
+    "#wanitasufi",
+    "#muadzahaladawiyyah",
+    "#kisahislami",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Shahih Muslim no. 335",
+     "url": "https://hadithprophet.com/hadith-47762.html"
+    },
+    {
+     "nama": "Shahih Muslim no. 335 (Hadith Portal)",
+     "url": "https://hadithportal.com/index.php?bab_id=142&book=31&h_id=541&sharh=10000&show=hadith&uid=0"
+    },
+    {
+     "nama": "Shahih al-Bukhari no. 321",
+     "url": "https://bukhari.lna.io/1138/"
+    },
+    {
+     "nama": "Penjelasan hadits dan makna Haruriyyah (Alukah)",
+     "url": "https://www.alukah.net/sharia/0/117120/"
+    },
+    {
+     "nama": "Qadha puasa dan shalat bagi wanita haid (NU Online Jatim)",
+     "url": "https://jatim.nu.or.id/keislaman/mengapa-wanita-haid-wajib-qadha-puasa-bukan-qadha-shalat-YB9Fh"
+    },
+    {
+     "nama": "Shahih Muslim no. 1160",
+     "url": "https://muslim.lna.io/1104/"
+    },
+    {
+     "nama": "adz-Dzahabi, Siyar A'lam an-Nubala' (Islamweb)",
+     "url": "https://www.islamweb.net/ar/library/content/60/650/%D9%85%D8%B9%D8%A7%D8%B0%D8%A9"
+    },
+    {
+     "nama": "Tahdzib at-Tahdzib: guru, murid, penilaian",
+     "url": "https://hdith.com/encyclopedia/rawi/p-6220"
+    }
+   ]
+  },
+  {
+   "episode": 12,
+   "musim": 4,
+   "judul_episode": "Malam Pengantin yang Dihabiskan dengan Shalat",
+   "judul": "Wanita Sufi Eps 12: Malam Pengantin yang Dihabiskan dengan Shalat",
+   "hook": {
+    "judul": "Dikisahkan, Pengantin Ini Shalat sampai Fajar",
+    "tiga_detik": "Mungkinkah malam pengantin dihabiskan dengan shalat?",
+    "layar": "TERINGAT NERAKA DAN SURGA?",
+    "visual": "A lantern glowing in a quiet mosque niche at night"
+   },
+   "judul_alternatif": [
+    "Dikisahkan: Apa yang Dipikirkan Shilah di Malam Pengantinnya?",
+    "Dikisahkan: Dua Ahli Ibadah di Malam Pengantin",
+    "Inilah Malamku: Kebiasaan Malam Mu'adzah",
+    "Hadits Indah untuk Suami Istri yang Shalat Malam"
+   ],
+   "hook_alternatif": [
+    "Dikisahkan, sepasang pengantin shalat sampai fajar menyingsing.",
+    "Apa yang membuat seorang pengantin terus shalat?",
+    "Setiap malam, ia berkata: inilah malamku.",
+    "Dikisahkan, sebuah kamar mengingatkannya pada surga."
+   ],
+   "hook_layar": "TERINGAT NERAKA DAN SURGA?",
+   "storyboard": [
+    {
+     "waktu": "0:00-0:02",
+     "narasi": "Hook: pertanyaan tentang malam pengantin",
+     "visual": "Mihrab",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "PENGANTIN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "0:02-0:18",
+     "narasi": "Pengenalan Mu'adzah, Shilah, dan sambungan Eps 11",
+     "visual": "Mihrab, madinah, kitab",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "ZUHUD"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "pan lembut"
+    },
+    {
+     "waktu": "0:18-0:40",
+     "narasi": "Dikisahkan: malam pengantin",
+     "visual": "Kitab, wadah, malam, mihrab, bintang",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "DIKISAHKAN",
+      "FAJAR"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "langit bergerak pelan"
+    },
+    {
+     "waktu": "0:40-0:54",
+     "narasi": "Teguran keponakan dan jawaban Shilah",
+     "visual": "Madinah, wadah, telaga",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "NERAKA",
+      "SURGA"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "0:54-1:07",
+     "narasi": "QS. As-Sajdah: 16",
+     "visual": "Quran",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "TAKUT",
+      "HARAP"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "cahaya melembut"
+    },
+    {
+     "waktu": "1:07-1:23",
+     "narasi": "Kebiasaan malam Mu'adzah",
+     "visual": "Ajal, malam",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MALAM"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom"
+    },
+    {
+     "waktu": "1:23-1:53",
+     "narasi": "Keseimbangan dan keutamaan suami istri (hadits)",
+     "visual": "Mizan, madinah, kitab, mihrab, tasbih",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "HAK",
+      "BERDZIKIR"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom in"
+    },
+    {
+     "waktu": "1:53-2:06",
+     "narasi": "Hikmah, amalan, teaser Eps 13",
+     "visual": "Quran, mihrab, gurun",
+     "ganti_scene": "cut lembut tiap 1-2 kalimat",
+     "subtitle_besar": [
+      "MENGUATKAN"
+     ],
+     "sfx": "-",
+     "musik": "musik khusyuk pelan",
+     "efek": "slow zoom out"
+    }
+   ],
+   "kata_penting": [
+    "PENGANTIN",
+    "ZUHUD",
+    "DIKISAHKAN",
+    "FAJAR",
+    "NERAKA",
+    "SURGA",
+    "TAKUT",
+    "HARAP",
+    "MALAM",
+    "HAK",
+    "BERDZIKIR",
+    "MENGUATKAN"
+   ],
+   "alasan_menarik": "Situasinya tidak terduga (malam pengantin diisi shalat) dan memancing rasa ingin tahu sampai jawaban Shilah. Ditutup hadits tentang suami istri serta pengingat keseimbangan, sehingga mudah dibagikan kepada pasangan.",
+   "catatan_verifikasi": "status_riwayat: dikisahkan (malam pengantin) + masyhur di kitab biografi. Batas verifikasi: pengecekan lewat ringkasan dan cuplikan WebSearch, halaman tidak dibuka utuh. (1) Malam pengantin, teguran keponakan, dan jawaban Shilah: Shifat ash-Shafwah dan al-Bidayah wan-Nihayah, keduanya satu jalur lewat 'seorang lelaki Bani 'Adi' yang tidak bernama. Karena itu dibuka 'Dikisahkan' dengan kartu DIKISAHKAN, dan hook berupa pertanyaan. Yang dibawa ke pemandian dan yang menjawab adalah Shilah; yang menegur keponakannya, bukan sepupu. Jawaban Shilah disederhanakan tanpa mengubah makna; kaitan pemandian dengan neraka dan kamar wangi dengan surga adalah urutan dua ruangan di riwayat itu. (2) Shilah tabi'in besar yang zuhud: Ibnu Katsir, al-Bidayah. (3) 'Inilah malam aku akan meninggal' dan pakaian tipis saat dingin: Shifat ash-Shafwah, satu jalur (Muhammad bin Fudhail dari ayahnya), masyhur di kitab biografi; koreksi inti seri: 'pakaian tipis', bukan 'menghindari pakaian hangat'. Ditegaskan sebagai kebiasaan pribadi, bukan anjuran. (4) QS. As-Sajdah: 16 dibacakan sebagian (terjemahan Kemenag dari hasil pencarian; halaman resmi Kemenag tidak muncul); ayat ini umum, bukan turun tentang mereka. (5) HR. al-Bukhari no. 1968 (shahih): ucapan Salman kepada Abu ad-Darda', dibenarkan Nabi ﷺ. (6) HR. Abu Dawud no. 1309, dari Abu Sa'id dan Abu Hurairah: shahih menurut al-Albani, sanad shahih menurut an-Nawawi. Lafaz 1309 'yang berdzikir' (kata 'banyak' ada di no. 1451). Ada perbedaan penilaian: Zubair 'Ali Za'i melemahkannya karena 'an'anah al-A'masy, dan Abu Dawud menyebut jalur yang mauquf; naskah mengikuti al-Albani dan an-Nawawi. DITINGGALKAN: 600 rakaat sehari semalam, singa dan karomah Shilah, pujian marfu' tentang Shilah (sanad terputus), klaim Mu'adzah sepupu Shilah, kesaksian Mu'adzah tentang shalat suaminya (demi durasi), hadits memercikkan air, serta kisah untuk Eps 13.",
+   "skor_viral": 9,
+   "jam_posting": "18:30",
+   "komentar_pin": "Siapa yang ingin kamu ajak shalat dua rakaat malam ini? Doakan di komentar.",
+   "naskah_vo": [
+    "Mungkinkah malam pengantin dihabiskan dengan shalat?",
+    "Inilah kisah Mu'adzah al-'Adawiyyah rahimahallah, ahli ibadah dari Bashrah.",
+    "Ini Kisah Wanita Sufi, episode dua belas.",
+    "Di episode sebelumnya, Mu'adzah bertanya langsung kepada 'Aisyah radhiyallahu 'anha.",
+    "Menurut Ibnu Katsir, suaminya, Shilah bin Asy-yam, adalah tabi'in besar yang zuhud.",
+    "Dikisahkan dalam Shifat ash-Shafwah, Mu'adzah diantarkan kepada Shilah sebagai pengantin.",
+    "Keponakan Shilah lebih dahulu membawa Shilah ke pemandian.",
+    "Setelah itu, ia mengantarnya ke kamar yang diberi wewangian.",
+    "Di sana Shilah berdiri shalat, dan Mu'adzah pun berdiri shalat.",
+    "Keduanya terus shalat, sampai fajar menyingsing.",
+    "Apa yang dipikirkan Shilah sepanjang malam itu?",
+    "Paginya, sang keponakan menegur: engkau shalat semalaman dan membiarkan pengantinmu.",
+    "Shilah menjawab, ruangan pertama yang kemarin kumasuki mengingatkanku pada neraka.",
+    "Ruangan kedua mengingatkanku pada surga.",
+    "Maka pikiranku terus tertuju pada keduanya sampai pagi.",
+    "Takut dan harap seperti ini disebut dalam Surah As-Sajdah, ayat enam belas.",
+    "Lambung, yakni tubuh mereka, jauh dari tempat tidur.",
+    "Mereka berdoa kepada Tuhannya dengan rasa takut dan penuh harap.",
+    "Masih dari Shifat ash-Shafwah, setiap malam Mu'adzah berkata: inilah malam aku akan meninggal.",
+    "Maka ia tidak tidur sampai pagi.",
+    "Saat musim dingin, ia memakai pakaian tipis supaya tidak tertidur.",
+    "Itu kebiasaan pribadinya, bukan anjuran untuk semua orang.",
+    "Salman radhiyallahu 'anhu menasihati Abu ad-Darda': Tuhanmu, dirimu, dan keluargamu punya hak atasmu.",
+    "Rasulullah shallallahu 'alaihi wa sallam pun bersabda: Salman benar.",
+    "Hadits ini diriwayatkan Imam al-Bukhari, nomor seribu sembilan ratus enam puluh delapan.",
+    "Ada juga hadits untuk suami istri, riwayat Abu Dawud nomor seribu tiga ratus sembilan.",
+    "Yakni tentang suami yang membangunkan istrinya di malam hari, lalu keduanya shalat.",
+    "Keduanya dicatat di antara laki-laki dan perempuan yang berdzikir kepada Allah.",
+    "Hikmahnya, suami istri saling menguatkan di atas Al-Qur'an dan Sunnah.",
+    "Amalan kecil malam ini: shalat dua rakaat, dan ajak keluargamu.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Datanglah untuk Memberi Selamat."
+   ],
+   "subtitle": [
+    "Mungkinkah malam pengantin dihabiskan dengan shalat?",
+    "Inilah kisah Mu'adzah al-'Adawiyyah, ahli ibadah dari Bashrah.",
+    "Ini Kisah Wanita Sufi, episode 12.",
+    "Di episode sebelumnya, Mu'adzah bertanya langsung kepada 'Aisyah.",
+    "Menurut Ibnu Katsir, suaminya, Shilah bin Asy-yam, adalah tabi'in besar yang zuhud.",
+    "Dikisahkan dalam Shifat ash-Shafwah, Mu'adzah diantarkan kepada Shilah sebagai pengantin.",
+    "Keponakan Shilah lebih dahulu membawa Shilah ke pemandian.",
+    "Setelah itu, ia mengantarnya ke kamar yang diberi wewangian.",
+    "Di sana Shilah berdiri shalat, dan Mu'adzah pun berdiri shalat.",
+    "Keduanya terus shalat, sampai fajar menyingsing.",
+    "Apa yang dipikirkan Shilah sepanjang malam itu?",
+    "Paginya, sang keponakan menegur: engkau shalat semalaman dan membiarkan pengantinmu.",
+    "Shilah menjawab, ruangan pertama yang kemarin kumasuki mengingatkanku pada neraka.",
+    "Ruangan kedua mengingatkanku pada surga.",
+    "Maka pikiranku terus tertuju pada keduanya sampai pagi.",
+    "Takut dan harap seperti ini disebut dalam Surah As-Sajdah, ayat 16.",
+    "Lambung, yakni tubuh mereka, jauh dari tempat tidur.",
+    "Mereka berdoa kepada Tuhannya dengan rasa takut dan penuh harap.",
+    "Masih dari Shifat ash-Shafwah, setiap malam Mu'adzah berkata: inilah malam aku akan meninggal.",
+    "Maka ia tidak tidur sampai pagi.",
+    "Saat musim dingin, ia memakai pakaian tipis supaya tidak tertidur.",
+    "Itu kebiasaan pribadinya, bukan anjuran untuk semua orang.",
+    "Salman menasihati Abu ad-Darda': Tuhanmu, dirimu, dan keluargamu punya hak atasmu.",
+    "Rasulullah ﷺ pun bersabda: Salman benar.",
+    "Hadits ini diriwayatkan Imam al-Bukhari, nomor 1968.",
+    "Ada juga hadits untuk suami istri, riwayat Abu Dawud nomor 1309.",
+    "Yakni tentang suami yang membangunkan istrinya di malam hari, lalu keduanya shalat.",
+    "Keduanya dicatat di antara laki-laki dan perempuan yang berdzikir kepada Allah.",
+    "Hikmahnya, suami istri saling menguatkan di atas Al-Qur'an dan Sunnah.",
+    "Amalan kecil malam ini: shalat 2 rakaat, dan ajak keluargamu.",
+    "Subscribe Glitchplay dan nantikan episode berikutnya: Datanglah untuk Memberi Selamat."
+   ],
+   "durasi_detik": 126,
+   "teks_layar": [
+    {
+     "t": "0:03",
+     "teks": "MU'ADZAH AL-'ADAWIYYAH",
+     "visual": "mihrab"
+    },
+    {
+     "t": "0:14",
+     "teks": "SUAMINYA: SHILAH BIN ASY-YAM",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:19",
+     "teks": "DIKISAHKAN",
+     "visual": "kitab"
+    },
+    {
+     "t": "0:35",
+     "teks": "SAMPAI FAJAR MENYINGSING",
+     "visual": "bintang"
+    },
+    {
+     "t": "0:45",
+     "teks": "PEMANDIAN: TERINGAT NERAKA",
+     "visual": "wadah"
+    },
+    {
+     "t": "0:49",
+     "teks": "KAMAR WANGI: TERINGAT SURGA",
+     "visual": "telaga"
+    },
+    {
+     "t": "0:54",
+     "teks": "QS. AS-SAJDAH: 16",
+     "visual": "quran"
+    },
+    {
+     "t": "1:20",
+     "teks": "KEBIASAAN PRIBADI, BUKAN ANJURAN",
+     "visual": "malam"
+    },
+    {
+     "t": "1:29",
+     "teks": "HR. BUKHARI NO. 1968",
+     "visual": "madinah"
+    },
+    {
+     "t": "1:38",
+     "teks": "HR. ABU DAWUD NO. 1309",
+     "visual": "kitab"
+    },
+    {
+     "t": "1:58",
+     "teks": "DUA RAKAAT MALAM INI",
+     "visual": "mihrab"
+    }
+   ],
+   "ayat_layar": [
+    {
+     "kalimat": 16,
+     "surah": 32,
+     "ayat": 16,
+     "sampai_kalimat": 17,
+     "kata": [
+      0,
+      8
+     ],
+     "arti": "Lambung (tubuh) mereka jauh dari tempat tidur, mereka berdoa kepada Tuhannya dengan rasa takut dan penuh harap.",
+     "rujukan": "QS. As-Sajdah: 16"
+    }
+   ],
+   "adegan": [
+    {
+     "kalimat": 0,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 2,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 4,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 6,
+     "3d": "wadah",
+     "prompt": "A clay water vessel with gentle ripples and falling drops"
+    },
+    {
+     "kalimat": 7,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 8,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 9,
+     "3d": "bintang",
+     "prompt": "A night sky full of stars slowly turning toward dawn"
+    },
+    {
+     "kalimat": 11,
+     "3d": "madinah",
+     "prompt": "A domed mosque and date palms on an old city street in daylight"
+    },
+    {
+     "kalimat": 12,
+     "3d": "wadah",
+     "prompt": "A clay water vessel with gentle ripples and falling drops"
+    },
+    {
+     "kalimat": 13,
+     "3d": "telaga",
+     "prompt": "A calm blue pool under a starry night sky"
+    },
+    {
+     "kalimat": 15,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand, softly glowing"
+    },
+    {
+     "kalimat": 16,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand, softly glowing"
+    },
+    {
+     "kalimat": 18,
+     "3d": "ajal",
+     "prompt": "A single candle dimming in a dark room, moonlight at the window"
+    },
+    {
+     "kalimat": 20,
+     "3d": "malam",
+     "prompt": "A quiet old city at night under a starry sky, a single lantern glowing"
+    },
+    {
+     "kalimat": 22,
+     "3d": "mizan",
+     "prompt": "A golden balance scale gently swaying in warm light"
+    },
+    {
+     "kalimat": 23,
+     "3d": "madinah",
+     "nabi": true,
+     "prompt": "A domed mosque and date palms on an old city street in daylight with a soft radiant golden glow of light"
+    },
+    {
+     "kalimat": 24,
+     "3d": "kitab",
+     "prompt": "A stack of old books beside an oil lamp, warm glow"
+    },
+    {
+     "kalimat": 26,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 27,
+     "3d": "tasbih",
+     "prompt": "A string of wooden prayer beads slowly turning in soft lamplight"
+    },
+    {
+     "kalimat": 28,
+     "3d": "quran",
+     "prompt": "An open Quran on a wooden stand, softly glowing"
+    },
+    {
+     "kalimat": 29,
+     "3d": "mihrab",
+     "prompt": "A lantern glowing in a quiet mosque niche at night"
+    },
+    {
+     "kalimat": 30,
+     "3d": "gurun",
+     "prompt": "A quiet desert road under a wide evening sky"
+    }
+   ],
+   "youtube": {
+    "channel": "Glitchplay",
+    "judul": "Dikisahkan, Pengantin Ini Shalat sampai Fajar | Kisah Wanita Sufi Eps 12 #Shorts",
+    "deskripsi": "Dikisahkan dalam kitab Shifat ash-Shafwah, Mu'adzah al-'Adawiyyah dan suaminya, Shilah bin Asy-yam, mengisi malam pengantin dengan shalat sampai fajar. Ada pula pengingat tentang keseimbangan dan hadits untuk suami istri yang shalat malam bersama.\n\nSebelumnya: Murid 'Aisyah dari Bashrah. Berikutnya: Datanglah untuk Memberi Selamat.\n\nDalil: QS. As-Sajdah: 16; HR. al-Bukhari no. 1968 (shahih); HR. Abu Dawud no. 1309 (shahih menurut al-Albani).\nSumber: Ibnu al-Jauzi, Shifat ash-Shafwah; Ibnu Katsir, al-Bidayah wan-Nihayah.\nCatatan: kisah malam pengantin diriwayatkan lewat perawi yang tidak disebut namanya, maka disampaikan dengan kata 'dikisahkan'.",
+    "tags": [
+     "wanita sufi",
+     "muadzah al adawiyyah",
+     "shilah bin asyyam",
+     "malam pengantin",
+     "shalat malam",
+     "tahajud",
+     "suami istri",
+     "as sajdah 16",
+     "kisah tabiin",
+     "kisah islami",
+     "shorts",
+     "glitchplay"
+    ],
+    "made_for_kids": false
+   },
+   "caption": "Dikisahkan, malam pengantin mereka diisi shalat sampai fajar. Wanita Sufi episode 12.",
+   "hashtags": [
+    "#wanitasufi",
+    "#muadzahaladawiyyah",
+    "#kisahislami",
+    "#glitchplay"
+   ],
+   "sumber": [
+    {
+     "nama": "Ibnu al-Jauzi, Shifat ash-Shafwah: malam pengantin (Hadith Portal)",
+     "url": "https://hadithportal.com/index.php?bab_id=1026&book=500.&chapter_id=831&e=1663&f=831&show=bab&sub_idBab=0"
+    },
+    {
+     "nama": "Ibnu Katsir, al-Bidayah wan-Nihayah juz 9, Shilah bin Asy-yam",
+     "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9/%D8%B5%D9%84%D8%A9_%D8%A8%D9%86_%D8%A3%D8%B4%D9%8A%D9%85_%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%8A"
+    },
+    {
+     "nama": "Kalem Tayeb: kisah Shilah dan Mu'adzah",
+     "url": "https://kalemtayeb.com/hekam/sub/868"
+    },
+    {
+     "nama": "Shifat ash-Shafwah: kebiasaan malam Mu'adzah (Shamela)",
+     "url": "https://shamela.ws/book/12031/1202"
+    },
+    {
+     "nama": "QS. As-Sajdah: 16",
+     "url": "https://litequran.net/as-sajdah/16"
+    },
+    {
+     "nama": "Shahih al-Bukhari no. 1968 (penjelasan)",
+     "url": "https://khaledalsabt.com/explanations/1351/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%86-%D9%84%D8%B1%D8%A8%D9%83-%D8%B9%D9%84%D9%8A%D9%83-%D8%AD%D9%82%D8%A7"
+    },
+    {
+     "nama": "Sunan Abi Dawud no. 1309 (Dorar)",
+     "url": "https://dorar.net/hadith/sharh/29585"
+    },
+    {
+     "nama": "Riyadhus Shalihin no. 1184 (sunnah.com)",
+     "url": "https://sunnah.com/riyadussalihin:1184"
+    }
+   ]
+  }
+ ]
+}
