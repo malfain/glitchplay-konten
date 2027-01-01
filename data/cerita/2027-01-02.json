@@ -147,7 +147,25 @@
           "Angka konsisten di teks, kartu, dan deskripsi: about 3.5 percent, more than 500 feet",
           "Tanpa ajakan berkomentar"
         ]
-      }
+      },
+      "poster": "video/cerita/2027-01-02/01-why-ocean-salty.jpg",
+      "video_durasi": 98.33,
+      "naskah_vo": [
+        "Glitchy: Bubbles, a wave just splashed my face, and it tasted salty! Who put salt in the ocean?",
+        "Bubbles: Nobody did, Glitchy! The ocean got its salt all by itself. Let's follow the clues!",
+        "Narrator: It starts with rain. Rain falls on rocks and slowly washes tiny bits of salt and minerals out of them.",
+        "Narrator: Then rivers carry those tiny bits all the way to the ocean.",
+        "Glitchy: Wait! If rivers carry salt, why don't rivers taste salty?",
+        "Bubbles: Because rivers carry only a tiny bit, and fresh rain keeps filling them up!",
+        "Narrator: Some salt comes from the deep sea, too. Hot water flows out of cracks in the seafloor and brings minerals with it.",
+        "Narrator: When the Sun warms the ocean, some water floats up into the air. But the salt stays behind!",
+        "Narrator: After a very, very long time, the ocean became salty. Today, seawater is about 3.5 percent salt.",
+        "Narrator: Imagine spreading all that salt over all the land on Earth. The layer would be more than 500 feet thick!",
+        "Glitchy: Whoa! That is enough salt for a zillion bags of popcorn!",
+        "Bubbles: Ha ha! But never drink seawater, Glitchy. It makes you even thirstier.",
+        "Glitchy: Okay! Popcorn for me, and a clean, salty ocean for the fish. Let's keep their home clean!"
+      ],
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/cerita-2027-01-02/kids-2027-01-02-01-why-ocean-salty.mp4"
     }
   ]
 }
