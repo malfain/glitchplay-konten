@@ -7,8 +7,8 @@
   },
   "tasks": {
     "antri": 0,
-    "jalan": 10,
-    "kelar": 0
+    "jalan": 0,
+    "kelar": 10
   },
   "kesimpulan_bos": [
     "Isi: 5 reel (Aran, Street Fighter, Antopolis, Power Rangers, STALKER 2) + 5 gambar (IShowSpeed, EVOS, StableRonaldo, Twitch LUL, Pragmata).",
@@ -43,9 +43,9 @@
       "t": "2027-01-02T06:12:52+07:00"
     },
     "qc": {
-      "status": "kerja",
-      "aktivitas": "Cek fakta, aturan, dan format",
-      "t": "2027-01-02T06:12:52+07:00"
+      "status": "selesai",
+      "aktivitas": "10 konten terbit di Hasil",
+      "t": "2027-01-02T06:14:06+07:00"
     },
     "studio": {
       "status": "idle",
@@ -219,6 +219,11 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T06:14:06+07:00",
+      "agen": "qc",
+      "pesan": "10 konten terbit di Hasil"
+    },
     {
       "t": "2027-01-02T06:12:52+07:00",
       "agen": "qc",
@@ -513,13 +518,8 @@
       "t": "2027-01-01T08:24:22+07:00",
       "agen": "in_animator",
       "pesan": "Inside 2027-01-01-2 siap dijadwalkan: WHEN YOU HOLD YOUR BREATH"
-    },
-    {
-      "t": "2027-01-01T07:46:31+07:00",
-      "agen": "in_animator",
-      "pesan": "Render Inside 2027-01-01-2: WHEN YOU HOLD YOUR BREATH"
     }
   ],
-  "updated_at": "2027-01-02T06:12:52+07:00",
+  "updated_at": "2027-01-02T06:14:06+07:00",
   "kesimpulan_t": "2027-01-01T06:21:39+07:00"
 }
