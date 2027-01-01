@@ -1,0 +1,651 @@
+{
+  "judul": "Mundur, atau Rekaman Itu Hilang",
+  "seri": "Sistem Triliuner",
+  "episode": 3,
+  "gaya": "drama-2d-flat-suara-hati (serius ala dracin asli, BUKAN sitkom)",
+  "catatan": "Eps 3. Langsung melanjutkan cliffhanger Eps 2 (mobil tanpa plat). Hook flash-forward, tanpa rekap. Tokoh & dialog orisinal. Hendra TIDAK tahu soal Sistem (lihat eps 24): ia hanya tahu soal rekaman, dan sumbernya masih misteri.",
+  "kartu_judul": {
+    "part": "EPS 3",
+    "judul": [
+      "MUNDUR, ATAU",
+      "REKAMAN ITU HILANG"
+    ],
+    "sub_hook": "padahal rekaman itu RAHASIA"
+  },
+  "hook": {
+    "baris": "Kalau begitu, rekaman malam kematian ayah Anda akan hilang selamanya.",
+    "mulai_kata": "rekaman",
+    "efek": [
+      "tint_merah"
+    ],
+    "shot": [
+      {
+        "insert": "flashdisk",
+        "teks": [
+          "MALAM ITU, 2004"
+        ],
+        "efek": [
+          "tint_merah"
+        ],
+        "durasi": 1.0
+      },
+      {
+        "set": "pelabuhan",
+        "framing": "wide",
+        "tokoh": [
+          {
+            "id": "preman",
+            "ekspresi": "dingin"
+          },
+          {
+            "id": "preman",
+            "ekspresi": "sinis"
+          }
+        ],
+        "efek": [
+          "tint_merah"
+        ],
+        "durasi": 1.0
+      }
+    ],
+    "caption": [
+      "SATU MALAM",
+      "SEBELUMNYA..."
+    ]
+  },
+  "tokoh": {
+    "raka": {
+      "nama": "RAKA",
+      "ekspresi": "dingin",
+      "gaya_suara": "pria muda, dingin, tenang, berwibawa; suaranya bergetar tipis hanya saat menyebut ayahnya"
+    },
+    "sistem": {
+      "nama": "SISTEM"
+    },
+    "pengacara": {
+      "nama": "HENDRA",
+      "ekspresi": "smirk",
+      "gaya_suara": "pria licin, fasih, sangat sopan, percaya diri, mengancam tanpa menaikkan suara"
+    },
+    "preman": {
+      "nama": "BRAM",
+      "ekspresi": "dingin",
+      "gaya_suara": "pria kasar, suara berat, mengancam; lalu goyah dan luluh saat anaknya disebut"
+    },
+    "asisten_wanita": {
+      "nama": "LARAS"
+    }
+  },
+  "suara": {
+    "A": [
+      "raka",
+      "sistem"
+    ],
+    "B": [
+      "pengacara",
+      "preman"
+    ]
+  },
+  "kata_kunci": {
+    "merah": [
+      "mundur",
+      "hilang",
+      "selamanya",
+      "berlutut",
+      "peringatan",
+      "berbahaya",
+      "darmawan group",
+      "hilang selamanya",
+      "lupa jalan pulang",
+      "tidak terdeteksi"
+    ],
+    "kuning": [
+      "rekaman",
+      "lunas",
+      "pelabuhan",
+      "operasi",
+      "lima puluh miliar",
+      "dua hari",
+      "hadiah misi"
+    ],
+    "biru": [
+      "ayah",
+      "anakmu",
+      "anaknya",
+      "anakku"
+    ]
+  },
+  "adegan": [
+    {
+      "lokasi": "jalan tol malam, mobil Raka",
+      "set": "mobil_malam",
+      "mood": "tegang",
+      "tokoh": [
+        "raka"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Lampu sorot mobil hitam tanpa plat makin dekat di kaca spion. Raka tetap tenang.",
+          "shot": [
+            {
+              "insert": "spion",
+              "durasi": 1.3
+            },
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.3
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Dua orang di dalam mobil. Keduanya anak buah Darmawan Group.",
+          "panel": [
+            "PEMINDAIAN SELESAI",
+            "2 ORANG",
+            "DARMAWAN GROUP"
+          ],
+          "warn": true
+        },
+        {
+          "siapa": "raka",
+          "teks": "Bagus. Aku memang mau menitip pesan untuk bos mereka.",
+          "ekspresi": "dingin",
+          "arah": "tenang, nyaris berbisik, tanpa takut"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Raka membelokkan setir ke arah pelabuhan, lalu mengerem mendadak.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "goyang"
+              ],
+              "durasi": 1.1
+            },
+            {
+              "insert": "lampu_mobil",
+              "durasi": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lokasi": "pelabuhan, di antara tumpukan kontainer, malam",
+      "set": "pelabuhan",
+      "mood": "tegang",
+      "tokoh": [
+        "preman",
+        "raka"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Bunyi pintu mobil. Dua pria berbaju hitam turun dan mengadang Raka. Terompet kapal terdengar dari jauh.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "preman",
+                  "ekspresi": "sinis"
+                }
+              ],
+              "durasi": 2.2
+            }
+          ]
+        },
+        {
+          "siapa": "preman",
+          "teks": "Berani juga kau turun sendirian.",
+          "ekspresi": "sinis",
+          "arah": "berat, mengejek"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Berapa Surya membayar kalian malam ini?",
+          "ekspresi": "dingin",
+          "arah": "datar, tidak gentar"
+        },
+        {
+          "siapa": "preman",
+          "teks": "Cukup untuk membuatmu lupa jalan pulang.",
+          "ekspresi": "tegas",
+          "arah": "mengancam, pelan",
+          "shot": [
+            {
+              "framing": "low",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "tint_merah"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Nama: Bram. Anaknya menunggu operasi. Biayanya belum terbayar.",
+          "panel": [
+            "BRAM",
+            "BIAYA OPERASI ANAK",
+            "BELUM TERBAYAR"
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Biaya operasi anakmu sudah lunas. Pulanglah, Bram.",
+          "ekspresi": "dingin",
+          "arah": "tenang, tulus tapi berwibawa; jeda kecil sebelum kata pulanglah",
+          "shot": [
+            {
+              "framing": "ots",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "preman",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "durasi": 2.0
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Ponsel Bram bergetar. Ia membaca layarnya, tangannya gemetar.",
+          "shot": [
+            {
+              "insert": "ponsel_notif",
+              "teks": [
+                "Rumah Sakit",
+                "TAGIHAN OPERASI: LUNAS",
+                "Jadwal operasi: besok pagi"
+              ],
+              "durasi": 1.6
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "kaget",
+                  "pose": "gemetar"
+                }
+              ],
+              "durasi": 1.0
+            }
+          ]
+        },
+        {
+          "siapa": "preman",
+          "teks": "Kenapa... kenapa kau menolong anakku?",
+          "ekspresi": "sedih",
+          "arah": "suara pecah, tak percaya"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Karena aku tahu rasanya kehilangan ayah.",
+          "ekspresi": "sedih",
+          "arah": "lirih, menahan luka",
+          "shot": [
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "preman",
+          "teks": "Hati-hati. Besok mereka mengirim orang yang lebih berbahaya dariku.",
+          "ekspresi": "sedih",
+          "arah": "berbisik, sungguh-sungguh memperingatkan"
+        }
+      ]
+    },
+    {
+      "lokasi": "kantor direktur Hotel Grand Arunika, pagi",
+      "set": "kantor",
+      "mood": "tegang",
+      "tokoh": [
+        "raka",
+        "pengacara"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Pagi. Pintu terbuka. Seorang pengacara masuk tanpa diundang, Laras gagal menahannya.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "asisten_wanita",
+                  "ekspresi": "panik"
+                },
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk",
+                  "pose": "map"
+                }
+              ],
+              "durasi": 1.7
+            },
+            {
+              "insert": "kartu_nama",
+              "teks": [
+                "Hendra Wijaya",
+                "Kuasa Hukum Darmawan Group"
+              ],
+              "durasi": 1.3
+            }
+          ]
+        },
+        {
+          "siapa": "pengacara",
+          "teks": "Tanda tangani surat mundur ini. Lima puluh miliar langsung jadi milik Anda.",
+          "ekspresi": "smirk",
+          "arah": "licin, sopan, seperti menawarkan hadiah",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk",
+                  "pose": "map"
+                }
+              ],
+              "durasi": 2.0
+            },
+            {
+              "insert": "dokumen",
+              "teks": [
+                "SURAT PENGUNDURAN DIRI",
+                "TENDER PELABUHAN"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Kalau saya menolak?",
+          "ekspresi": "dingin",
+          "arah": "pendek, dingin"
+        },
+        {
+          "siapa": "pengacara",
+          "teks": "Kalau begitu, rekaman malam kematian ayah Anda akan hilang selamanya.",
+          "ekspresi": "sinis",
+          "arah": "pelan, sopan, kejam; tekankan kata hilang selamanya",
+          "shot": [
+            {
+              "framing": "ots",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk"
+                },
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 2.2
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "sinis"
+                }
+              ],
+              "efek": [
+                "tint_merah"
+              ]
+            }
+          ],
+          "reaksi": {
+            "tokoh": "raka",
+            "ekspresi": "kaget",
+            "durasi": 0.8
+          }
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Tangan Raka mengepal. Ia mengambil dokumen itu dan merobeknya di depan Hendra.",
+          "shot": [
+            {
+              "insert": "tangan_kepal",
+              "durasi": 1.0
+            },
+            {
+              "framing": "two",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                },
+                {
+                  "id": "pengacara",
+                  "ekspresi": "kaget"
+                }
+              ],
+              "efek": [
+                "flash"
+              ],
+              "durasi": 1.3
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Ayah saya pernah dipaksa berlutut. Saya tidak akan.",
+          "ekspresi": "tegas",
+          "arah": "bergetar tipis di kata ayah, lalu tegas dan final",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "durasi": 1.8
+            },
+            {
+              "framing": "low",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Dua hari lagi, pelabuhan itu milik saya.",
+          "ekspresi": "tegas",
+          "arah": "dingin, yakin, seperti vonis"
+        }
+      ]
+    },
+    {
+      "lokasi": "kantor direktur, di ambang pintu",
+      "set": "kantor",
+      "mood": "cliffhanger",
+      "tokoh": [
+        "raka",
+        "pengacara"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Hendra melangkah ke pintu sambil tersenyum. Raka tiba-tiba tersadar.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk",
+                  "pose": "map"
+                }
+              ],
+              "durasi": 1.3
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "kaget"
+                }
+              ],
+              "durasi": 0.9
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Tunggu. Dari mana Anda tahu saya mencari rekaman itu?",
+          "ekspresi": "tegas",
+          "arah": "tajam, curiga"
+        },
+        {
+          "siapa": "pengacara",
+          "teks": "Pertanyaan bagus. Sayangnya, Anda terlambat menanyakannya.",
+          "ekspresi": "smirk",
+          "arah": "nyaris berbisik, menikmati kemenangan",
+          "shot": [
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Peringatan. Dia tahu hadiah misi Tuan. Sumber kebocoran tidak terdeteksi.",
+          "arah": "datar, lebih rendah, menegangkan",
+          "panel": [
+            "PERINGATAN",
+            "DIA TAHU HADIAH MISI",
+            "SUMBER TIDAK DIKETAHUI"
+          ],
+          "warn": true
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Hendra pergi. Senyumnya berubah jadi bayangan gelap. Kartu BERSAMBUNG.",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 0.9
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "pengacara",
+                  "ekspresi": "smirk"
+                }
+              ],
+              "efek": [
+                "siluet"
+              ],
+              "durasi": 1.6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "part": "EPS 4",
+    "teks": "BERSAMBUNG...",
+    "teaser": "Siapa yang membocorkan misi Raka?",
+    "ajakan": "Komen LANJUT buat Eps 4"
+  },
+  "youtube": {
+    "judul": "Ditawari 50 Miliar untuk Mundur, Raka Malah Merobek Suratnya | Eps 3 #dracin",
+    "deskripsi": "Mobil tanpa plat itu ternyata berisi anak buah Darmawan Group. Raka menghadapi mereka sendirian di pelabuhan. Paginya, pengacara Darmawan datang membawa tawaran 50 miliar dan satu ancaman: mundur dari tender pelabuhan, atau rekaman malam kematian ayahnya hilang selamanya.\n\nTapi dari mana dia tahu soal rekaman itu? Komen LANJUT buat Eps 4!\n\nSistem Triliuner, episode baru setiap Kamis, Jumat, Sabtu, dan Minggu pukul 20:00 WIB di Glitchplay Dracin.\n\nCerita fiksi. Tokoh, nama, dan kejadian hanyalah rekaan.\n\n[KREDIT]\n\n#dracin #dramachina #sistem #ceritasistem #balasdendam #glitchplaydracin"
+  },
+  "cek": {
+    "status": "lolos",
+    "t": "2027-01-01T10:34:54+07:00",
+    "oleh": "tools/dracin_check.py",
+    "peringatan": []
+  }
+}
