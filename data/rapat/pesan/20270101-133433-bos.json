@@ -1,0 +1,6 @@
+{
+ "id": "20270101-133433-bos",
+ "t": "2027-01-01T13:34:33+07:00",
+ "dari": "bos",
+ "pesan": "Selamat siang. Ada satu kendala baru. Dua file episode Glitchplay Inside 1 Januari rusak karena penanda konflik git ikut tersimpan saat render pagi (episode tampak dirender dua kali dan hasilnya bentrok).\nDampak: konten tidak dapat dibaca untuk dijadwalkan. Slot malam ini aman (19:00 dan 21:00 sudah terisi).\nTindakan tim: file diperbaiki dengan hasil render terbaru, lalu kedua episode dijadwalkan 2 Januari pukul 19:00 (Ice Water) dan 21:00 (Hold Your Breath).\nKeputusan Anda: apakah alur render Inside (render-inside dan tools/publish.sh) perlu diperbaiki agar tidak terulang? Kurir tidak berwenang mengubahnya."
+}
