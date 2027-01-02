@@ -133,9 +133,9 @@
       "t": "2027-01-02T12:19:58+07:00"
     },
     "gk_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "error",
+      "aktivitas": "Channel Glitchplay Kids terputus di Postdun",
+      "t": "2027-01-02T13:34:49+07:00"
     },
     "mh_penulis": {
       "status": "selesai",
@@ -149,8 +149,8 @@
     },
     "mh_editor": {
       "status": "selesai",
-      "aktivitas": "Berkas Kasus #13 lolos cek",
-      "t": "2027-01-02T10:11:15+07:00"
+      "aktivitas": "Berkas Kasus #13 terjadwal 3 Jan",
+      "t": "2027-01-02T13:34:49+07:00"
     },
     "mh_riset": {
       "status": "selesai",
@@ -188,9 +188,9 @@
       "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Eps 4 terjadwal 3 Jan",
+      "t": "2027-01-02T13:34:49+07:00"
     },
     "in_riset": {
       "status": "selesai",
@@ -213,12 +213,32 @@
       "t": "2027-01-02T06:05:57+07:00"
     },
     "in_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "2 terjadwal 3 Jan",
+      "t": "2027-01-02T13:34:49+07:00"
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T13:34:49+07:00",
+      "agen": "gk_editor",
+      "pesan": "Channel Glitchplay Kids terputus di Postdun"
+    },
+    {
+      "t": "2027-01-02T13:34:49+07:00",
+      "agen": "mh_editor",
+      "pesan": "Berkas Kasus #13 terjadwal 3 Jan"
+    },
+    {
+      "t": "2027-01-02T13:34:49+07:00",
+      "agen": "dc_editor",
+      "pesan": "Eps 4 terjadwal 3 Jan"
+    },
+    {
+      "t": "2027-01-02T13:34:49+07:00",
+      "agen": "in_editor",
+      "pesan": "2 terjadwal 3 Jan"
+    },
     {
       "t": "2027-01-02T13:17:56+07:00",
       "agen": "dc_animator",
@@ -498,28 +518,8 @@
       "t": "2027-01-02T06:09:07+07:00",
       "agen": "radar",
       "pesan": "24 kandidat ditemukan"
-    },
-    {
-      "t": "2027-01-02T06:05:57+07:00",
-      "agen": "radar",
-      "pesan": "Cari berita game, esports, streamer"
-    },
-    {
-      "t": "2027-01-02T06:05:57+07:00",
-      "agen": "bos",
-      "pesan": "Buka shift, bagi tugas ke tim"
-    },
-    {
-      "t": "2027-01-02T06:05:57+07:00",
-      "agen": "bos",
-      "pesan": "Shift pagi dimulai. Tim dikumpulkan."
-    },
-    {
-      "t": "2027-01-02T04:49:32+07:00",
-      "agen": "asisten",
-      "pesan": "3/3 video jadi, siap di Hasil"
     }
   ],
-  "updated_at": "2027-01-02T13:17:56+07:00",
+  "updated_at": "2027-01-02T13:34:49+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }

@@ -18,7 +18,15 @@
       },
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2027-01-03/mistis-kasus-2027-01-03-youtube.mp4",
       "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2027-01-03/mistis-kasus-2027-01-03-tiktok.mp4",
-      "thumb": "video/horor/kasus-2027-01-03.png"
+      "thumb": "video/horor/kasus-2027-01-03.png",
+      "postdun": {
+        "post": "19200480-3e06-432e-be53-0e43b2ce9d1f",
+        "channel": "YouTube Glitchplay Mistis",
+        "t": "2027-01-02T13:34:46+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-03T19:00:00+07:00",
+        "media": "2d3946b3-a0d6-41e1-ba96-edf756222026"
+      }
     },
     {
       "id": "2027-01-02",
