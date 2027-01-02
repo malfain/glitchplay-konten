@@ -1,0 +1,360 @@
+{
+  "tanggal": "2027-01-02",
+  "slot": 1,
+  "jam": "19:00",
+  "topic": "spicy-food",
+  "title": "WHEN YOU EAT SPICY FOOD",
+  "music": {
+    "mood": "curious"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "face",
+        "zoom": 0.6
+      },
+      "props": [
+        {
+          "id": "food",
+          "at": "mouth",
+          "act": "enter"
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "mouth",
+        "zoom": 0.75
+      },
+      "effects": [
+        {
+          "id": "glow",
+          "at": "mouth",
+          "color": "#ff6a30",
+          "t": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CAPSAICIN: THE HOT",
+            "PART OF CHILI PEPPERS"
+          ],
+          "anchor": "mouth",
+          "slot": "top",
+          "t": 0.8
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "mouth",
+        "zoom": 0.9
+      },
+      "face": "wince",
+      "effects": [
+        {
+          "id": "heat",
+          "at": "mouth",
+          "t": 0.3
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "IT SWITCHES ON",
+            "HEAT SENSORS"
+          ],
+          "anchor": "mouth",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "SAME ONES THAT",
+            "DETECT REAL HEAT"
+          ],
+          "anchor": "mouth",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.2,
+      "cam": {
+        "target": "head",
+        "zoom": 0.95
+      },
+      "face": "wince",
+      "focus": [
+        "nerves"
+      ],
+      "effects": [
+        {
+          "id": "nerve_pulse",
+          "path": "trigeminal",
+          "dir": "up"
+        },
+        {
+          "id": "heat",
+          "at": "mouth",
+          "k": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "NERVES TELL YOUR",
+            "BRAIN: HOT!"
+          ],
+          "anchor": "brainstem",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "IT FEELS LIKE A BURN,",
+            "BUT IT'S A TRICK"
+          ],
+          "anchor": "mouth",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "forehead",
+        "zoom": 0.8
+      },
+      "effects": [
+        {
+          "id": "sweat",
+          "at": "forehead",
+          "t": 0.2
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "YOUR BODY TRIES",
+            "TO COOL DOWN: SWEAT"
+          ],
+          "anchor": "forehead",
+          "slot": "bottom",
+          "t": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "nose",
+        "zoom": 0.9
+      },
+      "effects": [
+        {
+          "id": "glow",
+          "at": "nose",
+          "color": "#8fd8ff",
+          "t": 0.3
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "NOSE NERVES REACT TOO",
+            "SO YOUR NOSE RUNS"
+          ],
+          "anchor": "nose",
+          "slot": "top",
+          "t": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "mouth",
+        "zoom": 0.8
+      },
+      "face": "wince",
+      "props": [
+        {
+          "id": "ice_drink",
+          "at": "mouth",
+          "act": "sip"
+        }
+      ],
+      "effects": [
+        {
+          "id": "heat",
+          "at": "mouth",
+          "k": 0.6
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "WATER WON'T HELP MUCH"
+          ],
+          "anchor": "mouth",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "CAPSAICIN IS OILY"
+          ],
+          "anchor": "mouth",
+          "slot": "bottom",
+          "t": 2.2
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "face",
+        "zoom": 0.65
+      },
+      "face": "calm",
+      "effects": [
+        {
+          "id": "glow",
+          "at": "mouth",
+          "color": "#ffffff",
+          "t": 0.4
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "MILK WORKS BETTER",
+            "THAN WATER"
+          ],
+          "anchor": "mouth",
+          "slot": "bottom",
+          "t": 0.5
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "TOO SPICY? TRY THIS",
+    "lines": [
+      "Sip milk instead of water.",
+      "Start mild and go slowly.",
+      "Runny nose? It usually stops soon after you eat."
+    ]
+  },
+  "sources": [
+    {
+      "name": "American Heart Association: Chile peppers",
+      "url": "https://www.heart.org/en/news/2022/01/14/todays-hot-topic-should-you-let-chile-peppers-spice-up-your-meals"
+    },
+    {
+      "name": "Cleveland Clinic: Can Milk Relieve Pain from Spicy Food?",
+      "url": "https://health.clevelandclinic.org/does-milk-help-with-spicy-food"
+    },
+    {
+      "name": "NIH/PMC: Beverages and oral burn from capsaicin (study)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/"
+    },
+    {
+      "name": "Cleveland Clinic: What Is Capsaicin?",
+      "url": "https://health.clevelandclinic.org/capsaicin"
+    },
+    {
+      "name": "NIH/PMC: TRPV1 receptor function and capsaicin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/"
+    },
+    {
+      "name": "Mayo Clinic Press: Spicy foods",
+      "url": "https://mcpress.mayoclinic.org/nutrition-fitness/the-health-benefits-of-spicy-foods/"
+    },
+    {
+      "name": "NIH/PMC: Dietary capsaicin (review)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9775666/"
+    },
+    {
+      "name": "Cleveland Clinic: Gustatory Rhinitis",
+      "url": "https://my.clevelandclinic.org/health/diseases/gustatory-rhinitis"
+    },
+    {
+      "name": "NIH/PubMed: Gustatory rhinitis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20502728/"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Capsaicin in chili peppers activates heat-sensing receptors (TRPV1), which real heat also opens.",
+      "sources": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "claim": "Nerves carry the signal and the brain reads it as heat/burning; it is a trick, not real heat.",
+      "sources": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "claim": "The body responds with cooling: sweating, often on the face and scalp.",
+      "sources": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "claim": "Spicy food can set off nerves in the nose and make it run.",
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "claim": "Capsaicin is oil-based / fat-soluble, so water does not help much.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Milk eases the burn better than water.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Eat Spicy Food: Why It Feels Like Fire, in 3D #shorts",
+    "description": "Why does spicy food feel hot? Capsaicin, the spicy part of chili peppers, switches on the same sensors that detect real heat. Nerves tell your brain \"hot!\", your body starts to cool itself with sweat, and nerves in your nose can make it run.\n\nCapsaicin is oily, so water doesn't help much. In a study, milk eased the burn better than water.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- American Heart Association: Chile peppers: https://www.heart.org/en/news/2022/01/14/todays-hot-topic-should-you-let-chile-peppers-spice-up-your-meals\n- Cleveland Clinic: Can Milk Relieve Pain from Spicy Food?: https://health.clevelandclinic.org/does-milk-help-with-spicy-food\n- NIH/PMC: Beverages and oral burn from capsaicin (study): https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/\n- Cleveland Clinic: What Is Capsaicin?: https://health.clevelandclinic.org/capsaicin\n- NIH/PMC: TRPV1 receptor function and capsaicin: https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/\n- Mayo Clinic Press: Spicy foods: https://mcpress.mayoclinic.org/nutrition-fitness/the-health-benefits-of-spicy-foods/\n- NIH/PMC: Dietary capsaicin (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC9775666/\n- Cleveland Clinic: Gustatory Rhinitis: https://my.clevelandclinic.org/health/diseases/gustatory-rhinitis\n- NIH/PubMed: Gustatory rhinitis: https://pubmed.ncbi.nlm.nih.gov/20502728/\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #spicyfood #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "spicy food",
+      "capsaicin",
+      "chili pepper",
+      "anatomy",
+      "human body",
+      "3d animation"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2027-01-02T00:12:45"
+  }
+}

@@ -47,13 +47,15 @@
    "id": "spicy-food",
    "judul": "WHEN YOU EAT SPICY FOOD",
    "catatan": "capsaicin on heat receptors (nerve_pulse, heat), sweat, tears",
-   "status": "baru"
+   "status": "dipakai",
+   "tanggal": "2027-01-02"
   },
   {
    "id": "drink-coffee",
    "judul": "WHEN YOU DRINK COFFEE",
    "catatan": "caffeine blocks adenosine receptors (neuron station), heart rate",
-   "status": "baru"
+   "status": "dipakai",
+   "tanggal": "2027-01-02"
   },
   {
    "id": "goosebumps",

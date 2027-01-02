@@ -1,0 +1,364 @@
+{
+  "tanggal": "2027-01-02",
+  "slot": 2,
+  "jam": "21:00",
+  "topic": "drink-coffee",
+  "title": "WHEN YOU DRINK COFFEE",
+  "music": {
+    "mood": "calm"
+  },
+  "beats": [
+    {
+      "dur": 4.2,
+      "cam": {
+        "target": "face",
+        "zoom": 0.6
+      },
+      "props": [
+        {
+          "id": "coffee",
+          "at": "mouth",
+          "act": "enter"
+        }
+      ]
+    },
+    {
+      "dur": 4.6,
+      "cam": {
+        "target": "mouth",
+        "zoom": 0.7
+      },
+      "props": [
+        {
+          "id": "coffee",
+          "at": "mouth",
+          "act": "sip"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "COFFEE BRINGS",
+            "CAFFEINE"
+          ],
+          "anchor": "mouth",
+          "slot": "bottom",
+          "t": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "vessel.flow",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "caffeine",
+          "t": 0,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CAFFEINE ENTERS",
+            "YOUR BLOOD"
+          ],
+          "anchor": "vessel.flow",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "OFTEN PEAKS WITHIN",
+            "ABOUT AN HOUR"
+          ],
+          "anchor": "vessel.flow",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "ADENOSINE: YOUR",
+            "SLEEPY SIGNAL"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 5.4,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.1
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 1
+        },
+        {
+          "id": "caffeine",
+          "t": 0.8,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CAFFEINE TAKES",
+            "ITS PLACE"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 1.2
+        },
+        {
+          "text": [
+            "YOU FEEL MORE AWAKE"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "bottom",
+          "t": 2.8
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "heart",
+        "zoom": 0.9
+      },
+      "focus": [
+        "heart",
+        "blood"
+      ],
+      "effects": [
+        {
+          "id": "heartbeat",
+          "k": 0.7
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "HEART RATE AND BLOOD",
+            "PRESSURE CAN RISE"
+          ],
+          "anchor": "heart",
+          "slot": "top",
+          "t": 0.5
+        },
+        {
+          "text": [
+            "USUALLY FOR",
+            "A SHORT TIME"
+          ],
+          "anchor": "heart",
+          "slot": "bottom",
+          "t": 2.4
+        }
+      ]
+    },
+    {
+      "dur": 5.0,
+      "cam": {
+        "target": "neuron.synapse",
+        "zoom": 1.0
+      },
+      "effects": [
+        {
+          "id": "adenosine",
+          "t": 0,
+          "k": 1
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "CAFFEINE WEARS OFF..."
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "top",
+          "t": 0.4
+        },
+        {
+          "text": [
+            "THE SLEEPY SIGNAL",
+            "GETS THROUGH AGAIN"
+          ],
+          "anchor": "neuron.synapse",
+          "slot": "bottom",
+          "t": 2.0
+        }
+      ]
+    },
+    {
+      "dur": 4.8,
+      "cam": {
+        "target": "head",
+        "zoom": 0.7
+      },
+      "face": "wide",
+      "props": [
+        {
+          "id": "pillow",
+          "at": "head",
+          "act": "enter"
+        }
+      ],
+      "labels": [
+        {
+          "text": [
+            "LATE COFFEE CAN",
+            "DISTURB YOUR SLEEP"
+          ],
+          "anchor": "head",
+          "slot": "top",
+          "t": 0.8
+        }
+      ]
+    }
+  ],
+  "end": {
+    "title": "ENJOY IT EARLIER",
+    "lines": [
+      "Half the caffeine can remain after about 5 hours.",
+      "That time differs a lot from person to person.",
+      "Trouble sleeping? Skip the late cup."
+    ]
+  },
+  "sources": [
+    {
+      "name": "MedlinePlus: Caffeine",
+      "url": "https://medlineplus.gov/caffeine.html"
+    },
+    {
+      "name": "American Heart Association: Caffeine and Cardiovascular Disease",
+      "url": "https://newsroom.heart.org/facts/caffeine-and-cardiovascular-disease"
+    },
+    {
+      "name": "NIH/StatPearls: Caffeine",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/"
+    },
+    {
+      "name": "Mayo Clinic Press: Caffeine and brain health",
+      "url": "https://mcpress.mayoclinic.org/healthy-brain/can-moderate-amounts-of-caffeine-positively-impact-brain-health/"
+    },
+    {
+      "name": "Sleep Foundation: Adenosine and Sleep",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/adenosine-and-sleep"
+    },
+    {
+      "name": "NIH/PMC: Coffee and cardiovascular health (review)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13918493"
+    },
+    {
+      "name": "Sleep Foundation: Why Does Coffee Make Me Tired?",
+      "url": "https://www.sleepfoundation.org/sleep-faqs/why-does-coffee-make-me-tired"
+    },
+    {
+      "name": "Cleveland Clinic: How To Get Caffeine Out of Your System",
+      "url": "https://health.clevelandclinic.org/how-to-get-caffeine-out-of-your-system"
+    },
+    {
+      "name": "NIH/NCBI Bookshelf: Pharmacology of Caffeine",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK223808/"
+    },
+    {
+      "name": "Cleveland Clinic: Drinking Coffee Late at Night",
+      "url": "https://health.clevelandclinic.org/drinking-coffee-late-at-night"
+    },
+    {
+      "name": "NIH/NHLBI: Your Guide to Healthy Sleep",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf"
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Caffeine enters the blood and often reaches its peak level within about an hour.",
+      "sources": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "claim": "Adenosine promotes sleepiness; caffeine attaches to adenosine receptors and blocks it, so you feel more awake.",
+      "sources": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "claim": "Caffeine can raise heart rate and blood pressure for a short time.",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "claim": "When caffeine wears off, adenosine gets through again and sleepiness can return.",
+      "sources": [
+        3,
+        6
+      ]
+    },
+    {
+      "claim": "Caffeine's half-life is about 5 hours on average and varies widely between people.",
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "claim": "Caffeine late in the day can disturb sleep.",
+      "sources": [
+        9,
+        10
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When You Drink Coffee: What Happens Inside Your Body #shorts",
+    "description": "How does coffee wake you up? Caffeine enters your blood, reaches your brain and sits in the spots where adenosine, your body's sleepy signal, normally lands. The sleepy signal is blocked, not removed, so it can come back when the caffeine wears off.\n\nCaffeine can also raise your heart rate and blood pressure for a short time. About half of it can still be in your body after around 5 hours, and that time differs a lot between people.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- MedlinePlus: Caffeine: https://medlineplus.gov/caffeine.html\n- American Heart Association: Caffeine and Cardiovascular Disease: https://newsroom.heart.org/facts/caffeine-and-cardiovascular-disease\n- NIH/StatPearls: Caffeine: https://www.ncbi.nlm.nih.gov/books/NBK519490/\n- Mayo Clinic Press: Caffeine and brain health: https://mcpress.mayoclinic.org/healthy-brain/can-moderate-amounts-of-caffeine-positively-impact-brain-health/\n- Sleep Foundation: Adenosine and Sleep: https://www.sleepfoundation.org/how-sleep-works/adenosine-and-sleep\n- NIH/PMC: Coffee and cardiovascular health (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC13918493\n- Sleep Foundation: Why Does Coffee Make Me Tired?: https://www.sleepfoundation.org/sleep-faqs/why-does-coffee-make-me-tired\n- Cleveland Clinic: How To Get Caffeine Out of Your System: https://health.clevelandclinic.org/how-to-get-caffeine-out-of-your-system\n- NIH/NCBI Bookshelf: Pharmacology of Caffeine: https://www.ncbi.nlm.nih.gov/books/NBK223808/\n- Cleveland Clinic: Drinking Coffee Late at Night: https://health.clevelandclinic.org/drinking-coffee-late-at-night\n- NIH/NHLBI: Your Guide to Healthy Sleep: https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #coffee #science",
+    "tags": [
+      "glitchplay inside",
+      "what happens inside your body",
+      "coffee",
+      "caffeine",
+      "adenosine",
+      "anatomy",
+      "human body",
+      "3d animation",
+      "sleep"
+    ]
+  },
+  "cek": {
+    "status": "lolos",
+    "alasan": [],
+    "t": "2027-01-02T00:12:45"
+  }
+}
