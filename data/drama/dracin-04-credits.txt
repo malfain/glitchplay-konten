@@ -1,0 +1,41 @@
+Sistem Triliuner Eps 4 — Satu Suara Penentu — kredit aset
+======================================================================
+
+Tokoh, cerita, dialog, desain karakter (puppet vektor), latar: orisinal (tools/remotion/src/DramaDracin.tsx, pustaka generik).
+
+Suara tokoh: Google Gemini TTS, TEPAT 2 request multi-speaker:
+- A: Raka = "Orus", Sistem = "Kore" (gemini-3.8-flash-tts)
+- B: Hadi = "Sadachbia", Kevin = "Fenrir" (gemini-3.8-flash-tts)
+
+Musik + efek suara (katalog Penata Suara data/drama/suara-pustaka.json; semua rekaman asli):
+- [musik] "Ascending the Vale" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3
+- [musik] "Despair and Triumph" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Despair%20and%20Triumph.mp3
+- [musik] "Gathering Darkness" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3
+- [musik] "Impact Andante" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3
+- [musik] "Unanswered Questions" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License — https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3
+- [sfx] BigSoundBank #0023 "Mobile phone vibrator" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0023.wav
+- [sfx] BigSoundBank #0243 "Heartbeat #1" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0243.wav
+- [sfx] BigSoundBank #0606 "Step, Shoe on Stone Staircase" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0606.wav
+- [ambience] BigSoundBank #0684 "Walla Group: Averages Discussions" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0684.wav
+- [sfx] BigSoundBank #0785 "Paper" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/0785.wav
+- [ambience] BigSoundBank #0874 "#0874" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1410 "Closed book" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1410.wav
+- [ambience] BigSoundBank #1471 "#1471" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #1689 "Triangle" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1689.wav
+- [sfx] BigSoundBank #1796 "Whoosh #4" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1796.wav
+- [sfx] BigSoundBank #1797 "Whoosh #5" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1797.wav
+- [sfx] BigSoundBank #1806 "Explosion far away" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/1806.wav
+- [sfx] BigSoundBank #2066 "Notification "LaSoLisa"" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/2066.wav
+- [sfx] BigSoundBank #2195 "#2195" (CC0) — https://bigsoundbank.com/
+- [sfx] BigSoundBank #2553 "Tibetan bowl struck" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/2553.wav
+- [sfx] BigSoundBank #3211 "Creaking Door #8" (CC0) — https://bigsoundbank.com/UPLOAD/bwf-en/3211.wav
+
+Kalimat kredit untuk deskripsi video:
+Musik:
+"Impact Andante", "Gathering Darkness", "Despair and Triumph", "Ascending the Vale", "Unanswered Questions" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Efek suara: BigSoundBank (CC0).
+
+Font: Baloo 2 (SIL Open Font License) via @remotion/google-fonts.

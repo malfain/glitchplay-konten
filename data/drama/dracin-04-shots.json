@@ -1,0 +1,1153 @@
+{
+ "total": 98.657,
+ "suara": "Gemini cache",
+ "shot": [
+  {
+   "no": 1,
+   "durasi": 3.2,
+   "id": "gen",
+   "start": 0.0,
+   "end": 3.2,
+   "row": -1,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "turun": true,
+    "efek": [
+     "push",
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "panik"
+     }
+    ]
+   },
+   "desc": "hook: hadi"
+  },
+  {
+   "no": 2,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 3.2,
+   "end": 4.2,
+   "row": -1,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "wide",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": "hook insert"
+  },
+  {
+   "no": 3,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 4.2,
+   "end": 5.2,
+   "row": -1,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "panik"
+     }
+    ]
+   },
+   "desc": "hook insert"
+  },
+  {
+   "no": 4,
+   "durasi": 0.33,
+   "id": "gen",
+   "start": 5.2,
+   "end": 5.5333,
+   "row": -1,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [
+     "tint_merah",
+     "putih"
+    ],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "panik"
+     }
+    ],
+    "nocard": true
+   },
+   "desc": "hook flash"
+  },
+  {
+   "no": 5,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 5.5333,
+   "end": 6.4333,
+   "row": -1,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "insert",
+    "insert": "kartu_teks",
+    "teks": [
+     "BEBERAPA JAM",
+     "SEBELUMNYA..."
+    ],
+    "efek": [],
+    "tokoh": [],
+    "nocard": true
+   },
+   "desc": "hook caption"
+  },
+  {
+   "no": 6,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 6.4333,
+   "end": 7.7333,
+   "row": 0,
+   "g": {
+    "set": "kantor",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 7,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 7.7333,
+   "end": 8.7333,
+   "row": 0,
+   "g": {
+    "set": "kantor",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 8,
+   "durasi": 2.27,
+   "id": "gen",
+   "start": 8.7333,
+   "end": 11.0,
+   "row": 1,
+   "g": {
+    "set": "kantor",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 9,
+   "durasi": 1.97,
+   "id": "gen",
+   "start": 11.0,
+   "end": 12.9667,
+   "row": 1,
+   "g": {
+    "set": "kantor",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "CU raka"
+  },
+  {
+   "no": 10,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 12.9667,
+   "end": 15.5667,
+   "row": 2,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "PENENTU TENDER: PAK HADI",
+     "RUMAH SAKIT, LANTAI 3",
+     "DIJAGA DARMAWAN GROUP"
+    ],
+    "warn": true
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 11,
+   "durasi": 3.1,
+   "id": "gen",
+   "start": 15.5667,
+   "end": 18.6667,
+   "row": 2,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "PENENTU TENDER: PAK HADI",
+     "RUMAH SAKIT, LANTAI 3",
+     "DIJAGA DARMAWAN GROUP"
+    ],
+    "warn": true
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 12,
+   "durasi": 2.7,
+   "id": "gen",
+   "start": 18.6667,
+   "end": 21.3667,
+   "row": 3,
+   "g": {
+    "set": "kantor",
+    "framing": "low",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 13,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 21.3667,
+   "end": 23.9667,
+   "row": 4,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "MISI SAMPINGAN",
+     "TANPA KEKERASAN",
+     "HADIAH: MATA KONTRAK"
+    ],
+    "warn": false
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 14,
+   "durasi": 2.33,
+   "id": "gen",
+   "start": 23.9667,
+   "end": 26.3,
+   "row": 4,
+   "g": {
+    "set": "kantor",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "MISI SAMPINGAN",
+     "TANPA KEKERASAN",
+     "HADIAH: MATA KONTRAK"
+    ],
+    "warn": false
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 15,
+   "durasi": 1.1,
+   "id": "gen",
+   "start": 26.3,
+   "end": 27.4,
+   "row": 5,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 16,
+   "durasi": 1.5,
+   "id": "gen",
+   "start": 27.4,
+   "end": 28.9,
+   "row": 5,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 17,
+   "durasi": 2.1,
+   "id": "gen",
+   "start": 28.9,
+   "end": 31.0,
+   "row": 6,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "ots",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "preman",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 18,
+   "durasi": 1.2,
+   "id": "gen",
+   "start": 31.0,
+   "end": 32.2,
+   "row": 7,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 19,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 32.2,
+   "end": 33.5,
+   "row": 7,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "panik",
+      "pose": "gemetar"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 20,
+   "durasi": 1.6,
+   "id": "gen",
+   "start": 33.5,
+   "end": 35.1,
+   "row": 8,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "panik",
+      "pose": "gemetar"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 21,
+   "durasi": 2.77,
+   "id": "gen",
+   "start": 35.1,
+   "end": 37.8667,
+   "row": 8,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 22,
+   "durasi": 1.77,
+   "id": "gen",
+   "start": 37.8667,
+   "end": 39.6333,
+   "row": 9,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "MCU raka"
+  },
+  {
+   "no": 23,
+   "durasi": 5.07,
+   "id": "gen",
+   "start": 39.6333,
+   "end": 44.7,
+   "row": 10,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "ots",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "kaget"
+     },
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 24,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 44.7,
+   "end": 45.6,
+   "row": 10,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": "reaksi"
+  },
+  {
+   "no": 25,
+   "durasi": 2.33,
+   "id": "gen",
+   "start": 45.6,
+   "end": 47.9333,
+   "row": 11,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "nangis"
+     }
+    ]
+   },
+   "desc": "MCU hadi"
+  },
+  {
+   "no": 26,
+   "durasi": 2.53,
+   "id": "gen",
+   "start": 47.9333,
+   "end": 50.4667,
+   "row": 11,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "hadi",
+      "ekspresi": "nangis"
+     }
+    ]
+   },
+   "desc": "CU hadi"
+  },
+  {
+   "no": 27,
+   "durasi": 2.0,
+   "id": "gen",
+   "start": 50.4667,
+   "end": 52.4667,
+   "row": 12,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "two",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     },
+     {
+      "id": "hadi",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 28,
+   "durasi": 0.93,
+   "id": "gen",
+   "start": 52.4667,
+   "end": 53.4,
+   "row": 12,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "sedih"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 29,
+   "durasi": 1.7,
+   "id": "gen",
+   "start": 53.4,
+   "end": 55.1,
+   "row": 13,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka"
+     }
+    ],
+    "insert": "ponsel_notif",
+    "teks": [
+     "Manajer Hotel",
+     "DARURAT DI LOBI",
+     "200 kamar dibatalkan, Pak!"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 30,
+   "durasi": 0.8,
+   "id": "gen",
+   "start": 55.1,
+   "end": 55.9,
+   "row": 13,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 31,
+   "durasi": 1.3,
+   "id": "gen",
+   "start": 55.9,
+   "end": 57.2,
+   "row": 14,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "wide",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "smirk",
+      "pose": "map"
+     },
+     {
+      "id": "manajer",
+      "ekspresi": "panik"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 32,
+   "durasi": 1.2,
+   "id": "gen",
+   "start": 57.2,
+   "end": 58.4,
+   "row": 14,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin"
+     }
+    ],
+    "insert": "dokumen",
+    "teks": [
+     "PEMBATALAN RESERVASI",
+     "200 KAMAR"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 33,
+   "durasi": 2.2,
+   "id": "gen",
+   "start": 58.4,
+   "end": 60.6,
+   "row": 15,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "smirk",
+      "pose": "tangan_terbuka"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 34,
+   "durasi": 4.07,
+   "id": "gen",
+   "start": 60.6,
+   "end": 64.6667,
+   "row": 15,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "low",
+    "efek": [
+     "tint_merah"
+    ],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "sinis",
+      "pose": "tunjuk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 35,
+   "durasi": 0.8,
+   "id": "gen",
+   "start": 64.6667,
+   "end": 65.4667,
+   "row": 15,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": "reaksi"
+  },
+  {
+   "no": 36,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 65.4667,
+   "end": 68.0667,
+   "row": 16,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "MATA KONTRAK AKTIF",
+     "PASAL 7",
+     "DENDA: 2X LIPAT"
+    ],
+    "warn": false
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 37,
+   "durasi": 2.53,
+   "id": "gen",
+   "start": 68.0667,
+   "end": 70.6,
+   "row": 16,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "MATA KONTRAK AKTIF",
+     "PASAL 7",
+     "DENDA: 2X LIPAT"
+    ],
+    "warn": false
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 38,
+   "durasi": 2.0,
+   "id": "gen",
+   "start": 70.6,
+   "end": 72.6,
+   "row": 17,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "two",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "smirk"
+     },
+     {
+      "id": "kevin",
+      "ekspresi": "smirk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 39,
+   "durasi": 1.9,
+   "id": "gen",
+   "start": 72.6,
+   "end": 74.5,
+   "row": 17,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "low",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "tegas"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 40,
+   "durasi": 1.1,
+   "id": "gen",
+   "start": 74.5,
+   "end": 75.6,
+   "row": 18,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "insert",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin"
+     }
+    ],
+    "insert": "dokumen",
+    "teks": [
+     "PASAL 7",
+     "DENDA PEMBATALAN 2X"
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 41,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 75.6,
+   "end": 76.6,
+   "row": 18,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "cu",
+    "efek": [
+     "flash"
+    ],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "panik"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 42,
+   "durasi": 1.4,
+   "id": "gen",
+   "start": 76.6,
+   "end": 78.0,
+   "row": 19,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "cu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "smirk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 43,
+   "durasi": 2.93,
+   "id": "gen",
+   "start": 78.0,
+   "end": 80.9333,
+   "row": 20,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "mcu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "smirk"
+     }
+    ]
+   },
+   "desc": "MCU kevin"
+  },
+  {
+   "no": 44,
+   "durasi": 1.4,
+   "id": "gen",
+   "start": 80.9333,
+   "end": 82.3333,
+   "row": 21,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "ots",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "smirk"
+     },
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 45,
+   "durasi": 1.63,
+   "id": "gen",
+   "start": 82.3333,
+   "end": 83.9667,
+   "row": 21,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "cu",
+    "efek": [
+     "tint_merah",
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "kevin",
+      "ekspresi": "sinis"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 46,
+   "durasi": 0.9,
+   "id": "gen",
+   "start": 83.9667,
+   "end": 84.8667,
+   "row": 21,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "mcu",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": "reaksi"
+  },
+  {
+   "no": 47,
+   "durasi": 2.6,
+   "id": "gen",
+   "start": 84.8667,
+   "end": 87.4667,
+   "row": 22,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [],
+    "panel": [
+     "PERINGATAN",
+     "PAK HADI HILANG",
+     "DIBAWA OLEH: BRAM"
+    ],
+    "warn": true
+   },
+   "desc": "panel"
+  },
+  {
+   "no": 48,
+   "durasi": 2.1,
+   "id": "gen",
+   "start": 87.4667,
+   "end": 89.5667,
+   "row": 22,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "panel",
+    "efek": [],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "dingin"
+     }
+    ],
+    "panel": [
+     "PERINGATAN",
+     "PAK HADI HILANG",
+     "DIBAWA OLEH: BRAM"
+    ],
+    "warn": true
+   },
+   "desc": "Raka + panel"
+  },
+  {
+   "no": 49,
+   "durasi": 1.6,
+   "id": "gen",
+   "start": 89.5667,
+   "end": 91.1667,
+   "row": 23,
+   "g": {
+    "set": "rs_lorong",
+    "framing": "wide",
+    "efek": [
+     "tint_merah",
+     "vignette"
+    ],
+    "tokoh": [
+     {
+      "id": "preman",
+      "ekspresi": "dingin"
+     },
+     {
+      "id": "hadi",
+      "ekspresi": "sedih",
+      "pose": "bungkuk"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 50,
+   "durasi": 1.0,
+   "id": "gen",
+   "start": 91.1667,
+   "end": 92.1667,
+   "row": 23,
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ]
+   },
+   "desc": ""
+  },
+  {
+   "no": 51,
+   "durasi": 6.5,
+   "id": "gen",
+   "start": 92.1667,
+   "end": 98.6667,
+   "row": 24,
+   "desc": "kartu BERSAMBUNG",
+   "g": {
+    "set": "lobi_hotel",
+    "framing": "cu",
+    "efek": [
+     "push"
+    ],
+    "tokoh": [
+     {
+      "id": "raka",
+      "ekspresi": "kaget"
+     }
+    ],
+    "blurEnd": true
+   }
+  }
+ ]
+}
