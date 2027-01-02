@@ -1,0 +1,172 @@
+{
+  "tanggal": "2027-01-03",
+  "items": [
+    {
+      "id": "guess-sloth",
+      "format": "animal",
+      "seri": "Guess the Animal",
+      "judul": "Guess the Animal!",
+      "baris": [
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Mystery box time! Bubbles, I hear a sleepy sound inside. Yaaawn!"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "bubbles",
+          "teks": "Shh, somebody is very relaxed in there! Narrator, give us a clue!",
+          "ekspresi": "wow"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue one. I live high up in rainforest trees, and I love to hang upside down.",
+          "kartu": {
+            "besar": "Clue 1",
+            "kecil": "I hang upside down 🌳"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue two. I have long, curved claws. They hook onto branches and hold me tight, even when I sleep!",
+          "kartu": {
+            "besar": "Clue 2",
+            "kecil": "My claws are like hooks 🪝"
+          }
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "glitchy",
+          "teks": "Upside down with hooks? Is it a coat hanger? One more clue, please!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "tebak",
+          "siapa": "narrator",
+          "teks": "Clue three. I never rush. I am the slowest mammal in the whole world!",
+          "kartu": {
+            "besar": "Clue 3",
+            "kecil": "I am super, super slow 🐌"
+          }
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "It's a sloth!",
+          "ekspresi": "wow",
+          "hewan": "kungkang"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "glitchy",
+          "teks": "A sloth! Hello, slow friend! Wait, why does your fur look a little green?",
+          "ekspresi": "wow",
+          "hewan": "kungkang"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "Tiny green algae grow in its fur, Glitchy! The green color helps the sloth hide in the leaves.",
+          "hewan": "kungkang"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "narrator",
+          "teks": "A sloth travels only about 41 yards a day. That is less than half a football field!",
+          "kartu": {
+            "besar": "41 yards",
+            "kecil": "about how far a sloth travels in a day 🦥"
+          },
+          "hewan": "kungkang"
+        },
+        {
+          "adegan": "hewan",
+          "siapa": "bubbles",
+          "teks": "But here is a surprise! Sloths are good swimmers. They move about three times faster in water than on land!",
+          "kartu": {
+            "besar": "3 times faster",
+            "kecil": "in water than on land 🏊"
+          },
+          "hewan": "kungkang"
+        },
+        {
+          "adegan": "dekat",
+          "siapa": "glitchy",
+          "teks": "I want to be slow like a sloth! Heeelllooo, Buuubbles! Oh no, I missed my snack!",
+          "ekspresi": "pucker"
+        },
+        {
+          "adegan": "hutan",
+          "siapa": "bubbles",
+          "teks": "Ha ha! Sloths need tall trees to live in. Let's take care of the rainforest for them!"
+        }
+      ],
+      "penutup": {
+        "besar": "Who is the next mystery animal?",
+        "pil": "See you next time! 👋",
+        "kecil": "Subscribe for more fun facts ⭐"
+      },
+      "youtube": {
+        "judul": "Guess the Animal! 🦥 Who Is the Slowest Mammal? | Guess the Animal #Shorts",
+        "deskripsi": "Glitchy and Bubbles open the mystery box. Can you guess the sleepy animal that hangs upside down?\n\n🦥 The sloth is the slowest mammal in the world\n🌿 Tiny green algae grow in its fur and help it hide in the leaves\n📏 A sloth travels only about 41 yards a day\n🏊 Sloths move about three times faster in water than on land\n\nFind out next time! 👋\n#kids #learning #funfacts #animals #sloth #glitchplaykids",
+        "tags": [
+          "sloth",
+          "guess the animal",
+          "animals for kids",
+          "sloth facts for kids",
+          "rainforest animals",
+          "kids facts",
+          "learning for kids",
+          "glitchplay kids"
+        ],
+        "made_for_kids": true,
+        "channel": "Glitchplay Kids"
+      },
+      "sumber": [
+        {
+          "nama": "National Geographic: Three-toed sloths (slowest mammal, green algae)",
+          "url": "https://www.nationalgeographic.com/animals/mammals/group/three-toed-sloths/"
+        },
+        {
+          "nama": "WWF: Why are sloths slow? (41 yards a day)",
+          "url": "https://www.worldwildlife.org/resources/facts/why-are-sloths-slow-and-6-other-sloth-facts/"
+        },
+        {
+          "nama": "One Earth: Sloth (41 yards a day)",
+          "url": "https://www.oneearth.org/the-slow-motion-and-high-canopy-life-of-the-sloth"
+        },
+        {
+          "nama": "San Diego Zoo Wildlife Alliance: Life in the Slow Lane (claws, algae, about 40 yards a day)",
+          "url": "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/life-in-the-slow-lane"
+        },
+        {
+          "nama": "Smithsonian's National Zoo: Why are sloths so slow?",
+          "url": "https://www.nationalzoo.si.edu/node/11358"
+        },
+        {
+          "nama": "Live Science: Sloths, the world's slowest mammals",
+          "url": "https://livescience.com/27612-sloths.html"
+        },
+        {
+          "nama": "Sloth Conservation Foundation: 10 facts (swimming)",
+          "url": "https://slothconservation.org/10-incredible-facts-about-the-sloth/"
+        },
+        {
+          "nama": "BBC Wildlife Magazine (swimming)",
+          "url": "https://www.pressreader.com/uk/bbc-wildlife-magazine/20170118/283987536995795"
+        }
+      ],
+      "cek_bahasa": {
+        "status": "lolos",
+        "catatan": [
+          "American English diperiksa (yards, color); kalimat pendek untuk anak 4-10",
+          "Angka konsisten di teks, kartu, dan deskripsi: about 41 yards a day, about three times faster in water than on land",
+          "Kata 'camouflage' diganti 'hide in the leaves' supaya mudah dipahami",
+          "Tanpa ajakan berkomentar"
+        ]
+      }
+    }
+  ]
+}

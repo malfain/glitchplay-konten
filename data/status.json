@@ -118,14 +118,14 @@
       "t": "2027-01-02T07:36:07+07:00"
     },
     "gk_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Cerita 3 Jan: Guess the Animal (sloth)",
+      "t": "2027-01-02T12:08:51+07:00"
     },
     "gk_bahasa": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Cerita 3 Jan lolos cek bahasa",
+      "t": "2027-01-02T12:08:52+07:00"
     },
     "gk_animator": {
       "status": "idle",
@@ -219,6 +219,21 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T12:08:52+07:00",
+      "agen": "gk_bahasa",
+      "pesan": "Cerita 3 Jan lolos cek bahasa"
+    },
+    {
+      "t": "2027-01-02T12:08:51+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Cerita 3 Jan: Guess the Animal (sloth)"
+    },
+    {
+      "t": "2027-01-02T12:08:04+07:00",
+      "agen": "gk_penulis",
+      "pesan": "Menulis cerita Short untuk 3 Jan"
+    },
     {
       "t": "2027-01-02T10:35:22+07:00",
       "agen": "dc_penulis",
@@ -503,23 +518,8 @@
       "t": "2027-01-02T04:16:59+07:00",
       "agen": "yt_qc",
       "pesan": "[Sirah] Eps 10-12 lolos QC, terbit"
-    },
-    {
-      "t": "2027-01-02T04:14:36+07:00",
-      "agen": "yt_qc",
-      "pesan": "[Sirah] QC Eps 10-12"
-    },
-    {
-      "t": "2027-01-02T04:14:36+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Naskah Eps 10-12 kelar"
-    },
-    {
-      "t": "2027-01-02T04:10:03+07:00",
-      "agen": "yt_naskah",
-      "pesan": "[Sirah] Tulis naskah Eps 10-12"
     }
   ],
-  "updated_at": "2027-01-02T10:35:22+07:00",
+  "updated_at": "2027-01-02T12:08:52+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }
