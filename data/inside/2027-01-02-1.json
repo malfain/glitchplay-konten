@@ -340,7 +340,7 @@
   ],
   "youtube": {
     "title": "When You Eat Spicy Food: Why It Feels Like Fire, in 3D #shorts",
-    "description": "Why does spicy food feel hot? Capsaicin, the spicy part of chili peppers, switches on the same sensors that detect real heat. Nerves tell your brain \"hot!\", your body starts to cool itself with sweat, and nerves in your nose can make it run.\n\nCapsaicin is oily, so water doesn't help much. In a study, milk eased the burn better than water.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- American Heart Association: Chile peppers: https://www.heart.org/en/news/2022/01/14/todays-hot-topic-should-you-let-chile-peppers-spice-up-your-meals\n- Cleveland Clinic: Can Milk Relieve Pain from Spicy Food?: https://health.clevelandclinic.org/does-milk-help-with-spicy-food\n- NIH/PMC: Beverages and oral burn from capsaicin (study): https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/\n- Cleveland Clinic: What Is Capsaicin?: https://health.clevelandclinic.org/capsaicin\n- NIH/PMC: TRPV1 receptor function and capsaicin: https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/\n- Mayo Clinic Press: Spicy foods: https://mcpress.mayoclinic.org/nutrition-fitness/the-health-benefits-of-spicy-foods/\n- NIH/PMC: Dietary capsaicin (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC9775666/\n- Cleveland Clinic: Gustatory Rhinitis: https://my.clevelandclinic.org/health/diseases/gustatory-rhinitis\n- NIH/PubMed: Gustatory rhinitis: https://pubmed.ncbi.nlm.nih.gov/20502728/\n\n[KREDIT]\n\n#shorts #anatomy #humanbody #spicyfood #science",
+    "description": "Why does spicy food feel hot? Capsaicin, the spicy part of chili peppers, switches on the same sensors that detect real heat. Nerves tell your brain \"hot!\", your body starts to cool itself with sweat, and nerves in your nose can make it run.\n\nCapsaicin is oily, so water doesn't help much. In a study, milk eased the burn better than water.\n\nFor education only. Not medical advice. If you're worried about a symptom, talk to a doctor; in an emergency, call your local emergency number.\n\nSources:\n- American Heart Association: Chile peppers: https://www.heart.org/en/news/2022/01/14/todays-hot-topic-should-you-let-chile-peppers-spice-up-your-meals\n- Cleveland Clinic: Can Milk Relieve Pain from Spicy Food?: https://health.clevelandclinic.org/does-milk-help-with-spicy-food\n- NIH/PMC: Beverages and oral burn from capsaicin (study): https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/\n- Cleveland Clinic: What Is Capsaicin?: https://health.clevelandclinic.org/capsaicin\n- NIH/PMC: TRPV1 receptor function and capsaicin: https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/\n- Mayo Clinic Press: Spicy foods: https://mcpress.mayoclinic.org/nutrition-fitness/the-health-benefits-of-spicy-foods/\n- NIH/PMC: Dietary capsaicin (review): https://pmc.ncbi.nlm.nih.gov/articles/PMC9775666/\n- Cleveland Clinic: Gustatory Rhinitis: https://my.clevelandclinic.org/health/diseases/gustatory-rhinitis\n- NIH/PubMed: Gustatory rhinitis: https://pubmed.ncbi.nlm.nih.gov/20502728/\n\nMusic:\n\"Echoes of Time\" Kevin MacLeod (incompetech.com)\n\"Touching Moments Two - Higher\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\nSound effects: BigSoundBank (CC0).\n\n#shorts #anatomy #humanbody #spicyfood #science",
     "tags": [
       "glitchplay inside",
       "what happens inside your body",
@@ -356,5 +356,26 @@
     "status": "lolos",
     "alasan": [],
     "t": "2027-01-02T00:12:45"
-  }
+  },
+  "video": "https://github.com/malfain/glitchplay-konten/releases/download/inside-2027-01-02/glitchplay-inside-2027-01-02-1.mp4",
+  "thumb": "video/inside/2027-01-02-1.jpg",
+  "durasi": 44.0,
+  "status": "siap",
+  "musik_dipakai": [
+    "kevin-echoes-of-time",
+    "kevin-touching-moments-two-higher"
+  ],
+  "suara_dipakai": [
+    "bsb-0353",
+    "bsb-0410",
+    "bsb-0874",
+    "bsb-1689",
+    "bsb-1735",
+    "bsb-1797",
+    "bsb-2123",
+    "bsb-2125",
+    "bsb-2553"
+  ],
+  "dirender": "2027-01-02T00:47:45",
+  "render_detik": 1982
 }
