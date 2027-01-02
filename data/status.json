@@ -138,9 +138,9 @@
       "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #13: Kampung yang Tak Terlihat",
+      "t": "2027-01-02T10:11:15+07:00"
     },
     "mh_studio": {
       "status": "idle",
@@ -148,14 +148,14 @@
       "t": "2027-01-02T06:05:57+07:00"
     },
     "mh_editor": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Berkas Kasus #13 lolos cek",
+      "t": "2027-01-02T10:11:15+07:00"
     },
     "mh_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "5 ide riset 2 Januari",
+      "t": "2027-01-02T10:11:15+07:00"
     },
     "mh_thumb": {
       "status": "idle",
@@ -219,6 +219,31 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T10:11:15+07:00",
+      "agen": "mh_editor",
+      "pesan": "Berkas Kasus #13 lolos cek"
+    },
+    {
+      "t": "2027-01-02T10:11:15+07:00",
+      "agen": "mh_editor",
+      "pesan": "Cek Berkas Kasus #13"
+    },
+    {
+      "t": "2027-01-02T10:11:15+07:00",
+      "agen": "mh_penulis",
+      "pesan": "Berkas Kasus #13: Kampung yang Tak Terlihat"
+    },
+    {
+      "t": "2027-01-02T10:11:15+07:00",
+      "agen": "mh_riset",
+      "pesan": "5 ide riset 2 Januari"
+    },
+    {
+      "t": "2027-01-02T10:10:56+07:00",
+      "agen": "mh_riset",
+      "pesan": "Riset tema horor 2 Januari"
+    },
     {
       "t": "2027-01-02T08:15:34+07:00",
       "agen": "in_animator",
@@ -493,33 +518,8 @@
       "t": "2027-01-01T18:32:50+07:00",
       "agen": "dc_editor",
       "pesan": "Dracin Eps 2 & 3 terjadwal (1 & 2 Jan 20:00)"
-    },
-    {
-      "t": "2027-01-01T13:59:19+07:00",
-      "agen": "dc_animator",
-      "pesan": "dracin-03 siap dijadwalkan: Mundur, atau Rekaman Itu Hilang"
-    },
-    {
-      "t": "2027-01-01T13:56:02+07:00",
-      "agen": "dc_animator",
-      "pesan": "Render dracin-03: Mundur, atau Rekaman Itu Hilang"
-    },
-    {
-      "t": "2027-01-01T13:56:02+07:00",
-      "agen": "dc_suara",
-      "pesan": "Suara dracin-03 jadi (2 request)"
-    },
-    {
-      "t": "2027-01-01T13:55:29+07:00",
-      "agen": "dc_suara",
-      "pesan": "Menyuarakan dracin-03: Mundur, atau Rekaman Itu Hilang (2 request Gemini)"
-    },
-    {
-      "t": "2027-01-01T13:37:14+07:00",
-      "agen": "dc_animator",
-      "pesan": "dracin-02 siap dijadwalkan: Musuh Ayahku Ada di Pesta Ini"
     }
   ],
-  "updated_at": "2027-01-02T08:15:34+07:00",
+  "updated_at": "2027-01-02T10:11:15+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }

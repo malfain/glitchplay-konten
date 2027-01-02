@@ -1,0 +1,239 @@
+{
+  "jenis": "kasus",
+  "seri": "Berkas Kasus",
+  "nomor": 13,
+  "dasar": "legenda",
+  "judul": "Kampung yang Tak Terlihat",
+  "tanggal": "2027-01-03",
+  "dari_riset": 1,
+  "catatan": "Berkas Kasus #13: legenda Orang Bunian (Minangkabau/Melayu). Klaim hanya dari ringkasan hasil WebSearch; tanpa kasus orang hilang nyata.",
+  "suara": {
+    "voice": "Enceladus",
+    "style": "Narator dokumenter misteri berbahasa Indonesia: tenang, rendah, serius, sedikit berbisik di bagian legenda, tempo sedang, jeda dramatis sebelum fakta penting. Kalimat terakhir dibisikkan sangat pelan."
+  },
+  "baris": [
+    {
+      "panel": "hutan",
+      "teks": "Kalau kamu mencium bau masakan di tengah hutan menjelang malam... jangan diikuti.",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.6
+      }
+    },
+    {
+      "panel": "hutan",
+      "teks": "Sebab konon, itu undangan. Dari sebuah kampung yang tak terlihat.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "sekilas": "kampung"
+      }
+    },
+    {
+      "panel": "judul_berkas",
+      "teks": "Berkas kasus nomor tiga belas. Kampung yang tak terlihat.",
+      "kartu": "BERKAS KASUS #13"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Masyarakat Minangkabau dan Melayu mengenal mereka sebagai orang bunian. Makhluk halus yang dipercaya menghuni hutan di pedalaman.",
+      "kartu": "SUMATERA BARAT",
+      "kartu_sub": "LEGENDA ORANG BUNIAN",
+      "param": {
+        "waktu": "senja",
+        "kabut": 0.5,
+        "label": "Hutan pedalaman"
+      }
+    },
+    {
+      "panel": "rumah_adat",
+      "teks": "Wujudnya disebut mirip manusia. Parasnya rupawan. Dan mereka punya perkampungan sendiri.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.6,
+        "lampu": 0.7
+      }
+    },
+    {
+      "panel": "papan_saksi",
+      "teks": "Cerita yang beredar: aroma masakan tercium menjelang magrib. Karena itu, anak-anak dilarang bermain di luar saat senja.",
+      "kartu": "CERITA WARGA",
+      "legenda": {
+        "judul": "UNDANGAN BUNIAN",
+        "catatan": [
+          "aroma masakan saat senja",
+          "ajakan ke kampung mereka",
+          "anak dilarang main di luar"
+        ]
+      }
+    },
+    {
+      "panel": "hutan",
+      "teks": "Kalau ada orang hilang di hutan, nama bunian sering ikut disebut.",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.2
+      }
+    },
+    {
+      "panel": "papan_bukti",
+      "teks": "Ini petunjuk yang terkumpul. Satu. Aroma masakan di waktu senja. Dua. Waktu yang kacau: ada cerita orang yang pulang, lalu mendapati bertahun-tahun sudah lewat. Tiga. Di Kalimantan, bunian justru dikenal suka menunjukkan arah.",
+      "kartu": "PETUNJUK",
+      "bukti": [
+        {
+          "n": 1,
+          "ikon": "mata",
+          "label": "AROMA SAAT SENJA"
+        },
+        {
+          "n": 2,
+          "ikon": "jam",
+          "label": "WAKTU YANG KACAU"
+        },
+        {
+          "n": 3,
+          "ikon": "peta",
+          "label": "PENUNJUK ARAH"
+        }
+      ]
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori satu: kampung gaib itu benar-benar ada, dan orang hilang dibawa ke sana.",
+      "kartu": "TEORI 1",
+      "teori": {
+        "label": "KAMPUNG GAIB",
+        "ikon": "hantu",
+        "catatan": "orang hilang dibawa bunian"
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Tapi ceritanya saling bertentangan. Di versi lain, yang terasa bertahun-tahun ternyata hanya beberapa hari.",
+      "stempel": "TIDAK TERBUKTI"
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori dua: mereka hanya tersesat. Peneliti di Jerman menemukan, tanpa petunjuk arah seperti matahari, orang cenderung berjalan berputar-putar.",
+      "kartu": "TEORI 2",
+      "teori": {
+        "label": "BERJALAN MEMUTAR",
+        "ikon": "jejak",
+        "catatan": "riset Max Planck, 2009",
+        "sorot": true
+      }
+    },
+    {
+      "panel": "teori",
+      "teks": "Teori tiga: ini pesan untuk menjaga hutan. Kajian legenda bunian di Gunung Talang mencatat amanatnya: masuk hutan harus sopan, dan alamnya dijaga.",
+      "kartu": "TEORI 3",
+      "teori": {
+        "label": "PESAN JAGA HUTAN",
+        "ikon": "pohon",
+        "catatan": "kajian legenda Gunung Talang"
+      }
+    },
+    {
+      "panel": "rekonstruksi_papan",
+      "teks": "Mungkin begini. Hari mulai gelap. Matahari hilang. Seseorang merasa berjalan lurus, padahal ia berputar di tempat yang sama.",
+      "kartu": "REKONSTRUKSI",
+      "riset": {
+        "judul": "Kenapa bisa tersesat?",
+        "isi": "Tanpa petunjuk arah yang jelas, orang cenderung berjalan memutar tanpa menyadarinya."
+      },
+      "peta": {
+        "judul": "Sumatera Barat",
+        "titik": "GUNUNG TALANG"
+      }
+    },
+    {
+      "panel": "kesimpulan",
+      "teks": "Kesimpulan. Ini legenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Tersesat bisa dijelaskan. Tapi aroma masakan itu, belum.",
+      "stempel": "BELUM TERPECAHKAN",
+      "label": "LEGENDA, BUKAN FAKTA"
+    },
+    {
+      "panel": "gunung_hutan",
+      "teks": "Warga Alahan Panjang punya pantangan: jangan ke hutan sendirian, dan jangan bicara takabur.",
+      "kartu": "PANTANGAN",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.7,
+        "lampu": 0.3
+      }
+    },
+    {
+      "panel": "rumah_adat",
+      "teks": "Jadi, kalau suatu malam kamu tersesat, lalu melihat rumah dengan lampu menyala dan makanan yang masih hangat...",
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.8,
+        "lampu": 0.9
+      }
+    },
+    {
+      "panel": "rumah_adat",
+      "teks": "Coba hitung piringnya. Satu piring sudah disiapkan. Untuk kamu.",
+      "bisik": true,
+      "param": {
+        "waktu": "malam",
+        "kabut": 0.9,
+        "lampu": 0.3,
+        "sekilas": "kamu"
+      }
+    }
+  ],
+  "sumber": [
+    {
+      "nama": "Misteri Orang Bunian di Tengah Masyarakat Minangkabau (Liputan6)",
+      "url": "https://www.liputan6.com/regional/read/5221923/misteri-orang-bunian-di-tengah-masyarakat-minangkabau"
+    },
+    {
+      "nama": "7 Fakta Orang Bunian, Suku Gaib Penghuni Tanah Minangkabau (Popbela)",
+      "url": "https://www.popbela.com/career/inspiration/7-fakta-orang-bunian-suku-gaib-penghuni-tanah-minangkabau-00-vp6g8-l84wtb"
+    },
+    {
+      "nama": "Orang bunian (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Orang_bunian"
+    },
+    {
+      "nama": "Mitos Orang Bunian di Kalimantan yang Suka Membantu Menunjukkan Arah di Dalam Hutan (Good News From Indonesia)",
+      "url": "https://www.goodnewsfromindonesia.id/2024/07/29/mitos-orang-bunian-di-kalimantan-yang-suka-membantu-menunjukkan-arah-di-dalam-hutan"
+    },
+    {
+      "nama": "Struktur dan Fungsi Sosial Cerita Legenda Alam Gaib Urang Bunian Gunung Talang (Jurnal Persona, UNP)",
+      "url": "https://persona.ppj.unp.ac.id/index.php/prsn/article/view/283"
+    },
+    {
+      "nama": "Walking in circles (Max Planck Society)",
+      "url": "https://www.mpg.de/596269/pressrelease200908171"
+    }
+  ],
+  "akhir": {
+    "big": "Kamu bakal *masuk* nggak?",
+    "channel": "Glitchplay Mistis",
+    "tagline": "Berkas kasus berikutnya segera dibuka",
+    "sub": "Glitchplay Mistis"
+  },
+  "youtube": {
+    "judul": "Kampung yang Tak Terlihat di Tengah Hutan 🔎 Berkas Kasus #13 | Legenda Orang Bunian",
+    "made_for_kids": false,
+    "channel": "Glitchplay Mistis",
+    "deskripsi": "Kenapa orang dilarang mengikuti bau masakan di tengah hutan? Berkas Kasus #13 menelusuri legenda orang bunian dari Minangkabau dan Melayu, lengkap dengan tiga teori di baliknya.\n\nIni adalah legenda rakyat, diceritakan ulang, bukan fakta yang terbukti.\n🔔 Subscribe Glitchplay Mistis untuk berkas kasus berikutnya.\n\nSumber:\n- Misteri Orang Bunian di Tengah Masyarakat Minangkabau (Liputan6): https://www.liputan6.com/regional/read/5221923/misteri-orang-bunian-di-tengah-masyarakat-minangkabau\n- 7 Fakta Orang Bunian, Suku Gaib Penghuni Tanah Minangkabau (Popbela): https://www.popbela.com/career/inspiration/7-fakta-orang-bunian-suku-gaib-penghuni-tanah-minangkabau-00-vp6g8-l84wtb\n- Orang bunian (Wikipedia): https://en.wikipedia.org/wiki/Orang_bunian\n- Mitos Orang Bunian di Kalimantan yang Suka Membantu Menunjukkan Arah di Dalam Hutan (Good News From Indonesia): https://www.goodnewsfromindonesia.id/2024/07/29/mitos-orang-bunian-di-kalimantan-yang-suka-membantu-menunjukkan-arah-di-dalam-hutan\n- Struktur dan Fungsi Sosial Cerita Legenda Alam Gaib Urang Bunian Gunung Talang (Jurnal Persona, UNP): https://persona.ppj.unp.ac.id/index.php/prsn/article/view/283\n- Walking in circles (Max Planck Society): https://www.mpg.de/596269/pressrelease200908171\n\n#legenda #mitos #orangbunian #berkaskasus #misteri #glitchplaymistis"
+  },
+  "tiktok": {
+    "caption": "Cium bau masakan di tengah hutan? Jangan diikuti. 🔎 Berkas Kasus #13: legenda orang bunian.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di daerahmu ada cerita serupa?\n\n#legenda #mitos #orangbunian #berkaskasus #ceritahoror #fyp"
+  },
+  "cek": {
+    "status": "lolos",
+    "oleh": "mh_editor",
+    "catatan": [
+      "Dasar legenda; 6 sumber, semua URL muncul di hasil WebSearch. Halaman penuh tidak bisa dibuka di sesi ini (jaringan dibatasi), jadi klaim dicek terhadap ringkasan hasil pencarian.",
+      "Popbela: penghuni hutan pedalaman, dikaitkan dengan orang hilang, versi bertahun-tahun = beberapa hari, pantangan Alahan Panjang. Liputan6: rupa mirip manusia dan rupawan, aroma masakan menjelang magrib sebagai undangan ke perkampungan, larangan main saat senja. Wikipedia: versi pulang setelah bertahun-tahun. GNFI: versi Kalimantan (Banjar) yang menolong orang tersesat. Jurnal Persona UNP: amanat sopan di hutan dan jaga alam (Gunung Talang). Max Planck: orang berjalan memutar tanpa melihat matahari (2009).",
+      "Kasus orang hilang nyata yang disebut di artikel sumber sengaja tidak dipakai. Rekonstruksi dan dua baris akhir (rumah menyala, piring) adalah karangan naratif, bukan klaim legenda.",
+      "Diperbaiki: kata 'tiga' sebelum daftar petunjuk dihapus supaya kartu bukti 3 tidak muncul terlalu cepat.",
+      "Tanpa gore, SARA, tokoh agama, atau tempat ibadah; 17 baris; panel/param/ikon sesuai tabel; baris dasar ada di deskripsi dan caption; legenda belum pernah dipakai."
+    ]
+  }
+}
