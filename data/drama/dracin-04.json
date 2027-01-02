@@ -1,0 +1,717 @@
+{
+  "judul": "Satu Suara Penentu",
+  "seri": "Sistem Triliuner",
+  "episode": 4,
+  "gaya": "drama-2d-flat-suara-hati (serius ala dracin asli, BUKAN sitkom)",
+  "catatan": "Eps 4, sehari setelah Eps 3 (sehari sebelum tender). Hook flash-forward, tanpa rekap. Sumber kebocoran hadiah misi SENGAJA belum terjawab. Mata Kontrak = kemampuan membaca celah kontrak (boleh dipakai lagi). Untuk Eps 5: Bram membawa Pak Hadi pergi untuk MELINDUNGINYA, lalu mengantarnya ke ruang tender; penonton belum boleh tahu di Eps 4. Tokoh & dialog orisinal.",
+  "kartu_judul": {
+    "part": "EPS 4",
+    "judul": [
+      "SATU SUARA",
+      "PENENTU SEGALANYA"
+    ],
+    "sub_hook": "dan dia dijaga MUSUH"
+  },
+  "hook": {
+    "baris": "Pergilah, Nak. Mereka sudah membeli semua orang di sini.",
+    "mulai_kata": "Mereka",
+    "efek": [
+      "tint_merah"
+    ],
+    "shot": [
+      {
+        "framing": "wide",
+        "tokoh": [
+          {
+            "id": "preman",
+            "ekspresi": "dingin"
+          },
+          {
+            "id": "preman",
+            "ekspresi": "sinis"
+          }
+        ],
+        "set": "rs_lorong",
+        "efek": [
+          "tint_merah"
+        ],
+        "durasi": 1.0
+      },
+      {
+        "framing": "cu",
+        "tokoh": [
+          {
+            "id": "hadi",
+            "ekspresi": "panik"
+          }
+        ],
+        "set": "rs_lorong",
+        "efek": [
+          "tint_merah"
+        ],
+        "durasi": 1.0
+      }
+    ],
+    "caption": [
+      "BEBERAPA JAM",
+      "SEBELUMNYA..."
+    ]
+  },
+  "tokoh": {
+    "raka": {
+      "nama": "RAKA",
+      "ekspresi": "dingin",
+      "gaya_suara": "pria muda, dingin, tenang, berwibawa; melunak dan hormat saat bicara dengan Pak Hadi"
+    },
+    "sistem": {
+      "nama": "SISTEM"
+    },
+    "hadi": {
+      "nama": "PAK HADI",
+      "ekspresi": "sedih",
+      "gaya_suara": "pria tua, lemah, jujur, ketakutan; napas pendek, suara bergetar"
+    },
+    "kevin": {
+      "nama": "KEVIN",
+      "ekspresi": "smirk",
+      "gaya_suara": "pria muda kaya, sombong, meremehkan; di akhir berbisik licik dan puas"
+    },
+    "preman": {
+      "nama": "BRAM"
+    },
+    "manajer": {
+      "nama": "MANAJER"
+    }
+  },
+  "suara": {
+    "A": [
+      "raka",
+      "sistem"
+    ],
+    "B": [
+      "hadi",
+      "kevin"
+    ]
+  },
+  "kata_kunci": {
+    "merah": [
+      "darmawan",
+      "membeli semua orang",
+      "batal",
+      "runtuh",
+      "benalu",
+      "dua kali lipat",
+      "peringatan",
+      "hilang",
+      "bram"
+    ],
+    "kuning": [
+      "tender",
+      "mata kontrak",
+      "pintu depan",
+      "satu suara",
+      "dua ratus kamar",
+      "pasal tujuh",
+      "misi sampingan"
+    ],
+    "biru": [
+      "ayah",
+      "anakmu",
+      "cucu",
+      "jujur",
+      "pak hadi"
+    ]
+  },
+  "adegan": [
+    {
+      "lokasi": "kantor direktur Hotel Grand Arunika, pagi",
+      "set": "kantor",
+      "mood": "tegang",
+      "tokoh": [
+        "raka"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Pagi. Semalaman Raka mencari sumber kebocoran itu. Tidak ada jejak.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.3
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "durasi": 1.0
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Pengkhianat itu nanti saja. Siapa penentu tender besok?",
+          "ekspresi": "dingin",
+          "arah": "rendah, menahan marah, lalu fokus"
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Pak Hadi. Satu suara penentu. Dia dirawat, dan dijaga orang Darmawan.",
+          "panel": [
+            "PENENTU TENDER: PAK HADI",
+            "RUMAH SAKIT, LANTAI 3",
+            "DIJAGA DARMAWAN GROUP"
+          ],
+          "warn": true
+        },
+        {
+          "siapa": "raka",
+          "teks": "Kalau begitu, aku masuk lewat pintu depan.",
+          "ekspresi": "dingin",
+          "arah": "tenang, yakin, tanpa pamer",
+          "shot": [
+            {
+              "framing": "low",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Misi sampingan. Masuk tanpa kekerasan. Hadiah: Mata Kontrak.",
+          "panel": [
+            "MISI SAMPINGAN",
+            "TANPA KEKERASAN",
+            "HADIAH: MATA KONTRAK"
+          ]
+        }
+      ]
+    },
+    {
+      "lokasi": "lorong rumah sakit, depan kamar Pak Hadi, siang",
+      "set": "rs_lorong",
+      "mood": "haru",
+      "tokoh": [
+        "raka",
+        "preman",
+        "hadi"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Raka berjalan di lorong rumah sakit. Dua penjaga mengadangnya di depan kamar.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.1
+            },
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "preman",
+                  "ekspresi": "sinis"
+                }
+              ],
+              "durasi": 1.5
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Bram. Anakmu sudah sadar?",
+          "ekspresi": "dingin",
+          "arah": "pelan, tulus; seperti menyapa kenalan lama",
+          "shot": [
+            {
+              "framing": "ots",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "preman",
+                  "ekspresi": "kaget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Bram menunduk lama, lalu menyingkir. Pintu kamar terbuka, Pak Hadi berdiri gemetar.",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "durasi": 1.2
+            },
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "hadi",
+                  "ekspresi": "panik",
+                  "pose": "gemetar"
+                }
+              ],
+              "durasi": 1.3
+            }
+          ]
+        },
+        {
+          "siapa": "hadi",
+          "teks": "Pergilah, Nak. Mereka sudah membeli semua orang di sini.",
+          "ekspresi": "panik",
+          "arah": "berbisik ketakutan, napas pendek; tekankan semua orang",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "hadi",
+                  "ekspresi": "panik",
+                  "pose": "gemetar"
+                }
+              ],
+              "durasi": 1.6
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "hadi",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Semua, kecuali Bapak.",
+          "ekspresi": "dingin",
+          "arah": "lembut tapi pasti"
+        },
+        {
+          "siapa": "hadi",
+          "teks": "Matamu itu... kau anak orang paling jujur di pelabuhan.",
+          "ekspresi": "kaget",
+          "arah": "tersentak mengenali, suara pecah di akhir",
+          "shot": [
+            {
+              "framing": "ots",
+              "tokoh": [
+                {
+                  "id": "hadi",
+                  "ekspresi": "kaget"
+                },
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                }
+              ]
+            }
+          ],
+          "reaksi": {
+            "tokoh": "raka",
+            "ekspresi": "sedih",
+            "durasi": 0.9
+          }
+        },
+        {
+          "siapa": "hadi",
+          "teks": "Tapi saya punya cucu, Nak. Saya takut.",
+          "ekspresi": "nangis",
+          "arah": "lirih, malu mengakuinya"
+        },
+        {
+          "siapa": "raka",
+          "teks": "Saya tidak akan memaksa. Ayah saya juga tidak akan.",
+          "ekspresi": "sedih",
+          "arah": "hangat, hormat, menahan luka di kata ayah",
+          "shot": [
+            {
+              "framing": "two",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                },
+                {
+                  "id": "hadi",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "durasi": 2.0
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "sedih"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Ponsel Raka bergetar. Pesan darurat dari manajer hotel.",
+          "shot": [
+            {
+              "insert": "ponsel_notif",
+              "teks": [
+                "Manajer Hotel",
+                "DARURAT DI LOBI",
+                "200 kamar dibatalkan, Pak!"
+              ],
+              "durasi": 1.7
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "kaget"
+                }
+              ],
+              "durasi": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lokasi": "lobi Hotel Grand Arunika, sore",
+      "set": "lobi_hotel",
+      "mood": "menang",
+      "tokoh": [
+        "kevin",
+        "raka",
+        "manajer"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Di lobi, Kevin membanting map kontrak ke meja resepsionis. Manajer membeku.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "smirk",
+                  "pose": "map"
+                },
+                {
+                  "id": "manajer",
+                  "ekspresi": "panik"
+                }
+              ],
+              "durasi": 1.3
+            },
+            {
+              "insert": "dokumen",
+              "teks": [
+                "PEMBATALAN RESERVASI",
+                "200 KAMAR"
+              ],
+              "durasi": 1.2
+            }
+          ]
+        },
+        {
+          "siapa": "kevin",
+          "teks": "Dua ratus kamar pesanan perusahaanku, batal. Jaminan tendermu runtuh, benalu!",
+          "ekspresi": "sinis",
+          "arah": "lantang, mempermalukan di depan umum; tekankan benalu",
+          "shot": [
+            {
+              "framing": "mcu",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "smirk",
+                  "pose": "tangan_terbuka"
+                }
+              ],
+              "durasi": 2.2
+            },
+            {
+              "framing": "low",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "sinis",
+                  "pose": "tunjuk"
+                }
+              ],
+              "efek": [
+                "tint_merah"
+              ]
+            }
+          ],
+          "reaksi": {
+            "tokoh": "raka",
+            "ekspresi": "dingin",
+            "durasi": 0.8
+          }
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Mata Kontrak aktif. Pasal tujuh: pembatal membayar dua kali lipat.",
+          "panel": [
+            "MATA KONTRAK AKTIF",
+            "PASAL 7",
+            "DENDA: 2X LIPAT"
+          ]
+        },
+        {
+          "siapa": "raka",
+          "teks": "Baca pasal tujuh, Kevin. Kau baru saja membayar hotelku dua kali lipat.",
+          "ekspresi": "smirk",
+          "arah": "santai, dingin, menikmati tiap kata",
+          "shot": [
+            {
+              "framing": "two",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "smirk"
+                },
+                {
+                  "id": "kevin",
+                  "ekspresi": "smirk"
+                }
+              ],
+              "durasi": 2.0
+            },
+            {
+              "framing": "low",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "tegas"
+                }
+              ],
+              "efek": [
+                "push"
+              ]
+            }
+          ]
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Kevin membuka kontrak itu. Senyumnya lenyap.",
+          "shot": [
+            {
+              "insert": "dokumen",
+              "teks": [
+                "PASAL 7",
+                "DENDA PEMBATALAN 2X"
+              ],
+              "durasi": 1.1
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "panik"
+                }
+              ],
+              "efek": [
+                "flash"
+              ],
+              "durasi": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lokasi": "lobi Hotel Grand Arunika, sesaat kemudian",
+      "set": "lobi_hotel",
+      "mood": "cliffhanger",
+      "tokoh": [
+        "kevin",
+        "raka"
+      ],
+      "baris": [
+        {
+          "siapa": "aksi",
+          "teks": "Kevin merapikan jasnya. Perlahan, ia tersenyum lagi.",
+          "shot": [
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "smirk"
+                }
+              ],
+              "durasi": 1.4
+            }
+          ]
+        },
+        {
+          "siapa": "kevin",
+          "teks": "Kau pikir aku datang demi kamar hotel?",
+          "ekspresi": "smirk",
+          "arah": "pelan, licik, percaya diri kembali"
+        },
+        {
+          "siapa": "kevin",
+          "teks": "Aku cuma perlu kau jauh dari rumah sakit.",
+          "ekspresi": "sinis",
+          "arah": "berbisik, puas, kejam",
+          "shot": [
+            {
+              "framing": "ots",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "smirk"
+                },
+                {
+                  "id": "raka",
+                  "ekspresi": "dingin"
+                }
+              ],
+              "durasi": 1.4
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "kevin",
+                  "ekspresi": "sinis"
+                }
+              ],
+              "efek": [
+                "tint_merah",
+                "push"
+              ]
+            }
+          ],
+          "reaksi": {
+            "tokoh": "raka",
+            "ekspresi": "kaget",
+            "durasi": 0.9
+          }
+        },
+        {
+          "siapa": "sistem",
+          "teks": "Peringatan. Pak Hadi hilang dari kamarnya. Yang membawanya: Bram.",
+          "panel": [
+            "PERINGATAN",
+            "PAK HADI HILANG",
+            "DIBAWA OLEH: BRAM"
+          ],
+          "warn": true,
+          "arah": "datar, lebih rendah; jeda sebelum nama Bram"
+        },
+        {
+          "siapa": "aksi",
+          "teks": "Lorong rumah sakit sudah sepi. Bram menuntun Pak Hadi pergi.",
+          "shot": [
+            {
+              "framing": "wide",
+              "tokoh": [
+                {
+                  "id": "preman",
+                  "ekspresi": "dingin"
+                },
+                {
+                  "id": "hadi",
+                  "ekspresi": "sedih",
+                  "pose": "bungkuk"
+                }
+              ],
+              "set": "rs_lorong",
+              "efek": [
+                "tint_merah",
+                "vignette"
+              ],
+              "durasi": 1.6
+            },
+            {
+              "framing": "cu",
+              "tokoh": [
+                {
+                  "id": "raka",
+                  "ekspresi": "kaget"
+                }
+              ],
+              "efek": [
+                "push"
+              ],
+              "durasi": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": {
+    "part": "EPS 5",
+    "teks": "BERSAMBUNG...",
+    "teaser": "Bram berkhianat... atau melindungi?",
+    "ajakan": "Komen LANJUT buat Eps 5"
+  },
+  "youtube": {
+    "judul": "Kevin Batalkan 200 Kamar demi Hancurkan Raka, Malah Kena Denda Dua Kali Lipat | Eps 4 #dracin",
+    "deskripsi": "Satu suara menentukan tender pelabuhan, dan pemiliknya dijaga anak buah Darmawan di rumah sakit. Raka masuk lewat pintu depan. Di saat yang sama, Kevin menyerang hotelnya.\n\nSerial drama Sistem Triliuner, Eps 4. Tayang setiap Kamis sampai Minggu pukul 20.00 WIB.\nMenurutmu Bram berkhianat atau melindungi Pak Hadi? Komen LANJUT buat Eps 5!\n\nCerita fiksi. Semua tokoh, nama, perusahaan, dan kejadian adalah rekaan.\n\n[KREDIT]\n\n#dracin #sistemtriliuner #dramapendek"
+  },
+  "cek": {
+    "status": "lolos",
+    "t": "2027-01-02T10:35:22+07:00",
+    "oleh": "tools/dracin_check.py",
+    "peringatan": []
+  }
+}

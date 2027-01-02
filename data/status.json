@@ -163,14 +163,14 @@
       "t": "2027-01-02T06:05:57+07:00"
     },
     "dc_riset": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Riset Eps 4 selesai",
+      "t": "2027-01-02T10:35:22+07:00"
     },
     "dc_penulis": {
-      "status": "idle",
-      "aktivitas": "Menunggu tugas",
-      "t": "2027-01-02T06:05:57+07:00"
+      "status": "selesai",
+      "aktivitas": "Eps 4 siap disuarakan",
+      "t": "2027-01-02T10:35:22+07:00"
     },
     "dc_suara": {
       "status": "idle",
@@ -219,6 +219,26 @@
     }
   },
   "log": [
+    {
+      "t": "2027-01-02T10:35:22+07:00",
+      "agen": "dc_penulis",
+      "pesan": "Eps 4 siap disuarakan"
+    },
+    {
+      "t": "2027-01-02T10:35:22+07:00",
+      "agen": "dc_riset",
+      "pesan": "Riset Eps 4 selesai"
+    },
+    {
+      "t": "2027-01-02T10:33:51+07:00",
+      "agen": "dc_penulis",
+      "pesan": "Menulis Eps 4"
+    },
+    {
+      "t": "2027-01-02T10:33:51+07:00",
+      "agen": "dc_riset",
+      "pesan": "Riset Eps 4"
+    },
     {
       "t": "2027-01-02T10:11:15+07:00",
       "agen": "mh_editor",
@@ -498,28 +518,8 @@
       "t": "2027-01-02T04:10:03+07:00",
       "agen": "yt_naskah",
       "pesan": "[Sirah] Tulis naskah Eps 10-12"
-    },
-    {
-      "t": "2027-01-02T04:10:03+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Eps 10-12 kelar"
-    },
-    {
-      "t": "2027-01-02T04:05:56+07:00",
-      "agen": "yt_riset",
-      "pesan": "[Sirah] Riset Ummu ad-Darda' & Mu'adzah"
-    },
-    {
-      "t": "2027-01-02T04:05:56+07:00",
-      "agen": "bos",
-      "pesan": "[Sirah] Buka shift: Wanita Sufi Eps 10-12"
-    },
-    {
-      "t": "2027-01-01T18:32:50+07:00",
-      "agen": "dc_editor",
-      "pesan": "Dracin Eps 2 & 3 terjadwal (1 & 2 Jan 20:00)"
     }
   ],
-  "updated_at": "2027-01-02T10:11:15+07:00",
+  "updated_at": "2027-01-02T10:35:22+07:00",
   "kesimpulan_t": "2027-01-02T06:14:08+07:00"
 }
