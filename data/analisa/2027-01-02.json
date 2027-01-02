@@ -1,0 +1,44 @@
+{
+ "tanggal": "2027-01-02",
+ "t": "2027-01-02T07:36:07+07:00",
+ "youtube": {
+  "sirah": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "kids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": []
+  },
+  "gkids": {
+   "subscriber": null,
+   "naik_1hari": null,
+   "views_1hari": null,
+   "top": [],
+   "per_format": {
+    "whatif": null,
+    "animal": null,
+    "versus": null
+   }
+  }
+ },
+ "temuan": [
+  "Data YouTube 2 Januari 07.14 WIB masih belum memuat subscriber maupun views, sehingga naik turunnya belum dapat dihitung (belum ada data).",
+  "Daftar judul tayang Glitchplay Kids bertambah dari 30 menjadi 31, yaitu \"Why Is the Ocean Salty?\".",
+  "Wanita Sufi Eps 10-12 lolos cek tanpa sosok manusia; pada Eps 10 kata panjang \"MENYEMBUHKAN\" sedikit terpotong di tepi kanan sekitar satu detik."
+ ],
+ "rekomendasi": [
+  {
+   "untuk": "kisah_nabi",
+   "isi": "Pertahankan adegan benda dan suasana; hindari kata sangat panjang pada narasi atau perkecil teksnya agar tidak terpotong."
+  },
+  {
+   "untuk": "glitchplay_kids",
+   "isi": "Belum ada angka views untuk menilai format; periksa daftar judul tayang sebelum menulis topik baru."
+  }
+ ]
+}

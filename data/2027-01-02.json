@@ -141,7 +141,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/glitch-01-ishowspeed-live-dari-indonesia-besok-jam.mp4",
       "poster": "video/2027-01-02/01-ishowspeed-live-dari-indonesia-besok-jam.jpg",
       "video_durasi": 36.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "72cb491c-193e-485c-a10e-18faf0f4fd30",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T12:00:00+07:00",
+        "media": "6c56dc31-74b6-44bf-9e64-a2d447ed8f2a"
+      }
     },
     {
       "segmen": "game",
@@ -290,7 +297,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/glitch-02-pemenang-game-terbaik-pilihan-gamer-pc-d.mp4",
       "poster": "video/2027-01-02/02-pemenang-game-terbaik-pilihan-gamer-pc-d.jpg",
       "video_durasi": 36.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "cffeacc0-69f3-4b7d-a47e-f10168cced54",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T19:30:00+07:00",
+        "media": "69c3954b-377e-4e2b-84f3-8d70162412a4"
+      }
     },
     {
       "segmen": "game",
@@ -432,7 +446,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/glitch-03-payday-3-gratis-permanen-di-pc-sampai-7.mp4",
       "poster": "video/2027-01-02/03-payday-3-gratis-permanen-di-pc-sampai-7.jpg",
       "video_durasi": 32.0,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "8fb4f6bf-67bb-4b2c-af45-5d96d04595e1",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T21:00:00+07:00",
+        "media": "767c77ad-399f-42a1-98ab-70a4a8695031"
+      }
     },
     {
       "segmen": "game",
@@ -582,7 +603,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/glitch-04-skyblivion-akhirnya-punya-tanggal-rilis.mp4",
       "poster": "video/2027-01-02/04-skyblivion-akhirnya-punya-tanggal-rilis.jpg",
       "video_durasi": 37.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "4b5ba818-3825-4e36-be1f-5724082198de",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T16:00:00+07:00",
+        "media": "097ce774-3d37-41f6-9fd1-0c4edc1eafff"
+      }
     },
     {
       "segmen": "game",
@@ -725,7 +753,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/glitch-05-pubgm-versi-4-8-dijadwalkan-14-januari-v.mp4",
       "poster": "video/2027-01-02/05-pubgm-versi-4-8-dijadwalkan-14-januari-v.jpg",
       "video_durasi": 31.8,
-      "video_suara": "gemini-3.8-flash-tts/Fenrir"
+      "video_suara": "gemini-3.8-flash-tts/Fenrir",
+      "postdun": {
+        "post": "14281651-75f3-4b3e-80ac-0dafbe6ac12e",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T08:00:00+07:00",
+        "media": "e8b2edcc-0ade-4983-ab59-9a544a7b33aa"
+      }
     },
     {
       "format": "foto",
@@ -793,7 +828,14 @@
       "foto_slides": [
         "video/2027-01-02/06-kojima-game-horor-od-masuk-fase-krusial.jpg",
         "video/2027-01-02/06-kojima-game-horor-od-masuk-fase-krusial-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "26245ca6-9011-4816-87cc-7ed72eb864cf",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T18:00:00+07:00",
+        "media": "186ab876-795b-49e0-85ec-f2a3acde1eda"
+      }
     },
     {
       "format": "foto",
@@ -862,7 +904,14 @@
       "foto_slides": [
         "video/2027-01-02/07-fnatic-dijual-cuma-sekitar-2-45-juta-dol.jpg",
         "video/2027-01-02/07-fnatic-dijual-cuma-sekitar-2-45-juta-dol-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "371cbbff-7d02-403f-8a9e-8bcb23708cfa",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T20:30:00+07:00",
+        "media": "fc01ebfe-c0a1-4a5a-a101-4267c64847b1"
+      }
     },
     {
       "format": "foto",
@@ -926,7 +975,14 @@
       "foto_slides": [
         "video/2027-01-02/08-marvel-rivals-bagi-title-new-year-2027-g.jpg",
         "video/2027-01-02/08-marvel-rivals-bagi-title-new-year-2027-g-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "be7520f5-2367-4a6e-bdc1-4b13ae3abebd",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T10:00:00+07:00",
+        "media": "4c0e998e-95bb-4986-8063-5a32dd87757b"
+      }
     },
     {
       "format": "foto",
@@ -994,7 +1050,14 @@
       "foto_slides": [
         "video/2027-01-02/09-amethyst-pamer-gameplay-perdana-resonato.jpg",
         "video/2027-01-02/09-amethyst-pamer-gameplay-perdana-resonato-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "350e3c6b-4e7d-4fe4-819a-8fa36655ef5b",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T14:00:00+07:00",
+        "media": "941ee2fc-7dc6-441b-aa41-2d545073f2e2"
+      }
     },
     {
       "format": "foto",
@@ -1062,7 +1125,14 @@
       "foto_slides": [
         "video/2027-01-02/10-i-missed-the-apocalypse-gratis-sampai-12.jpg",
         "video/2027-01-02/10-i-missed-the-apocalypse-gratis-sampai-12-produk.jpg"
-      ]
+      ],
+      "postdun": {
+        "post": "ed464e35-c548-4128-baa7-fef88ed5aa3b",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T09:00:00+07:00",
+        "media": "25c81c24-3047-492b-be75-5a16247b9e35"
+      }
     }
   ]
 }

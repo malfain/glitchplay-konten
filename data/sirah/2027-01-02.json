@@ -437,7 +437,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/sirah-01-wanita-sufi-eps-10-teguran-untuk-khalifa.mp4",
       "poster": "video/sirah/2027-01-02/01-wanita-sufi-eps-10-teguran-untuk-khalifa.jpg",
       "video_durasi": 122.9,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "a99a3d28-8be4-4d10-b086-36f30b3fb79e",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T09:00:00+07:00",
+        "media": "35b00ad0-85a5-4155-8078-f5e95889b690"
+      }
     },
     {
       "episode": 11,
@@ -881,7 +888,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/sirah-02-wanita-sufi-eps-11-murid-aisyah-dari-bas.mp4",
       "poster": "video/sirah/2027-01-02/02-wanita-sufi-eps-11-murid-aisyah-dari-bas.jpg",
       "video_durasi": 134.6,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "78840870-049d-4d44-a2af-f1634f26c837",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T12:30:00+07:00",
+        "media": "969530de-940f-47b8-8965-4087974aa19f"
+      }
     },
     {
       "episode": 12,
@@ -1343,7 +1357,14 @@
       "video": "https://github.com/malfain/glitchplay-konten/releases/download/video-2027-01-02/sirah-03-wanita-sufi-eps-12-malam-pengantin-yang.mp4",
       "poster": "video/sirah/2027-01-02/03-wanita-sufi-eps-12-malam-pengantin-yang.jpg",
       "video_durasi": 136.2,
-      "video_suara": "gemini-3.8-flash-lite-tts/Charon"
+      "video_suara": "gemini-3.8-flash-lite-tts/Charon",
+      "postdun": {
+        "post": "4b40bfb8-3311-41b1-a6c4-a348d765af5d",
+        "t": "2027-01-02T07:36:07+07:00",
+        "status": "terjadwal",
+        "jam": "2027-01-02T18:30:00+07:00",
+        "media": "5a47d6f1-2d43-4722-adb6-3d216780666d"
+      }
     }
   ]
 }
