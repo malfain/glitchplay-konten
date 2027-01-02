@@ -6,6 +6,7 @@
       "jenis": "kasus",
       "tanggal": "2027-01-03",
       "judul": "Kampung yang Tak Terlihat",
+      "durasi": 164.77,
       "youtube": {
         "judul": "Kampung yang Tak Terlihat di Tengah Hutan 🔎 Berkas Kasus #13 | Legenda Orang Bunian",
         "made_for_kids": false,
@@ -14,7 +15,10 @@
       },
       "tiktok": {
         "caption": "Cium bau masakan di tengah hutan? Jangan diikuti. 🔎 Berkas Kasus #13: legenda orang bunian.\n\nLegenda rakyat, diceritakan ulang, bukan fakta yang terbukti. Di daerahmu ada cerita serupa?\n\n#legenda #mitos #orangbunian #berkaskasus #ceritahoror #fyp"
-      }
+      },
+      "video": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2027-01-03/mistis-kasus-2027-01-03-youtube.mp4",
+      "video_tiktok": "https://github.com/malfain/glitchplay-konten/releases/download/horor-kasus-2027-01-03/mistis-kasus-2027-01-03-tiktok.mp4",
+      "thumb": "video/horor/kasus-2027-01-03.png"
     },
     {
       "id": "2027-01-02",
